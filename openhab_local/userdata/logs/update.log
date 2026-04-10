@@ -1,0 +1,30 @@
+Image and userdata versions differ! Starting an upgrade.
+You can find backup of userdata in /openhab/userdata/backup/userdata-2025-10-27T04-41-14.tar
+
+################################################
+          openHAB Docker update script          
+################################################
+
+The script will attempt to update openHAB to version 5.0.2
+Please read the following [32mnotes[m and [31mwarnings[m:
+
+Replacing userdata system files with newer versions...
+Clearing cache...
+
+Starting JSON database update...
+[main] INFO org.openhab.core.tools.UpgradeTool - Executing itemCopyUnitToMetadata: Copy item unit from state description to metadata
+[main] INFO org.openhab.core.tools.internal.ItemUnitToMetadataUpgrader - Copying item unit from state description to metadata in database '/openhab/userdata/jsondb/org.openhab.core.items.Item.json'
+[main] WARN org.openhab.core.tools.internal.ItemUnitToMetadataUpgrader - Cannot access thing or link database '/openhab/userdata/jsondb/org.openhab.core.thing.link.ItemChannelLink.json', update may be incomplete.
+[main] INFO org.openhab.core.tools.UpgradeTool - Executing linkUpgradeJSProfile: Upgrade JS profile configuration to new format
+[main] INFO org.openhab.core.tools.internal.JSProfileUpgrader - Upgrading JS profile configuration in database '/openhab/userdata/jsondb/org.openhab.core.thing.link.ItemChannelLink.json'
+[main] ERROR org.openhab.core.tools.internal.JSProfileUpgrader - Cannot access link database '/openhab/userdata/jsondb/org.openhab.core.thing.link.ItemChannelLink.json', check path and access rights.
+[main] INFO org.openhab.core.tools.UpgradeTool - Executing linkUpgradeScriptProfile: Upgrade script profile configuration toHandlerScript to commandFromItemScript
+[main] INFO org.openhab.core.tools.internal.ScriptProfileUpgrader - Upgrading script profile configuration in database '/openhab/userdata/jsondb/org.openhab.core.thing.link.ItemChannelLink.json'
+[main] ERROR org.openhab.core.tools.internal.ScriptProfileUpgrader - Cannot access link database '/openhab/userdata/jsondb/org.openhab.core.thing.link.ItemChannelLink.json', check path and access rights.
+[main] INFO org.openhab.core.tools.UpgradeTool - Executing yamlTagsListToMap: Upgrade YAML 'tags' list to map format on V1 configuration files
+[main] INFO org.openhab.core.tools.internal.YamlConfigurationV1TagsUpgrader - Upgrading YAML tags configurations in '/openhab/conf/tags'
+JSON database updated successfully.
+
+
+SUCCESS: openHAB updated from 5.0.1 to 5.0.2
+

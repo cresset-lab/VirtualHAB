@@ -1,0 +1,28 @@
+2026-02-13 17:13:23.657 [INFO ] [org.openhab.core.Activator          ] - Starting openHAB 5.0.2 (Release Build)
+2026-02-13 17:13:23.736 [INFO ] [.core.internal.i18n.I18nProviderImpl] - Time zone set to 'America/Toronto'.
+2026-02-13 17:13:23.737 [INFO ] [.core.internal.i18n.I18nProviderImpl] - Locale set to 'en_US'.
+2026-02-13 17:13:28.033 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/settings/items/'s Observer 
+2026-02-13 17:13:28.281 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/settings/items/'s Observer 
+2026-02-13 17:13:28.944 [INFO ] [.core.model.lsp.internal.ModelServer] - Started Language Server Protocol (LSP) service on port 5007
+2026-02-13 17:13:29.276 [WARN ] [.transport.servlet.ServletController] - Can't find the request for http://localhost:8080/settings/items/'s Observer 
+2026-02-13 17:13:29.510 [WARN ] [dule.handler.ItemStateTriggerHandler] - Item 'praesenz' needed for rule 'pr#U00e4senz_FakeTV_1' is missing. Trigger 'trigger_1' will not work.
+2026-02-13 17:13:29.511 [WARN ] [dule.handler.ItemStateTriggerHandler] - Item 'tag' needed for rule 'pr#U00e4senz_FakeTV_1' is missing. Trigger 'trigger_2' will not work.
+2026-02-13 17:13:29.706 [INFO ] [g.internal.PythonScriptEngineFactory] - Newest helper lib version is deployed.
+2026-02-13 17:13:34.946 [WARN ] [ty.util.ssl.SslContextFactory.config] - Trusting all certificates configured for Client@ad2e8fc[provider=null,keyStore=null,trustStore=null]
+2026-02-13 17:13:34.946 [WARN ] [ty.util.ssl.SslContextFactory.config] - No Client EndPointIdentificationAlgorithm configured for Client@ad2e8fc[provider=null,keyStore=null,trustStore=null]
+2026-02-13 17:13:34.977 [INFO ] [.network.internal.utils.NetworkUtils] - CIDR prefix is smaller than /24 on interface with address 172.18.0.3/16, truncating to /24, some addresses might be lost
+2026-02-13 17:13:35.047 [INFO ] [rt.modbus.internal.ModbusManagerImpl] - Modbus manager activated
+2026-02-13 17:13:38.859 [INFO ] [mekit.internal.HomekitChangeListener] - Created 0 HomeKit items in instance 1 (no change from prior configuration).
+2026-02-13 17:13:39.065 [INFO ] [e.automation.internal.RuleEngineImpl] - Rule engine started.
+2026-02-13 17:13:39.740 [WARN ] [mmon.WrappedScheduledExecutorService] - Scheduled runnable ended with an exception: 
+java.lang.NullPointerException: Cannot invoke "org.openhab.binding.smartthings.internal.handler.SmartthingsBridgeHandler.getSmartthingsIp()" because "this.bridgeHandler" is null
+	at org.openhab.binding.smartthings.internal.SmartthingsHandlerFactory.sendDeviceCommand(SmartthingsHandlerFactory.java:129) ~[?:?]
+	at org.openhab.binding.smartthings.internal.discovery.SmartthingsDiscoveryService.sendSmartthingsDiscoveryRequest(SmartthingsDiscoveryService.java:136) ~[?:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358) ~[?:?]
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+2026-02-13 17:14:17.315 [INFO ] [utomation.rest.internal.RuleResource] - Received HTTP DELETE request at 'rules/pr' for the unknown rule 'pr'.
+2026-02-13 17:14:49.531 [INFO ] [basic.internal.servlet.WebAppServlet] - Stopped Basic UI

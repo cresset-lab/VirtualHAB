@@ -1,0 +1,605 @@
+{
+  "3DPrinter_0_Time_Printed_String_1": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item OctoprintJobPrintTime changed",
+          "configuration": {
+            "itemName": "OctoprintJobPrintTime"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "val seconds \u003d (OctoprintJobPrintTime.state as DecimalType).intValue\nval int totalMinutes \u003d seconds/60\nval int remainderSecs \u003d seconds%60\nval int totalHours \u003d totalMinutes/60\nval int remainderMins \u003d totalMinutes%60\nval formattedTime \u003d String::format(\"%02d\", totalHours) + \":\" + String::format(\"%02d\", remainderMins) + \":\" + String::format(\"%02d\", remainderSecs)\nOctoprintJobPrintTimeString.postUpdate(formattedTime)",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "3DPrinter_0_Time_Printed_String_1",
+      "name": "0 Time Printed String",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: 0 Time Printed String"
+    }
+  },
+  "3DPrinter_1_Time_Left_String_2": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item OctoprintJobPrintTimeLeft changed",
+          "configuration": {
+            "itemName": "OctoprintJobPrintTimeLeft"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "val seconds \u003d (OctoprintJobPrintTimeLeft.state as DecimalType).intValue\nval int totalMinutes \u003d seconds/60\nval int remainderSecs \u003d seconds%60\nval int totalHours \u003d totalMinutes/60\nval int remainderMins \u003d totalMinutes%60\nval formattedTime \u003d String::format(\"%02d\", totalHours) + \":\" + String::format(\"%02d\", remainderMins) + \":\" + String::format(\"%02d\", remainderSecs)\nOctoprintJobPrintTimeLeftString.postUpdate(formattedTime)\nval DateTime OctoprintETA \u003d now.plusSeconds(seconds)\nOctoprintJobPrintETAString.postUpdate(OctoprintETA.toString)\nOctoprintJobPrintETADateTime.postUpdate(new DateTimeType(OctoprintETA.toString))",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "3DPrinter_1_Time_Left_String_2",
+      "name": "1 Time Left String",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: 1 Time Left String"
+    }
+  },
+  "3DPrinter_2_POST_Printer_Command_3": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item OctoprintPrinterCommand received update",
+          "configuration": {
+            "itemName": "OctoprintPrinterCommand"
+          },
+          "type": "core.ItemCommandTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "var url \u003d \"http:\nvar contenttype \u003d \"application/json\"\nvar POSTrequest \u003d \u0027{\"command\":\"\u0027 +  OctoprintPrinterCommand.state + \u0027\"}\u0027\nvar output \u003d sendHttpPostRequest(url, contenttype, POSTrequest)\nlogInfo(\"Test Octoprint:\", output);",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "3DPrinter_2_POST_Printer_Command_3",
+      "name": "2 POST Printer Command",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: 2 POST Printer Command"
+    }
+  },
+  "3DPrinter_3_POST_System_Command_4": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item OctoprintSystemCommand received update",
+          "configuration": {
+            "itemName": "OctoprintSystemCommand"
+          },
+          "type": "core.ItemCommandTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "var url \u003d \u0027http:\nvar output \u003d sendHttpPostRequest(url)\nlogInfo(\"Test Octoprint:\", output);",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "3DPrinter_3_POST_System_Command_4",
+      "name": "3 POST System Command",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: 3 POST System Command"
+    }
+  },
+  "SensorPresenca_Acender_fachada_pelo_IR_JFL_2": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item gJFL_Zona06 changed to ON",
+          "configuration": {
+            "itemName": "gJFL_Zona06",
+            "state": "ON"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [
+        {
+          "inputs": {},
+          "id": "condition_1",
+          "label": "NightState.state \u003d\u003d ON",
+          "configuration": {
+            "itemName": "NightState",
+            "operator": "\u003d",
+            "state": "ON"
+          },
+          "type": "core.ItemStateCondition"
+        },
+        {
+          "inputs": {},
+          "id": "condition_2",
+          "label": "now.getHourOfDay \u003e\u003d 17 || now.getHourOfDay \u003c\u003d 6",
+          "configuration": {
+            "endTime": "06:00",
+            "startTime": "17:00"
+          },
+          "type": "core.TimeOfDayCondition"
+        }
+      ],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Send ON to Luz_gTER_Frente_Hall",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_Frente_Hall"
+          },
+          "type": "core.ItemCommandAction"
+        },
+        {
+          "inputs": {},
+          "id": "action_2",
+          "label": "Send ON to Luz_gTER_Frente_TetoGaragem",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_Frente_TetoGaragem"
+          },
+          "type": "core.ItemCommandAction"
+        },
+        {
+          "inputs": {},
+          "id": "action_3",
+          "label": "Send ON to Luz_gTER_Frente_ArandelaGaragem",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_Frente_ArandelaGaragem"
+          },
+          "type": "core.ItemCommandAction"
+        },
+        {
+          "inputs": {},
+          "id": "action_4",
+          "label": "Send ON to Luz_gTER_SalaEstar_Hall",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_SalaEstar_Hall"
+          },
+          "type": "core.ItemCommandAction"
+        },
+        {
+          "inputs": {},
+          "id": "action_5",
+          "label": "Send ON to Luz_gTER_Cozinha_Teto",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_Cozinha_Teto"
+          },
+          "type": "core.ItemCommandAction"
+        },
+        {
+          "inputs": {},
+          "id": "action_6",
+          "label": "Send ON to Luz_gTER_Varanda_Teto",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_Varanda_Teto"
+          },
+          "type": "core.ItemCommandAction"
+        },
+        {
+          "inputs": {},
+          "id": "action_7",
+          "label": "Send ON to Luz_gTER_Jantar_Teto",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_Jantar_Teto"
+          },
+          "type": "core.ItemCommandAction"
+        },
+        {
+          "inputs": {},
+          "id": "action_8",
+          "label": "Send ON to Luz_gTER_SalaTV_Teto",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_SalaTV_Teto"
+          },
+          "type": "core.ItemCommandAction"
+        },
+        {
+          "inputs": {},
+          "id": "action_9",
+          "label": "Send ON to Luz_gTER_SalaEstar_Escada",
+          "configuration": {
+            "command": "ON",
+            "itemName": "Luz_gTER_SalaEstar_Escada"
+          },
+          "type": "core.ItemCommandAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "SensorPresenca_Acender_fachada_pelo_IR_JFL_2",
+      "name": "Acender fachada pelo IR JFL",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: Acender fachada pelo IR JFL"
+    }
+  },
+  "SensorPresenca_TOF_Zona6_1": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item gJFL_Zona06 changed to ON",
+          "configuration": {
+            "itemName": "gJFL_Zona06",
+            "state": "ON"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "gJFL_IRGaragem.postUpdate(ON)\nif(TOF_IR_Zona6 \u003d\u003d null || TOF_IR_Zona6.hasTerminated)\n{\nTOF_IR_Zona6 \u003d createTimer(now.plusSeconds(30), [|\nTOF_IR_Zona6 \u003d null\ngJFL_IRGaragem.sendCommand(OFF)\n])\n}",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "SensorPresenca_TOF_Zona6_1",
+      "name": "TOF Zona6",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: TOF Zona6"
+    }
+  },
+  "calibration_Adjust_temperature_Zwave_node_10_1": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item nSensor_Living_TempRaw received update",
+          "configuration": {
+            "itemName": "nSensor_Living_TempRaw"
+          },
+          "type": "core.ItemCommandTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "var Number T \u003d nSensor_Living_TempRaw.state as DecimalType\nvar Number temp \u003d (1.6 * T) - 8.5\npostUpdate(nSensor_Living_Temp, temp)",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "calibration_Adjust_temperature_Zwave_node_10_1",
+      "name": "Adjust temperature Z-wave node 10",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: Adjust temperature Z-wave node 10"
+    }
+  },
+  "calibration_Adjust_temperature_Zwave_node_12_2": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item nSensor_FirstFl_TempRaw received update",
+          "configuration": {
+            "itemName": "nSensor_FirstFl_TempRaw"
+          },
+          "type": "core.ItemCommandTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "var Number T \u003d nSensor_FirstFl_TempRaw.state as DecimalType\nvar Number temp \u003d (1.25 * T) - 3.3\npostUpdate(nSensor_FirstFl_Temp, temp)",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "calibration_Adjust_temperature_Zwave_node_12_2",
+      "name": "Adjust temperature Z-wave node 12",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: Adjust temperature Z-wave node 12"
+    }
+  },
+  "livingroom_Turn_on_lamp_after_sunset_when_motion_detected_1": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item LivingRoom_MotionSensor changed to ON",
+          "configuration": {
+            "itemName": "LivingRoom_MotionSensor",
+            "state": "ON"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "if (astro:sun:home:set#event.state \u003d\u003d \"START\") {\nsendCommand(LivingRoom_Lamp, ON)\ncreateTimer(now.plusMinutes(10), [ |\nsendCommand(LivingRoom_Lamp, OFF)\n])\n}",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "livingroom_Turn_on_lamp_after_sunset_when_motion_detected_1",
+      "name": "Turn on lamp after sunset when motion detected",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: Turn on lamp after sunset when motion detected"
+    }
+  },
+  "lock_turn_off_hallway_light_2": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item Foyer_Light changed to OFF",
+          "configuration": {
+            "itemName": "Foyer_Light",
+            "state": "OFF"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [
+        {
+          "inputs": {},
+          "id": "condition_1",
+          "label": "now.getHourOfDay \u003e\u003d 19",
+          "configuration": {
+            "endTime": "23:59",
+            "startTime": "19:00"
+          },
+          "type": "core.TimeOfDayCondition"
+        }
+      ],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Send OFF to Hallway_Light",
+          "configuration": {
+            "command": "OFF",
+            "itemName": "Hallway_Light"
+          },
+          "type": "core.ItemCommandAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "lock_turn_off_hallway_light_2",
+      "name": "turn off hallway light",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: turn off hallway light"
+    }
+  },
+  "lock_unlock_door_in_foyer_1": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item Foyer_Light changed to ON",
+          "configuration": {
+            "itemName": "Foyer_Light",
+            "state": "ON"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [
+        {
+          "inputs": {},
+          "id": "condition_1",
+          "label": "now.getHourOfDay \u003e\u003d 7",
+          "configuration": {
+            "endTime": "23:59",
+            "startTime": "07:00"
+          },
+          "type": "core.TimeOfDayCondition"
+        },
+        {
+          "inputs": {},
+          "id": "condition_2",
+          "label": "now.getHourOfDay \u003c\u003d 21",
+          "configuration": {
+            "endTime": "21:00",
+            "startTime": "00:00"
+          },
+          "type": "core.TimeOfDayCondition"
+        }
+      ],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Update Front_Door_Lock to ON",
+          "configuration": {
+            "itemName": "Front_Door_Lock",
+            "state": "ON"
+          },
+          "type": "core.ItemStateUpdateAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "lock_unlock_door_in_foyer_1",
+      "name": "unlock door in foyer",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: unlock door in foyer"
+    }
+  },
+  "pr#U00e4senz_FakeTV_1": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item praesenz changed  or",
+          "configuration": {
+            "itemName": "praesenz"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        },
+        {
+          "id": "trigger_2",
+          "label": "Item tag changed",
+          "configuration": {
+            "itemName": "tag"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "var OnOffType result\nif(tag.state.equals(OFF)\u0026\u0026 praesenz.state.equals(OFF))\n{\nresult \u003d ON\n}\nif(praesenz.state.equals(ON) || tag.state.equals(ON))\n{\nresult\u003dOFF\n}\nSchaltdose3_State.sendCommand(result)",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "pr#U00e4senz_FakeTV_1",
+      "name": "FakeTV",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: FakeTV"
+    }
+  }
+}

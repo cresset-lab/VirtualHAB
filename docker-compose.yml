@@ -1,0 +1,79 @@
+services:
+  openhab:
+    image: "openhab/openhab:latest"
+    container_name: openhab_local
+    restart: unless-stopped
+#    network_mode: host # uncomment FOR LINUX
+    environment:
+      - OPENHAB_HTTP_PORT=8080
+      - OPENHAB_HTTPS_PORT=8443
+      - USER_ID=1000
+      - GROUP_ID=1000
+      - CRYPTO_POLICY=unlimited
+    volumes:
+      - ./openhab_local/addons:/openhab/addons
+      - ./openhab_local/conf:/openhab/conf
+      - ./openhab_local/userdata:/openhab/userdata
+    tty: true
+    stdin_open: true
+    ports:
+      - "8080:8080"
+      - "8443:8443"
+    networks:
+      - backend
+
+  digital-twin:
+    build: ./openhab_dt
+    container_name: digital-twin
+    depends_on:
+      - openhab
+      - gemini-converter
+    environment:
+      - OPENHAB_HOST=openhab
+      - OPENHAB_PORT=8080
+      - OPENHAB_API_TOKEN=${LOCAL_OPENHAB_API_TOKEN} # change this to your api token or create a .env file to give this variable a value
+      - EXPERIMENT_MODE=${EXPERIMENT_MODE} # regex or gemini
+      - APP_NAME=${APP_NAME} # name of the app being tested
+      - RUN_STRATEGY=DELETE_FIRST # DELETE_FIRST OR NO_DELETES
+    volumes:
+      - ./openhab_dt:/app
+      - ./shared_data:/app/shared_data
+      - ./rules_dataset:/app/rules_dataset
+    command: ["python3", "-u", "main.py"]
+    networks:
+      - backend
+
+  gemini-converter:
+    build: ./gemini_pro_api
+    container_name: gemini-rules-converter
+    environment:
+      # Support up to 10 API keys for fallback (set in .env file)
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GEMINI_API_KEY_1=${GEMINI_API_KEY_1}
+      - GEMINI_API_KEY_2=${GEMINI_API_KEY_2}
+      - GEMINI_API_KEY_3=${GEMINI_API_KEY_3}
+      - GEMINI_API_KEY_4=${GEMINI_API_KEY_4}
+      - GEMINI_API_KEY_5=${GEMINI_API_KEY_5}
+      - GEMINI_API_KEY_6=${GEMINI_API_KEY_6}
+      - GEMINI_API_KEY_7=${GEMINI_API_KEY_7}
+#      - GEMINI_API_KEY_8=${GEMINI_API_KEY_8:-}
+#      - GEMINI_API_KEY_9=${GEMINI_API_KEY_9:-}
+#      - GEMINI_API_KEY_10=${GEMINI_API_KEY_10:-}
+      - IGNORE_CACHE=${IGNORE_CACHE:-false}  # Bypass cache lookup if true (still updates cache)
+      - DISPLAY=host.docker.internal:0  # For Chrome GUI (optional)
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # Optional rules file to debug locally
+      - ./rules_dataset:/app/rules
+      # Cache volume to persist Gemini API results
+      - ./gemini_cache:/app/cache
+    ports:
+      - "5001:5001"
+    command: [ "python3", "-u", "convert_with_gemini.py" ]
+    networks:
+      - backend
+
+networks:
+  backend:
+    driver: bridge

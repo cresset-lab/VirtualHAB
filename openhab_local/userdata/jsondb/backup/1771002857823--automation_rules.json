@@ -1,0 +1,48 @@
+{
+  "pr#U00e4senz_FakeTV_1": {
+    "class": "org.openhab.core.automation.dto.RuleDTO",
+    "value": {
+      "triggers": [
+        {
+          "id": "trigger_1",
+          "label": "Item praesenz changed  or",
+          "configuration": {
+            "itemName": "praesenz"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        },
+        {
+          "id": "trigger_2",
+          "label": "Item tag changed",
+          "configuration": {
+            "itemName": "tag"
+          },
+          "type": "core.ItemStateChangeTrigger"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "inputs": {},
+          "id": "action_1",
+          "label": "Run migrated DSL script",
+          "configuration": {
+            "script": "var OnOffType result\nif(tag.state.equals(OFF)\u0026\u0026 praesenz.state.equals(OFF))\n{\nresult \u003d ON\n}\nif(praesenz.state.equals(ON) || tag.state.equals(ON))\n{\nresult\u003dOFF\n}\nSchaltdose3_State.sendCommand(result)",
+            "type": "application/vnd.openhab.dsl.rule"
+          },
+          "type": "script.ScriptAction"
+        }
+      ],
+      "configuration": {},
+      "configDescriptions": [],
+      "templateState": "no-template",
+      "uid": "pr#U00e4senz_FakeTV_1",
+      "name": "FakeTV",
+      "tags": [
+        "Migrated"
+      ],
+      "visibility": "VISIBLE",
+      "description": "Migrated from .rules file. Original name: FakeTV"
+    }
+  }
+}
