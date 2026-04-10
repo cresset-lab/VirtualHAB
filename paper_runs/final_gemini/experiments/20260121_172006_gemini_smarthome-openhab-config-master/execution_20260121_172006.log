@@ -1,0 +1,178 @@
+2026-01-21 17:20:06,390 - INFO - Execution started at 2026-01-21 17:20:06.390315
+2026-01-21 17:20:06,390 - INFO - Output directory: shared_data/20260121_172006_gemini_smarthome-openhab-config-master
+2026-01-21 17:20:06,390 - INFO - Output directory: shared_data/20260121_172006_gemini_smarthome-openhab-config-master
+2026-01-21 17:20:06,390 - INFO - === Experiment Configuration ===
+2026-01-21 17:20:06,391 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:20:06,391 - INFO - USE_GEMINI: True
+2026-01-21 17:20:06,391 - INFO - ================================
+2026-01-21 17:20:06,391 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:20:06,391 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:20:06,394 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:20:09,403 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:20:12,405 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:20:15,476 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:20:18,499 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:20:21,548 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:20:21,549 - INFO - Fetched - 23 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:20:21,549 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:20:21,549 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:20:21,549 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:20:21,549 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:20:21,557 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:20:21,557 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 17:20:21,561 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:20:21,562 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 17:20:21,562 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:20:21,562 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:20:21,568 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:20:21,568 - INFO - [WARN] No filter specified. Deleting all 23 items.
+2026-01-21 17:20:21,571 - INFO -   [DELETED] Item: TempLopa
+2026-01-21 17:20:21,574 - INFO -   [DELETED] Item: MinutesStartSetter2
+2026-01-21 17:20:21,576 - INFO -   [DELETED] Item: NextRadioStation
+2026-01-21 17:20:21,578 - INFO -   [DELETED] Item: AllCompleteDo
+2026-01-21 17:20:21,580 - INFO -   [DELETED] Item: PhonePing
+2026-01-21 17:20:21,583 - INFO -   [DELETED] Item: Sesalec_Actions_ExecuteCommand
+2026-01-21 17:20:21,585 - INFO -   [DELETED] Item: DoorNagibStatus
+2026-01-21 17:20:21,587 - INFO -   [DELETED] Item: PlugHifiSwitch
+2026-01-21 17:20:21,589 - INFO -   [DELETED] Item: PlugHeatPower
+2026-01-21 17:20:21,590 - INFO -   [DELETED] Item: ControlAudio
+2026-01-21 17:20:21,592 - INFO -   [DELETED] Item: PlugLiSt2Switch2
+2026-01-21 17:20:21,594 - INFO -   [DELETED] Item: PlayURIAudio
+2026-01-21 17:20:21,596 - INFO -   [DELETED] Item: SwitchTempCumnataMessage
+2026-01-21 17:20:21,598 - INFO -   [DELETED] Item: ClickSwitchBlinds
+2026-01-21 17:20:21,600 - INFO -   [DELETED] Item: IdlingAudio
+2026-01-21 17:20:21,602 - INFO -   [DELETED] Item: CalcConsMonth
+2026-01-21 17:20:21,604 - INFO -   [DELETED] Item: FhsHeater
+2026-01-21 17:20:21,606 - INFO -   [DELETED] Item: TempLopa1
+2026-01-21 17:20:21,608 - INFO -   [DELETED] Item: Sesalec_Control
+2026-01-21 17:20:21,610 - INFO -   [DELETED] Item: startHeating2
+2026-01-21 17:20:21,612 - INFO -   [DELETED] Item: itemsOn
+2026-01-21 17:20:21,614 - INFO -   [DELETED] Item: Hum
+2026-01-21 17:20:21,616 - INFO -   [DELETED] Item: blindsSW
+2026-01-21 17:20:21,616 - INFO - Deleted 23 items, failed 0.
+2026-01-21 17:20:21,616 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:20:21,617 - INFO - 
+--- Extracting Items from 7 Rule Files ---
+2026-01-21 17:20:21,617 - INFO - [Gemini Mode] Using Gemini API to extract items from 7 rule files
+2026-01-21 17:20:22,764 - INFO - [Extraction Complete] Found 32 items
+2026-01-21 17:20:22,764 - INFO - 
+--- Creating 32 Items ---
+2026-01-21 17:20:22,773 - INFO - [API] Created new item: OUTDOOR_ILLUMINATION
+2026-01-21 17:20:22,774 - INFO - [ITEM] Created: OUTDOOR_ILLUMINATION (Number) - Successfully created item
+2026-01-21 17:20:22,777 - INFO - [API] Created new item: OUTDOOR_TEMPERATURE
+2026-01-21 17:20:22,777 - INFO - [ITEM] Created: OUTDOOR_TEMPERATURE (Number) - Successfully created item
+2026-01-21 17:20:22,780 - INFO - [API] Created new item: Azimuth
+2026-01-21 17:20:22,781 - INFO - [ITEM] Created: Azimuth (Number) - Successfully created item
+2026-01-21 17:20:22,784 - INFO - [API] Created new item: Elevation
+2026-01-21 17:20:22,785 - INFO - [ITEM] Created: Elevation (Number) - Successfully created item
+2026-01-21 17:20:22,790 - INFO - [API] Created new item: automaticBlinds
+2026-01-21 17:20:22,790 - INFO - [ITEM] Created: automaticBlinds (Switch) - Successfully created item
+2026-01-21 17:20:22,793 - INFO - [API] Created new item: bedroomRaffstoreControl
+2026-01-21 17:20:22,793 - INFO - [ITEM] Created: bedroomRaffstoreControl (Rollershutter) - Successfully created item
+2026-01-21 17:20:22,795 - INFO - [API] Created new item: kitchenRaffstoreControl
+2026-01-21 17:20:22,796 - INFO - [ITEM] Created: kitchenRaffstoreControl (Rollershutter) - Successfully created item
+2026-01-21 17:20:22,798 - INFO - [API] Created new item: balkonyRaffstoreRightControl
+2026-01-21 17:20:22,799 - INFO - [ITEM] Created: balkonyRaffstoreRightControl (Rollershutter) - Successfully created item
+2026-01-21 17:20:22,802 - INFO - [API] Created new item: tuergriffBalkon
+2026-01-21 17:20:22,802 - INFO - [ITEM] Created: tuergriffBalkon (Switch) - Successfully created item
+2026-01-21 17:20:22,804 - INFO - [API] Created new item: balkonyRaffstoreLeftControl
+2026-01-21 17:20:22,804 - INFO - [ITEM] Created: balkonyRaffstoreLeftControl (Rollershutter) - Successfully created item
+2026-01-21 17:20:22,806 - INFO - [API] Created new item: livingRoomRolloControl
+2026-01-21 17:20:22,807 - INFO - [ITEM] Created: livingRoomRolloControl (Rollershutter) - Successfully created item
+2026-01-21 17:20:22,809 - INFO - [API] Created new item: windLock
+2026-01-21 17:20:22,809 - INFO - [ITEM] Created: windLock (Switch) - Successfully created item
+2026-01-21 17:20:22,812 - INFO - [API] Created new item: lowBat
+2026-01-21 17:20:22,812 - INFO - [ITEM] Created: lowBat (Group) - Successfully created item
+2026-01-21 17:20:22,814 - INFO - [API] Created new item: locationTorbensIPhone
+2026-01-21 17:20:22,814 - INFO - [ITEM] Created: locationTorbensIPhone (Location) - Successfully created item
+2026-01-21 17:20:22,817 - INFO - [API] Created new item: homeLocation
+2026-01-21 17:20:22,817 - INFO - [ITEM] Created: homeLocation (Location) - Successfully created item
+2026-01-21 17:20:22,819 - INFO - [API] Created new item: distanceFromHome
+2026-01-21 17:20:22,819 - INFO - [ITEM] Created: distanceFromHome (Number) - Successfully created item
+2026-01-21 17:20:22,822 - INFO - [API] Created new item: rollStatus
+2026-01-21 17:20:22,822 - INFO - [ITEM] Created: rollStatus (Group) - Successfully created item
+2026-01-21 17:20:22,825 - INFO - [API] Created new item: rollProxy
+2026-01-21 17:20:22,825 - INFO - [ITEM] Created: rollProxy (Group) - Successfully created item
+2026-01-21 17:20:22,827 - INFO - [API] Created new item: rainCounter
+2026-01-21 17:20:22,827 - INFO - [ITEM] Created: rainCounter (Number) - Successfully created item
+2026-01-21 17:20:22,829 - INFO - [API] Created new item: rainCounterDay
+2026-01-21 17:20:22,830 - INFO - [ITEM] Created: rainCounterDay (Number) - Successfully created item
+2026-01-21 17:20:22,832 - INFO - [API] Created new item: OUTDOOR_RAINING
+2026-01-21 17:20:22,832 - INFO - [ITEM] Created: OUTDOOR_RAINING (Switch) - Successfully created item
+2026-01-21 17:20:22,835 - INFO - [API] Created new item: windowFrontLeft
+2026-01-21 17:20:22,835 - INFO - [ITEM] Created: windowFrontLeft (Switch) - Successfully created item
+2026-01-21 17:20:22,838 - INFO - [API] Created new item: windowFrontRight
+2026-01-21 17:20:22,838 - INFO - [ITEM] Created: windowFrontRight (Switch) - Successfully created item
+2026-01-21 17:20:22,840 - INFO - [API] Created new item: windowRear
+2026-01-21 17:20:22,841 - INFO - [ITEM] Created: windowRear (Switch) - Successfully created item
+2026-01-21 17:20:22,844 - INFO - [API] Updated existing item: windowFrontRight
+2026-01-21 17:20:22,844 - INFO - [ITEM] Updated: windowFrontRight (Switch) - Successfully updated item
+2026-01-21 17:20:22,846 - INFO - [API] Created new item: broadlinkData
+2026-01-21 17:20:22,846 - INFO - [ITEM] Created: broadlinkData (String) - Successfully created item
+2026-01-21 17:20:22,849 - INFO - [API] Updated existing item: windowFrontLeft
+2026-01-21 17:20:22,849 - INFO - [ITEM] Updated: windowFrontLeft (Switch) - Successfully updated item
+2026-01-21 17:20:22,851 - INFO - [API] Updated existing item: windowRear
+2026-01-21 17:20:22,852 - INFO - [ITEM] Updated: windowRear (Switch) - Successfully updated item
+2026-01-21 17:20:22,854 - INFO - [API] Created new item: windowRearBlind
+2026-01-21 17:20:22,854 - INFO - [ITEM] Created: windowRearBlind (Switch) - Successfully created item
+2026-01-21 17:20:22,856 - INFO - [API] Updated existing item: windLock
+2026-01-21 17:20:22,856 - INFO - [ITEM] Updated: windLock (Switch) - Successfully updated item
+2026-01-21 17:20:22,858 - INFO - [API] Created new item: windThresholdOverrun
+2026-01-21 17:20:22,858 - INFO - [ITEM] Created: windThresholdOverrun (Switch) - Successfully created item
+2026-01-21 17:20:22,860 - INFO - [API] Updated existing item: livingRoomRolloControl
+2026-01-21 17:20:22,860 - INFO - [ITEM] Updated: livingRoomRolloControl (Dimmer) - Successfully updated item
+2026-01-21 17:20:22,860 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:20:22,861 - INFO - No bindings found in rules dataset
+2026-01-21 17:20:22,863 - INFO - 
+--- Creating 13 Rules ---
+2026-01-21 17:20:22,868 - INFO -   [API] Created new rule: automaticBlinds_Automatische_Verschattung_der_Rollos_1
+2026-01-21 17:20:22,868 - INFO - [RULE] Created: automaticBlinds_Automatische_Verschattung_der_Rollos_1 (Automatische Verschattung der Rollos) - Successfully created rule
+2026-01-21 17:20:22,872 - INFO -   [API] Created new rule: automaticBlinds_Trgriff_Sperre_2
+2026-01-21 17:20:22,872 - INFO - [RULE] Created: automaticBlinds_Trgriff_Sperre_2 (Türgriff Sperre) - Successfully created rule
+2026-01-21 17:20:22,874 - INFO -   [API] Created new rule: general_Batterie_Warnung_1
+2026-01-21 17:20:22,875 - INFO - [RULE] Created: general_Batterie_Warnung_1 (Batterie Warnung) - Successfully created rule
+2026-01-21 17:20:22,877 - INFO -   [API] Created new rule: presence_Abstand_von_Zuhause_1
+2026-01-21 17:20:22,877 - INFO - [RULE] Created: presence_Abstand_von_Zuhause_1 (Abstand von Zuhause) - Successfully created rule
+2026-01-21 17:20:22,880 - INFO -   [API] Created new rule: presence_Licht_an_wenn_Zuhause_2
+2026-01-21 17:20:22,880 - INFO - [RULE] Created: presence_Licht_an_wenn_Zuhause_2 (Licht an wenn Zuhause) - Successfully created rule
+2026-01-21 17:20:22,883 - INFO -   [API] Created new rule: weather_Regenmenge_pro_Tag_1
+2026-01-21 17:20:22,883 - INFO - [RULE] Created: weather_Regenmenge_pro_Tag_1 (Regenmenge pro Tag) - Successfully created rule
+2026-01-21 17:20:22,886 - INFO -   [API] Created new rule: weather_Es_regnet_2
+2026-01-21 17:20:22,887 - INFO - [RULE] Created: weather_Es_regnet_2 (Es regnet) - Successfully created rule
+2026-01-21 17:20:22,889 - INFO -   [API] Created new rule: windows_Window_front_right_1
+2026-01-21 17:20:22,889 - INFO - [RULE] Created: windows_Window_front_right_1 (Window front right) - Successfully created rule
+2026-01-21 17:20:22,892 - INFO -   [API] Created new rule: windows_Window_front_left_2
+2026-01-21 17:20:22,892 - INFO - [RULE] Created: windows_Window_front_left_2 (Window front left) - Successfully created rule
+2026-01-21 17:20:22,895 - INFO -   [API] Created new rule: windows_Window_rear_3
+2026-01-21 17:20:22,895 - INFO - [RULE] Created: windows_Window_rear_3 (Window rear) - Successfully created rule
+2026-01-21 17:20:22,898 - INFO -   [API] Created new rule: windows_Window_rear_blind_4
+2026-01-21 17:20:22,898 - INFO - [RULE] Created: windows_Window_rear_blind_4 (Window rear blind) - Successfully created rule
+2026-01-21 17:20:22,901 - INFO -   [API] Created new rule: windLock_Windsperre_Regel_1
+2026-01-21 17:20:22,901 - INFO - [RULE] Created: windLock_Windsperre_Regel_1 (Windsperre Regel) - Successfully created rule
+2026-01-21 17:20:22,904 - INFO -   [API] Created new rule: windLock_Windsperre_Overrun_Regel_2
+2026-01-21 17:20:22,904 - INFO - [RULE] Created: windLock_Windsperre_Overrun_Regel_2 (Windsperre Overrun Regel) - Successfully created rule
+2026-01-21 17:20:22,904 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:20:22,904 - INFO - Execution completed at 2026-01-21 17:20:22.904805
+2026-01-21 17:20:22,904 - INFO - Total duration: 16.51 seconds
+2026-01-21 17:20:22,905 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:20:22,905 - INFO - Items Created: 27
+2026-01-21 17:20:22,905 - INFO - Items Updated: 5
+2026-01-21 17:20:22,905 - INFO - Rules Created: 13
+2026-01-21 17:20:22,905 - INFO - Rules Skipped: 0
+2026-01-21 17:20:22,905 - INFO - Bindings Installed: 0
+2026-01-21 17:20:22,905 - INFO - Bindings Failed: 0
+2026-01-21 17:20:22,905 - INFO - Bindings Not Installable: 0
+2026-01-21 17:20:22,905 - INFO - Errors: 1
+2026-01-21 17:20:22,905 - INFO - Success Rate: 97.78%
+2026-01-21 17:20:22,905 - INFO - 
+All logs saved to: shared_data/20260121_172006_gemini_smarthome-openhab-config-master
+2026-01-21 17:20:22,906 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_172006_gemini_smarthome-openhab-config-master/complete.txt

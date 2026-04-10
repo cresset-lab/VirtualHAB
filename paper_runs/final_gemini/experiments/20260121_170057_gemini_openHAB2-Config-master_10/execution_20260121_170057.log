@@ -1,0 +1,238 @@
+2026-01-21 17:00:57,867 - INFO - Execution started at 2026-01-21 17:00:57.867417
+2026-01-21 17:00:57,867 - INFO - Output directory: shared_data/20260121_170057_gemini_openHAB2-Config-master_10
+2026-01-21 17:00:57,867 - INFO - Output directory: shared_data/20260121_170057_gemini_openHAB2-Config-master_10
+2026-01-21 17:00:57,867 - INFO - === Experiment Configuration ===
+2026-01-21 17:00:57,867 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:00:57,868 - INFO - USE_GEMINI: True
+2026-01-21 17:00:57,868 - INFO - ================================
+2026-01-21 17:00:57,868 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:00:57,868 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:00:57,871 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:01:00,874 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:01:03,928 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:01:06,985 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:01:10,009 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:13,026 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:16,032 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:19,042 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:22,059 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:25,075 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:28,090 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:31,106 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:34,118 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:37,132 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:40,158 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:43,181 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:46,196 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:49,205 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:52,216 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:55,229 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:58,234 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 17:01:58,234 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:01:58,235 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:01:58,235 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:01:58,235 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:01:58,272 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:01:58,272 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 17:01:58,280 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:01:58,280 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 17:01:58,280 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:01:58,280 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:01:58,282 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:01:58,283 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 17:01:58,283 - INFO - No items to delete.
+2026-01-21 17:01:58,283 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:01:58,283 - INFO - 
+--- Extracting Items from 7 Rule Files ---
+2026-01-21 17:01:58,283 - INFO - [Gemini Mode] Using Gemini API to extract items from 7 rule files
+2026-01-21 17:01:58,317 - INFO - [Extraction Complete] Found 52 items
+2026-01-21 17:01:58,317 - INFO - 
+--- Creating 52 Items ---
+2026-01-21 17:01:58,350 - INFO - [API] Created new item: SpeedtestSummary
+2026-01-21 17:01:58,350 - INFO - [ITEM] Created: SpeedtestSummary (String) - Successfully created item
+2026-01-21 17:01:58,355 - INFO - [API] Created new item: SpeedtestRerun
+2026-01-21 17:01:58,355 - INFO - [ITEM] Created: SpeedtestRerun (Switch) - Successfully created item
+2026-01-21 17:01:58,360 - INFO - [API] Created new item: SpeedtestRunning
+2026-01-21 17:01:58,360 - INFO - [ITEM] Created: SpeedtestRunning (String) - Successfully created item
+2026-01-21 17:01:58,365 - INFO - [API] Created new item: SpeedtestResultDate
+2026-01-21 17:01:58,365 - INFO - [ITEM] Created: SpeedtestResultDate (DateTime) - Successfully created item
+2026-01-21 17:01:58,371 - INFO - [API] Created new item: SpeedtestResultPing
+2026-01-21 17:01:58,371 - INFO - [ITEM] Created: SpeedtestResultPing (Number) - Successfully created item
+2026-01-21 17:01:58,376 - INFO - [API] Created new item: SpeedtestResultDown
+2026-01-21 17:01:58,378 - INFO - [ITEM] Created: SpeedtestResultDown (Number) - Successfully created item
+2026-01-21 17:01:58,439 - INFO - [API] Created new item: SpeedtestResultUp
+2026-01-21 17:01:58,440 - INFO - [ITEM] Created: SpeedtestResultUp (Number) - Successfully created item
+2026-01-21 17:01:58,454 - INFO - [API] Created new item: praesenz
+2026-01-21 17:01:58,455 - INFO - [ITEM] Created: praesenz (Switch) - Successfully created item
+2026-01-21 17:01:58,469 - INFO - [API] Created new item: tag
+2026-01-21 17:01:58,473 - INFO - [ITEM] Created: tag (Switch) - Successfully created item
+2026-01-21 17:01:58,499 - INFO - [API] Created new item: Schaltdose3_State
+2026-01-21 17:01:58,501 - INFO - [ITEM] Created: Schaltdose3_State (Switch) - Successfully created item
+2026-01-21 17:01:58,601 - INFO - [API] Updated existing item: tag
+2026-01-21 17:01:58,602 - INFO - [ITEM] Updated: tag (Switch) - Successfully updated item
+2026-01-21 17:01:58,616 - INFO - [API] Created new item: KuecheOst_Level
+2026-01-21 17:01:58,617 - INFO - [ITEM] Created: KuecheOst_Level (Rollershutter) - Successfully created item
+2026-01-21 17:01:58,627 - INFO - [API] Created new item: KuecheSued_Level
+2026-01-21 17:01:58,630 - INFO - [ITEM] Created: KuecheSued_Level (Rollershutter) - Successfully created item
+2026-01-21 17:01:58,648 - INFO - [API] Created new item: WohnzimmerErker_Level
+2026-01-21 17:01:58,650 - INFO - [ITEM] Created: WohnzimmerErker_Level (Rollershutter) - Successfully created item
+2026-01-21 17:01:59,242 - INFO - [API] Created new item: WohnzimmerLinks_Level
+2026-01-21 17:01:59,244 - INFO - [ITEM] Created: WohnzimmerLinks_Level (Rollershutter) - Successfully created item
+2026-01-21 17:01:59,259 - INFO - [API] Created new item: TuerOffen
+2026-01-21 17:01:59,260 - INFO - [ITEM] Created: TuerOffen (Switch) - Successfully created item
+2026-01-21 17:01:59,271 - INFO - [API] Created new item: WohnzimmerRechts_Level
+2026-01-21 17:01:59,272 - INFO - [ITEM] Created: WohnzimmerRechts_Level (Rollershutter) - Successfully created item
+2026-01-21 17:01:59,280 - INFO - [API] Created new item: Hochgefahren
+2026-01-21 17:01:59,281 - INFO - [ITEM] Created: Hochgefahren (Switch) - Successfully created item
+2026-01-21 17:01:59,293 - INFO - [API] Created new item: Markiese_Level
+2026-01-21 17:01:59,294 - INFO - [ITEM] Created: Markiese_Level (Rollershutter) - Successfully created item
+2026-01-21 17:01:59,302 - INFO - [API] Created new item: Tuergriff_State
+2026-01-21 17:01:59,302 - INFO - [ITEM] Created: Tuergriff_State (String) - Successfully created item
+2026-01-21 17:01:59,307 - INFO - [API] Created new item: Sonne
+2026-01-21 17:01:59,308 - INFO - [ITEM] Created: Sonne (Number) - Successfully created item
+2026-01-21 17:01:59,314 - INFO - [API] Updated existing item: tag
+2026-01-21 17:01:59,315 - INFO - [ITEM] Updated: tag (Switch) - Successfully updated item
+2026-01-21 17:01:59,320 - INFO - [API] Created new item: wochentag
+2026-01-21 17:01:59,320 - INFO - [ITEM] Created: wochentag (Switch) - Successfully created item
+2026-01-21 17:01:59,327 - INFO - [API] Updated existing item: Hochgefahren
+2026-01-21 17:01:59,327 - INFO - [ITEM] Updated: Hochgefahren (Switch) - Successfully updated item
+2026-01-21 17:01:59,334 - INFO - [API] Created new item: Schaltdose1_State
+2026-01-21 17:01:59,335 - INFO - [ITEM] Created: Schaltdose1_State (Switch) - Successfully created item
+2026-01-21 17:01:59,340 - INFO - [API] Created new item: Wettermast_Temperature_Max_Yesterday
+2026-01-21 17:01:59,340 - INFO - [ITEM] Created: Wettermast_Temperature_Max_Yesterday (Number) - Successfully created item
+2026-01-21 17:01:59,345 - INFO - [API] Created new item: Wettermast_Temperature_Max_Today
+2026-01-21 17:01:59,345 - INFO - [ITEM] Created: Wettermast_Temperature_Max_Today (Number) - Successfully created item
+2026-01-21 17:01:59,350 - INFO - [API] Created new item: Wettermast_Temperature_Min_Yesterday
+2026-01-21 17:01:59,350 - INFO - [ITEM] Created: Wettermast_Temperature_Min_Yesterday (Number) - Successfully created item
+2026-01-21 17:01:59,354 - INFO - [API] Created new item: Wettermast_Temperature_Min_Today
+2026-01-21 17:01:59,355 - INFO - [ITEM] Created: Wettermast_Temperature_Min_Today (Number) - Successfully created item
+2026-01-21 17:01:59,359 - INFO - [API] Created new item: Wetterstation_Temperature_Max_Yesterday
+2026-01-21 17:01:59,359 - INFO - [ITEM] Created: Wetterstation_Temperature_Max_Yesterday (Number) - Successfully created item
+2026-01-21 17:01:59,364 - INFO - [API] Created new item: Wetterstation_Temperature_Max_Today
+2026-01-21 17:01:59,364 - INFO - [ITEM] Created: Wetterstation_Temperature_Max_Today (Number) - Successfully created item
+2026-01-21 17:01:59,368 - INFO - [API] Created new item: Wetterstation_Temperature_Min_Yesterday
+2026-01-21 17:01:59,369 - INFO - [ITEM] Created: Wetterstation_Temperature_Min_Yesterday (Number) - Successfully created item
+2026-01-21 17:01:59,373 - INFO - [API] Created new item: Wetterstation_Temperature_Min_Today
+2026-01-21 17:01:59,373 - INFO - [ITEM] Created: Wetterstation_Temperature_Min_Today (Number) - Successfully created item
+2026-01-21 17:01:59,379 - INFO - [API] Created new item: Wettermast_Temperature
+2026-01-21 17:01:59,379 - INFO - [ITEM] Created: Wettermast_Temperature (Number) - Successfully created item
+2026-01-21 17:01:59,383 - INFO - [API] Created new item: Wetterstation_Temperature_Min_Week
+2026-01-21 17:01:59,383 - INFO - [ITEM] Created: Wetterstation_Temperature_Min_Week (Number) - Successfully created item
+2026-01-21 17:01:59,387 - INFO - [API] Created new item: Wetterstation_Temperature_Max_Week
+2026-01-21 17:01:59,387 - INFO - [ITEM] Created: Wetterstation_Temperature_Max_Week (Number) - Successfully created item
+2026-01-21 17:01:59,391 - INFO - [API] Created new item: Wetterstation_Temperature
+2026-01-21 17:01:59,391 - INFO - [ITEM] Created: Wetterstation_Temperature (Number) - Successfully created item
+2026-01-21 17:01:59,398 - INFO - [API] Created new item: Wettermast_Temperature_Min_Week
+2026-01-21 17:01:59,399 - INFO - [ITEM] Created: Wettermast_Temperature_Min_Week (Number) - Successfully created item
+2026-01-21 17:01:59,403 - INFO - [API] Created new item: Wettermast_Temperature_Max_Week
+2026-01-21 17:01:59,404 - INFO - [ITEM] Created: Wettermast_Temperature_Max_Week (Number) - Successfully created item
+2026-01-21 17:01:59,407 - INFO - [API] Created new item: Wetterstation_Temperature_Avg_24h
+2026-01-21 17:01:59,408 - INFO - [ITEM] Created: Wetterstation_Temperature_Avg_24h (Number) - Successfully created item
+2026-01-21 17:01:59,412 - INFO - [API] Created new item: Wetterstation_Temperature_Avg_7D
+2026-01-21 17:01:59,412 - INFO - [ITEM] Created: Wetterstation_Temperature_Avg_7D (Number) - Successfully created item
+2026-01-21 17:01:59,416 - INFO - [API] Created new item: Wettermast_Temperature_Avg_24h
+2026-01-21 17:01:59,417 - INFO - [ITEM] Created: Wettermast_Temperature_Avg_24h (Number) - Successfully created item
+2026-01-21 17:01:59,421 - INFO - [API] Created new item: Wettermast_Temperature_Avg_7D
+2026-01-21 17:01:59,421 - INFO - [ITEM] Created: Wettermast_Temperature_Avg_7D (Number) - Successfully created item
+2026-01-21 17:01:59,425 - INFO - [API] Created new item: Messdose1_Power
+2026-01-21 17:01:59,426 - INFO - [ITEM] Created: Messdose1_Power (Number) - Successfully created item
+2026-01-21 17:01:59,430 - INFO - [API] Created new item: Messdose1_Power_Avg_24h
+2026-01-21 17:01:59,430 - INFO - [ITEM] Created: Messdose1_Power_Avg_24h (Number) - Successfully created item
+2026-01-21 17:01:59,434 - INFO - [API] Created new item: Messdose1_Power_Avg_7D
+2026-01-21 17:01:59,434 - INFO - [ITEM] Created: Messdose1_Power_Avg_7D (Number) - Successfully created item
+2026-01-21 17:01:59,438 - INFO - [API] Created new item: fboxRinging
+2026-01-21 17:01:59,439 - INFO - [ITEM] Created: fboxRinging (Switch) - Successfully created item
+2026-01-21 17:01:59,442 - INFO - [API] Created new item: fboxRinging_Out
+2026-01-21 17:01:59,443 - INFO - [ITEM] Created: fboxRinging_Out (Switch) - Successfully created item
+2026-01-21 17:01:59,451 - INFO - [API] Created new item: Ringing
+2026-01-21 17:01:59,452 - INFO - [ITEM] Created: Ringing (Switch) - Successfully created item
+2026-01-21 17:01:59,459 - INFO - [API] Created new item: fboxIncomingCall
+2026-01-21 17:01:59,459 - INFO - [ITEM] Created: fboxIncomingCall (String) - Successfully created item
+2026-01-21 17:01:59,466 - INFO - [API] Updated existing item: Schaltdose3_State
+2026-01-21 17:01:59,467 - INFO - [ITEM] Updated: Schaltdose3_State (Switch) - Successfully updated item
+2026-01-21 17:01:59,471 - INFO - [API] Updated existing item: tag
+2026-01-21 17:01:59,472 - INFO - [ITEM] Updated: tag (Switch) - Successfully updated item
+2026-01-21 17:01:59,472 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:01:59,473 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-21 17:01:59,473 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 17:01:59,473 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 17:01:59,473 - INFO - 
+--- Installing Bindings ---
+2026-01-21 17:01:59,473 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 17:01:59,474 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 17:01:59,478 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 17:01:59,478 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 17:01:59,478 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 17:01:59,480 - INFO - 
+--- Creating 23 Rules ---
+2026-01-21 17:01:59,496 - INFO - [API] Rule with pr#U00e4senz_FakeTV_1 already exists. Ignoring rule creation.
+2026-01-21 17:01:59,496 - INFO - To update rule, delete existing rule first
+2026-01-21 17:01:59,497 - INFO - [RULE] Skipped: pr#U00e4senz_FakeTV_1 (FakeTV) - Rule already exists
+2026-01-21 17:01:59,502 - INFO -   [API] Created new rule: Rollos_Rollos_runter_1
+2026-01-21 17:01:59,503 - INFO - [RULE] Created: Rollos_Rollos_runter_1 (Rollos runter) - Successfully created rule
+2026-01-21 17:01:59,506 - INFO -   [API] Created new rule: Rollos_Rollos_hoch_2
+2026-01-21 17:01:59,507 - INFO - [RULE] Created: Rollos_Rollos_hoch_2 (Rollos hoch) - Successfully created rule
+2026-01-21 17:01:59,512 - INFO -   [API] Created new rule: Rollos_Wohnzimmertr_hoch_3
+2026-01-21 17:01:59,512 - INFO - [RULE] Created: Rollos_Wohnzimmertr_hoch_3 (Wohnzimmertür hoch) - Successfully created rule
+2026-01-21 17:01:59,515 - INFO -   [API] Created new rule: Rollos_Wohnzimmertr_runter_4
+2026-01-21 17:01:59,515 - INFO - [RULE] Created: Rollos_Wohnzimmertr_runter_4 (Wohnzimmertür runter) - Successfully created rule
+2026-01-21 17:01:59,518 - INFO -   [API] Created new rule: Rollos_Grifflftung_5
+2026-01-21 17:01:59,519 - INFO - [RULE] Created: Rollos_Grifflftung_5 (Grifflüftung) - Successfully created rule
+2026-01-21 17:01:59,522 - INFO -   [API] Created new rule: Rollos_Griffffnung_6
+2026-01-21 17:01:59,522 - INFO - [RULE] Created: Rollos_Griffffnung_6 (Grifföffnung) - Successfully created rule
+2026-01-21 17:01:59,526 - INFO -   [API] Created new rule: Rollos_Terassentr_schlieen_7
+2026-01-21 17:01:59,527 - INFO - [RULE] Created: Rollos_Terassentr_schlieen_7 (Terassentür schließen) - Successfully created rule
+2026-01-21 17:01:59,537 - INFO -   [API] Created new rule: homematic_Tag_1
+2026-01-21 17:01:59,537 - INFO - [RULE] Created: homematic_Tag_1 (Tag) - Successfully created rule
+2026-01-21 17:01:59,541 - INFO -   [API] Created new rule: homematic_Wochenendbestimmung_2
+2026-01-21 17:01:59,541 - INFO - [RULE] Created: homematic_Wochenendbestimmung_2 (Wochenendbestimmung) - Successfully created rule
+2026-01-21 17:01:59,544 - INFO -   [API] Created new rule: homematic_Licht_an_3
+2026-01-21 17:01:59,545 - INFO - [RULE] Created: homematic_Licht_an_3 (Licht an) - Successfully created rule
+2026-01-21 17:01:59,549 - INFO -   [API] Created new rule: homematic_Licht_aus_4
+2026-01-21 17:01:59,549 - INFO - [RULE] Created: homematic_Licht_aus_4 (Licht aus) - Successfully created rule
+2026-01-21 17:01:59,553 - INFO -   [API] Created new rule: Statistik_Temperatuen_gestern_drinnen_und_drauen_1
+2026-01-21 17:01:59,555 - INFO - [RULE] Created: Statistik_Temperatuen_gestern_drinnen_und_drauen_1 (Temperatuen gestern drinnen und draußen) - Successfully created rule
+2026-01-21 17:01:59,559 - INFO -   [API] Created new rule: Statistik_Temperaturen_heute_draussen_2
+2026-01-21 17:01:59,560 - INFO - [RULE] Created: Statistik_Temperaturen_heute_draussen_2 (Temperaturen heute draussen) - Successfully created rule
+2026-01-21 17:01:59,563 - INFO -   [API] Created new rule: Statistik_Temperaturen_heute_drinnen_3
+2026-01-21 17:01:59,563 - INFO - [RULE] Created: Statistik_Temperaturen_heute_drinnen_3 (Temperaturen heute drinnen) - Successfully created rule
+2026-01-21 17:01:59,566 - INFO -   [API] Created new rule: Statistik_Temperaturen_Wochenextrema_drinnen_4
+2026-01-21 17:01:59,566 - INFO - [RULE] Created: Statistik_Temperaturen_Wochenextrema_drinnen_4 (Temperaturen Wochenextrema drinnen) - Successfully created rule
+2026-01-21 17:01:59,569 - INFO -   [API] Created new rule: Statistik_Temperaturen_Wochenextrema_drauen_5
+2026-01-21 17:01:59,570 - INFO - [RULE] Created: Statistik_Temperaturen_Wochenextrema_drauen_5 (Temperaturen Wochenextrema draußen) - Successfully created rule
+2026-01-21 17:01:59,573 - INFO -   [API] Created new rule: Statistik_Durchschnittstemperatur_6
+2026-01-21 17:01:59,573 - INFO - [RULE] Created: Statistik_Durchschnittstemperatur_6 (Durchschnittstemperatur) - Successfully created rule
+2026-01-21 17:01:59,575 - INFO -   [API] Created new rule: Statistik_Stromverbrauch_7
+2026-01-21 17:01:59,575 - INFO - [RULE] Created: Statistik_Stromverbrauch_7 (Stromverbrauch) - Successfully created rule
+2026-01-21 17:01:59,578 - INFO -   [API] Created new rule: fritzbox_Klingeln_1
+2026-01-21 17:01:59,579 - INFO - [RULE] Created: fritzbox_Klingeln_1 (Klingeln) - Successfully created rule
+2026-01-21 17:01:59,582 - INFO -   [API] Created new rule: fritzbox_Fernseher_antelefonieren_2
+2026-01-21 17:01:59,582 - INFO - [RULE] Created: fritzbox_Fernseher_antelefonieren_2 (Fernseher antelefonieren) - Successfully created rule
+2026-01-21 17:01:59,584 - INFO -   [API] Created new rule: astro_Tag_ein_1
+2026-01-21 17:01:59,584 - INFO - [RULE] Created: astro_Tag_ein_1 (Tag ein) - Successfully created rule
+2026-01-21 17:01:59,588 - INFO -   [API] Created new rule: astro_Tag_aus_2
+2026-01-21 17:01:59,588 - INFO - [RULE] Created: astro_Tag_aus_2 (Tag aus) - Successfully created rule
+2026-01-21 17:01:59,588 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:01:59,589 - INFO - Execution completed at 2026-01-21 17:01:59.589136
+2026-01-21 17:01:59,589 - INFO - Total duration: 61.72 seconds
+2026-01-21 17:01:59,589 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:01:59,589 - INFO - Items Created: 47
+2026-01-21 17:01:59,589 - INFO - Items Updated: 5
+2026-01-21 17:01:59,589 - INFO - Rules Created: 22
+2026-01-21 17:01:59,589 - INFO - Rules Skipped: 1
+2026-01-21 17:01:59,589 - INFO - Bindings Installed: 1
+2026-01-21 17:01:59,589 - INFO - Bindings Failed: 0
+2026-01-21 17:01:59,589 - INFO - Bindings Not Installable: 1
+2026-01-21 17:01:59,589 - INFO - Errors: 2
+2026-01-21 17:01:59,589 - INFO - Success Rate: 97.40%
+2026-01-21 17:01:59,590 - INFO - 
+All logs saved to: shared_data/20260121_170057_gemini_openHAB2-Config-master_10
+2026-01-21 17:01:59,590 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_170057_gemini_openHAB2-Config-master_10/complete.txt

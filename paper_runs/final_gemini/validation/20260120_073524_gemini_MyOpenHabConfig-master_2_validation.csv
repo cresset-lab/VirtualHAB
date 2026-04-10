@@ -1,0 +1,27 @@
+SUMMARY
+App Name,MyOpenHabConfig-master_2
+Experiment Mode,gemini
+Execution Folder,20260120_073524_gemini_MyOpenHabConfig-master_2
+Total Expected,4
+Total Created,4
+Correctly Created,3
+Misconfigured,1
+Missing,0
+Extra,0
+Accuracy (%),75.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Scene_General,Number,Heimkino
+Light_2DDiffusor_Links,Dimmer,2D Diffusor2
+fabse_phone_shake,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Light_2DDiffusor_Links_hw,Number,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

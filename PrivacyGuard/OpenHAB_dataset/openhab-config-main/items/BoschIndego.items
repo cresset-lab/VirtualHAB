@@ -1,0 +1,4 @@
+Number IndegoStatus "Indego Status" { channel="boschindego:indego:790772e3:state" }
+String IndegoStatusText "Indego Status Text" { channel="boschindego:indego:790772e3:textualstate" }
+Dimmer IndegoProgress "Indego Fortschritt" { channel="boschindego:indego:790772e3:mowed" }
+Number IndegoStateCode "[MAP(indego.map):%s]" { channel="boschindego:indego:790772e3:statecode" }

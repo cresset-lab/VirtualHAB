@@ -1,0 +1,359 @@
+2026-01-21 17:03:52,536 - INFO - Execution started at 2026-01-21 17:03:52.536135
+2026-01-21 17:03:52,536 - INFO - Output directory: shared_data/20260121_170352_gemini_openhab-config-master_18
+2026-01-21 17:03:52,537 - INFO - Output directory: shared_data/20260121_170352_gemini_openhab-config-master_18
+2026-01-21 17:03:52,537 - INFO - === Experiment Configuration ===
+2026-01-21 17:03:52,537 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:03:52,538 - INFO - USE_GEMINI: True
+2026-01-21 17:03:52,538 - INFO - ================================
+2026-01-21 17:03:52,538 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:03:52,538 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:03:52,543 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:03:55,545 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:03:58,569 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:04:01,636 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:04:04,676 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:04:07,729 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:04:07,730 - INFO - Fetched - 75 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:04:07,730 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:04:07,730 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:04:07,731 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:04:07,731 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:04:07,742 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:04:07,743 - INFO - [WARN] No filter specified. Deleting all 47 rules.
+2026-01-21 17:04:07,748 - INFO -   [DELETED] Rule: laundry_room_Laundry_room_lights_Motion_trigger_control_change_5
+2026-01-21 17:04:07,752 - INFO -   [DELETED] Rule: laundry_room_Laundry_room_washing_machine_running_state_changed_2
+2026-01-21 17:04:07,755 - INFO -   [DELETED] Rule: coffee_timer_Coffee_initialization_4
+2026-01-21 17:04:07,757 - INFO -   [DELETED] Rule: living_room_audio_Living_room_audio_receiver_control_command_3
+2026-01-21 17:04:07,760 - INFO -   [DELETED] Rule: living_room_lights_Living_room_wall_lights_Automatic_enabledisable_motion_trigger_2
+2026-01-21 17:04:07,762 - INFO -   [DELETED] Rule: computer_room_lights_Computer_room_TV_backlight_dim_down_triggered_1
+2026-01-21 17:04:07,765 - INFO -   [DELETED] Rule: coffee_timer_Coffee_schedule_minute_state_change_7
+2026-01-21 17:04:07,767 - INFO -   [DELETED] Rule: coffee_timer_Coffee_timeout_state_change_3
+2026-01-21 17:04:07,769 - INFO -   [DELETED] Rule: living_room_audio_Living_room_audio_squeeze_control_command_4
+2026-01-21 17:04:07,772 - INFO -   [DELETED] Rule: computer_room_ir_2_Computer_room_scene_cloud_item_update_chromecast_1
+2026-01-21 17:04:07,775 - INFO -   [DELETED] Rule: oldest_kid_room_Oldest_kid_room_lights_Motion_trigger_control_received_update_3
+2026-01-21 17:04:07,777 - INFO -   [DELETED] Rule: living_room_lights_Living_room_wall_lights_Auto_off_control_item_state_change_3
+2026-01-21 17:04:07,780 - INFO -   [DELETED] Rule: coffee_timer_Coffee_schedule_hour_state_change_6
+2026-01-21 17:04:07,782 - INFO -   [DELETED] Rule: bedroom_Bedroom_window_2_sensor_received_update_2
+2026-01-21 17:04:07,784 - INFO -   [DELETED] Rule: living_room_audio_Living_room_audio_receiver_control_visibility_ir_blaster_2
+2026-01-21 17:04:07,786 - INFO -   [DELETED] Rule: living_room_audio_Living_room_audio_receiver_control_visibility_wallplug_1
+2026-01-21 17:04:07,788 - INFO -   [DELETED] Rule: living_room_lights_Living_room_lights_motion_sensor_changed_1
+2026-01-21 17:04:07,790 - INFO -   [DELETED] Rule: bedroom_Bedroom_any_window_sensor_received_update_3
+2026-01-21 17:04:07,792 - INFO -   [DELETED] Rule: oldest_kid_room_Oldest_kid_room_lights_Auto_off_startends_time_state_change_4
+2026-01-21 17:04:07,794 - INFO -   [DELETED] Rule: coffee_timer_Coffee_control_item_state_change_2
+2026-01-21 17:04:07,796 - INFO -   [DELETED] Rule: laundry_room_Laundry_room_lights_Auto_off_control_item_state_change_7
+2026-01-21 17:04:07,798 - INFO -   [DELETED] Rule: laundry_room_Laundry_room_lights_Automatic_enabledisable_motion_trigger_6
+2026-01-21 17:04:07,800 - INFO -   [DELETED] Rule: computer_room_ir_2_Computer_room_IR_Audio_control_command_6
+2026-01-21 17:04:07,802 - INFO -   [DELETED] Rule: computer_room_lights_Computer_room_wall_switch_scene_updated_4
+2026-01-21 17:04:07,805 - INFO -   [DELETED] Rule: coffee_timer_Coffee_schedule_enabled_state_change_5
+2026-01-21 17:04:07,807 - INFO -   [DELETED] Rule: coffee_timer_Coffee_wallplug_state_change_1
+2026-01-21 17:04:07,810 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:04:07,812 - INFO -   [DELETED] Rule: computer_room_ir_2_Computer_room_IR_scenes_control_command_4
+2026-01-21 17:04:07,814 - INFO -   [DELETED] Rule: computer_room_ir_2_Computer_room_scene_cloud_item_update_all_off_3
+2026-01-21 17:04:07,816 - INFO -   [DELETED] Rule: computer_room_lights_Computer_room_TV_backlight_dim_up_triggered_2
+2026-01-21 17:04:07,818 - INFO -   [DELETED] Rule: computer_room_ir_2_Computer_room_IR_TV_control_command_5
+2026-01-21 17:04:07,820 - INFO -   [DELETED] Rule: bedroom_Bedroom_window_1_sensor_received_update_1
+2026-01-21 17:04:07,822 - INFO -   [DELETED] Rule: monitor_efergy_Efergy_status_check_trigger_1
+2026-01-21 17:04:07,824 - INFO -   [DELETED] Rule: oldest_kid_room_Oldest_kid_room_lights_Auto_off_control_item_state_change_5
+2026-01-21 17:04:07,827 - INFO -   [DELETED] Rule: oldest_kid_room_Oldest_kid_room_lights_motion_received_update_1
+2026-01-21 17:04:07,829 - INFO -   [DELETED] Rule: efergy_energy_monitor_efergy_energy_monitor_string_to_number_1
+2026-01-21 17:04:07,832 - INFO -   [DELETED] Rule: computer_room_lights_TV_backlight_controlled_by_tv_online_state_3
+2026-01-21 17:04:07,834 - INFO -   [DELETED] Rule: squeezebox_light_sensors_SqueezeboxRadio_light_sensor_string_to_number_bedroom_1
+2026-01-21 17:04:07,836 - INFO -   [DELETED] Rule: living_room_audio_Living_room_audio_chromecast_control_command_5
+2026-01-21 17:04:07,838 - INFO -   [DELETED] Rule: _monitor_battery_Battery_monitoring_trigger_1
+2026-01-21 17:04:07,840 - INFO -   [DELETED] Rule: laundry_room_Laundry_room_lights_Auto_off_time_changed_4
+2026-01-21 17:04:07,842 - INFO -   [DELETED] Rule: laundry_room_Laundry_room_light_sensor_data_received_8
+2026-01-21 17:04:07,844 - INFO -   [DELETED] Rule: laundry_room_Laundry_room_tumble_dryer_power_updated_1
+2026-01-21 17:04:07,846 - INFO -   [DELETED] Rule: oldest_kid_room_Oldest_kid_room_lights_Auto_off_time_updated_2
+2026-01-21 17:04:07,848 - INFO -   [DELETED] Rule: laundry_room_Laundry_room_tumble_dryer_running_state_changed_3
+2026-01-21 17:04:07,850 - INFO -   [DELETED] Rule: computer_room_ir_2_Computer_room_scene_cloud_item_update_computer_2
+2026-01-21 17:04:07,852 - INFO -   [DELETED] Rule: squeezebox_light_sensors_SqueezeboxRadio_light_sensor_string_to_number_oldest_kid_room_2
+2026-01-21 17:04:07,852 - INFO - Deleted 46 rules, failed 1.
+2026-01-21 17:04:07,852 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:04:07,852 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:04:07,860 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:04:07,860 - INFO - [WARN] No filter specified. Deleting all 75 items.
+2026-01-21 17:04:07,863 - INFO -   [DELETED] Item: Cloud_Scene_GF_ComputerRoom_chromecast
+2026-01-21 17:04:07,865 - INFO -   [DELETED] Item: Kid1Room_Lights_AutoOff_setTime_config
+2026-01-21 17:04:07,867 - INFO -   [DELETED] Item: LightSensor_FF_Kid1Room_SqueezeboxRadio
+2026-01-21 17:04:07,869 - INFO -   [DELETED] Item: ComputerRoom_IrBlaster_scenes_control
+2026-01-21 17:04:07,871 - INFO -   [DELETED] Item: IR_GF_LivingRoom_Broadlink_RM2_command
+2026-01-21 17:04:07,872 - INFO -   [DELETED] Item: EnergyMonitor_Household_Efergy_LastValidReadout
+2026-01-21 17:04:07,874 - INFO -   [DELETED] Item: Dimmer_FF_Kid1Room_SwitchDimmer
+2026-01-21 17:04:07,876 - INFO -   [DELETED] Item: ComputerRoom_IrBlaster_Audio_control
+2026-01-21 17:04:07,878 - INFO -   [DELETED] Item: LedStrip_GF_ComputerRoom_brightness
+2026-01-21 17:04:07,880 - INFO -   [DELETED] Item: CoffeeTimer_scheduleHour
+2026-01-21 17:04:07,882 - INFO -   [DELETED] Item: LightSensor_FF_Kid1Room_SqueezeboxRadio_LastValidReadout
+2026-01-21 17:04:07,884 - INFO -   [DELETED] Item: LivingRoom_WallLights_MotionTrigger_control
+2026-01-21 17:04:07,886 - INFO -   [DELETED] Item: LightSensor_FF_Kid1Room_SqueezeboxRadio_ValueString
+2026-01-21 17:04:07,888 - INFO -   [DELETED] Item: CoffeeTimer_timeLeft
+2026-01-21 17:04:07,890 - INFO -   [DELETED] Item: Network_GF_ComputerRoom_TV
+2026-01-21 17:04:07,892 - INFO -   [DELETED] Item: CoffeeTimer_scheduleEnable
+2026-01-21 17:04:07,893 - INFO -   [DELETED] Item: Wallplug_GF_ComputerRoom_Wall_Dimmer
+2026-01-21 17:04:07,895 - INFO -   [DELETED] Item: Wallplug_GF_ComputerRoom_ReceiverPower_switch
+2026-01-21 17:04:07,897 - INFO -   [DELETED] Item: Wallplug_GF_LivingRoomAudio_wallplug
+2026-01-21 17:04:07,898 - INFO -   [DELETED] Item: Kid1Room_Lights_MotionTrigger_control
+2026-01-21 17:04:07,900 - INFO -   [DELETED] Item: Sensor_GF_LivingRoomWall_sensorBinary
+2026-01-21 17:04:07,902 - INFO -   [DELETED] Item: CoffeeTimer_status
+2026-01-21 17:04:07,904 - INFO -   [DELETED] Item: LightSensor_GF_Bedroom_SqueezeboxRadio
+2026-01-21 17:04:07,906 - INFO -   [DELETED] Item: ComputerRoom_IrBlaster_TV_control
+2026-01-21 17:04:07,908 - INFO -   [DELETED] Item: EnergyMonitor_Household_Efergy_ValueString
+2026-01-21 17:04:07,909 - INFO -   [DELETED] Item: Chromecast_GF_LivingRoom_volume
+2026-01-21 17:04:07,911 - INFO -   [DELETED] Item: CoffeeTimer_setTime
+2026-01-21 17:04:07,913 - INFO -   [DELETED] Item: gLightsLivingRoomWallLights
+2026-01-21 17:04:07,915 - INFO -   [DELETED] Item: LightSensor_FF_Kid1Room_SqueezeboxRadio_ExitValue
+2026-01-21 17:04:07,917 - INFO -   [DELETED] Item: CoffeeTimer_scheduleStatus
+2026-01-21 17:04:07,919 - INFO -   [DELETED] Item: Squeeze_GF_LivingRoom_Mute
+2026-01-21 17:04:07,920 - INFO -   [DELETED] Item: Kid1Room_Lights_MotionTrigger_endHour
+2026-01-21 17:04:07,922 - INFO -   [DELETED] Item: ComputerRoom_TvBacklight_DimUp_trigger
+2026-01-21 17:04:07,924 - INFO -   [DELETED] Item: Cloud_Scene_GF_ComputerRoom_allOff
+2026-01-21 17:04:07,926 - INFO -   [DELETED] Item: Sensor_CL_LaundryRoom_sensorLuminance_LastReadout
+2026-01-21 17:04:07,927 - INFO -   [DELETED] Item: Wallplug_CL_LaundryRoom_WashingMachine_SensorPower
+2026-01-21 17:04:07,929 - INFO -   [DELETED] Item: CoffeeTimer_wallplug
+2026-01-21 17:04:07,931 - INFO -   [DELETED] Item: BatteryLevel
+2026-01-21 17:04:07,932 - INFO -   [DELETED] Item: Sensor_CL_LaundryRoom_sensorLuminance
+2026-01-21 17:04:07,934 - INFO -   [DELETED] Item: LaudryRoom_WashingMachine_RunningState
+2026-01-21 17:04:07,935 - INFO -   [DELETED] Item: LaundryRoom_MainLights_AutoOff_control
+2026-01-21 17:04:07,937 - INFO -   [DELETED] Item: Kid1Room_Lights_MotionTrigger_startHour
+2026-01-21 17:04:07,939 - INFO -   [DELETED] Item: LightSensor_GF_Bedroom_SqueezeboxRadio_ExitValue
+2026-01-21 17:04:07,940 - INFO -   [DELETED] Item: Sensor_FF_Kid1Room_SensorBinary
+2026-01-21 17:04:07,942 - INFO -   [DELETED] Item: LightSensor_GF_Bedroom_SqueezeboxRadio_LastValidReadout
+2026-01-21 17:04:07,944 - INFO -   [DELETED] Item: Wallplug_GF_Bedroom_PanelOven_switch
+2026-01-21 17:04:07,946 - INFO -   [DELETED] Item: Network_GF_LivingRoom_IrBlaster
+2026-01-21 17:04:07,948 - INFO -   [DELETED] Item: EnergyMonitor_Household_Efergy
+2026-01-21 17:04:07,949 - INFO -   [DELETED] Item: Kid1Room_Lights_AutoOff_setTime
+2026-01-21 17:04:07,951 - INFO -   [DELETED] Item: Sensor_GF_Bedroom_Window1_sensor
+2026-01-21 17:04:07,953 - INFO -   [DELETED] Item: LivingRoomAudio_squeeze_control
+2026-01-21 17:04:07,955 - INFO -   [DELETED] Item: Sensor_GF_Bedroom_Window2_sensor
+2026-01-21 17:04:07,957 - INFO -   [DELETED] Item: CoffeeTimer_control
+2026-01-21 17:04:07,958 - INFO -   [DELETED] Item: CoffeeTimer_scheduleMinute
+2026-01-21 17:04:07,960 - INFO -   [DELETED] Item: LivingRoom_WallLights_AutoOff_setTime
+2026-01-21 17:04:07,962 - INFO -   [DELETED] Item: Kid1Room_Lights_AutoOff_control
+2026-01-21 17:04:07,964 - INFO -   [DELETED] Item: Squeeze_GF_LivingRoom_Volume
+2026-01-21 17:04:07,966 - INFO -   [DELETED] Item: LightSensor_GF_Bedroom_SqueezeboxRadio_ValueString
+2026-01-21 17:04:07,968 - INFO -   [DELETED] Item: LivingRoomAudio_receiver_visibility
+2026-01-21 17:04:07,970 - INFO -   [DELETED] Item: EnergyMonitor_Household_Efergy_LastReadout
+2026-01-21 17:04:07,972 - INFO -   [DELETED] Item: IR_GF_ComputerRoom_Broadlink_RM3Mini_command
+2026-01-21 17:04:07,973 - INFO -   [DELETED] Item: Cloud_Scene_GF_ComputerRoom_computer
+2026-01-21 17:04:07,975 - INFO -   [DELETED] Item: Kid1Room_Lights_MotionTrigger_config
+2026-01-21 17:04:07,977 - INFO -   [DELETED] Item: LivingRoomAudio_receiver_volume
+2026-01-21 17:04:07,979 - INFO -   [DELETED] Item: LaundryRoom_MainLights_MotionTrigger_control
+2026-01-21 17:04:07,981 - INFO -   [DELETED] Item: ComputerRoom_TvBacklight_DimDown_trigger
+2026-01-21 17:04:07,987 - INFO -   [DELETED] Item: LivingRoomAudio_receiver_control
+2026-01-21 17:04:07,991 - INFO -   [DELETED] Item: Monitor_Efergy_LastValidReadout_LastNotified
+2026-01-21 17:04:07,994 - INFO -   [DELETED] Item: LivingRoomAudio_chromecast_control
+2026-01-21 17:04:07,997 - INFO -   [DELETED] Item: Wallplug_CL_LaudryRoom_TumbleDryer_SensorPower
+2026-01-21 17:04:07,999 - INFO -   [DELETED] Item: Network_GF_LivingRoomAudio_Wallplug
+2026-01-21 17:04:08,002 - INFO -   [DELETED] Item: LaundryRoom_MainLights_AutoOff_setTime
+2026-01-21 17:04:08,004 - INFO -   [DELETED] Item: LivingRoom_WallLights_AutoOff_control
+2026-01-21 17:04:08,011 - INFO -   [DELETED] Item: LaudryRoom_TumbleDryer_RunningState
+2026-01-21 17:04:08,014 - INFO -   [DELETED] Item: Wallswitch_GF_ComputerRoom_scene
+2026-01-21 17:04:08,014 - INFO - Deleted 75 items, failed 0.
+2026-01-21 17:04:08,014 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:04:08,015 - INFO - 
+--- Extracting Items from 9 Rule Files ---
+2026-01-21 17:04:08,015 - INFO - [Gemini Mode] Using Gemini API to extract items from 9 rule files
+2026-01-21 17:04:08,049 - INFO - [Extraction Complete] Found 53 items
+2026-01-21 17:04:08,049 - INFO - 
+--- Creating 53 Items ---
+2026-01-21 17:04:08,062 - INFO - [API] Created new item: WZ_Lampen_Rule_Triggered
+2026-01-21 17:04:08,064 - INFO - [ITEM] Created: WZ_Lampen_Rule_Triggered (Switch) - Successfully created item
+2026-01-21 17:04:08,072 - INFO - [API] Created new item: WZ_Decke_Licht
+2026-01-21 17:04:08,073 - INFO - [ITEM] Created: WZ_Decke_Licht (Dimmer) - Successfully created item
+2026-01-21 17:04:08,079 - INFO - [API] Created new item: Tim_Lampen
+2026-01-21 17:04:08,081 - INFO - [ITEM] Created: Tim_Lampen (Switch) - Successfully created item
+2026-01-21 17:04:08,085 - INFO - [API] Created new item: Kueche_Esstisch
+2026-01-21 17:04:08,086 - INFO - [ITEM] Created: Kueche_Esstisch (Switch) - Successfully created item
+2026-01-21 17:04:08,091 - INFO - [API] Created new item: Tim_Wecker_Aktiv
+2026-01-21 17:04:08,092 - INFO - [ITEM] Created: Tim_Wecker_Aktiv (Switch) - Successfully created item
+2026-01-21 17:04:08,098 - INFO - [API] Created new item: Bad_Heizung_Soll_Proxy
+2026-01-21 17:04:08,098 - INFO - [ITEM] Created: Bad_Heizung_Soll_Proxy (Number) - Successfully created item
+2026-01-21 17:04:08,102 - INFO - [API] Created new item: Tim_Wecker_Lampen
+2026-01-21 17:04:08,102 - INFO - [ITEM] Created: Tim_Wecker_Lampen (Dimmer) - Successfully created item
+2026-01-21 17:04:08,108 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Tim_Wecker_Farbtemperatur: Failed to create/update {'type': 'Number:ColorTemperature', 'name': 'Tim_Wecker_Farbtemperatur', 'label': 'Tim Wecker Farbtemperatur', 'category': 'colorlight', 'tags': ['Lighting', 'ColorTemperature', 'Alarm'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 17:04:08,113 - INFO - [API] Created new item: Tim_Wecker_Timestamp
+2026-01-21 17:04:08,113 - INFO - [ITEM] Created: Tim_Wecker_Timestamp (DateTime) - Successfully created item
+2026-01-21 17:04:08,116 - INFO - [API] Created new item: TimeOfDay
+2026-01-21 17:04:08,117 - INFO - [ITEM] Created: TimeOfDay (String) - Successfully created item
+2026-01-21 17:04:08,121 - INFO - [API] Created new item: PreviousTimeOfDay
+2026-01-21 17:04:08,122 - INFO - [ITEM] Created: PreviousTimeOfDay (String) - Successfully created item
+2026-01-21 17:04:08,125 - INFO - [API] Created new item: Sunrise_Time
+2026-01-21 17:04:08,126 - INFO - [ITEM] Created: Sunrise_Time (DateTime) - Successfully created item
+2026-01-21 17:04:08,129 - INFO - [API] Created new item: Twilight_Time
+2026-01-21 17:04:08,129 - INFO - [ITEM] Created: Twilight_Time (DateTime) - Successfully created item
+2026-01-21 17:04:08,133 - INFO - [API] Created new item: Sunset_Time
+2026-01-21 17:04:08,134 - INFO - [ITEM] Created: Sunset_Time (DateTime) - Successfully created item
+2026-01-21 17:04:08,137 - INFO - [API] Created new item: Sunrise_Event
+2026-01-21 17:04:08,138 - INFO - [ITEM] Created: Sunrise_Event (Switch) - Successfully created item
+2026-01-21 17:04:08,141 - INFO - [API] Created new item: Twilight_Event
+2026-01-21 17:04:08,141 - INFO - [ITEM] Created: Twilight_Event (Switch) - Successfully created item
+2026-01-21 17:04:08,144 - INFO - [API] Created new item: Sunset_Event
+2026-01-21 17:04:08,145 - INFO - [ITEM] Created: Sunset_Event (Switch) - Successfully created item
+2026-01-21 17:04:08,147 - INFO - [API] Created new item: Flur_Bewegungsmelder_Bewegung
+2026-01-21 17:04:08,148 - INFO - [ITEM] Created: Flur_Bewegungsmelder_Bewegung (Contact) - Successfully created item
+2026-01-21 17:04:08,150 - INFO - [API] Created new item: Flur_Stehlampe_Licht
+2026-01-21 17:04:08,150 - INFO - [ITEM] Created: Flur_Stehlampe_Licht (Switch) - Successfully created item
+2026-01-21 17:04:08,153 - INFO - [API] Created new item: Kueche_Bewegungsmelder_Bewegung
+2026-01-21 17:04:08,153 - INFO - [ITEM] Created: Kueche_Bewegungsmelder_Bewegung (Contact) - Successfully created item
+2026-01-21 17:04:08,157 - INFO - [API] Created new item: Kueche_Bewegungsmelder_Helligkeit
+2026-01-21 17:04:08,158 - INFO - [ITEM] Created: Kueche_Bewegungsmelder_Helligkeit (Number:Illuminance) - Successfully created item
+2026-01-21 17:04:08,161 - INFO - [API] Created new item: Kueche_Go_Licht
+2026-01-21 17:04:08,161 - INFO - [ITEM] Created: Kueche_Go_Licht (Switch) - Successfully created item
+2026-01-21 17:04:08,163 - INFO - [API] Created new item: WZ_Bewegungsmelder_Bewegung
+2026-01-21 17:04:08,164 - INFO - [ITEM] Created: WZ_Bewegungsmelder_Bewegung (Contact) - Successfully created item
+2026-01-21 17:04:08,166 - INFO - [API] Created new item: WZ_Lampen
+2026-01-21 17:04:08,167 - INFO - [ITEM] Created: WZ_Lampen (Dimmer) - Successfully created item
+2026-01-21 17:04:08,170 - INFO - [API] Updated existing item: WZ_Decke_Licht
+2026-01-21 17:04:08,171 - INFO - [ITEM] Updated: WZ_Decke_Licht (Switch) - Successfully updated item
+2026-01-21 17:04:08,174 - INFO - [API] Updated existing item: WZ_Lampen_Rule_Triggered
+2026-01-21 17:04:08,174 - INFO - [ITEM] Updated: WZ_Lampen_Rule_Triggered (Switch) - Successfully updated item
+2026-01-21 17:04:08,176 - INFO - [API] Created new item: Bad_Waschmaschine_Steckdose_Power
+2026-01-21 17:04:08,176 - INFO - [ITEM] Created: Bad_Waschmaschine_Steckdose_Power (Number:Power) - Successfully created item
+2026-01-21 17:04:08,178 - INFO - [API] Created new item: Bad_Waschmaschine_Status
+2026-01-21 17:04:08,179 - INFO - [ITEM] Created: Bad_Waschmaschine_Status (Number) - Successfully created item
+2026-01-21 17:04:08,180 - INFO - [API] Created new item: Sven_Steckdose
+2026-01-21 17:04:08,181 - INFO - [ITEM] Created: Sven_Steckdose (Switch) - Successfully created item
+2026-01-21 17:04:08,184 - INFO - [API] Created new item: Heizung_Soll_Proxy
+2026-01-21 17:04:08,184 - INFO - [ITEM] Created: Heizung_Soll_Proxy (Group) - Successfully created item
+2026-01-21 17:04:08,187 - INFO - [API] Updated existing item: Bad_Heizung_Soll_Proxy
+2026-01-21 17:04:08,187 - INFO - [ITEM] Updated: Bad_Heizung_Soll_Proxy (Number) - Successfully updated item
+2026-01-21 17:04:08,189 - INFO - [API] Created new item: WZ_Heizung_Soll
+2026-01-21 17:04:08,189 - INFO - [ITEM] Created: WZ_Heizung_Soll (Number) - Successfully created item
+2026-01-21 17:04:08,191 - INFO - [API] Created new item: WZ_Heizung_Mode_General
+2026-01-21 17:04:08,192 - INFO - [ITEM] Created: WZ_Heizung_Mode_General (Number) - Successfully created item
+2026-01-21 17:04:08,194 - INFO - [API] Created new item: Heizung_Soll
+2026-01-21 17:04:08,195 - INFO - [ITEM] Created: Heizung_Soll (Group) - Successfully created item
+2026-01-21 17:04:08,197 - INFO - [API] Created new item: Kueche_Heizung_Soll_Proxy
+2026-01-21 17:04:08,197 - INFO - [ITEM] Created: Kueche_Heizung_Soll_Proxy (Number) - Successfully created item
+2026-01-21 17:04:08,199 - INFO - [API] Created new item: Heizung_Ist
+2026-01-21 17:04:08,200 - INFO - [ITEM] Created: Heizung_Ist (Group) - Successfully created item
+2026-01-21 17:04:08,201 - INFO - [API] Created new item: Kueche_Heizung_Mode
+2026-01-21 17:04:08,202 - INFO - [ITEM] Created: Kueche_Heizung_Mode (Number) - Successfully created item
+2026-01-21 17:04:08,204 - INFO - [API] Created new item: Bad_Heizung_Ist
+2026-01-21 17:04:08,204 - INFO - [ITEM] Created: Bad_Heizung_Ist (Number) - Successfully created item
+2026-01-21 17:04:08,206 - INFO - [API] Created new item: Bad_Heizung_Soll
+2026-01-21 17:04:08,207 - INFO - [ITEM] Created: Bad_Heizung_Soll (Number) - Successfully created item
+2026-01-21 17:04:08,209 - INFO - [API] Created new item: Bad_Heizung_Mode_General
+2026-01-21 17:04:08,210 - INFO - [ITEM] Created: Bad_Heizung_Mode_General (Number) - Successfully created item
+2026-01-21 17:04:08,213 - INFO - [API] Created new item: Tim_Fenster
+2026-01-21 17:04:08,213 - INFO - [ITEM] Created: Tim_Fenster (Contact) - Successfully created item
+2026-01-21 17:04:08,216 - INFO - [API] Created new item: Heizung_Mode_General
+2026-01-21 17:04:08,216 - INFO - [ITEM] Created: Heizung_Mode_General (Group) - Successfully created item
+2026-01-21 17:04:08,218 - INFO - [API] Created new item: Fenster
+2026-01-21 17:04:08,218 - INFO - [ITEM] Created: Fenster (Group) - Successfully created item
+2026-01-21 17:04:08,220 - INFO - [API] Created new item: Kueche_Heizung_Mode_General
+2026-01-21 17:04:08,220 - INFO - [ITEM] Created: Kueche_Heizung_Mode_General (Number) - Successfully created item
+2026-01-21 17:04:08,222 - INFO - [API] Created new item: WZ_Fenster
+2026-01-21 17:04:08,223 - INFO - [ITEM] Created: WZ_Fenster (Contact) - Successfully created item
+2026-01-21 17:04:08,225 - INFO - [API] Created new item: Heizung_Sommer_Mode
+2026-01-21 17:04:08,225 - INFO - [ITEM] Created: Heizung_Sommer_Mode (Switch) - Successfully created item
+2026-01-21 17:04:08,227 - INFO - [API] Created new item: Wohnzimmer_Heizung_Mode
+2026-01-21 17:04:08,227 - INFO - [ITEM] Created: Wohnzimmer_Heizung_Mode (Number) - Successfully created item
+2026-01-21 17:04:08,229 - INFO - [API] Created new item: Bad_Fenster
+2026-01-21 17:04:08,230 - INFO - [ITEM] Created: Bad_Fenster (Contact) - Successfully created item
+2026-01-21 17:04:08,232 - INFO - [API] Created new item: Bad_Heizung_Mode
+2026-01-21 17:04:08,232 - INFO - [ITEM] Created: Bad_Heizung_Mode (Number) - Successfully created item
+2026-01-21 17:04:08,235 - INFO - [API] Created new item: Kueche_Fenster
+2026-01-21 17:04:08,236 - INFO - [ITEM] Created: Kueche_Fenster (Contact) - Successfully created item
+2026-01-21 17:04:08,238 - INFO - [API] Updated existing item: Kueche_Heizung_Mode
+2026-01-21 17:04:08,239 - INFO - [ITEM] Updated: Kueche_Heizung_Mode (Number) - Successfully updated item
+2026-01-21 17:04:08,241 - INFO - [API] Created new item: Anwesenheit
+2026-01-21 17:04:08,242 - INFO - [ITEM] Created: Anwesenheit (Switch) - Successfully created item
+2026-01-21 17:04:08,244 - INFO - [API] Updated existing item: Heizung_Soll_Proxy
+2026-01-21 17:04:08,244 - INFO - [ITEM] Updated: Heizung_Soll_Proxy (Number) - Successfully updated item
+2026-01-21 17:04:08,244 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:04:08,246 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 17:04:08,246 - INFO -   - hue: Philips Hue thing channels (in 1 file(s))
+2026-01-21 17:04:08,246 - INFO - 
+--- Installing Bindings ---
+2026-01-21 17:04:08,251 - INFO - [API] Successfully installed addon: binding-hue
+2026-01-21 17:04:08,252 - INFO - [BINDING] Installed: hue - Philips Hue thing channels
+2026-01-21 17:04:08,252 - INFO -   [BINDING] Success: Binding 'hue' installed
+2026-01-21 17:04:08,254 - INFO - 
+--- Creating 31 Rules ---
+2026-01-21 17:04:08,258 - INFO -   [API] Created new rule: fernbedinung_WZ_Fernbedienung_1
+2026-01-21 17:04:08,259 - INFO - [RULE] Created: fernbedinung_WZ_Fernbedienung_1 (WZ Fernbedienung) - Successfully created rule
+2026-01-21 17:04:08,261 - INFO -   [API] Created new rule: fernbedinung_Tim_Fernbedienung_2
+2026-01-21 17:04:08,261 - INFO - [RULE] Created: fernbedinung_Tim_Fernbedienung_2 (Tim Fernbedienung) - Successfully created rule
+2026-01-21 17:04:08,264 - INFO -   [API] Created new rule: fernbedinung_Kueche_Fernbedienung_3
+2026-01-21 17:04:08,264 - INFO - [RULE] Created: fernbedinung_Kueche_Fernbedienung_3 (Kueche Fernbedienung) - Successfully created rule
+2026-01-21 17:04:08,266 - INFO -   [API] Created new rule: wecker_Alarm_Clock_Tim_1
+2026-01-21 17:04:08,267 - INFO - [RULE] Created: wecker_Alarm_Clock_Tim_1 (Alarm Clock Tim) - Successfully created rule
+2026-01-21 17:04:08,269 - INFO -   [API] Created new rule: wecker_Alarm_Clock_2
+2026-01-21 17:04:08,269 - INFO - [RULE] Created: wecker_Alarm_Clock_2 (Alarm Clock) - Successfully created rule
+2026-01-21 17:04:08,272 - INFO -   [API] Created new rule: time_Get_time_period_for_right_now_1
+2026-01-21 17:04:08,273 - INFO - [RULE] Created: time_Get_time_period_for_right_now_1 (Get time period for right now) - Successfully created rule
+2026-01-21 17:04:08,276 - INFO -   [API] Created new rule: time_Morning_start_2
+2026-01-21 17:04:08,276 - INFO - [RULE] Created: time_Morning_start_2 (Morning start) - Successfully created rule
+2026-01-21 17:04:08,279 - INFO -   [API] Created new rule: time_Day_start_3
+2026-01-21 17:04:08,280 - INFO - [RULE] Created: time_Day_start_3 (Day start) - Successfully created rule
+2026-01-21 17:04:08,282 - INFO -   [API] Created new rule: time_Twilight_start_4
+2026-01-21 17:04:08,283 - INFO - [RULE] Created: time_Twilight_start_4 (Twilight start) - Successfully created rule
+2026-01-21 17:04:08,286 - INFO -   [API] Created new rule: time_Evening_start_5
+2026-01-21 17:04:08,286 - INFO - [RULE] Created: time_Evening_start_5 (Evening start) - Successfully created rule
+2026-01-21 17:04:08,290 - INFO -   [API] Created new rule: time_Night_started_6
+2026-01-21 17:04:08,290 - INFO - [RULE] Created: time_Night_started_6 (Night started) - Successfully created rule
+2026-01-21 17:04:08,295 - INFO -   [API] Created new rule: bewegung_Bewegung_Flur_ON_1
+2026-01-21 17:04:08,296 - INFO - [RULE] Created: bewegung_Bewegung_Flur_ON_1 (Bewegung Flur ON) - Successfully created rule
+2026-01-21 17:04:08,300 - INFO -   [API] Created new rule: bewegung_Bewegung_Flur_OFF_2
+2026-01-21 17:04:08,300 - INFO - [RULE] Created: bewegung_Bewegung_Flur_OFF_2 (Bewegung Flur OFF) - Successfully created rule
+2026-01-21 17:04:08,303 - INFO -   [API] Created new rule: bewegung_Bewegung_Kueche_ON_3
+2026-01-21 17:04:08,304 - INFO - [RULE] Created: bewegung_Bewegung_Kueche_ON_3 (Bewegung Kueche ON) - Successfully created rule
+2026-01-21 17:04:08,306 - INFO -   [API] Created new rule: bewegung_Bewegung_Kueche_OFF_4
+2026-01-21 17:04:08,307 - INFO - [RULE] Created: bewegung_Bewegung_Kueche_OFF_4 (Bewegung Kueche OFF) - Successfully created rule
+2026-01-21 17:04:08,310 - INFO -   [API] Created new rule: bewegung_Bewegung_Wohnzimmer_ON_5
+2026-01-21 17:04:08,310 - INFO - [RULE] Created: bewegung_Bewegung_Wohnzimmer_ON_5 (Bewegung Wohnzimmer ON) - Successfully created rule
+2026-01-21 17:04:08,313 - INFO -   [API] Created new rule: bewegung_Bewegung_Wohnzimmer_OFF_6
+2026-01-21 17:04:08,313 - INFO - [RULE] Created: bewegung_Bewegung_Wohnzimmer_OFF_6 (Bewegung Wohnzimmer OFF) - Successfully created rule
+2026-01-21 17:04:08,316 - INFO -   [API] Created new rule: bewegung_Trigger_Night_7
+2026-01-21 17:04:08,317 - INFO - [RULE] Created: bewegung_Trigger_Night_7 (Trigger Night) - Successfully created rule
+2026-01-21 17:04:08,319 - INFO -   [API] Created new rule: bewegung_Trigger_Night_8
+2026-01-21 17:04:08,319 - INFO - [RULE] Created: bewegung_Trigger_Night_8 (Trigger Night) - Successfully created rule
+2026-01-21 17:04:08,322 - INFO -   [API] Created new rule: washingmaschine_Washingmachine_Consumption_State_Machine_1
+2026-01-21 17:04:08,322 - INFO - [RULE] Created: washingmaschine_Washingmachine_Consumption_State_Machine_1 (Washingmachine Consumption State Machine) - Successfully created rule
+2026-01-21 17:04:08,324 - INFO -   [API] Created new rule: sven_Sven_Dash_1
+2026-01-21 17:04:08,325 - INFO - [RULE] Created: sven_Sven_Dash_1 (Sven Dash) - Successfully created rule
+2026-01-21 17:04:08,327 - INFO -   [API] Created new rule: heizung_Heizung_Proxy_Changed_1
+2026-01-21 17:04:08,327 - INFO - [RULE] Created: heizung_Heizung_Proxy_Changed_1 (Heizung_Proxy_Changed) - Successfully created rule
+2026-01-21 17:04:08,329 - INFO -   [API] Created new rule: heizung_Heizung_Local_Changed_2
+2026-01-21 17:04:08,330 - INFO - [RULE] Created: heizung_Heizung_Local_Changed_2 (Heizung_Local_Changed) - Successfully created rule
+2026-01-21 17:04:08,332 - INFO -   [API] Created new rule: heizung_Heizung_Disable_High_Temperature_3
+2026-01-21 17:04:08,332 - INFO - [RULE] Created: heizung_Heizung_Disable_High_Temperature_3 (Heizung_Disable_High_Temperature) - Successfully created rule
+2026-01-21 17:04:08,334 - INFO -   [API] Created new rule: heizung_Heizung_Mode_General_Changed_4
+2026-01-21 17:04:08,335 - INFO - [RULE] Created: heizung_Heizung_Mode_General_Changed_4 (Heizung_Mode_General_Changed) - Successfully created rule
+2026-01-21 17:04:08,337 - INFO -   [API] Created new rule: heizung_Heizung_Mode_Fenster_5
+2026-01-21 17:04:08,337 - INFO - [RULE] Created: heizung_Heizung_Mode_Fenster_5 (Heizung_Mode_Fenster) - Successfully created rule
+2026-01-21 17:04:08,339 - INFO -   [API] Created new rule: fenster_WZ_Fenster_1
+2026-01-21 17:04:08,339 - INFO - [RULE] Created: fenster_WZ_Fenster_1 (WZ_Fenster) - Successfully created rule
+2026-01-21 17:04:08,342 - INFO -   [API] Created new rule: fenster_Bad_Fenster_2
+2026-01-21 17:04:08,342 - INFO - [RULE] Created: fenster_Bad_Fenster_2 (Bad_Fenster) - Successfully created rule
+2026-01-21 17:04:08,345 - INFO -   [API] Created new rule: fenster_Kueche_Fenster_3
+2026-01-21 17:04:08,346 - INFO - [RULE] Created: fenster_Kueche_Fenster_3 (Kueche_Fenster) - Successfully created rule
+2026-01-21 17:04:08,348 - INFO -   [API] Created new rule: anwesenheit_Anwesenheit_ON_1
+2026-01-21 17:04:08,348 - INFO - [RULE] Created: anwesenheit_Anwesenheit_ON_1 (Anwesenheit ON) - Successfully created rule
+2026-01-21 17:04:08,350 - INFO -   [API] Created new rule: anwesenheit_Anwesenheit_OFF_2
+2026-01-21 17:04:08,351 - INFO - [RULE] Created: anwesenheit_Anwesenheit_OFF_2 (Anwesenheit OFF) - Successfully created rule
+2026-01-21 17:04:08,351 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:04:08,351 - INFO - Execution completed at 2026-01-21 17:04:08.351332
+2026-01-21 17:04:08,351 - INFO - Total duration: 15.82 seconds
+2026-01-21 17:04:08,351 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:04:08,351 - INFO - Items Created: 47
+2026-01-21 17:04:08,351 - INFO - Items Updated: 5
+2026-01-21 17:04:08,352 - INFO - Rules Created: 31
+2026-01-21 17:04:08,352 - INFO - Rules Skipped: 0
+2026-01-21 17:04:08,352 - INFO - Bindings Installed: 1
+2026-01-21 17:04:08,352 - INFO - Bindings Failed: 0
+2026-01-21 17:04:08,352 - INFO - Bindings Not Installable: 0
+2026-01-21 17:04:08,352 - INFO - Errors: 2
+2026-01-21 17:04:08,352 - INFO - Success Rate: 97.62%
+2026-01-21 17:04:08,352 - INFO - 
+All logs saved to: shared_data/20260121_170352_gemini_openhab-config-master_18
+2026-01-21 17:04:08,352 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_170352_gemini_openhab-config-master_18/complete.txt

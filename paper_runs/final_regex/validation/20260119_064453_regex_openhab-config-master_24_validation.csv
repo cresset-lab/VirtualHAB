@@ -1,0 +1,36 @@
+SUMMARY
+App Name,openhab-config-master_24
+Experiment Mode,regex
+Execution Folder,20260119_064453_regex_openhab-config-master_24
+Total Expected,11
+Total Created,6
+Correctly Created,3
+Misconfigured,1
+Missing,7
+Extra,2
+Accuracy (%),27.27
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+MySensors_CHILDRENROOM_Last_Update,DateTime,Aktualizace detsky [%1$ta %1$tR]
+MySensors_LIVINGROOM_Last_Update,DateTime,Aktualizace obyvak [%1$ta %1$tR]
+MySensors_BEDROOM_Last_Update,DateTime,Aktualizace loznice [%1$ta %1$tR]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Light_obyvak_led,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+Light_detsky_stul,Switch,Dětský nad stolem
+Light_detsky_led,Switch,Dětský LED
+Light_loznice_led,Switch,Ložnice LED
+Dimmer_detsky_lamp,Dimmer,Barevná lampa
+Color_rgb_code,Number,
+Arduino,String,Arduino
+MySensors_KITCHEN_Last_Update,DateTime,Aktualizace kuchyn [%1$ta %1$tR]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+relayItem,Number,Created
+arduinoItem,Switch,Created

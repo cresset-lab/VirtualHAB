@@ -1,0 +1,90 @@
+SUMMARY
+App Name,openhab-config-master_11
+Experiment Mode,gemini
+Execution Folder,20260121_193246_gemini_openhab-config-master_11
+Total Expected,58
+Total Created,67
+Correctly Created,46
+Misconfigured,12
+Missing,0
+Extra,9
+Accuracy (%),79.31
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+BathTowelBoostTime,DateTime,last bathroom towel boost time
+Projector_ColorTemp,String,Beamer Farbtemperatur
+Motion_Flur2_Occupancy,Switch,Flur2/Anwesenheit
+Wohnzimmer_Flur_Color,Color,Wohnzimmer / Flur Color
+Sunset_Time,DateTime,Sonnenuntergang [%1$tH:%1$tM]
+WiFi_Switch_TV_B,Switch,TV B An/Aus
+Schlafzimmer_Bloom_Color,Color,Schlafzimmer Bloom Color
+RT_1,Switch,RT/Button1
+Motion_Wohnzimmer_Illuminance,Number,Wohnzimmer/Helligkeit
+FireTV_OnOff_Switch,Switch,FireTV ON/OFF
+LastFlurMotionTime,DateTime,last motion time flur
+RT_4_LONG,Switch,RT/Button4/Long
+Flur_Gaestezimmer_Color,Color,Flur / Gästezimmer Color
+Balkon_Color,Color,Balkon Color
+Kueche_ColorTemperature,Dimmer,Küche Color Temperature
+Harmony_Beamer_ButtonPress,String,Beamer button press
+Projector_Brightness,Dimmer,Beamer Helligkeit
+LightMode,String,Lichtermodus
+Projector_Contrast,Dimmer,Beamer Kontrast
+TVisON,Switch,tv is on
+Motion_Flur1_Occupancy,Switch,Flur1/Anwesenheit
+WorkLamp3,Switch,Arbeitsmodus Lampe 3
+Toilette_ColorTemperature,Dimmer,Toilette Color Temperature
+RT_1_LONG,Switch,RT/Button1/Long
+Harmony_Audio_ButtonPress,String,Audio button press
+Schlafzimmer_ColorTemperature,Dimmer,Schlafzimmer Color Temperature
+Flur_Wohnzimmer_Color,Color,Flur / Wohnzimmer Color
+WorkLamp5,Switch,Arbeitsmodus Lampe 5
+Gaestezimmer_Couch_Color,Color,Gästezimmer / Couch Color
+WiFi_Switch_TV_C_power,Number,TV C Strom
+LastTvON,DateTime,last time the TV was ON
+Windows_Screen_Closed,Switch,Leinwand Oben
+WiFi_Switch_TV_C,Switch,TV C An/Aus
+Projector_Power,Switch,Beamer An/Aus
+WorkLamp4,Switch,Arbeitsmodus Lampe 4
+WorkLamp1,Switch,Arbeitsmodus Lampe 1
+Flur_Wohnzimmer_ColorTemperature,Dimmer,Flur / Wohnzimmer ColorTemperature
+Gaestezimmer_Fenster_ColorTemperature,Dimmer,Gästezimmer / Fenster ColorTemperature
+Gaestezimmer_Fenster_Color,Color,Gästezimmer / Fenster Color
+Kueche_Color,Color,Küche Color
+Flur_Gaestezimmer_ColorTemperature,Dimmer,Flur / Gästezimmer ColorTemperature
+RT_AWAY,Switch,RT/Away
+Gaestezimmer_Couch_ColorTemperature,Dimmer,Gästezimmer / Couch ColorTemperature
+WorkLamp2,Switch,Arbeitsmodus Lampe 2
+Sunrise_Time,DateTime,Sonnenaufgang [%1$tH:%1$tM]
+WiFi_Switch_TV_D_power,Number,TV D Strom
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Wohnzimmer_Lamp3_ColorTemperature,Dimmer,Number,Type mismatch
+Wohnzimmer_Lamp5_Color,Color,Dimmer,Type mismatch
+Wohnzimmer_Lamp2_Color,Color,Dimmer,Type mismatch
+Wohnzimmer_Lamp4_ColorTemperature,Dimmer,Number,Type mismatch
+Wohnzimmer_Flur_ColorTemperature,Dimmer,Number,Type mismatch
+Wohnzimmer_Lamp1_ColorTemperature,Dimmer,Number,Type mismatch
+Wohnzimmer_Lamp2_ColorTemperature,Dimmer,Number,Type mismatch
+Wohnzimmer_Lamp1_Color,Color,Dimmer,Type mismatch
+Wohnzimmer_Lamp5_ColorTemperature,Dimmer,Number,Type mismatch
+Wohnzimmer_Lamp4_Color,Color,Dimmer,Type mismatch
+DaylightCT,Dimmer,Number,Type mismatch
+Wohnzimmer_Lamp3_Color,Color,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Bad_Heiz_Boost,Switch,Created
+Wohnzimmer_Couch_Color,Color,Updated
+Schlafzimmer_Brightness,Switch,Updated
+Gaestezimmer_Couch_Brightness,Switch,Created
+Gaestezimmer_Fenster_Brightness,Switch,Created
+Max_Tuer_Brightness,Switch,Created
+Max_Fenster_Brightness,Switch,Created
+Kueche_Spots_Brightness,Dimmer,Created
+Toilette_Brightness,Switch,Updated

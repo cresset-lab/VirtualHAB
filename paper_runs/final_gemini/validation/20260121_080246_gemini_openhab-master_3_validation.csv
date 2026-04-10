@@ -1,0 +1,32 @@
+SUMMARY
+App Name,openhab-master_3
+Experiment Mode,gemini
+Execution Folder,20260121_080246_gemini_openhab-master_3
+Total Expected,7
+Total Created,9
+Correctly Created,7
+Misconfigured,0
+Missing,0
+Extra,2
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+swFan_Master,Switch,Master Fan
+HVAC_Fan_Mode,Number,Fan Mode [%d]
+Out_Lights,Switch,Outside Lights
+HVAC_CoolSetPoint,Number,Thermostat Cool Set [%.0f F]
+HVAC_HeatSetPoint,Number,Heat Set [%.0f F]
+Sunset_Event,Switch,
+ZOOZ1_PIR_TEMPERATURE_3,Number,Master Temp [%.2f F]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+VAC_Temperature,Number,Created
+Lanscape_Lights,Switch,Created

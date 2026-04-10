@@ -1,0 +1,15 @@
+
+rule "Power Off All"
+  when
+    Item leavingHome received command
+  then
+    logInfo("Power Off", receivedCommand.toString);
+
+    livingroom_mediacenter.sendCommand("off");
+    rollershutter_livingroom.sendCommand(100);
+    kitchen_light.sendCommand(0);
+
+    bathroom_heater.sendCommand(OFF)
+    bathroom_light.sendCommand(OFF)
+end
+

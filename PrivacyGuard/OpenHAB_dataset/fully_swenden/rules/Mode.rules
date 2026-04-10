@@ -1,0 +1,33 @@
+import org.joda.time.*
+import org.openhab.model.script.actions.Timer
+import org.openhab.core.library.types.DecimalType
+import org.openhab.core.library.types.DateTimeType
+import org.openhab.core.library.items.SwitchItem
+
+
+rule "Mode, Initialization"
+when
+	System started
+then
+	if (now.getHourOfDay() > 5 || now.getHourOfDay() < 22) {
+		logDebug("mode", "Changing Mode to day.")
+		sendCommand(Mode, 0)
+	} else if (Mode.state == 2 || Mode.state == 3) {
+		logDebug("mode", "Changing Mode to night.")
+		sendCommand(Mode, 1)
+	}
+end
+
+rule "Mode, Follow change of Presence"
+when
+	Item Presence changed
+then
+
+	if (Presence.state == 0) {
+		// Hemma -> Dag
+		sendCommand(Mode, 0);
+	} else if (Presence.state == 1) {
+		// Natt -> Natt
+		sendCommand(Mode, 1);
+	}
+end

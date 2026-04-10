@@ -1,0 +1,51 @@
+SUMMARY
+App Name,openhab-config-master_4
+Experiment Mode,regex
+Execution Folder,20260119_064545_regex_openhab-config-master_4
+Total Expected,17
+Total Created,28
+Correctly Created,3
+Misconfigured,14
+Missing,0
+Extra,11
+Accuracy (%),17.65
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Gas_Cost_Today,Number,Cost Gas [%.2f EUR]
+Elec_Cost_Today,Number,Cost Electricity [%.2f EUR]
+Water_Cost_Today,Number,Cost Water [%.2f EUR]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+S_Bat04_LastUpdate,DateTime,Switch,Type mismatch
+S_CO2_LastUpdate,DateTime,Switch,Type mismatch
+Cost_Today,Number,Switch,Type mismatch
+Gas_Today,Number,Switch,Type mismatch
+S_Bat02,Number,Switch,Type mismatch
+S_Bat01_LastUpdate,DateTime,Switch,Type mismatch
+S_Hall01,Number,Switch,Type mismatch
+Elec_Today,Number,Switch,Type mismatch
+S_Hall01_LastUpdate,DateTime,Switch,Type mismatch
+Water_Today,Number,Switch,Type mismatch
+CO2,Number,Switch,Type mismatch
+S_Bat02_LastUpdate,DateTime,Switch,Type mismatch
+S_Bat04,Number,Switch,Type mismatch
+S_Bat01,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Flukso_Water,Number,Created
+Flukso_Gas_Total,Switch,Created
+Flukso_Water_Minute,Number,Created
+Flukso_Gas,Number,Created
+Flukso_Elec,Switch,Created
+Flukso_Gas_LastUpdate,Switch,Created
+Flukso_Gas_Minute,Number,Created
+Flukso_Water_LastUpdate,Switch,Created
+Flukso_Water_Total,Switch,Created
+Flukso_Elec_LastUpdate,Switch,Created
+Flukso_Elec_Total,Switch,Created

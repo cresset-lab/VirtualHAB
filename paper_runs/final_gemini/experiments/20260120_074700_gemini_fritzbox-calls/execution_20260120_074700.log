@@ -1,0 +1,83 @@
+2026-01-20 07:47:00,430 - INFO - Execution started at 2026-01-20 07:47:00.430464
+2026-01-20 07:47:00,430 - INFO - Output directory: shared_data/20260120_074700_gemini_fritzbox-calls
+2026-01-20 07:47:00,430 - INFO - Output directory: shared_data/20260120_074700_gemini_fritzbox-calls
+2026-01-20 07:47:00,431 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:47:00,431 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:47:00,434 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:47:03,437 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:47:06,510 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:47:09,565 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:47:12,616 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:47:12,617 - INFO - Fetched - 2 successfully.
+ **** OpenHAB is ready! ****
+2026-01-20 07:47:12,618 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-20 07:47:12,618 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-20 07:47:12,618 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-20 07:47:12,618 - INFO - 
+--- Deleting All Rules ---
+2026-01-20 07:47:12,626 - INFO - [API] Fetched all rules successfully.
+2026-01-20 07:47:12,626 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-20 07:47:12,631 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-20 07:47:12,636 - INFO -   [DELETED] Rule: tf_open_or_close_garage_door_1
+2026-01-20 07:47:12,637 - INFO - Deleted 1 rules, failed 1.
+2026-01-20 07:47:12,637 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-20 07:47:12,637 - INFO - 
+--- Deleting All Items ---
+2026-01-20 07:47:12,642 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:47:12,642 - INFO - [WARN] No filter specified. Deleting all 2 items.
+2026-01-20 07:47:12,648 - INFO -   [DELETED] Item: Garage
+2026-01-20 07:47:12,652 - INFO -   [DELETED] Item: DualRelay2
+2026-01-20 07:47:12,652 - INFO - Deleted 2 items, failed 0.
+2026-01-20 07:47:12,652 - INFO - 
+--- Cleanup Complete ---
+2026-01-20 07:47:24,781 - INFO - 
+--- Creating 7 Items ---
+2026-01-20 07:47:24,857 - INFO - [API] Created new item: fboxMissedCalls
+2026-01-20 07:47:24,859 - INFO - [ITEM] Created: fboxMissedCalls (Number) - Successfully created item
+2026-01-20 07:47:24,872 - INFO - [API] Created new item: fboxRinging_In
+2026-01-20 07:47:24,874 - INFO - [ITEM] Created: fboxRinging_In (Switch) - Successfully created item
+2026-01-20 07:47:24,888 - INFO - [API] Created new item: fboxIncomingCall
+2026-01-20 07:47:24,891 - INFO - [ITEM] Created: fboxIncomingCall (String) - Successfully created item
+2026-01-20 07:47:24,905 - INFO - [API] Created new item: fboxIncomingCallResolved
+2026-01-20 07:47:24,907 - INFO - [ITEM] Created: fboxIncomingCallResolved (String) - Successfully created item
+2026-01-20 07:47:24,916 - INFO - [API] Created new item: fboxRinging_Out
+2026-01-20 07:47:24,917 - INFO - [ITEM] Created: fboxRinging_Out (Switch) - Successfully created item
+2026-01-20 07:47:24,929 - INFO - [API] Created new item: fboxOutgoingCall
+2026-01-20 07:47:24,930 - INFO - [ITEM] Created: fboxOutgoingCall (String) - Successfully created item
+2026-01-20 07:47:24,937 - INFO - [API] Created new item: fboxOutgoingCallResolved
+2026-01-20 07:47:24,942 - INFO - [ITEM] Created: fboxOutgoingCallResolved (String) - Successfully created item
+2026-01-20 07:47:24,943 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-20 07:47:24,944 - INFO - No bindings found in rules dataset
+2026-01-20 07:47:24,945 - INFO - 
+--- Creating 5 Rules ---
+2026-01-20 07:47:24,960 - INFO -   [API] Created new rule: calls_missed_calls_changes_1
+2026-01-20 07:47:24,961 - INFO - [RULE] Created: calls_missed_calls_changes_1 (missed calls changes) - Successfully created rule
+2026-01-20 07:47:24,966 - INFO -   [API] Created new rule: calls_Incoming_call_2
+2026-01-20 07:47:24,967 - INFO - [RULE] Created: calls_Incoming_call_2 (Incoming call) - Successfully created rule
+2026-01-20 07:47:24,972 - INFO -   [API] Created new rule: calls_Incoming_call_end_3
+2026-01-20 07:47:24,974 - INFO - [RULE] Created: calls_Incoming_call_end_3 (Incoming call end) - Successfully created rule
+2026-01-20 07:47:24,978 - INFO -   [API] Created new rule: calls_Outgoing_call_4
+2026-01-20 07:47:24,979 - INFO - [RULE] Created: calls_Outgoing_call_4 (Outgoing call) - Successfully created rule
+2026-01-20 07:47:24,982 - INFO -   [API] Created new rule: calls_Outgoing_call_end_5
+2026-01-20 07:47:24,983 - INFO - [RULE] Created: calls_Outgoing_call_end_5 (Outgoing call end) - Successfully created rule
+2026-01-20 07:47:24,984 - INFO - All operations complete - going into STAND BY ...
+2026-01-20 07:47:24,984 - INFO - Execution completed at 2026-01-20 07:47:24.984220
+2026-01-20 07:47:24,984 - INFO - Total duration: 24.55 seconds
+2026-01-20 07:47:24,985 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-20 07:47:24,985 - INFO - Items Created: 7
+2026-01-20 07:47:24,985 - INFO - Items Updated: 0
+2026-01-20 07:47:24,985 - INFO - Rules Created: 5
+2026-01-20 07:47:24,985 - INFO - Rules Skipped: 0
+2026-01-20 07:47:24,985 - INFO - Bindings Installed: 0
+2026-01-20 07:47:24,985 - INFO - Bindings Failed: 0
+2026-01-20 07:47:24,985 - INFO - Bindings Not Installable: 0
+2026-01-20 07:47:24,985 - INFO - Errors: 1
+2026-01-20 07:47:24,985 - INFO - Success Rate: 91.67%
+2026-01-20 07:47:24,985 - INFO - 
+All logs saved to: shared_data/20260120_074700_gemini_fritzbox-calls
+2026-01-20 07:47:24,986 - INFO - Created completion marker: shared_data/20260120_074700_gemini_fritzbox-calls/complete.txt

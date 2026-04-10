@@ -1,0 +1,225 @@
+// Gesundheit des jeweiligen Raums zusammenstellen in eigenes Text Item zur Darstellung auf der Sitemap
+
+import java.util.concurrent.locks.Lock
+import java.util.concurrent.locks.ReentrantLock
+
+var lock = null
+
+rule "Overall Health"
+when
+	// Wohnzimmer Luftfeuchtigkeit
+	Item MS_Humid received update or
+	// Battery
+	Item BatteryStatus received update or
+	// Temp
+	Item TemperatureSensors received update or
+	// Motion
+	Item MotionSensors received update or
+	// Kontakt-Sensoren
+	Item ContactSensors received update
+then
+	// Schwellwert fuer Batterieladung
+	val int lowBatteryThreshold = 30
+	// Schwellwert fuer Temperatur
+	val int tempThreshold = 40
+	// Schwellwert fuer Luftfeuchtigkeit
+	val int humidThreshold = 70
+	
+	// Rueckgabewerte
+	var String result = ""
+	var String itemValue = "green"
+	
+	
+	result = result + "MOTION "
+	
+	
+    
+	// Luftfeuchte
+	if (MS_Humid.state > humidThreshold) {
+		result = result + "HUMID "
+		result = result + "Humidity "+MS_Humid.state+ " | "
+		itemValue = "yellow"
+	}
+	
+	// Check Battery states
+
+	for(state in BatteryStatus.allMembers){
+		if(state < lowBatteryThreshold){
+			result = result + report
+		}
+	}
+    
+    // Wenn alles gut ist:
+	if (result == "") {
+		result = "keine Warnungen vorhanden"
+	}
+
+	Health.postUpdate (itemValue)
+	HealthDetails.postUpdate(result)
+end 
+
+
+
+
+rule "Health: Wohnzimmer"
+when 
+	Item MS_Humid changed or
+	Item MS_Temp changed or
+	Item MS_Motion changed or
+	Item DCH_Kontakt_Lueftungsdauer changed
+then
+	var String result = ""
+	var String klima = ""
+	var String avgLueftungenWZ = DCH_Kontakt_Lueftungsdauer.averageSince( now.minusDays(14) ) + " min (14 Tage)"
+	//var String lastUpdate = MS_Motion_LastMovement.state
+	var String lastUpdate = "N/A"
+	if (MS_Motion_LastMovement.state !== null) {
+		lastUpdate = MS_Motion_LastMovement.state 
+	}
+	
+	klima = MS_Temp.state+MS_Humid.state
+
+	result = MS_Temp.state+MS_Humid.state
+
+	//if (MS_Battery.state < 50) {
+	//	result = result + ", Batt. <"+MS_Battery.state 
+	//}
+
+	
+	WohnzimmerHealth.postUpdate ( result )
+	WohnzimmerHealth1.postUpdate ( klima )
+	WohnzimmerHealth2.postUpdate ( lastUpdate )
+	WohnzimmerHealth3.postUpdate ( avgLueftungenWZ )
+end
+
+
+rule "Health: Schlafzimmer"
+when 
+	Item DCH_WT_Kontakt_LastOpen changed or
+	Item DCH_WT_Temperatur received update or
+	Item DCH_WT_Helligkeit received update
+then
+	var String result = ""
+	var String klima = ""
+	var String avgLueftungenSZ = DCH_WT_Kontakt_Lueftungsdauer.averageSince( now.minusDays(14) ) + " min (14 Tage)"
+	var String lastUpdate = "N/A"
+	if (DCH_WT_Kontakt_LastOpen !== null) {
+		lastUpdate = DCH_WT_Kontakt_LastOpen.state 
+	}
+	
+	klima = DCH_WT_Temperatur.state.toString() + "° ("+DCH_WT_Helligkeit.state.toString()+"% L)"
+	result = klima + ", Offen: "+lastUpdate 
+	if (DCH_WT_Battery.state < 50) {
+		result = result + ", Batt. <"+DCH_WT_Battery.state 
+	}
+	
+	SchlafzimmerHealth.postUpdate (result)
+	SchlafzimmerHealth1.postUpdate (klima)
+	SchlafzimmerHealth2.postUpdate (lastUpdate)
+	SchlafzimmerHealth3.postUpdate (avgLueftungenSZ)
+	
+end
+
+rule "Health: Kinderzimmer"
+when 
+	Item DCH_KID_Kontakt_LastOpen changed or
+	Item DCH_KID_Temperatur received update or
+	Item DCH_KID_Helligkeit received update
+then
+	var String result = ""
+	var String klima = ""
+	var String avgLueftungenKZ = DCH_KID_Kontakt_Lueftungsdauer.averageSince( now.minusDays(14) )+ " min (14 Tage)"
+	var String lastUpdate = "-"
+	if (DCH_KID_Kontakt_LastOpen.state !== null) {
+		lastUpdate = DCH_KID_Kontakt_LastOpen.state  // String::format("%1$td.%1$tm. %1$tH:%1$tM",DCH_KID_Kontakt.lastUpdate )
+	}
+	klima = DCH_KID_Temperatur.state.toString() + "° ("+DCH_KID_Helligkeit.state.toString()+"% L)"
+	result = klima +", Offen: "+lastUpdate 
+	if (DCH_KID_Battery.state < 50) {
+		result = result + ", Batt. <"+DCH_KID_Battery.state 
+	}
+
+	KinderzimmerHealth.postUpdate (result)
+	KinderzimmerHealth1.postUpdate (klima)
+	KinderzimmerHealth2.postUpdate (lastUpdate)
+	KinderzimmerHealth3.postUpdate (avgLueftungenKZ)
+	
+end
+
+rule "Health: Kinderzimmer 2 / Arbeitszimmer"
+when
+	Item DCH_WORK_Kontakt_LastOpen changed or
+	Item DCH_WORK_Temperatur received update or
+	Item DCH_WORK_Helligkeit received update
+then
+
+	
+	var String result = ""
+	var String klima = ""
+	var String avgLueftungenKZ = DCH_WORK_Kontakt_Lueftungsdauer.averageSince( now.minusDays(14) ) + " min (14 Tage)"
+	var String lastUpdate = "N/A"
+	
+	if (DCH_WORK_Kontakt_LastOpen.state !== null) {
+		lastUpdate = DCH_WORK_Kontakt_LastOpen.state 
+	}
+	klima = DCH_WORK_Temperatur.state.toString() + "° ("+DCH_WORK_Helligkeit.state.toString()+"% L)"
+	result = klima + ", Offen: "+lastUpdate 
+	if (DCH_WORK_Battery.state < 50) {
+		result = result + ", Batt. <"+DCH_WORK_Battery.state 
+	}
+	
+	ArbeitszimmerHealth.postUpdate (result)
+	ArbeitszimmerHealth1.postUpdate (klima)
+	ArbeitszimmerHealth2.postUpdate (lastUpdate)
+	ArbeitszimmerHealth3.postUpdate (avgLueftungenKZ)
+	
+	
+end
+
+rule "Health: Flur"
+when 
+	Item DCH_BM_Motion_LastMovement changed or
+	Item DCH_BM_Temperatur received update or
+	Item DCH_BM_Helligkeit received update
+then
+	var String result = ""
+	var String klima = ""
+	var String lastMovement = "N/A"
+	if (DCH_BM_Motion_LastMovement.state !== null) {
+		lastMovement = DCH_BM_Motion_LastMovement.state 
+	}
+	
+	klima = DCH_BM_Temperatur.state.toString() + "° ("+DCH_BM_Helligkeit.state.toString()+"% L)"
+	result = klima + ", Bewegung: " + lastMovement 
+	if (DCH_BM_Battery.state < 50) {
+		result = result + ", Batt. <"+DCH_BM_Battery.state 
+	}
+	
+	FlurHealth.postUpdate (result)
+	FlurHealth1.postUpdate (klima)
+	FlurHealth2.postUpdate (lastMovement)
+	//FlurHealth3.postUpdate ("--")
+	
+end
+
+rule "Health: Bad"
+when 
+	Item Eye_Motion_LastMovement changed or
+	Item EyeTemperature received update or
+	Item EyeLuminance received update
+then
+	var String result = ""
+	var String klima = ""
+	var String lastMovement = "N/A"
+	if (Eye_Motion_LastMovement !== null) {
+		lastMovement = Eye_Motion_LastMovement.state 
+	}
+	
+	klima = EyeTemperature.state  + "° ("+EyeLuminance.state.toString()+" lux)"
+	result = klima + ", Bewegung: "+lastMovement 
+	if (EyeBattery.state < 50) {
+		result = result + ", Batt. <"+EyeBattery.state 
+	}
+	
+	BadHealth.postUpdate (result)
+end

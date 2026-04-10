@@ -1,0 +1,191 @@
+2026-01-21 08:53:16,784 - INFO - Execution started at 2026-01-21 08:53:16.783862
+2026-01-21 08:53:16,784 - INFO - Output directory: shared_data/20260121_085316_gemini_openhab_configurations-master
+2026-01-21 08:53:16,785 - INFO - Output directory: shared_data/20260121_085316_gemini_openhab_configurations-master
+2026-01-21 08:53:16,785 - INFO - === Experiment Configuration ===
+2026-01-21 08:53:16,785 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:53:16,786 - INFO - USE_GEMINI: True
+2026-01-21 08:53:16,786 - INFO - ================================
+2026-01-21 08:53:16,786 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:53:16,787 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:53:16,798 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:53:19,814 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:53:22,819 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:53:25,913 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:53:28,937 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:53:28,937 - INFO - Fetched - 43 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:53:28,937 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:53:28,937 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:53:28,937 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:53:28,937 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:53:28,945 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:53:28,945 - INFO - [WARN] No filter specified. Deleting all 23 rules.
+2026-01-21 08:53:28,950 - INFO -   [DELETED] Rule: Day_and_Night_Publish_that_the_day_has_begun_1
+2026-01-21 08:53:28,956 - INFO -   [DELETED] Rule: presence_other_states_Presence_TV__OFF_2
+2026-01-21 08:53:28,961 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:53:28,964 - INFO -   [DELETED] Rule: Day_and_Night_Publish_that_the_night_has_begun_2
+2026-01-21 08:53:28,967 - INFO -   [DELETED] Rule: OneWire_To_KNX_Bridge_Update_GF_LivingRoom_Sensor_1
+2026-01-21 08:53:28,970 - INFO -   [DELETED] Rule: OneWire_To_KNX_Bridge_Update_Sensor_FF_Office_8
+2026-01-21 08:53:28,973 - INFO -   [DELETED] Rule: Heating_Switch_Operating_Mode_Heating_Switch_Opeating_Mode_1
+2026-01-21 08:53:28,975 - INFO -   [DELETED] Rule: Clear_One_Wire_Cache_checkOneWireDevices_1
+2026-01-21 08:53:28,978 - INFO -   [DELETED] Rule: OneWire_To_KNX_Bridge_Update_Sensor_FF_BedRoom_5
+2026-01-21 08:53:28,981 - INFO -   [DELETED] Rule: OneWire_To_KNX_Bridge_Update_Sensor_OD_Window_Livingroom_7
+2026-01-21 08:53:28,984 - INFO -   [DELETED] Rule: OneWire_To_KNX_Bridge_Update_Sensor_FF_DressingRoom_6
+2026-01-21 08:53:28,986 - INFO -   [DELETED] Rule: presence_decrease_pulse_Presence_Decrease_Pulse_1
+2026-01-21 08:53:28,988 - INFO -   [DELETED] Rule: Heating_Warn_On_Actuator_Error_Heating_Warn_on_actuator_error_GF_1
+2026-01-21 08:53:28,990 - INFO -   [DELETED] Rule: Heating_Presence_Switch_Switch_Heater_if_Present_State_changed_1
+2026-01-21 08:53:28,992 - INFO -   [DELETED] Rule: Heating_Warn_On_Actuator_Error_Heating_Warn_on_actuator_error_FF_2
+2026-01-21 08:53:28,995 - INFO -   [DELETED] Rule: presence_reset_pulse_Presence_Reset_Pulse_1
+2026-01-21 08:53:28,997 - INFO -   [DELETED] Rule: OneWire_To_KNX_Bridge_Update_FF_Corridor_stairs_Sensor_4
+2026-01-21 08:53:28,999 - INFO -   [DELETED] Rule: presence_other_states_Presence_TV__ON_1
+2026-01-21 08:53:29,001 - INFO -   [DELETED] Rule: Heating_Heater_Mode_Switch_Based_On_Outdoor_Temperature_Heating_Switch_Heter_Mode_based_on_outdoor_temperature_1
+2026-01-21 08:53:29,003 - INFO -   [DELETED] Rule: OneWire_To_KNX_Bridge_Update_GF_Kitchen_Sensor_3
+2026-01-21 08:53:29,005 - INFO -   [DELETED] Rule: OneWire_To_KNX_Bridge_Update_GF_Corridor_Stairs_Sensor_2
+2026-01-21 08:53:29,007 - INFO -   [DELETED] Rule: Socket_GF_LivingRoom_TV_Switch_TV_Socket_1
+2026-01-21 08:53:29,009 - INFO -   [DELETED] Rule: Warn_If_No_Temperature_Was_Updated_warnIfNoTemperatureWasUpdated_1
+2026-01-21 08:53:29,009 - INFO - Deleted 22 rules, failed 1.
+2026-01-21 08:53:29,010 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:53:29,010 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:53:29,016 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:53:29,016 - INFO - [WARN] No filter specified. Deleting all 43 items.
+2026-01-21 08:53:29,019 - INFO -   [DELETED] Item: HeaterComfortZone
+2026-01-21 08:53:29,021 - INFO -   [DELETED] Item: HeaterManualZone
+2026-01-21 08:53:29,023 - INFO -   [DELETED] Item: Movement_GF
+2026-01-21 08:53:29,025 - INFO -   [DELETED] Item: Sensor_GF_LivingRoom
+2026-01-21 08:53:29,027 - INFO -   [DELETED] Item: Movement_FF_BedRoom
+2026-01-21 08:53:29,029 - INFO -   [DELETED] Item: Movement_FF_DressingRoom
+2026-01-21 08:53:29,031 - INFO -   [DELETED] Item: Sensor_FF_BedRoom
+2026-01-21 08:53:29,032 - INFO -   [DELETED] Item: Heater_Presence
+2026-01-21 08:53:29,035 - INFO -   [DELETED] Item: PresenceStateSwitches
+2026-01-21 08:53:29,036 - INFO -   [DELETED] Item: Sensor_FF_DressingRoom
+2026-01-21 08:53:29,038 - INFO -   [DELETED] Item: Temperature_GF_LivingRoom
+2026-01-21 08:53:29,040 - INFO -   [DELETED] Item: Error_Actuator_Heating_FF
+2026-01-21 08:53:29,043 - INFO -   [DELETED] Item: HeaterOutbuildings
+2026-01-21 08:53:29,046 - INFO -   [DELETED] Item: Presence_State_Pulsed
+2026-01-21 08:53:29,048 - INFO -   [DELETED] Item: NetworkDevice_iPhone1
+2026-01-21 08:53:29,050 - INFO -   [DELETED] Item: Heater_Mode
+2026-01-21 08:53:29,052 - INFO -   [DELETED] Item: Sunrise_Event
+2026-01-21 08:53:29,054 - INFO -   [DELETED] Item: Movement_Laundry
+2026-01-21 08:53:29,056 - INFO -   [DELETED] Item: Temperature_GF_Kitchen
+2026-01-21 08:53:29,057 - INFO -   [DELETED] Item: Sensor_GF_Kitchen
+2026-01-21 08:53:29,059 - INFO -   [DELETED] Item: Temperature_FF_DressingRoom
+2026-01-21 08:53:29,061 - INFO -   [DELETED] Item: Sunset_Event
+2026-01-21 08:53:29,063 - INFO -   [DELETED] Item: Temperature_GF_Corridor_Stairs
+2026-01-21 08:53:29,065 - INFO -   [DELETED] Item: Sensor_OD_Window_Livingroom
+2026-01-21 08:53:29,067 - INFO -   [DELETED] Item: Is_Someone_Present
+2026-01-21 08:53:29,069 - INFO -   [DELETED] Item: Sensor_FF_Office_Door
+2026-01-21 08:53:29,071 - INFO -   [DELETED] Item: Socket_GF_LivingRoom_TV_Controll
+2026-01-21 08:53:29,073 - INFO -   [DELETED] Item: HeaterOperatingModes
+2026-01-21 08:53:29,075 - INFO -   [DELETED] Item: Socket_GF_LivingRoom_TV_Controll_LED
+2026-01-21 08:53:29,076 - INFO -   [DELETED] Item: IsDay
+2026-01-21 08:53:29,078 - INFO -   [DELETED] Item: Presence_State_TV
+2026-01-21 08:53:29,080 - INFO -   [DELETED] Item: Sensor_GF_Corridor_Stairs
+2026-01-21 08:53:29,082 - INFO -   [DELETED] Item: IsNight
+2026-01-21 08:53:29,083 - INFO -   [DELETED] Item: Temperature_FF_Corridor_Stairs
+2026-01-21 08:53:29,085 - INFO -   [DELETED] Item: Temperature_OD_Window_Livingroom
+2026-01-21 08:53:29,087 - INFO -   [DELETED] Item: Error_Actuator_Heating_GF
+2026-01-21 08:53:29,089 - INFO -   [DELETED] Item: Operating_Mode_Summer
+2026-01-21 08:53:29,091 - INFO -   [DELETED] Item: Socket_GF_LivingRoom_TV_Controll_State
+2026-01-21 08:53:29,092 - INFO -   [DELETED] Item: Temperature_FF_BedRoom
+2026-01-21 08:53:29,094 - INFO -   [DELETED] Item: OneWireClearCacheOneItem
+2026-01-21 08:53:29,096 - INFO -   [DELETED] Item: Socket_GF_LivingRoom_TV
+2026-01-21 08:53:29,097 - INFO -   [DELETED] Item: Sensor_FF_Corridor_Stairs
+2026-01-21 08:53:29,099 - INFO -   [DELETED] Item: Temperature_FF_Office
+2026-01-21 08:53:29,099 - INFO - Deleted 43 items, failed 0.
+2026-01-21 08:53:29,099 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:53:29,099 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 08:53:29,099 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 08:53:47,587 - INFO - [Extraction Complete] Found 14 items
+2026-01-21 08:53:47,588 - INFO - 
+--- Creating 14 Items ---
+2026-01-21 08:53:47,677 - INFO - [API] Created new item: OU_Backyard_Light
+2026-01-21 08:53:47,678 - INFO - [ITEM] Created: OU_Backyard_Light (Switch) - Successfully created item
+2026-01-21 08:53:47,687 - INFO - [API] Created new item: OU_Garage_Light
+2026-01-21 08:53:47,688 - INFO - [ITEM] Created: OU_Garage_Light (Switch) - Successfully created item
+2026-01-21 08:53:47,697 - INFO - [API] Created new item: OU_Water_Pump
+2026-01-21 08:53:47,698 - INFO - [ITEM] Created: OU_Water_Pump (Switch) - Successfully created item
+2026-01-21 08:53:47,705 - INFO - [API] Created new item: AT_Geyser
+2026-01-21 08:53:47,706 - INFO - [ITEM] Created: AT_Geyser (Switch) - Successfully created item
+2026-01-21 08:53:47,713 - INFO - [API] Created new item: Alarm_Arming_Switch
+2026-01-21 08:53:47,713 - INFO - [ITEM] Created: Alarm_Arming_Switch (Switch) - Successfully created item
+2026-01-21 08:53:47,724 - INFO - [API] Created new item: F2_Bedroom_Door
+2026-01-21 08:53:47,724 - INFO - [ITEM] Created: F2_Bedroom_Door (Contact) - Successfully created item
+2026-01-21 08:53:47,731 - INFO - [API] Created new item: GF_Front_Door
+2026-01-21 08:53:47,732 - INFO - [ITEM] Created: GF_Front_Door (Contact) - Successfully created item
+2026-01-21 08:53:47,739 - INFO - [API] Created new item: GF_LivingRoom_Door
+2026-01-21 08:53:47,740 - INFO - [ITEM] Created: GF_LivingRoom_Door (Contact) - Successfully created item
+2026-01-21 08:53:47,746 - INFO - [API] Created new item: Alarm_Door_Status_Light_NO_DISPLAY
+2026-01-21 08:53:47,746 - INFO - [ITEM] Created: Alarm_Door_Status_Light_NO_DISPLAY (Switch) - Successfully created item
+2026-01-21 08:53:47,751 - INFO - [API] Created new item: Alarm_Panic_Level_One_NO_DISPLAY
+2026-01-21 08:53:47,751 - INFO - [ITEM] Created: Alarm_Panic_Level_One_NO_DISPLAY (Switch) - Successfully created item
+2026-01-21 08:53:47,757 - INFO - [API] Created new item: Alarm_Panic_Btn
+2026-01-21 08:53:47,758 - INFO - [ITEM] Created: Alarm_Panic_Btn (Switch) - Successfully created item
+2026-01-21 08:53:47,762 - INFO - [API] Created new item: ishmael_huawei_is_home
+2026-01-21 08:53:47,763 - INFO - [ITEM] Created: ishmael_huawei_is_home (Switch) - Successfully created item
+2026-01-21 08:53:47,767 - INFO - [API] Created new item: esther_huawei_is_home
+2026-01-21 08:53:47,767 - INFO - [ITEM] Created: esther_huawei_is_home (Switch) - Successfully created item
+2026-01-21 08:53:47,771 - INFO - [API] Created new item: keith_pc_is_on
+2026-01-21 08:53:47,772 - INFO - [ITEM] Created: keith_pc_is_on (Switch) - Successfully created item
+2026-01-21 08:53:47,772 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:53:47,773 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 08:53:47,773 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 08:53:47,773 - INFO - 
+--- Installing Bindings ---
+2026-01-21 08:53:47,794 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 08:53:47,795 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 08:53:47,795 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 08:53:47,797 - INFO - 
+--- Creating 14 Rules ---
+2026-01-21 08:53:47,807 - INFO -   [API] Created new rule: home_SYSTEM_INITIALIZATION_1
+2026-01-21 08:53:47,808 - INFO - [RULE] Created: home_SYSTEM_INITIALIZATION_1 (SYSTEM INITIALIZATION) - Successfully created rule
+2026-01-21 08:53:47,812 - INFO -   [API] Created new rule: home_OUTSIDE_LIGHTS_ON_2
+2026-01-21 08:53:47,812 - INFO - [RULE] Created: home_OUTSIDE_LIGHTS_ON_2 (OUTSIDE_LIGHTS_ON) - Successfully created rule
+2026-01-21 08:53:47,815 - INFO -   [API] Created new rule: home_OUTSIDE_LIGHTS_OFF_3
+2026-01-21 08:53:47,816 - INFO - [RULE] Created: home_OUTSIDE_LIGHTS_OFF_3 (OUTSIDE_LIGHTS_OFF) - Successfully created rule
+2026-01-21 08:53:47,818 - INFO -   [API] Created new rule: home_GEYSER_WEEKDAYS_ON_4
+2026-01-21 08:53:47,819 - INFO - [RULE] Created: home_GEYSER_WEEKDAYS_ON_4 (GEYSER_WEEKDAYS_ON) - Successfully created rule
+2026-01-21 08:53:47,822 - INFO -   [API] Created new rule: home_GEYSER_WEEKDAYS_OFF_5
+2026-01-21 08:53:47,822 - INFO - [RULE] Created: home_GEYSER_WEEKDAYS_OFF_5 (GEYSER_WEEKDAYS_OFF) - Successfully created rule
+2026-01-21 08:53:47,825 - INFO -   [API] Created new rule: home_GEYSER_WEEKEND_ON_6
+2026-01-21 08:53:47,825 - INFO - [RULE] Created: home_GEYSER_WEEKEND_ON_6 (GEYSER_WEEKEND_ON) - Successfully created rule
+2026-01-21 08:53:47,828 - INFO -   [API] Created new rule: home_GEYSER_WEEKEND_OFF_7
+2026-01-21 08:53:47,829 - INFO - [RULE] Created: home_GEYSER_WEEKEND_OFF_7 (GEYSER_WEEKEND_OFF) - Successfully created rule
+2026-01-21 08:53:47,832 - INFO -   [API] Created new rule: home_SPRINKLER_SYSTEM_AUTO_TIMER_ON_8
+2026-01-21 08:53:47,832 - INFO - [RULE] Created: home_SPRINKLER_SYSTEM_AUTO_TIMER_ON_8 (SPRINKLER_SYSTEM_AUTO_TIMER_ON) - Successfully created rule
+2026-01-21 08:53:47,838 - INFO -   [API] Created new rule: home_SPRINKLER_SYSTEM_MANUAL_TRIGGER_9
+2026-01-21 08:53:47,839 - INFO - [RULE] Created: home_SPRINKLER_SYSTEM_MANUAL_TRIGGER_9 (SPRINKLER_SYSTEM_MANUAL_TRIGGER) - Successfully created rule
+2026-01-21 08:53:47,845 - INFO -   [API] Created new rule: home_ARMING_ALARM_SYSTEM_10
+2026-01-21 08:53:47,845 - INFO - [RULE] Created: home_ARMING_ALARM_SYSTEM_10 (ARMING_ALARM_SYSTEM) - Successfully created rule
+2026-01-21 08:53:47,852 - INFO -   [API] Created new rule: home_ALARM_TRIGGERED_11
+2026-01-21 08:53:47,853 - INFO - [RULE] Created: home_ALARM_TRIGGERED_11 (ALARM_TRIGGERED) - Successfully created rule
+2026-01-21 08:53:47,862 - INFO -   [API] Created new rule: home_SOFT_ALARM_SIREN_SCREAMER_12
+2026-01-21 08:53:47,863 - INFO - [RULE] Created: home_SOFT_ALARM_SIREN_SCREAMER_12 (SOFT_ALARM_SIREN_SCREAMER) - Successfully created rule
+2026-01-21 08:53:47,869 - INFO -   [API] Created new rule: home_LOUD_ALARM_SIREN_SCREAMER_13
+2026-01-21 08:53:47,870 - INFO - [RULE] Created: home_LOUD_ALARM_SIREN_SCREAMER_13 (LOUD_ALARM_SIREN_SCREAMER) - Successfully created rule
+2026-01-21 08:53:47,875 - INFO -   [API] Created new rule: home_ALARM_PRESENCE_DETECTION_14
+2026-01-21 08:53:47,876 - INFO - [RULE] Created: home_ALARM_PRESENCE_DETECTION_14 (ALARM_PRESENCE_DETECTION) - Successfully created rule
+2026-01-21 08:53:47,876 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:53:47,876 - INFO - Execution completed at 2026-01-21 08:53:47.876635
+2026-01-21 08:53:47,876 - INFO - Total duration: 31.09 seconds
+2026-01-21 08:53:47,877 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:53:47,877 - INFO - Items Created: 14
+2026-01-21 08:53:47,877 - INFO - Items Updated: 0
+2026-01-21 08:53:47,877 - INFO - Rules Created: 14
+2026-01-21 08:53:47,877 - INFO - Rules Skipped: 0
+2026-01-21 08:53:47,877 - INFO - Bindings Installed: 1
+2026-01-21 08:53:47,877 - INFO - Bindings Failed: 0
+2026-01-21 08:53:47,877 - INFO - Bindings Not Installable: 0
+2026-01-21 08:53:47,877 - INFO - Errors: 1
+2026-01-21 08:53:47,878 - INFO - Success Rate: 96.55%
+2026-01-21 08:53:47,878 - INFO - 
+All logs saved to: shared_data/20260121_085316_gemini_openhab_configurations-master
+2026-01-21 08:53:47,878 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_085316_gemini_openhab_configurations-master/complete.txt

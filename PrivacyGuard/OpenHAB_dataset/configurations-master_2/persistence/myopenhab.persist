@@ -1,0 +1,52 @@
+<<<<<<< HEAD
+// persistence strategies have a name and a definition and are referred to in the "Items" section
+Strategies {
+    everyMinute : "0 * * * * ?"
+    everyHour : "0 0 * * * ?"
+    everyDay  : "0 0 0 * * ?"
+
+    // if no strategy is specified for an item entry below, the default list will be used
+    default = everyChange
+}
+
+/* 
+ * Each line in this section defines for which item(s) which strategy(ies) should be applied.
+ * You can list single items, use "*" for all items or "groupitem*" for all members of a group
+ * item (excl. the group item itself).
+ */
+Items {
+    // persist all items once a day and on every change and restore them from the db at startup
+    //* : strategy = everyChange, everyMinute
+    //, restoreOnStartup
+
+    // additionally, persist all temperature and weather values every hour
+    //Temperature*, Weather* : strategy = everyHour
+    Lights_DOI0 : strategy = everyChange
+    Lights_DOI1 : strategy = everyChange
+=======
+// persistence strategies have a name and a definition and are referred to in the "Items" section
+Strategies {
+    everyMinute : "0 * * * * ?"
+    everyHour : "0 0 * * * ?"
+    everyDay  : "0 0 0 * * ?"
+
+    // if no strategy is specified for an item entry below, the default list will be used
+    default = everyChange
+}
+
+/* 
+ * Each line in this section defines for which item(s) which strategy(ies) should be applied.
+ * You can list single items, use "*" for all items or "groupitem*" for all members of a group
+ * item (excl. the group item itself).
+ */
+Items {
+    // persist all items once a day and on every change and restore them from the db at startup
+    //* : strategy = everyChange, everyMinute
+    //, restoreOnStartup
+
+    // additionally, persist all temperature and weather values every hour
+    //Temperature*, Weather* : strategy = everyHour
+    Lights_DOI0 : strategy = everyChange
+    Lights_DOI1 : strategy = everyChange
+>>>>>>> f935c6be663f9c80ed04a45b3bd1196e142f9fa1
+}

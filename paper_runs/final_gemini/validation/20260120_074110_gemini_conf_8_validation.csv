@@ -1,0 +1,40 @@
+SUMMARY
+App Name,conf_8
+Experiment Mode,gemini
+Execution Folder,20260120_074110_gemini_conf_8
+Total Expected,15
+Total Created,17
+Correctly Created,13
+Misconfigured,2
+Missing,0
+Extra,2
+Accuracy (%),86.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+someone_in,Switch,
+switch_living_living,Switch,MultiSwitch2
+Light_Living,Switch,Living
+Router,Switch,
+TV_Cons,Number,TV power [%.1f W]
+awake,Switch,
+Ampli,Switch,Ampli
+Light_Dining,Switch,Dining
+Floor_Lamp,Switch,Floor Lamp
+switch_living_dining,Switch,MultiSwitch
+Light_Deco,Switch,Deco
+general,Switch,
+heater,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+SDB_Switch,Contact,Switch,Type mismatch
+OnlyWhenPresent,Group,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+daylight,Switch,Created
+TV_Switch,Switch,Created

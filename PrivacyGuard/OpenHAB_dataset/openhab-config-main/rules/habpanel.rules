@@ -1,0 +1,38 @@
+rule "Habpanel: Dim Screen"
+when
+	Item HP_Command_DimScreen received update
+then
+	if (HP_Command_DimScreen.state == OFF) {
+		sendCommand(HP_Command, "SCREEN_DIM")
+	} else {
+		sendCommand(HP_Command, "SCREEN_ON")
+	}
+end
+
+rule "Habpanel: Update Items"
+when
+	Item HP_Command_UpdateItems received command
+then
+	sendCommand(HP_Command, "UPDATE_ITEMS")
+end
+
+rule "Habpanel: Blink Flash"
+when
+	Item HP_Command_BlinkFlash received update
+then
+	sendCommand(HP_Command, "FLASH_BLINK 500")
+end
+
+rule "Habpanel: Display Helligkeit"
+when
+	Item HP_Command_DisplayLight received update
+then
+	
+	var Number brightnessValue = HP_Command_DisplayLight.state as DecimalType
+	brightnessValue = (brightnessValue / 2).intValue
+	if (brightnessValue == 0) {
+		brightnessValue = "AUTO"
+	}
+	sendCommand(HP_Command, "SET_BRIGHTNESS "+brightnessValue)
+end
+

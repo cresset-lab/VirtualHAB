@@ -1,0 +1,30 @@
+import org.openhab.core.library.types.*
+ 
+
+rule "Presence Decrease Pulse"
+when
+  Time cron "0 * 8-22 * * ?"
+then
+  sendCommand(Presence_State_Pulsed, 0)
+
+  var state = (Presence_State_Pulsed.state as DecimalType).intValue
+
+  if (state > 0) {
+    sendCommand(Presence_State_Pulsed, state - 1)
+  } else {
+    // Check other Presence States first
+    var int active_switches = 0
+
+
+    for(element1 in PresenceStateSwitches.members){
+      if (element1.state == ON) {
+        active_switches = active_switches + 1
+      }
+    }
+
+    if (active_switches == 0) {
+      logInfo("PresenceCheck", "Pulsed Counter is zero. Nobody is present anymore.")
+      sendCommand(Is_Someone_Present, OFF)
+    }
+  }
+end

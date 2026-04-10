@@ -1,0 +1,69 @@
+//https://www.freeformatter.com/cron-expression-generator-quartz.html
+//Seconds	Minutes	    Hours	Day Of Month	Month	Day Of Week	            Year
+//  0	        30	      1	        ?	          *	    MON,TUE,WED,THU,FRI	    *
+
+rule "invia a telegram lo stato caldaia ON"
+when
+    Item FGS221_002_SwitchBinary2 changed from OFF to ON
+then
+    var riscaldamentomodo = Riscaldamento_Modo.state as Number
+    var tempint = Lumi1T.state as Number
+    var setpointauto = Riscaldamento_Auto_SP.state as Number
+    var setpointmanu = Riscaldamento_Man_SP.state as Number
+    val telegramAction = getActions("telegram","telegram:telegramBot:Telegram_Bot")
+    telegramAction.sendTelegram("Modo: " + riscaldamentomodo + " Termosifoni ON Temp Attuale: " + tempint + " SetPointAuto:" + setpointauto + " SetPointManu:" + setpointmanu )
+end 
+
+rule "invia a telegram lo stato caldaia OFF"
+when
+    Item FGS221_002_SwitchBinary2 changed from ON to OFF
+then
+    var riscaldamentomodo = Riscaldamento_Modo.state as Number
+    var tempint = Lumi1T.state as Number
+    var setpointauto = Riscaldamento_Auto_SP.state as Number
+    var setpointmanu = Riscaldamento_Man_SP.state as Number
+    val telegramAction = getActions("telegram","telegram:telegramBot:Telegram_Bot")
+    telegramAction.sendTelegram("Modo: " + riscaldamentomodo + " Termosifoni OFF Temp Attuale: " + tempint + " SetPointAuto:" + setpointauto + " SetPointManu:  " + setpointmanu )
+end 
+
+// rule "imposta il riscaldamento in auto"
+//  when
+//      Time cron "0	30	23	?	*	*	*"
+//  then
+//      Riscaldamento_Modo.sendCommand(1)
+//  end
+
+rule "Spegni condizionamento la notte se in HEAT"
+when 
+Time cron "0 30 23 ? * * *"
+then
+ if (DaikinACUnit_Mode_Studio.state=="HEAT"){
+     DaikinACUnit_Power_Studio.sendCommand(OFF)
+ }
+  if (DaikinACUnit_Mode_Soggiorno.state=="HEAT"){
+     DaikinACUnit_Power_Soggiorno.sendCommand(OFF)
+ }
+  if (DaikinACUnit_Mode_Cameretta.state=="HEAT"){
+     DaikinACUnit_Power_Cameretta.sendCommand(OFF)
+ }
+  if (DaikinACUnit_Mode_Letto.state=="HEAT"){
+     DaikinACUnit_Power_Letto.sendCommand(OFF)
+ }
+end
+
+
+
+
+// rule "Set temperatura default condizionamento"
+// when
+//   Item DaikinACUnit_Mode_Studio changed to Cold or
+//   Item DaikinACUnit_Mode_Soggiorno changed to Cold or
+//   Item DaikinACUnit_Mode_Cameretta changed to Cold or
+//   Item DaikinACUnit_Mode_Letto changed to Cold
+
+// then
+//     DaikinACUnit_SetPoint_Studio.sendCommand(27)
+//     DaikinACUnit_SetPoint_Soggiorno.sendCommand(27)
+//     DaikinACUnit_SetPoint_Cameretta.sendCommand(27)
+//     DaikinACUnit_SetPoint_Letto.sendCommand(27)
+// end

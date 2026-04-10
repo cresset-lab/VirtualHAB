@@ -1,0 +1,64 @@
+SUMMARY
+App Name,openhab_config_backup-master
+Experiment Mode,gemini
+Execution Folder,20260121_204944_gemini_openhab_config_backup-master
+Total Expected,29
+Total Created,40
+Correctly Created,21
+Misconfigured,7
+Missing,1
+Extra,12
+Accuracy (%),72.41
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Light_GF_Kitchen_High,Dimmer,High [%d %%]
+DarrenLocation,String,Beacon
+Light_GF_Kitchen_Low,Dimmer,Low [%d %%]
+Light_FF_BedMaster_Ceiling,Dimmer,Ceiling [%d %%]
+PresenceDarren_PhoneMqttHome,Switch,Darren @ [%s]
+Light_GF_Living_TV,Dimmer,TV
+PresenceDarren,Switch,Darren Home (IFTTT)
+Light_GF_Living_Lounge,Dimmer,Lounge
+gXmas,Group,
+DarrenAction,String,
+SonosAddKitchen,String,
+Media_Bedroom_State,String,State [%s]
+Media_Loungeroom_State,String,State [%s]
+PresenceDarren_PhoneMqttFD,Switch,Darren Front Door (Beacon)
+SonosKitchen_Radio,String,
+gDashboard,Group,
+House_Mode,String,Current mode: [%s]
+Water_Back_Deck,Switch,Water Deck
+gEvening,Group,
+House_Select,Number,Mode selected [%d]
+TimeOfDay,Number,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Light_Outdoor_Frontyard,Switch,Dimmer,Type mismatch
+Light_FF_Hall_Stairs,Switch,Dimmer,Type mismatch
+Peanut,Group,Switch,Type mismatch
+Light_Outdoor_Front_Porch,Switch,Dimmer,Type mismatch
+Lights,Group,Switch,Type mismatch
+SonosKitchen_select,Number,Switch,Type mismatch
+Light_GF_Kitchen_Bench,Switch,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+Doorbell,Switch,
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+SonosKitchen,Switch,Created
+SonosKit_Save,Switch,Created
+CH_Indoor_Temp,Number,Created
+LoungeLine,String,Created
+SonosLounge_Save,Switch,Created
+SonosKit_Restore,Switch,Created
+SonosLounge_PlayUri,String,Created
+CH_Dashboard,String,Created
+SonosAddLounge,String,Created
+AllLights,Switch,Created
+CH_Target_Temp,Number,Created
+SonosLounge_Restore,Switch,Created

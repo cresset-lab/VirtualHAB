@@ -1,0 +1,83 @@
+
+
+def dimmerInFiveSteps(item, switchItem) {
+
+    val int sec = (Dimmer_Duration.state as DecimalType).intValue
+    var int steps = 5
+    var Number current = item.state as DecimalType
+    val Number increment = current / steps
+
+	if (item.state > 0) {
+        createTimer(now.plusSeconds(sec))
+        var Number brightness = item.state as DecimalType
+            sendCommand(item, brightness - increment)
+            //dimmer2.apply (item, increment)
+            if (item.state > 0 && switchItem.state == ON) {
+                createTimer(now.plusSeconds(sec))
+                var Number brightness2 = item.state as DecimalType
+                    sendCommand(item, brightness2 - increment)
+                    logInfo("Dimmer_1", "New brightness: "+(brightness2 - increment))
+                    if (item.state > 0 && switchItem.state == ON) {
+                        createTimer(now.plusSeconds(sec))
+                        var Number brightness3 = item.state as DecimalType
+                            sendCommand(item, brightness3 - increment)
+                            logInfo("Dimmer_2", "New brightness: "+(brightness3 - increment))
+                            if (item.state > 0 && switchItem.state == ON) {
+                                createTimer(now.plusSeconds(sec))
+                                var Number brightness4 = item.state as DecimalType
+                                    sendCommand(item, brightness4 - increment)
+                                    logInfo("Dimmer_3", "New brightness: "+(brightness4 - increment))
+                                    if (item.state > 0 && switchItem.state == ON) {
+                                        createTimer(now.plusSeconds(sec))
+                                        var Number brightness5 = item.state as DecimalType
+                                            sendCommand(item, brightness5 - increment)
+                                            logInfo("Dimmer_4", "New brightness: "+(brightness5 - increment))
+                                            if (item.state > 0) {
+                                                createTimer(now.plusSeconds(sec))
+                                                sendCommand(item, 0)
+                                            }
+                                    }
+                            }
+                    }
+            }
+    }
+}
+
+
+
+rule "Auto-Dimmer Maria Lampe"
+when
+    Item Dimmer_Maria changed to ON
+then
+    var Number brightness = tradfriMariaHelligkeit.state as DecimalType
+    val Number increment = brightness / 5
+
+    logInfo ("Dimmer", "Dimmer_Maria: Brightness: "+brightness+" / Increment: "+increment)
+
+    dimmerInFiveSteps.apply(tradfriMariaHelligkeit, Dimmer_Maria) 
+    
+end
+
+rule "Auto-Dimmer Sofa Lampe"
+when
+    Item Dimmer_Sofa changed to ON
+then
+    var Number brightness = tradfriSofaleuchteHelligkeit.state as DecimalType
+    val Number increment = brightness / 5
+    logInfo ("Dimmer", "Dimmer_Sofa: Brightness: "+brightness+" / Increment: "+increment)
+
+    dimmerInFiveSteps.apply(tradfriSofaleuchteHelligkeit, Dimmer_Sofa) 
+end
+
+rule "Auto-Dimmer Schlafzimmer Lampe"
+when
+    Item Dimmer_Schlafzimmer changed to ON
+then
+    var Number brightness = tradfriSchlafzimmerHelligkeit.state as DecimalType
+    val Number increment = brightness / 5
+    logInfo ("Dimmer", "Dimmer_Schlafzimmer: Brightness: "+brightness+" / Increment: "+increment)
+
+    dimmerInFiveSteps.apply(tradfriSchlafzimmerHelligkeit, Dimmer_Schlafzimmer) 
+end
+
+

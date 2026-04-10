@@ -1,0 +1,39 @@
+
+var Timer tLightHall
+var boolean force = false
+
+rule "Свет в коридоре по датчику движения"
+	when
+    		Item SensorHallMotion received update
+ then
+		var  light_to_off = now.plusSeconds(17)
+        	if(now.getHourOfDay >= 8 && now.getHourOfDay < 10 || now.getHourOfDay >= 18 && now.getHourOfDay < 22 || sNobodyhome.state == ON && now.getHourOfDay < 22 || force == true) {
+			if(SensorHallMotion.state == ON) {
+				force = true
+                		if(LightHallMainSwitch.state == OFF) {
+                    			sendCommand(LightHallMainSwitch, ON)
+				}
+	      
+				if(tLightHall!=null) {
+                  			tLightHall.cancel()
+                    		}
+
+               			if(sNobodyhome.state == ON) {
+       			  		sendNotification("brutevinch@icloud.com", "Обнаружено движение!")
+                   			sendCommand(sNobodyhome, OFF)
+              			}
+			} else {
+              			force = false
+                    		if(tLightHall!=null) {
+					tLightHall.cancel()
+                		}
+				
+				if(LightHallMainSwitch.state == ON) {
+                    			tLightHall = createTimer(light_to_off)
+                          if(LightHallMainSwitch.state == ON) {
+                              sendCommand(LightHallMainSwitch, OFF)
+                          }
+                    		}
+			}
+      }
+	end

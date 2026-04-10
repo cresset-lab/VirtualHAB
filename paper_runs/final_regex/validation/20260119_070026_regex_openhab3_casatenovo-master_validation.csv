@@ -1,0 +1,104 @@
+SUMMARY
+App Name,openhab3_casatenovo-master
+Experiment Mode,regex
+Execution Folder,20260119_070026_regex_openhab3_casatenovo-master
+Total Expected,58
+Total Created,81
+Correctly Created,38
+Misconfigured,20
+Missing,0
+Extra,23
+Accuracy (%),65.52
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Aqara1M,String,Term. Mode [%s]
+FGS222_006_SwitchBinary2,Switch,Luce Garage
+Presence_Auto,Switch,
+DaikinACUnit_SetPoint_Studio,Number:Temperature,SetPoint Condizionatore Studio
+Power_Teoric_Available,Number:Power,Potenza teorica disponibile [%.1f kW]
+StudioLuce,Switch,Luce Studio
+SpeedtestSummary,String,Speedtest [%s]
+Total_Radiation,Number:Intensity,Irraggiamento totale [%.2f %unit%]
+DaikinACUnit_Mode_Soggiorno,String,Modalità Condizionatore Soggiorno
+Lumi1M,String,Term. Mode [%s]
+M_Total_Real_Power_Value_abs,Number:Power,Assorbimento [%.1f kW]
+Power_Used,Number:Power,Potenza richiesta [%.1f kW]
+SpeedtestRunning,String,Speedtest running ... [%s]
+DaikinACUnit_Mode_Studio,String,Modalità Condizionatore Studio
+Scena,Number,Scena
+DaikinACUnit_Mode_Letto,String,Modalità Condizionatore Camera da Letto
+SpeedtestRerun,Switch,Manuale
+M_Total_Real_Power_Value,Number:Power,Potenza totale reale [%.1f kW]
+DaikinACUnit_SetPoint_Cameretta,Number:Temperature,SetPoint Condizionatore Cameretta
+Riscaldamento_Auto_SP,Number,SetPoint Auto [%.1f °C]
+Aqara2M,String,Term. Mode [%s]
+FGS221_002_SwitchBinary2,Switch,Caldaia [MAP(caldaia.map):%s]
+Lumi1T,Number:Temperature,Temperatura Corridoio Lumi1T [%.1f °C]
+EqCondSetPoint,Number:Temperature,SetPoint ALL [%.1f °C]
+FGS221_016_SwitchBinary1,Switch,"TV, Ampli"
+DaikinACUnit_SetPoint_Letto,Number:Temperature,SetPoint Condizionatore Camera da Letto
+I_AC_Power_Value,Number:Power,Produzione [%.1f kW]
+ElettrovalvolaAcqua,Switch,Elettrovalvola acqua []
+Riscaldamento_Man_SP,Number,SetPoint manuale [%.1f °C]
+Presence,Switch,Someone is Present
+FGBS001_007_SensorBinary1,Switch,Stato Serranda Garage[MAP(serrande.map):%s]
+Presence_Timer,Switch,
+DaikinACUnit_Mode_Cameretta,String,Modalità Condizionatore Cameretta
+ResetContatoreAcqua,Switch,Reset contatore acqua []
+SunElevation,Number,Elevazione
+FGS222_004_SwitchBinary1,Switch,Luce Portone
+Riscaldamento_Modo,Number,Modo riscaldamento
+DaikinACUnit_SetPoint_Soggiorno,Number:Temperature,SetPoint Condizionatore Soggiorno
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+AvgUmidita,Number,Switch,Type mismatch
+DaikinACUnit_Power_Studio,Switch,Number,Type mismatch
+SpeedtestResultDown,Number,Rollershutter,Type mismatch
+SpeedtestResultPing,Number,Switch,Type mismatch
+Aqara2S,Number,Switch,Type mismatch
+DaikinACUnit_Power_Letto,Switch,Number,Type mismatch
+SpeedtestResultDate,DateTime,Switch,Type mismatch
+IkeaLed1B,Dimmer,Switch,Type mismatch
+SpeedtestResultUp,Number,Rollershutter,Type mismatch
+IkeaIngressoB,Dimmer,Number,Type mismatch
+Aqara1S,Number,Switch,Type mismatch
+DaikinACUnit_Power_Cameretta,Switch,Number,Type mismatch
+Lumi1S,Number,Switch,Type mismatch
+SpeedtestResultImage,String,Switch,Type mismatch
+FGBS222_013_Input2,Switch,Number,Type mismatch
+AvgTemperature,Number:Temperature,Switch,Type mismatch
+Prodino0_in1,String,Number,Type mismatch
+DaikinACUnit_Power_Soggiorno,Switch,Number,Type mismatch
+FGD211_003_SwitchDimmer,Dimmer,Number,Type mismatch
+IkeaLed2B,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+down,Switch,Created
+DaikinACUnit_Power_Salotto,Number,Created
+ResetCounter,Switch,Created
+FGS221_22_switch_binary1,Switch,Created
+SensorBinary1_IRMotion_Cameretta_ZW17,Switch,Created
+SwitchBinary2_Luce_Garage_ZW15,Number,Created
+host,Number,Created
+DaikinACUnit_SetPoint_All,Number,Created
+FGS222_18_switch_binary,Switch,Created
+gAvgTemperatura,Group,Created
+gEqCondSetPoint,Group,Created
+SwitchBinary1_LuceLatoPorta_Cameretta_ZW18,Switch,Created
+gPresence_Sensors,Group,Created
+logInfo,Switch,Created
+SwitchDimmer_Luce_Corridoio_ZW20,Dimmer,Created
+M_AC_Power_POST_abs,Number,Created
+SwitchBinary1_AlberoNatale_Salotto_ZW22,Switch,Created
+MeterVoltage_R220P_QE_ZW11,Number,Created
+MeterWatts_R220P_QE_ZW11,Number,Created
+gAvgUmidita,Group,Created
+M_AC_Power_POST,Number,Created
+Counter,Switch,Created
+WPS104_tensione_potenza,String,Created

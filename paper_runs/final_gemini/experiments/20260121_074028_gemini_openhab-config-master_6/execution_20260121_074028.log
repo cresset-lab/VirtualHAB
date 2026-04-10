@@ -1,0 +1,143 @@
+2026-01-21 07:40:28,472 - INFO - Execution started at 2026-01-21 07:40:28.472384
+2026-01-21 07:40:28,472 - INFO - Output directory: shared_data/20260121_074028_gemini_openhab-config-master_6
+2026-01-21 07:40:28,473 - INFO - Output directory: shared_data/20260121_074028_gemini_openhab-config-master_6
+2026-01-21 07:40:28,473 - INFO - === Experiment Configuration ===
+2026-01-21 07:40:28,473 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 07:40:28,474 - INFO - USE_GEMINI: True
+2026-01-21 07:40:28,474 - INFO - ================================
+2026-01-21 07:40:28,474 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:40:28,475 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:40:28,479 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:40:31,483 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:40:34,527 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:40:37,574 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:40:40,640 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:40:40,641 - INFO - Fetched - 41 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 07:40:40,642 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 07:40:40,642 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 07:40:40,642 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 07:40:40,642 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 07:40:40,671 - INFO - [API] Fetched all rules successfully.
+2026-01-21 07:40:40,671 - INFO - [WARN] No filter specified. Deleting all 25 rules.
+2026-01-21 07:40:40,681 - INFO -   [DELETED] Rule: schild_Check_for_Sunset_to_switch_schild_on_3
+2026-01-21 07:40:40,691 - INFO -   [DELETED] Rule: door_Door_locked_5
+2026-01-21 07:40:40,697 - INFO -   [DELETED] Rule: door_Door_frame_opens_2
+2026-01-21 07:40:40,705 - INFO -   [DELETED] Rule: onkyo_Sync_Subwoofer_to_onkyo_power_state_1
+2026-01-21 07:40:40,709 - INFO -   [DELETED] Rule: schild_Switch_Schild_on_1
+2026-01-21 07:40:40,714 - INFO -   [DELETED] Rule: cleanup_Cleanup_Alarm_manual_override_3
+2026-01-21 07:40:40,720 - INFO -   [DELETED] Rule: door_Doorbell_pressed_6
+2026-01-21 07:40:40,726 - INFO -   [DELETED] Rule: door_Doorbutton_pressed_1
+2026-01-21 07:40:40,732 - INFO -   [DELETED] Rule: cleanup_Cleanup_Alarm_ends_2
+2026-01-21 07:40:40,735 - INFO -   [DELETED] Rule: misc_PizzaAlarm_triggered_2
+2026-01-21 07:40:40,738 - INFO -   [DELETED] Rule: misc_Shutdown_window_blinds_if_its_dark_outside_6
+2026-01-21 07:40:40,741 - INFO -   [DELETED] Rule: misc_Alarm_message_appeared_1
+2026-01-21 07:40:40,744 - INFO -   [DELETED] Rule: door_Door_frame_closes_3
+2026-01-21 07:40:40,747 - INFO -   [DELETED] Rule: misc_Shutdown_pressed_4
+2026-01-21 07:40:40,749 - INFO -   [DELETED] Rule: door_Door_unlocked_4
+2026-01-21 07:40:40,752 - INFO -   [DELETED] Rule: member_No_one_is_there_anymore_2
+2026-01-21 07:40:40,759 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 07:40:40,762 - INFO -   [DELETED] Rule: thermostats_Initialize_virtual_Thermostats_1
+2026-01-21 07:40:40,765 - INFO -   [DELETED] Rule: thermostats_Thermostats_No_ones_there_anymore_2
+2026-01-21 07:40:40,767 - INFO -   [DELETED] Rule: schild_Switch_Schild_off_2
+2026-01-21 07:40:40,770 - INFO -   [DELETED] Rule: cleanup_Check_for_cleanup_alarm_4
+2026-01-21 07:40:40,775 - INFO -   [DELETED] Rule: misc_Storage_room_off_when_kitchen_light_off_3
+2026-01-21 07:40:40,778 - INFO -   [DELETED] Rule: misc_Shutdown_Hackcenter_pressed_5
+2026-01-21 07:40:40,780 - INFO -   [DELETED] Rule: cleanup_Cleanup_Alarm_begins_1
+2026-01-21 07:40:40,787 - INFO -   [DELETED] Rule: member_Someone_is_here_1
+2026-01-21 07:40:40,787 - INFO - Deleted 24 rules, failed 1.
+2026-01-21 07:40:40,787 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 07:40:40,787 - INFO - 
+--- Deleting All Items ---
+2026-01-21 07:40:40,796 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:40:40,796 - INFO - [WARN] No filter specified. Deleting all 41 items.
+2026-01-21 07:40:40,802 - INFO -   [DELETED] Item: th_lounge_wleft
+2026-01-21 07:40:40,807 - INFO -   [DELETED] Item: doorLock
+2026-01-21 07:40:40,811 - INFO -   [DELETED] Item: th_lounge_wmid
+2026-01-21 07:40:40,813 - INFO -   [DELETED] Item: memberCount
+2026-01-21 07:40:40,816 - INFO -   [DELETED] Item: outgoingAlarmMessage
+2026-01-21 07:40:40,818 - INFO -   [DELETED] Item: th_hackcenter_chimney
+2026-01-21 07:40:40,821 - INFO -   [DELETED] Item: alarmMessage
+2026-01-21 07:40:40,823 - INFO -   [DELETED] Item: lastCleanupAlarm
+2026-01-21 07:40:40,825 - INFO -   [DELETED] Item: loungeOnkyoPower
+2026-01-21 07:40:40,827 - INFO -   [DELETED] Item: Door
+2026-01-21 07:40:40,830 - INFO -   [DELETED] Item: Schild
+2026-01-21 07:40:40,833 - INFO -   [DELETED] Item: pizzaAlarm
+2026-01-21 07:40:40,836 - INFO -   [DELETED] Item: th_hackcenter_wright
+2026-01-21 07:40:40,839 - INFO -   [DELETED] Item: doorButton
+2026-01-21 07:40:40,845 - INFO -   [DELETED] Item: wr_exit_red
+2026-01-21 07:40:40,848 - INFO -   [DELETED] Item: wr_alarm
+2026-01-21 07:40:40,851 - INFO -   [DELETED] Item: WindowBlindShutdownEvent
+2026-01-21 07:40:40,854 - INFO -   [DELETED] Item: Shutdown
+2026-01-21 07:40:40,860 - INFO -   [DELETED] Item: th_hackcenter_wleft
+2026-01-21 07:40:40,864 - INFO -   [DELETED] Item: cleanupAlarm
+2026-01-21 07:40:40,868 - INFO -   [DELETED] Item: loungeOnkyoVolume
+2026-01-21 07:40:40,872 - INFO -   [DELETED] Item: Sunset_Time
+2026-01-21 07:40:40,875 - INFO -   [DELETED] Item: wr_heater
+2026-01-21 07:40:40,877 - INFO -   [DELETED] Item: pc_entry_light
+2026-01-21 07:40:40,880 - INFO -   [DELETED] Item: cleanupAlarmEnable
+2026-01-21 07:40:40,882 - INFO -   [DELETED] Item: ShutdownHackcenter
+2026-01-21 07:40:40,884 - INFO -   [DELETED] Item: pc_oven
+2026-01-21 07:40:40,886 - INFO -   [DELETED] Item: Sunset_Event
+2026-01-21 07:40:40,888 - INFO -   [DELETED] Item: Tablets
+2026-01-21 07:40:40,889 - INFO -   [DELETED] Item: pc_storage_light
+2026-01-21 07:40:40,891 - INFO -   [DELETED] Item: doorBell
+2026-01-21 07:40:40,893 - INFO -   [DELETED] Item: th_workshop_w
+2026-01-21 07:40:40,895 - INFO -   [DELETED] Item: memberNames
+2026-01-21 07:40:40,897 - INFO -   [DELETED] Item: Boot
+2026-01-21 07:40:40,899 - INFO -   [DELETED] Item: wr_exit_white
+2026-01-21 07:40:40,901 - INFO -   [DELETED] Item: doorFrame
+2026-01-21 07:40:40,903 - INFO -   [DELETED] Item: backdoorLock
+2026-01-21 07:40:40,905 - INFO -   [DELETED] Item: fs_subwoofer
+2026-01-21 07:40:40,906 - INFO -   [DELETED] Item: pc_kitchen_light
+2026-01-21 07:40:40,908 - INFO -   [DELETED] Item: th_lounge_wright
+2026-01-21 07:40:40,910 - INFO -   [DELETED] Item: fs_beamer
+2026-01-21 07:40:40,910 - INFO - Deleted 41 items, failed 0.
+2026-01-21 07:40:40,910 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 07:40:40,910 - INFO - 
+--- Extracting Items from 3 Rule Files ---
+2026-01-21 07:40:40,910 - INFO - [Gemini Mode] Using Gemini API to extract items from 3 rule files
+2026-01-21 07:41:09,956 - INFO - [Extraction Complete] Found 5 items
+2026-01-21 07:41:09,956 - INFO - 
+--- Creating 5 Items ---
+2026-01-21 07:41:10,005 - INFO - [API] Created new item: Sonos_Kitchen_TTS
+2026-01-21 07:41:10,005 - INFO - [ITEM] Created: Sonos_Kitchen_TTS (String) - Successfully created item
+2026-01-21 07:41:10,012 - INFO - [API] Created new item: Sonos_Kitchen_PlayUri
+2026-01-21 07:41:10,013 - INFO - [ITEM] Created: Sonos_Kitchen_PlayUri (Player) - Successfully created item
+2026-01-21 07:41:10,018 - INFO - [API] Created new item: Door
+2026-01-21 07:41:10,018 - INFO - [ITEM] Created: Door (Contact) - Successfully created item
+2026-01-21 07:41:10,024 - INFO - [API] Created new item: Solar_Daily_Energy
+2026-01-21 07:41:10,024 - INFO - [ITEM] Created: Solar_Daily_Energy (Number) - Successfully created item
+2026-01-21 07:41:10,029 - INFO - [API] Created new item: Solar_Daily_Income
+2026-01-21 07:41:10,029 - INFO - [ITEM] Created: Solar_Daily_Income (Number) - Successfully created item
+2026-01-21 07:41:10,029 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 07:41:10,030 - INFO - No bindings found in rules dataset
+2026-01-21 07:41:10,031 - INFO - 
+--- Creating 2 Rules ---
+2026-01-21 07:41:10,037 - INFO -   [API] Created new rule: test_balblabal_1
+2026-01-21 07:41:10,037 - INFO - [RULE] Created: test_balblabal_1 (balblabal) - Successfully created rule
+2026-01-21 07:41:10,040 - INFO -   [API] Created new rule: calculate-solor-income_calculate_based_on_the_current_daily_power_how_much_we_earned_in_solar_energy_today_1
+2026-01-21 07:41:10,041 - INFO - [RULE] Created: calculate-solor-income_calculate_based_on_the_current_daily_power_how_much_we_earned_in_solar_energy_today_1 (calculate based on the current daily power how much we earned in solar energy today) - Successfully created rule
+2026-01-21 07:41:10,041 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 07:41:10,041 - INFO - Execution completed at 2026-01-21 07:41:10.041217
+2026-01-21 07:41:10,041 - INFO - Total duration: 41.57 seconds
+2026-01-21 07:41:10,041 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 07:41:10,041 - INFO - Items Created: 5
+2026-01-21 07:41:10,041 - INFO - Items Updated: 0
+2026-01-21 07:41:10,041 - INFO - Rules Created: 2
+2026-01-21 07:41:10,041 - INFO - Rules Skipped: 0
+2026-01-21 07:41:10,041 - INFO - Bindings Installed: 0
+2026-01-21 07:41:10,042 - INFO - Bindings Failed: 0
+2026-01-21 07:41:10,042 - INFO - Bindings Not Installable: 0
+2026-01-21 07:41:10,042 - INFO - Errors: 1
+2026-01-21 07:41:10,042 - INFO - Success Rate: 85.71%
+2026-01-21 07:41:10,042 - INFO - 
+All logs saved to: shared_data/20260121_074028_gemini_openhab-config-master_6
+2026-01-21 07:41:10,042 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_074028_gemini_openhab-config-master_6/complete.txt

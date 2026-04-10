@@ -1,0 +1,32 @@
+rule "Deur open voor Dries"
+when
+    Item GarageSim received command UP
+then
+	logInfo("Garage", "-UP--DriesOnderweg state is: "+DriesOnderweg.state)
+	if ( DriesOnderweg.state == ON ) {
+		logInfo("Garage", "---Door will be opened ")
+		sendCommand(DriesOnderweg, OFF)
+		sendCommand(piGarage, ON)
+		logInfo("Garage", "---Garage Door is Opening")
+	}
+end
+
+rule "Garage Deur update"
+when 
+	Item piGarageStatus received update 
+then 
+	logInfo("Garage", "-Status--piGarageStatus state is: "+piGarageStatus.state)
+	if (piGarageStatus.state.toString == "OPEN" ) {
+			sendCommand(GarageSim, 0)
+	} 
+	else if (piGarageStatus.state.toString == "CLOSED") {
+			sendCommand(GarageSim, 100)
+		}
+		else  {
+			sendCommand(GarageSim, 50)
+		}
+	if (piGarageStatus.state.toString == "UNKNOWN") {
+		sendCommand(GarageSim,50)
+	    sendNotification("dries.dokter@gmail.com", "Garage deur status ONBEKEND")
+	}
+end

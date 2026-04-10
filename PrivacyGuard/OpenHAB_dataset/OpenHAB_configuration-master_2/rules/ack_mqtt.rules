@@ -1,0 +1,16 @@
+ 
+
+rule "ack state heater102"
+	when 
+		Item HeaterStateAck received command
+	then
+		if(receivedCommand==ON) {
+			if(HeaterState.state==OFF) {               	
+			postUpdate(HeaterState, ON) }
+		} else {
+			if(HeaterState.state==ON) {
+                        postUpdate(HeaterState, OFF) }                
+		}  
+	end
+
+ 

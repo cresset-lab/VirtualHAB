@@ -1,0 +1,29 @@
+SUMMARY
+App Name,fritzbox-calls
+Experiment Mode,regex
+Execution Folder,20260119_062249_regex_fritzbox-calls
+Total Expected,6
+Total Created,6
+Correctly Created,3
+Misconfigured,3
+Missing,0
+Extra,0
+Accuracy (%),50.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+fboxMissedCalls,Number,Missed Calls [%s]
+fboxRinging_In,Switch,Phone ringing [MAP(fritzbox.map):%s]
+fboxRinging_Out,Switch,Phone ringing [MAP(fritzbox.map):%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+fboxIncomingCallResolved,Call,Number,Type mismatch
+fboxIncomingCall,Call,Number,Type mismatch
+fboxOutgoingCall,Call,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

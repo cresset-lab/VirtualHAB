@@ -1,0 +1,95 @@
+2026-01-19 06:37:46,484 - INFO - Execution started at 2026-01-19 06:37:46.484300
+2026-01-19 06:37:46,484 - INFO - Output directory: shared_data/20260119_063746_regex_openhab-config-jessie-master
+2026-01-19 06:37:46,484 - INFO - Output directory: shared_data/20260119_063746_regex_openhab-config-jessie-master
+2026-01-19 06:37:46,484 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:37:46,484 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:37:46,486 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:37:49,488 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:37:52,569 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:37:55,612 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:37:58,638 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:38:01,680 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:38:01,681 - INFO - Fetched - 4 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:38:01,681 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:38:01,681 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:38:01,681 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:38:01,681 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:38:01,689 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:38:01,690 - INFO - [WARN] No filter specified. Deleting all 6 rules.
+2026-01-19 06:38:01,694 - INFO -   [DELETED] Rule: homie_Athena_Aften_3
+2026-01-19 06:38:01,699 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:38:01,703 - INFO -   [DELETED] Rule: homie_color_to_rgb_1
+2026-01-19 06:38:01,706 - INFO -   [DELETED] Rule: Sun_Sunrise_1
+2026-01-19 06:38:01,709 - INFO -   [DELETED] Rule: Sun_Sunset_2
+2026-01-19 06:38:01,711 - INFO -   [DELETED] Rule: homie_Athena_Morgen_2
+2026-01-19 06:38:01,711 - INFO - Deleted 5 rules, failed 1.
+2026-01-19 06:38:01,711 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:38:01,711 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:38:01,715 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:38:01,715 - INFO - [WARN] No filter specified. Deleting all 4 items.
+2026-01-19 06:38:01,718 - INFO -   [DELETED] Item: homie_sensor_rgb
+2026-01-19 06:38:01,720 - INFO -   [DELETED] Item: homie_sensor_light
+2026-01-19 06:38:01,722 - INFO -   [DELETED] Item: homie_sensor_color
+2026-01-19 06:38:01,724 - INFO -   [DELETED] Item: sonoff_1_state
+2026-01-19 06:38:01,724 - INFO - Deleted 4 items, failed 0.
+2026-01-19 06:38:01,724 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:38:01,725 - INFO - 
+--- Creating 9 Items ---
+2026-01-19 06:38:01,733 - INFO - [API] Created new item: esp2_dht22_t
+2026-01-19 06:38:01,733 - INFO - [ITEM] Created: esp2_dht22_t (Switch) - Successfully created item
+2026-01-19 06:38:01,736 - INFO - [API] Created new item: esp3_dht22_t
+2026-01-19 06:38:01,736 - INFO - [ITEM] Created: esp3_dht22_t (Switch) - Successfully created item
+2026-01-19 06:38:01,739 - INFO - [API] Created new item: esp1_dht22_t
+2026-01-19 06:38:01,739 - INFO - [ITEM] Created: esp1_dht22_t (Switch) - Successfully created item
+2026-01-19 06:38:01,741 - INFO - [API] Created new item: esp_dht22_t
+2026-01-19 06:38:01,741 - INFO - [ITEM] Created: esp_dht22_t (Switch) - Successfully created item
+2026-01-19 06:38:01,744 - INFO - [API] Created new item: flux_ble_1
+2026-01-19 06:38:01,744 - INFO - [ITEM] Created: flux_ble_1 (Number) - Successfully created item
+2026-01-19 06:38:01,747 - INFO - [API] Created new item: esp_dht22
+2026-01-19 06:38:01,747 - INFO - [ITEM] Created: esp_dht22 (Number) - Successfully created item
+2026-01-19 06:38:01,750 - INFO - [API] Created new item: temperatures_avg
+2026-01-19 06:38:01,751 - INFO - [ITEM] Created: temperatures_avg (Switch) - Successfully created item
+2026-01-19 06:38:01,753 - INFO - [API] Created new item: esp_dht22_h
+2026-01-19 06:38:01,753 - INFO - [ITEM] Created: esp_dht22_h (Switch) - Successfully created item
+2026-01-19 06:38:01,755 - INFO - [API] Created new item: temp
+2026-01-19 06:38:01,756 - INFO - [ITEM] Created: temp (Number) - Successfully created item
+2026-01-19 06:38:01,756 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:38:01,756 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:38:01,756 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:38:01,756 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:38:01,756 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:38:01,756 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:38:01,757 - INFO - 
+--- Creating 3 Rules ---
+2026-01-19 06:38:01,761 - INFO -   [API] Created new rule: default_Convert_Temp_CtoF_1
+2026-01-19 06:38:01,761 - INFO - [RULE] Created: default_Convert_Temp_CtoF_1 (Convert_Temp_CtoF) - Successfully created rule
+2026-01-19 06:38:01,764 - INFO -   [API] Created new rule: default_Average_Temperature_2
+2026-01-19 06:38:01,765 - INFO - [RULE] Created: default_Average_Temperature_2 (Average_Temperature) - Successfully created rule
+2026-01-19 06:38:01,768 - INFO -   [API] Created new rule: default_Flux_BLE_dimmer_3
+2026-01-19 06:38:01,768 - INFO - [RULE] Created: default_Flux_BLE_dimmer_3 (Flux_BLE_dimmer) - Successfully created rule
+2026-01-19 06:38:01,769 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:38:01,769 - INFO - Execution completed at 2026-01-19 06:38:01.769153
+2026-01-19 06:38:01,769 - INFO - Total duration: 15.28 seconds
+2026-01-19 06:38:01,769 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:38:01,769 - INFO - Items Created: 9
+2026-01-19 06:38:01,769 - INFO - Items Updated: 0
+2026-01-19 06:38:01,769 - INFO - Rules Created: 3
+2026-01-19 06:38:01,769 - INFO - Rules Skipped: 0
+2026-01-19 06:38:01,769 - INFO - Bindings Installed: 0
+2026-01-19 06:38:01,769 - INFO - Bindings Failed: 0
+2026-01-19 06:38:01,769 - INFO - Bindings Not Installable: 1
+2026-01-19 06:38:01,769 - INFO - Errors: 1
+2026-01-19 06:38:01,769 - INFO - Success Rate: 92.31%
+2026-01-19 06:38:01,770 - INFO - 
+All logs saved to: shared_data/20260119_063746_regex_openhab-config-jessie-master
+2026-01-19 06:38:01,770 - INFO - Created completion marker: shared_data/20260119_063746_regex_openhab-config-jessie-master/complete.txt

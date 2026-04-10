@@ -1,0 +1,27 @@
+SUMMARY
+App Name,MyOpenHabConfig-master_2
+Experiment Mode,regex
+Execution Folder,20260119_061732_regex_MyOpenHabConfig-master_2
+Total Expected,4
+Total Created,4
+Correctly Created,2
+Misconfigured,2
+Missing,0
+Extra,0
+Accuracy (%),50.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+fabse_phone_shake,Switch,
+Scene_General,Number,Heimkino
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Light_2DDiffusor_Links,Dimmer,Number,Type mismatch
+Light_2DDiffusor_Links_hw,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

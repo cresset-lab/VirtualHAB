@@ -1,0 +1,535 @@
+2026-01-21 08:26:18,391 - INFO - Execution started at 2026-01-21 08:26:18.391712
+2026-01-21 08:26:18,391 - INFO - Output directory: shared_data/20260121_082618_gemini_openhab2-master_5
+2026-01-21 08:26:18,392 - INFO - Output directory: shared_data/20260121_082618_gemini_openhab2-master_5
+2026-01-21 08:26:18,392 - INFO - === Experiment Configuration ===
+2026-01-21 08:26:18,392 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:26:18,392 - INFO - USE_GEMINI: True
+2026-01-21 08:26:18,392 - INFO - ================================
+2026-01-21 08:26:18,392 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:26:18,392 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:26:18,395 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:26:21,397 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:26:24,410 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:26:27,488 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:26:30,508 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:26:33,558 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:26:36,573 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:26:39,580 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:26:42,601 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:26:45,614 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:26:48,628 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:26:51,648 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:26:54,678 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:26:57,692 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:27:00,706 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:27:03,721 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:27:06,735 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:27:09,750 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:27:12,767 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:27:15,779 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:27:18,786 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 08:27:18,787 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:27:18,787 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:27:18,787 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:27:18,788 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:27:18,847 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:27:18,847 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 08:27:18,858 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:27:18,858 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 08:27:18,858 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:27:18,858 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:27:18,861 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:27:18,861 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 08:27:18,861 - INFO - No items to delete.
+2026-01-21 08:27:18,862 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:27:18,863 - INFO - 
+--- Extracting Items from 12 Rule Files ---
+2026-01-21 08:27:18,863 - INFO - [Gemini Mode] Using Gemini API to extract items from 12 rule files
+2026-01-21 08:28:30,026 - INFO - [Extraction Complete] Found 159 items
+2026-01-21 08:28:30,027 - INFO - 
+--- Creating 159 Items ---
+2026-01-21 08:28:30,157 - INFO - [API] Created new item: SmokeDetector
+2026-01-21 08:28:30,158 - INFO - [ITEM] Created: SmokeDetector (String) - Successfully created item
+2026-01-21 08:28:30,166 - INFO - [API] Created new item: My_Status
+2026-01-21 08:28:30,166 - INFO - [ITEM] Created: My_Status (Number) - Successfully created item
+2026-01-21 08:28:30,171 - INFO - [API] Created new item: Light_Kamer
+2026-01-21 08:28:30,172 - INFO - [ITEM] Created: Light_Kamer (Dimmer) - Successfully created item
+2026-01-21 08:28:30,176 - INFO - [API] Created new item: Light_Eetkamer
+2026-01-21 08:28:30,176 - INFO - [ITEM] Created: Light_Eetkamer (Dimmer) - Successfully created item
+2026-01-21 08:28:30,180 - INFO - [API] Created new item: Light_Read
+2026-01-21 08:28:30,180 - INFO - [ITEM] Created: Light_Read (Switch) - Successfully created item
+2026-01-21 08:28:30,185 - INFO - [API] Created new item: Light_Computer
+2026-01-21 08:28:30,186 - INFO - [ITEM] Created: Light_Computer (Switch) - Successfully created item
+2026-01-21 08:28:30,189 - INFO - [API] Created new item: Light_Hal
+2026-01-21 08:28:30,189 - INFO - [ITEM] Created: Light_Hal (Dimmer) - Successfully created item
+2026-01-21 08:28:30,193 - INFO - [API] Created new item: Light_Slaapkamer
+2026-01-21 08:28:30,194 - INFO - [ITEM] Created: Light_Slaapkamer (Dimmer) - Successfully created item
+2026-01-21 08:28:30,200 - INFO - [API] Created new item: Network_TV
+2026-01-21 08:28:30,201 - INFO - [ITEM] Created: Network_TV (Switch) - Successfully created item
+2026-01-21 08:28:30,206 - INFO - [API] Created new item: Security_Alarm
+2026-01-21 08:28:30,207 - INFO - [ITEM] Created: Security_Alarm (Switch) - Successfully created item
+2026-01-21 08:28:30,211 - INFO - [API] Created new item: Light_Kamer_Colour
+2026-01-21 08:28:30,212 - INFO - [ITEM] Created: Light_Kamer_Colour (Color) - Successfully created item
+2026-01-21 08:28:30,216 - INFO - [API] Created new item: Light_Eetkamer_Colour
+2026-01-21 08:28:30,216 - INFO - [ITEM] Created: Light_Eetkamer_Colour (Color) - Successfully created item
+2026-01-21 08:28:30,220 - INFO - [API] Created new item: Remote_Light
+2026-01-21 08:28:30,220 - INFO - [ITEM] Created: Remote_Light (Switch) - Successfully created item
+2026-01-21 08:28:30,225 - INFO - [API] Created new item: Light_Master
+2026-01-21 08:28:30,226 - INFO - [ITEM] Created: Light_Master (Dimmer) - Successfully created item
+2026-01-21 08:28:30,229 - INFO - [API] Created new item: Remote_Vol
+2026-01-21 08:28:30,230 - INFO - [ITEM] Created: Remote_Vol (Switch) - Successfully created item
+2026-01-21 08:28:30,233 - INFO - [API] Created new item: AV_Volume
+2026-01-21 08:28:30,234 - INFO - [ITEM] Created: AV_Volume (Dimmer) - Successfully created item
+2026-01-21 08:28:30,238 - INFO - [API] Created new item: Remote_Kodi
+2026-01-21 08:28:30,240 - INFO - [ITEM] Created: Remote_Kodi (Switch) - Successfully created item
+2026-01-21 08:28:30,245 - INFO - [API] Created new item: Kodi_Status
+2026-01-21 08:28:30,245 - INFO - [ITEM] Created: Kodi_Status (String) - Successfully created item
+2026-01-21 08:28:30,251 - INFO - [API] Created new item: Remote_KodiNext
+2026-01-21 08:28:30,252 - INFO - [ITEM] Created: Remote_KodiNext (Switch) - Successfully created item
+2026-01-21 08:28:30,256 - INFO - [API] Created new item: timeoutCounterPhone
+2026-01-21 08:28:30,256 - INFO - [ITEM] Created: timeoutCounterPhone (Number) - Successfully created item
+2026-01-21 08:28:30,297 - INFO - [API] Updated existing item: My_Status
+2026-01-21 08:28:30,297 - INFO - [ITEM] Updated: My_Status (Number) - Successfully updated item
+2026-01-21 08:28:30,301 - INFO - [API] Created new item: Phone_State
+2026-01-21 08:28:30,302 - INFO - [ITEM] Created: Phone_State (String) - Successfully created item
+2026-01-21 08:28:30,305 - INFO - [API] Created new item: Phone_HB
+2026-01-21 08:28:30,306 - INFO - [ITEM] Created: Phone_HB (String) - Successfully created item
+2026-01-21 08:28:30,310 - INFO - [API] Updated existing item: Security_Alarm
+2026-01-21 08:28:30,310 - INFO - [ITEM] Updated: Security_Alarm (Switch) - Successfully updated item
+2026-01-21 08:28:30,314 - INFO - [API] Updated existing item: Light_Slaapkamer
+2026-01-21 08:28:30,314 - INFO - [ITEM] Updated: Light_Slaapkamer (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,318 - INFO - [API] Created new item: My_Tomorrow
+2026-01-21 08:28:30,318 - INFO - [ITEM] Created: My_Tomorrow (Number) - Successfully created item
+2026-01-21 08:28:30,325 - INFO - [API] Created new item: My_Alarm_Enabled
+2026-01-21 08:28:30,325 - INFO - [ITEM] Created: My_Alarm_Enabled (Switch) - Successfully created item
+2026-01-21 08:28:30,329 - INFO - [API] Created new item: My_Alarm_Hour
+2026-01-21 08:28:30,329 - INFO - [ITEM] Created: My_Alarm_Hour (Number) - Successfully created item
+2026-01-21 08:28:30,332 - INFO - [API] Created new item: My_Alarm_Minute
+2026-01-21 08:28:30,333 - INFO - [ITEM] Created: My_Alarm_Minute (Number) - Successfully created item
+2026-01-21 08:28:30,336 - INFO - [API] Created new item: My_Today
+2026-01-21 08:28:30,336 - INFO - [ITEM] Created: My_Today (String) - Successfully created item
+2026-01-21 08:28:30,340 - INFO - [API] Created new item: My_PlanTue
+2026-01-21 08:28:30,340 - INFO - [ITEM] Created: My_PlanTue (String) - Successfully created item
+2026-01-21 08:28:30,344 - INFO - [API] Created new item: My_PlanWed
+2026-01-21 08:28:30,345 - INFO - [ITEM] Created: My_PlanWed (String) - Successfully created item
+2026-01-21 08:28:30,348 - INFO - [API] Created new item: My_PlanThu
+2026-01-21 08:28:30,348 - INFO - [ITEM] Created: My_PlanThu (String) - Successfully created item
+2026-01-21 08:28:30,352 - INFO - [API] Created new item: My_PlanFri
+2026-01-21 08:28:30,352 - INFO - [ITEM] Created: My_PlanFri (String) - Successfully created item
+2026-01-21 08:28:30,361 - INFO - [API] Created new item: My_PlanSat
+2026-01-21 08:28:30,361 - INFO - [ITEM] Created: My_PlanSat (String) - Successfully created item
+2026-01-21 08:28:30,368 - INFO - [API] Created new item: My_PlanSun
+2026-01-21 08:28:30,369 - INFO - [ITEM] Created: My_PlanSun (String) - Successfully created item
+2026-01-21 08:28:30,373 - INFO - [API] Created new item: My_PlanMon
+2026-01-21 08:28:30,373 - INFO - [ITEM] Created: My_PlanMon (String) - Successfully created item
+2026-01-21 08:28:30,377 - INFO - [API] Created new item: Kodi_Type
+2026-01-21 08:28:30,377 - INFO - [ITEM] Created: Kodi_Type (String) - Successfully created item
+2026-01-21 08:28:30,381 - INFO - [API] Created new item: My_Scene
+2026-01-21 08:28:30,382 - INFO - [ITEM] Created: My_Scene (Number) - Successfully created item
+2026-01-21 08:28:30,386 - INFO - [API] Created new item: Network_Desktop
+2026-01-21 08:28:30,386 - INFO - [ITEM] Created: Network_Desktop (Switch) - Successfully created item
+2026-01-21 08:28:30,391 - INFO - [API] Updated existing item: AV_Volume
+2026-01-21 08:28:30,391 - INFO - [ITEM] Updated: AV_Volume (Number) - Successfully updated item
+2026-01-21 08:28:30,395 - INFO - [API] Created new item: Media_Subwoofer
+2026-01-21 08:28:30,396 - INFO - [ITEM] Created: Media_Subwoofer (Switch) - Successfully created item
+2026-01-21 08:28:30,399 - INFO - [API] Created new item: Config_Media
+2026-01-21 08:28:30,400 - INFO - [ITEM] Created: Config_Media (Switch) - Successfully created item
+2026-01-21 08:28:30,403 - INFO - [API] Created new item: Config_Light
+2026-01-21 08:28:30,403 - INFO - [ITEM] Created: Config_Light (Switch) - Successfully created item
+2026-01-21 08:28:30,408 - INFO - [API] Updated existing item: Light_Master
+2026-01-21 08:28:30,409 - INFO - [ITEM] Updated: Light_Master (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,412 - INFO - [API] Created new item: Network_Smartphone
+2026-01-21 08:28:30,413 - INFO - [ITEM] Created: Network_Smartphone (Switch) - Successfully created item
+2026-01-21 08:28:30,417 - INFO - [API] Created new item: CV_Setpoint
+2026-01-21 08:28:30,417 - INFO - [ITEM] Created: CV_Setpoint (Number) - Successfully created item
+2026-01-21 08:28:30,424 - INFO - [API] Created new item: CV_TempAway
+2026-01-21 08:28:30,425 - INFO - [ITEM] Created: CV_TempAway (Number) - Successfully created item
+2026-01-21 08:28:30,429 - INFO - [API] Created new item: Config_Thermostat
+2026-01-21 08:28:30,430 - INFO - [ITEM] Created: Config_Thermostat (Switch) - Successfully created item
+2026-01-21 08:28:30,434 - INFO - [API] Updated existing item: My_Status
+2026-01-21 08:28:30,435 - INFO - [ITEM] Updated: My_Status (Number) - Successfully updated item
+2026-01-21 08:28:30,439 - INFO - [API] Created new item: CV_TempHome
+2026-01-21 08:28:30,439 - INFO - [ITEM] Created: CV_TempHome (Number) - Successfully created item
+2026-01-21 08:28:30,442 - INFO - [API] Created new item: CV_SStart_Enabled
+2026-01-21 08:28:30,442 - INFO - [ITEM] Created: CV_SStart_Enabled (Switch) - Successfully created item
+2026-01-21 08:28:30,446 - INFO - [API] Created new item: CV_SStart_Hour
+2026-01-21 08:28:30,446 - INFO - [ITEM] Created: CV_SStart_Hour (Number) - Successfully created item
+2026-01-21 08:28:30,452 - INFO - [API] Created new item: CV_SStart_Min
+2026-01-21 08:28:30,452 - INFO - [ITEM] Created: CV_SStart_Min (Number) - Successfully created item
+2026-01-21 08:28:30,456 - INFO - [API] Created new item: CV_TempMorning
+2026-01-21 08:28:30,456 - INFO - [ITEM] Created: CV_TempMorning (Number) - Successfully created item
+2026-01-21 08:28:30,459 - INFO - [API] Updated existing item: My_Today
+2026-01-21 08:28:30,459 - INFO - [ITEM] Updated: My_Today (Number) - Successfully updated item
+2026-01-21 08:28:30,462 - INFO - [API] Created new item: CV_SStart_Setpoint
+2026-01-21 08:28:30,463 - INFO - [ITEM] Created: CV_SStart_Setpoint (Number) - Successfully created item
+2026-01-21 08:28:30,466 - INFO - [API] Created new item: CV_TempEvening
+2026-01-21 08:28:30,466 - INFO - [ITEM] Created: CV_TempEvening (Number) - Successfully created item
+2026-01-21 08:28:30,475 - INFO - [API] Updated existing item: Light_Master
+2026-01-21 08:28:30,475 - INFO - [ITEM] Updated: Light_Master (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,480 - INFO - [API] Updated existing item: Config_Light
+2026-01-21 08:28:30,480 - INFO - [ITEM] Updated: Config_Light (Switch) - Successfully updated item
+2026-01-21 08:28:30,483 - INFO - [API] Updated existing item: My_Alarm_Hour
+2026-01-21 08:28:30,484 - INFO - [ITEM] Updated: My_Alarm_Hour (Number) - Successfully updated item
+2026-01-21 08:28:30,487 - INFO - [API] Updated existing item: My_Alarm_Minute
+2026-01-21 08:28:30,487 - INFO - [ITEM] Updated: My_Alarm_Minute (Number) - Successfully updated item
+2026-01-21 08:28:30,491 - INFO - [API] Updated existing item: My_Status
+2026-01-21 08:28:30,491 - INFO - [ITEM] Updated: My_Status (Number) - Successfully updated item
+2026-01-21 08:28:30,494 - INFO - [API] Updated existing item: My_Alarm_Enabled
+2026-01-21 08:28:30,494 - INFO - [ITEM] Updated: My_Alarm_Enabled (Switch) - Successfully updated item
+2026-01-21 08:28:30,500 - INFO - [API] Updated existing item: Light_Slaapkamer
+2026-01-21 08:28:30,501 - INFO - [ITEM] Updated: Light_Slaapkamer (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,507 - INFO - [API] Created new item: Elevation
+2026-01-21 08:28:30,507 - INFO - [ITEM] Created: Elevation (Number) - Successfully created item
+2026-01-21 08:28:30,511 - INFO - [API] Created new item: Weather_Clouds
+2026-01-21 08:28:30,511 - INFO - [ITEM] Created: Weather_Clouds (Number) - Successfully created item
+2026-01-21 08:28:30,514 - INFO - [API] Updated existing item: My_Scene
+2026-01-21 08:28:30,514 - INFO - [ITEM] Updated: My_Scene (Number) - Successfully updated item
+2026-01-21 08:28:30,517 - INFO - [API] Created new item: Config_All
+2026-01-21 08:28:30,518 - INFO - [ITEM] Created: Config_All (Switch) - Successfully created item
+2026-01-21 08:28:30,521 - INFO - [API] Updated existing item: Config_Light
+2026-01-21 08:28:30,522 - INFO - [ITEM] Updated: Config_Light (Switch) - Successfully updated item
+2026-01-21 08:28:30,525 - INFO - [API] Created new item: Config_Standby
+2026-01-21 08:28:30,525 - INFO - [ITEM] Created: Config_Standby (Switch) - Successfully created item
+2026-01-21 08:28:30,529 - INFO - [API] Updated existing item: Config_Thermostat
+2026-01-21 08:28:30,530 - INFO - [ITEM] Updated: Config_Thermostat (Switch) - Successfully updated item
+2026-01-21 08:28:30,535 - INFO - [API] Updated existing item: Config_Media
+2026-01-21 08:28:30,535 - INFO - [ITEM] Updated: Config_Media (Switch) - Successfully updated item
+2026-01-21 08:28:30,539 - INFO - [API] Created new item: Config_Other
+2026-01-21 08:28:30,540 - INFO - [ITEM] Created: Config_Other (Switch) - Successfully created item
+2026-01-21 08:28:30,543 - INFO - [API] Created new item: kodiWasPlaying
+2026-01-21 08:28:30,544 - INFO - [ITEM] Created: kodiWasPlaying (Number) - Successfully created item
+2026-01-21 08:28:30,547 - INFO - [API] Updated existing item: Kodi_Status
+2026-01-21 08:28:30,547 - INFO - [ITEM] Updated: Kodi_Status (String) - Successfully updated item
+2026-01-21 08:28:30,550 - INFO - [API] Updated existing item: Config_Media
+2026-01-21 08:28:30,551 - INFO - [ITEM] Updated: Config_Media (Switch) - Successfully updated item
+2026-01-21 08:28:30,557 - INFO - [API] Created new item: AV_Source
+2026-01-21 08:28:30,557 - INFO - [ITEM] Created: AV_Source (Number) - Successfully created item
+2026-01-21 08:28:30,560 - INFO - [API] Created new item: AV_Power
+2026-01-21 08:28:30,561 - INFO - [ITEM] Created: AV_Power (Switch) - Successfully created item
+2026-01-21 08:28:30,564 - INFO - [API] Updated existing item: Kodi_Type
+2026-01-21 08:28:30,564 - INFO - [ITEM] Updated: Kodi_Type (String) - Successfully updated item
+2026-01-21 08:28:30,567 - INFO - [API] Updated existing item: AV_Volume
+2026-01-21 08:28:30,567 - INFO - [ITEM] Updated: AV_Volume (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,573 - INFO - [API] Updated existing item: Phone_State
+2026-01-21 08:28:30,574 - INFO - [ITEM] Updated: Phone_State (String) - Successfully updated item
+2026-01-21 08:28:30,577 - INFO - [API] Created new item: AV_Mute
+2026-01-21 08:28:30,577 - INFO - [ITEM] Created: AV_Mute (Switch) - Successfully created item
+2026-01-21 08:28:30,580 - INFO - [API] Created new item: Doorbell_Sound
+2026-01-21 08:28:30,581 - INFO - [ITEM] Created: Doorbell_Sound (String) - Successfully created item
+2026-01-21 08:28:30,588 - INFO - [API] Created new item: Doorbell
+2026-01-21 08:28:30,588 - INFO - [ITEM] Created: Doorbell (Switch) - Successfully created item
+2026-01-21 08:28:30,592 - INFO - [API] Updated existing item: Config_Light
+2026-01-21 08:28:30,592 - INFO - [ITEM] Updated: Config_Light (Switch) - Successfully updated item
+2026-01-21 08:28:30,595 - INFO - [API] Updated existing item: Light_Master
+2026-01-21 08:28:30,595 - INFO - [ITEM] Updated: Light_Master (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,598 - INFO - [API] Updated existing item: Light_Hal
+2026-01-21 08:28:30,599 - INFO - [ITEM] Updated: Light_Hal (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,602 - INFO - [API] Created new item: Weather_Temperature
+2026-01-21 08:28:30,602 - INFO - [ITEM] Created: Weather_Temperature (Number) - Successfully created item
+2026-01-21 08:28:30,606 - INFO - [API] Created new item: Weather_Temperature_Str
+2026-01-21 08:28:30,606 - INFO - [ITEM] Created: Weather_Temperature_Str (String) - Successfully created item
+2026-01-21 08:28:30,612 - INFO - [API] Created new item: Weather_Temperature_Max
+2026-01-21 08:28:30,612 - INFO - [ITEM] Created: Weather_Temperature_Max (Number) - Successfully created item
+2026-01-21 08:28:30,618 - INFO - [API] Created new item: Weather_Temperature_Max_Str
+2026-01-21 08:28:30,618 - INFO - [ITEM] Created: Weather_Temperature_Max_Str (String) - Successfully created item
+2026-01-21 08:28:30,623 - INFO - [API] Created new item: Weather_Temperature_Min
+2026-01-21 08:28:30,624 - INFO - [ITEM] Created: Weather_Temperature_Min (Number) - Successfully created item
+2026-01-21 08:28:30,628 - INFO - [API] Created new item: Weather_Temperature_Min_Str
+2026-01-21 08:28:30,628 - INFO - [ITEM] Created: Weather_Temperature_Min_Str (String) - Successfully created item
+2026-01-21 08:28:30,632 - INFO - [API] Created new item: Weather_Wind_Speed
+2026-01-21 08:28:30,632 - INFO - [ITEM] Created: Weather_Wind_Speed (Number) - Successfully created item
+2026-01-21 08:28:30,635 - INFO - [API] Created new item: Weather_Wind_Speed_Str
+2026-01-21 08:28:30,636 - INFO - [ITEM] Created: Weather_Wind_Speed_Str (String) - Successfully created item
+2026-01-21 08:28:30,639 - INFO - [API] Created new item: Weather_Humidity
+2026-01-21 08:28:30,639 - INFO - [ITEM] Created: Weather_Humidity (Number) - Successfully created item
+2026-01-21 08:28:30,643 - INFO - [API] Created new item: Weather_Humidity_Str
+2026-01-21 08:28:30,644 - INFO - [ITEM] Created: Weather_Humidity_Str (String) - Successfully created item
+2026-01-21 08:28:30,648 - INFO - [API] Created new item: Weather_Pressure
+2026-01-21 08:28:30,648 - INFO - [ITEM] Created: Weather_Pressure (Number) - Successfully created item
+2026-01-21 08:28:30,652 - INFO - [API] Created new item: Weather_Pressure_Str
+2026-01-21 08:28:30,653 - INFO - [ITEM] Created: Weather_Pressure_Str (String) - Successfully created item
+2026-01-21 08:28:30,658 - INFO - [API] Updated existing item: Weather_Clouds
+2026-01-21 08:28:30,659 - INFO - [ITEM] Updated: Weather_Clouds (Number) - Successfully updated item
+2026-01-21 08:28:30,663 - INFO - [API] Created new item: Weather_Clouds_Str
+2026-01-21 08:28:30,664 - INFO - [ITEM] Created: Weather_Clouds_Str (String) - Successfully created item
+2026-01-21 08:28:30,668 - INFO - [API] Created new item: Weather_StreetTemperature
+2026-01-21 08:28:30,668 - INFO - [ITEM] Created: Weather_StreetTemperature (Number) - Successfully created item
+2026-01-21 08:28:30,673 - INFO - [API] Created new item: Weather_StreetTemperature_Str
+2026-01-21 08:28:30,673 - INFO - [ITEM] Created: Weather_StreetTemperature_Str (String) - Successfully created item
+2026-01-21 08:28:30,678 - INFO - [API] Created new item: Weather_StreetHumidity
+2026-01-21 08:28:30,679 - INFO - [ITEM] Created: Weather_StreetHumidity (Number) - Successfully created item
+2026-01-21 08:28:30,683 - INFO - [API] Created new item: Weather_StreetHumidity_Str
+2026-01-21 08:28:30,683 - INFO - [ITEM] Created: Weather_StreetHumidity_Str (String) - Successfully created item
+2026-01-21 08:28:30,689 - INFO - [API] Created new item: Inside_Temperature
+2026-01-21 08:28:30,689 - INFO - [ITEM] Created: Inside_Temperature (Number) - Successfully created item
+2026-01-21 08:28:30,694 - INFO - [API] Created new item: Inside_Temperature_Str
+2026-01-21 08:28:30,694 - INFO - [ITEM] Created: Inside_Temperature_Str (String) - Successfully created item
+2026-01-21 08:28:30,698 - INFO - [API] Created new item: Inside_Humidity
+2026-01-21 08:28:30,698 - INFO - [ITEM] Created: Inside_Humidity (Number) - Successfully created item
+2026-01-21 08:28:30,702 - INFO - [API] Created new item: Inside_Humidity_Str
+2026-01-21 08:28:30,702 - INFO - [ITEM] Created: Inside_Humidity_Str (String) - Successfully created item
+2026-01-21 08:28:30,708 - INFO - [API] Created new item: CV_Temperature
+2026-01-21 08:28:30,708 - INFO - [ITEM] Created: CV_Temperature (Number) - Successfully created item
+2026-01-21 08:28:30,714 - INFO - [API] Created new item: CV_Temperature_Str
+2026-01-21 08:28:30,715 - INFO - [ITEM] Created: CV_Temperature_Str (String) - Successfully created item
+2026-01-21 08:28:30,720 - INFO - [API] Created new item: Sunrise_Time
+2026-01-21 08:28:30,720 - INFO - [ITEM] Created: Sunrise_Time (DateTime) - Successfully created item
+2026-01-21 08:28:30,724 - INFO - [API] Created new item: Sunrise_Time_Str
+2026-01-21 08:28:30,724 - INFO - [ITEM] Created: Sunrise_Time_Str (String) - Successfully created item
+2026-01-21 08:28:30,729 - INFO - [API] Created new item: Sunset_Time
+2026-01-21 08:28:30,729 - INFO - [ITEM] Created: Sunset_Time (DateTime) - Successfully created item
+2026-01-21 08:28:30,732 - INFO - [API] Created new item: Sunset_Time_Str
+2026-01-21 08:28:30,733 - INFO - [ITEM] Created: Sunset_Time_Str (String) - Successfully created item
+2026-01-21 08:28:30,738 - INFO - [API] Created new item: Server_CPUCombined
+2026-01-21 08:28:30,738 - INFO - [ITEM] Created: Server_CPUCombined (Number) - Successfully created item
+2026-01-21 08:28:30,742 - INFO - [API] Created new item: Server_CPUCombined_Str
+2026-01-21 08:28:30,743 - INFO - [ITEM] Created: Server_CPUCombined_Str (String) - Successfully created item
+2026-01-21 08:28:30,746 - INFO - [API] Created new item: Server_RamUsed
+2026-01-21 08:28:30,746 - INFO - [ITEM] Created: Server_RamUsed (Number) - Successfully created item
+2026-01-21 08:28:30,749 - INFO - [API] Created new item: Server_RamUsed_Str
+2026-01-21 08:28:30,750 - INFO - [ITEM] Created: Server_RamUsed_Str (String) - Successfully created item
+2026-01-21 08:28:30,753 - INFO - [API] Updated existing item: Network_Desktop
+2026-01-21 08:28:30,753 - INFO - [ITEM] Updated: Network_Desktop (Switch) - Successfully updated item
+2026-01-21 08:28:30,756 - INFO - [API] Updated existing item: My_Status
+2026-01-21 08:28:30,756 - INFO - [ITEM] Updated: My_Status (Number) - Successfully updated item
+2026-01-21 08:28:30,759 - INFO - [API] Created new item: Meter_Submit
+2026-01-21 08:28:30,759 - INFO - [ITEM] Created: Meter_Submit (Switch) - Successfully created item
+2026-01-21 08:28:30,762 - INFO - [API] Created new item: Meter_ELLaag
+2026-01-21 08:28:30,762 - INFO - [ITEM] Created: Meter_ELLaag (Number) - Successfully created item
+2026-01-21 08:28:30,765 - INFO - [API] Created new item: Meter_ELHoog
+2026-01-21 08:28:30,765 - INFO - [ITEM] Created: Meter_ELHoog (Number) - Successfully created item
+2026-01-21 08:28:30,768 - INFO - [API] Created new item: Meter_Gas
+2026-01-21 08:28:30,768 - INFO - [ITEM] Created: Meter_Gas (Number) - Successfully created item
+2026-01-21 08:28:30,770 - INFO - [API] Created new item: Meter_GasDecimal
+2026-01-21 08:28:30,771 - INFO - [ITEM] Created: Meter_GasDecimal (Number) - Successfully created item
+2026-01-21 08:28:30,776 - INFO - [API] Created new item: Meter_Water
+2026-01-21 08:28:30,777 - INFO - [ITEM] Created: Meter_Water (Number) - Successfully created item
+2026-01-21 08:28:30,780 - INFO - [API] Created new item: Meter_ELLaagDag
+2026-01-21 08:28:30,780 - INFO - [ITEM] Created: Meter_ELLaagDag (Number) - Successfully created item
+2026-01-21 08:28:30,783 - INFO - [API] Created new item: Meter_ELHoogDag
+2026-01-21 08:28:30,784 - INFO - [ITEM] Created: Meter_ELHoogDag (Number) - Successfully created item
+2026-01-21 08:28:30,786 - INFO - [API] Created new item: Meter_ELTotaal
+2026-01-21 08:28:30,787 - INFO - [ITEM] Created: Meter_ELTotaal (Number) - Successfully created item
+2026-01-21 08:28:30,790 - INFO - [API] Created new item: Meter_ELTotaalDag
+2026-01-21 08:28:30,790 - INFO - [ITEM] Created: Meter_ELTotaalDag (Number) - Successfully created item
+2026-01-21 08:28:30,793 - INFO - [API] Created new item: Meter_GasTotaal
+2026-01-21 08:28:30,793 - INFO - [ITEM] Created: Meter_GasTotaal (Number) - Successfully created item
+2026-01-21 08:28:30,796 - INFO - [API] Created new item: Meter_GasDag
+2026-01-21 08:28:30,796 - INFO - [ITEM] Created: Meter_GasDag (Number) - Successfully created item
+2026-01-21 08:28:30,799 - INFO - [API] Created new item: Meter_WaterDag
+2026-01-21 08:28:30,799 - INFO - [ITEM] Created: Meter_WaterDag (Number) - Successfully created item
+2026-01-21 08:28:30,803 - INFO - [API] Updated existing item: CV_Temperature
+2026-01-21 08:28:30,803 - INFO - [ITEM] Updated: CV_Temperature (Number) - Successfully updated item
+2026-01-21 08:28:30,806 - INFO - [API] Updated existing item: Weather_Temperature
+2026-01-21 08:28:30,806 - INFO - [ITEM] Updated: Weather_Temperature (Number) - Successfully updated item
+2026-01-21 08:28:30,809 - INFO - [API] Created new item: Meter_GraaddagDag
+2026-01-21 08:28:30,809 - INFO - [ITEM] Created: Meter_GraaddagDag (Number) - Successfully created item
+2026-01-21 08:28:30,812 - INFO - [API] Created new item: Meter_GasdagDag
+2026-01-21 08:28:30,812 - INFO - [ITEM] Created: Meter_GasdagDag (Number) - Successfully created item
+2026-01-21 08:28:30,815 - INFO - [API] Created new item: Rule_State
+2026-01-21 08:28:30,815 - INFO - [ITEM] Created: Rule_State (Switch) - Successfully created item
+2026-01-21 08:28:30,818 - INFO - [API] Updated existing item: My_Status
+2026-01-21 08:28:30,818 - INFO - [ITEM] Updated: My_Status (Number) - Successfully updated item
+2026-01-21 08:28:30,821 - INFO - [API] Updated existing item: Phone_HB
+2026-01-21 08:28:30,822 - INFO - [ITEM] Updated: Phone_HB (String) - Successfully updated item
+2026-01-21 08:28:30,825 - INFO - [API] Updated existing item: Phone_State
+2026-01-21 08:28:30,825 - INFO - [ITEM] Updated: Phone_State (String) - Successfully updated item
+2026-01-21 08:28:30,828 - INFO - [API] Updated existing item: Kodi_Status
+2026-01-21 08:28:30,828 - INFO - [ITEM] Updated: Kodi_Status (String) - Successfully updated item
+2026-01-21 08:28:30,835 - INFO - [API] Updated existing item: Meter_Submit
+2026-01-21 08:28:30,836 - INFO - [ITEM] Updated: Meter_Submit (Switch) - Successfully updated item
+2026-01-21 08:28:30,839 - INFO - [API] Updated existing item: Light_Master
+2026-01-21 08:28:30,839 - INFO - [ITEM] Updated: Light_Master (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,842 - INFO - [API] Created new item: VoiceCommand
+2026-01-21 08:28:30,843 - INFO - [ITEM] Created: VoiceCommand (String) - Successfully created item
+2026-01-21 08:28:30,847 - INFO - [API] Updated existing item: Light_Slaapkamer
+2026-01-21 08:28:30,847 - INFO - [ITEM] Updated: Light_Slaapkamer (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,851 - INFO - [API] Updated existing item: Light_Kamer
+2026-01-21 08:28:30,851 - INFO - [ITEM] Updated: Light_Kamer (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,855 - INFO - [API] Updated existing item: Light_Read
+2026-01-21 08:28:30,855 - INFO - [ITEM] Updated: Light_Read (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,858 - INFO - [API] Updated existing item: Light_Computer
+2026-01-21 08:28:30,859 - INFO - [ITEM] Updated: Light_Computer (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,862 - INFO - [API] Updated existing item: Light_Hal
+2026-01-21 08:28:30,863 - INFO - [ITEM] Updated: Light_Hal (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,866 - INFO - [API] Updated existing item: Light_Master
+2026-01-21 08:28:30,866 - INFO - [ITEM] Updated: Light_Master (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,869 - INFO - [API] Updated existing item: AV_Mute
+2026-01-21 08:28:30,869 - INFO - [ITEM] Updated: AV_Mute (Switch) - Successfully updated item
+2026-01-21 08:28:30,873 - INFO - [API] Updated existing item: AV_Volume
+2026-01-21 08:28:30,873 - INFO - [ITEM] Updated: AV_Volume (Dimmer) - Successfully updated item
+2026-01-21 08:28:30,876 - INFO - [API] Updated existing item: AV_Power
+2026-01-21 08:28:30,877 - INFO - [ITEM] Updated: AV_Power (Switch) - Successfully updated item
+2026-01-21 08:28:30,879 - INFO - [API] Updated existing item: Media_Subwoofer
+2026-01-21 08:28:30,880 - INFO - [ITEM] Updated: Media_Subwoofer (Switch) - Successfully updated item
+2026-01-21 08:28:30,884 - INFO - [API] Updated existing item: CV_Setpoint
+2026-01-21 08:28:30,884 - INFO - [ITEM] Updated: CV_Setpoint (Number) - Successfully updated item
+2026-01-21 08:28:30,889 - INFO - [API] Created new item: TV_Power
+2026-01-21 08:28:30,889 - INFO - [ITEM] Created: TV_Power (Switch) - Successfully created item
+2026-01-21 08:28:30,889 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:28:30,893 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 08:28:30,893 - INFO -   - exec: Exec actions (executeCommandLine) (in 4 file(s))
+2026-01-21 08:28:30,893 - INFO - 
+--- Installing Bindings ---
+2026-01-21 08:28:30,894 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 08:28:30,894 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 08:28:30,897 - INFO - 
+--- Creating 67 Rules ---
+2026-01-21 08:28:30,909 - INFO -   [API] Created new rule: security_security_rookalarm_update_1
+2026-01-21 08:28:30,909 - INFO - [RULE] Created: security_security_rookalarm_update_1 (security rookalarm update) - Successfully created rule
+2026-01-21 08:28:30,915 - INFO -   [API] Created new rule: security_security_TV_stolen_2
+2026-01-21 08:28:30,916 - INFO - [RULE] Created: security_security_TV_stolen_2 (security TV stolen) - Successfully created rule
+2026-01-21 08:28:30,919 - INFO -   [API] Created new rule: remote_Remote_Lightremoteaan_1
+2026-01-21 08:28:30,920 - INFO - [RULE] Created: remote_Remote_Lightremoteaan_1 (Remote Light-remote-aan) - Successfully created rule
+2026-01-21 08:28:30,924 - INFO -   [API] Created new rule: remote_Remote_Volume_2
+2026-01-21 08:28:30,925 - INFO - [RULE] Created: remote_Remote_Volume_2 (Remote Volume) - Successfully created rule
+2026-01-21 08:28:30,931 - INFO -   [API] Created new rule: remote_Remote_Kodiremoteplay_3
+2026-01-21 08:28:30,932 - INFO - [RULE] Created: remote_Remote_Kodiremoteplay_3 (Remote Kodi-remote-play) - Successfully created rule
+2026-01-21 08:28:30,938 - INFO -   [API] Created new rule: remote_Remote_Kodiremotenext_4
+2026-01-21 08:28:30,939 - INFO - [RULE] Created: remote_Remote_Kodiremotenext_4 (Remote Kodi-remote-next) - Successfully created rule
+2026-01-21 08:28:30,943 - INFO -   [API] Created new rule: gerwin_My_timeout_times_1
+2026-01-21 08:28:30,943 - INFO - [RULE] Created: gerwin_My_timeout_times_1 (My timeout times) - Successfully created rule
+2026-01-21 08:28:30,947 - INFO -   [API] Created new rule: gerwin_My_Default_My_State_Change_2
+2026-01-21 08:28:30,948 - INFO - [RULE] Created: gerwin_My_Default_My_State_Change_2 (My Default My_State Change) - Successfully created rule
+2026-01-21 08:28:30,952 - INFO -   [API] Created new rule: gerwin_My_Default_Update_phone_2_3
+2026-01-21 08:28:30,952 - INFO - [RULE] Created: gerwin_My_Default_Update_phone_2_3 (My Default Update phone 2) - Successfully created rule
+2026-01-21 08:28:30,956 - INFO -   [API] Created new rule: gerwin_My_Default_Phone_heartbeat_4
+2026-01-21 08:28:30,956 - INFO - [RULE] Created: gerwin_My_Default_Phone_heartbeat_4 (My Default Phone heartbeat) - Successfully created rule
+2026-01-21 08:28:30,961 - INFO -   [API] Created new rule: gerwin_My_Default_Going_to_bed_probably_5
+2026-01-21 08:28:30,962 - INFO - [RULE] Created: gerwin_My_Default_Going_to_bed_probably_5 (My Default Going to bed probably) - Successfully created rule
+2026-01-21 08:28:30,965 - INFO -   [API] Created new rule: gerwin_My_Enable_Alarm_6
+2026-01-21 08:28:30,966 - INFO - [RULE] Created: gerwin_My_Enable_Alarm_6 (My Enable Alarm) - Successfully created rule
+2026-01-21 08:28:30,969 - INFO -   [API] Created new rule: gerwin_MY_Activeer_maandag_7
+2026-01-21 08:28:30,970 - INFO - [RULE] Created: gerwin_MY_Activeer_maandag_7 (MY Activeer maandag) - Successfully created rule
+2026-01-21 08:28:30,976 - INFO -   [API] Created new rule: gerwin_MY_Activeer_dinsdag_8
+2026-01-21 08:28:30,976 - INFO - [RULE] Created: gerwin_MY_Activeer_dinsdag_8 (MY Activeer dinsdag) - Successfully created rule
+2026-01-21 08:28:30,980 - INFO -   [API] Created new rule: gerwin_MY_Activeer_woensdag_9
+2026-01-21 08:28:30,982 - INFO - [RULE] Created: gerwin_MY_Activeer_woensdag_9 (MY Activeer woensdag) - Successfully created rule
+2026-01-21 08:28:30,986 - INFO -   [API] Created new rule: gerwin_MY_Activeer_donderdag_10
+2026-01-21 08:28:30,987 - INFO - [RULE] Created: gerwin_MY_Activeer_donderdag_10 (MY Activeer donderdag) - Successfully created rule
+2026-01-21 08:28:30,989 - INFO -   [API] Created new rule: gerwin_MY_Activeer_vrijdag_11
+2026-01-21 08:28:30,990 - INFO - [RULE] Created: gerwin_MY_Activeer_vrijdag_11 (MY Activeer vrijdag) - Successfully created rule
+2026-01-21 08:28:30,993 - INFO -   [API] Created new rule: gerwin_MY_Activeer_zaterdag_12
+2026-01-21 08:28:30,994 - INFO - [RULE] Created: gerwin_MY_Activeer_zaterdag_12 (MY Activeer zaterdag) - Successfully created rule
+2026-01-21 08:28:30,996 - INFO -   [API] Created new rule: gerwin_MY_Activeer_zondag_13
+2026-01-21 08:28:30,997 - INFO - [RULE] Created: gerwin_MY_Activeer_zondag_13 (MY Activeer zondag) - Successfully created rule
+2026-01-21 08:28:31,027 - INFO -   [API] Created new rule: gerwin_My_Media_type_changed_14
+2026-01-21 08:28:31,027 - INFO - [RULE] Created: gerwin_My_Media_type_changed_14 (My Media type changed) - Successfully created rule
+2026-01-21 08:28:31,032 - INFO -   [API] Created new rule: gerwin_My_Schene_changed_15
+2026-01-21 08:28:31,033 - INFO - [RULE] Created: gerwin_My_Schene_changed_15 (My Schene changed) - Successfully created rule
+2026-01-21 08:28:31,036 - INFO -   [API] Created new rule: gerwin_My_Default_Update_phone_16
+2026-01-21 08:28:31,037 - INFO - [RULE] Created: gerwin_My_Default_Update_phone_16 (My Default Update phone) - Successfully created rule
+2026-01-21 08:28:31,044 - INFO -   [API] Created new rule: climate_CV_CV_Update_1
+2026-01-21 08:28:31,045 - INFO - [RULE] Created: climate_CV_CV_Update_1 (CV CV_Update) - Successfully created rule
+2026-01-21 08:28:31,049 - INFO -   [API] Created new rule: climate_CV_Going_away_for_a_longer_time_2
+2026-01-21 08:28:31,050 - INFO - [RULE] Created: climate_CV_Going_away_for_a_longer_time_2 (CV Going away for a longer time) - Successfully created rule
+2026-01-21 08:28:31,054 - INFO -   [API] Created new rule: climate_CV_Going_away_3
+2026-01-21 08:28:31,054 - INFO - [RULE] Created: climate_CV_Going_away_3 (CV Going away) - Successfully created rule
+2026-01-21 08:28:31,058 - INFO -   [API] Created new rule: climate_CV_Going_to_sleep_4
+2026-01-21 08:28:31,059 - INFO - [RULE] Created: climate_CV_Going_to_sleep_4 (CV Going to sleep) - Successfully created rule
+2026-01-21 08:28:31,064 - INFO -   [API] Created new rule: climate_CV_Coming_home_5
+2026-01-21 08:28:31,064 - INFO - [RULE] Created: climate_CV_Coming_home_5 (CV Coming home) - Successfully created rule
+2026-01-21 08:28:31,068 - INFO -   [API] Created new rule: climate_CV_Get_and_set_temperature_6
+2026-01-21 08:28:31,068 - INFO - [RULE] Created: climate_CV_Get_and_set_temperature_6 (CV Get and set temperature) - Successfully created rule
+2026-01-21 08:28:31,073 - INFO -   [API] Created new rule: climate_CV_Smartstart_7
+2026-01-21 08:28:31,073 - INFO - [RULE] Created: climate_CV_Smartstart_7 (CV Smartstart) - Successfully created rule
+2026-01-21 08:28:31,077 - INFO -   [API] Created new rule: climate_CV_Schema_1__Smartstart_voorverwarmen_in_de_ochtend_8
+2026-01-21 08:28:31,077 - INFO - [RULE] Created: climate_CV_Schema_1__Smartstart_voorverwarmen_in_de_ochtend_8 (CV Schema 1 - Smartstart voorverwarmen in de ochtend) - Successfully created rule
+2026-01-21 08:28:31,080 - INFO -   [API] Created new rule: climate_CV_Schema_1__Afkoelen_in_de_ochtend_9
+2026-01-21 08:28:31,081 - INFO - [RULE] Created: climate_CV_Schema_1__Afkoelen_in_de_ochtend_9 (CV Schema 1 - Afkoelen in de ochtend) - Successfully created rule
+2026-01-21 08:28:31,084 - INFO -   [API] Created new rule: climate_CV_Schema_1__Verwarmen_in_de_avond_10
+2026-01-21 08:28:31,085 - INFO - [RULE] Created: climate_CV_Schema_1__Verwarmen_in_de_avond_10 (CV Schema 1 - Verwarmen in de avond) - Successfully created rule
+2026-01-21 08:28:31,088 - INFO -   [API] Created new rule: climate_CV_Schema_1__Afkoelen_in_de_avond_11
+2026-01-21 08:28:31,088 - INFO - [RULE] Created: climate_CV_Schema_1__Afkoelen_in_de_avond_11 (CV Schema 1 - Afkoelen in de avond) - Successfully created rule
+2026-01-21 08:28:31,091 - INFO -   [API] Created new rule: climate_CV_Schema_2__Voorverwarmen_in_de_ochtend_12
+2026-01-21 08:28:31,094 - INFO - [RULE] Created: climate_CV_Schema_2__Voorverwarmen_in_de_ochtend_12 (CV Schema 2 - Voorverwarmen in de ochtend) - Successfully created rule
+2026-01-21 08:28:31,100 - INFO -   [API] Created new rule: climate_CV_Schema_2__Doorverwarmen_in_de_middag_13
+2026-01-21 08:28:31,100 - INFO - [RULE] Created: climate_CV_Schema_2__Doorverwarmen_in_de_middag_13 (CV Schema 2 - Doorverwarmen in de middag) - Successfully created rule
+2026-01-21 08:28:31,103 - INFO -   [API] Created new rule: climate_CV_Schema_2__Extra_verwarming_in_de_avond_14
+2026-01-21 08:28:31,104 - INFO - [RULE] Created: climate_CV_Schema_2__Extra_verwarming_in_de_avond_14 (CV Schema 2 - Extra verwarming in de avond) - Successfully created rule
+2026-01-21 08:28:31,107 - INFO -   [API] Created new rule: climate_CV_Schema_2__Afkoelen_in_de_avond_15
+2026-01-21 08:28:31,107 - INFO - [RULE] Created: climate_CV_Schema_2__Afkoelen_in_de_avond_15 (CV Schema 2 - Afkoelen in de avond) - Successfully created rule
+2026-01-21 08:28:31,110 - INFO -   [API] Created new rule: lights_Light_Master_Update_1
+2026-01-21 08:28:31,110 - INFO - [RULE] Created: lights_Light_Master_Update_1 (Light Master Update) - Successfully created rule
+2026-01-21 08:28:31,113 - INFO -   [API] Created new rule: lights_Light_wakeup_2
+2026-01-21 08:28:31,114 - INFO - [RULE] Created: lights_Light_wakeup_2 (Light wakeup) - Successfully created rule
+2026-01-21 08:28:31,117 - INFO -   [API] Created new rule: lights_Light_Increase_3
+2026-01-21 08:28:31,118 - INFO - [RULE] Created: lights_Light_Increase_3 (Light Increase) - Successfully created rule
+2026-01-21 08:28:31,123 - INFO -   [API] Created new rule: lights_Light_Auto_on_and_off_4
+2026-01-21 08:28:31,123 - INFO - [RULE] Created: lights_Light_Auto_on_and_off_4 (Light Auto on and off) - Successfully created rule
+2026-01-21 08:28:31,127 - INFO -   [API] Created new rule: config_Config_all_1
+2026-01-21 08:28:31,129 - INFO - [RULE] Created: config_Config_all_1 (Config all) - Successfully created rule
+2026-01-21 08:28:31,131 - INFO -   [API] Created new rule: media_Media_Kodi_starts_playing_1
+2026-01-21 08:28:31,132 - INFO - [RULE] Created: media_Media_Kodi_starts_playing_1 (Media Kodi starts playing) - Successfully created rule
+2026-01-21 08:28:31,135 - INFO -   [API] Created new rule: media_Media_Start_call_2
+2026-01-21 08:28:31,136 - INFO - [RULE] Created: media_Media_Start_call_2 (Media Start call) - Successfully created rule
+2026-01-21 08:28:31,139 - INFO -   [API] Created new rule: media_Media_End_call_3
+2026-01-21 08:28:31,140 - INFO - [RULE] Created: media_Media_End_call_3 (Media End call) - Successfully created rule
+2026-01-21 08:28:31,144 - INFO -   [API] Created new rule: media_Media_Deurbel_4
+2026-01-21 08:28:31,147 - INFO - [RULE] Created: media_Media_Deurbel_4 (Media Deurbel) - Successfully created rule
+2026-01-21 08:28:31,153 - INFO -   [API] Created new rule: media_Media_Deurbel_5
+2026-01-21 08:28:31,154 - INFO - [RULE] Created: media_Media_Deurbel_5 (Media Deurbel) - Successfully created rule
+2026-01-21 08:28:31,161 - INFO -   [API] Created new rule: uifix_UIFIX_Weather_Temp_1
+2026-01-21 08:28:31,162 - INFO - [RULE] Created: uifix_UIFIX_Weather_Temp_1 (UIFIX Weather Temp) - Successfully created rule
+2026-01-21 08:28:31,167 - INFO -   [API] Created new rule: uifix_UIFIX_Weather_Temp_Max_2
+2026-01-21 08:28:31,168 - INFO - [RULE] Created: uifix_UIFIX_Weather_Temp_Max_2 (UIFIX Weather Temp Max) - Successfully created rule
+2026-01-21 08:28:31,172 - INFO -   [API] Created new rule: uifix_UIFIX_Weather_Temp_Min_3
+2026-01-21 08:28:31,172 - INFO - [RULE] Created: uifix_UIFIX_Weather_Temp_Min_3 (UIFIX Weather Temp Min) - Successfully created rule
+2026-01-21 08:28:31,176 - INFO -   [API] Created new rule: uifix_UIFIX_Weather_Wind_speed_4
+2026-01-21 08:28:31,177 - INFO - [RULE] Created: uifix_UIFIX_Weather_Wind_speed_4 (UIFIX Weather Wind speed) - Successfully created rule
+2026-01-21 08:28:31,180 - INFO -   [API] Created new rule: uifix_UIFIX_Weather_Humidity_5
+2026-01-21 08:28:31,181 - INFO - [RULE] Created: uifix_UIFIX_Weather_Humidity_5 (UIFIX Weather Humidity) - Successfully created rule
+2026-01-21 08:28:31,185 - INFO -   [API] Created new rule: uifix_UIFIX_Weather_Pressure_6
+2026-01-21 08:28:31,186 - INFO - [RULE] Created: uifix_UIFIX_Weather_Pressure_6 (UIFIX Weather Pressure) - Successfully created rule
+2026-01-21 08:28:31,190 - INFO -   [API] Created new rule: uifix_UIFIX_Weather_Clouds_7
+2026-01-21 08:28:31,191 - INFO - [RULE] Created: uifix_UIFIX_Weather_Clouds_7 (UIFIX Weather Clouds) - Successfully created rule
+2026-01-21 08:28:31,194 - INFO -   [API] Created new rule: uifix_UIFIX_Street_Temp_8
+2026-01-21 08:28:31,194 - INFO - [RULE] Created: uifix_UIFIX_Street_Temp_8 (UIFIX Street Temp) - Successfully created rule
+2026-01-21 08:28:31,198 - INFO -   [API] Created new rule: uifix_UIFIX_Street_Humidity_9
+2026-01-21 08:28:31,198 - INFO - [RULE] Created: uifix_UIFIX_Street_Humidity_9 (UIFIX Street Humidity) - Successfully created rule
+2026-01-21 08:28:31,202 - INFO -   [API] Created new rule: uifix_UIFIX_Indoor_Temp_10
+2026-01-21 08:28:31,202 - INFO - [RULE] Created: uifix_UIFIX_Indoor_Temp_10 (UIFIX Indoor Temp) - Successfully created rule
+2026-01-21 08:28:31,206 - INFO -   [API] Created new rule: uifix_UIFIX_Indoor_Humidity_11
+2026-01-21 08:28:31,207 - INFO - [RULE] Created: uifix_UIFIX_Indoor_Humidity_11 (UIFIX Indoor Humidity) - Successfully created rule
+2026-01-21 08:28:31,210 - INFO -   [API] Created new rule: uifix_UIFIX_CV_Temp_12
+2026-01-21 08:28:31,212 - INFO - [RULE] Created: uifix_UIFIX_CV_Temp_12 (UIFIX CV Temp) - Successfully created rule
+2026-01-21 08:28:31,218 - INFO -   [API] Created new rule: uifix_UIFIX_Sunrise_13
+2026-01-21 08:28:31,218 - INFO - [RULE] Created: uifix_UIFIX_Sunrise_13 (UIFIX Sunrise) - Successfully created rule
+2026-01-21 08:28:31,224 - INFO -   [API] Created new rule: uifix_UIFIX_Sunset_14
+2026-01-21 08:28:31,224 - INFO - [RULE] Created: uifix_UIFIX_Sunset_14 (UIFIX Sunset) - Successfully created rule
+2026-01-21 08:28:31,228 - INFO -   [API] Created new rule: uifix_UIFIX_Server_CPU_15
+2026-01-21 08:28:31,228 - INFO - [RULE] Created: uifix_UIFIX_Server_CPU_15 (UIFIX Server CPU) - Successfully created rule
+2026-01-21 08:28:31,233 - INFO -   [API] Created new rule: uifix_UIFIX_Server_RAM_16
+2026-01-21 08:28:31,234 - INFO - [RULE] Created: uifix_UIFIX_Server_RAM_16 (UIFIX Server RAM) - Successfully created rule
+2026-01-21 08:28:31,238 - INFO -   [API] Created new rule: meter_Meter_Meterstanden_ingeven_1
+2026-01-21 08:28:31,238 - INFO - [RULE] Created: meter_Meter_Meterstanden_ingeven_1 (Meter Meterstanden ingeven) - Successfully created rule
+2026-01-21 08:28:31,242 - INFO -   [API] Created new rule: meter_Meter_Graaddagen_berekenen_2
+2026-01-21 08:28:31,242 - INFO - [RULE] Created: meter_Meter_Graaddagen_berekenen_2 (Meter Graaddagen berekenen) - Successfully created rule
+2026-01-21 08:28:31,246 - INFO -   [API] Created new rule: init_Init_System_start_1
+2026-01-21 08:28:31,246 - INFO - [RULE] Created: init_Init_System_start_1 (Init System start) - Successfully created rule
+2026-01-21 08:28:31,251 - INFO -   [API] Created new rule: voice_VoiceCommand_Received_1
+2026-01-21 08:28:31,251 - INFO - [RULE] Created: voice_VoiceCommand_Received_1 (VoiceCommand Received) - Successfully created rule
+2026-01-21 08:28:31,251 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:28:31,251 - INFO - Execution completed at 2026-01-21 08:28:31.251846
+2026-01-21 08:28:31,252 - INFO - Total duration: 132.86 seconds
+2026-01-21 08:28:31,252 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:28:31,252 - INFO - Items Created: 111
+2026-01-21 08:28:31,252 - INFO - Items Updated: 48
+2026-01-21 08:28:31,252 - INFO - Rules Created: 67
+2026-01-21 08:28:31,253 - INFO - Rules Skipped: 0
+2026-01-21 08:28:31,253 - INFO - Bindings Installed: 0
+2026-01-21 08:28:31,253 - INFO - Bindings Failed: 0
+2026-01-21 08:28:31,253 - INFO - Bindings Not Installable: 1
+2026-01-21 08:28:31,253 - INFO - Errors: 2
+2026-01-21 08:28:31,253 - INFO - Success Rate: 99.12%
+2026-01-21 08:28:31,253 - INFO - 
+All logs saved to: shared_data/20260121_082618_gemini_openhab2-master_5
+2026-01-21 08:28:31,254 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_082618_gemini_openhab2-master_5/complete.txt

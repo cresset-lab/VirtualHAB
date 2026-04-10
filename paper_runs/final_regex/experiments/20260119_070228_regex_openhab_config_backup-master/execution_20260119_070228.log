@@ -1,0 +1,169 @@
+2026-01-19 07:02:28,249 - INFO - Execution started at 2026-01-19 07:02:28.249464
+2026-01-19 07:02:28,249 - INFO - Output directory: shared_data/20260119_070228_regex_openhab_config_backup-master
+2026-01-19 07:02:28,249 - INFO - Output directory: shared_data/20260119_070228_regex_openhab_config_backup-master
+2026-01-19 07:02:28,250 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:02:28,250 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:02:28,252 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:02:31,262 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:02:34,267 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:02:37,348 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:02:40,375 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:02:40,376 - INFO - Fetched - 30 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:02:40,376 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:02:40,376 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:02:40,376 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:02:40,376 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:02:40,391 - INFO - [API] Fetched all rules successfully.
+2026-01-19 07:02:40,394 - INFO - [WARN] No filter specified. Deleting all 19 rules.
+2026-01-19 07:02:40,403 - ERROR - [ERROR] DeleteRule in delete_all_rules for meter_Gas_per_minute_2: Status code: 404
+2026-01-19 07:02:40,412 - INFO -   [DELETED] Rule: meter_Gas_per_hour_3
+2026-01-19 07:02:40,417 - INFO -   [DELETED] Rule: home_Good_Night_5
+2026-01-19 07:02:40,442 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 07:02:40,448 - INFO -   [DELETED] Rule: home_Date_update_6
+2026-01-19 07:02:40,455 - INFO -   [DELETED] Rule: climate_Temperature_changed_4
+2026-01-19 07:02:40,463 - INFO -   [DELETED] Rule: climate_Gas_heater_settings_change_1
+2026-01-19 07:02:40,468 - INFO -   [DELETED] Rule: home_New_year_4
+2026-01-19 07:02:40,472 - INFO -   [DELETED] Rule: home_Good_Morning_3
+2026-01-19 07:02:40,475 - INFO -   [DELETED] Rule: door_Door_open_1
+2026-01-19 07:02:40,483 - ERROR - [ERROR] DeleteRule in delete_all_rules for meter_Gas_sensor_update_1: Status code: 404
+2026-01-19 07:02:40,488 - ERROR - [ERROR] DeleteRule in delete_all_rules for meter_Gas_history_5: Status code: 404
+2026-01-19 07:02:40,493 - INFO -   [DELETED] Rule: climate_Initialize_heating_states_2
+2026-01-19 07:02:40,499 - INFO -   [DELETED] Rule: lights_Voice_control_1
+2026-01-19 07:02:40,507 - INFO -   [DELETED] Rule: climate_Gas_heater_3
+2026-01-19 07:02:40,512 - INFO -   [DELETED] Rule: home_IPresence_1
+2026-01-19 07:02:40,519 - INFO -   [DELETED] Rule: home_MPresence_2
+2026-01-19 07:02:40,523 - INFO -   [DELETED] Rule: door_Door_closed_2
+2026-01-19 07:02:40,527 - ERROR - [ERROR] DeleteRule in delete_all_rules for meter_Day_change_4: Status code: 404
+2026-01-19 07:02:40,527 - INFO - Deleted 14 rules, failed 5.
+2026-01-19 07:02:40,527 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:02:40,527 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:02:40,534 - ERROR - [ERROR] DeleteItems in delete_all_items for all: Failed to get items. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,535 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:02:40,541 - INFO - 
+--- Creating 34 Items ---
+2026-01-19 07:02:40,553 - INFO - [API] Created new item: SonosKitchen_Radio
+2026-01-19 07:02:40,554 - INFO - [ITEM] Created: SonosKitchen_Radio (Switch) - Successfully created item
+2026-01-19 07:02:40,558 - INFO - [API] Created new item: SonosAddKitchen
+2026-01-19 07:02:40,559 - INFO - [ITEM] Created: SonosAddKitchen (Switch) - Successfully created item
+2026-01-19 07:02:40,563 - INFO - [API] Created new item: Light_Outdoor_Frontyard
+2026-01-19 07:02:40,563 - INFO - [ITEM] Created: Light_Outdoor_Frontyard (Contact) - Successfully created item
+2026-01-19 07:02:40,569 - INFO - [API] Created new item: Light_GF_Kitchen_High
+2026-01-19 07:02:40,571 - INFO - [ITEM] Created: Light_GF_Kitchen_High (Switch) - Successfully created item
+2026-01-19 07:02:40,577 - INFO - [API] Created new item: PresenceDarren_PhoneMqttHome
+2026-01-19 07:02:40,578 - INFO - [ITEM] Created: PresenceDarren_PhoneMqttHome (Switch) - Successfully created item
+2026-01-19 07:02:40,582 - INFO - [API] Created new item: Light_GF_Kitchen_Low
+2026-01-19 07:02:40,583 - INFO - [ITEM] Created: Light_GF_Kitchen_Low (Number) - Successfully created item
+2026-01-19 07:02:40,588 - INFO - [API] Created new item: PresenceDarren_PhoneMqttFD
+2026-01-19 07:02:40,589 - INFO - [ITEM] Created: PresenceDarren_PhoneMqttFD (Switch) - Successfully created item
+2026-01-19 07:02:40,595 - INFO - [API] Created new item: Media_Bedroom_State
+2026-01-19 07:02:40,596 - INFO - [ITEM] Created: Media_Bedroom_State (String) - Successfully created item
+2026-01-19 07:02:40,600 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Light_FF_BedMaster_Ceiling: Failed to create/update {'type': 'Switch', 'name': 'Light_FF_BedMaster_Ceiling', 'label': 'Virtual: Light FF BedMaster Ceiling', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,605 - ERROR - [ERROR] ItemCreation in create_item_from_builder for gXmas: Failed to create/update {'type': 'Group', 'name': 'gXmas', 'label': 'Virtual: gXmas', 'category': None, 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,609 - ERROR - [ERROR] ItemCreation in create_item_from_builder for House_Mode: Failed to create/update {'type': 'String', 'name': 'House_Mode', 'label': 'Virtual: House Mode', 'category': None, 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,612 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Water_Back_Deck: Failed to create/update {'type': 'Switch', 'name': 'Water_Back_Deck', 'label': 'Virtual: Water Back Deck', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,614 - ERROR - [ERROR] ItemCreation in create_item_from_builder for DarrenLocation: Failed to create/update {'type': 'Number', 'name': 'DarrenLocation', 'label': 'Virtual: DarrenLocation', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,618 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Light_GF_Kitchen_Bench: Failed to create/update {'type': 'Switch', 'name': 'Light_GF_Kitchen_Bench', 'label': 'Virtual: Light GF Kitchen Bench', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,621 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AllLights: Failed to create/update {'type': 'Switch', 'name': 'AllLights', 'label': 'Virtual: AllLights', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,625 - ERROR - [ERROR] ItemCreation in create_item_from_builder for TimeOfDay: Failed to create/update {'type': 'Switch', 'name': 'TimeOfDay', 'label': 'Virtual: TimeOfDay', 'category': 'time', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,630 - INFO - [API] Created new item: gEvening
+2026-01-19 07:02:40,631 - INFO - [ITEM] Created: gEvening (Group) - Successfully created item
+2026-01-19 07:02:40,636 - INFO - [API] Created new item: CH_Dashboard
+2026-01-19 07:02:40,637 - INFO - [ITEM] Created: CH_Dashboard (Switch) - Successfully created item
+2026-01-19 07:02:40,643 - ERROR - [ERROR] ItemCreation in create_item_from_builder for SonosKitchen_select: Failed to create/update {'type': 'Switch', 'name': 'SonosKitchen_select', 'label': 'Virtual: SonosKitchen select', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,647 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Doorbell: Failed to create/update {'type': 'Contact', 'name': 'Doorbell', 'label': 'Virtual: Doorbell', 'category': 'door', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,654 - INFO - [API] Created new item: Light_GF_Living_Lounge
+2026-01-19 07:02:40,655 - INFO - [ITEM] Created: Light_GF_Living_Lounge (Switch) - Successfully created item
+2026-01-19 07:02:40,659 - INFO - [API] Created new item: gDashboard
+2026-01-19 07:02:40,660 - INFO - [ITEM] Created: gDashboard (Group) - Successfully created item
+2026-01-19 07:02:40,664 - INFO - [API] Created new item: CH_Target_Temp
+2026-01-19 07:02:40,664 - INFO - [ITEM] Created: CH_Target_Temp (Number) - Successfully created item
+2026-01-19 07:02:40,668 - INFO - [API] Created new item: Light_Outdoor_Front_Porch
+2026-01-19 07:02:40,669 - INFO - [ITEM] Created: Light_Outdoor_Front_Porch (Contact) - Successfully created item
+2026-01-19 07:02:40,671 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Light_FF_Hall_Stairs: Failed to create/update {'type': 'Switch', 'name': 'Light_FF_Hall_Stairs', 'label': 'Virtual: Light FF Hall Stairs', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,675 - ERROR - [ERROR] ItemCreation in create_item_from_builder for CH_Indoor_Temp: Failed to create/update {'type': 'Contact', 'name': 'CH_Indoor_Temp', 'label': 'Virtual: CH Indoor Temp', 'category': 'temperature', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,678 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Lights: Failed to create/update {'type': 'Switch', 'name': 'Lights', 'label': 'Virtual: Lights', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,684 - ERROR - [ERROR] ItemCreation in create_item_from_builder for DarrenAction: Failed to create/update {'type': 'Switch', 'name': 'DarrenAction', 'label': 'Virtual: DarrenAction', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,688 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Peanut: Failed to create/update {'type': 'Switch', 'name': 'Peanut', 'label': 'Virtual: Peanut', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:02:40,691 - INFO - [API] Created new item: Media_Loungeroom_State
+2026-01-19 07:02:40,692 - INFO - [ITEM] Created: Media_Loungeroom_State (String) - Successfully created item
+2026-01-19 07:02:40,696 - INFO - [API] Created new item: t
+2026-01-19 07:02:40,697 - INFO - [ITEM] Created: t (Number) - Successfully created item
+2026-01-19 07:02:40,700 - INFO - [API] Created new item: Light_GF_Living_TV
+2026-01-19 07:02:40,702 - INFO - [ITEM] Created: Light_GF_Living_TV (Switch) - Successfully created item
+2026-01-19 07:02:40,707 - INFO - [API] Created new item: PresenceDarren
+2026-01-19 07:02:40,708 - INFO - [ITEM] Created: PresenceDarren (Switch) - Successfully created item
+2026-01-19 07:02:40,715 - INFO - [API] Created new item: House_Select
+2026-01-19 07:02:40,718 - INFO - [ITEM] Created: House_Select (Number) - Successfully created item
+2026-01-19 07:02:40,718 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:02:40,720 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 07:02:40,720 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-19 07:02:40,720 - INFO - 
+--- Installing Bindings ---
+2026-01-19 07:02:40,731 - INFO - [API] Successfully installed addon: binding-http
+2026-01-19 07:02:40,732 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-19 07:02:40,733 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-19 07:02:40,735 - INFO - 
+--- Creating 19 Rules ---
+2026-01-19 07:02:40,754 - INFO -   [API] Created new rule: dashboard_Post_changes_to_Dashing_Dashboard_1
+2026-01-19 07:02:40,755 - INFO - [RULE] Created: dashboard_Post_changes_to_Dashing_Dashboard_1 (Post changes to Dashing Dashboard) - Successfully created rule
+2026-01-19 07:02:40,762 - INFO -   [API] Created new rule: dashboard_Central_Heating_Dashboard_widget_update_2
+2026-01-19 07:02:40,763 - INFO - [RULE] Created: dashboard_Central_Heating_Dashboard_widget_update_2 (Central Heating Dashboard widget update) - Successfully created rule
+2026-01-19 07:02:40,767 - INFO -   [API] Created new rule: reynolds_Select_Sonos_Radio_Station_1
+2026-01-19 07:02:40,768 - INFO - [RULE] Created: reynolds_Select_Sonos_Radio_Station_1 (Select Sonos Radio Station) - Successfully created rule
+2026-01-19 07:02:40,772 - INFO -   [API] Created new rule: reynolds_Adjust_Bedroom_lighting_when_Kodi_startsstops_2
+2026-01-19 07:02:40,773 - INFO - [RULE] Created: reynolds_Adjust_Bedroom_lighting_when_Kodi_startsstops_2 (Adjust Bedroom lighting when Kodi starts/stops) - Successfully created rule
+2026-01-19 07:02:40,776 - INFO -   [API] Created new rule: reynolds_Adjust_Lounge_lighting_when_Kodi_startsstops_3
+2026-01-19 07:02:40,778 - INFO - [RULE] Created: reynolds_Adjust_Lounge_lighting_when_Kodi_startsstops_3 (Adjust Lounge lighting when Kodi starts/stops) - Successfully created rule
+2026-01-19 07:02:40,783 - INFO -   [API] Created new rule: reynolds_Darren_Home_4
+2026-01-19 07:02:40,784 - INFO - [RULE] Created: reynolds_Darren_Home_4 (Darren Home) - Successfully created rule
+2026-01-19 07:02:40,789 - INFO -   [API] Created new rule: reynolds_Beacon_Front_Porch_Light_control_5
+2026-01-19 07:02:40,790 - INFO - [RULE] Created: reynolds_Beacon_Front_Porch_Light_control_5 (Beacon Front Porch Light control) - Successfully created rule
+2026-01-19 07:02:40,796 - INFO -   [API] Created new rule: reynolds_TimeOfDay_6
+2026-01-19 07:02:40,797 - INFO - [RULE] Created: reynolds_TimeOfDay_6 (TimeOfDay) - Successfully created rule
+2026-01-19 07:02:40,801 - INFO -   [API] Created new rule: reynolds_House_Mode_7
+2026-01-19 07:02:40,803 - INFO - [RULE] Created: reynolds_House_Mode_7 (House Mode) - Successfully created rule
+2026-01-19 07:02:40,809 - INFO -   [API] Created new rule: reynolds_Deck_Watering_Timer_8
+2026-01-19 07:02:40,810 - INFO - [RULE] Created: reynolds_Deck_Watering_Timer_8 (Deck Watering Timer) - Successfully created rule
+2026-01-19 07:02:40,816 - INFO -   [API] Created new rule: reynolds_Peanut_Night_Lights_9
+2026-01-19 07:02:40,817 - INFO - [RULE] Created: reynolds_Peanut_Night_Lights_9 (Peanut Night Lights) - Successfully created rule
+2026-01-19 07:02:40,822 - INFO -   [API] Created new rule: reynolds_Xmas_Santa_ON_10
+2026-01-19 07:02:40,824 - INFO - [RULE] Created: reynolds_Xmas_Santa_ON_10 (Xmas Santa ON) - Successfully created rule
+2026-01-19 07:02:40,829 - INFO -   [API] Created new rule: reynolds_Xmas_Santa_OFF_11
+2026-01-19 07:02:40,830 - INFO - [RULE] Created: reynolds_Xmas_Santa_OFF_11 (Xmas Santa OFF) - Successfully created rule
+2026-01-19 07:02:40,835 - INFO -   [API] Created new rule: reynolds_Xmas_Lights_ON_12
+2026-01-19 07:02:40,836 - INFO - [RULE] Created: reynolds_Xmas_Lights_ON_12 (Xmas Lights ON) - Successfully created rule
+2026-01-19 07:02:40,841 - INFO -   [API] Created new rule: reynolds_Darren_Home_13
+2026-01-19 07:02:40,874 - INFO - [RULE] Created: reynolds_Darren_Home_13 (Darren Home) - Successfully created rule
+2026-01-19 07:02:40,879 - INFO -   [API] Created new rule: reynolds_Darren_Home_14
+2026-01-19 07:02:40,881 - INFO - [RULE] Created: reynolds_Darren_Home_14 (Darren Home) - Successfully created rule
+2026-01-19 07:02:40,886 - INFO -   [API] Created new rule: reynolds_Coming_home_front_Light_15
+2026-01-19 07:02:40,888 - INFO - [RULE] Created: reynolds_Coming_home_front_Light_15 (Coming home front Light) - Successfully created rule
+2026-01-19 07:02:40,893 - INFO -   [API] Created new rule: reynolds_Presence_Lights_ON_16
+2026-01-19 07:02:40,895 - INFO - [RULE] Created: reynolds_Presence_Lights_ON_16 (Presence Lights ON) - Successfully created rule
+2026-01-19 07:02:40,900 - INFO -   [API] Created new rule: reynolds_Presence_Lights_OFF_17
+2026-01-19 07:02:40,901 - INFO - [RULE] Created: reynolds_Presence_Lights_OFF_17 (Presence Lights OFF) - Successfully created rule
+2026-01-19 07:02:40,901 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:02:40,901 - INFO - Execution completed at 2026-01-19 07:02:40.901972
+2026-01-19 07:02:40,902 - INFO - Total duration: 12.65 seconds
+2026-01-19 07:02:40,903 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:02:40,903 - INFO - Items Created: 19
+2026-01-19 07:02:40,904 - INFO - Items Updated: 0
+2026-01-19 07:02:40,904 - INFO - Rules Created: 19
+2026-01-19 07:02:40,904 - INFO - Rules Skipped: 0
+2026-01-19 07:02:40,904 - INFO - Bindings Installed: 1
+2026-01-19 07:02:40,904 - INFO - Bindings Failed: 0
+2026-01-19 07:02:40,904 - INFO - Bindings Not Installable: 0
+2026-01-19 07:02:40,904 - INFO - Errors: 21
+2026-01-19 07:02:40,905 - INFO - Success Rate: 46.15%
+2026-01-19 07:02:40,905 - INFO - 
+All logs saved to: shared_data/20260119_070228_regex_openhab_config_backup-master
+2026-01-19 07:02:40,906 - INFO - Created completion marker: shared_data/20260119_070228_regex_openhab_config_backup-master/complete.txt

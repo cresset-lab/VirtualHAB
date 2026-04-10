@@ -1,0 +1,22 @@
+rule "update_gate_keepalive"
+when
+    Item gate_heartbeat received update 
+then
+    gate_alive.sendCommand(ON)
+    gate_Temperature.postUpdate(gate_heartbeat.state.temp )
+    gate_Humidity.postUpdate( gate_heartbeat.state.hum)
+end
+
+rule "send_lost_connection_alert"
+when
+  Item gate_alive changed from ON to OFF
+then
+  sendTelegram("bot_silets","СІЛЕЦЬ - УВАГА! Втрачено зв'язок з контроллером на воротах")
+end
+
+rule "send_return_connection_alert"
+when
+  Item gate_alive changed from OFF to ON
+then
+  sendTelegram("bot_silets","СІЛЕЦЬ - Зв'язок з контроллером на воротах відновлено! :)")
+end

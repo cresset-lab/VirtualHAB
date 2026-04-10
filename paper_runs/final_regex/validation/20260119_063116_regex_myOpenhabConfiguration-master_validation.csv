@@ -1,0 +1,35 @@
+SUMMARY
+App Name,myOpenhabConfiguration-master
+Experiment Mode,regex
+Execution Folder,20260119_063116_regex_myOpenhabConfiguration-master
+Total Expected,11
+Total Created,12
+Correctly Created,5
+Misconfigured,6
+Missing,0
+Extra,1
+Accuracy (%),45.45
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SunSetTimer,String,Sunset Timer [%s]
+td_sensor_11_1_min,Number,Temperatur min [%.1f °C]
+td_sensor_11_1_max,Number,Temperatur max [%.1f °C]
+SunRiseTimer,String,Sunrise Timer [%s]
+td_device_21,Switch,Lampa baksida
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+SunSetTime,String,Number,Type mismatch
+td_sensor_mandolyn_11_1,Number,Switch,Type mismatch
+SunRise,String,Number,Type mismatch
+SunSet,String,Number,Type mismatch
+td_device_43,Switch,Number,Type mismatch
+SunRiseTime,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Switch,Switch,Created

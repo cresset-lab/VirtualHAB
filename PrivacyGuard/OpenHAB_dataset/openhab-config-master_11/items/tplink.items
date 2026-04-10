@@ -1,0 +1,41 @@
+Switch WiFi_Switch_Aquarien "Aquarien An/Aus" [ "Switchable" ] { channel="tplinksmarthome:hs110:aquarien:switch" }
+Number WiFi_Switch_Aquarien_power "Aquarien Strom" { channel="tplinksmarthome:hs110:aquarien:power" }
+Number WiFi_Switch_Aquarien_voltage "Aquarien V" { channel="tplinksmarthome:hs110:aquarien:voltage" }
+Number WiFi_Switch_Aquarien_current "Aquarien A" { channel="tplinksmarthome:hs110:aquarien:current" }
+
+Switch WiFi_Switch_TV_A "TV A An/Aus" [ "Switchable" ] { channel="tplinksmarthome:hs110:tva:switch" }
+Number WiFi_Switch_TV_A_power "TV A Strom" { channel="tplinksmarthome:hs110:tva:power" }
+Number WiFi_Switch_TV_A_voltage "TV A V" { channel="tplinksmarthome:hs110:tva:voltage" }
+Number WiFi_Switch_TV_A_current "TV A A" { channel="tplinksmarthome:hs110:tva:current" }
+
+Switch WiFi_Switch_TV_B "TV B An/Aus" [ "Switchable" ] { channel="tplinksmarthome:hs110:tvb:switch" }
+Number WiFi_Switch_TV_B_power "TV B Strom" { channel="tplinksmarthome:hs110:tvb:power" }
+Number WiFi_Switch_TV_B_voltage "TV B V" { channel="tplinksmarthome:hs110:tvb:voltage" }
+Number WiFi_Switch_TV_B_current "TV B A" { channel="tplinksmarthome:hs110:tvb:current" }
+
+Switch WiFi_Switch_TV_C "TV C An/Aus" [ "Switchable" ] { channel="tplinksmarthome:hs110:tvc:switch" }
+Number WiFi_Switch_TV_C_power "TV C Strom" { channel="tplinksmarthome:hs110:tvc:power" }
+Number WiFi_Switch_TV_C_voltage "TV C V" { channel="tplinksmarthome:hs110:tvc:voltage" }
+Number WiFi_Switch_TV_C_current "TV C A" { channel="tplinksmarthome:hs110:tvc:current" }
+
+Switch WiFi_Switch_TV_D "TV D An/Aus" [ "Switchable" ] { channel="tplinksmarthome:hs110:tvd:switch" }
+Number WiFi_Switch_TV_D_power "TV D Strom" { channel="tplinksmarthome:hs110:tvd:power" }
+Number WiFi_Switch_TV_D_voltage "TV D V" { channel="tplinksmarthome:hs110:tvd:voltage" }
+Number WiFi_Switch_TV_D_current "TV D A" { channel="tplinksmarthome:hs110:tvd:current" }
+
+Switch WiFi_Switch_Outdoor "Outdoor An/Aus" [ "Switchable" ] { channel="tplinksmarthome:hs110:outdoor:switch" }
+Number WiFi_Switch_Outdoor_power "Outdoor Strom" { channel="tplinksmarthome:hs110:outdoor:power" }
+Number WiFi_Switch_Outdoor_voltage "Outdoor V" { channel="tplinksmarthome:hs110:outdoor:voltage" }
+Number WiFi_Switch_Outdoor_current "Outdoor A" { channel="tplinksmarthome:hs110:outdoor:current" }
+
+Switch WiFi_Switch_Guest_Fridge "Gästekühlschrank An/Aus" [ "Switchable" ] { channel="tplinksmarthome:hs110:fridge:switch" }
+Number WiFi_Switch_Guest_Fridge_power "Gästekühlschrank Strom" { channel="tplinksmarthome:hs110:fridge:power" }
+Number WiFi_Switch_Guest_Fridge_voltage "Gästekühlschrank V" { channel="tplinksmarthome:hs110:fridge:voltage" }
+Number WiFi_Switch_Guest_Fridge_current "Gästekühlschrank A" { channel="tplinksmarthome:hs110:fridge:current" }
+//Number WiFi_Switch_Guest_Fridge_energy_usage "Gästekühlschrank Stromverbrauch" { channel="tplinksmarthome:hs110:fridge:energyUsage" }
+
+Switch WiFi_Switch_3D_Printing "3D Printing An/Aus" [ "Switchable" ] { channel="tplinksmarthome:hs110:print3d:switch" }
+Number WiFi_Switch_3D_Printing_power "3D Printing Strom" { channel="tplinksmarthome:hs110:print3d:power" }
+Number WiFi_Switch_3D_Printing_voltage "3D Printing V" { channel="tplinksmarthome:hs110:print3d:voltage" }
+Number WiFi_Switch_3D_Printing_current "3D Printing A" { channel="tplinksmarthome:hs110:print3d:current" }
+//Number WiFi_Switch_3D_Printing_energy_usage "3D Printing Stromverbrauch" { channel="tplinksmarthome:hs110:print3d:energyUsage" }

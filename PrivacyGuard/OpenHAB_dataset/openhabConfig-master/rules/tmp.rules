@@ -1,0 +1,10 @@
+rule "Temp rule"
+
+when
+	Item Trigger changed
+then
+	logInfo("tmp", "###########################Trigger started##############################")
+	if (AlarmBlinkLightRaised.state == OFF) AlarmBlinkLightRaised.sendCommand(ON)
+	else AlarmBlinkLightRaised.sendCommand(OFF)
+	logInfo("tmp", "###########################Trigger stoped##############################")
+end

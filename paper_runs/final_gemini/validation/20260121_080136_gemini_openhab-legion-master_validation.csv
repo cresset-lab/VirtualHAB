@@ -1,0 +1,38 @@
+SUMMARY
+App Name,openhab-legion-master
+Experiment Mode,gemini
+Execution Folder,20260121_080136_gemini_openhab-legion-master
+Total Expected,14
+Total Created,15
+Correctly Created,14
+Misconfigured,0
+Missing,0
+Extra,1
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Switch1,Switch,Switch 1
+Door2Closed,Switch,Contact 2 closed
+Door1,Number,Door 1 [MAP(contact.map):%s]
+Dimmer2,Dimmer,Dimmer 2: [%d %%]
+Door1Closed,Switch,Contact 1 closed
+Switch2,Switch,Switch 2
+TestButton,Switch,Test button
+Door1Open,Switch,Contact 1 open
+Dimmer1,Dimmer,Dimmer 1: [%d %%]
+remote2button2,Switch,Remote 2 button 2
+remote2button1,Switch,Remote 2 button 1
+remote2button3,Switch,Remote 2 button 3
+Door2,Number,Door 2 [MAP(contact.map):%s]
+Door2Open,Switch,Contact 2 open
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gLights,Group,Created

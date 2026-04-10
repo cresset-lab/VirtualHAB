@@ -1,0 +1,164 @@
+2026-01-21 20:18:14,554 - INFO - Execution started at 2026-01-21 20:18:14.554798
+2026-01-21 20:18:14,554 - INFO - Output directory: shared_data/20260121_201814_gemini_openhab-config-master_23
+2026-01-21 20:18:14,555 - INFO - Output directory: shared_data/20260121_201814_gemini_openhab-config-master_23
+2026-01-21 20:18:14,555 - INFO - === Experiment Configuration ===
+2026-01-21 20:18:14,555 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 20:18:14,555 - INFO - USE_GEMINI: True
+2026-01-21 20:18:14,555 - INFO - ================================
+2026-01-21 20:18:14,555 - INFO - Waiting for OpenHAB to start...
+2026-01-21 20:18:14,555 - INFO - Waiting for OpenHAB to start...
+2026-01-21 20:18:14,558 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:18:17,559 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:18:20,602 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:18:23,657 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:18:26,686 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:29,709 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:32,724 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:35,735 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:38,978 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:42,000 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:45,014 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:48,031 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:51,046 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:54,059 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:18:57,066 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:19:00,098 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:19:03,114 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:19:06,128 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:19:09,140 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:19:12,154 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:19:15,161 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 20:19:15,162 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 20:19:15,163 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 20:19:15,163 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 20:19:15,163 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 20:19:15,206 - INFO - [API] Fetched all rules successfully.
+2026-01-21 20:19:15,207 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 20:19:15,222 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 20:19:15,222 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 20:19:15,222 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 20:19:15,222 - INFO - 
+--- Deleting All Items ---
+2026-01-21 20:19:15,225 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:19:15,226 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 20:19:15,226 - INFO - No items to delete.
+2026-01-21 20:19:15,226 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 20:19:15,226 - INFO - 
+--- Extracting Items from 3 Rule Files ---
+2026-01-21 20:19:15,226 - INFO - [Gemini Mode] Using Gemini API to extract items from 3 rule files
+2026-01-21 20:20:07,798 - INFO - [Extraction Complete] Found 26 items
+2026-01-21 20:20:07,799 - INFO - 
+--- Creating 26 Items ---
+2026-01-21 20:20:07,874 - INFO - [API] Created new item: BR_Heizung_Fault
+2026-01-21 20:20:07,875 - INFO - [ITEM] Created: BR_Heizung_Fault (String) - Successfully created item
+2026-01-21 20:20:07,880 - INFO - [API] Created new item: WZ_Heizung_Fault
+2026-01-21 20:20:07,880 - INFO - [ITEM] Created: WZ_Heizung_Fault (String) - Successfully created item
+2026-01-21 20:20:07,884 - INFO - [API] Created new item: FG_Heizung_Fault
+2026-01-21 20:20:07,884 - INFO - [ITEM] Created: FG_Heizung_Fault (String) - Successfully created item
+2026-01-21 20:20:07,888 - INFO - [API] Created new item: SLZ_Heizung_Fault
+2026-01-21 20:20:07,889 - INFO - [ITEM] Created: SLZ_Heizung_Fault (String) - Successfully created item
+2026-01-21 20:20:07,892 - INFO - [API] Created new item: BD_Heizung_Fault
+2026-01-21 20:20:07,893 - INFO - [ITEM] Created: BD_Heizung_Fault (String) - Successfully created item
+2026-01-21 20:20:07,896 - INFO - [API] Created new item: BR_Heizung_Preset
+2026-01-21 20:20:07,897 - INFO - [ITEM] Created: BR_Heizung_Preset (Number) - Successfully created item
+2026-01-21 20:20:07,900 - INFO - [API] Created new item: BR_Heizung_Manu
+2026-01-21 20:20:07,901 - INFO - [ITEM] Created: BR_Heizung_Manu (Number) - Successfully created item
+2026-01-21 20:20:07,904 - INFO - [API] Created new item: BD_Fenster_State
+2026-01-21 20:20:07,904 - INFO - [ITEM] Created: BD_Fenster_State (Contact) - Successfully created item
+2026-01-21 20:20:07,909 - INFO - [API] Created new item: BD_Heizung_Manu
+2026-01-21 20:20:07,910 - INFO - [ITEM] Created: BD_Heizung_Manu (Number) - Successfully created item
+2026-01-21 20:20:07,914 - INFO - [API] Created new item: BD_Heizung_PresetTemp
+2026-01-21 20:20:07,914 - INFO - [ITEM] Created: BD_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-21 20:20:07,918 - INFO - [API] Created new item: Whg_Heating_Mode
+2026-01-21 20:20:07,918 - INFO - [ITEM] Created: Whg_Heating_Mode (String) - Successfully created item
+2026-01-21 20:20:07,923 - INFO - [API] Created new item: Heating_TargetPresets
+2026-01-21 20:20:07,923 - INFO - [ITEM] Created: Heating_TargetPresets (Group) - Successfully created item
+2026-01-21 20:20:07,926 - INFO - [API] Created new item: Whg_Heating_UpdateHeater
+2026-01-21 20:20:07,927 - INFO - [ITEM] Created: Whg_Heating_UpdateHeater (Switch) - Successfully created item
+2026-01-21 20:20:07,947 - INFO - [API] Updated existing item: BR_Heizung_Manu
+2026-01-21 20:20:07,947 - INFO - [ITEM] Updated: BR_Heizung_Manu (Number) - Successfully updated item
+2026-01-21 20:20:07,951 - INFO - [API] Created new item: WZ_Heizung_Manu
+2026-01-21 20:20:07,951 - INFO - [ITEM] Created: WZ_Heizung_Manu (Number) - Successfully created item
+2026-01-21 20:20:07,960 - INFO - [API] Created new item: FG_Heizung_Manu
+2026-01-21 20:20:07,960 - INFO - [ITEM] Created: FG_Heizung_Manu (Number) - Successfully created item
+2026-01-21 20:20:07,964 - INFO - [API] Created new item: SLZ_Heizung_Manu
+2026-01-21 20:20:07,965 - INFO - [ITEM] Created: SLZ_Heizung_Manu (Number) - Successfully created item
+2026-01-21 20:20:07,968 - INFO - [API] Updated existing item: BD_Heizung_Manu
+2026-01-21 20:20:07,969 - INFO - [ITEM] Updated: BD_Heizung_Manu (Number) - Successfully updated item
+2026-01-21 20:20:07,972 - INFO - [API] Created new item: BR_Heizung_PresetTemp
+2026-01-21 20:20:07,973 - INFO - [ITEM] Created: BR_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-21 20:20:07,976 - INFO - [API] Created new item: WZ_Heizung_PresetTemp
+2026-01-21 20:20:07,976 - INFO - [ITEM] Created: WZ_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-21 20:20:07,980 - INFO - [API] Created new item: FK_Heizung_PresetTemp
+2026-01-21 20:20:07,980 - INFO - [ITEM] Created: FK_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-21 20:20:07,984 - INFO - [API] Created new item: SZ_Heizung_PresetTemp
+2026-01-21 20:20:07,984 - INFO - [ITEM] Created: SZ_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-21 20:20:07,988 - INFO - [API] Updated existing item: BD_Heizung_PresetTemp
+2026-01-21 20:20:07,989 - INFO - [ITEM] Updated: BD_Heizung_PresetTemp (Number) - Successfully updated item
+2026-01-21 20:20:07,993 - INFO - [API] Created new item: KU_Heizung_PresetTemp
+2026-01-21 20:20:07,993 - INFO - [ITEM] Created: KU_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-21 20:20:07,997 - INFO - [API] Created new item: FG_Heizung_PresetTemp
+2026-01-21 20:20:07,997 - INFO - [ITEM] Created: FG_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-21 20:20:08,001 - INFO - [API] Created new item: SLZ_Heizung_PresetTemp
+2026-01-21 20:20:08,001 - INFO - [ITEM] Created: SLZ_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-21 20:20:08,001 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 20:20:08,002 - INFO - No bindings found in rules dataset
+2026-01-21 20:20:08,003 - INFO - 
+--- Creating 17 Rules ---
+2026-01-21 20:20:08,008 - INFO -   [API] Created new rule: heizung-raeume_System_started__Heizung_1
+2026-01-21 20:20:08,008 - INFO - [RULE] Created: heizung-raeume_System_started__Heizung_1 (System started - Heizung) - Successfully created rule
+2026-01-21 20:20:08,012 - INFO -   [API] Created new rule: heizung_fenstersensor_Offenes_Fenster_deaktiviert_Heizung_1
+2026-01-21 20:20:08,013 - INFO - [RULE] Created: heizung_fenstersensor_Offenes_Fenster_deaktiviert_Heizung_1 (Offenes Fenster deaktiviert Heizung) - Successfully created rule
+2026-01-21 20:20:08,070 - INFO -   [API] Created new rule: heizung_fenstersensor_Fenster_wird_geschlossen__Heizung_aktiviert_2
+2026-01-21 20:20:08,071 - INFO - [RULE] Created: heizung_fenstersensor_Fenster_wird_geschlossen__Heizung_aktiviert_2 (Fenster wird geschlossen - Heizung aktiviert) - Successfully created rule
+2026-01-21 20:20:08,074 - INFO -   [API] Created new rule: heizung-modus_System_started_1
+2026-01-21 20:20:08,074 - INFO - [RULE] Created: heizung-modus_System_started_1 (System started) - Successfully created rule
+2026-01-21 20:20:08,078 - INFO -   [API] Created new rule: heizung-modus_Heizmodus_umschalten_und_Stellglieder_setzen_2
+2026-01-21 20:20:08,078 - INFO - [RULE] Created: heizung-modus_Heizmodus_umschalten_und_Stellglieder_setzen_2 (Heizmodus umschalten und Stellglieder setzen) - Successfully created rule
+2026-01-21 20:20:08,081 - INFO -   [API] Created new rule: heizung-modus_Party_Modus_Ende_200_Uhr_3
+2026-01-21 20:20:08,081 - INFO - [RULE] Created: heizung-modus_Party_Modus_Ende_200_Uhr_3 (Party Modus Ende 2:00 Uhr) - Successfully created rule
+2026-01-21 20:20:08,083 - INFO -   [API] Created new rule: heizung-modus_Wochenendtrip_Ende_Montag_1300_Uhr_4
+2026-01-21 20:20:08,084 - INFO - [RULE] Created: heizung-modus_Wochenendtrip_Ende_Montag_1300_Uhr_4 (Wochenendtrip Ende Montag 13:00 Uhr) - Successfully created rule
+2026-01-21 20:20:08,087 - INFO -   [API] Created new rule: heizung-modus_Ferien_anheizen_1130_Uhr_5
+2026-01-21 20:20:08,087 - INFO - [RULE] Created: heizung-modus_Ferien_anheizen_1130_Uhr_5 (Ferien anheizen 11:30 Uhr) - Successfully created rule
+2026-01-21 20:20:08,089 - INFO -   [API] Created new rule: heizung-modus_2300_Uhr_6
+2026-01-21 20:20:08,090 - INFO - [RULE] Created: heizung-modus_2300_Uhr_6 (23:00 Uhr) - Successfully created rule
+2026-01-21 20:20:08,092 - INFO -   [API] Created new rule: heizung-modus_1000_Uhr_Wochenende_7
+2026-01-21 20:20:08,092 - INFO - [RULE] Created: heizung-modus_1000_Uhr_Wochenende_7 (10:00 Uhr (Wochenende)) - Successfully created rule
+2026-01-21 20:20:08,094 - INFO -   [API] Created new rule: heizung-modus_1700_Uhr_anheizen_Feierabend_8
+2026-01-21 20:20:08,095 - INFO - [RULE] Created: heizung-modus_1700_Uhr_anheizen_Feierabend_8 (17:00 Uhr anheizen Feierabend) - Successfully created rule
+2026-01-21 20:20:08,097 - INFO -   [API] Created new rule: heizung-modus_1700_Uhr_anheizen_Montag_9
+2026-01-21 20:20:08,098 - INFO - [RULE] Created: heizung-modus_1700_Uhr_anheizen_Montag_9 (17:00 Uhr anheizen Montag) - Successfully created rule
+2026-01-21 20:20:08,100 - INFO -   [API] Created new rule: heizung-modus_Dienstag_anheizen_1000_Uhr_10
+2026-01-21 20:20:08,100 - INFO - [RULE] Created: heizung-modus_Dienstag_anheizen_1000_Uhr_10 (Dienstag anheizen 10:00 Uhr) - Successfully created rule
+2026-01-21 20:20:08,102 - INFO -   [API] Created new rule: heizung-modus_1200_Uhr_anheizen_Mittwoch_11
+2026-01-21 20:20:08,102 - INFO - [RULE] Created: heizung-modus_1200_Uhr_anheizen_Mittwoch_11 (12:00 Uhr anheizen Mittwoch) - Successfully created rule
+2026-01-21 20:20:08,104 - INFO -   [API] Created new rule: heizung-modus_1830_Uhr_anheizen_Donnerstag_12
+2026-01-21 20:20:08,105 - INFO - [RULE] Created: heizung-modus_1830_Uhr_anheizen_Donnerstag_12 (18:30 Uhr anheizen Donnerstag) - Successfully created rule
+2026-01-21 20:20:08,106 - INFO -   [API] Created new rule: heizung-modus_530_Uhr_Wochentag_Bad_13
+2026-01-21 20:20:08,107 - INFO - [RULE] Created: heizung-modus_530_Uhr_Wochentag_Bad_13 (5:30 Uhr (Wochentag Bad)) - Successfully created rule
+2026-01-21 20:20:08,109 - INFO -   [API] Created new rule: heizung-modus_645_Uhr_Wochentag_Bad_14
+2026-01-21 20:20:08,109 - INFO - [RULE] Created: heizung-modus_645_Uhr_Wochentag_Bad_14 (6:45 Uhr (Wochentag Bad)) - Successfully created rule
+2026-01-21 20:20:08,109 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 20:20:08,110 - INFO - Execution completed at 2026-01-21 20:20:08.110000
+2026-01-21 20:20:08,110 - INFO - Total duration: 113.56 seconds
+2026-01-21 20:20:08,110 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 20:20:08,110 - INFO - Items Created: 23
+2026-01-21 20:20:08,110 - INFO - Items Updated: 3
+2026-01-21 20:20:08,110 - INFO - Rules Created: 17
+2026-01-21 20:20:08,110 - INFO - Rules Skipped: 0
+2026-01-21 20:20:08,110 - INFO - Bindings Installed: 0
+2026-01-21 20:20:08,110 - INFO - Bindings Failed: 0
+2026-01-21 20:20:08,111 - INFO - Bindings Not Installable: 0
+2026-01-21 20:20:08,111 - INFO - Errors: 2
+2026-01-21 20:20:08,111 - INFO - Success Rate: 95.35%
+2026-01-21 20:20:08,111 - INFO - 
+All logs saved to: shared_data/20260121_201814_gemini_openhab-config-master_23
+2026-01-21 20:20:08,111 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_201814_gemini_openhab-config-master_23/complete.txt

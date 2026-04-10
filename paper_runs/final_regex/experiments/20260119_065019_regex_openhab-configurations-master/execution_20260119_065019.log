@@ -1,0 +1,249 @@
+2026-01-19 06:50:19,290 - INFO - Execution started at 2026-01-19 06:50:19.290188
+2026-01-19 06:50:19,290 - INFO - Output directory: shared_data/20260119_065019_regex_openhab-configurations-master
+2026-01-19 06:50:19,290 - INFO - Output directory: shared_data/20260119_065019_regex_openhab-configurations-master
+2026-01-19 06:50:19,290 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:50:19,290 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:50:19,293 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:50:22,361 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:50:25,368 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:50:28,448 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:50:31,459 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:50:34,503 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:50:34,503 - INFO - Fetched - 11 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:50:34,504 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:50:34,504 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:50:34,504 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:50:34,504 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:50:34,512 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:50:34,512 - INFO - [WARN] No filter specified. Deleting all 4 rules.
+2026-01-19 06:50:34,518 - INFO -   [DELETED] Rule: kodi_Raise_Light_while_Pause_2
+2026-01-19 06:50:34,522 - INFO -   [DELETED] Rule: kodi_Raise_Light_while_Stop_3
+2026-01-19 06:50:34,525 - INFO -   [DELETED] Rule: kodi_Dim_Light_while_Play_1
+2026-01-19 06:50:34,529 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:50:34,529 - INFO - Deleted 3 rules, failed 1.
+2026-01-19 06:50:34,529 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:50:34,530 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:50:34,534 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:50:34,534 - INFO - [WARN] No filter specified. Deleting all 11 items.
+2026-01-19 06:50:34,537 - INFO -   [DELETED] Item: a
+2026-01-19 06:50:34,539 - INFO -   [DELETED] Item: BUERO_SCHRANK
+2026-01-19 06:50:34,541 - INFO -   [DELETED] Item: b
+2026-01-19 06:50:34,544 - INFO -   [DELETED] Item: MOBILE_SAMSUNG_SERENA
+2026-01-19 06:50:34,546 - INFO -   [DELETED] Item: BRIGDE_2_1_BUERO_FENSTERBANK
+2026-01-19 06:50:34,548 - INFO -   [DELETED] Item: SchlafzimmerAlle
+2026-01-19 06:50:34,550 - INFO -   [DELETED] Item: MOBILE_IPAD
+2026-01-19 06:50:34,552 - INFO -   [DELETED] Item: BueroAlle
+2026-01-19 06:50:34,554 - INFO -   [DELETED] Item: MOBILE_SONY_Z3_MICHAEL
+2026-01-19 06:50:34,556 - INFO -   [DELETED] Item: XBMC_PLAYER_STATE
+2026-01-19 06:50:34,558 - INFO -   [DELETED] Item: ALL_WZ_Alle
+2026-01-19 06:50:34,558 - INFO - Deleted 11 items, failed 0.
+2026-01-19 06:50:34,559 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:50:34,561 - INFO - 
+--- Creating 60 Items ---
+2026-01-19 06:50:34,567 - INFO - [API] Created new item: MS_DHT_RHUM
+2026-01-19 06:50:34,568 - INFO - [ITEM] Created: MS_DHT_RHUM (Switch) - Successfully created item
+2026-01-19 06:50:34,570 - INFO - [API] Created new item: Weather_Humidity
+2026-01-19 06:50:34,570 - INFO - [ITEM] Created: Weather_Humidity (Number) - Successfully created item
+2026-01-19 06:50:34,572 - INFO - [API] Created new item: MS_BMP_BARRO
+2026-01-19 06:50:34,573 - INFO - [ITEM] Created: MS_BMP_BARRO (Switch) - Successfully created item
+2026-01-19 06:50:34,575 - INFO - [API] Created new item: UnoSensorsT2
+2026-01-19 06:50:34,575 - INFO - [ITEM] Created: UnoSensorsT2 (Switch) - Successfully created item
+2026-01-19 06:50:34,577 - INFO - [API] Created new item: Sensor_Pressure
+2026-01-19 06:50:34,577 - INFO - [ITEM] Created: Sensor_Pressure (Number) - Successfully created item
+2026-01-19 06:50:34,579 - INFO - [API] Created new item: NanoDimmer
+2026-01-19 06:50:34,580 - INFO - [ITEM] Created: NanoDimmer (Number) - Successfully created item
+2026-01-19 06:50:34,582 - INFO - [API] Created new item: DemoLocation
+2026-01-19 06:50:34,582 - INFO - [ITEM] Created: DemoLocation (String) - Successfully created item
+2026-01-19 06:50:34,584 - INFO - [API] Created new item: UnoSensorsT0
+2026-01-19 06:50:34,585 - INFO - [ITEM] Created: UnoSensorsT0 (Switch) - Successfully created item
+2026-01-19 06:50:34,587 - INFO - [API] Created new item: UnoDimmer
+2026-01-19 06:50:34,587 - INFO - [ITEM] Created: UnoDimmer (Number) - Successfully created item
+2026-01-19 06:50:34,589 - INFO - [API] Created new item: data
+2026-01-19 06:50:34,589 - INFO - [ITEM] Created: data (Switch) - Successfully created item
+2026-01-19 06:50:34,592 - INFO - [API] Created new item: UnoSensorsT4
+2026-01-19 06:50:34,592 - INFO - [ITEM] Created: UnoSensorsT4 (Switch) - Successfully created item
+2026-01-19 06:50:34,594 - INFO - [API] Created new item: UnoSensorsT5
+2026-01-19 06:50:34,594 - INFO - [ITEM] Created: UnoSensorsT5 (Switch) - Successfully created item
+2026-01-19 06:50:34,597 - INFO - [API] Created new item: MegaSensorsT9
+2026-01-19 06:50:34,597 - INFO - [ITEM] Created: MegaSensorsT9 (Switch) - Successfully created item
+2026-01-19 06:50:34,599 - INFO - [API] Created new item: MS_MAIN_TEST
+2026-01-19 06:50:34,599 - INFO - [ITEM] Created: MS_MAIN_TEST (Number) - Successfully created item
+2026-01-19 06:50:34,601 - INFO - [API] Created new item: MS_BMP_TEMP
+2026-01-19 06:50:34,602 - INFO - [ITEM] Created: MS_BMP_TEMP (Number) - Successfully created item
+2026-01-19 06:50:34,604 - INFO - [API] Created new item: Weather_Temperature
+2026-01-19 06:50:34,604 - INFO - [ITEM] Created: Weather_Temperature (Number) - Successfully created item
+2026-01-19 06:50:34,606 - INFO - [API] Created new item: V_LIGHT_205_16
+2026-01-19 06:50:34,607 - INFO - [ITEM] Created: V_LIGHT_205_16 (Number) - Successfully created item
+2026-01-19 06:50:34,609 - INFO - [API] Created new item: NanoSwitch
+2026-01-19 06:50:34,609 - INFO - [ITEM] Created: NanoSwitch (Switch) - Successfully created item
+2026-01-19 06:50:34,611 - INFO - [API] Created new item: MegaSensorsT6
+2026-01-19 06:50:34,611 - INFO - [ITEM] Created: MegaSensorsT6 (Switch) - Successfully created item
+2026-01-19 06:50:34,613 - INFO - [API] Created new item: NanoSensorsT3
+2026-01-19 06:50:34,614 - INFO - [ITEM] Created: NanoSensorsT3 (Switch) - Successfully created item
+2026-01-19 06:50:34,616 - INFO - [API] Created new item: MegaSensorsT2
+2026-01-19 06:50:34,616 - INFO - [ITEM] Created: MegaSensorsT2 (Switch) - Successfully created item
+2026-01-19 06:50:34,618 - INFO - [API] Created new item: Sensor_Temperature
+2026-01-19 06:50:34,619 - INFO - [ITEM] Created: Sensor_Temperature (Number) - Successfully created item
+2026-01-19 06:50:34,621 - INFO - [API] Created new item: V_LIGHT_205_13
+2026-01-19 06:50:34,621 - INFO - [ITEM] Created: V_LIGHT_205_13 (Number) - Successfully created item
+2026-01-19 06:50:34,623 - INFO - [API] Created new item: NanoSensorsT0
+2026-01-19 06:50:34,623 - INFO - [ITEM] Created: NanoSensorsT0 (Switch) - Successfully created item
+2026-01-19 06:50:34,626 - INFO - [API] Created new item: MegaDimmer
+2026-01-19 06:50:34,626 - INFO - [ITEM] Created: MegaDimmer (Number) - Successfully created item
+2026-01-19 06:50:34,628 - INFO - [API] Created new item: MegaSensorsT4
+2026-01-19 06:50:34,629 - INFO - [ITEM] Created: MegaSensorsT4 (Switch) - Successfully created item
+2026-01-19 06:50:34,631 - INFO - [API] Created new item: MS_THERM
+2026-01-19 06:50:34,632 - INFO - [ITEM] Created: MS_THERM (Switch) - Successfully created item
+2026-01-19 06:50:34,634 - INFO - [API] Created new item: MS_DHT_TEMP
+2026-01-19 06:50:34,634 - INFO - [ITEM] Created: MS_DHT_TEMP (Number) - Successfully created item
+2026-01-19 06:50:34,636 - INFO - [API] Created new item: MegaSensorsT1
+2026-01-19 06:50:34,637 - INFO - [ITEM] Created: MegaSensorsT1 (Switch) - Successfully created item
+2026-01-19 06:50:34,639 - INFO - [API] Created new item: V_LIGHT_205_12
+2026-01-19 06:50:34,639 - INFO - [ITEM] Created: V_LIGHT_205_12 (Number) - Successfully created item
+2026-01-19 06:50:34,642 - INFO - [API] Created new item: NanoSensorsT1
+2026-01-19 06:50:34,642 - INFO - [ITEM] Created: NanoSensorsT1 (Switch) - Successfully created item
+2026-01-19 06:50:34,645 - INFO - [API] Created new item: UnoSensorsT1
+2026-01-19 06:50:34,645 - INFO - [ITEM] Created: UnoSensorsT1 (Switch) - Successfully created item
+2026-01-19 06:50:34,648 - INFO - [API] Created new item: V_LIGHT_209_15
+2026-01-19 06:50:34,648 - INFO - [ITEM] Created: V_LIGHT_209_15 (Number) - Successfully created item
+2026-01-19 06:50:34,650 - INFO - [API] Created new item: Weather_Temp_Min
+2026-01-19 06:50:34,650 - INFO - [ITEM] Created: Weather_Temp_Min (Number) - Successfully created item
+2026-01-19 06:50:34,652 - INFO - [API] Created new item: MegaSensorsT10
+2026-01-19 06:50:34,653 - INFO - [ITEM] Created: MegaSensorsT10 (Switch) - Successfully created item
+2026-01-19 06:50:34,655 - INFO - [API] Created new item: UnoSensorsT3
+2026-01-19 06:50:34,655 - INFO - [ITEM] Created: UnoSensorsT3 (Switch) - Successfully created item
+2026-01-19 06:50:34,657 - INFO - [API] Created new item: Weather_Temp_Max
+2026-01-19 06:50:34,658 - INFO - [ITEM] Created: Weather_Temp_Max (Number) - Successfully created item
+2026-01-19 06:50:34,660 - INFO - [API] Created new item: MegaSensorsT3
+2026-01-19 06:50:34,660 - INFO - [ITEM] Created: MegaSensorsT3 (Switch) - Successfully created item
+2026-01-19 06:50:34,662 - INFO - [API] Created new item: UnoSwitch
+2026-01-19 06:50:34,662 - INFO - [ITEM] Created: UnoSwitch (Switch) - Successfully created item
+2026-01-19 06:50:34,664 - INFO - [API] Created new item: RGB_LED
+2026-01-19 06:50:34,664 - INFO - [ITEM] Created: RGB_LED (Color) - Successfully created item
+2026-01-19 06:50:34,666 - INFO - [API] Created new item: MegaSensorsT0
+2026-01-19 06:50:34,667 - INFO - [ITEM] Created: MegaSensorsT0 (Switch) - Successfully created item
+2026-01-19 06:50:34,669 - INFO - [API] Created new item: MegaSensorsT7
+2026-01-19 06:50:34,670 - INFO - [ITEM] Created: MegaSensorsT7 (Switch) - Successfully created item
+2026-01-19 06:50:34,672 - INFO - [API] Created new item: message
+2026-01-19 06:50:34,672 - INFO - [ITEM] Created: message (Switch) - Successfully created item
+2026-01-19 06:50:34,674 - INFO - [API] Created new item: Weather_Humidex
+2026-01-19 06:50:34,674 - INFO - [ITEM] Created: Weather_Humidex (Switch) - Successfully created item
+2026-01-19 06:50:34,676 - INFO - [API] Created new item: MegaSensorsT5
+2026-01-19 06:50:34,677 - INFO - [ITEM] Created: MegaSensorsT5 (Switch) - Successfully created item
+2026-01-19 06:50:34,679 - INFO - [API] Created new item: V_LIGHT_209_14
+2026-01-19 06:50:34,679 - INFO - [ITEM] Created: V_LIGHT_209_14 (Number) - Successfully created item
+2026-01-19 06:50:34,681 - INFO - [API] Created new item: V_LIGHT_209_16
+2026-01-19 06:50:34,681 - INFO - [ITEM] Created: V_LIGHT_209_16 (Number) - Successfully created item
+2026-01-19 06:50:34,683 - INFO - [API] Created new item: Arduino
+2026-01-19 06:50:34,684 - INFO - [ITEM] Created: Arduino (Number) - Successfully created item
+2026-01-19 06:50:34,686 - INFO - [API] Created new item: V_LIGHT_209_13
+2026-01-19 06:50:34,686 - INFO - [ITEM] Created: V_LIGHT_209_13 (Number) - Successfully created item
+2026-01-19 06:50:34,689 - INFO - [API] Created new item: etek
+2026-01-19 06:50:34,689 - INFO - [ITEM] Created: etek (Switch) - Successfully created item
+2026-01-19 06:50:34,692 - INFO - [API] Created new item: MegaSensorsT11
+2026-01-19 06:50:34,692 - INFO - [ITEM] Created: MegaSensorsT11 (Switch) - Successfully created item
+2026-01-19 06:50:34,695 - INFO - [API] Created new item: NanoSensorsT2
+2026-01-19 06:50:34,695 - INFO - [ITEM] Created: NanoSensorsT2 (Switch) - Successfully created item
+2026-01-19 06:50:34,698 - INFO - [API] Created new item: MegaSwitch
+2026-01-19 06:50:34,698 - INFO - [ITEM] Created: MegaSwitch (Switch) - Successfully created item
+2026-01-19 06:50:34,701 - INFO - [API] Created new item: V_LIGHT_205_14
+2026-01-19 06:50:34,701 - INFO - [ITEM] Created: V_LIGHT_205_14 (Number) - Successfully created item
+2026-01-19 06:50:34,704 - INFO - [API] Created new item: sensor
+2026-01-19 06:50:34,704 - INFO - [ITEM] Created: sensor (Switch) - Successfully created item
+2026-01-19 06:50:34,707 - INFO - [API] Created new item: Weather_LastUpdate
+2026-01-19 06:50:34,707 - INFO - [ITEM] Created: Weather_LastUpdate (Switch) - Successfully created item
+2026-01-19 06:50:34,710 - INFO - [API] Created new item: MegaSensorsT8
+2026-01-19 06:50:34,710 - INFO - [ITEM] Created: MegaSensorsT8 (Switch) - Successfully created item
+2026-01-19 06:50:34,712 - INFO - [API] Created new item: V_LIGHT_209_12
+2026-01-19 06:50:34,713 - INFO - [ITEM] Created: V_LIGHT_209_12 (Number) - Successfully created item
+2026-01-19 06:50:34,715 - INFO - [API] Created new item: MS_PIR
+2026-01-19 06:50:34,715 - INFO - [ITEM] Created: MS_PIR (Switch) - Successfully created item
+2026-01-19 06:50:34,717 - INFO - [API] Created new item: V_LIGHT_205_15
+2026-01-19 06:50:34,718 - INFO - [ITEM] Created: V_LIGHT_205_15 (Number) - Successfully created item
+2026-01-19 06:50:34,718 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:50:34,718 - INFO - No bindings found in rules dataset
+2026-01-19 06:50:34,719 - INFO - 
+--- Creating 29 Rules ---
+2026-01-19 06:50:34,722 - INFO -   [API] Created new rule: demo_Initialize_contact_states_1
+2026-01-19 06:50:34,723 - INFO - [RULE] Created: demo_Initialize_contact_states_1 (Initialize contact states) - Successfully created rule
+2026-01-19 06:50:34,725 - INFO -   [API] Created new rule: demo_Initialize_MEGA_SENSORS_2
+2026-01-19 06:50:34,725 - INFO - [RULE] Created: demo_Initialize_MEGA_SENSORS_2 (Initialize MEGA SENSORS) - Successfully created rule
+2026-01-19 06:50:34,727 - INFO -   [API] Created new rule: demo_Initialize_NANO_SENSORS_3
+2026-01-19 06:50:34,727 - INFO - [RULE] Created: demo_Initialize_NANO_SENSORS_3 (Initialize NANO SENSORS) - Successfully created rule
+2026-01-19 06:50:34,730 - INFO -   [API] Created new rule: demo_Initialize_MESSAGES_4
+2026-01-19 06:50:34,730 - INFO - [RULE] Created: demo_Initialize_MESSAGES_4 (Initialize MESSAGES) - Successfully created rule
+2026-01-19 06:50:34,732 - INFO -   [API] Created new rule: demo_Initialize_Location_5
+2026-01-19 06:50:34,732 - INFO - [RULE] Created: demo_Initialize_Location_5 (Initialize Location) - Successfully created rule
+2026-01-19 06:50:34,734 - INFO -   [API] Created new rule: demo_Update_max_and_min_temperatures_6
+2026-01-19 06:50:34,735 - INFO - [RULE] Created: demo_Update_max_and_min_temperatures_6 (Update max and min temperatures) - Successfully created rule
+2026-01-19 06:50:34,736 - INFO -   [API] Created new rule: demo_Persistence_Demo_7
+2026-01-19 06:50:34,737 - INFO - [RULE] Created: demo_Persistence_Demo_7 (Persistence Demo) - Successfully created rule
+2026-01-19 06:50:34,739 - INFO -   [API] Created new rule: demo_Records_last_weather_update_time_8
+2026-01-19 06:50:34,740 - INFO - [RULE] Created: demo_Records_last_weather_update_time_8 (Records last weather update time) - Successfully created rule
+2026-01-19 06:50:34,742 - INFO -   [API] Created new rule: demo_Compute_humidex_9
+2026-01-19 06:50:34,742 - INFO - [RULE] Created: demo_Compute_humidex_9 (Compute humidex) - Successfully created rule
+2026-01-19 06:50:34,744 - INFO -   [API] Created new rule: demo_Initialize_CHART_SENSOR_DATA_10
+2026-01-19 06:50:34,745 - INFO - [RULE] Created: demo_Initialize_CHART_SENSOR_DATA_10 (Initialize CHART SENSOR DATA) - Successfully created rule
+2026-01-19 06:50:34,747 - INFO -   [API] Created new rule: demo_Arduino_ARDUINO_11
+2026-01-19 06:50:34,747 - INFO - [RULE] Created: demo_Arduino_ARDUINO_11 (Arduino ARDUINO) - Successfully created rule
+2026-01-19 06:50:34,749 - INFO -   [API] Created new rule: demo_sensor_main_time_update_12
+2026-01-19 06:50:34,749 - INFO - [RULE] Created: demo_sensor_main_time_update_12 (sensor main time update) - Successfully created rule
+2026-01-19 06:50:34,752 - INFO -   [API] Created new rule: demo_BMP_TEMP_13
+2026-01-19 06:50:34,752 - INFO - [RULE] Created: demo_BMP_TEMP_13 (BMP TEMP) - Successfully created rule
+2026-01-19 06:50:34,754 - INFO -   [API] Created new rule: demo_Nano_Dimmed_Light_14
+2026-01-19 06:50:34,755 - INFO - [RULE] Created: demo_Nano_Dimmed_Light_14 (Nano Dimmed Light) - Successfully created rule
+2026-01-19 06:50:34,757 - INFO -   [API] Created new rule: demo_Mega_Dimmed_Light_15
+2026-01-19 06:50:34,757 - INFO - [RULE] Created: demo_Mega_Dimmed_Light_15 (Mega Dimmed Light) - Successfully created rule
+2026-01-19 06:50:34,759 - INFO -   [API] Created new rule: demo_Uno_Dimmed_Light_16
+2026-01-19 06:50:34,759 - INFO - [RULE] Created: demo_Uno_Dimmed_Light_16 (Uno Dimmed Light) - Successfully created rule
+2026-01-19 06:50:34,762 - INFO -   [API] Created new rule: demo_Sensor_Chart_Nano_Temp_17
+2026-01-19 06:50:34,762 - INFO - [RULE] Created: demo_Sensor_Chart_Nano_Temp_17 (Sensor_Chart Nano Temp) - Successfully created rule
+2026-01-19 06:50:34,764 - INFO -   [API] Created new rule: demo_Sensor_Chart_Nano_Pressure_Hg_18
+2026-01-19 06:50:34,765 - INFO - [RULE] Created: demo_Sensor_Chart_Nano_Pressure_Hg_18 (Sensor_Chart Nano Pressure Hg) - Successfully created rule
+2026-01-19 06:50:34,767 - INFO -   [API] Created new rule: demo_Etek_A_switch_for_Mega_19
+2026-01-19 06:50:34,767 - INFO - [RULE] Created: demo_Etek_A_switch_for_Mega_19 (Etek A switch for Mega) - Successfully created rule
+2026-01-19 06:50:34,769 - INFO -   [API] Created new rule: demo_Etek_B_switch_for_Mega_20
+2026-01-19 06:50:34,769 - INFO - [RULE] Created: demo_Etek_B_switch_for_Mega_20 (Etek B switch for Mega) - Successfully created rule
+2026-01-19 06:50:34,772 - INFO -   [API] Created new rule: demo_Etek_C_switch_for_Mega_21
+2026-01-19 06:50:34,772 - INFO - [RULE] Created: demo_Etek_C_switch_for_Mega_21 (Etek C switch for Mega) - Successfully created rule
+2026-01-19 06:50:34,774 - INFO -   [API] Created new rule: demo_Etek_D_switch_for_Mega_22
+2026-01-19 06:50:34,774 - INFO - [RULE] Created: demo_Etek_D_switch_for_Mega_22 (Etek D switch for Mega) - Successfully created rule
+2026-01-19 06:50:34,776 - INFO -   [API] Created new rule: demo_Etek_E_switch_for_Mega_23
+2026-01-19 06:50:34,777 - INFO - [RULE] Created: demo_Etek_E_switch_for_Mega_23 (Etek E switch for Mega) - Successfully created rule
+2026-01-19 06:50:34,779 - INFO -   [API] Created new rule: demo_Etek_A_switch_for_Uno_24
+2026-01-19 06:50:34,779 - INFO - [RULE] Created: demo_Etek_A_switch_for_Uno_24 (Etek A switch for Uno) - Successfully created rule
+2026-01-19 06:50:34,781 - INFO -   [API] Created new rule: demo_Etek_B_switch_for_Uno_25
+2026-01-19 06:50:34,781 - INFO - [RULE] Created: demo_Etek_B_switch_for_Uno_25 (Etek B switch for Uno) - Successfully created rule
+2026-01-19 06:50:34,783 - INFO -   [API] Created new rule: demo_Etek_C_switch_for_Uno_26
+2026-01-19 06:50:34,784 - INFO - [RULE] Created: demo_Etek_C_switch_for_Uno_26 (Etek C switch for Uno) - Successfully created rule
+2026-01-19 06:50:34,786 - INFO -   [API] Created new rule: demo_Etek_D_switch_for_Uno_27
+2026-01-19 06:50:34,786 - INFO - [RULE] Created: demo_Etek_D_switch_for_Uno_27 (Etek D switch for Uno) - Successfully created rule
+2026-01-19 06:50:34,788 - INFO -   [API] Created new rule: demo_Etek_E_switch_for_Uno_28
+2026-01-19 06:50:34,789 - INFO - [RULE] Created: demo_Etek_E_switch_for_Uno_28 (Etek E switch for Uno) - Successfully created rule
+2026-01-19 06:50:34,791 - INFO -   [API] Created new rule: demo_Converter_HSB_RGB_LED_29
+2026-01-19 06:50:34,791 - INFO - [RULE] Created: demo_Converter_HSB_RGB_LED_29 (Converter HSB RGB LED) - Successfully created rule
+2026-01-19 06:50:34,791 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:50:34,792 - INFO - Execution completed at 2026-01-19 06:50:34.791989
+2026-01-19 06:50:34,792 - INFO - Total duration: 15.50 seconds
+2026-01-19 06:50:34,792 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:50:34,792 - INFO - Items Created: 60
+2026-01-19 06:50:34,792 - INFO - Items Updated: 0
+2026-01-19 06:50:34,792 - INFO - Rules Created: 29
+2026-01-19 06:50:34,792 - INFO - Rules Skipped: 0
+2026-01-19 06:50:34,792 - INFO - Bindings Installed: 0
+2026-01-19 06:50:34,792 - INFO - Bindings Failed: 0
+2026-01-19 06:50:34,792 - INFO - Bindings Not Installable: 0
+2026-01-19 06:50:34,792 - INFO - Errors: 1
+2026-01-19 06:50:34,792 - INFO - Success Rate: 98.88%
+2026-01-19 06:50:34,792 - INFO - 
+All logs saved to: shared_data/20260119_065019_regex_openhab-configurations-master
+2026-01-19 06:50:34,793 - INFO - Created completion marker: shared_data/20260119_065019_regex_openhab-configurations-master/complete.txt

@@ -1,0 +1,61 @@
+2026-01-19 06:54:59,412 - INFO - Execution started at 2026-01-19 06:54:59.412868
+2026-01-19 06:54:59,413 - INFO - Output directory: shared_data/20260119_065459_regex_openhab-workshop-examples-master
+2026-01-19 06:54:59,413 - INFO - Output directory: shared_data/20260119_065459_regex_openhab-workshop-examples-master
+2026-01-19 06:54:59,414 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:54:59,414 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:54:59,429 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:55:02,507 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:55:05,512 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:55:08,595 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:55:11,633 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:55:11,634 - INFO - Fetched - 9 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:55:11,634 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:55:11,635 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:55:11,635 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:55:11,635 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:55:11,645 - ERROR - [ERROR] DeleteRules in delete_all_rules for all: Failed to get rules. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:11,645 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:55:11,646 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:55:11,650 - ERROR - [ERROR] DeleteItems in delete_all_items for all: Failed to get items. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:11,650 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:55:11,651 - INFO - 
+--- Creating 5 Items ---
+2026-01-19 06:55:11,655 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ESP_Led2: Failed to create/update {'type': 'Switch', 'name': 'ESP_Led2', 'label': 'Virtual: ESP Led2', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:11,661 - ERROR - [ERROR] ItemCreation in create_item_from_builder for RcSwitch_Hackcenter_Shelf_Light: Failed to create/update {'type': 'Number', 'name': 'RcSwitch_Hackcenter_Shelf_Light', 'label': 'Virtual: RcSwitch Hackcenter Shelf Light', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:11,670 - ERROR - [ERROR] ItemCreation in create_item_from_builder for item: Failed to create/update {'type': 'Switch', 'name': 'item', 'label': 'Virtual: item', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:11,674 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Softbutton: Failed to create/update {'type': 'Number', 'name': 'Softbutton', 'label': 'Virtual: Softbutton', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:11,679 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ESP_Button: Failed to create/update {'type': 'Number', 'name': 'ESP_Button', 'label': 'Virtual: ESP Button', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:11,679 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:55:11,679 - INFO - No bindings found in rules dataset
+2026-01-19 06:55:11,681 - INFO - 
+--- Creating 3 Rules ---
+2026-01-19 06:55:11,684 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for led_Handle_Softbutton_1: Failed to create/update {'uid': 'led_Handle_Softbutton_1', 'name': 'Handle Softbutton', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Softbutton changed', 'configuration': {'itemName': 'Softbutton'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'for(item in gLED.allMembers){\nif (Softbutton.state == ON){\nsendCommand(item, ON)\n}else{\nsendCommand(item, OFF)\n}\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Handle Softbutton', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:11,702 - INFO -   [API] Created new rule: button_toggle_RcSwitch_1
+2026-01-19 06:55:11,703 - INFO - [RULE] Created: button_toggle_RcSwitch_1 (toggle RcSwitch) - Successfully created rule
+2026-01-19 06:55:11,717 - INFO -   [API] Created new rule: button_Foo_while_button_pressed_2
+2026-01-19 06:55:11,718 - INFO - [RULE] Created: button_Foo_while_button_pressed_2 (Foo while button pressed) - Successfully created rule
+2026-01-19 06:55:11,719 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:55:11,719 - INFO - Execution completed at 2026-01-19 06:55:11.719447
+2026-01-19 06:55:11,719 - INFO - Total duration: 12.31 seconds
+2026-01-19 06:55:11,720 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:55:11,720 - INFO - Items Created: 0
+2026-01-19 06:55:11,720 - INFO - Items Updated: 0
+2026-01-19 06:55:11,720 - INFO - Rules Created: 2
+2026-01-19 06:55:11,720 - INFO - Rules Skipped: 0
+2026-01-19 06:55:11,721 - INFO - Bindings Installed: 0
+2026-01-19 06:55:11,721 - INFO - Bindings Failed: 0
+2026-01-19 06:55:11,721 - INFO - Bindings Not Installable: 0
+2026-01-19 06:55:11,721 - INFO - Errors: 8
+2026-01-19 06:55:11,721 - INFO - Success Rate: -300.00%
+2026-01-19 06:55:11,721 - INFO - 
+All logs saved to: shared_data/20260119_065459_regex_openhab-workshop-examples-master
+2026-01-19 06:55:11,722 - INFO - Created completion marker: shared_data/20260119_065459_regex_openhab-workshop-examples-master/complete.txt

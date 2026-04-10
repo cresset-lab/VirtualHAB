@@ -1,0 +1,31 @@
+SUMMARY
+App Name,openhab-config-master-27
+Experiment Mode,regex
+Execution Folder,20260119_063926_regex_openhab-config-master-27
+Total Expected,4
+Total Created,8
+Correctly Created,0
+Misconfigured,4
+Missing,0
+Extra,4
+Accuracy (%),0.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+PV_CurrentStatus,String,Switch,Type mismatch
+LG_TV0_Toast,String,Switch,Type mismatch
+PV_CurrentPower,String,Switch,Type mismatch
+Sonos_Controller,Player,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Lights,Switch,Created
+ZWaveNode2ZMNHDAFlushDimmer_Dimmer,Dimmer,Created
+ZWaveNode3ZMNHDAFlushDimmer_Dimmer,Dimmer,Created
+D,Switch,Created

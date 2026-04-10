@@ -1,0 +1,68 @@
+rule "Evening On"
+when
+	Item Evening received command ON or
+	Channel 'astro:sun:local:set#event' triggered START
+then
+	logWarn("Bigboxer23", "Evening On " + VacationMode.state)
+	IsNight.sendCommand(ON)
+	if (VacationMode.state != ON)
+	{
+		EveningOnOn.sendCommand(100)
+		FrontPorchLights.sendCommand(45)
+		UnderCabinets.sendCommand(50)
+		Sink.sendCommand(50)
+		MaureensOverheadAccent.sendCommand(50)
+		MattsOverheadAccent.sendCommand(50)
+		if (now.getMonthOfYear == 12)
+		{
+			ChristmasLights.sendCommand(ON)
+		}
+		if (NatalieFan.state == OFF)
+        {
+            EntryWay.sendCommand(100)
+            Upstairs.sendCommand(45)
+            Hallway.sendCommand(20)
+        }
+	}
+end
+
+rule "Evening Off First Call"
+when
+	Item Evening received command OFF or
+	Time cron "0 30 22 ? * SUN,MON,TUE,WED,THU *" or
+	Time cron "0 30 23 ? * FRI,SAT *"
+then
+	logWarn("Bigboxer23", "Evening Off " + VacationMode.state + " " + LivingRoomBack.state)
+	EveningOffOff.sendCommand(0)
+	IsLateNight.sendCommand(ON)
+	if (VacationMode.state != ON)
+	{
+		StairsAccent.sendCommand(75)
+		if (LivingRoomBack.state != 0)
+		{
+			SmartLivingRoom.sendCommand(ON)
+		}
+		//HeatingSetpoint.sendCommand(68|°F)
+		//CoolingSetpoint.sendCommand(75|°F)
+		if (now.getMonthOfYear == 12)
+		{
+			ChristmasLights.sendCommand(OFF)
+		}
+		NatalieDot.sendCommand(PAUSE)
+		if (MasterBedroomFan.state == OFF)
+		{
+			SmartMasterBedroom.sendCommand(0)
+		}
+	}
+end
+
+rule "Evening Off Second Call"
+when
+	Item Evening received command OFF or
+	Time cron "0 30 23 ? * SUN,MON,TUE,WED,THU *" or
+	Time cron "0 55 23 ? * FRI,SAT *"
+then
+	logWarn("Bigboxer23", "Evening Off Second " + VacationMode.state)
+	SmartLivingRoom.sendCommand(OFF)
+	//TODO:use the darn motion sensor
+end

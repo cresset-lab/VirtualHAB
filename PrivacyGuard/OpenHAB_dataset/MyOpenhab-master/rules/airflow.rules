@@ -1,0 +1,264 @@
+
+
+var autoChangeInProgress = false
+
+
+
+rule "Heat recovery efficiency"
+when
+	System started
+	or
+    Item Lueftung_Aussenlufttemperatur changed
+    or
+    Item Lueftung_Fortlufttemperatur changed
+    or
+    Item  Lueftung_Zulufttemperatur changed
+    or 
+    Item Lueftung_Ablufttemperatur changed
+
+
+	then 
+	  
+	  	var Tpaduodama = Lueftung_Zulufttemperatur.state 
+	  	var Tlauko = Lueftung_Fortlufttemperatur.state 
+		var Tvidaus = Lueftung_Ablufttemperatur.state 
+		var effi = ( (Tpaduodama - Tlauko) / (Tvidaus - Tlauko) ) * 100
+	 	
+	postUpdate(Lueftung_eff,effi) 
+	
+end
+
+
+rule "Filter Status"
+when
+    System started
+    or
+    Item Lueftung_Filterlaufzeit changed
+then
+    var laufzeit = Lueftung_Filterlaufzeit.state 
+
+        var weeks = laufzeit/168
+        var days = ((laufzeit-(weeks*168))/24)
+
+        var String msg = ""
+
+        if( weeks > 0 ){
+
+            if( weeks == 1 ) msg = weeks + " Week"
+            else msg = weeks + " Weeks"
+        }
+
+        if( days > 0 ){
+
+            if( msg.length > 0 ) msg = msg + ", "
+
+            if( days == 1 ) msg = msg + days + " Day"
+            else msg = msg + days + " Days"
+        }
+
+        postUpdate(Lueftung_Filterlaufzeit_Message,msg)
+end
+
+rule "Status Meldung"
+when
+    System started
+    or
+    Item Lueftung_Fehlermeldung changed
+    or
+    Item Lueftung_FilterfehlerI changed
+    or
+    Item Lueftung_FilterfehlerE changed
+then
+    var String msg = ""
+
+    if( (Lueftung_FilterfehlerI.state ) == 1 || (Lueftung_FilterfehlerE.state ) == 1 ){
+            if( msg.length > 0 ) msg = msg + ", "
+            msg = msg + "Filter: "
+            if( (Lueftung_FilterfehlerI.state ) == 1 ) msg = msg + "I"
+            if( (Lueftung_FilterfehlerI.state ) == 1 && (Lueftung_FilterfehlerE.state ) == 1) msg = msg + " & "
+            if( (Lueftung_FilterfehlerE.state ) == 1 ) msg = msg + "E"
+        }
+        if(  Lueftung_Fehlermeldung.state!= "Ok" ){
+            if( msg.length > 0 ) msg = msg + ", "
+            msg = msg + "Error: " + Lueftung_Fehlermeldung.state
+        }
+
+    if( msg.length == 0 ){
+
+        msg = "Everything OK"
+    }
+
+    postUpdate(Lueftung_Status_Message,msg)
+end
+
+rule "Aussentemperatur Meldung"
+when
+    System started
+    or
+    Item Lueftung_Aussenlufttemperatur changed
+    or
+    Item Lueftung_Fortlufttemperatur changed
+then
+    postUpdate(Lueftung_Aussentemperatur_Message,"→ " + Lueftung_Aussenlufttemperatur +"°C, ← " + Lueftung_Fortlufttemperatur + "°C")
+end
+
+rule "Innentemperatur Meldung"
+when
+    System started
+    or
+    Item Lueftung_Zulufttemperatur changed
+    or
+    Item Lueftung_Ablufttemperatur changed
+then
+    postUpdate(Lueftung_Innentemperatur_Message,"→ " + Lueftung_Zulufttemperatur +"°C, ← " + Lueftung_Ablufttemperatur + "°C")
+end
+
+rule "Ventilator Meldung"
+when
+    System started
+    or
+    Item Lueftung_Zuluft changed
+    or
+    Item Lueftung_Abluft changed
+then
+    postUpdate(Lueftung_Ventilator_Message,"→ " + Lueftung_Zuluft.state +"%, ← " + Lueftung_Abluft.state + "%")
+end
+
+rule "Filter Fehler"
+when
+    Item Lueftung_Fehlermeldung changed
+then
+    if( Lueftung_Fehlermeldung.state != "Ok" ){
+
+        send("kompiuteriu@gmail.com", "Time to change Zhender Filters")
+    }
+end
+
+rule "Filter wechseln"
+when
+    Item Lueftung_FilterfehlerI changed
+    or
+    Item Lueftung_FilterfehlerE changed
+then
+    if( Lueftung_FilterfehlerI.state == 1 || Lueftung_FilterfehlerE.state == 1 ){
+
+        send("kompiuteriu@gmail.com", "Lüftungsfilter muss gewechselt werden")
+        }
+end
+
+rule "Manueller Eingriff"
+when
+    Item Lueftung_Fan_Level changed
+then
+
+    if( autoChangeInProgress ){
+
+        autoChangeInProgress = false
+    }
+    else{
+
+        postUpdate(Lueftung_Auto_Mode,0)
+        
+    }
+end
+
+rule "Winter fix"
+when
+    System started
+    or
+    Item Lueftung_Auto_Mode changed
+    or
+    Item Lueftung_Ablufttemperatur changed
+    or
+    Item Lauko_TP changed
+    or
+    Item Lueftung_Zulufttemperatur changed
+    then
+       if( Lueftung_Auto_Mode.state == 1 ){
+    
+    var tloop =1
+    var TistrisNamo = Lueftung_Ablufttemperatur.state 
+    var TpadavimoNamo = Lueftung_Zulufttemperatur.state 
+    var corr = TistrisNamo - TpadavimoNamo
+    var LaukoTikra = Lauko_TP.state 
+    var isSummer = false
+
+    if( LaukoTikra > 14 ) isSummer = true
+
+    if(!isSummer){
+        if(corr >= 4 && TistrisNamo <= 22.5){
+            sendCommand(Lueftung_Fan_Level,4)
+            logInfo("efficiency.rule", "fix recovey 4")
+            
+                     Thread::sleep(75000)
+                     sendCommand(Lueftung_Auto_Mode,1) 
+                     logInfo("efficiency.rule", "fix recovey 1") 
+        }
+    }
+}
+end
+
+rule "Lüfterstufe"
+when
+    System started
+    or
+    Item Lueftung_Auto_Mode changed
+    or
+    Item Lueftung_Bypass changed
+    or 
+    Item  Lueftung_Aussenlufttemperatur changed
+    or
+    Item Lueftung_Zulufttemperatur changed
+    or
+    Item Lauko_TP changed
+    or
+    Item Lueftung_Ablufttemperatur changed
+then
+    if( Lueftung_Auto_Mode.state == 1 ){
+    	
+
+  
+  var TistrisNamo = Lueftung_Ablufttemperatur.state 
+  var TpadavimoNamo = Lueftung_Zulufttemperatur.state 
+  var LaukoTikra = Lauko_TP.state 
+  var isSummer = false
+  if( TistrisNamo > 22.5 ) isSummer = true
+                        
+   var currentLevel = Lueftung_Fan_Level.state 
+   var newLevel = 3
+   
+ if (isSummer){
+ newLevel = 3  { logInfo("Zhender.rules", "Summer mode") }
+ //var LaukoTikra = Lauko_TP.state 
+ //var TistrisNamo = Lueftung_Ablufttemperatur.state 
+ //var TpadavimoNamo = Lueftung_Zulufttemperatur.state 
+ 
+ 
+  if( TistrisNamo <=23.5 || TpadavimoNamo <=11.5 || LaukoTikra >= 11.8 ){
+ 	
+ 	sendCommand(Zhender_baypass, OFF)  { logInfo("Zhender.rules", "Bypass OFF") }
+ 	sendCommand(Lueftung_Fan_Level,newLevel)	
+ }
+              
+else if (TistrisNamo >= 23.5 && LaukoTikra <= 12.1 && (Lueftung_Bypass.state  == 0) ){
+	
+	sendCommand(Zhender_baypass, ON)  { logInfo("Zhender.rules", "Bypass ON") }
+	sendCommand(Lueftung_Fan_Level,newLevel)
+	
+   }
+   }
+   if( newLevel != currentLevel ){
+    
+            autoChangeInProgress=true
+            sendCommand(Lueftung_Fan_Level,newLevel)
+       
+        }
+}
+
+
+ end
+
+ 
+  
+  
+  

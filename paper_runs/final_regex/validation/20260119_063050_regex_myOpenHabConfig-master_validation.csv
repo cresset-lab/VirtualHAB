@@ -1,0 +1,39 @@
+SUMMARY
+App Name,myOpenHabConfig-master
+Experiment Mode,regex
+Execution Folder,20260119_063050_regex_myOpenHabConfig-master
+Total Expected,14
+Total Created,16
+Correctly Created,10
+Misconfigured,4
+Missing,0
+Extra,2
+Accuracy (%),71.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+sleepTimer,Switch,Sleep Timer 10 minutes
+Light_bureau,Switch,Bureau Hallogeen
+Scene_Radio,Number,Receiver Setting
+Weather_Temperature,Number,Weather Outside [%.1f °C]
+Scene_General,Number,Scene
+Light_hoek,Switch,TV-hoek
+Weather_Temp_Balcony,Number,Weather Balcony  [%.1f °C]
+Light_kast,Switch,Kastje
+Weather_Temp_Max,Number,Today's Maximum [%.1f °C]
+Weather_Temp_Min,Number,Today's Minimum [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Msp,String,Number,Type mismatch
+dimmer_bed,Dimmer,Number,Type mismatch
+Kast_led,Dimmer,Number,Type mismatch
+Muur_strip,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+netIPhone,Number,Created
+light,Switch,Created

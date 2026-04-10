@@ -1,0 +1,102 @@
+
+def startBoiler(item){
+
+	if (Away.state == OFF) {
+		logInfo("plug", "Nismo na dopustu tako da prižigam bojler")
+		if (PlugHeatSwitch.state == OFF) PlugHeatSwitch.sendCommand(ON)
+	} else {
+		logInfo("plug", "Smo na dopustu, tako da preverjam ali je že minilo več kot 5 dni od zadnjega prižiga")
+		if (AwayOn.state != ON || AwayOn.state != OFF) {
+			AwayOn.sendCommand(OFF)
+		}
+		var lastUpdateTime = PlugHeatSwitch 
+		var timeDifference = now - lastUpdateTime
+		if (timeDifference > 432000000) {
+			logInfo("plug", "Je že minilo več kot 5 dni od zadnjega prižiga zato prižigam")
+			if (PlugHeatSwitch.state == OFF) PlugHeatSwitch.sendCommand(ON)
+		} else if (AwayOn.state == ON && timeDifference > 7200000) {
+			logInfo("plug", "Proti legionarsko ogrevanje je končano")
+			PlugHeatSwitch.sendCommand(OFF)
+			AwayOn.sendCommand(OFF)
+		}
+	}
+	return true
+}
+
+def stopBoiler(hoursStopItem, minutesStopItem, hoursStartItem, minutesStartItem){
+
+	if (PlugHeatSwitch.state == ON) {
+		// preverim ali je jutranji vžig
+		if (hoursStopItem.name =="r") {
+			var minutes = minutesStartItem.state
+			var hours = hoursStartItem.state
+			if (PlugHeatPower.state > 0) {
+				logInfo("plug", "Ker bojler še vedno ogreva vodo, premaknem uro prižiga 5 min nazaj s trenutne: {}:{}", hoursStartItem, minutesStartItem)
+				if (minutes == 0) {
+					logInfo("plug", "Ker so minute na 0 moram prestaviti uro")
+					hours = hours-1
+					minutes = 50
+					hoursStartItem.postUpdate(hours)
+					minutesStartItem.postUpdate(minutes)
+				} else if (minutes == 5) {
+					logInfo("plug", "Ker so minute na 5 moram prestaviti uro")
+					hours = hours-1
+					minutes = 55
+					hoursStartItem.postUpdate(hours)
+					minutesStartItem.postUpdate(minutes)
+				} else {
+					minutes = minutes - 10
+					minutesStartItem.postUpdate(minutes)
+				}
+				logInfo("plug", "Nastavil sem novo uro prižiga - " + hours + ":" + minutes)
+			} else {
+				logInfo("plug", "Ker bojler ne ogreva več vode, premaknem uro prižiga 5 min naprej s trenutne: {}:{}", hoursStartItem, minutesStartItem)
+				if (minutes == 55) {
+					logInfo("plug", "Ker so minute na 55 moram prestaviti uro")
+					hours = hours + 1
+					minutes = 0
+					hoursStartItem.postUpdate(hours)
+					minutesStartItem.postUpdate(minutes)
+				} else {
+					minutes = minutes + 5
+					minutesStartItem.postUpdate(minutes)
+				}
+				logInfo("plug", "Nastavil sem novo uro prižiga - " + hours + ":" + minutes)
+			}
+		}
+		PlugHeatSwitch.sendCommand(OFF)
+	}
+	return true
+}
+
+
+
+rule "Check heater plug"
+when
+	Time cron "0 */5 * * * ?"
+then
+	logInfo("plug", "#####################Checking if we need to change heater state#####################")
+	//pregledujem prvi start timer
+	if (now.getHourOfDay == HoursStartSetter.state as Number && now.getMinuteOfHour == MinutesStartSetter.state as Number) {
+		logInfo("plug", "Prišel je čas {}:{} za vžig bojlerja, kličem start lambda", HoursStartSetter.state, MinutesStartSetter.state)
+		startBoiler.apply(true)
+	}
+	//pregledujem prvi stop timer
+	if (now.getHourOfDay == HoursStopSetter.state as Number && now.getMinuteOfHour == MinutesStopSetter.state as Number) {
+		logInfo("plug", "Prišel je čas {}:{} za ugašanje bojlerja", HoursStopSetter.state, MinutesStopSetter.state)
+		stopBoiler.apply(HoursStopSetter, MinutesStopSetter, HoursStartSetter, MinutesStartSetter)
+	}
+	//pregledujem drugi start timer
+	if (now.getHourOfDay == HoursStartSetter2.state as Number && now.getMinuteOfHour == MinutesStartSetter2.state as Number) {
+		logInfo("plug", "Prišel je čas {}:{} za vžig bojlerja, kličem start lambda", HoursStartSetter2.state, MinutesStartSetter2.state)
+		startBoiler.apply(true)
+	}
+	//pregledujem drugi stop timer
+	if (now.getHourOfDay == HoursStopSetter2.state as Number && now.getMinuteOfHour == MinutesStopSetter2.state as Number) {
+		logInfo("plug", "Prišel je čas {}:{} za ugašanje bojlerja", HoursStopSetter2.state, MinutesStopSetter2.state)
+		stopBoiler.apply(HoursStopSetter2, MinutesStopSetter2, HoursStartSetter2, MinutesStartSetter2)
+	}
+
+
+	logInfo("plug", "#####################End of heater state check#####################")
+end

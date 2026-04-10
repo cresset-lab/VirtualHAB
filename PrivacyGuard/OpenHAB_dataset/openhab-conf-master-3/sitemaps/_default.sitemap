@@ -1,0 +1,94 @@
+sitemap _default label="Main Menu" {
+	Frame label="Weather" {
+		Text item=Sunrise_Time
+		Text item=Sunset_Time
+	}
+	Frame label="Lys" {
+		Switch item=sonoff_2_state
+		Switch item=sonoff_1_state
+		Text item=sonoff_1_power {
+			Text item=sonoff_1_power {
+				Image  url="http://localhost:8085/rrdchart.png?items=sonoff_1_power&period=W&random=1&h=500&w=1200" refresh=1000
+			}
+			Text item=sonoff_1_volt {
+				Image  url="http://localhost:8085/rrdchart.png?items=sonoff_1_volt&period=W&random=1&h=500&w=1200" refresh=1000
+			}
+			Text item=sonoff_1_current {
+				Image  url="http://localhost:8085/rrdchart.png?items=sonoff_1_current&period=W&random=1&h=500&w=1200" refresh=1000
+			}
+		}
+		Group item=gRssi
+	}
+	Frame label="Athena" {
+		Text item=homie_sensor_hum {
+				Image  url="http://localhost:8085/rrdchart.png?items=item=homie_sensor_hum&period=W&random=1&h=500&w=1200" refresh=1000
+			Chart item=homie_sensor_hum period=W
+		}
+		Text item=homie_sensor_temp {
+				Image  url="http://localhost:8085/rrdchart.png?items=item=homie_sensor_temp&period=W&random=1&h=500&w=1200" refresh=1000
+			Chart item=homie_sensor_temp period=W
+		}
+		Switch item=homie_sensor_light
+		Colorpicker item=homie_sensor_color
+	}
+	Frame label="Chromecast Stuen" {
+		Default item=CCStuenPlayer
+		Default item=CCStuenVolume
+	}
+	Frame label="Chromecast Køkken" {
+		Default item=CCKitchenPlayer
+		Default item=CCKitchenVolume
+	}
+	Frame label="Kodi Stuen" {
+		Switch item=Kodi_Stue_Power
+		Default item=Kodi_Stue_Player
+		Slider item=Kodi_Stue_Volume
+		Switch item=Kodi_Stue_Mute
+		Text item=Kodi_Stue_Title
+	}
+	Frame label="Kodi Hjemmebiografen" {
+		Switch item=Kodi_Bio_Power
+		Default item=Kodi_Bio_Player
+		Slider item=Kodi_Bio_Volume
+		Switch item=Kodi_Bio_Mute
+		Text item=Kodi_Bio_Title
+	}
+	Frame label="Kodi Soveværelse" {
+		Default item=Kodi_Sove_Player
+		Slider item=Kodi_Sove_Volume
+		Switch item=Kodi_Sove_Mute
+		Text item=Kodi_Sove_Title
+	}
+        Frame label="MediaCenter" {
+                        Text label="Stuen" icon="receiver" {
+                                Switch item=XbmcLiving_Power label="Host"
+                                Text item=XbmcLiving_State label="State [%s]" visibility=[XbmcLiving_Power==ON]
+                                Text item=XbmcLiving_Type label="Type [%s]" visibility=[XbmcLiving_State==Play, XbmcLiving_State==Pause]
+                                Text item=XbmcLiving_ShowTitle label="Show [%s]" visibility=[XbmcLiving_Type==episode]
+                                Text item=XbmcLiving_Artist label="Artist [%s]" visibility=[XbmcLiving_Type==song]
+                                Text item=XbmcLiving_Album label="Album [%s]" visibility=[XbmcLiving_Type==song]
+                                Image item=XbmcLiving_Fanart label="Fanart [%s]" visibility=[XbmcLiving_Type==song]
+                                Text item=XbmcLiving_Title label="Title [%s]" visibility=[XbmcLiving_State==Play, XbmcLiving_State==Pause]
+			}
+                        Text label="Hjemmebio" icon="receiver" {
+                                Switch item=XbmcBio_Power label="Host"
+                                Text item=XbmcBio_State label="State [%s]" visibility=[XbmcBio_Power==ON]
+                                Text item=XbmcBio_Type label="Type [%s]" visibility=[XbmcBio_State==Play, XbmcBio_State==Pause]
+                                Text item=XbmcBio_ShowTitle label="Show [%s]" visibility=[XbmcBio_Type==episode]
+                                Text item=XbmcBio_Artist label="Artist [%s]" visibility=[XbmcBio_Type==song]
+                                Text item=XbmcBio_Album label="Album [%s]" visibility=[XbmcBio_Type==song]
+                                Image item=XbmcBio_Fanart label="Fanart [%s]" visibility=[XbmcBio_Type==song]
+                                Text item=XbmcBio_Title label="Title [%s]" visibility=[XbmcBio_State==Play, XbmcBio_State==Pause]
+                        }
+                        Text label="Soveværelse" icon="receiver" {
+                                Switch item=XbmcSove_Power label="Host"
+                                Text item=XbmcSove_State label="State [%s]" visibility=[XbmcSove_Power==ON]
+                                Text item=XbmcSove_Type label="Type [%s]" visibility=[XbmcSove_State==Play, XbmcBio_State==Pause]
+                                Text item=XbmcSove_ShowTitle label="Show [%s]" visibility=[XbmcSove_Type==episode]
+                                Text item=XbmcSove_Artist label="Artist [%s]" visibility=[XbmcSove_Type==song]
+                                Text item=XbmcSove_Album label="Album [%s]" visibility=[XbmcSove_Type==song]
+                                Image item=XbmcSove_Fanart label="Fanart [%s]" visibility=[XbmcSove_Type==song]
+                                Text item=XbmcSove_Title label="Title [%s]" visibility=[XbmcSove_State==Play, XbmcSove_State==Pause]
+                        }
+                }
+}

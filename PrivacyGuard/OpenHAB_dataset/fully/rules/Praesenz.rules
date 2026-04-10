@@ -1,0 +1,161 @@
+
+val Number max_false_positives = 1		// zulaessige Anzahl false positives bei Quorumbildung
+val Number max_false_negatives = 1		// zulaessige Anzahl false negatives bei Quorumbildung
+
+
+def QuorumMin(g, allowed_false_negatives){
+
+	var size = g.members.size
+//	logDebug("Praesenz", "QuorumMin debug 0: g = " + g + "; #negs = " + allowed_false_negatives + "; size = " + size)
+	var r = (size - allowed_false_negatives)
+//	logDebug("Praesenz", "QuorumMin debug 1: g = " + g.members + "; r = size - allowed_false_negatives = " + size + " - " + allowed_false_negatives + " = " + r)
+	
+    var cnt=0
+    for(s in g.members){
+        if(s.state==ON){
+            cnt=cnt+1
+        }
+    }
+    var ret = cnt>=r
+
+	ret	// einfach so hinschreiben, das definiert den return Wert
+}
+
+def QuorumMax(g, allowed_false_positives){
+//	logDebug("Praesenz", "QuorumMax debug 0: g = " + g + "; #pos = " + allowed_false_positives)
+	var p = allowed_false_positives
+
+    var cnt=0
+    for(s in g.members){
+        if(s.state==ON){
+            cnt=cnt+1
+        }
+    }
+    var ret = cnt<=p
+//	logDebug("Praesenz", "QuorumMax debug 2: g = " + g + "; p = " + p + "; ret = " + ret)
+
+	ret
+}
+
+
+val Number Markus_idx = 0
+val Number Bianca_idx = 1
+val Number Tim_idx = 2
+val Number Lutz_idx = 3
+val min_Quorum = null
+val max_Quorum = null
+// Usage: min_Quorum.get(Markus_idx)
+
+var Timer waitTimer
+
+
+rule "Update Markus_daheim"
+when
+//	Item Markus_daheim_Gruppe received update
+	Item Markus_daheim_Gruppe changed
+then
+	if (QuorumMin.apply(Markus_daheim_Gruppe, max_false_negatives)) {
+		Markus_daheim.postUpdate(ON)
+        	daheim.sendCommand(ON)
+	}
+end
+
+rule "Update Bianca_daheim"
+when
+//	Item Bianca_daheim_Gruppe received update
+	Item Bianca_daheim_Gruppe changed
+then
+	if (QuorumMin.apply(Bianca_daheim_Gruppe, max_false_negatives)) {
+		Bianca_daheim.postUpdate(ON)
+        	daheim.sendCommand(ON)
+	}
+end
+
+rule "Update Tim_daheim"
+when
+//	Item Tim_daheim_Gruppe received update
+	Item Tim_daheim_Gruppe changed
+then
+	if (QuorumMin.apply(Tim_daheim_Gruppe, max_false_negatives)) {
+		Tim_daheim.postUpdate(ON)
+        	daheim.sendCommand(ON)
+	}
+end
+
+rule "Update Lutz_daheim"
+when
+//	Item Lutz_daheim_Gruppe received update
+	Item Lutz_daheim_Gruppe changed
+then
+	if (QuorumMin.apply(Lutz_daheim_Gruppe, max_false_negatives)) {
+		Lutz_daheim.postUpdate(ON)
+        	daheim.sendCommand(ON)
+	}
+end
+
+
+
+rule "daheim_Gruppe upgedated, mind. ein Sensor upgedated."
+when
+    Item daheim_Gruppe received update
+then
+//    logDebug("Praesenz", "daheim_Gruppenupdate debug 0, max.neg = " + max_false_negatives)
+//ORIG:    if(daheim_Gruppe.state == ON && daheim.state != ON) {
+
+    // jemand ist heimgekommen
+    if (QuorumMin.apply(daheim_Gruppe, max_false_negatives) && daheim.state != ON) {
+//        logDebug("Praesenz", "daheim_Gruppenupdate debug 1a, max.neg = " + max_false_negatives)
+        daheim_Timer.postUpdate(OFF) // Timer canceln
+        daheim.sendCommand(ON)
+    }
+
+    // niemand daheim
+    if (QuorumMax.apply(daheim_Gruppe, max_false_positives) && daheim.state != OFF){
+//        logDebug("Praesenz", "daheim_Gruppenupdate debug 1b, max.pos = " + max_false_positives)
+        daheim_Timer.sendCommand(ON) // Timer starten
+    }
+//    logDebug("Praesenz", "daheim_Gruppenupdate debug 2")
+end
+
+
+rule "daheim Timer expired"
+when
+    Item daheim_Timer received command OFF
+then
+    daheim.sendCommand(OFF)
+end
+
+
+
+rule "Handys auf Praesenz checken"
+when
+    Time cron "0 0/2 * * * ?"
+then
+	if (daheim.state == NULL) {
+		daheim.sendCommand(ON)
+	}
+
+//	logDebug("Praesenz", "Checke Präsenz, daheim = " + daheim.state)
+//	logDebug("Praesenz", "Checke Präsenz, Smartphones = " + Smartphones)
+//	logDebug("Praesenz", "Checke Präsenz, BewegungsmelderInnen = " + BewegungsmelderInnen)
+
+	if (daheim.state == ON) {
+		daheim.sendCommand(OFF)
+	} else {
+		daheim.sendCommand(ON)
+	}
+end
+
+
+rule "Coming home"
+when
+        Item Smartphones changed
+	or
+	Item BewegungsmelderInnen changed
+then
+        if (daheim.state != ON) {
+               daheim.sendCommand(ON)
+        }
+
+end
+

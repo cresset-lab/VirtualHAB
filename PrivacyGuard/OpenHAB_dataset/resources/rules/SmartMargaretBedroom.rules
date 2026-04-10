@@ -1,0 +1,25 @@
+rule "Smart Playroom Rule"
+when
+	Item SmartPlayroom received command
+then
+	logWarn("Bigboxer23", "Smart Playroom: " + receivedCommand + " " + now.getHourOfDay + " " + PlayroomLight.state)
+	if (receivedCommand == OFF || receivedCommand == 0)
+	{
+		PlayroomLight.sendCommand(receivedCommand);
+		PlayroomLamp.sendCommand(receivedCommand);
+	} else
+	{
+		if (now.getHourOfDay >= 7 && now.getHourOfDay < 20)
+		{
+            if (receivedCommand == ON)
+            {
+                PlayroomLight.sendCommand(100);
+                PlayroomLamp.sendCommand(100);
+            } else
+            {
+                PlayroomLight.sendCommand(receivedCommand);
+                PlayroomLamp.sendCommand(receivedCommand);
+            }
+		}
+	}
+end

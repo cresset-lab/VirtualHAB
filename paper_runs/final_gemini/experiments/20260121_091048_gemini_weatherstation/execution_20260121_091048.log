@@ -1,0 +1,95 @@
+2026-01-21 09:10:48,604 - INFO - Execution started at 2026-01-21 09:10:48.604661
+2026-01-21 09:10:48,604 - INFO - Output directory: shared_data/20260121_091048_gemini_weatherstation
+2026-01-21 09:10:48,605 - INFO - Output directory: shared_data/20260121_091048_gemini_weatherstation
+2026-01-21 09:10:48,605 - INFO - === Experiment Configuration ===
+2026-01-21 09:10:48,605 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 09:10:48,605 - INFO - USE_GEMINI: True
+2026-01-21 09:10:48,605 - INFO - ================================
+2026-01-21 09:10:48,605 - INFO - Waiting for OpenHAB to start...
+2026-01-21 09:10:48,605 - INFO - Waiting for OpenHAB to start...
+2026-01-21 09:10:48,610 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 09:10:51,623 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 09:10:54,630 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 09:10:57,772 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 09:11:00,801 - INFO - [API] Fetched all items successfully.
+2026-01-21 09:11:00,802 - INFO - Fetched - 1 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 09:11:00,802 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 09:11:00,802 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 09:11:00,802 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 09:11:00,802 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 09:11:00,808 - INFO - [API] Fetched all rules successfully.
+2026-01-21 09:11:00,809 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-21 09:11:00,813 - INFO -   [DELETED] Rule: default_Switchon_Aquarium_Light_2
+2026-01-21 09:11:00,817 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 09:11:00,820 - INFO -   [DELETED] Rule: default_Switchoff_Aquarium_Light_1
+2026-01-21 09:11:00,820 - INFO - Deleted 2 rules, failed 1.
+2026-01-21 09:11:00,820 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 09:11:00,820 - INFO - 
+--- Deleting All Items ---
+2026-01-21 09:11:00,823 - INFO - [API] Fetched all items successfully.
+2026-01-21 09:11:00,823 - INFO - [WARN] No filter specified. Deleting all 1 items.
+2026-01-21 09:11:00,827 - INFO -   [DELETED] Item: Light_GF_LV_Aquarium
+2026-01-21 09:11:00,827 - INFO - Deleted 1 items, failed 0.
+2026-01-21 09:11:00,827 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 09:11:00,828 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 09:11:00,828 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 09:11:02,643 - INFO - [Extraction Complete] Found 7 items
+2026-01-21 09:11:02,644 - INFO - 
+--- Creating 7 Items ---
+2026-01-21 09:11:02,665 - INFO - [API] Created new item: TF_LCDBacklight
+2026-01-21 09:11:02,666 - INFO - [ITEM] Created: TF_LCDBacklight (Switch) - Successfully created item
+2026-01-21 09:11:02,674 - INFO - [API] Created new item: TF_LCD
+2026-01-21 09:11:02,675 - INFO - [ITEM] Created: TF_LCD (String) - Successfully created item
+2026-01-21 09:11:02,683 - INFO - [API] Created new item: TF_Barometer_Temperature
+2026-01-21 09:11:02,683 - INFO - [ITEM] Created: TF_Barometer_Temperature (Number) - Successfully created item
+2026-01-21 09:11:02,687 - INFO - [API] Created new item: TF_Humdity
+2026-01-21 09:11:02,688 - INFO - [ITEM] Created: TF_Humdity (Number) - Successfully created item
+2026-01-21 09:11:02,690 - INFO - [API] Created new item: TF_Barometer
+2026-01-21 09:11:02,691 - INFO - [ITEM] Created: TF_Barometer (Number) - Successfully created item
+2026-01-21 09:11:02,693 - INFO - [API] Created new item: TF_AmbientLight
+2026-01-21 09:11:02,694 - INFO - [ITEM] Created: TF_AmbientLight (Number) - Successfully created item
+2026-01-21 09:11:02,696 - INFO - [API] Created new item: TF_Button0
+2026-01-21 09:11:02,697 - INFO - [ITEM] Created: TF_Button0 (Switch) - Successfully created item
+2026-01-21 09:11:02,697 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 09:11:02,697 - INFO - No bindings found in rules dataset
+2026-01-21 09:11:02,698 - INFO - 
+--- Creating 7 Rules ---
+2026-01-21 09:11:02,703 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_init_from_Backlight_1
+2026-01-21 09:11:02,703 - INFO - [RULE] Created: tf_Weatherstation_LCD_init_from_Backlight_1 (Weatherstation LCD init from Backlight) - Successfully created rule
+2026-01-21 09:11:02,706 - INFO -   [API] Created new rule: tf_Goodbye_2
+2026-01-21 09:11:02,706 - INFO - [RULE] Created: tf_Goodbye_2 (Goodbye) - Successfully created rule
+2026-01-21 09:11:02,711 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_Backlight_3
+2026-01-21 09:11:02,712 - INFO - [RULE] Created: tf_Weatherstation_LCD_Backlight_3 (Weatherstation LCD Backlight) - Successfully created rule
+2026-01-21 09:11:02,715 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_update_temperature_4
+2026-01-21 09:11:02,715 - INFO - [RULE] Created: tf_Weatherstation_LCD_update_temperature_4 (Weatherstation LCD update temperature) - Successfully created rule
+2026-01-21 09:11:02,718 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_update_humidity_5
+2026-01-21 09:11:02,718 - INFO - [RULE] Created: tf_Weatherstation_LCD_update_humidity_5 (Weatherstation LCD update humidity) - Successfully created rule
+2026-01-21 09:11:02,721 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_update_airpressure_6
+2026-01-21 09:11:02,722 - INFO - [RULE] Created: tf_Weatherstation_LCD_update_airpressure_6 (Weatherstation LCD update airpressure) - Successfully created rule
+2026-01-21 09:11:02,724 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_update_ambientLight_7
+2026-01-21 09:11:02,725 - INFO - [RULE] Created: tf_Weatherstation_LCD_update_ambientLight_7 (Weatherstation LCD update ambientLight) - Successfully created rule
+2026-01-21 09:11:02,725 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 09:11:02,725 - INFO - Execution completed at 2026-01-21 09:11:02.725529
+2026-01-21 09:11:02,725 - INFO - Total duration: 14.12 seconds
+2026-01-21 09:11:02,725 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 09:11:02,726 - INFO - Items Created: 7
+2026-01-21 09:11:02,726 - INFO - Items Updated: 0
+2026-01-21 09:11:02,726 - INFO - Rules Created: 7
+2026-01-21 09:11:02,726 - INFO - Rules Skipped: 0
+2026-01-21 09:11:02,726 - INFO - Bindings Installed: 0
+2026-01-21 09:11:02,726 - INFO - Bindings Failed: 0
+2026-01-21 09:11:02,726 - INFO - Bindings Not Installable: 0
+2026-01-21 09:11:02,726 - INFO - Errors: 1
+2026-01-21 09:11:02,726 - INFO - Success Rate: 92.86%
+2026-01-21 09:11:02,726 - INFO - 
+All logs saved to: shared_data/20260121_091048_gemini_weatherstation
+2026-01-21 09:11:02,726 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_091048_gemini_weatherstation/complete.txt

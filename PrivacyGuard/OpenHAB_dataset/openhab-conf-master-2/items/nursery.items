@@ -1,0 +1,15 @@
+
+// Google Home
+Dimmer Nursery_Speaker_Volume <soundvolume> (Nursery) { channel="chromecast:chromecast:e9f79844362dfcda58b36c4ebdd1a60f:volume" }
+Player Nursery_Speaker <player> (Nursery) { channel="chromecast:chromecast:e9f79844362dfcda58b36c4ebdd1a60f:control" }
+String Nursery_Speaker_URL    (gTest) { channel="chromecast:chromecast:e9f79844362dfcda58b36c4ebdd1a60f:playuri"}
+String Nursery_Speaker_Status (Nursery) { channel="chromecast:chromecast:e9f79844362dfcda58b36c4ebdd1a60f:statustext"}
+
+Switch Nursery_Random_Story "A Bedtime Story" (Nursery) ["Switchable"] 
+
+Switch Nursery_Story_Tri_Porosenka "Story 1" (Nursery_Story_Switch)
+Switch Nursery_Story_Duymovochka "Story 2" (Nursery_Story_Switch)
+Switch Nursery_Story_Krasnaya_Shapochka "Story 3" (Nursery_Story_Switch)
+Switch Nursery_Story_Masha_y_Medved "Story 4" (Nursery_Story_Switch)
+Switch Nursery_Story_Zarevna_Lyagushka "Story 5" (Nursery_Story_Switch)
+Switch Nursery_Story_Baba_Yaga "Story 6" (Nursery_Story_Switch)

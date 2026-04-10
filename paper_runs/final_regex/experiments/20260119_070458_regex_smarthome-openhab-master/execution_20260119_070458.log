@@ -1,0 +1,405 @@
+2026-01-19 07:04:58,654 - INFO - Execution started at 2026-01-19 07:04:58.654872
+2026-01-19 07:04:58,655 - INFO - Output directory: shared_data/20260119_070458_regex_smarthome-openhab-master
+2026-01-19 07:04:58,655 - INFO - Output directory: shared_data/20260119_070458_regex_smarthome-openhab-master
+2026-01-19 07:04:58,655 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:04:58,655 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:04:58,657 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:05:01,671 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:05:04,674 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:05:07,758 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:05:10,775 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:05:13,810 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:05:13,811 - INFO - Fetched - 27 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:05:13,811 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:05:13,811 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:05:13,811 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:05:13,811 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:05:13,826 - INFO - [API] Fetched all rules successfully.
+2026-01-19 07:05:13,827 - INFO - [WARN] No filter specified. Deleting all 14 rules.
+2026-01-19 07:05:13,840 - INFO -   [DELETED] Rule: weather_Es_regnet_2
+2026-01-19 07:05:13,853 - INFO -   [DELETED] Rule: weather_Regenmenge_pro_Tag_1
+2026-01-19 07:05:13,863 - INFO -   [DELETED] Rule: automaticBlinds_Automatische_Verschattung_der_Rollos_1
+2026-01-19 07:05:13,869 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 07:05:13,873 - INFO -   [DELETED] Rule: presence_Licht_an_wenn_Zuhause_2
+2026-01-19 07:05:13,879 - INFO -   [DELETED] Rule: windows_Window_rear_blind_4
+2026-01-19 07:05:13,884 - INFO -   [DELETED] Rule: presence_Abstand_von_Zuhause_1
+2026-01-19 07:05:13,888 - INFO -   [DELETED] Rule: windows_Window_rear_3
+2026-01-19 07:05:13,904 - INFO -   [DELETED] Rule: windows_Window_front_left_2
+2026-01-19 07:05:13,915 - INFO -   [DELETED] Rule: windLock_Windsperre_Overrun_Regel_2
+2026-01-19 07:05:13,927 - INFO -   [DELETED] Rule: windows_Window_front_right_1
+2026-01-19 07:05:13,933 - INFO -   [DELETED] Rule: windLock_Windsperre_Regel_1
+2026-01-19 07:05:13,941 - INFO -   [DELETED] Rule: general_Batterie_Warnung_1
+2026-01-19 07:05:13,951 - INFO -   [DELETED] Rule: automaticBlinds_Trgriff_Sperre_2
+2026-01-19 07:05:13,951 - INFO - Deleted 13 rules, failed 1.
+2026-01-19 07:05:13,952 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:05:13,952 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:05:13,959 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:05:13,959 - INFO - [WARN] No filter specified. Deleting all 27 items.
+2026-01-19 07:05:13,964 - INFO -   [DELETED] Item: windowFrontRight
+2026-01-19 07:05:13,969 - INFO -   [DELETED] Item: triggeringItem
+2026-01-19 07:05:13,971 - INFO -   [DELETED] Item: distanceFromHome
+2026-01-19 07:05:13,975 - INFO -   [DELETED] Item: locationTorbensIPhone
+2026-01-19 07:05:13,978 - INFO -   [DELETED] Item: windLock
+2026-01-19 07:05:13,981 - INFO -   [DELETED] Item: broadlinkData
+2026-01-19 07:05:13,983 - INFO -   [DELETED] Item: windowRear
+2026-01-19 07:05:13,986 - INFO -   [DELETED] Item: homeLocation
+2026-01-19 07:05:13,992 - INFO -   [DELETED] Item: balkonyRaffstoreLeftControl
+2026-01-19 07:05:13,996 - INFO -   [DELETED] Item: OUTDOOR_TEMPERATURE
+2026-01-19 07:05:13,999 - INFO -   [DELETED] Item: windowFrontLeft
+2026-01-19 07:05:14,002 - INFO -   [DELETED] Item: OUTDOOR_ILLUMINATION
+2026-01-19 07:05:14,006 - INFO -   [DELETED] Item: correspondingControll
+2026-01-19 07:05:14,008 - INFO -   [DELETED] Item: rainCounter
+2026-01-19 07:05:14,011 - INFO -   [DELETED] Item: automaticBlinds
+2026-01-19 07:05:14,013 - INFO -   [DELETED] Item: rainCounterDay
+2026-01-19 07:05:14,015 - INFO -   [DELETED] Item: windowRearBlind
+2026-01-19 07:05:14,017 - INFO -   [DELETED] Item: tuergriffBalkon
+2026-01-19 07:05:14,019 - INFO -   [DELETED] Item: balkonyRaffstoreRightControl
+2026-01-19 07:05:14,021 - INFO -   [DELETED] Item: Elevation
+2026-01-19 07:05:14,023 - INFO -   [DELETED] Item: Azimuth
+2026-01-19 07:05:14,026 - INFO -   [DELETED] Item: correspondingProxy
+2026-01-19 07:05:14,028 - INFO -   [DELETED] Item: windThresholdOverrun
+2026-01-19 07:05:14,031 - INFO -   [DELETED] Item: OUTDOOR_RAINING
+2026-01-19 07:05:14,033 - INFO -   [DELETED] Item: livingRoomRolloControl
+2026-01-19 07:05:14,035 - INFO -   [DELETED] Item: kitchenRaffstoreControl
+2026-01-19 07:05:14,039 - INFO -   [DELETED] Item: bedroomRaffstoreControl
+2026-01-19 07:05:14,039 - INFO - Deleted 27 items, failed 0.
+2026-01-19 07:05:14,039 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:05:14,049 - INFO - 
+--- Creating 90 Items ---
+2026-01-19 07:05:14,057 - INFO - [API] Created new item: snf_eg_fl_spiegel
+2026-01-19 07:05:14,058 - INFO - [ITEM] Created: snf_eg_fl_spiegel (Switch) - Successfully created item
+2026-01-19 07:05:14,061 - INFO - [API] Created new item: ns_projector_power_sw
+2026-01-19 07:05:14,061 - INFO - [ITEM] Created: ns_projector_power_sw (Number) - Successfully created item
+2026-01-19 07:05:14,065 - INFO - [API] Created new item: presBleMarina
+2026-01-19 07:05:14,065 - INFO - [ITEM] Created: presBleMarina (Switch) - Successfully created item
+2026-01-19 07:05:14,068 - INFO - [API] Created new item: weather_today_temp_max
+2026-01-19 07:05:14,068 - INFO - [ITEM] Created: weather_today_temp_max (Number) - Successfully created item
+2026-01-19 07:05:14,072 - INFO - [API] Created new item: test_sw_check_sunrize
+2026-01-19 07:05:14,072 - INFO - [ITEM] Created: test_sw_check_sunrize (Switch) - Successfully created item
+2026-01-19 07:05:14,076 - INFO - [API] Created new item: g_light_lager_auto
+2026-01-19 07:05:14,077 - INFO - [ITEM] Created: g_light_lager_auto (Switch) - Successfully created item
+2026-01-19 07:05:14,079 - INFO - [API] Created new item: sz_declamp_1_dim
+2026-01-19 07:05:14,080 - INFO - [ITEM] Created: sz_declamp_1_dim (Dimmer) - Successfully created item
+2026-01-19 07:05:14,082 - INFO - [API] Created new item: desktop_marina_light_ct
+2026-01-19 07:05:14,083 - INFO - [ITEM] Created: desktop_marina_light_ct (Number) - Successfully created item
+2026-01-19 07:05:14,086 - INFO - [API] Created new item: room_sensors
+2026-01-19 07:05:14,086 - INFO - [ITEM] Created: room_sensors (Switch) - Successfully created item
+2026-01-19 07:05:14,089 - INFO - [API] Created new item: g_light_kg_auto
+2026-01-19 07:05:14,090 - INFO - [ITEM] Created: g_light_kg_auto (Switch) - Successfully created item
+2026-01-19 07:05:14,092 - INFO - [API] Created new item: g_light_astro_color
+2026-01-19 07:05:14,093 - INFO - [ITEM] Created: g_light_astro_color (Number) - Successfully created item
+2026-01-19 07:05:14,095 - INFO - [API] Created new item: treppe_up_light_sw
+2026-01-19 07:05:14,095 - INFO - [ITEM] Created: treppe_up_light_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,098 - INFO - [API] Created new item: ku_light_switch_haupt_sw
+2026-01-19 07:05:14,098 - INFO - [ITEM] Created: ku_light_switch_haupt_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,101 - INFO - [API] Created new item: room_switch
+2026-01-19 07:05:14,101 - INFO - [ITEM] Created: room_switch (Number) - Successfully created item
+2026-01-19 07:05:14,103 - INFO - [API] Created new item: kg_lager4_motion_occupancy
+2026-01-19 07:05:14,104 - INFO - [ITEM] Created: kg_lager4_motion_occupancy (Switch) - Successfully created item
+2026-01-19 07:05:14,107 - INFO - [API] Created new item: cfgHeatingTempOff
+2026-01-19 07:05:14,108 - INFO - [ITEM] Created: cfgHeatingTempOff (Number) - Successfully created item
+2026-01-19 07:05:14,111 - INFO - [API] Created new item: treppe_up_light_ct
+2026-01-19 07:05:14,111 - INFO - [ITEM] Created: treppe_up_light_ct (Number) - Successfully created item
+2026-01-19 07:05:14,113 - INFO - [API] Created new item: desktop_petro_light_dim
+2026-01-19 07:05:14,114 - INFO - [ITEM] Created: desktop_petro_light_dim (Dimmer) - Successfully created item
+2026-01-19 07:05:14,116 - INFO - [API] Created new item: ns_heating_boost_power_sw
+2026-01-19 07:05:14,116 - INFO - [ITEM] Created: ns_heating_boost_power_sw (Number) - Successfully created item
+2026-01-19 07:05:14,119 - INFO - [API] Created new item: garten_wasser_sw
+2026-01-19 07:05:14,119 - INFO - [ITEM] Created: garten_wasser_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,122 - INFO - [API] Created new item: kg_lager4_main_light
+2026-01-19 07:05:14,122 - INFO - [ITEM] Created: kg_lager4_main_light (Switch) - Successfully created item
+2026-01-19 07:05:14,125 - INFO - [API] Created new item: g_dim_lager_auto
+2026-01-19 07:05:14,125 - INFO - [ITEM] Created: g_dim_lager_auto (Dimmer) - Successfully created item
+2026-01-19 07:05:14,127 - INFO - [API] Created new item: g_light_kg
+2026-01-19 07:05:14,127 - INFO - [ITEM] Created: g_light_kg (Switch) - Successfully created item
+2026-01-19 07:05:14,130 - INFO - [API] Created new item: balkon_light_1_ct
+2026-01-19 07:05:14,130 - INFO - [ITEM] Created: balkon_light_1_ct (Number) - Successfully created item
+2026-01-19 07:05:14,132 - INFO - [API] Created new item: online_petro_pc
+2026-01-19 07:05:14,132 - INFO - [ITEM] Created: online_petro_pc (Number) - Successfully created item
+2026-01-19 07:05:14,136 - INFO - [API] Created new item: gPresent
+2026-01-19 07:05:14,137 - INFO - [ITEM] Created: gPresent (Group) - Successfully created item
+2026-01-19 07:05:14,140 - INFO - [API] Created new item: presAll
+2026-01-19 07:05:14,140 - INFO - [ITEM] Created: presAll (Switch) - Successfully created item
+2026-01-19 07:05:14,142 - INFO - [API] Created new item: desktop_marina_light_dim
+2026-01-19 07:05:14,143 - INFO - [ITEM] Created: desktop_marina_light_dim (Dimmer) - Successfully created item
+2026-01-19 07:05:14,145 - INFO - [API] Created new item: ext_climate_temperature
+2026-01-19 07:05:14,145 - INFO - [ITEM] Created: ext_climate_temperature (Number) - Successfully created item
+2026-01-19 07:05:14,147 - INFO - [API] Created new item: g_light_eg_sz_decor_brightness
+2026-01-19 07:05:14,147 - INFO - [ITEM] Created: g_light_eg_sz_decor_brightness (Number) - Successfully created item
+2026-01-19 07:05:14,150 - INFO - [API] Created new item: weather_today_temp_min
+2026-01-19 07:05:14,150 - INFO - [ITEM] Created: weather_today_temp_min (Number) - Successfully created item
+2026-01-19 07:05:14,152 - INFO - [API] Created new item: desktop_petro_light_sw
+2026-01-19 07:05:14,153 - INFO - [ITEM] Created: desktop_petro_light_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,155 - INFO - [API] Created new item: treppe_up_light_dim
+2026-01-19 07:05:14,155 - INFO - [ITEM] Created: treppe_up_light_dim (Dimmer) - Successfully created item
+2026-01-19 07:05:14,157 - INFO - [API] Created new item: desktop_petro_pc_power_sw
+2026-01-19 07:05:14,157 - INFO - [ITEM] Created: desktop_petro_pc_power_sw (Number) - Successfully created item
+2026-01-19 07:05:14,159 - INFO - [API] Created new item: hz_temp_auto
+2026-01-19 07:05:14,159 - INFO - [ITEM] Created: hz_temp_auto (Number) - Successfully created item
+2026-01-19 07:05:14,161 - INFO - [API] Created new item: s
+2026-01-19 07:05:14,162 - INFO - [ITEM] Created: s (DateTime) - Successfully created item
+2026-01-19 07:05:14,163 - INFO - [API] Created new item: snf_eg_fs
+2026-01-19 07:05:14,164 - INFO - [ITEM] Created: snf_eg_fs (Switch) - Successfully created item
+2026-01-19 07:05:14,166 - INFO - [API] Created new item: desktop_marina_light_sw
+2026-01-19 07:05:14,166 - INFO - [ITEM] Created: desktop_marina_light_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,168 - INFO - [API] Created new item: presBlePeter
+2026-01-19 07:05:14,169 - INFO - [ITEM] Created: presBlePeter (Switch) - Successfully created item
+2026-01-19 07:05:14,171 - INFO - [API] Created new item: cfgHeatingTempHeat
+2026-01-19 07:05:14,171 - INFO - [ITEM] Created: cfgHeatingTempHeat (Number) - Successfully created item
+2026-01-19 07:05:14,173 - INFO - [API] Created new item: cfgHeatingTempDay
+2026-01-19 07:05:14,174 - INFO - [ITEM] Created: cfgHeatingTempDay (Number) - Successfully created item
+2026-01-19 07:05:14,176 - INFO - [API] Created new item: garten_wasser_leak_leak
+2026-01-19 07:05:14,176 - INFO - [ITEM] Created: garten_wasser_leak_leak (Switch) - Successfully created item
+2026-01-19 07:05:14,178 - INFO - [API] Created new item: treppe_down_light_sw
+2026-01-19 07:05:14,178 - INFO - [ITEM] Created: treppe_down_light_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,180 - INFO - [API] Created new item: cfgPersistanceEnable
+2026-01-19 07:05:14,181 - INFO - [ITEM] Created: cfgPersistanceEnable (Number) - Successfully created item
+2026-01-19 07:05:14,183 - INFO - [API] Created new item: g_hz_auto
+2026-01-19 07:05:14,183 - INFO - [ITEM] Created: g_hz_auto (Switch) - Successfully created item
+2026-01-19 07:05:14,185 - INFO - [API] Created new item: kg_lager1_main_light
+2026-01-19 07:05:14,185 - INFO - [ITEM] Created: kg_lager1_main_light (Switch) - Successfully created item
+2026-01-19 07:05:14,187 - INFO - [API] Created new item: g_light_eg_sz_decor
+2026-01-19 07:05:14,188 - INFO - [ITEM] Created: g_light_eg_sz_decor (Switch) - Successfully created item
+2026-01-19 07:05:14,190 - INFO - [API] Created new item: desktop_petro_aux_power_sw
+2026-01-19 07:05:14,190 - INFO - [ITEM] Created: desktop_petro_aux_power_sw (Number) - Successfully created item
+2026-01-19 07:05:14,192 - INFO - [API] Created new item: cfgHeatingAutoEnable
+2026-01-19 07:05:14,192 - INFO - [ITEM] Created: cfgHeatingAutoEnable (Number) - Successfully created item
+2026-01-19 07:05:14,194 - INFO - [API] Created new item: desktop_petro_light_ct
+2026-01-19 07:05:14,194 - INFO - [ITEM] Created: desktop_petro_light_ct (Number) - Successfully created item
+2026-01-19 07:05:14,196 - INFO - [API] Created new item: gOnline
+2026-01-19 07:05:14,196 - INFO - [ITEM] Created: gOnline (Group) - Successfully created item
+2026-01-19 07:05:14,199 - INFO - [API] Created new item: light_astrocolor_enabled
+2026-01-19 07:05:14,199 - INFO - [ITEM] Created: light_astrocolor_enabled (Color) - Successfully created item
+2026-01-19 07:05:14,201 - INFO - [API] Created new item: ku_light_switch_arbeit_sw
+2026-01-19 07:05:14,202 - INFO - [ITEM] Created: ku_light_switch_arbeit_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,206 - INFO - [API] Created new item: kg_lager4_manual_sw
+2026-01-19 07:05:14,206 - INFO - [ITEM] Created: kg_lager4_manual_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,209 - INFO - [API] Created new item: ns_heating_mode
+2026-01-19 07:05:14,210 - INFO - [ITEM] Created: ns_heating_mode (String) - Successfully created item
+2026-01-19 07:05:14,212 - INFO - [API] Created new item: balkon_light_1_sw
+2026-01-19 07:05:14,213 - INFO - [ITEM] Created: balkon_light_1_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,215 - INFO - [API] Created new item: cfg_christmas_lights_enable
+2026-01-19 07:05:14,215 - INFO - [ITEM] Created: cfg_christmas_lights_enable (Number) - Successfully created item
+2026-01-19 07:05:14,217 - INFO - [API] Created new item: sz_night_lamp_sw
+2026-01-19 07:05:14,217 - INFO - [ITEM] Created: sz_night_lamp_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,219 - INFO - [API] Created new item: cfgHeatingPersistanceEnable
+2026-01-19 07:05:14,220 - INFO - [ITEM] Created: cfgHeatingPersistanceEnable (Number) - Successfully created item
+2026-01-19 07:05:14,222 - INFO - [API] Created new item: room_hz
+2026-01-19 07:05:14,222 - INFO - [ITEM] Created: room_hz (Switch) - Successfully created item
+2026-01-19 07:05:14,224 - INFO - [API] Created new item: desktop_petro_power_try
+2026-01-19 07:05:14,225 - INFO - [ITEM] Created: desktop_petro_power_try (Number) - Successfully created item
+2026-01-19 07:05:14,227 - INFO - [API] Created new item: all_windows
+2026-01-19 07:05:14,227 - INFO - [ITEM] Created: all_windows (Contact) - Successfully created item
+2026-01-19 07:05:14,229 - INFO - [API] Created new item: snf_kg_ks_power
+2026-01-19 07:05:14,229 - INFO - [ITEM] Created: snf_kg_ks_power (Number) - Successfully created item
+2026-01-19 07:05:14,231 - INFO - [API] Created new item: ns_heating_boost
+2026-01-19 07:05:14,232 - INFO - [ITEM] Created: ns_heating_boost (Number) - Successfully created item
+2026-01-19 07:05:14,234 - INFO - [API] Created new item: ku_light_arbeitplatte_sw
+2026-01-19 07:05:14,235 - INFO - [ITEM] Created: ku_light_arbeitplatte_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,237 - INFO - [API] Created new item: treppe_manual_sw
+2026-01-19 07:05:14,238 - INFO - [ITEM] Created: treppe_manual_sw (Switch) - Successfully created item
+2026-01-19 07:05:14,240 - INFO - [API] Created new item: g_light_all
+2026-01-19 07:05:14,240 - INFO - [ITEM] Created: g_light_all (Switch) - Successfully created item
+2026-01-19 07:05:14,242 - INFO - [API] Created new item: snf_eg_fl_spiegel_brightness
+2026-01-19 07:05:14,242 - INFO - [ITEM] Created: snf_eg_fl_spiegel_brightness (Dimmer) - Successfully created item
+2026-01-19 07:05:14,244 - INFO - [API] Created new item: g_hz_all
+2026-01-19 07:05:14,244 - INFO - [ITEM] Created: g_hz_all (Switch) - Successfully created item
+2026-01-19 07:05:14,246 - INFO - [API] Created new item: light_sunrise_enabled
+2026-01-19 07:05:14,247 - INFO - [ITEM] Created: light_sunrise_enabled (Number) - Successfully created item
+2026-01-19 07:05:14,249 - INFO - [API] Created new item: kg_lager3_main_light
+2026-01-19 07:05:14,249 - INFO - [ITEM] Created: kg_lager3_main_light (Switch) - Successfully created item
+2026-01-19 07:05:14,251 - INFO - [API] Created new item: sensor_group
+2026-01-19 07:05:14,251 - INFO - [ITEM] Created: sensor_group (Group) - Successfully created item
+2026-01-19 07:05:14,254 - INFO - [API] Created new item: light_all_mode
+2026-01-19 07:05:14,254 - INFO - [ITEM] Created: light_all_mode (String) - Successfully created item
+2026-01-19 07:05:14,257 - INFO - [API] Created new item: cfgHeatingTempNight
+2026-01-19 07:05:14,257 - INFO - [ITEM] Created: cfgHeatingTempNight (Number) - Successfully created item
+2026-01-19 07:05:14,259 - INFO - [API] Created new item: cfgHeatingEnable
+2026-01-19 07:05:14,259 - INFO - [ITEM] Created: cfgHeatingEnable (Number) - Successfully created item
+2026-01-19 07:05:14,261 - INFO - [API] Created new item: presMobilePeter
+2026-01-19 07:05:14,262 - INFO - [ITEM] Created: presMobilePeter (Switch) - Successfully created item
+2026-01-19 07:05:14,264 - INFO - [API] Created new item: g_dim_treppe
+2026-01-19 07:05:14,264 - INFO - [ITEM] Created: g_dim_treppe (Dimmer) - Successfully created item
+2026-01-19 07:05:14,266 - INFO - [API] Created new item: kg_lager4_leak_leak
+2026-01-19 07:05:14,266 - INFO - [ITEM] Created: kg_lager4_leak_leak (Switch) - Successfully created item
+2026-01-19 07:05:14,268 - INFO - [API] Created new item: sz_night_lamp_dim
+2026-01-19 07:05:14,269 - INFO - [ITEM] Created: sz_night_lamp_dim (Number) - Successfully created item
+2026-01-19 07:05:14,271 - INFO - [API] Created new item: g_light_treppe
+2026-01-19 07:05:14,272 - INFO - [ITEM] Created: g_light_treppe (Switch) - Successfully created item
+2026-01-19 07:05:14,274 - INFO - [API] Created new item: treppe_door_sensor_contact
+2026-01-19 07:05:14,275 - INFO - [ITEM] Created: treppe_door_sensor_contact (Contact) - Successfully created item
+2026-01-19 07:05:14,278 - INFO - [API] Created new item: g_light_christmas
+2026-01-19 07:05:14,278 - INFO - [ITEM] Created: g_light_christmas (Switch) - Successfully created item
+2026-01-19 07:05:14,280 - INFO - [API] Created new item: treppe_motion_occupancy
+2026-01-19 07:05:14,281 - INFO - [ITEM] Created: treppe_motion_occupancy (Switch) - Successfully created item
+2026-01-19 07:05:14,283 - INFO - [API] Created new item: treppe_down_light_ct
+2026-01-19 07:05:14,284 - INFO - [ITEM] Created: treppe_down_light_ct (Number) - Successfully created item
+2026-01-19 07:05:14,286 - INFO - [API] Created new item: room
+2026-01-19 07:05:14,287 - INFO - [ITEM] Created: room (Switch) - Successfully created item
+2026-01-19 07:05:14,288 - INFO - [API] Created new item: presMobileMarina
+2026-01-19 07:05:14,289 - INFO - [ITEM] Created: presMobileMarina (Switch) - Successfully created item
+2026-01-19 07:05:14,291 - INFO - [API] Created new item: g_light_eg_sz_night
+2026-01-19 07:05:14,291 - INFO - [ITEM] Created: g_light_eg_sz_night (Switch) - Successfully created item
+2026-01-19 07:05:14,293 - INFO - [API] Created new item: g_battery_low
+2026-01-19 07:05:14,293 - INFO - [ITEM] Created: g_battery_low (Number) - Successfully created item
+2026-01-19 07:05:14,295 - INFO - [API] Created new item: cfg_wassering_auto_enable
+2026-01-19 07:05:14,296 - INFO - [ITEM] Created: cfg_wassering_auto_enable (Switch) - Successfully created item
+2026-01-19 07:05:14,297 - INFO - [API] Created new item: sensor
+2026-01-19 07:05:14,298 - INFO - [ITEM] Created: sensor (Switch) - Successfully created item
+2026-01-19 07:05:14,298 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:05:14,299 - INFO - Found 3 unique binding(s) referenced in rules
+2026-01-19 07:05:14,299 - INFO -   - mqtt: MQTT thing channels (in 2 file(s))
+2026-01-19 07:05:14,299 - INFO -   - astro: Astro thing channels (in 3 file(s))
+2026-01-19 07:05:14,299 - INFO -   - telegram: Telegram actions (in 1 file(s))
+2026-01-19 07:05:14,299 - INFO - 
+--- Installing Bindings ---
+2026-01-19 07:05:14,305 - INFO - [API] Successfully installed addon: binding-mqtt
+2026-01-19 07:05:14,306 - INFO - [BINDING] Installed: mqtt - MQTT thing channels
+2026-01-19 07:05:14,306 - INFO -   [BINDING] Success: Binding 'mqtt' installed
+2026-01-19 07:05:14,308 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-19 07:05:14,309 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-19 07:05:14,309 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-19 07:05:14,311 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 07:05:14,311 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 07:05:14,311 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 07:05:14,314 - INFO - 
+--- Creating 57 Rules ---
+2026-01-19 07:05:14,318 - INFO -   [API] Created new rule: gen_auto_Balkon_light_1_apply_color_on_ON_1
+2026-01-19 07:05:14,319 - INFO - [RULE] Created: gen_auto_Balkon_light_1_apply_color_on_ON_1 (Balkon light 1 apply color on ON) - Successfully created rule
+2026-01-19 07:05:14,321 - INFO -   [API] Created new rule: gen_auto_Marina_Desktop_light_apply_color_on_ON_2
+2026-01-19 07:05:14,322 - INFO - [RULE] Created: gen_auto_Marina_Desktop_light_apply_color_on_ON_2 (Marina Desktop light apply color on ON) - Successfully created rule
+2026-01-19 07:05:14,324 - INFO -   [API] Created new rule: gen_auto_Treppe_Up_light_apply_color_on_ON_3
+2026-01-19 07:05:14,325 - INFO - [RULE] Created: gen_auto_Treppe_Up_light_apply_color_on_ON_3 (Treppe Up light apply color on ON) - Successfully created rule
+2026-01-19 07:05:14,327 - INFO -   [API] Created new rule: gen_auto_Treppe_Down_light_apply_color_on_ON_4
+2026-01-19 07:05:14,327 - INFO - [RULE] Created: gen_auto_Treppe_Down_light_apply_color_on_ON_4 (Treppe Down light apply color on ON) - Successfully created rule
+2026-01-19 07:05:14,329 - INFO -   [API] Created new rule: gen_auto_Petro_Desktop_light_apply_color_on_ON_5
+2026-01-19 07:05:14,329 - INFO - [RULE] Created: gen_auto_Petro_Desktop_light_apply_color_on_ON_5 (Petro Desktop light apply color on ON) - Successfully created rule
+2026-01-19 07:05:14,331 - INFO -   [API] Created new rule: zigbee_control_Coordinator_log_1
+2026-01-19 07:05:14,332 - INFO - [RULE] Created: zigbee_control_Coordinator_log_1 (Coordinator log) - Successfully created rule
+2026-01-19 07:05:14,334 - INFO -   [API] Created new rule: remotes_switches_Spiegel_control_SW_1
+2026-01-19 07:05:14,334 - INFO - [RULE] Created: remotes_switches_Spiegel_control_SW_1 (Spiegel control SW) - Successfully created rule
+2026-01-19 07:05:14,337 - INFO -   [API] Created new rule: remotes_switches_House_verlassen_SW_2
+2026-01-19 07:05:14,337 - INFO - [RULE] Created: remotes_switches_House_verlassen_SW_2 (House verlassen SW) - Successfully created rule
+2026-01-19 07:05:14,339 - INFO -   [API] Created new rule: remotes_switches_KG_Ladder_BOTTOM_btn_3
+2026-01-19 07:05:14,340 - INFO - [RULE] Created: remotes_switches_KG_Ladder_BOTTOM_btn_3 (KG Ladder BOTTOM btn) - Successfully created rule
+2026-01-19 07:05:14,342 - INFO -   [API] Created new rule: remotes_switches_KG_Ladder_UP_btn_4
+2026-01-19 07:05:14,342 - INFO - [RULE] Created: remotes_switches_KG_Ladder_UP_btn_4 (KG Ladder UP btn) - Successfully created rule
+2026-01-19 07:05:14,344 - INFO -   [API] Created new rule: remotes_switches_KG_Lager_btn_5
+2026-01-19 07:05:14,344 - INFO - [RULE] Created: remotes_switches_KG_Lager_btn_5 (KG Lager btn) - Successfully created rule
+2026-01-19 07:05:14,346 - INFO -   [API] Created new rule: remotes_switches_Petro_desktop_remote_6
+2026-01-19 07:05:14,346 - INFO - [RULE] Created: remotes_switches_Petro_desktop_remote_6 (Petro desktop remote) - Successfully created rule
+2026-01-19 07:05:14,348 - INFO -   [API] Created new rule: remotes_switches_Marina_desktop_remote_7
+2026-01-19 07:05:14,348 - INFO - [RULE] Created: remotes_switches_Marina_desktop_remote_7 (Marina desktop remote) - Successfully created rule
+2026-01-19 07:05:14,350 - INFO -   [API] Created new rule: remotes_switches_SZ_remote_sw_8
+2026-01-19 07:05:14,351 - INFO - [RULE] Created: remotes_switches_SZ_remote_sw_8 (SZ remote sw) - Successfully created rule
+2026-01-19 07:05:14,352 - INFO -   [API] Created new rule: remotes_switches_KU_Arbeitlicht_SW_Spule_9
+2026-01-19 07:05:14,353 - INFO - [RULE] Created: remotes_switches_KU_Arbeitlicht_SW_Spule_9 (KU Arbeitlicht SW (Spule)) - Successfully created rule
+2026-01-19 07:05:14,354 - INFO -   [API] Created new rule: remotes_switches_KU_Arbeitlicht_SW_Kochfeld_10
+2026-01-19 07:05:14,355 - INFO - [RULE] Created: remotes_switches_KU_Arbeitlicht_SW_Kochfeld_10 (KU Arbeitlicht SW (Kochfeld)) - Successfully created rule
+2026-01-19 07:05:14,356 - INFO -   [API] Created new rule: remotes_switches_Garten_wasser_remote_11
+2026-01-19 07:05:14,356 - INFO - [RULE] Created: remotes_switches_Garten_wasser_remote_11 (Garten wasser remote) - Successfully created rule
+2026-01-19 07:05:14,359 - INFO -   [API] Created new rule: window_contact_Trepp_door_UP_1
+2026-01-19 07:05:14,360 - INFO - [RULE] Created: window_contact_Trepp_door_UP_1 (Trepp door UP) - Successfully created rule
+2026-01-19 07:05:14,362 - INFO -   [API] Created new rule: light_control_Ligth_master_mode_1
+2026-01-19 07:05:14,362 - INFO - [RULE] Created: light_control_Ligth_master_mode_1 (Ligth master mode) - Successfully created rule
+2026-01-19 07:05:14,364 - INFO -   [API] Created new rule: light_control_Ligth_master_mode_status_2
+2026-01-19 07:05:14,364 - INFO - [RULE] Created: light_control_Ligth_master_mode_status_2 (Ligth master mode status) - Successfully created rule
+2026-01-19 07:05:14,366 - INFO -   [API] Created new rule: light_control_Christmas_lights_off_3
+2026-01-19 07:05:14,366 - INFO - [RULE] Created: light_control_Christmas_lights_off_3 (Christmas lights off) - Successfully created rule
+2026-01-19 07:05:14,368 - INFO -   [API] Created new rule: light_control_Light_safe_switch_4
+2026-01-19 07:05:14,369 - INFO - [RULE] Created: light_control_Light_safe_switch_4 (Light safe switch) - Successfully created rule
+2026-01-19 07:05:14,371 - INFO -   [API] Created new rule: light_control_KG_safe_switch_5
+2026-01-19 07:05:14,372 - INFO - [RULE] Created: light_control_KG_safe_switch_5 (KG safe switch) - Successfully created rule
+2026-01-19 07:05:14,374 - INFO -   [API] Created new rule: light_control_Sunset_Rule_6
+2026-01-19 07:05:14,375 - INFO - [RULE] Created: light_control_Sunset_Rule_6 (Sunset Rule) - Successfully created rule
+2026-01-19 07:05:14,377 - INFO -   [API] Created new rule: light_control_Petro_desktop_power_7
+2026-01-19 07:05:14,377 - INFO - [RULE] Created: light_control_Petro_desktop_power_7 (Petro desktop power) - Successfully created rule
+2026-01-19 07:05:14,379 - INFO -   [API] Created new rule: light_control_KG_Treppe_light_changed_8
+2026-01-19 07:05:14,379 - INFO - [RULE] Created: light_control_KG_Treppe_light_changed_8 (KG Treppe light changed) - Successfully created rule
+2026-01-19 07:05:14,381 - INFO -   [API] Created new rule: light_control_KG_Lager_light_changed_9
+2026-01-19 07:05:14,382 - INFO - [RULE] Created: light_control_KG_Lager_light_changed_9 (KG Lager light changed) - Successfully created rule
+2026-01-19 07:05:14,384 - INFO -   [API] Created new rule: light_control_KU_Arbeitlicht_switch_10
+2026-01-19 07:05:14,385 - INFO - [RULE] Created: light_control_KU_Arbeitlicht_switch_10 (KU Arbeitlicht switch) - Successfully created rule
+2026-01-19 07:05:14,387 - INFO -   [API] Created new rule: motion_detection_KG_Motion_detect_treppe_1
+2026-01-19 07:05:14,387 - INFO - [RULE] Created: motion_detection_KG_Motion_detect_treppe_1 (KG Motion detect treppe) - Successfully created rule
+2026-01-19 07:05:14,389 - INFO -   [API] Created new rule: motion_detection_KG_Motion_detect_Lager_2
+2026-01-19 07:05:14,389 - INFO - [RULE] Created: motion_detection_KG_Motion_detect_Lager_2 (KG Motion detect Lager) - Successfully created rule
+2026-01-19 07:05:14,391 - INFO -   [API] Created new rule: common_rules_System_started_1
+2026-01-19 07:05:14,391 - INFO - [RULE] Created: common_rules_System_started_1 (System started) - Successfully created rule
+2026-01-19 07:05:14,393 - INFO -   [API] Created new rule: common_rules_Presence_master_2
+2026-01-19 07:05:14,394 - INFO - [RULE] Created: common_rules_Presence_master_2 (Presence master) - Successfully created rule
+2026-01-19 07:05:14,396 - INFO -   [API] Created new rule: common_rules_Waterleak_LG_4_3
+2026-01-19 07:05:14,396 - INFO - [RULE] Created: common_rules_Waterleak_LG_4_3 (Waterleak LG 4) - Successfully created rule
+2026-01-19 07:05:14,398 - INFO -   [API] Created new rule: common_rules_Waterleak_LG_3_4
+2026-01-19 07:05:14,398 - INFO - [RULE] Created: common_rules_Waterleak_LG_3_4 (Waterleak LG 3) - Successfully created rule
+2026-01-19 07:05:14,400 - INFO -   [API] Created new rule: common_rules_Test_devices_responce_time_5
+2026-01-19 07:05:14,400 - INFO - [RULE] Created: common_rules_Test_devices_responce_time_5 (Test devices responce time) - Successfully created rule
+2026-01-19 07:05:14,402 - INFO -   [API] Created new rule: common_rules_Fridge_start_at_friday_6
+2026-01-19 07:05:14,402 - INFO - [RULE] Created: common_rules_Fridge_start_at_friday_6 (Fridge start at friday) - Successfully created rule
+2026-01-19 07:05:14,404 - INFO -   [API] Created new rule: common_rules_Fridge_stop_at_sunday_7
+2026-01-19 07:05:14,404 - INFO - [RULE] Created: common_rules_Fridge_stop_at_sunday_7 (Fridge stop at sunday) - Successfully created rule
+2026-01-19 07:05:14,406 - INFO -   [API] Created new rule: common_rules_Climate_today_stat_reset_8
+2026-01-19 07:05:14,406 - INFO - [RULE] Created: common_rules_Climate_today_stat_reset_8 (Climate: today stat reset) - Successfully created rule
+2026-01-19 07:05:14,408 - INFO -   [API] Created new rule: common_rules_Climate_today_stat_set_9
+2026-01-19 07:05:14,408 - INFO - [RULE] Created: common_rules_Climate_today_stat_set_9 (Climate: today stat set) - Successfully created rule
+2026-01-19 07:05:14,410 - INFO -   [API] Created new rule: common_rules_Garten_water_on_10
+2026-01-19 07:05:14,411 - INFO - [RULE] Created: common_rules_Garten_water_on_10 (Garten water on) - Successfully created rule
+2026-01-19 07:05:14,413 - INFO -   [API] Created new rule: common_rules_Garten_water_on_everning_11
+2026-01-19 07:05:14,413 - INFO - [RULE] Created: common_rules_Garten_water_on_everning_11 (Garten water on (everning)) - Successfully created rule
+2026-01-19 07:05:14,415 - INFO -   [API] Created new rule: astrocolor_Astrocolor_Reset_lamps_state_1
+2026-01-19 07:05:14,415 - INFO - [RULE] Created: astrocolor_Astrocolor_Reset_lamps_state_1 (Astrocolor: Reset lamps state) - Successfully created rule
+2026-01-19 07:05:14,418 - INFO -   [API] Created new rule: astrocolor_Astrocolor_Set_lamps_color_according_to_daytime_2
+2026-01-19 07:05:14,418 - INFO - [RULE] Created: astrocolor_Astrocolor_Set_lamps_color_according_to_daytime_2 (Astrocolor: Set lamps color according to daytime) - Successfully created rule
+2026-01-19 07:05:14,421 - INFO -   [API] Created new rule: notification_Online_notify_1
+2026-01-19 07:05:14,422 - INFO - [RULE] Created: notification_Online_notify_1 (Online notify) - Successfully created rule
+2026-01-19 07:05:14,424 - INFO -   [API] Created new rule: notification_LowBattery_notify_2
+2026-01-19 07:05:14,424 - INFO - [RULE] Created: notification_LowBattery_notify_2 (LowBattery notify) - Successfully created rule
+2026-01-19 07:05:14,426 - INFO -   [API] Created new rule: sunrise_Sunrise_emulation_auto_off_1
+2026-01-19 07:05:14,427 - INFO - [RULE] Created: sunrise_Sunrise_emulation_auto_off_1 (Sunrise emulation auto off) - Successfully created rule
+2026-01-19 07:05:14,429 - INFO -   [API] Created new rule: sunrise_Sunrise_emulation_start_2
+2026-01-19 07:05:14,429 - INFO - [RULE] Created: sunrise_Sunrise_emulation_start_2 (Sunrise emulation start) - Successfully created rule
+2026-01-19 07:05:14,431 - INFO -   [API] Created new rule: heating_control_Heating_safe_switch_1
+2026-01-19 07:05:14,431 - INFO - [RULE] Created: heating_control_Heating_safe_switch_1 (Heating safe switch) - Successfully created rule
+2026-01-19 07:05:14,433 - INFO -   [API] Created new rule: heating_control_Heating_NIGHT_2
+2026-01-19 07:05:14,433 - INFO - [RULE] Created: heating_control_Heating_NIGHT_2 (Heating NIGHT) - Successfully created rule
+2026-01-19 07:05:14,435 - INFO -   [API] Created new rule: heating_control_Heating_MORNING_3
+2026-01-19 07:05:14,435 - INFO - [RULE] Created: heating_control_Heating_MORNING_3 (Heating MORNING) - Successfully created rule
+2026-01-19 07:05:14,437 - INFO -   [API] Created new rule: heating_control_Heating_DAY_4
+2026-01-19 07:05:14,438 - INFO - [RULE] Created: heating_control_Heating_DAY_4 (Heating DAY) - Successfully created rule
+2026-01-19 07:05:14,439 - INFO -   [API] Created new rule: heating_control_Heating_EVENING_5
+2026-01-19 07:05:14,440 - INFO - [RULE] Created: heating_control_Heating_EVENING_5 (Heating EVENING) - Successfully created rule
+2026-01-19 07:05:14,442 - INFO -   [API] Created new rule: heating_control_Windows_state_changed_6
+2026-01-19 07:05:14,443 - INFO - [RULE] Created: heating_control_Windows_state_changed_6 (Windows state changed) - Successfully created rule
+2026-01-19 07:05:14,446 - INFO -   [API] Created new rule: heating_control_Heating_Auto_command_7
+2026-01-19 07:05:14,447 - INFO - [RULE] Created: heating_control_Heating_Auto_command_7 (Heating Auto command) - Successfully created rule
+2026-01-19 07:05:14,450 - INFO -   [API] Created new rule: heating_control_Heating_NS_boost_switch_8
+2026-01-19 07:05:14,451 - INFO - [RULE] Created: heating_control_Heating_NS_boost_switch_8 (Heating NS boost switch) - Successfully created rule
+2026-01-19 07:05:14,453 - INFO -   [API] Created new rule: heating_control_Heating_presense_switch_9
+2026-01-19 07:05:14,453 - INFO - [RULE] Created: heating_control_Heating_presense_switch_9 (Heating presense switch) - Successfully created rule
+2026-01-19 07:05:14,456 - INFO -   [API] Created new rule: heating_control_Heating_master_switch_10
+2026-01-19 07:05:14,456 - INFO - [RULE] Created: heating_control_Heating_master_switch_10 (Heating master switch) - Successfully created rule
+2026-01-19 07:05:14,456 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:05:14,456 - INFO - Execution completed at 2026-01-19 07:05:14.456653
+2026-01-19 07:05:14,456 - INFO - Total duration: 15.80 seconds
+2026-01-19 07:05:14,457 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:05:14,457 - INFO - Items Created: 90
+2026-01-19 07:05:14,457 - INFO - Items Updated: 0
+2026-01-19 07:05:14,457 - INFO - Rules Created: 57
+2026-01-19 07:05:14,457 - INFO - Rules Skipped: 0
+2026-01-19 07:05:14,457 - INFO - Bindings Installed: 3
+2026-01-19 07:05:14,457 - INFO - Bindings Failed: 0
+2026-01-19 07:05:14,457 - INFO - Bindings Not Installable: 0
+2026-01-19 07:05:14,457 - INFO - Errors: 1
+2026-01-19 07:05:14,457 - INFO - Success Rate: 99.33%
+2026-01-19 07:05:14,457 - INFO - 
+All logs saved to: shared_data/20260119_070458_regex_smarthome-openhab-master
+2026-01-19 07:05:14,457 - INFO - Created completion marker: shared_data/20260119_070458_regex_smarthome-openhab-master/complete.txt

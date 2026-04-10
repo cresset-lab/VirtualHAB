@@ -1,0 +1,50 @@
+// Logging name tag
+var logName = "Vacuum"
+
+
+def getZoneCoordinates(zone){
+  var parameters = zone
+  
+  // Docking point start position
+  var x = 25500.0;
+  var y = 25500.0;
+  // Bottom (y) left (x)
+  var b = parameters.get(0) * 1000.0 + x
+  var l = parameters.get(1) * 1000.0 + y
+  // Top (y) right (x)
+  var t = b + parameters.get(2) * 1000.0
+  var r = l + parameters.get(3) * 1000.0
+  // Build zone coordinates (and number of times to scan)
+  var coordinates = b+l+t+r+parameters.get(4)
+  logInfo(logName, "Koordinate cone, ki jo mora sesalec posesati so: ", coordinates)
+  coordinates
+}
+
+///////////////////////////////////////////////////////////////////////////////
+// Rule
+///////////////////////////////////////////////////////////////////////////////
+
+rule "Vacuum control"
+when
+  Item Vacuum_Control received command
+then
+  logInfo(logName, "Vacuum command: {}, for zone {}", receivedCommand.toString, Vacuum_Zone.state )
+  if ((receivedCommand.toString == "vacuum" || receivedCommand.toString == "mop") && Vacuum_Zone.state != null) {
+    // The final command send to the vacuum
+    var String command =  "[21100,27500,30400,31400,1]"
+    logInfo(logName, "Clean {} zone coordinates {}", receivedCommand.toString, command)
+    if (receivedCommand.toString == "mop") {
+        logInfo(logName, "Imamo ukaz za pomivanje tal!")
+        //Sesalec_Actions_ExecuteCommand.sendCommand('actionFan' + 105)
+        logInfo(logName, "Trenutno nastavljena moč sesanja je: ", Sesalec_NastaviMocSesanja.state.toString)
+        Sesalec_NastaviMocSesanja.sendCommand(105)
+        logInfo(logName, "Ali je nastavljena moč sesanja na pomivanje: ", Sesalec_NastaviMocSesanja.state.toString)
+    }
+    Sesalec_Actions_ExecuteCommand.sendCommand('app_zoned_clean' + command)
+  } else {
+      logInfo(logName, "Navadni ukaz {} zato ignoriramo cone", receivedCommand.toString)
+      Sesalec_Control.sendCommand(receivedCommand.toString)
+  }
+  logInfo (logName, "Sesalec je vrnil odgovor: {}", Sesalec_Actions_ExecuteCommand.state.toString)
+  Vacuum_Zone.postUpdate("")
+end

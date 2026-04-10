@@ -1,0 +1,48 @@
+SUMMARY
+App Name,glommensgate
+Experiment Mode,gemini
+Execution Folder,20260121_061548_gemini_glommensgate
+Total Expected,23
+Total Created,25
+Correctly Created,20
+Misconfigured,3
+Missing,0
+Extra,2
+Accuracy (%),86.96
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+OutdoorTemperature,Number,Temp ute [%.1f °C]
+stue_vifteovn_2,Switch,Vifteovn 2
+push_message_text,String,Default message
+LivingRoomTemperature,Number,Temp stue [%.1f °C]
+Mobile_Anette_Wlan,Switch,Anettes iPhone Wlan
+motion_detector,Switch,Bevegelse
+stue_vifteovn,Switch,Vifteovn
+nas_lan,Switch,NAS
+anette_home,Switch,Anette @ Home
+guest_home,Switch,Guests @ Home
+left_double_switch,Switch,Venstre knapp
+power_panelovn,Number,Strøm panelovn [%.1f W]
+kontor_panelovn,Switch,Panelovn kontor
+stein_home,Switch,Stein @ Home
+right_double_switch,Switch,Høyre knapp
+router_wlan,Switch,Router
+Mobile_Stein_Wlan,Switch,Steins iPhone Wlan
+boss_lan,Switch,Boss server
+message_received,Switch,Garasjedørmelding er mottatt
+stue_panelovn,Switch,Panelovn
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+garage_door_1,Contact,Rollershutter,Type mismatch
+garage_door_2,Contact,Rollershutter,Type mismatch
+light,Group,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Heating,Switch,Updated
+Home,Switch,Updated

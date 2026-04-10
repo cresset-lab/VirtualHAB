@@ -1,0 +1,93 @@
+//==================================================================================================
+// nefit.item - 
+//--------------------------------------------------------------------------------------------------
+//  20190610    v2  Added average temp based on two values.
+//  20191208    v3  Renamed items and restructured file.
+//--------------------------------------------------------------------------------------------------
+// The API command 'status' returns the following JSON result:
+// {    "user mode":"clock",
+//      "clock program":"auto",
+//      "in house status":"ok",
+//      "in house temp":21.2,
+//      "hot water active":false,
+//      "boiler indicator":"off",
+//      "control":"room",
+//      "temp override duration":0,
+//      "current switchpoint":8,
+//      "ps active":false,
+//      "powersave mode":false,
+//      "fp active":false,
+//      "fireplace mode":false,
+//      "temp override":true,
+//      "holiday mode":false,
+//      "boiler block":null, "boiler lock":null, "boiler maintenance":null,
+//      "temp setpoint":20.5,
+//      "temp override temp setpoint":20.5,
+//      "temp manual setpoint":20,
+//      "hed enabled":null, "hed device at home":null,
+//      "outdoor temp":3,
+//      "outdoor source type":"virtual"
+// }
+//==================================================================================================
+// CV thermostat (Nefit Easy) temperature
+Number							CV_Temp_Livingroom
+								"Woonkamer [%.1f °C]"
+								<temperature>
+								(gPersist,gTempSensor)
+
+// CV gas burner active switch
+Group:Switch:OR(ON,OFF)			CV_Burner_Active
+								"CV-ketel"
+								<fire>
+								(gPersist,gHist1)
+
+// CV heater active switch
+Switch							CV_Heater_Active
+								"Verwarming"
+								<fire>
+								(gHist1,gPersist,CV_Burner_Active)
+
+// Hot water tapped switch
+Switch							CV_HotWater_Active
+								"Warmwater"
+								(gHistory,gPersist,CV_Burner_Active)
+
+// CV thermostat SetPoint
+Number							CV_SetPoint_Livingroom
+								"Ingesteld [%.1f °C]"
+								<heating>
+								(gPersist,gTemp,gLivingroom,gThermostat)
+
+// CV water pressure (bar)
+Number							CV_Pressure
+								"Waterdruk [%.1f bar]"
+								(gHourly,gPersist)
+
+// Retry reading the gas usage after a HTTP failure
+Switch							CV_Retry_GasUsage
+								"Retry retrieving gas usage timer"
+								{expire="2m,command=OFF"}
+
+// Average livingroom temperature (derived from NefitEasy and Netatmo HC)
+Number							Temp_Avg_Livingroom
+								"Woonkamer [%.1f °C]"
+								<temperature>
+								(gHist10,gTempSensor,gLivingroom,gPersist)
+								["CurrentTemperature"]
+
+// Watchdog 'timer' item - to detect if the NefitEasy input is stalled/stopped for more than 30m
+Switch							CV_Watchdog
+								"Watchdog timer switch"
+								(gResetExpire)
+								{expire="30m,command=OFF"}
+
+Switch							CV_Online
+								"Nefit status [%s]"
+								<network>
+								(gSensorStatus, gResetExpire)
+								{channel="network:servicedevice:nefit:online", expire="5m", Static="meta"[name="Heating"]}
+
+Switch							CV_Pump_Off
+								"Timer for delayed floor pump switching"
+								(gResetExpire)
+								{expire="1m,command=OFF"}

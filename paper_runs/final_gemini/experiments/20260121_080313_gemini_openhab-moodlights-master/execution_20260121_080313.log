@@ -1,0 +1,101 @@
+2026-01-21 08:03:13,541 - INFO - Execution started at 2026-01-21 08:03:13.541272
+2026-01-21 08:03:13,541 - INFO - Output directory: shared_data/20260121_080313_gemini_openhab-moodlights-master
+2026-01-21 08:03:13,541 - INFO - Output directory: shared_data/20260121_080313_gemini_openhab-moodlights-master
+2026-01-21 08:03:13,541 - INFO - === Experiment Configuration ===
+2026-01-21 08:03:13,541 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:03:13,541 - INFO - USE_GEMINI: True
+2026-01-21 08:03:13,542 - INFO - ================================
+2026-01-21 08:03:13,542 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:03:13,542 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:03:13,544 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:03:16,565 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:03:19,569 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:03:22,644 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:03:25,676 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:03:25,677 - INFO - Fetched - 9 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:03:25,677 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:03:25,677 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:03:25,677 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:03:25,677 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:03:25,687 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:03:25,687 - INFO - [WARN] No filter specified. Deleting all 12 rules.
+2026-01-21 08:03:25,693 - INFO -   [DELETED] Rule: thermostat_AM_Fan_Off_4
+2026-01-21 08:03:25,700 - INFO -   [DELETED] Rule: lights_Switch_landscape_lights_off_2
+2026-01-21 08:03:25,705 - ERROR - [ERROR] DeleteRule in delete_all_rules for lights_Turn_landcape_and_outside_lights_on_at_Sunset_1: Status code: 404
+2026-01-21 08:03:25,713 - ERROR - [ERROR] DeleteRule in delete_all_rules for thermostat_PM_Fan_On_Cool_Down_6: Status code: 404
+2026-01-21 08:03:25,722 - INFO -   [DELETED] Rule: thermostat_Sleep_7
+2026-01-21 08:03:25,728 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:03:25,741 - INFO -   [DELETED] Rule: thermostat_Wake_3
+2026-01-21 08:03:25,745 - INFO -   [DELETED] Rule: thermostat_Test1_1
+2026-01-21 08:03:25,749 - INFO -   [DELETED] Rule: thermostat_Test2_2
+2026-01-21 08:03:25,754 - INFO -   [DELETED] Rule: upstairsair_upstairstempdiff_1
+2026-01-21 08:03:25,757 - INFO -   [DELETED] Rule: thermostat_AM_Cool_Up_5
+2026-01-21 08:03:25,760 - INFO -   [DELETED] Rule: lights_Turn_MBR_fan_off_3
+2026-01-21 08:03:25,760 - INFO - Deleted 9 rules, failed 3.
+2026-01-21 08:03:25,760 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:03:25,761 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:03:25,765 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:03:25,765 - INFO - [WARN] No filter specified. Deleting all 9 items.
+2026-01-21 08:03:25,768 - ERROR - [ERROR] DeleteItem in delete_all_items for swFan_Master: Status code: 404
+2026-01-21 08:03:25,771 - ERROR - [ERROR] DeleteItem in delete_all_items for ZOOZ1_PIR_TEMPERATURE_3: Status code: 404
+2026-01-21 08:03:25,774 - ERROR - [ERROR] DeleteItem in delete_all_items for Sunset_Event: Status code: 404
+2026-01-21 08:03:25,778 - ERROR - [ERROR] DeleteItem in delete_all_items for HVAC_Fan_Mode: Status code: 404
+2026-01-21 08:03:25,783 - INFO -   [DELETED] Item: Lanscape_Lights
+2026-01-21 08:03:25,786 - INFO -   [DELETED] Item: Out_Lights
+2026-01-21 08:03:25,791 - INFO -   [DELETED] Item: HVAC_CoolSetPoint
+2026-01-21 08:03:25,795 - INFO -   [DELETED] Item: HVAC_HeatSetPoint
+2026-01-21 08:03:25,798 - INFO -   [DELETED] Item: VAC_Temperature
+2026-01-21 08:03:25,798 - INFO - Deleted 5 items, failed 4.
+2026-01-21 08:03:25,798 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:03:25,801 - INFO - 
+--- Extracting Items from 2 Rule Files ---
+2026-01-21 08:03:25,801 - INFO - [Gemini Mode] Using Gemini API to extract items from 2 rule files
+2026-01-21 08:03:46,443 - INFO - [Extraction Complete] Found 3 items
+2026-01-21 08:03:46,444 - INFO - 
+--- Creating 3 Items ---
+2026-01-21 08:03:46,506 - INFO - [API] Created new item: MockHour
+2026-01-21 08:03:46,513 - INFO - [ITEM] Created: MockHour (Number) - Successfully created item
+2026-01-21 08:03:46,535 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Lights: Failed to create/update {'type': 'Group:Color', 'name': 'Lights', 'label': 'Lights', 'category': 'Light', 'tags': ['Lighting', 'Group'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 08:03:46,551 - INFO - [API] Created new item: Color1
+2026-01-21 08:03:46,551 - INFO - [ITEM] Created: Color1 (Color) - Successfully created item
+2026-01-21 08:03:46,551 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:03:46,553 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 08:03:46,553 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-21 08:03:46,553 - INFO - 
+--- Installing Bindings ---
+2026-01-21 08:03:46,561 - INFO - [API] Successfully installed addon: binding-http
+2026-01-21 08:03:46,563 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-21 08:03:46,563 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-21 08:03:46,566 - INFO - 
+--- Creating 3 Rules ---
+2026-01-21 08:03:46,577 - INFO -   [API] Created new rule: colour_automation_Colourcycler_map_initialisation_1
+2026-01-21 08:03:46,578 - INFO - [RULE] Created: colour_automation_Colourcycler_map_initialisation_1 (Colourcycler map initialisation) - Successfully created rule
+2026-01-21 08:03:46,586 - INFO -   [API] Created new rule: colour_automation_Calculate_current_colour_when_hour_changes_2
+2026-01-21 08:03:46,587 - INFO - [RULE] Created: colour_automation_Calculate_current_colour_when_hour_changes_2 (Calculate current colour when hour changes) - Successfully created rule
+2026-01-21 08:03:46,595 - INFO -   [API] Created new rule: light_update_Apply_test_colour_to_LIFX_via_HTTP_REST_interface_using_lifxhttp_to_handle_requests_1
+2026-01-21 08:03:46,596 - INFO - [RULE] Created: light_update_Apply_test_colour_to_LIFX_via_HTTP_REST_interface_using_lifxhttp_to_handle_requests_1 (Apply test colour to LIFX via HTTP REST interface (using lifx-http to handle requests)) - Successfully created rule
+2026-01-21 08:03:46,598 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:03:46,599 - INFO - Execution completed at 2026-01-21 08:03:46.599399
+2026-01-21 08:03:46,599 - INFO - Total duration: 33.06 seconds
+2026-01-21 08:03:46,600 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:03:46,600 - INFO - Items Created: 2
+2026-01-21 08:03:46,600 - INFO - Items Updated: 0
+2026-01-21 08:03:46,601 - INFO - Rules Created: 3
+2026-01-21 08:03:46,601 - INFO - Rules Skipped: 0
+2026-01-21 08:03:46,601 - INFO - Bindings Installed: 1
+2026-01-21 08:03:46,601 - INFO - Bindings Failed: 0
+2026-01-21 08:03:46,601 - INFO - Bindings Not Installable: 0
+2026-01-21 08:03:46,601 - INFO - Errors: 8
+2026-01-21 08:03:46,601 - INFO - Success Rate: -33.33%
+2026-01-21 08:03:46,601 - INFO - 
+All logs saved to: shared_data/20260121_080313_gemini_openhab-moodlights-master
+2026-01-21 08:03:46,602 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_080313_gemini_openhab-moodlights-master/complete.txt

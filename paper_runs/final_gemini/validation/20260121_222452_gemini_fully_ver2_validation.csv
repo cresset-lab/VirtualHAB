@@ -1,0 +1,69 @@
+SUMMARY
+App Name,fully_ver2
+Experiment Mode,gemini
+Execution Folder,20260121_222452_gemini_fully_ver2
+Total Expected,42
+Total Created,46
+Correctly Created,22
+Misconfigured,20
+Missing,0
+Extra,4
+Accuracy (%),52.38
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+zSensor2Bin,Switch,ZSensor2 Binary: [%s]
+dayLight,Switch,
+roamControl,Player,Roam Control: [%s]
+zSensor1Hum,Number,ZSensor1 Hum [%.1f]
+roamNotification,String,Roam NotificationURI: [%s]
+doorLock,Switch,Z Front lock %s
+livingFav,String,LivingRm Fav: [%s]
+tardis,Switch,Tardis
+master_fan,Number,Master Fan
+ensuite_fan,Switch,Ensuite Fan
+iolinc,Switch,Fireplace
+douglasFir,Switch,Douglas
+livingControl,Player,LivingRm Control: [%s]
+zSensor3Bin,Switch,ZSensor3 Binary: [%s]
+zSensor4Bin,Switch,ZSensor4 Binary: [%s]
+connControl,Player,Connect Control: [%s]
+livingNotification,String,LR NotificationURI: [%s]
+zSensor1Bin,Switch,ZSensor1 Binary: [%s]
+ctl_btn_b,Switch,ctl btn B [%d %%]
+presence,Switch,Presence
+doorLockAlarmString,String,Z Front Alarm Raw
+bedroomControl,Player,BR Control: [%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Toggle_11,Color,Switch,Type mismatch
+ensuite_l,Color,Switch,Type mismatch
+familyLamp,Dimmer,Switch,Type mismatch
+doorBack,Contact,Switch,Type mismatch
+foyerLamp,Color,Switch,Type mismatch
+Toggle_10,Color,Switch,Type mismatch
+Toggle_4,Dimmer,Switch,Type mismatch
+Toggle_2,Color,Switch,Type mismatch
+ensuite_r,Color,Switch,Type mismatch
+Toggle_9,Color,Switch,Type mismatch
+office_2,Color,Switch,Type mismatch
+Toggle_3,Color,Switch,Type mismatch
+Toggle_5,Dimmer,Switch,Type mismatch
+foyer,Dimmer,Switch,Type mismatch
+Toggle_8,Color,Switch,Type mismatch
+doorFront,Contact,Switch,Type mismatch
+livingVol,Number,Dimmer,Type mismatch
+office_1,Color,Switch,Type mismatch
+officeLamp,Color,Switch,Type mismatch
+laundry,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gMobiles,Group,Created
+actualTemperature,Number,Created
+Outdoor,Switch,Created
+Lights,Group,Created

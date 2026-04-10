@@ -1,0 +1,61 @@
+val aName = "Master Bathroom Motion"
+rule "Master Bathroom Motion ON"
+when
+	Item MasterBathroomMotionSensor received update ON
+then
+		logWarn("Bigboxer23", aName  + " Triggered " + MasterBathMain.state + " " + PoopCloset.state + " " + MasterBathroomMotionTimer.state + " " + MasterBathroomMotionFanTimer.state)
+        if (MasterBathMain.state == 0 && PoopCloset.state == 0){
+            logWarn("Bigboxer23", aName + " triggering lights")
+            SmartMasterBathroom.sendCommand(100)
+        }
+        MasterBathroomMotionTimer.sendCommand(OFF)
+        MasterBathroomMotionFanTimer.sendCommand(OFF)
+end
+
+rule "Master Bathroom Motion ON II"
+when
+	Item MasterBathroomShowerMotionSensor received update ON
+then
+		logWarn("Bigboxer23", aName  + " II Triggered " + MasterBathMain.state + " " + PoopCloset.state + " " + MasterBathroomMotionTimer.state + " " + MasterBathroomMotionFanTimer.state)
+        MasterBathroomMotionTimer.sendCommand(OFF)
+        MasterBathroomMotionFanTimer.sendCommand(OFF)
+end
+
+rule "Master Bathroom Motion OFF"
+when
+    Item MasterBathroomMotionSensor received update OFF or
+    Item MasterBathroomShowerMotionSensor received update OFF
+then
+ 	logWarn("Bigboxer23", aName + " sensor off. " + MasterBathroomMotionSensor.state + " " + MasterBathroomShowerMotionSensor.state + " " + MasterBathroomMotionFanTimer.state)
+	if ((MasterBathroomMotionSensor.state === OFF || MasterBathroomMotionSensor.state === NULL) && (MasterBathroomShowerMotionSensor.state === OFF || MasterBathroomShowerMotionSensor.state === NULL)){
+    	logWarn("Bigboxer23", aName + " sensor Off, setting timer")
+	    MasterBathroomMotionTimer.sendCommand(ON)
+	    MasterBathroomMotionFanTimer.sendCommand(ON)
+	}
+end
+
+rule "Master Bathroom Timer OFF"
+when
+    Item MasterBathroomMotionTimer received update OFF
+then
+ 	logWarn("Bigboxer23", aName + " timer expired. " + MasterBathroomMotionSensor.state + " " + MasterBathroomShowerMotionSensor.state)
+	if ((MasterBathroomMotionSensor.state === OFF || MasterBathroomMotionSensor.state === NULL) && (MasterBathroomShowerMotionSensor.state === OFF || MasterBathroomShowerMotionSensor.state === NULL)){
+		logWarn("Bigboxer23", aName + " Off, Sensor Off, shutting off lights")
+        MasterBathMain.sendCommand(OFF)
+        MasterBathShower.sendCommand(OFF)
+        MasterBathTub.sendCommand(OFF)
+        PoopCloset.sendCommand(OFF)
+    }
+end
+
+
+rule "Master Bathroom Fan Timer OFF"
+when
+    Item MasterBathroomMotionFanTimer received update OFF
+then
+ 	logWarn("Bigboxer23", aName + " fan timer expired. " + MasterBathroomMotionSensor.state + " " + MasterBathroomShowerMotionSensor.state)
+	if ((MasterBathroomMotionSensor.state === OFF || MasterBathroomMotionSensor.state === NULL) && (MasterBathroomShowerMotionSensor.state === OFF || MasterBathroomShowerMotionSensor.state === NULL)){
+		logWarn("Bigboxer23", aName + " Off, Sensor Off, shutting off lights")
+        SmartMasterBathroom.sendCommand(OFF)
+    }
+end

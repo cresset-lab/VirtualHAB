@@ -1,0 +1,139 @@
+2026-01-21 08:00:31,650 - INFO - Execution started at 2026-01-21 08:00:31.650171
+2026-01-21 08:00:31,650 - INFO - Output directory: shared_data/20260121_080031_gemini_openhab-configurations-master-4
+2026-01-21 08:00:31,651 - INFO - Output directory: shared_data/20260121_080031_gemini_openhab-configurations-master-4
+2026-01-21 08:00:31,651 - INFO - === Experiment Configuration ===
+2026-01-21 08:00:31,651 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:00:31,652 - INFO - USE_GEMINI: True
+2026-01-21 08:00:31,652 - INFO - ================================
+2026-01-21 08:00:31,652 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:00:31,652 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:00:31,655 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:00:34,658 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:00:37,670 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:00:40,739 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:00:43,761 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:00:46,792 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:00:46,793 - INFO - Fetched - 18 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:00:46,793 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:00:46,793 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:00:46,794 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:00:46,794 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:00:46,812 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:00:46,812 - INFO - [WARN] No filter specified. Deleting all 13 rules.
+2026-01-21 08:00:46,820 - INFO -   [DELETED] Rule: default_Rule_at_sunrise_3
+2026-01-21 08:00:46,825 - INFO -   [DELETED] Rule: default_Initialize_startup_1
+2026-01-21 08:00:46,830 - INFO -   [DELETED] Rule: default_Turn_off_lights_in_the_night_4
+2026-01-21 08:00:46,833 - INFO -   [DELETED] Rule: default_Mv_Zero_12
+2026-01-21 08:00:46,837 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:00:46,840 - INFO -   [DELETED] Rule: default_Turn_on_Mv_now_9
+2026-01-21 08:00:46,842 - INFO -   [DELETED] Rule: default_Rule_at_sunset_2
+2026-01-21 08:00:46,844 - INFO -   [DELETED] Rule: default_Turn_on_Mv_start_11
+2026-01-21 08:00:46,846 - INFO -   [DELETED] Rule: default_Turn_on_winter_morning_lights_5
+2026-01-21 08:00:46,848 - INFO -   [DELETED] Rule: default_Randomize_Bortabelysning_6
+2026-01-21 08:00:46,850 - INFO -   [DELETED] Rule: default_Turn_on_Mv_delayed_10
+2026-01-21 08:00:46,855 - INFO -   [DELETED] Rule: default_Turn_on_Mv_weekday_mornings_8
+2026-01-21 08:00:46,858 - INFO -   [DELETED] Rule: default_Turn_on_Mv_dynamically_week_days_depending_of_temperature_7
+2026-01-21 08:00:46,858 - INFO - Deleted 12 rules, failed 1.
+2026-01-21 08:00:46,858 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:00:46,859 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:00:46,863 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:00:46,863 - INFO - [WARN] No filter specified. Deleting all 18 items.
+2026-01-21 08:00:46,866 - INFO -   [DELETED] Item: GarageOutlet
+2026-01-21 08:00:46,869 - INFO -   [DELETED] Item: MvWeekDaysDynamic
+2026-01-21 08:00:46,872 - INFO -   [DELETED] Item: gBelysning
+2026-01-21 08:00:46,876 - INFO -   [DELETED] Item: gNightLights
+2026-01-21 08:00:46,880 - INFO -   [DELETED] Item: MvTimerDelay
+2026-01-21 08:00:46,883 - INFO -   [DELETED] Item: gBortabelysning
+2026-01-21 08:00:46,885 - INFO -   [DELETED] Item: MvTimerStart
+2026-01-21 08:00:46,886 - INFO -   [DELETED] Item: MvTimerNow
+2026-01-21 08:00:46,888 - INFO -   [DELETED] Item: Sunrise_Event_Offset
+2026-01-21 08:00:46,890 - INFO -   [DELETED] Item: MvStatus
+2026-01-21 08:00:46,892 - INFO -   [DELETED] Item: gMoreLightOn
+2026-01-21 08:00:46,894 - INFO -   [DELETED] Item: CarOutlet
+2026-01-21 08:00:46,896 - INFO -   [DELETED] Item: Sunset_Time
+2026-01-21 08:00:46,898 - INFO -   [DELETED] Item: gLesserLightOn
+2026-01-21 08:00:46,900 - INFO -   [DELETED] Item: Sunrise_Time
+2026-01-21 08:00:46,902 - INFO -   [DELETED] Item: Ute_Temp
+2026-01-21 08:00:46,904 - INFO -   [DELETED] Item: Sunset_Event_Offset
+2026-01-21 08:00:46,906 - INFO -   [DELETED] Item: Bortabelysning
+2026-01-21 08:00:46,906 - INFO - Deleted 18 items, failed 0.
+2026-01-21 08:00:46,906 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:00:46,907 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 08:00:46,907 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 08:00:50,346 - INFO - [Extraction Complete] Found 17 items
+2026-01-21 08:00:50,347 - INFO - 
+--- Creating 17 Items ---
+2026-01-21 08:00:50,366 - INFO - [API] Created new item: DeviceOwner
+2026-01-21 08:00:50,367 - INFO - [ITEM] Created: DeviceOwner (String) - Successfully created item
+2026-01-21 08:00:50,373 - INFO - [API] Created new item: Netatmo_Winti_Indoor_Noise
+2026-01-21 08:00:50,373 - INFO - [ITEM] Created: Netatmo_Winti_Indoor_Noise (Number) - Successfully created item
+2026-01-21 08:00:50,377 - INFO - [API] Created new item: Hue_Color_3
+2026-01-21 08:00:50,377 - INFO - [ITEM] Created: Hue_Color_3 (Color) - Successfully created item
+2026-01-21 08:00:50,380 - INFO - [API] Created new item: Mail_Test
+2026-01-21 08:00:50,381 - INFO - [ITEM] Created: Mail_Test (Switch) - Successfully created item
+2026-01-21 08:00:50,384 - INFO - [API] Created new item: Twitter_Test
+2026-01-21 08:00:50,384 - INFO - [ITEM] Created: Twitter_Test (Switch) - Successfully created item
+2026-01-21 08:00:50,387 - INFO - [API] Created new item: VoiceCommand
+2026-01-21 08:00:50,387 - INFO - [ITEM] Created: VoiceCommand (String) - Successfully created item
+2026-01-21 08:00:50,390 - INFO - [API] Created new item: hue
+2026-01-21 08:00:50,390 - INFO - [ITEM] Created: hue (Number) - Successfully created item
+2026-01-21 08:00:50,393 - INFO - [API] Created new item: Hue_Color_1
+2026-01-21 08:00:50,393 - INFO - [ITEM] Created: Hue_Color_1 (Color) - Successfully created item
+2026-01-21 08:00:50,395 - INFO - [API] Created new item: Hue_OnOff
+2026-01-21 08:00:50,396 - INFO - [ITEM] Created: Hue_OnOff (Switch) - Successfully created item
+2026-01-21 08:00:50,398 - INFO - [API] Created new item: Fing_NumHosts
+2026-01-21 08:00:50,399 - INFO - [ITEM] Created: Fing_NumHosts (Number) - Successfully created item
+2026-01-21 08:00:50,401 - INFO - [API] Created new item: Hue_Color_2
+2026-01-21 08:00:50,401 - INFO - [ITEM] Created: Hue_Color_2 (Color) - Successfully created item
+2026-01-21 08:00:50,403 - INFO - [API] Created new item: Lamp_Scene
+2026-01-21 08:00:50,404 - INFO - [ITEM] Created: Lamp_Scene (Dimmer) - Successfully created item
+2026-01-21 08:00:50,406 - INFO - [API] Created new item: XbmcLiving_State
+2026-01-21 08:00:50,406 - INFO - [ITEM] Created: XbmcLiving_State (String) - Successfully created item
+2026-01-21 08:00:50,409 - INFO - [API] Created new item: XMBC_Player_Title
+2026-01-21 08:00:50,409 - INFO - [ITEM] Created: XMBC_Player_Title (String) - Successfully created item
+2026-01-21 08:00:50,411 - INFO - [API] Created new item: NetworkHealth_OwnersDevice
+2026-01-21 08:00:50,411 - INFO - [ITEM] Created: NetworkHealth_OwnersDevice (String) - Successfully created item
+2026-01-21 08:00:50,413 - INFO - [API] Created new item: XbmcLiving_Stop
+2026-01-21 08:00:50,414 - INFO - [ITEM] Created: XbmcLiving_Stop (Switch) - Successfully created item
+2026-01-21 08:00:50,415 - INFO - [API] Created new item: HueLights
+2026-01-21 08:00:50,416 - INFO - [ITEM] Created: HueLights (Switch) - Successfully created item
+2026-01-21 08:00:50,416 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:00:50,416 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 08:00:50,416 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 08:00:50,416 - INFO - 
+--- Installing Bindings ---
+2026-01-21 08:00:50,421 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 08:00:50,422 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 08:00:50,422 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 08:00:50,422 - INFO - 
+--- Creating 2 Rules ---
+2026-01-21 08:00:50,426 - INFO -   [API] Created new rule: focusHAB_Light_scene_1
+2026-01-21 08:00:50,426 - INFO - [RULE] Created: focusHAB_Light_scene_1 (Light scene) - Successfully created rule
+2026-01-21 08:00:50,429 - INFO -   [API] Created new rule: focusHAB_Adjust_living_room_lighting_when_XBMC_startsstops_2
+2026-01-21 08:00:50,429 - INFO - [RULE] Created: focusHAB_Adjust_living_room_lighting_when_XBMC_startsstops_2 (Adjust living room lighting when XBMC starts/stops) - Successfully created rule
+2026-01-21 08:00:50,429 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:00:50,429 - INFO - Execution completed at 2026-01-21 08:00:50.429421
+2026-01-21 08:00:50,429 - INFO - Total duration: 18.78 seconds
+2026-01-21 08:00:50,429 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:00:50,429 - INFO - Items Created: 17
+2026-01-21 08:00:50,429 - INFO - Items Updated: 0
+2026-01-21 08:00:50,430 - INFO - Rules Created: 2
+2026-01-21 08:00:50,430 - INFO - Rules Skipped: 0
+2026-01-21 08:00:50,430 - INFO - Bindings Installed: 1
+2026-01-21 08:00:50,430 - INFO - Bindings Failed: 0
+2026-01-21 08:00:50,430 - INFO - Bindings Not Installable: 0
+2026-01-21 08:00:50,430 - INFO - Errors: 1
+2026-01-21 08:00:50,430 - INFO - Success Rate: 95.00%
+2026-01-21 08:00:50,430 - INFO - 
+All logs saved to: shared_data/20260121_080031_gemini_openhab-configurations-master-4
+2026-01-21 08:00:50,430 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_080031_gemini_openhab-configurations-master-4/complete.txt

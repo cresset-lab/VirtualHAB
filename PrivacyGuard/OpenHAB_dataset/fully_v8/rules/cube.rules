@@ -1,0 +1,112 @@
+// Aqara cube action rules
+// action shake: ON/OFF
+// action rotation: dimmer control
+// cude side: changing to predefined colours
+// slide: cycling through all RGB colours
+
+var Timer colourTimer = null // global vairable for colour changing timer implementation
+
+val theColourArray = null
+
+var Integer k = 0 // index variable
+
+rule "Cube One Action"
+when
+    Item CubeOne_Action received update
+then
+    // acting on shake to change between ON/OFF
+    if (CubeOne_Action.state.toString == "shake"){
+	if (Switch_bulb.state == ON){
+		Switch_bulb.sendCommand("OFF")
+		// also disable cycling colour timer
+		colourRunning = false
+		colourTimer.cancel
+	}
+	else{
+		Switch_bulb.sendCommand("ON")
+	}
+    } 
+    // acting on a rotation: clockwise to increase as positive, anto-clockwise to decrease dimming as it is a negative number
+    // this works in conjunction with having added metadata to the actual dimmer item reflecting the brightness levels from 0-254 for the Livarno bulb
+    var Number newBrightness = 0
+    var Number maxBrightness = 100
+    if (CubeOne_Action.state.toString.contains("rotate")){
+	//calculate  brightness value, taking into account min/max cases
+	newBrightness = Dim_bulb.state + CubeOne_Angle.state
+	if (newBrightness < 0){
+		newBrightness = 0
+	}
+	else if (newBrightness > maxBrightness) { 
+		newBrightness = maxBrightness
+	}
+	//logInfo("Cube One rules","Old dimmer {}, change {} and calculated {}",Dim_bulb.state ,CubeOne_Angle.state, newBrightness)
+	Dim_bulb.sendCommand(newBrightness)
+    }
+    
+    	// use a proxy item to check and then turn on 
+    	if (CubeOne_Action.state  == "slide"){
+		if (Bulb_colour_cycle.state == ON) { //turn off
+			Bulb_colour_cycle.sendCommand("OFF")
+		}
+		else Bulb_colour_cycle.sendCommand("ON") // turn on
+	}
+end
+
+rule "Cube One Side"
+when
+	Item CubeOne_Side changed
+then
+	var String hexColor
+	switch (CubeOne_Side.state) {
+		case 0: { //cold white
+			Bulb_color_temp.sendCommand(0)
+		}
+		case 1: {
+
+			sendCommand(Bulb_color, "255,255,0")
+		}
+		case 2: {
+			sendCommand(Bulb_color, "0,255,255")
+		}
+		case 3: { // warm white
+			Bulb_color_temp.sendCommand(100)
+		}
+		case 4: {
+
+			sendCommand(Bulb_color, "255,0,255")
+		}
+		case 5: {
+
+			sendCommand(Bulb_color, "0,0,255")
+		}
+	}
+end
+
+
+rule "Colour change timer"
+when
+	Item Bulb_colour_cycle changed
+then
+	colourTimer = createTimer(now)
+	if (Bulb_colour_cycle.state == ON) { //if it is running
+
+
+			if (k < 359){
+				k=k+1
+			}
+			else {
+				k= 0
+			}
+			var red =theColourArray.get( (k+120)%360 ) 
+			var green = theColourArray.get(k)
+			var blue = theColourArray.get((k+240)%360)
+			var String hexColor = red+green+blue // building the hexadecimal string needed, which will contain six hexadecimal digits
+			sendCommand(Bulb_color, hexColor) // another variant to send a command, this time, so that a string can be sent
+			colourTimer.reschedule(now.plusMillis(250)) // next timer tick in ... ms
+		}
+		else {
+			colourTimer.cancel
+			colourTimer = null
+		}
+
+end

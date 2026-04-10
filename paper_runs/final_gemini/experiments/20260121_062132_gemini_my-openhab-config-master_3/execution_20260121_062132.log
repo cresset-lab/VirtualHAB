@@ -1,0 +1,240 @@
+2026-01-21 06:21:32,881 - INFO - Execution started at 2026-01-21 06:21:32.881077
+2026-01-21 06:21:32,881 - INFO - Output directory: shared_data/20260121_062132_gemini_my-openhab-config-master_3
+2026-01-21 06:21:32,881 - INFO - Output directory: shared_data/20260121_062132_gemini_my-openhab-config-master_3
+2026-01-21 06:21:32,881 - INFO - === Experiment Configuration ===
+2026-01-21 06:21:32,881 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:21:32,881 - INFO - USE_GEMINI: True
+2026-01-21 06:21:32,881 - INFO - ================================
+2026-01-21 06:21:32,881 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:21:32,882 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:21:32,884 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:21:35,901 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:21:38,909 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:21:41,972 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:21:45,000 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:21:48,044 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:21:51,050 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:21:54,057 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:21:57,071 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:00,084 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:03,115 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:06,128 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:09,142 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:12,155 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:15,169 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:18,183 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:21,199 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:24,221 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:27,239 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:30,260 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:33,266 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 06:22:33,266 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:22:33,266 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:22:33,267 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:22:33,267 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:22:33,311 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:22:33,312 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 06:22:33,326 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:22:33,326 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 06:22:33,326 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:22:33,326 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:22:33,330 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:22:33,330 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 06:22:33,330 - INFO - No items to delete.
+2026-01-21 06:22:33,330 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:22:33,331 - INFO - 
+--- Extracting Items from 6 Rule Files ---
+2026-01-21 06:22:33,331 - INFO - [Gemini Mode] Using Gemini API to extract items from 6 rule files
+2026-01-21 06:23:59,908 - INFO - [Extraction Complete] Found 39 items
+2026-01-21 06:23:59,908 - INFO - 
+--- Creating 39 Items ---
+2026-01-21 06:23:59,994 - INFO - [API] Created new item: light_toilet
+2026-01-21 06:23:59,995 - INFO - [ITEM] Created: light_toilet (Switch) - Successfully created item
+2026-01-21 06:24:00,001 - INFO - [API] Created new item: light_toilet_trigger_by
+2026-01-21 06:24:00,003 - INFO - [ITEM] Created: light_toilet_trigger_by (String) - Successfully created item
+2026-01-21 06:24:00,011 - INFO - [API] Created new item: sw_toilet_fan
+2026-01-21 06:24:00,012 - INFO - [ITEM] Created: sw_toilet_fan (Switch) - Successfully created item
+2026-01-21 06:24:00,019 - INFO - [API] Created new item: sw_toilet_fan_trigger_by
+2026-01-21 06:24:00,020 - INFO - [ITEM] Created: sw_toilet_fan_trigger_by (String) - Successfully created item
+2026-01-21 06:24:00,029 - INFO - [API] Created new item: sw_toilet_warmer
+2026-01-21 06:24:00,030 - INFO - [ITEM] Created: sw_toilet_warmer (Switch) - Successfully created item
+2026-01-21 06:24:00,038 - INFO - [API] Created new item: sw_toilet_warmer_trigger_by
+2026-01-21 06:24:00,039 - INFO - [ITEM] Created: sw_toilet_warmer_trigger_by (String) - Successfully created item
+2026-01-21 06:24:00,045 - INFO - [API] Created new item: sw_toilet_heater
+2026-01-21 06:24:00,045 - INFO - [ITEM] Created: sw_toilet_heater (Switch) - Successfully created item
+2026-01-21 06:24:00,052 - INFO - [API] Created new item: sw_toilet_heater_trigger_by
+2026-01-21 06:24:00,053 - INFO - [ITEM] Created: sw_toilet_heater_trigger_by (String) - Successfully created item
+2026-01-21 06:24:00,058 - INFO - [API] Created new item: motion_toilet
+2026-01-21 06:24:00,059 - INFO - [ITEM] Created: motion_toilet (Switch) - Successfully created item
+2026-01-21 06:24:00,065 - INFO - [API] Created new item: motion_shower
+2026-01-21 06:24:00,066 - INFO - [ITEM] Created: motion_shower (Switch) - Successfully created item
+2026-01-21 06:24:00,072 - INFO - [API] Created new item: sw_disable_automation
+2026-01-21 06:24:00,073 - INFO - [ITEM] Created: sw_disable_automation (Switch) - Successfully created item
+2026-01-21 06:24:00,080 - INFO - [API] Created new item: light_toilet_countdown
+2026-01-21 06:24:00,080 - INFO - [ITEM] Created: light_toilet_countdown (Switch) - Successfully created item
+2026-01-21 06:24:00,086 - INFO - [API] Created new item: sw_toilet_fan_countdown
+2026-01-21 06:24:00,087 - INFO - [ITEM] Created: sw_toilet_fan_countdown (Switch) - Successfully created item
+2026-01-21 06:24:00,094 - INFO - [API] Created new item: sw_toilet_fan_on_countdown
+2026-01-21 06:24:00,095 - INFO - [ITEM] Created: sw_toilet_fan_on_countdown (Switch) - Successfully created item
+2026-01-21 06:24:00,101 - INFO - [API] Created new item: sw_toilet_warmer_countdown
+2026-01-21 06:24:00,102 - INFO - [ITEM] Created: sw_toilet_warmer_countdown (Switch) - Successfully created item
+2026-01-21 06:24:00,108 - INFO - [API] Created new item: sw_toilet_heater_countdown
+2026-01-21 06:24:00,109 - INFO - [ITEM] Created: sw_toilet_heater_countdown (Switch) - Successfully created item
+2026-01-21 06:24:00,116 - INFO - [API] Created new item: v_sunup
+2026-01-21 06:24:00,117 - INFO - [ITEM] Created: v_sunup (Switch) - Successfully created item
+2026-01-21 06:24:00,124 - INFO - [API] Created new item: m_all_off
+2026-01-21 06:24:00,125 - INFO - [ITEM] Created: m_all_off (Switch) - Successfully created item
+2026-01-21 06:24:00,131 - INFO - [API] Created new item: g_master
+2026-01-21 06:24:00,132 - INFO - [ITEM] Created: g_master (Group) - Successfully created item
+2026-01-21 06:24:00,140 - INFO - [API] Created new item: m_public_off
+2026-01-21 06:24:00,140 - INFO - [ITEM] Created: m_public_off (Switch) - Successfully created item
+2026-01-21 06:24:00,146 - INFO - [API] Created new item: g_room1
+2026-01-21 06:24:00,146 - INFO - [ITEM] Created: g_room1 (Group) - Successfully created item
+2026-01-21 06:24:00,151 - INFO - [API] Created new item: g_room2
+2026-01-21 06:24:00,152 - INFO - [ITEM] Created: g_room2 (Group) - Successfully created item
+2026-01-21 06:24:00,158 - INFO - [API] Created new item: v_away
+2026-01-21 06:24:00,159 - INFO - [ITEM] Created: v_away (Switch) - Successfully created item
+2026-01-21 06:24:00,190 - INFO - [API] Updated existing item: m_all_off
+2026-01-21 06:24:00,190 - INFO - [ITEM] Updated: m_all_off (Switch) - Successfully updated item
+2026-01-21 06:24:00,197 - INFO - [API] Created new item: g_all
+2026-01-21 06:24:00,199 - INFO - [ITEM] Created: g_all (Group) - Successfully created item
+2026-01-21 06:24:00,205 - INFO - [API] Updated existing item: sw_toilet_fan_trigger_by
+2026-01-21 06:24:00,206 - INFO - [ITEM] Updated: sw_toilet_fan_trigger_by (String) - Successfully updated item
+2026-01-21 06:24:00,212 - INFO - [API] Updated existing item: sw_toilet_fan
+2026-01-21 06:24:00,212 - INFO - [ITEM] Updated: sw_toilet_fan (Switch) - Successfully updated item
+2026-01-21 06:24:00,217 - INFO - [API] Created new item: m_living_ac_off
+2026-01-21 06:24:00,217 - INFO - [ITEM] Created: m_living_ac_off (Switch) - Successfully created item
+2026-01-21 06:24:00,224 - INFO - [API] Created new item: m_living_tv_off
+2026-01-21 06:24:00,225 - INFO - [ITEM] Created: m_living_tv_off (Switch) - Successfully created item
+2026-01-21 06:24:00,229 - INFO - [API] Updated existing item: v_away
+2026-01-21 06:24:00,230 - INFO - [ITEM] Updated: v_away (Switch) - Successfully updated item
+2026-01-21 06:24:00,234 - ERROR - [ERROR] ItemCreation in create_item_from_builder for g_activity: Failed to create/update {'type': 'Group:Switch:OR()', 'name': 'g_activity', 'label': 'Any Activity', 'category': 'Motion', 'tags': ['Status', 'Activity', 'Grouping', 'Sensor'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 06:24:00,239 - INFO - [API] Updated existing item: m_public_off
+2026-01-21 06:24:00,241 - INFO - [ITEM] Updated: m_public_off (Switch) - Successfully updated item
+2026-01-21 06:24:00,247 - INFO - [API] Created new item: g_pub
+2026-01-21 06:24:00,248 - INFO - [ITEM] Created: g_pub (Group) - Successfully created item
+2026-01-21 06:24:00,253 - INFO - [API] Created new item: light_corridor
+2026-01-21 06:24:00,254 - INFO - [ITEM] Created: light_corridor (Switch) - Successfully created item
+2026-01-21 06:24:00,261 - INFO - [API] Created new item: light_corridor_trigger_by
+2026-01-21 06:24:00,261 - INFO - [ITEM] Created: light_corridor_trigger_by (String) - Successfully created item
+2026-01-21 06:24:00,267 - INFO - [API] Created new item: motion_corridor
+2026-01-21 06:24:00,268 - INFO - [ITEM] Created: motion_corridor (Switch) - Successfully created item
+2026-01-21 06:24:00,272 - INFO - [API] Updated existing item: sw_disable_automation
+2026-01-21 06:24:00,273 - INFO - [ITEM] Updated: sw_disable_automation (Switch) - Successfully updated item
+2026-01-21 06:24:00,277 - INFO - [API] Updated existing item: v_sunup
+2026-01-21 06:24:00,278 - INFO - [ITEM] Updated: v_sunup (Switch) - Successfully updated item
+2026-01-21 06:24:00,283 - INFO - [API] Created new item: light_corridor_countdown
+2026-01-21 06:24:00,283 - INFO - [ITEM] Created: light_corridor_countdown (Switch) - Successfully created item
+2026-01-21 06:24:00,284 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:24:00,286 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-21 06:24:00,286 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 06:24:00,287 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 06:24:00,287 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:24:00,295 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 06:24:00,296 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 06:24:00,297 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 06:24:00,297 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 06:24:00,297 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 06:24:00,299 - INFO - 
+--- Creating 38 Rules ---
+2026-01-21 06:24:00,314 - INFO -   [API] Created new rule: toilet_Toilet_Light_on_manually_1
+2026-01-21 06:24:00,315 - INFO - [RULE] Created: toilet_Toilet_Light_on_manually_1 (Toilet Light on manually) - Successfully created rule
+2026-01-21 06:24:00,321 - INFO -   [API] Created new rule: toilet_Toilet_Light_off_2
+2026-01-21 06:24:00,321 - INFO - [RULE] Created: toilet_Toilet_Light_off_2 (Toilet Light off) - Successfully created rule
+2026-01-21 06:24:00,326 - INFO -   [API] Created new rule: toilet_Toilet_Fan_on_manually_3
+2026-01-21 06:24:00,327 - INFO - [RULE] Created: toilet_Toilet_Fan_on_manually_3 (Toilet Fan on manually) - Successfully created rule
+2026-01-21 06:24:00,333 - INFO -   [API] Created new rule: toilet_Toilet_Fan_off_4
+2026-01-21 06:24:00,335 - INFO - [RULE] Created: toilet_Toilet_Fan_off_4 (Toilet Fan off) - Successfully created rule
+2026-01-21 06:24:00,342 - INFO -   [API] Created new rule: toilet_Toilet_Warmer_on_manually_5
+2026-01-21 06:24:00,343 - INFO - [RULE] Created: toilet_Toilet_Warmer_on_manually_5 (Toilet Warmer on manually) - Successfully created rule
+2026-01-21 06:24:00,349 - INFO -   [API] Created new rule: toilet_Toilet_Warmer_off_6
+2026-01-21 06:24:00,350 - INFO - [RULE] Created: toilet_Toilet_Warmer_off_6 (Toilet Warmer off) - Successfully created rule
+2026-01-21 06:24:00,354 - INFO -   [API] Created new rule: toilet_Toilet_Heater_on_manually_7
+2026-01-21 06:24:00,354 - INFO - [RULE] Created: toilet_Toilet_Heater_on_manually_7 (Toilet Heater on manually) - Successfully created rule
+2026-01-21 06:24:00,358 - INFO -   [API] Created new rule: toilet_Toilet_Heater_off_8
+2026-01-21 06:24:00,359 - INFO - [RULE] Created: toilet_Toilet_Heater_off_8 (Toilet Heater off) - Successfully created rule
+2026-01-21 06:24:00,365 - INFO -   [API] Created new rule: toilet_Toilet_Auto_1_9
+2026-01-21 06:24:00,366 - INFO - [RULE] Created: toilet_Toilet_Auto_1_9 (Toilet Auto 1) - Successfully created rule
+2026-01-21 06:24:00,370 - INFO -   [API] Created new rule: toilet_Toilet_Auto_2_10
+2026-01-21 06:24:00,370 - INFO - [RULE] Created: toilet_Toilet_Auto_2_10 (Toilet Auto 2) - Successfully created rule
+2026-01-21 06:24:00,376 - INFO -   [API] Created new rule: toilet_Toilet_Auto_Off_11
+2026-01-21 06:24:00,377 - INFO - [RULE] Created: toilet_Toilet_Auto_Off_11 (Toilet Auto Off) - Successfully created rule
+2026-01-21 06:24:00,381 - INFO -   [API] Created new rule: toilet_Toilet_Light_Auto_Off_12
+2026-01-21 06:24:00,386 - INFO - [RULE] Created: toilet_Toilet_Light_Auto_Off_12 (Toilet Light Auto Off) - Successfully created rule
+2026-01-21 06:24:00,391 - INFO -   [API] Created new rule: toilet_Toilet_Fan_Auto_On_13
+2026-01-21 06:24:00,392 - INFO - [RULE] Created: toilet_Toilet_Fan_Auto_On_13 (Toilet Fan Auto On) - Successfully created rule
+2026-01-21 06:24:00,396 - INFO -   [API] Created new rule: toilet_Toilet_Fan_Auto_Off_14
+2026-01-21 06:24:00,397 - INFO - [RULE] Created: toilet_Toilet_Fan_Auto_Off_14 (Toilet Fan Auto Off) - Successfully created rule
+2026-01-21 06:24:00,402 - INFO -   [API] Created new rule: toilet_Toilet_Warmer_Auto_Off_15
+2026-01-21 06:24:00,403 - INFO - [RULE] Created: toilet_Toilet_Warmer_Auto_Off_15 (Toilet Warmer Auto Off) - Successfully created rule
+2026-01-21 06:24:00,406 - INFO -   [API] Created new rule: toilet_Toilet_Heater_Auto_Off_16
+2026-01-21 06:24:00,407 - INFO - [RULE] Created: toilet_Toilet_Heater_Auto_Off_16 (Toilet Heater Auto Off) - Successfully created rule
+2026-01-21 06:24:00,411 - INFO -   [API] Created new rule: toilet_Remote_Toilet_Warmer_17
+2026-01-21 06:24:00,412 - INFO - [RULE] Created: toilet_Remote_Toilet_Warmer_17 (Remote Toilet Warmer) - Successfully created rule
+2026-01-21 06:24:00,415 - INFO -   [API] Created new rule: general_Sunrise_1
+2026-01-21 06:24:00,415 - INFO - [RULE] Created: general_Sunrise_1 (Sunrise) - Successfully created rule
+2026-01-21 06:24:00,422 - INFO -   [API] Created new rule: general_Sunrise_2
+2026-01-21 06:24:00,423 - INFO - [RULE] Created: general_Sunrise_2 (Sunrise) - Successfully created rule
+2026-01-21 06:24:00,426 - INFO -   [API] Created new rule: room_Front_1
+2026-01-21 06:24:00,426 - INFO - [RULE] Created: room_Front_1 (Front) - Successfully created rule
+2026-01-21 06:24:00,429 - INFO -   [API] Created new rule: room_Master_Left_2
+2026-01-21 06:24:00,430 - INFO - [RULE] Created: room_Master_Left_2 (Master Left) - Successfully created rule
+2026-01-21 06:24:00,433 - INFO -   [API] Created new rule: room_Master_Right_3
+2026-01-21 06:24:00,433 - INFO - [RULE] Created: room_Master_Right_3 (Master Right) - Successfully created rule
+2026-01-21 06:24:00,436 - INFO -   [API] Created new rule: room_Room_1_Left_4
+2026-01-21 06:24:00,437 - INFO - [RULE] Created: room_Room_1_Left_4 (Room 1 Left) - Successfully created rule
+2026-01-21 06:24:00,440 - INFO -   [API] Created new rule: room_Room_1_Right_5
+2026-01-21 06:24:00,443 - INFO - [RULE] Created: room_Room_1_Right_5 (Room 1 Right) - Successfully created rule
+2026-01-21 06:24:00,447 - INFO -   [API] Created new rule: room_Room_2_Left_6
+2026-01-21 06:24:00,448 - INFO - [RULE] Created: room_Room_2_Left_6 (Room 2 Left) - Successfully created rule
+2026-01-21 06:24:00,451 - INFO -   [API] Created new rule: room_Room_2_Right_7
+2026-01-21 06:24:00,452 - INFO - [RULE] Created: room_Room_2_Right_7 (Room 2 Right) - Successfully created rule
+2026-01-21 06:24:00,456 - INFO -   [API] Created new rule: away_Away_On_1
+2026-01-21 06:24:00,457 - INFO - [RULE] Created: away_Away_On_1 (Away On) - Successfully created rule
+2026-01-21 06:24:00,461 - INFO -   [API] Created new rule: away_Away_Off_2
+2026-01-21 06:24:00,461 - INFO - [RULE] Created: away_Away_Off_2 (Away Off) - Successfully created rule
+2026-01-21 06:24:00,465 - INFO -   [API] Created new rule: off_All_Off_1
+2026-01-21 06:24:00,466 - INFO - [RULE] Created: off_All_Off_1 (All Off) - Successfully created rule
+2026-01-21 06:24:00,470 - INFO -   [API] Created new rule: off_Any_Activity_2
+2026-01-21 06:24:00,471 - INFO - [RULE] Created: off_Any_Activity_2 (Any Activity) - Successfully created rule
+2026-01-21 06:24:00,475 - INFO -   [API] Created new rule: off_Public_Off_3
+2026-01-21 06:24:00,476 - INFO - [RULE] Created: off_Public_Off_3 (Public Off) - Successfully created rule
+2026-01-21 06:24:00,479 - INFO -   [API] Created new rule: off_Living_AC_Off_4
+2026-01-21 06:24:00,480 - INFO - [RULE] Created: off_Living_AC_Off_4 (Living AC Off) - Successfully created rule
+2026-01-21 06:24:00,483 - INFO -   [API] Created new rule: off_Living_TV_Off_5
+2026-01-21 06:24:00,484 - INFO - [RULE] Created: off_Living_TV_Off_5 (Living TV Off) - Successfully created rule
+2026-01-21 06:24:00,487 - INFO -   [API] Created new rule: corridor_Corridor_Light_on_manually_1
+2026-01-21 06:24:00,488 - INFO - [RULE] Created: corridor_Corridor_Light_on_manually_1 (Corridor Light on manually) - Successfully created rule
+2026-01-21 06:24:00,491 - INFO -   [API] Created new rule: corridor_Corridor_Light_off_2
+2026-01-21 06:24:00,492 - INFO - [RULE] Created: corridor_Corridor_Light_off_2 (Corridor Light off) - Successfully created rule
+2026-01-21 06:24:00,497 - INFO -   [API] Created new rule: corridor_Corridor_Auto_3
+2026-01-21 06:24:00,498 - INFO - [RULE] Created: corridor_Corridor_Auto_3 (Corridor Auto) - Successfully created rule
+2026-01-21 06:24:00,502 - INFO -   [API] Created new rule: corridor_Corridor_Auto_Off_4
+2026-01-21 06:24:00,502 - INFO - [RULE] Created: corridor_Corridor_Auto_Off_4 (Corridor Auto Off) - Successfully created rule
+2026-01-21 06:24:00,506 - INFO -   [API] Created new rule: corridor_Corridor_Light_Auto_Off_5
+2026-01-21 06:24:00,507 - INFO - [RULE] Created: corridor_Corridor_Light_Auto_Off_5 (Corridor Light Auto Off) - Successfully created rule
+2026-01-21 06:24:00,507 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:24:00,508 - INFO - Execution completed at 2026-01-21 06:24:00.508097
+2026-01-21 06:24:00,508 - INFO - Total duration: 147.63 seconds
+2026-01-21 06:24:00,509 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:24:00,509 - INFO - Items Created: 31
+2026-01-21 06:24:00,509 - INFO - Items Updated: 7
+2026-01-21 06:24:00,509 - INFO - Rules Created: 38
+2026-01-21 06:24:00,509 - INFO - Rules Skipped: 0
+2026-01-21 06:24:00,510 - INFO - Bindings Installed: 1
+2026-01-21 06:24:00,510 - INFO - Bindings Failed: 0
+2026-01-21 06:24:00,510 - INFO - Bindings Not Installable: 1
+2026-01-21 06:24:00,510 - INFO - Errors: 3
+2026-01-21 06:24:00,510 - INFO - Success Rate: 96.15%
+2026-01-21 06:24:00,510 - INFO - 
+All logs saved to: shared_data/20260121_062132_gemini_my-openhab-config-master_3
+2026-01-21 06:24:00,511 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_062132_gemini_my-openhab-config-master_3/complete.txt

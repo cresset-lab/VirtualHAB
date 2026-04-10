@@ -1,0 +1,89 @@
+2026-01-21 06:17:32,114 - INFO - Execution started at 2026-01-21 06:17:32.114059
+2026-01-21 06:17:32,114 - INFO - Output directory: shared_data/20260121_061732_gemini_my-openHAB-config-master_2
+2026-01-21 06:17:32,114 - INFO - Output directory: shared_data/20260121_061732_gemini_my-openHAB-config-master_2
+2026-01-21 06:17:32,114 - INFO - === Experiment Configuration ===
+2026-01-21 06:17:32,115 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:17:32,115 - INFO - USE_GEMINI: True
+2026-01-21 06:17:32,115 - INFO - ================================
+2026-01-21 06:17:32,115 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:17:32,115 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:17:32,117 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:17:35,120 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:17:38,161 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:17:41,212 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:17:44,230 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:17:47,262 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:17:50,275 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:17:53,282 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:17:56,303 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:17:59,318 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:02,395 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:05,410 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:08,425 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:11,447 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:14,461 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:17,476 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:20,493 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:23,519 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:26,532 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:29,545 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:32,554 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 06:18:32,554 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:18:32,555 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:18:32,555 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:18:32,555 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:18:32,595 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:18:32,595 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-21 06:18:32,603 - INFO -   [DELETED] Rule: mb-connect_Call_mbconnect_python_script_with_data_arg_1
+2026-01-21 06:18:32,608 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:18:32,608 - INFO - Deleted 1 rules, failed 1.
+2026-01-21 06:18:32,608 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:18:32,608 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:18:32,613 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:18:32,613 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 06:18:32,613 - INFO - No items to delete.
+2026-01-21 06:18:32,613 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:18:32,614 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 06:18:32,614 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 06:18:40,903 - INFO - [Extraction Complete] Found 1 items
+2026-01-21 06:18:40,903 - INFO - 
+--- Creating 1 Items ---
+2026-01-21 06:18:40,963 - INFO - [API] Created new item: MarksLampe2
+2026-01-21 06:18:40,964 - INFO - [ITEM] Created: MarksLampe2 (Switch) - Successfully created item
+2026-01-21 06:18:40,964 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:18:40,965 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 06:18:40,965 - INFO -   - telegram: Telegram actions (in 1 file(s))
+2026-01-21 06:18:40,965 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:18:40,970 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-21 06:18:40,971 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-21 06:18:40,971 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-21 06:18:40,972 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 06:18:40,988 - INFO -   [API] Created new rule: telegram_Send_telegram_with_Fixed_Message_1
+2026-01-21 06:18:40,989 - INFO - [RULE] Created: telegram_Send_telegram_with_Fixed_Message_1 (Send telegram with Fixed Message) - Successfully created rule
+2026-01-21 06:18:40,989 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:18:40,990 - INFO - Execution completed at 2026-01-21 06:18:40.990115
+2026-01-21 06:18:40,990 - INFO - Total duration: 68.88 seconds
+2026-01-21 06:18:40,990 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:18:40,990 - INFO - Items Created: 1
+2026-01-21 06:18:40,990 - INFO - Items Updated: 0
+2026-01-21 06:18:40,991 - INFO - Rules Created: 1
+2026-01-21 06:18:40,991 - INFO - Rules Skipped: 0
+2026-01-21 06:18:40,991 - INFO - Bindings Installed: 1
+2026-01-21 06:18:40,991 - INFO - Bindings Failed: 0
+2026-01-21 06:18:40,991 - INFO - Bindings Not Installable: 0
+2026-01-21 06:18:40,991 - INFO - Errors: 2
+2026-01-21 06:18:40,991 - INFO - Success Rate: 33.33%
+2026-01-21 06:18:40,991 - INFO - 
+All logs saved to: shared_data/20260121_061732_gemini_my-openHAB-config-master_2
+2026-01-21 06:18:40,992 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_061732_gemini_my-openHAB-config-master_2/complete.txt

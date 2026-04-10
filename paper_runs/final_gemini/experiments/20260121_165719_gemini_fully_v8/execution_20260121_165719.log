@@ -1,0 +1,940 @@
+2026-01-21 16:57:19,588 - INFO - Execution started at 2026-01-21 16:57:19.588038
+2026-01-21 16:57:19,588 - INFO - Output directory: shared_data/20260121_165719_gemini_fully_v8
+2026-01-21 16:57:19,588 - INFO - Output directory: shared_data/20260121_165719_gemini_fully_v8
+2026-01-21 16:57:19,588 - INFO - === Experiment Configuration ===
+2026-01-21 16:57:19,588 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 16:57:19,588 - INFO - USE_GEMINI: True
+2026-01-21 16:57:19,589 - INFO - ================================
+2026-01-21 16:57:19,589 - INFO - Waiting for OpenHAB to start...
+2026-01-21 16:57:19,589 - INFO - Waiting for OpenHAB to start...
+2026-01-21 16:57:19,591 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:57:22,593 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:57:25,648 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:57:28,706 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:57:31,758 - INFO - [API] Fetched all items successfully.
+2026-01-21 16:57:31,759 - INFO - Fetched - 571 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 16:57:31,759 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 16:57:31,759 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 16:57:31,759 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 16:57:31,760 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 16:57:31,773 - INFO - [API] Fetched all rules successfully.
+2026-01-21 16:57:31,774 - INFO - [WARN] No filter specified. Deleting all 164 rules.
+2026-01-21 16:57:31,782 - INFO -   [DELETED] Rule: powderroom_set_timer_for_powder_room_1
+2026-01-21 16:57:31,787 - INFO -   [DELETED] Rule: trigger_Basement_Stairs_2x_up_18
+2026-01-21 16:57:31,790 - INFO -   [DELETED] Rule: taster_Unten_hoch_4
+2026-01-21 16:57:31,794 - INFO -   [DELETED] Rule: Keller_Kellerabgangsraum_verlassen_3
+2026-01-21 16:57:31,797 - INFO -   [DELETED] Rule: sunrise_Sunset_Rule_2
+2026-01-21 16:57:31,800 - INFO -   [DELETED] Rule: Garten_Garagenstrahler_an_27
+2026-01-21 16:57:31,802 - INFO -   [DELETED] Rule: Empore_Empore_Init_virtual_Items_1
+2026-01-21 16:57:31,805 - INFO -   [DELETED] Rule: Garage_Aussenlicht_AusTimer_2
+2026-01-21 16:57:31,808 - INFO -   [DELETED] Rule: garage_frontdoordon_15
+2026-01-21 16:57:31,810 - INFO -   [DELETED] Rule: taster_Alles_hoch_7
+2026-01-21 16:57:31,813 - INFO -   [DELETED] Rule: taster_Oben_hoch_6
+2026-01-21 16:57:31,815 - INFO -   [DELETED] Rule: Steuerung_Sonnenuntergang_9
+2026-01-21 16:57:31,818 - INFO -   [DELETED] Rule: Steuerung_Morgenschaltung_Sonnenaufgang_Wochenende_3
+2026-01-21 16:57:31,820 - INFO -   [DELETED] Rule: virtual_Backyard_lights_off_11
+2026-01-21 16:57:31,823 - INFO -   [DELETED] Rule: Garten_Drainageschwimmer_an_angeschlagen_16
+2026-01-21 16:57:31,825 - INFO -   [DELETED] Rule: masterfan_homekit_sync__master_fan__real_to_virtual_off_4
+2026-01-21 16:57:31,827 - INFO -   [DELETED] Rule: garage_frontdoordoff_16
+2026-01-21 16:57:31,829 - INFO -   [DELETED] Rule: awning_close_awning_1
+2026-01-21 16:57:31,832 - INFO -   [DELETED] Rule: Lueftung_Lueftung_Waschkeller_10
+2026-01-21 16:57:31,834 - INFO -   [DELETED] Rule: taster_Wohnzimmer_11
+2026-01-21 16:57:31,836 - INFO -   [DELETED] Rule: Lueftung_Fenster_offen__13
+2026-01-21 16:57:31,838 - INFO -   [DELETED] Rule: Lueftung_Lueftung_Init_virtual_Items_1
+2026-01-21 16:57:31,840 - INFO -   [DELETED] Rule: Garten_Landroid_ist_zurueck_26
+2026-01-21 16:57:31,842 - INFO -   [DELETED] Rule: Garage_Aussenlicht_wieder_aus_3
+2026-01-21 16:57:31,844 - INFO -   [DELETED] Rule: Garten_Regen_Ansagen_Reset_4
+2026-01-21 16:57:31,846 - INFO -   [DELETED] Rule: Keller_Kellerkuehlschrank_aktivieren_12
+2026-01-21 16:57:31,848 - INFO -   [DELETED] Rule: garage_Mike_Garage__sync_as_needed_17
+2026-01-21 16:57:31,850 - INFO -   [DELETED] Rule: Keller_Waschkeller_Ventilator_wieder_aus_16
+2026-01-21 16:57:31,852 - INFO -   [DELETED] Rule: Lueftung_Lueftung_temporaer_abstellen_um_Geruchsbelaestigung_durch_Kamine_vorzubeugen_7
+2026-01-21 16:57:31,854 - INFO -   [DELETED] Rule: Sonnenschutz_Sonnenschutz_implementieren_3
+2026-01-21 16:57:31,856 - INFO -   [DELETED] Rule: Szenen_Szene_100_TV_3
+2026-01-21 16:57:31,858 - INFO -   [DELETED] Rule: amazon_front_door_closed_2
+2026-01-21 16:57:31,860 - INFO -   [DELETED] Rule: taster_Unten_runter_3
+2026-01-21 16:57:31,863 - INFO -   [DELETED] Rule: xmas_Christmas_Lights___off_1
+2026-01-21 16:57:31,866 - INFO -   [DELETED] Rule: trigger_Going_to_bed__3_clicks_15
+2026-01-21 16:57:31,869 - INFO -   [DELETED] Rule: virtual_Playroom_lights_off_6
+2026-01-21 16:57:31,871 - INFO -   [DELETED] Rule: Steuerung_Rolladen_passend_zur_Szene_setzen_10
+2026-01-21 16:57:31,872 - INFO -   [DELETED] Rule: trigger_TV_Room_full_bright_13
+2026-01-21 16:57:31,874 - INFO -   [DELETED] Rule: garage_frontdoorcoff_14
+2026-01-21 16:57:31,876 - INFO -   [DELETED] Rule: Keller_Waschmaschine_ausgeraeumt__23
+2026-01-21 16:57:31,878 - INFO -   [DELETED] Rule: garage_Garage_Sensor__Mike_1
+2026-01-21 16:57:31,880 - INFO -   [DELETED] Rule: trigger_Outside_lights__off_1
+2026-01-21 16:57:31,881 - INFO -   [DELETED] Rule: powderroom_cancel_powder_room_timer_if_running_2
+2026-01-21 16:57:31,883 - INFO -   [DELETED] Rule: Kueche_Kueche_Deckenstrip_und_Haengeschrank_Nachlauf_5
+2026-01-21 16:57:31,887 - INFO -   [DELETED] Rule: taster_unten_List_12
+2026-01-21 16:57:31,890 - INFO -   [DELETED] Rule: Bianca_Heizung_Bianca_abstellen_bei_Tueroeffnung_2
+2026-01-21 16:57:31,895 - INFO -   [DELETED] Rule: virtual_Hallway_lights_on_7
+2026-01-21 16:57:31,897 - INFO -   [DELETED] Rule: trigger_Basement_Stairs_Command_Button_16
+2026-01-21 16:57:31,899 - INFO -   [DELETED] Rule: trigger_Landscape_light_On_9
+2026-01-21 16:57:31,901 - INFO -   [DELETED] Rule: Garten_Landroid_startet_selbst_25
+2026-01-21 16:57:31,903 - INFO -   [DELETED] Rule: Garten_Garten_Terrassenbeleuchtung_kurze_Seite_wieder_aus_9
+2026-01-21 16:57:31,905 - INFO -   [DELETED] Rule: virtual_School_day_moring_scene_rule_1
+2026-01-21 16:57:31,907 - INFO -   [DELETED] Rule: Init_Init_virtual_Items_1
+2026-01-21 16:57:31,909 - INFO -   [DELETED] Rule: washingmachine_WashingMachine_cycle_finished_2
+2026-01-21 16:57:31,911 - INFO -   [DELETED] Rule: taster_oben_Licht_an_9
+2026-01-21 16:57:31,914 - INFO -   [DELETED] Rule: trigger_pool_heater_notify_11
+2026-01-21 16:57:31,916 - INFO -   [DELETED] Rule: poolHeaterTimer_HeaterTimer_2
+2026-01-21 16:57:31,918 - INFO -   [DELETED] Rule: garage_diane_garage_virtual_turned_off_7
+2026-01-21 16:57:31,920 - INFO -   [DELETED] Rule: awning_homekit_sync__in_3
+2026-01-21 16:57:31,921 - INFO -   [DELETED] Rule: taster_Wohnzimmer_runter_1
+2026-01-21 16:57:31,923 - INFO -   [DELETED] Rule: trigger_sync_living_room_lamps_10
+2026-01-21 16:57:31,925 - INFO -   [DELETED] Rule: astro_sunrise_3
+2026-01-21 16:57:31,927 - INFO -   [DELETED] Rule: trigger_TV_Room_all_off_14
+2026-01-21 16:57:31,929 - INFO -   [DELETED] Rule: Keller_Keller_Initialisierung_1
+2026-01-21 16:57:31,931 - INFO -   [DELETED] Rule: Diele_Helligkeit_Diele_setzen_5
+2026-01-21 16:57:31,932 - INFO -   [DELETED] Rule: poolHeaterTimer_CaptureHeaterStateChangedToOff_1
+2026-01-21 16:57:31,934 - INFO -   [DELETED] Rule: trigger_730am_Off_6
+2026-01-21 16:57:31,935 - INFO -   [DELETED] Rule: washingmachine_WashingMachine_cycle_complete_1
+2026-01-21 16:57:31,937 - INFO -   [DELETED] Rule: poolstatus_Pool_Status_Rule_1
+2026-01-21 16:57:31,939 - INFO -   [DELETED] Rule: Steuerung_Morgenschaltung_Sonnenaufgang_wochentags_2
+2026-01-21 16:57:31,941 - INFO -   [DELETED] Rule: Bad_Bad_verlassen_3
+2026-01-21 16:57:31,944 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_FBH_morgens_vorwaermen_10
+2026-01-21 16:57:31,946 - INFO -   [DELETED] Rule: Garten_Es_regnet_2
+2026-01-21 16:57:31,948 - INFO -   [DELETED] Rule: trigger_Basement_Stairs_2x_down_17
+2026-01-21 16:57:31,951 - INFO -   [DELETED] Rule: outside_Outside_lights_15_min_timer_1
+2026-01-21 16:57:31,953 - INFO -   [DELETED] Rule: debug_DebugDisabled_2
+2026-01-21 16:57:31,955 - INFO -   [DELETED] Rule: garage_Garage_Sensor__Diane_closed_6
+2026-01-21 16:57:31,957 - INFO -   [DELETED] Rule: laundryroom_cancel_laundry_timer_if_running_2
+2026-01-21 16:57:31,959 - INFO -   [DELETED] Rule: Wohnen-Essen_Saeule_dreifach_5
+2026-01-21 16:57:31,961 - INFO -   [DELETED] Rule: xmas_Christmas_Lights__on_2
+2026-01-21 16:57:31,963 - INFO -   [DELETED] Rule: trigger_TV_Room_all_on_12
+2026-01-21 16:57:31,965 - INFO -   [DELETED] Rule: trigger_pool_heater__off_2
+2026-01-21 16:57:31,967 - INFO -   [DELETED] Rule: astro_Civil_Dawn_4
+2026-01-21 16:57:31,970 - INFO -   [DELETED] Rule: garage_9pm_close_garages_19
+2026-01-21 16:57:31,971 - INFO -   [DELETED] Rule: garage_testswitchdianeon_9
+2026-01-21 16:57:31,973 - INFO -   [DELETED] Rule: Szenen_AlexaSzenen_An_7
+2026-01-21 16:57:31,975 - INFO -   [DELETED] Rule: virtual_Starting_Work_Rule_2
+2026-01-21 16:57:31,977 - INFO -   [DELETED] Rule: laundryroom_set_timer_for_laundry_room_1
+2026-01-21 16:57:31,979 - INFO -   [DELETED] Rule: Lueftung_Lueftung_temporaer_drosseln_6
+2026-01-21 16:57:31,981 - INFO -   [DELETED] Rule: astro_OpenHAB_system_started__astro_1
+2026-01-21 16:57:31,982 - INFO -   [DELETED] Rule: Lueftung_Lueftung_Bianca_wieder_anstellen_5
+2026-01-21 16:57:31,984 - INFO -   [DELETED] Rule: Steuerung_Rolladenschaltung_5
+2026-01-21 16:57:31,986 - INFO -   [DELETED] Rule: trigger_11pm_Off_4
+2026-01-21 16:57:31,987 - INFO -   [DELETED] Rule: Wohnen-Essen_TV_an__aus_7
+2026-01-21 16:57:31,989 - INFO -   [DELETED] Rule: masterfan_homekit_sync__master_fan__virtual_to_real_on_1
+2026-01-21 16:57:31,991 - INFO -   [DELETED] Rule: awning_homekit_sync__out_2
+2026-01-21 16:57:31,992 - INFO -   [DELETED] Rule: Steuerung_CoronaHomeofficeTage_21
+2026-01-21 16:57:31,994 - INFO -   [DELETED] Rule: Diele_geklingelt_6
+2026-01-21 16:57:31,996 - INFO -   [DELETED] Rule: Keller_Kabuff_ausschalten_9
+2026-01-21 16:57:31,998 - INFO -   [DELETED] Rule: trigger_bathroom_Foyer__Summer_7
+2026-01-21 16:57:31,999 - INFO -   [DELETED] Rule: masterfan_homekit_sync__master_fan__virtual_to_real_off_2
+2026-01-21 16:57:32,001 - INFO -   [DELETED] Rule: virtual_Front_Door_E_ON__all_off_9
+2026-01-21 16:57:32,004 - INFO -   [DELETED] Rule: garage_testswitchdianeoff_10
+2026-01-21 16:57:32,005 - INFO -   [DELETED] Rule: trigger_bathroom_Foyer__Winter_8
+2026-01-21 16:57:32,007 - INFO -   [DELETED] Rule: amazon_front_door_open_1
+2026-01-21 16:57:32,009 - INFO -   [DELETED] Rule: door_Front_Door_Open_1
+2026-01-21 16:57:32,010 - INFO -   [DELETED] Rule: astro_Civil_Dusk_6
+2026-01-21 16:57:32,012 - INFO -   [DELETED] Rule: debug_DebugEnabled_1
+2026-01-21 16:57:32,014 - INFO -   [DELETED] Rule: astro_Update_NightState_2
+2026-01-21 16:57:32,015 - INFO -   [DELETED] Rule: sunrise_Sunrise_Rule_1
+2026-01-21 16:57:32,017 - INFO -   [DELETED] Rule: masterfan_homekit_sync__master_fan__real_to_virtual_on_3
+2026-01-21 16:57:32,019 - INFO -   [DELETED] Rule: taster_Wohnzimmer_hoch_2
+2026-01-21 16:57:32,021 - INFO -   [DELETED] Rule: garage_mike_garage_virtual_turned_off_3
+2026-01-21 16:57:32,023 - INFO -   [DELETED] Rule: taster_Oben_runter_5
+2026-01-21 16:57:32,025 - INFO -   [DELETED] Rule: garage_mike_garage_virtual_turned_on_4
+2026-01-21 16:57:32,027 - INFO -   [DELETED] Rule: taster_oben_Licht_aus_10
+2026-01-21 16:57:32,029 - INFO -   [DELETED] Rule: virtual_Hallway_lights_off_8
+2026-01-21 16:57:32,031 - INFO -   [DELETED] Rule: virtual_Basement_Off_4
+2026-01-21 16:57:32,033 - INFO -   [DELETED] Rule: Heizung_Heizungsnachtschaltung_an_2_21
+2026-01-21 16:57:32,035 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_nachmittags_an_Markus_19
+2026-01-21 16:57:32,036 - INFO -   [DELETED] Rule: Bad_Badtuer_innen_einfach_gedrueckt_5
+2026-01-21 16:57:32,038 - INFO -   [DELETED] Rule: landscape_Landscape_Lights_off_during_day_1
+2026-01-21 16:57:32,040 - INFO -   [DELETED] Rule: Wohnen-Essen_Init_virtual_Items_1
+2026-01-21 16:57:32,043 - INFO -   [DELETED] Rule: laundryroom_set_timer_for_freezer_room_3
+2026-01-21 16:57:32,045 - INFO -   [DELETED] Rule: voice_VoiceControl_1
+2026-01-21 16:57:32,047 - INFO -   [DELETED] Rule: Kueche_Kueche_Deckenstrip_einschalten_4
+2026-01-21 16:57:32,049 - INFO -   [DELETED] Rule: garage_testswitchmikeon_11
+2026-01-21 16:57:32,051 - INFO -   [DELETED] Rule: Praesenz_Update_Bianca_daheim_2
+2026-01-21 16:57:32,052 - INFO -   [DELETED] Rule: Steuerung_Markus_aufgestanden_17
+2026-01-21 16:57:32,054 - INFO -   [DELETED] Rule: trigger_1159pm_Off_3
+2026-01-21 16:57:32,055 - INFO -   [DELETED] Rule: garage_Diane_Garage__sync_as_needed_18
+2026-01-21 16:57:32,057 - INFO -   [DELETED] Rule: Keller_Ventilator_fuer_Luftfeuchtigkeit_19
+2026-01-21 16:57:32,059 - INFO -   [DELETED] Rule: garage_diane_garage_virtual_turned_on_8
+2026-01-21 16:57:32,060 - INFO -   [DELETED] Rule: Garten_Landroid_Befehl_17
+2026-01-21 16:57:32,063 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 16:57:32,064 - INFO -   [DELETED] Rule: Steuerung_Tagschaltung_8
+2026-01-21 16:57:32,066 - INFO -   [DELETED] Rule: Bianca_Rolladen_Bianca_oeffnen_bei_Tueroeffnung_1
+2026-01-21 16:57:32,068 - INFO -   [DELETED] Rule: garage_frontdoorcon_13
+2026-01-21 16:57:32,069 - INFO -   [DELETED] Rule: Bianca_Bianca_Nachlauf_5
+2026-01-21 16:57:32,071 - INFO -   [DELETED] Rule: garage_Garage_Sensor__Mike_closed_2
+2026-01-21 16:57:32,072 - INFO -   [DELETED] Rule: Praesenz_Coming_home_8
+2026-01-21 16:57:32,074 - INFO -   [DELETED] Rule: Dachboden_Dachboden_Licht_an_1
+2026-01-21 16:57:32,076 - INFO -   [DELETED] Rule: virtual_Bedtime_Rule_3
+2026-01-21 16:57:32,077 - INFO -   [DELETED] Rule: laundryroom_cancel_freezer_timer_if_running_4
+2026-01-21 16:57:32,079 - INFO -   [DELETED] Rule: garage_testswitchmikeoff_12
+2026-01-21 16:57:32,081 - INFO -   [DELETED] Rule: Empore_Emporenschalter_Einfachdruck_neu_2
+2026-01-21 16:57:32,083 - INFO -   [DELETED] Rule: virtual_Playroom_lights_on_5
+2026-01-21 16:57:32,084 - INFO -   [DELETED] Rule: trigger_1030pm_off_5
+2026-01-21 16:57:32,091 - INFO -   [DELETED] Rule: Garten_Garten_Terrassenbeleuchtung_lange_Seite_wieder_aus_12
+2026-01-21 16:57:32,093 - INFO -   [DELETED] Rule: Keller_ELW_Aussentuer_geschlossen_14
+2026-01-21 16:57:32,095 - INFO -   [DELETED] Rule: Wohnen-Essen_TV_Szene_anaus_3
+2026-01-21 16:57:32,096 - INFO -   [DELETED] Rule: WC_WC_Licht_aus_3
+2026-01-21 16:57:32,098 - INFO -   [DELETED] Rule: astro_sunset_5
+2026-01-21 16:57:32,100 - INFO -   [DELETED] Rule: Garten_Garten_Terrassenbeleuchtung_kurze_Seite_TimerAus_8
+2026-01-21 16:57:32,101 - INFO -   [DELETED] Rule: Szenen_Szene_3_abends_4
+2026-01-21 16:57:32,103 - INFO -   [DELETED] Rule: taster_Alles_runter_8
+2026-01-21 16:57:32,104 - INFO -   [DELETED] Rule: Garage_Garageninnenlicht_an_5
+2026-01-21 16:57:32,106 - INFO -   [DELETED] Rule: Bad_Badtuer_innen_dreifach_gedrueckt_7
+2026-01-21 16:57:32,108 - INFO -   [DELETED] Rule: Heizung_Heizungsurlaubsschaltung_beendet_9
+2026-01-21 16:57:32,109 - INFO -   [DELETED] Rule: garage_Garage_Sensor__Diane_5
+2026-01-21 16:57:32,111 - INFO -   [DELETED] Rule: Steuerung_Kinder_sind_aufgestanden_18
+2026-01-21 16:57:32,114 - INFO -   [DELETED] Rule: virtual_Backyard_lights_on_10
+2026-01-21 16:57:32,117 - INFO -   [DELETED] Rule: Steuerung_Bianca_aufgestanden_16
+2026-01-21 16:57:32,120 - INFO -   [DELETED] Rule: Garten_Garagenstrahler_AusTimer_28
+2026-01-21 16:57:32,120 - INFO - Deleted 163 rules, failed 1.
+2026-01-21 16:57:32,120 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 16:57:32,121 - INFO - 
+--- Deleting All Items ---
+2026-01-21 16:57:32,143 - INFO - [API] Fetched all items successfully.
+2026-01-21 16:57:32,144 - INFO - [WARN] No filter specified. Deleting all 571 items.
+2026-01-21 16:57:32,146 - INFO -   [DELETED] Item: EG_Wohnen_alt_Kontakt
+2026-01-21 16:57:32,148 - INFO -   [DELETED] Item: Blauwert_Wohnen
+2026-01-21 16:57:32,150 - INFO -   [DELETED] Item: EG_Diele_Auge
+2026-01-21 16:57:32,152 - INFO -   [DELETED] Item: Auge2_Korrektur
+2026-01-21 16:57:32,153 - INFO -   [DELETED] Item: Insel_Leuchtstaerke
+2026-01-21 16:57:32,155 - INFO -   [DELETED] Item: LandroidTorTimer
+2026-01-21 16:57:32,156 - INFO -   [DELETED] Item: JalousieKuecheDown
+2026-01-21 16:57:32,157 - INFO -   [DELETED] Item: tags
+2026-01-21 16:57:32,159 - INFO -   [DELETED] Item: Outside_Lights
+2026-01-21 16:57:32,160 - INFO -   [DELETED] Item: hsbValue
+2026-01-21 16:57:32,162 - INFO -   [DELETED] Item: Waschkeller_Lueftungsbedarf
+2026-01-21 16:57:32,164 - INFO -   [DELETED] Item: Bianca_owntracks_Talle
+2026-01-21 16:57:32,165 - INFO -   [DELETED] Item: Kuehlbedarf_Kellerkuehlschrank
+2026-01-21 16:57:32,167 - INFO -   [DELETED] Item: K_Treppe
+2026-01-21 16:57:32,168 - INFO -   [DELETED] Item: TasterObenOn
+2026-01-21 16:57:32,170 - INFO -   [DELETED] Item: Hombot_Pause
+2026-01-21 16:57:32,172 - INFO -   [DELETED] Item: K_WC_Thermo_Modus
+2026-01-21 16:57:32,174 - INFO -   [DELETED] Item: Rasenmaeher
+2026-01-21 16:57:32,176 - INFO -   [DELETED] Item: Stosslueftung_Dauer
+2026-01-21 16:57:32,180 - INFO -   [DELETED] Item: DiningRoomMain
+2026-01-21 16:57:32,182 - INFO -   [DELETED] Item: Drainagepumpe_alter_Zustand
+2026-01-21 16:57:32,184 - INFO -   [DELETED] Item: EG_Wohnen_Iris1_Farbe
+2026-01-21 16:57:32,186 - INFO -   [DELETED] Item: Soll_Temp_Diele
+2026-01-21 16:57:32,188 - INFO -   [DELETED] Item: MikeGarage
+2026-01-21 16:57:32,190 - INFO -   [DELETED] Item: Kabuff_Nachlauf
+2026-01-21 16:57:32,192 - INFO -   [DELETED] Item: Terrassenbeleuchtung_Nachlauf
+2026-01-21 16:57:32,194 - INFO -   [DELETED] Item: EG_Kuechenlichter_Insel
+2026-01-21 16:57:32,196 - INFO -   [DELETED] Item: EG_Kueche_Fenster_Kontakt
+2026-01-21 16:57:32,197 - INFO -   [DELETED] Item: LichtBuero
+2026-01-21 16:57:32,199 - INFO -   [DELETED] Item: RegenTimer
+2026-01-21 16:57:32,201 - INFO -   [DELETED] Item: Waschmaschine_Status
+2026-01-21 16:57:32,202 - INFO -   [DELETED] Item: OG_Lutz_Thermo_Modus
+2026-01-21 16:57:32,204 - INFO -   [DELETED] Item: TVRoomAccent
+2026-01-21 16:57:32,206 - INFO -   [DELETED] Item: EG_Diele_Auge_Lux
+2026-01-21 16:57:32,207 - INFO -   [DELETED] Item: Awning2
+2026-01-21 16:57:32,209 - INFO -   [DELETED] Item: Drainagepumpe_Intervall
+2026-01-21 16:57:32,210 - INFO -   [DELETED] Item: K_Waschkeller_Decke
+2026-01-21 16:57:32,212 - INFO -   [DELETED] Item: SunriseTime
+2026-01-21 16:57:32,214 - INFO -   [DELETED] Item: HomBot_Pause
+2026-01-21 16:57:32,216 - INFO -   [DELETED] Item: Master_Diane
+2026-01-21 16:57:32,217 - INFO -   [DELETED] Item: Treppe_Kino
+2026-01-21 16:57:32,219 - INFO -   [DELETED] Item: normaleGutenMorgenAnsage
+2026-01-21 16:57:32,221 - INFO -   [DELETED] Item: Lautstaerke_Klingel
+2026-01-21 16:57:32,223 - INFO -   [DELETED] Item: TempTerrasseRohwerte
+2026-01-21 16:57:32,225 - INFO -   [DELETED] Item: JalousieAnnikaUp
+2026-01-21 16:57:32,227 - INFO -   [DELETED] Item: mobil_Zwischenstecker7
+2026-01-21 16:57:32,229 - INFO -   [DELETED] Item: Korrektur_direkte_Sonne
+2026-01-21 16:57:32,231 - INFO -   [DELETED] Item: Garten_Auge_Temp_roh
+2026-01-21 16:57:32,233 - INFO -   [DELETED] Item: Lutz_owntracks_Schule
+2026-01-21 16:57:32,235 - INFO -   [DELETED] Item: OG_Markus_Thermo_Soll
+2026-01-21 16:57:32,236 - INFO -   [DELETED] Item: Rollaedenstatus
+2026-01-21 16:57:32,238 - INFO -   [DELETED] Item: OG_Markus_Auge
+2026-01-21 16:57:32,240 - INFO -   [DELETED] Item: EG_Wohnen_Decke_Krone
+2026-01-21 16:57:32,241 - INFO -   [DELETED] Item: LichtSchlafzimmer
+2026-01-21 16:57:32,243 - INFO -   [DELETED] Item: OG_Lutz_Auge
+2026-01-21 16:57:32,245 - INFO -   [DELETED] Item: EG_Essen_Rolladen
+2026-01-21 16:57:32,248 - INFO -   [DELETED] Item: Nacht_Nachlauf
+2026-01-21 16:57:32,250 - INFO -   [DELETED] Item: TasterFlurEG
+2026-01-21 16:57:32,252 - INFO -   [DELETED] Item: TasterObenOff
+2026-01-21 16:57:32,254 - INFO -   [DELETED] Item: Markus_owntracks_daheim
+2026-01-21 16:57:32,255 - INFO -   [DELETED] Item: Landroid_Status
+2026-01-21 16:57:32,257 - INFO -   [DELETED] Item: EG_Treppe_W
+2026-01-21 16:57:32,259 - INFO -   [DELETED] Item: D_Dachboden_Treppe_Kontakt
+2026-01-21 16:57:32,260 - INFO -   [DELETED] Item: Garage_Aussenlampe
+2026-01-21 16:57:32,262 - INFO -   [DELETED] Item: EWT_Kuehlung
+2026-01-21 16:57:32,264 - INFO -   [DELETED] Item: Schwellwert_min_Temperatur_Waschkeller
+2026-01-21 16:57:32,265 - INFO -   [DELETED] Item: EG_Essen_FBH_links
+2026-01-21 16:57:32,267 - INFO -   [DELETED] Item: Innentemp_Hysterese_Sonnenschutz
+2026-01-21 16:57:32,269 - INFO -   [DELETED] Item: Ist_Temp_Bianca
+2026-01-21 16:57:32,270 - INFO -   [DELETED] Item: TVRoomFireplace
+2026-01-21 16:57:32,272 - INFO -   [DELETED] Item: Regen
+2026-01-21 16:57:32,273 - INFO -   [DELETED] Item: heute_Regenmenge
+2026-01-21 16:57:32,275 - INFO -   [DELETED] Item: Waschmaschine_Modus_STANDBY
+2026-01-21 16:57:32,276 - INFO -   [DELETED] Item: Kueche_Haengeschrank_Nachlauf
+2026-01-21 16:57:32,278 - INFO -   [DELETED] Item: JalousieWohnzimmerKleinUp
+2026-01-21 16:57:32,279 - INFO -   [DELETED] Item: Lux_Grenzwert_Sonnenschutz_mittags_niedrig
+2026-01-21 16:57:32,280 - INFO -   [DELETED] Item: Sauna_Ventilator_Nachlauf
+2026-01-21 16:57:32,286 - INFO -   [DELETED] Item: daheim_Gruppe
+2026-01-21 16:57:32,288 - INFO -   [DELETED] Item: Living_Room_Lamp_Right
+2026-01-21 16:57:32,289 - INFO -   [DELETED] Item: OG_Lutz_Auge_Temp
+2026-01-21 16:57:32,291 - INFO -   [DELETED] Item: TasterWohnzimmerSofaecke
+2026-01-21 16:57:32,292 - INFO -   [DELETED] Item: OG_Tim_Auge_Temp
+2026-01-21 16:57:32,294 - INFO -   [DELETED] Item: Landroid_IP
+2026-01-21 16:57:32,296 - INFO -   [DELETED] Item: Ist_Temp_Essen
+2026-01-21 16:57:32,297 - INFO -   [DELETED] Item: Garten_Kueche_Aussen
+2026-01-21 16:57:32,299 - INFO -   [DELETED] Item: Programm_Regenbogen
+2026-01-21 16:57:32,301 - INFO -   [DELETED] Item: TasterAnnika
+2026-01-21 16:57:32,303 - INFO -   [DELETED] Item: Garage_Timer
+2026-01-21 16:57:32,304 - INFO -   [DELETED] Item: TVcheckInterval
+2026-01-21 16:57:32,306 - INFO -   [DELETED] Item: EG_Diele_Klingel
+2026-01-21 16:57:32,308 - INFO -   [DELETED] Item: Klingellicht_Reset
+2026-01-21 16:57:32,309 - INFO -   [DELETED] Item: AirQualityIndex
+2026-01-21 16:57:32,311 - INFO -   [DELETED] Item: OG_Bad_FBH
+2026-01-21 16:57:32,313 - INFO -   [DELETED] Item: Laundry_Room
+2026-01-21 16:57:32,315 - INFO -   [DELETED] Item: EG_Treppe_RGBW
+2026-01-21 16:57:32,316 - INFO -   [DELETED] Item: EG_Wohnen_Jalousie_links_Lamellen
+2026-01-21 16:57:32,322 - INFO -   [DELETED] Item: WohnraumTueren
+2026-01-21 16:57:32,324 - INFO -   [DELETED] Item: Treppe_Nachlauf
+2026-01-21 16:57:32,326 - INFO -   [DELETED] Item: TasterKueche
+2026-01-21 16:57:32,328 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Essen
+2026-01-21 16:57:32,329 - INFO -   [DELETED] Item: EG_Wohnen_Jalousie_Mitte
+2026-01-21 16:57:32,331 - INFO -   [DELETED] Item: Regensensor
+2026-01-21 16:57:32,333 - INFO -   [DELETED] Item: Schwellwert_min_Luftfeuchte_Waschkeller_Winter_statisch
+2026-01-21 16:57:32,335 - INFO -   [DELETED] Item: EG_Wohnen_Jalousie_rechts
+2026-01-21 16:57:32,336 - INFO -   [DELETED] Item: nachts
+2026-01-21 16:57:32,338 - INFO -   [DELETED] Item: OG_Tim_Decke
+2026-01-21 16:57:32,341 - INFO -   [DELETED] Item: Stummschaltung_Lueftung_Bianca
+2026-01-21 16:57:32,344 - INFO -   [DELETED] Item: Szenenschalter_Garage
+2026-01-21 16:57:32,346 - INFO -   [DELETED] Item: Landroid_Request
+2026-01-21 16:57:32,348 - INFO -   [DELETED] Item: Sonnenschutzschaltung
+2026-01-21 16:57:32,350 - INFO -   [DELETED] Item: daheim
+2026-01-21 16:57:32,351 - INFO -   [DELETED] Item: Landroid_Tor_Nachlauf
+2026-01-21 16:57:32,353 - INFO -   [DELETED] Item: Ansage_Ende_Wochenende_statisch
+2026-01-21 16:57:32,355 - INFO -   [DELETED] Item: ZimmerAufraeumenAnsage
+2026-01-21 16:57:32,356 - INFO -   [DELETED] Item: VoiceCommand
+2026-01-21 16:57:32,358 - INFO -   [DELETED] Item: Bianca_owntracks_Elsener
+2026-01-21 16:57:32,360 - INFO -   [DELETED] Item: Durchsagen_Lautstaerke
+2026-01-21 16:57:32,362 - INFO -   [DELETED] Item: telegramAction
+2026-01-21 16:57:32,363 - INFO -   [DELETED] Item: neue_Kuechen_Leuchtstaerke
+2026-01-21 16:57:32,365 - INFO -   [DELETED] Item: EG_Wohnen_Decke1_RGBW
+2026-01-21 16:57:32,367 - INFO -   [DELETED] Item: Waschmaschine_Modus_ACTIVE
+2026-01-21 16:57:32,368 - INFO -   [DELETED] Item: TV_Power
+2026-01-21 16:57:32,370 - INFO -   [DELETED] Item: Garten_Terrasse_lang
+2026-01-21 16:57:32,371 - INFO -   [DELETED] Item: EG_Wohnen_Mitte_re_Kontakt
+2026-01-21 16:57:32,373 - INFO -   [DELETED] Item: Ist_Temp_ELW_WC
+2026-01-21 16:57:32,374 - INFO -   [DELETED] Item: USV_Status
+2026-01-21 16:57:32,376 - INFO -   [DELETED] Item: frontdoorH
+2026-01-21 16:57:32,377 - INFO -   [DELETED] Item: K_Heizung_Pumpe_MK1
+2026-01-21 16:57:32,379 - INFO -   [DELETED] Item: Schwellwert_max_Luftfeuchte_Waschkeller_statisch
+2026-01-21 16:57:32,381 - INFO -   [DELETED] Item: EG_Kueche_Auge_Temp
+2026-01-21 16:57:32,382 - INFO -   [DELETED] Item: TasterUnten
+2026-01-21 16:57:32,384 - INFO -   [DELETED] Item: JalousieWohnzimmerTuerUp
+2026-01-21 16:57:32,385 - INFO -   [DELETED] Item: OG_Lutz_Thermo_Soll
+2026-01-21 16:57:32,387 - INFO -   [DELETED] Item: SchoolMorning
+2026-01-21 16:57:32,388 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_ELW
+2026-01-21 16:57:32,390 - INFO -   [DELETED] Item: aktuell_common
+2026-01-21 16:57:32,391 - INFO -   [DELETED] Item: frontdoorC
+2026-01-21 16:57:32,393 - INFO -   [DELETED] Item: frontdoorB
+2026-01-21 16:57:32,394 - INFO -   [DELETED] Item: EG_Wohnen_Jalousie_rechts_Lamellen
+2026-01-21 16:57:32,395 - INFO -   [DELETED] Item: Garage_offen
+2026-01-21 16:57:32,396 - INFO -   [DELETED] Item: frontdoorG
+2026-01-21 16:57:32,398 - INFO -   [DELETED] Item: Kuechentuer_Bewegung_Timer
+2026-01-21 16:57:32,399 - INFO -   [DELETED] Item: Lux_Grenzwert_Sonnenschutz_mittags_hoch
+2026-01-21 16:57:32,400 - INFO -   [DELETED] Item: Ansage_Anfang_Wochenende_statisch
+2026-01-21 16:57:32,402 - INFO -   [DELETED] Item: frontdoorE
+2026-01-21 16:57:32,403 - INFO -   [DELETED] Item: Lux_Rueckwaertsfenster
+2026-01-21 16:57:32,404 - INFO -   [DELETED] Item: Szenenschalter_WC_Tuer
+2026-01-21 16:57:32,406 - INFO -   [DELETED] Item: Auge_Korrektur
+2026-01-21 16:57:32,407 - INFO -   [DELETED] Item: frontdoorD
+2026-01-21 16:57:32,408 - INFO -   [DELETED] Item: Garten_Landroid_Garage
+2026-01-21 16:57:32,410 - INFO -   [DELETED] Item: EG_Diele_Decke
+2026-01-21 16:57:32,411 - INFO -   [DELETED] Item: Waschmaschine_Modus_OFF
+2026-01-21 16:57:32,412 - INFO -   [DELETED] Item: EG_Wohnen_TV
+2026-01-21 16:57:32,414 - INFO -   [DELETED] Item: Bianca_Nachlauf
+2026-01-21 16:57:32,415 - INFO -   [DELETED] Item: Ist_Temp_Kueche
+2026-01-21 16:57:32,417 - INFO -   [DELETED] Item: EG_Wohnen_Auge_Temp
+2026-01-21 16:57:32,418 - INFO -   [DELETED] Item: DianeGarage
+2026-01-21 16:57:32,420 - INFO -   [DELETED] Item: Wettervorhersage_Zeitpunkt
+2026-01-21 16:57:32,421 - INFO -   [DELETED] Item: AllDown
+2026-01-21 16:57:32,422 - INFO -   [DELETED] Item: BasementStairsScene
+2026-01-21 16:57:32,424 - INFO -   [DELETED] Item: EG_WC_Auge_Lux
+2026-01-21 16:57:32,428 - INFO -   [DELETED] Item: Smartphones
+2026-01-21 16:57:32,430 - INFO -   [DELETED] Item: Soll_Temp_Essen
+2026-01-21 16:57:32,432 - INFO -   [DELETED] Item: StartingWork
+2026-01-21 16:57:32,434 - INFO -   [DELETED] Item: maxSonnenscheinRad
+2026-01-21 16:57:32,435 - INFO -   [DELETED] Item: DiningRoom
+2026-01-21 16:57:32,437 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Tim
+2026-01-21 16:57:32,439 - INFO -   [DELETED] Item: TasterFlurOG
+2026-01-21 16:57:32,441 - INFO -   [DELETED] Item: Wohnen_morgens
+2026-01-21 16:57:32,443 - INFO -   [DELETED] Item: Garten_Auge_Bewegung
+2026-01-21 16:57:32,445 - INFO -   [DELETED] Item: Soll_Temp_Kueche
+2026-01-21 16:57:32,447 - INFO -   [DELETED] Item: GarageLight
+2026-01-21 16:57:32,449 - INFO -   [DELETED] Item: Markus_owntracks_Arbeit_BI
+2026-01-21 16:57:32,451 - INFO -   [DELETED] Item: Rasenmaeher_aktiviert
+2026-01-21 16:57:32,452 - INFO -   [DELETED] Item: Pool_Pump
+2026-01-21 16:57:32,454 - INFO -   [DELETED] Item: Outside_Lights_Fast
+2026-01-21 16:57:32,456 - INFO -   [DELETED] Item: TV_Power_bestaetigt
+2026-01-21 16:57:32,458 - INFO -   [DELETED] Item: Schwellwert_min_Luftfeuchte_Waschkeller
+2026-01-21 16:57:32,459 - INFO -   [DELETED] Item: FrontDoorSensor
+2026-01-21 16:57:32,461 - INFO -   [DELETED] Item: TV_Provider
+2026-01-21 16:57:32,463 - INFO -   [DELETED] Item: EG_Wohnen_Decke2_W
+2026-01-21 16:57:32,464 - INFO -   [DELETED] Item: TasterLichtDachboden
+2026-01-21 16:57:32,466 - INFO -   [DELETED] Item: Garten_Auge_Temp
+2026-01-21 16:57:32,468 - INFO -   [DELETED] Item: Guten_Morgen_Ansage
+2026-01-21 16:57:32,470 - INFO -   [DELETED] Item: Landroid_Display
+2026-01-21 16:57:32,472 - INFO -   [DELETED] Item: Living_Room_Switch
+2026-01-21 16:57:32,474 - INFO -   [DELETED] Item: Garten_Auge2_Bewegung
+2026-01-21 16:57:32,475 - INFO -   [DELETED] Item: OG_Bad_Bodenstrip_Animation
+2026-01-21 16:57:32,477 - INFO -   [DELETED] Item: Upstairs_Hallway
+2026-01-21 16:57:32,478 - INFO -   [DELETED] Item: EG_Kueche_Auge
+2026-01-21 16:57:32,480 - INFO -   [DELETED] Item: waitTimerLichtlang
+2026-01-21 16:57:32,481 - INFO -   [DELETED] Item: Temp_minMax
+2026-01-21 16:57:32,483 - INFO -   [DELETED] Item: OG_Bad_Auge
+2026-01-21 16:57:32,484 - INFO -   [DELETED] Item: EG_Kuechenlichter_Deckenstrip
+2026-01-21 16:57:32,486 - INFO -   [DELETED] Item: Ansage_Ende_Wochenende
+2026-01-21 16:57:32,487 - INFO -   [DELETED] Item: Soll_Temp_Bad
+2026-01-21 16:57:32,488 - INFO -   [DELETED] Item: Ist_Temp_Bad
+2026-01-21 16:57:32,490 - INFO -   [DELETED] Item: morgen_Temp_max
+2026-01-21 16:57:32,491 - INFO -   [DELETED] Item: maxAugeSonnenkorrekturTemp
+2026-01-21 16:57:32,493 - INFO -   [DELETED] Item: HomBot_State
+2026-01-21 16:57:32,495 - INFO -   [DELETED] Item: Elevation
+2026-01-21 16:57:32,496 - INFO -   [DELETED] Item: OG_Markus_Decke
+2026-01-21 16:57:32,498 - INFO -   [DELETED] Item: EG_Bianca_Tuer_Kontakt
+2026-01-21 16:57:32,499 - INFO -   [DELETED] Item: TempInnen
+2026-01-21 16:57:32,501 - INFO -   [DELETED] Item: Schwellwert_max_Luftfeuchte_Waschkeller
+2026-01-21 16:57:32,503 - INFO -   [DELETED] Item: DiningRoomCentre
+2026-01-21 16:57:32,504 - INFO -   [DELETED] Item: D_Dachboden_Licht
+2026-01-21 16:57:32,506 - INFO -   [DELETED] Item: HomBot_Start
+2026-01-21 16:57:32,507 - INFO -   [DELETED] Item: Wohnen_abends
+2026-01-21 16:57:32,509 - INFO -   [DELETED] Item: aktuell_Temp
+2026-01-21 16:57:32,510 - INFO -   [DELETED] Item: EG_Diele_Eingangstuer_Kontakt
+2026-01-21 16:57:32,512 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Bianca
+2026-01-21 16:57:32,514 - INFO -   [DELETED] Item: OG_Bad_Bodenstrip_RGBW
+2026-01-21 16:57:32,515 - INFO -   [DELETED] Item: Gruenwert_Wohnen
+2026-01-21 16:57:32,516 - INFO -   [DELETED] Item: Garten_Terrasse_kurz
+2026-01-21 16:57:32,518 - INFO -   [DELETED] Item: Pool_Light
+2026-01-21 16:57:32,520 - INFO -   [DELETED] Item: Regenmenge
+2026-01-21 16:57:32,521 - INFO -   [DELETED] Item: daheim_Timer
+2026-01-21 16:57:32,523 - INFO -   [DELETED] Item: Garage_geschlossen
+2026-01-21 16:57:32,524 - INFO -   [DELETED] Item: EG_Bianca_Auge
+2026-01-21 16:57:32,526 - INFO -   [DELETED] Item: ObenDown
+2026-01-21 16:57:32,527 - INFO -   [DELETED] Item: CoronaRegiert
+2026-01-21 16:57:32,529 - INFO -   [DELETED] Item: Feiertag
+2026-01-21 16:57:32,531 - INFO -   [DELETED] Item: LuxAussen
+2026-01-21 16:57:32,533 - INFO -   [DELETED] Item: HomBot_Charge
+2026-01-21 16:57:32,534 - INFO -   [DELETED] Item: abends
+2026-01-21 16:57:32,536 - INFO -   [DELETED] Item: JalousieBueroUp
+2026-01-21 16:57:32,537 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Bad
+2026-01-21 16:57:32,539 - INFO -   [DELETED] Item: Innentemp_Grenzwert_Sonnenschutz
+2026-01-21 16:57:32,540 - INFO -   [DELETED] Item: EG_Wohnen_Rolladen
+2026-01-21 16:57:32,542 - INFO -   [DELETED] Item: WashingMachineEnergyA
+2026-01-21 16:57:32,543 - INFO -   [DELETED] Item: Pool_Heat_Timer
+2026-01-21 16:57:32,545 - INFO -   [DELETED] Item: Playroom
+2026-01-21 16:57:32,547 - INFO -   [DELETED] Item: K_Waschkeller_Ventilator
+2026-01-21 16:57:32,549 - INFO -   [DELETED] Item: Upstairs
+2026-01-21 16:57:32,551 - INFO -   [DELETED] Item: Terrasse_Bewegung_Timer
+2026-01-21 16:57:32,556 - INFO -   [DELETED] Item: DebugSwitch
+2026-01-21 16:57:32,560 - INFO -   [DELETED] Item: Garten_Drainagepumpe
+2026-01-21 16:57:32,562 - INFO -   [DELETED] Item: Kueche_Nachlauf
+2026-01-21 16:57:32,564 - INFO -   [DELETED] Item: Garten_Auge2_Lux
+2026-01-21 16:57:32,566 - INFO -   [DELETED] Item: Ist_Temp_Wohnen
+2026-01-21 16:57:32,568 - INFO -   [DELETED] Item: EG_Wohnen_FBH
+2026-01-21 16:57:32,570 - INFO -   [DELETED] Item: EG_Kueche_Rolladen_Tuer
+2026-01-21 16:57:32,583 - INFO -   [DELETED] Item: Drainagepumpe_Grund_Intervall
+2026-01-21 16:57:32,587 - INFO -   [DELETED] Item: K_ELW_Innentuer_Kontakt
+2026-01-21 16:57:32,589 - INFO -   [DELETED] Item: Sonnenschutz_Bianca
+2026-01-21 16:57:32,591 - INFO -   [DELETED] Item: Klingel_Nachlauf
+2026-01-21 16:57:32,592 - INFO -   [DELETED] Item: geschlossen
+2026-01-21 16:57:32,594 - INFO -   [DELETED] Item: LichtKueche
+2026-01-21 16:57:32,596 - INFO -   [DELETED] Item: WashingMachineEnergyW
+2026-01-21 16:57:32,599 - INFO -   [DELETED] Item: NightState
+2026-01-21 16:57:32,601 - INFO -   [DELETED] Item: ObenUp
+2026-01-21 16:57:32,603 - INFO -   [DELETED] Item: Bookshelf
+2026-01-21 16:57:32,604 - INFO -   [DELETED] Item: ElternGutenMorgenAnsage
+2026-01-21 16:57:32,606 - INFO -   [DELETED] Item: Soll_Temp_Bianca
+2026-01-21 16:57:32,608 - INFO -   [DELETED] Item: Szene
+2026-01-21 16:57:32,611 - INFO -   [DELETED] Item: Landroid_Karenzzeit
+2026-01-21 16:57:32,613 - INFO -   [DELETED] Item: Rolladen_offen
+2026-01-21 16:57:32,615 - INFO -   [DELETED] Item: OG_Bad_Auge_Lux
+2026-01-21 16:57:32,617 - INFO -   [DELETED] Item: Temp_Kuehlbedarf
+2026-01-21 16:57:32,618 - INFO -   [DELETED] Item: LandroidTorTimer2
+2026-01-21 16:57:32,621 - INFO -   [DELETED] Item: K_ELW_Thermo_Ist
+2026-01-21 16:57:32,626 - INFO -   [DELETED] Item: UntenDown
+2026-01-21 16:57:32,631 - INFO -   [DELETED] Item: Rollaeden_setzen
+2026-01-21 16:57:32,634 - INFO -   [DELETED] Item: K_Buero_Thermo_Modus
+2026-01-21 16:57:32,636 - INFO -   [DELETED] Item: Waschmaschine_Ausraeumen_pruefen
+2026-01-21 16:57:32,639 - INFO -   [DELETED] Item: Regen_Hysterese
+2026-01-21 16:57:32,641 - INFO -   [DELETED] Item: Luftguete
+2026-01-21 16:57:32,644 - INFO -   [DELETED] Item: Keller_Nachlauf
+2026-01-21 16:57:32,646 - INFO -   [DELETED] Item: EG_Wohnen_Jalousie_links
+2026-01-21 16:57:32,648 - INFO -   [DELETED] Item: Lux_Durchschnitt_morgens
+2026-01-21 16:57:32,650 - INFO -   [DELETED] Item: Wohnen_Kino
+2026-01-21 16:57:32,651 - INFO -   [DELETED] Item: Lux_Grenzwert_Sonnenschutz_morgens_hoch
+2026-01-21 16:57:32,653 - INFO -   [DELETED] Item: Tim_daheim
+2026-01-21 16:57:32,655 - INFO -   [DELETED] Item: EG_Bianca_Rolladen
+2026-01-21 16:57:32,656 - INFO -   [DELETED] Item: EG_WC_Auge
+2026-01-21 16:57:32,658 - INFO -   [DELETED] Item: Ist_Temp_ELW
+2026-01-21 16:57:32,659 - INFO -   [DELETED] Item: Treppe_TV
+2026-01-21 16:57:32,661 - INFO -   [DELETED] Item: Durchsagen
+2026-01-21 16:57:32,662 - INFO -   [DELETED] Item: TasterWohnzimmerMitte
+2026-01-21 16:57:32,664 - INFO -   [DELETED] Item: Szenenschalter_Saeule
+2026-01-21 16:57:32,665 - INFO -   [DELETED] Item: TV_alive
+2026-01-21 16:57:32,667 - INFO -   [DELETED] Item: BasementStairsTop
+2026-01-21 16:57:32,668 - INFO -   [DELETED] Item: Tim_owntracks_Uni
+2026-01-21 16:57:32,670 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Kueche
+2026-01-21 16:57:32,671 - INFO -   [DELETED] Item: bianca_telegram_chatid
+2026-01-21 16:57:32,673 - INFO -   [DELETED] Item: WC_Decke_Nachlauf
+2026-01-21 16:57:32,674 - INFO -   [DELETED] Item: Programm_Sturm
+2026-01-21 16:57:32,675 - INFO -   [DELETED] Item: EG_Wohnen_Decke_RGBW
+2026-01-21 16:57:32,677 - INFO -   [DELETED] Item: EG_Wohnen_Decke2_RGBW
+2026-01-21 16:57:32,678 - INFO -   [DELETED] Item: markus_telegram_chatid
+2026-01-21 16:57:32,680 - INFO -   [DELETED] Item: Ist_Temp_Tim
+2026-01-21 16:57:32,682 - INFO -   [DELETED] Item: EG_Essen_Fenster_Kontakt
+2026-01-21 16:57:32,683 - INFO -   [DELETED] Item: Tim_owntracks_daheim
+2026-01-21 16:57:32,686 - INFO -   [DELETED] Item: Markus_daheim_Gruppe
+2026-01-21 16:57:32,688 - INFO -   [DELETED] Item: JalousieBueroDown
+2026-01-21 16:57:32,689 - INFO -   [DELETED] Item: UntenUp
+2026-01-21 16:57:32,691 - INFO -   [DELETED] Item: OG_Bad_Decke
+2026-01-21 16:57:32,693 - INFO -   [DELETED] Item: Garage_Auge
+2026-01-21 16:57:32,694 - INFO -   [DELETED] Item: Garage_Gartentuer_Kontakt
+2026-01-21 16:57:32,695 - INFO -   [DELETED] Item: morgen_Temp_minMax
+2026-01-21 16:57:32,699 - INFO -   [DELETED] Item: BewegungsmelderInnen
+2026-01-21 16:57:32,700 - INFO -   [DELETED] Item: JalousieElternDown
+2026-01-21 16:57:32,702 - INFO -   [DELETED] Item: Lutz_daheim
+2026-01-21 16:57:32,703 - INFO -   [DELETED] Item: Lueftung_TempIncoming
+2026-01-21 16:57:32,704 - INFO -   [DELETED] Item: Hysterese_Rollaeden
+2026-01-21 16:57:32,706 - INFO -   [DELETED] Item: EG_Essen_Decke
+2026-01-21 16:57:32,707 - INFO -   [DELETED] Item: K_Flur_unten
+2026-01-21 16:57:32,709 - INFO -   [DELETED] Item: waitTimerLichtkurz
+2026-01-21 16:57:32,711 - INFO -   [DELETED] Item: mobil_Zwischenstecker20
+2026-01-21 16:57:32,712 - INFO -   [DELETED] Item: Ist_Temp_Lutz
+2026-01-21 16:57:32,714 - INFO -   [DELETED] Item: Pool_Heater
+2026-01-21 16:57:32,716 - INFO -   [DELETED] Item: K_ELW_Kuehlschrank
+2026-01-21 16:57:32,718 - INFO -   [DELETED] Item: Markus_daheim
+2026-01-21 16:57:32,720 - INFO -   [DELETED] Item: OG_Tim_Auge
+2026-01-21 16:57:32,721 - INFO -   [DELETED] Item: Ansage_Anfang_wochentags
+2026-01-21 16:57:32,723 - INFO -   [DELETED] Item: OG_Markus_Thermo_Modus
+2026-01-21 16:57:32,725 - INFO -   [DELETED] Item: Deckenwert_abends
+2026-01-21 16:57:32,727 - INFO -   [DELETED] Item: LichtFlurOG
+2026-01-21 16:57:32,729 - INFO -   [DELETED] Item: Lueftung_Modus
+2026-01-21 16:57:32,731 - INFO -   [DELETED] Item: K_WC_Thermo_Ist
+2026-01-21 16:57:32,733 - INFO -   [DELETED] Item: Ist_Temp_Markus
+2026-01-21 16:57:32,734 - INFO -   [DELETED] Item: Wohnen_tags
+2026-01-21 16:57:32,736 - INFO -   [DELETED] Item: Bad_Nachlauf
+2026-01-21 16:57:32,738 - INFO -   [DELETED] Item: EG_Kueche_Rolladen_Fenster
+2026-01-21 16:57:32,740 - INFO -   [DELETED] Item: Pool_Request_Status
+2026-01-21 16:57:32,742 - INFO -   [DELETED] Item: maxAuge2SonnenkorrekturTemp
+2026-01-21 16:57:32,743 - INFO -   [DELETED] Item: MikeGarageVirtual
+2026-01-21 16:57:32,745 - INFO -   [DELETED] Item: K_ELW_Thermo_Soll
+2026-01-21 16:57:32,746 - INFO -   [DELETED] Item: JalousieWohnzimmerGrossDown
+2026-01-21 16:57:32,748 - INFO -   [DELETED] Item: Wohnen_TV
+2026-01-21 16:57:32,750 - INFO -   [DELETED] Item: Treppe_abends
+2026-01-21 16:57:32,752 - INFO -   [DELETED] Item: OG_Tim_Thermo_Soll
+2026-01-21 16:57:32,754 - INFO -   [DELETED] Item: Programm_Aus
+2026-01-21 16:57:32,757 - INFO -   [DELETED] Item: morgen_Temp_min
+2026-01-21 16:57:32,759 - INFO -   [DELETED] Item: Echo_Playroom_TTS
+2026-01-21 16:57:32,761 - INFO -   [DELETED] Item: WohnzimmerUp
+2026-01-21 16:57:32,763 - INFO -   [DELETED] Item: K_ELW_Thermo_Modus
+2026-01-21 16:57:32,765 - INFO -   [DELETED] Item: gesaugt
+2026-01-21 16:57:32,767 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Lutz
+2026-01-21 16:57:32,768 - INFO -   [DELETED] Item: RegenAnsagen
+2026-01-21 16:57:32,770 - INFO -   [DELETED] Item: Aussentemp_Hysterese_Sonnenschutz
+2026-01-21 16:57:32,771 - INFO -   [DELETED] Item: Sonneneinstrahlung
+2026-01-21 16:57:32,773 - INFO -   [DELETED] Item: JalousieKuecheUp
+2026-01-21 16:57:32,775 - INFO -   [DELETED] Item: EG_Bianca_FBH
+2026-01-21 16:57:32,777 - INFO -   [DELETED] Item: EG_Bianca_Decke
+2026-01-21 16:57:32,778 - INFO -   [DELETED] Item: AVR_Power
+2026-01-21 16:57:32,779 - INFO -   [DELETED] Item: Kaffeeansage
+2026-01-21 16:57:32,781 - INFO -   [DELETED] Item: OG_Bad_Auge_Temp
+2026-01-21 16:57:32,782 - INFO -   [DELETED] Item: Bianca_Tuer_oeffnen
+2026-01-21 16:57:32,783 - INFO -   [DELETED] Item: KorrekturTemp
+2026-01-21 16:57:32,785 - INFO -   [DELETED] Item: FBH_morgens_vorwaermen_Einstellung
+2026-01-21 16:57:32,786 - INFO -   [DELETED] Item: Garten_Strahler_Tuer
+2026-01-21 16:57:32,787 - INFO -   [DELETED] Item: Anwesenheitsmodus
+2026-01-21 16:57:32,789 - INFO -   [DELETED] Item: Lux_Grenzwert_Sonnenschutz_morgens_niedrig
+2026-01-21 16:57:32,790 - INFO -   [DELETED] Item: EG_Wohnen_re1_Kontakt
+2026-01-21 16:57:32,791 - INFO -   [DELETED] Item: TasterWohnzimmer
+2026-01-21 16:57:32,792 - INFO -   [DELETED] Item: OG_Tim_Thermo_Modus
+2026-01-21 16:57:32,793 - INFO -   [DELETED] Item: Soll_Temp_WC
+2026-01-21 16:57:32,795 - INFO -   [DELETED] Item: EG_Wohnen_Decke1_W
+2026-01-21 16:57:32,796 - INFO -   [DELETED] Item: Waschmaschine_Modus_FINISHED
+2026-01-21 16:57:32,797 - INFO -   [DELETED] Item: Deckenwert_TV
+2026-01-21 16:57:32,798 - INFO -   [DELETED] Item: Telegram_ReplyID
+2026-01-21 16:57:32,799 - INFO -   [DELETED] Item: Master_Fan
+2026-01-21 16:57:32,800 - INFO -   [DELETED] Item: JalousieElternUp
+2026-01-21 16:57:32,802 - INFO -   [DELETED] Item: HomBot_Home
+2026-01-21 16:57:32,803 - INFO -   [DELETED] Item: K_Heizung_Pumpe_BK
+2026-01-21 16:57:32,804 - INFO -   [DELETED] Item: Diele_Leuchtstaerke_nachts
+2026-01-21 16:57:32,805 - INFO -   [DELETED] Item: TVRoom
+2026-01-21 16:57:32,807 - INFO -   [DELETED] Item: Blinklicht
+2026-01-21 16:57:32,808 - INFO -   [DELETED] Item: Basement
+2026-01-21 16:57:32,809 - INFO -   [DELETED] Item: Temp_min
+2026-01-21 16:57:32,810 - INFO -   [DELETED] Item: Garage_Auge_Lux
+2026-01-21 16:57:32,812 - INFO -   [DELETED] Item: OG_Bad_durchsichtig
+2026-01-21 16:57:32,814 - INFO -   [DELETED] Item: Szenen
+2026-01-21 16:57:32,815 - INFO -   [DELETED] Item: TasterSchlafzimmer
+2026-01-21 16:57:32,816 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Wohnen
+2026-01-21 16:57:32,818 - INFO -   [DELETED] Item: Landscape_Light
+2026-01-21 16:57:32,819 - INFO -   [DELETED] Item: HomBot_Clean
+2026-01-21 16:57:32,820 - INFO -   [DELETED] Item: Rolladen_lichtundurchlaessig
+2026-01-21 16:57:32,821 - INFO -   [DELETED] Item: Backyard
+2026-01-21 16:57:32,823 - INFO -   [DELETED] Item: HomBot_Job
+2026-01-21 16:57:32,824 - INFO -   [DELETED] Item: K_Waschkeller_Thermo_Modus
+2026-01-21 16:57:32,825 - INFO -   [DELETED] Item: EG_Wohnen_Decke_W
+2026-01-21 16:57:32,826 - INFO -   [DELETED] Item: Sonnenschutz
+2026-01-21 16:57:32,827 - INFO -   [DELETED] Item: Schwellwert_min_Luftfeuchte_Waschkeller_Sommer_statisch
+2026-01-21 16:57:32,829 - INFO -   [DELETED] Item: TestSwitchMike
+2026-01-21 16:57:32,830 - INFO -   [DELETED] Item: Aus
+2026-01-21 16:57:32,831 - INFO -   [DELETED] Item: Schwellwert_Terrassenlicht
+2026-01-21 16:57:32,833 - INFO -   [DELETED] Item: TestSwitchDiane
+2026-01-21 16:57:32,834 - INFO -   [DELETED] Item: Programm_Polizei
+2026-01-21 16:57:32,835 - INFO -   [DELETED] Item: Garten_Baeume_RGBW
+2026-01-21 16:57:32,836 - INFO -   [DELETED] Item: Garage_Vordertuer_Kontakt
+2026-01-21 16:57:32,838 - INFO -   [DELETED] Item: Garten_Auge2_Temp_roh
+2026-01-21 16:57:32,839 - INFO -   [DELETED] Item: EG_WC_FBH
+2026-01-21 16:57:32,840 - INFO -   [DELETED] Item: Landroid_Command
+2026-01-21 16:57:32,841 - INFO -   [DELETED] Item: Garten_Auge_Lux
+2026-01-21 16:57:32,842 - INFO -   [DELETED] Item: SteuerTemp
+2026-01-21 16:57:32,844 - INFO -   [DELETED] Item: Weisswert_Wohnen
+2026-01-21 16:57:32,845 - INFO -   [DELETED] Item: lowBatteryThreshold
+2026-01-21 16:57:32,846 - INFO -   [DELETED] Item: Garten_Bewegung_Timer
+2026-01-21 16:57:32,847 - INFO -   [DELETED] Item: Stimmungslicht_nachts
+2026-01-21 16:57:32,848 - INFO -   [DELETED] Item: USV_Batterie_Laufzeit
+2026-01-21 16:57:32,849 - INFO -   [DELETED] Item: EG_Wohnen_li1_Kontakt
+2026-01-21 16:57:32,851 - INFO -   [DELETED] Item: DianeGarageSensor
+2026-01-21 16:57:32,852 - INFO -   [DELETED] Item: D_Lueftung_EWT_Pumpe
+2026-01-21 16:57:32,853 - INFO -   [DELETED] Item: AussenTueren
+2026-01-21 16:57:32,854 - INFO -   [DELETED] Item: Bewegung_Rueckschau
+2026-01-21 16:57:32,856 - INFO -   [DELETED] Item: Waschkeller_Nachlauf
+2026-01-21 16:57:32,857 - INFO -   [DELETED] Item: Rotwert_Wohnen
+2026-01-21 16:57:32,858 - INFO -   [DELETED] Item: TasterBuero
+2026-01-21 16:57:32,860 - INFO -   [DELETED] Item: Master_Light
+2026-01-21 16:57:32,861 - INFO -   [DELETED] Item: SunsetTime
+2026-01-21 16:57:32,862 - INFO -   [DELETED] Item: EG_Kueche_Tuer_Kontakt
+2026-01-21 16:57:32,864 - INFO -   [DELETED] Item: EG_Diele_Auge_Temp
+2026-01-21 16:57:32,865 - INFO -   [DELETED] Item: EG_Kuechenlichter_Haengeschrank
+2026-01-21 16:57:32,866 - INFO -   [DELETED] Item: SollTempBoden
+2026-01-21 16:57:32,867 - INFO -   [DELETED] Item: Regen_max_Menge
+2026-01-21 16:57:32,869 - INFO -   [DELETED] Item: TVRoomScene
+2026-01-21 16:57:32,870 - INFO -   [DELETED] Item: Schulferien
+2026-01-21 16:57:32,871 - INFO -   [DELETED] Item: blueValue
+2026-01-21 16:57:32,872 - INFO -   [DELETED] Item: EG_WC_Rolladen
+2026-01-21 16:57:32,873 - INFO -   [DELETED] Item: K_WC_Thermo_Soll
+2026-01-21 16:57:32,875 - INFO -   [DELETED] Item: Waschkeller_Ventilator_Nachlauf
+2026-01-21 16:57:32,876 - INFO -   [DELETED] Item: WohnzimmerDown
+2026-01-21 16:57:32,877 - INFO -   [DELETED] Item: K_Waschkeller_Feuchtigkeit
+2026-01-21 16:57:32,878 - INFO -   [DELETED] Item: Ansage_Ende_wochentags
+2026-01-21 16:57:32,879 - INFO -   [DELETED] Item: KaffeeAnsagen
+2026-01-21 16:57:32,881 - INFO -   [DELETED] Item: BasementRoom
+2026-01-21 16:57:32,882 - INFO -   [DELETED] Item: GutenMorgenAnsage
+2026-01-21 16:57:32,883 - INFO -   [DELETED] Item: EG_Wohnen_Auge_Lux
+2026-01-21 16:57:32,885 - INFO -   [DELETED] Item: Ausschlafen_Karenzzeit_statisch
+2026-01-21 16:57:32,886 - INFO -   [DELETED] Item: Hombot_Job
+2026-01-21 16:57:32,887 - INFO -   [DELETED] Item: Powder_Room
+2026-01-21 16:57:32,889 - INFO -   [DELETED] Item: Garage_Strahler_Tuer
+2026-01-21 16:57:32,890 - INFO -   [DELETED] Item: EWT_Heizung_statisch
+2026-01-21 16:57:32,892 - INFO -   [DELETED] Item: Rolladenautomatik
+2026-01-21 16:57:32,893 - INFO -   [DELETED] Item: Weisswert_Wohnen_abends
+2026-01-21 16:57:32,894 - INFO -   [DELETED] Item: Waschmaschine_Benachrichtigung
+2026-01-21 16:57:32,899 - INFO -   [DELETED] Item: greenValue
+2026-01-21 16:57:32,901 - INFO -   [DELETED] Item: Szenenschalter_Empore
+2026-01-21 16:57:32,903 - INFO -   [DELETED] Item: Dreambox
+2026-01-21 16:57:32,904 - INFO -   [DELETED] Item: Fensteroeffnung_ueberpruefen
+2026-01-21 16:57:32,905 - INFO -   [DELETED] Item: EG_Kueche_FBH
+2026-01-21 16:57:32,907 - INFO -   [DELETED] Item: Waschkeller_Lueftung
+2026-01-21 16:57:32,908 - INFO -   [DELETED] Item: OG_Lutz_Decke
+2026-01-21 16:57:32,909 - INFO -   [DELETED] Item: Stummschaltung_Lueftung
+2026-01-21 16:57:32,911 - INFO -   [DELETED] Item: maxRegenAnsagen
+2026-01-21 16:57:32,912 - INFO -   [DELETED] Item: Garten_Baeume_Animation
+2026-01-21 16:57:32,913 - INFO -   [DELETED] Item: SchulferienName
+2026-01-21 16:57:32,915 - INFO -   [DELETED] Item: Treppe_nachts
+2026-01-21 16:57:32,916 - INFO -   [DELETED] Item: Schwellwert_min_Temperatur_Waschkeller_statisch
+2026-01-21 16:57:32,917 - INFO -   [DELETED] Item: EG_Wohnen_Spots_Ecken
+2026-01-21 16:57:32,918 - INFO -   [DELETED] Item: Landroid_Command_Proxy
+2026-01-21 16:57:32,920 - INFO -   [DELETED] Item: EG_Wohnen_Spots_Mitten
+2026-01-21 16:57:32,921 - INFO -   [DELETED] Item: LivingRoomLamps
+2026-01-21 16:57:32,922 - INFO -   [DELETED] Item: Soll_Temp_Wohnen
+2026-01-21 16:57:32,924 - INFO -   [DELETED] Item: Ansage_Anfang_wochentags_statisch
+2026-01-21 16:57:32,925 - INFO -   [DELETED] Item: SollTempTherm
+2026-01-21 16:57:32,926 - INFO -   [DELETED] Item: Nachtschaltung
+2026-01-21 16:57:32,927 - INFO -   [DELETED] Item: Master_Fan2
+2026-01-21 16:57:32,928 - INFO -   [DELETED] Item: Garten_Auge2_Temp
+2026-01-21 16:57:32,930 - INFO -   [DELETED] Item: Szenenschalter_Bianca
+2026-01-21 16:57:32,931 - INFO -   [DELETED] Item: Laundry_Room_Freezer
+2026-01-21 16:57:32,932 - INFO -   [DELETED] Item: Diele_Nachlauf
+2026-01-21 16:57:32,934 - INFO -   [DELETED] Item: Fenster
+2026-01-21 16:57:32,936 - INFO -   [DELETED] Item: Treppe_morgens
+2026-01-21 16:57:32,937 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Markus
+2026-01-21 16:57:32,938 - INFO -   [DELETED] Item: Kueche_Strip_Nachlauf
+2026-01-21 16:57:32,939 - INFO -   [DELETED] Item: EG_Wohnen_re2_Kontakt
+2026-01-21 16:57:32,941 - INFO -   [DELETED] Item: EWT_Zuheizung
+2026-01-21 16:57:32,942 - INFO -   [DELETED] Item: MarkusGutenMorgenAnsage
+2026-01-21 16:57:32,944 - INFO -   [DELETED] Item: Programm_Aurora
+2026-01-21 16:57:32,945 - INFO -   [DELETED] Item: EG_Wohnen_Mitte_li_Kontakt
+2026-01-21 16:57:32,947 - INFO -   [DELETED] Item: Kellertreppe_Nachlauf
+2026-01-21 16:57:32,948 - INFO -   [DELETED] Item: Tageslicht
+2026-01-21 16:57:32,949 - INFO -   [DELETED] Item: K_Sauna_Ventilator
+2026-01-21 16:57:32,951 - INFO -   [DELETED] Item: EG_Wohnen_Jalousie_Mitte_Lamellen
+2026-01-21 16:57:32,952 - INFO -   [DELETED] Item: Bad_Leuchtstaerke_tags
+2026-01-21 16:57:32,953 - INFO -   [DELETED] Item: Garage_Kellertreppe
+2026-01-21 16:57:32,955 - INFO -   [DELETED] Item: EG_Wohnen_Iris3_Farbe
+2026-01-21 16:57:32,956 - INFO -   [DELETED] Item: neue_Szene
+2026-01-21 16:57:32,957 - INFO -   [DELETED] Item: K_ELW_Aussentuer_Kontakt
+2026-01-21 16:57:32,958 - INFO -   [DELETED] Item: Schwellwert_Drainagepumpe
+2026-01-21 16:57:32,960 - INFO -   [DELETED] Item: maxKaffeeAnsagen
+2026-01-21 16:57:32,961 - INFO -   [DELETED] Item: Testschalter
+2026-01-21 16:57:32,963 - INFO -   [DELETED] Item: Klingelton
+2026-01-21 16:57:32,964 - INFO -   [DELETED] Item: Wohnen_nachts
+2026-01-21 16:57:32,965 - INFO -   [DELETED] Item: EG_Essen_FBH_rechts
+2026-01-21 16:57:32,966 - INFO -   [DELETED] Item: Echo_Office_TTS
+2026-01-21 16:57:32,968 - INFO -   [DELETED] Item: Awning
+2026-01-21 16:57:32,969 - INFO -   [DELETED] Item: JalousieAnnikaDown
+2026-01-21 16:57:32,970 - INFO -   [DELETED] Item: Szenenschalter_Bad_Tuer
+2026-01-21 16:57:32,972 - INFO -   [DELETED] Item: Bad_Leuchtstaerke_nachts
+2026-01-21 16:57:32,973 - INFO -   [DELETED] Item: Powder_Room_Sconce
+2026-01-21 16:57:32,974 - INFO -   [DELETED] Item: MainFloorHallway
+2026-01-21 16:57:32,975 - INFO -   [DELETED] Item: Lutz_owntracks_daheim
+2026-01-21 16:57:32,977 - INFO -   [DELETED] Item: Bianca_daheim_Gruppe
+2026-01-21 16:57:32,978 - INFO -   [DELETED] Item: AirQuality
+2026-01-21 16:57:32,979 - INFO -   [DELETED] Item: GroundFloor
+2026-01-21 16:57:32,981 - INFO -   [DELETED] Item: TV_Klappe_offen
+2026-01-21 16:57:32,982 - INFO -   [DELETED] Item: Divisor
+2026-01-21 16:57:32,983 - INFO -   [DELETED] Item: Licht_Nachlauf
+2026-01-21 16:57:32,984 - INFO -   [DELETED] Item: DianeGarageVirtual
+2026-01-21 16:57:32,985 - INFO -   [DELETED] Item: EG_WC_Decke
+2026-01-21 16:57:32,987 - INFO -   [DELETED] Item: EG_Diele_FBH
+2026-01-21 16:57:32,988 - INFO -   [DELETED] Item: LaundryRoom
+2026-01-21 16:57:32,989 - INFO -   [DELETED] Item: Living_Room_Accent
+2026-01-21 16:57:32,991 - INFO -   [DELETED] Item: EG_Kueche_Decke
+2026-01-21 16:57:32,992 - INFO -   [DELETED] Item: Treppe_tags
+2026-01-21 16:57:32,993 - INFO -   [DELETED] Item: Bedtime
+2026-01-21 16:57:32,994 - INFO -   [DELETED] Item: Ist_Temp_WC
+2026-01-21 16:57:32,996 - INFO -   [DELETED] Item: Programm_Kamin
+2026-01-21 16:57:32,997 - INFO -   [DELETED] Item: EG_WC_Auge_Temp
+2026-01-21 16:57:32,998 - INFO -   [DELETED] Item: Fensteroeffnung_maxDauer
+2026-01-21 16:57:32,999 - INFO -   [DELETED] Item: EG_Wohnen_li2_Kontakt
+2026-01-21 16:57:33,000 - INFO -   [DELETED] Item: Aussen_Durchschnitt_Nachlauf
+2026-01-21 16:57:33,002 - INFO -   [DELETED] Item: Szenenschalter_Kueche
+2026-01-21 16:57:33,003 - INFO -   [DELETED] Item: Ansage_Ende_wochentags_statisch
+2026-01-21 16:57:33,004 - INFO -   [DELETED] Item: Licht_aus
+2026-01-21 16:57:33,010 - INFO -   [DELETED] Item: EG_Bianca_Auge_Temp
+2026-01-21 16:57:33,011 - INFO -   [DELETED] Item: Echo_Wohnen_TTS
+2026-01-21 16:57:33,013 - INFO -   [DELETED] Item: FerienICAL
+2026-01-21 16:57:33,014 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_ELW_WC
+2026-01-21 16:57:33,016 - INFO -   [DELETED] Item: Szenenschalter_Treppe
+2026-01-21 16:57:33,017 - INFO -   [DELETED] Item: Echo_Wohnen_TTS_Volume
+2026-01-21 16:57:33,019 - INFO -   [DELETED] Item: MikeGarageSensor
+2026-01-21 16:57:33,020 - INFO -   [DELETED] Item: K_Waschkeller_Temp
+2026-01-21 16:57:33,021 - INFO -   [DELETED] Item: morgens
+2026-01-21 16:57:33,025 - INFO -   [DELETED] Item: arbeitsfreierTag
+2026-01-21 16:57:33,027 - INFO -   [DELETED] Item: Temp_max
+2026-01-21 16:57:33,029 - INFO -   [DELETED] Item: EG_Kabuff_Decke
+2026-01-21 16:57:33,030 - INFO -   [DELETED] Item: Ferienschaltung
+2026-01-21 16:57:33,032 - INFO -   [DELETED] Item: Telegram_lastMessageText
+2026-01-21 16:57:33,033 - INFO -   [DELETED] Item: waitTimer
+2026-01-21 16:57:33,034 - INFO -   [DELETED] Item: Laundry_Room_Hallway
+2026-01-21 16:57:33,036 - INFO -   [DELETED] Item: Waschmaschine_ausgeraeumt
+2026-01-21 16:57:33,037 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_Diele
+2026-01-21 16:57:33,039 - INFO -   [DELETED] Item: BiancaGutenMorgenAnsage
+2026-01-21 16:57:33,040 - INFO -   [DELETED] Item: Garagenoeffnungszeit
+2026-01-21 16:57:33,042 - INFO -   [DELETED] Item: aktuell_Bewoelkung
+2026-01-21 16:57:33,043 - INFO -   [DELETED] Item: Garten_Auge_Feuche
+2026-01-21 16:57:33,044 - INFO -   [DELETED] Item: Tim_daheim_Gruppe
+2026-01-21 16:57:33,046 - INFO -   [DELETED] Item: MainHallway
+2026-01-21 16:57:33,047 - INFO -   [DELETED] Item: Landroid_Batterie
+2026-01-21 16:57:33,048 - INFO -   [DELETED] Item: PowderRoomFoyer
+2026-01-21 16:57:33,050 - INFO -   [DELETED] Item: Aussentemp_Grenzwert_Sonnenschutz
+2026-01-21 16:57:33,051 - INFO -   [DELETED] Item: Ist_Temp_Diele
+2026-01-21 16:57:33,052 - INFO -   [DELETED] Item: K_Waschkeller_Auge
+2026-01-21 16:57:33,053 - INFO -   [DELETED] Item: Korrektur_Ist_Temp_WC
+2026-01-21 16:57:33,055 - INFO -   [DELETED] Item: EWT_Kuehlung_statisch
+2026-01-21 16:57:33,056 - INFO -   [DELETED] Item: redValue
+2026-01-21 16:57:33,057 - INFO -   [DELETED] Item: K_Waschkeller_Waschmaschine_Power
+2026-01-21 16:57:33,058 - INFO -   [DELETED] Item: LichtAnnika
+2026-01-21 16:57:33,059 - INFO -   [DELETED] Item: Lux_Durchschnitt_mittags
+2026-01-21 16:57:33,060 - INFO -   [DELETED] Item: AllUp
+2026-01-21 16:57:33,062 - INFO -   [DELETED] Item: FeiertagICAL
+2026-01-21 16:57:33,063 - INFO -   [DELETED] Item: OG_Markus_Auge_Temp
+2026-01-21 16:57:33,064 - INFO -   [DELETED] Item: Bianca_daheim
+2026-01-21 16:57:33,066 - INFO -   [DELETED] Item: Lamellen_offen
+2026-01-21 16:57:33,071 - INFO -   [DELETED] Item: OutdoorPortable
+2026-01-21 16:57:33,072 - INFO -   [DELETED] Item: TimerPumpe
+2026-01-21 16:57:33,074 - INFO -   [DELETED] Item: Master_Mike
+2026-01-21 16:57:33,076 - INFO -   [DELETED] Item: Living_Room_Lamp_Left
+2026-01-21 16:57:33,078 - INFO -   [DELETED] Item: Ansage_Anfang_Wochenende
+2026-01-21 16:57:33,079 - INFO -   [DELETED] Item: EG_Kabuff_Auge
+2026-01-21 16:57:33,080 - INFO -   [DELETED] Item: TV_Helligkeitsschwellwert
+2026-01-21 16:57:33,082 - INFO -   [DELETED] Item: EG_Kueche_Auge_Lux
+2026-01-21 16:57:33,083 - INFO -   [DELETED] Item: Lutz_daheim_Gruppe
+2026-01-21 16:57:33,084 - INFO -   [DELETED] Item: Bianca_owntracks_daheim
+2026-01-21 16:57:33,085 - INFO -   [DELETED] Item: D_Lueftung_Ventil_Bianca
+2026-01-21 16:57:33,085 - INFO - Deleted 571 items, failed 0.
+2026-01-21 16:57:33,086 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 16:57:33,086 - INFO - 
+--- Extracting Items from 7 Rule Files ---
+2026-01-21 16:57:33,086 - INFO - [Gemini Mode] Using Gemini API to extract items from 7 rule files
+2026-01-21 16:57:33,100 - INFO - [Extraction Complete] Found 42 items
+2026-01-21 16:57:33,100 - INFO - 
+--- Creating 42 Items ---
+2026-01-21 16:57:33,107 - INFO - [API] Created new item: Presence
+2026-01-21 16:57:33,107 - INFO - [ITEM] Created: Presence (Switch) - Successfully created item
+2026-01-21 16:57:33,109 - INFO - [API] Created new item: Presence_Sensors
+2026-01-21 16:57:33,109 - INFO - [ITEM] Created: Presence_Sensors (Switch) - Successfully created item
+2026-01-21 16:57:33,111 - INFO - [API] Created new item: Presence_Timer
+2026-01-21 16:57:33,111 - INFO - [ITEM] Created: Presence_Timer (Switch) - Successfully created item
+2026-01-21 16:57:33,114 - INFO - [API] Created new item: Home_Heating_Mode
+2026-01-21 16:57:33,114 - INFO - [ITEM] Created: Home_Heating_Mode (String) - Successfully created item
+2026-01-21 16:57:33,117 - INFO - [API] Updated existing item: Home_Heating_Mode
+2026-01-21 16:57:33,117 - INFO - [ITEM] Updated: Home_Heating_Mode (String) - Successfully updated item
+2026-01-21 16:57:33,119 - INFO - [API] Created new item: Heating_TargetPresets
+2026-01-21 16:57:33,120 - INFO - [ITEM] Created: Heating_TargetPresets (Group) - Successfully created item
+2026-01-21 16:57:33,122 - INFO - [API] Created new item: Home_Heating_UpdateHeater
+2026-01-21 16:57:33,122 - INFO - [ITEM] Created: Home_Heating_UpdateHeater (Switch) - Successfully created item
+2026-01-21 16:57:33,124 - INFO - [API] Created new item: KI_WallThermostat_SetTemp
+2026-01-21 16:57:33,125 - INFO - [ITEM] Created: KI_WallThermostat_SetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,127 - INFO - [API] Created new item: KI_Radiator_PresetTemp
+2026-01-21 16:57:33,127 - INFO - [ITEM] Created: KI_Radiator_PresetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,129 - INFO - [API] Created new item: HA_EN_WallThermostat_SetTemp
+2026-01-21 16:57:33,129 - INFO - [ITEM] Created: HA_EN_WallThermostat_SetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,131 - INFO - [API] Created new item: HA_Radiator_PresetTemp
+2026-01-21 16:57:33,132 - INFO - [ITEM] Created: HA_Radiator_PresetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,134 - INFO - [API] Created new item: LR_WallThermostat_SetTemp
+2026-01-21 16:57:33,134 - INFO - [ITEM] Created: LR_WallThermostat_SetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,136 - INFO - [API] Created new item: LR_Radiator_PresetTemp
+2026-01-21 16:57:33,137 - INFO - [ITEM] Created: LR_Radiator_PresetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,139 - INFO - [API] Created new item: DR_Radiator_Manu
+2026-01-21 16:57:33,139 - INFO - [ITEM] Created: DR_Radiator_Manu (Number) - Successfully created item
+2026-01-21 16:57:33,141 - INFO - [API] Created new item: DR_Radiator_PresetTemp
+2026-01-21 16:57:33,142 - INFO - [ITEM] Created: DR_Radiator_PresetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,144 - INFO - [API] Created new item: MAB_WallThermostat_SetTemp
+2026-01-21 16:57:33,144 - INFO - [ITEM] Created: MAB_WallThermostat_SetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,146 - INFO - [API] Created new item: MAB_Radiator_PresetTemp
+2026-01-21 16:57:33,146 - INFO - [ITEM] Created: MAB_Radiator_PresetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,148 - INFO - [API] Created new item: MIB_WallThermostat_SetTemp
+2026-01-21 16:57:33,148 - INFO - [ITEM] Created: MIB_WallThermostat_SetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,150 - INFO - [API] Created new item: MIB_Radiator_PresetTemp
+2026-01-21 16:57:33,151 - INFO - [ITEM] Created: MIB_Radiator_PresetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,153 - INFO - [API] Created new item: BAB_WallThermostat_SetTemp
+2026-01-21 16:57:33,153 - INFO - [ITEM] Created: BAB_WallThermostat_SetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,155 - INFO - [API] Created new item: BAB_Radiator_PresetTemp
+2026-01-21 16:57:33,155 - INFO - [ITEM] Created: BAB_Radiator_PresetTemp (Number) - Successfully created item
+2026-01-21 16:57:33,158 - INFO - [API] Created new item: VRC700_DayTemp
+2026-01-21 16:57:33,158 - INFO - [ITEM] Created: VRC700_DayTemp (Number) - Successfully created item
+2026-01-21 16:57:33,161 - INFO - [API] Created new item: Bulb_colour_change
+2026-01-21 16:57:33,161 - INFO - [ITEM] Created: Bulb_colour_change (Switch) - Successfully created item
+2026-01-21 16:57:33,163 - INFO - [API] Created new item: Switch_bulb
+2026-01-21 16:57:33,164 - INFO - [ITEM] Created: Switch_bulb (Switch) - Successfully created item
+2026-01-21 16:57:33,166 - INFO - [API] Created new item: Bulb_color
+2026-01-21 16:57:33,167 - INFO - [ITEM] Created: Bulb_color (Color) - Successfully created item
+2026-01-21 16:57:33,169 - INFO - [API] Created new item: CubeOne_Action
+2026-01-21 16:57:33,169 - INFO - [ITEM] Created: CubeOne_Action (String) - Successfully created item
+2026-01-21 16:57:33,171 - INFO - [API] Updated existing item: Switch_bulb
+2026-01-21 16:57:33,172 - INFO - [ITEM] Updated: Switch_bulb (Switch) - Successfully updated item
+2026-01-21 16:57:33,173 - INFO - [API] Created new item: colourRunning
+2026-01-21 16:57:33,174 - INFO - [ITEM] Created: colourRunning (String) - Successfully created item
+2026-01-21 16:57:33,176 - INFO - [API] Created new item: Dim_bulb
+2026-01-21 16:57:33,176 - INFO - [ITEM] Created: Dim_bulb (Dimmer) - Successfully created item
+2026-01-21 16:57:33,178 - INFO - [API] Created new item: CubeOne_Angle
+2026-01-21 16:57:33,179 - INFO - [ITEM] Created: CubeOne_Angle (Number) - Successfully created item
+2026-01-21 16:57:33,180 - INFO - [API] Created new item: Bulb_colour_cycle
+2026-01-21 16:57:33,180 - INFO - [ITEM] Created: Bulb_colour_cycle (Switch) - Successfully created item
+2026-01-21 16:57:33,182 - INFO - [API] Created new item: CubeOne_Side
+2026-01-21 16:57:33,182 - INFO - [ITEM] Created: CubeOne_Side (Number) - Successfully created item
+2026-01-21 16:57:33,184 - INFO - [API] Created new item: Bulb_color_temp
+2026-01-21 16:57:33,185 - INFO - [ITEM] Created: Bulb_color_temp (Number) - Successfully created item
+2026-01-21 16:57:33,186 - INFO - [API] Updated existing item: Bulb_color
+2026-01-21 16:57:33,187 - INFO - [ITEM] Updated: Bulb_color (Color) - Successfully updated item
+2026-01-21 16:57:33,189 - INFO - [API] Created new item: theColourArray
+2026-01-21 16:57:33,189 - INFO - [ITEM] Created: theColourArray (String) - Successfully created item
+2026-01-21 16:57:33,190 - INFO - [API] Created new item: Homematic_Reload_Datapoints
+2026-01-21 16:57:33,191 - INFO - [ITEM] Created: Homematic_Reload_Datapoints (Switch) - Successfully created item
+2026-01-21 16:57:33,192 - INFO - [API] Created new item: Bulb_colorpicker
+2026-01-21 16:57:33,192 - INFO - [ITEM] Created: Bulb_colorpicker (Color) - Successfully created item
+2026-01-21 16:57:33,194 - INFO - [API] Updated existing item: Bulb_color
+2026-01-21 16:57:33,194 - INFO - [ITEM] Updated: Bulb_color (String) - Successfully updated item
+2026-01-21 16:57:33,196 - INFO - [API] Created new item: Bulb1_colorpicker
+2026-01-21 16:57:33,196 - INFO - [ITEM] Created: Bulb1_colorpicker (Color) - Successfully created item
+2026-01-21 16:57:33,197 - INFO - [API] Created new item: Bulb1_color
+2026-01-21 16:57:33,198 - INFO - [ITEM] Created: Bulb1_color (String) - Successfully created item
+2026-01-21 16:57:33,199 - INFO - [API] Created new item: Bulb2_colorpicker
+2026-01-21 16:57:33,199 - INFO - [ITEM] Created: Bulb2_colorpicker (Color) - Successfully created item
+2026-01-21 16:57:33,201 - INFO - [API] Created new item: Bulb2_color
+2026-01-21 16:57:33,201 - INFO - [ITEM] Created: Bulb2_color (String) - Successfully created item
+2026-01-21 16:57:33,201 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 16:57:33,202 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 16:57:33,202 - INFO -   - mqtt: MQTT thing channels (in 1 file(s))
+2026-01-21 16:57:33,202 - INFO - 
+--- Installing Bindings ---
+2026-01-21 16:57:33,207 - INFO - [API] Successfully installed addon: binding-mqtt
+2026-01-21 16:57:33,207 - INFO - [BINDING] Installed: mqtt - MQTT thing channels
+2026-01-21 16:57:33,207 - INFO -   [BINDING] Success: Binding 'mqtt' installed
+2026-01-21 16:57:33,209 - INFO - 
+--- Creating 26 Rules ---
+2026-01-21 16:57:33,212 - INFO -   [API] Created new rule: presence_Reset_Presence_and_sensors_to_OFF_on_startup_1
+2026-01-21 16:57:33,212 - INFO - [RULE] Created: presence_Reset_Presence_and_sensors_to_OFF_on_startup_1 (Reset Presence and sensors to OFF on startup) - Successfully created rule
+2026-01-21 16:57:33,215 - INFO -   [API] Created new rule: presence_A_presence_sensor_was_updated_2
+2026-01-21 16:57:33,215 - INFO - [RULE] Created: presence_A_presence_sensor_was_updated_2 (A presence sensor was updated) - Successfully created rule
+2026-01-21 16:57:33,217 - INFO -   [API] Created new rule: presence_Presence_timer_expired_no_one_is_at_home_3
+2026-01-21 16:57:33,217 - INFO - [RULE] Created: presence_Presence_timer_expired_no_one_is_at_home_3 (Presence timer expired, no one is at home) - Successfully created rule
+2026-01-21 16:57:33,219 - INFO -   [API] Created new rule: presence_Set_heating_mode_based_on_presence_4
+2026-01-21 16:57:33,220 - INFO - [RULE] Created: presence_Set_heating_mode_based_on_presence_4 (Set heating mode based on presence) - Successfully created rule
+2026-01-21 16:57:33,221 - INFO -   [API] Created new rule: heating-modes_System_started_1
+2026-01-21 16:57:33,222 - INFO - [RULE] Created: heating-modes_System_started_1 (System started) - Successfully created rule
+2026-01-21 16:57:33,224 - INFO -   [API] Created new rule: heating-modes_Heizmodus_umschalten_und_Stellglieder_setzen_2
+2026-01-21 16:57:33,224 - INFO - [RULE] Created: heating-modes_Heizmodus_umschalten_und_Stellglieder_setzen_2 (Heizmodus umschalten und Stellglieder setzen) - Successfully created rule
+2026-01-21 16:57:33,226 - INFO -   [API] Created new rule: heating-modes_Wohnzimmer_Wandthermostat_folgt_VRC700f_3
+2026-01-21 16:57:33,227 - INFO - [RULE] Created: heating-modes_Wohnzimmer_Wandthermostat_folgt_VRC700f_3 (Wohnzimmer: Wandthermostat folgt VRC700f) - Successfully created rule
+2026-01-21 16:57:33,228 - INFO -   [API] Created new rule: heating-modes_PartySick_Modus_Ende_200_Uhr_4
+2026-01-21 16:57:33,229 - INFO - [RULE] Created: heating-modes_PartySick_Modus_Ende_200_Uhr_4 (Party/Sick Modus Ende 2:00 Uhr) - Successfully created rule
+2026-01-21 16:57:33,230 - INFO -   [API] Created new rule: heating-modes_Wochenendtrip_Ende_Montag_1300_Uhr_5
+2026-01-21 16:57:33,230 - INFO - [RULE] Created: heating-modes_Wochenendtrip_Ende_Montag_1300_Uhr_5 (Wochenendtrip Ende Montag 13:00 Uhr) - Successfully created rule
+2026-01-21 16:57:33,232 - INFO -   [API] Created new rule: heating-modes_130_Uhr_6
+2026-01-21 16:57:33,233 - INFO - [RULE] Created: heating-modes_130_Uhr_6 (1:30 Uhr) - Successfully created rule
+2026-01-21 16:57:33,234 - INFO -   [API] Created new rule: heating-modes_630_Uhr_Wochentag_7
+2026-01-21 16:57:33,234 - INFO - [RULE] Created: heating-modes_630_Uhr_Wochentag_7 (6:30 Uhr (Wochentag)) - Successfully created rule
+2026-01-21 16:57:33,236 - INFO -   [API] Created new rule: heating-modes_800_Uhr_Wochentag_8
+2026-01-21 16:57:33,236 - INFO - [RULE] Created: heating-modes_800_Uhr_Wochentag_8 (8:00 Uhr (Wochentag)) - Successfully created rule
+2026-01-21 16:57:33,238 - INFO -   [API] Created new rule: heating-modes_800_Uhr_Wochenende_9
+2026-01-21 16:57:33,238 - INFO - [RULE] Created: heating-modes_800_Uhr_Wochenende_9 (8:00 Uhr (Wochenende)) - Successfully created rule
+2026-01-21 16:57:33,240 - INFO -   [API] Created new rule: heating-modes_0830_Uhr_Woche_Homeoffice_10
+2026-01-21 16:57:33,240 - INFO - [RULE] Created: heating-modes_0830_Uhr_Woche_Homeoffice_10 (08:30 Uhr (Woche Homeoffice)) - Successfully created rule
+2026-01-21 16:57:33,242 - INFO -   [API] Created new rule: heating-modes_1800_Uhr_11
+2026-01-21 16:57:33,242 - INFO - [RULE] Created: heating-modes_1800_Uhr_11 (18:00 Uhr) - Successfully created rule
+2026-01-21 16:57:33,244 - INFO -   [API] Created new rule: heating-modes_2030_Uhr_12
+2026-01-21 16:57:33,244 - INFO - [RULE] Created: heating-modes_2030_Uhr_12 (20:30 Uhr) - Successfully created rule
+2026-01-21 16:57:33,246 - INFO -   [API] Created new rule: lighting_TV_Room_Floor_Lamp_Color_Cycle_1
+2026-01-21 16:57:33,246 - INFO - [RULE] Created: lighting_TV_Room_Floor_Lamp_Color_Cycle_1 (TV Room Floor Lamp Color Cycle) - Successfully created rule
+2026-01-21 16:57:33,248 - INFO -   [API] Created new rule: cube_Cube_One_Action_1
+2026-01-21 16:57:33,248 - INFO - [RULE] Created: cube_Cube_One_Action_1 (Cube One Action) - Successfully created rule
+2026-01-21 16:57:33,250 - INFO -   [API] Created new rule: cube_Cube_One_Side_2
+2026-01-21 16:57:33,250 - INFO - [RULE] Created: cube_Cube_One_Side_2 (Cube One Side) - Successfully created rule
+2026-01-21 16:57:33,251 - INFO -   [API] Created new rule: cube_Colour_change_timer_3
+2026-01-21 16:57:33,252 - INFO - [RULE] Created: cube_Colour_change_timer_3 (Colour change timer) - Successfully created rule
+2026-01-21 16:57:33,253 - INFO -   [API] Created new rule: ebusd_Periodic_eBus_data_update_using_MQTT_gets_1
+2026-01-21 16:57:33,254 - INFO - [RULE] Created: ebusd_Periodic_eBus_data_update_using_MQTT_gets_1 (Periodic eBus data update using MQTT get's) - Successfully created rule
+2026-01-21 16:57:33,255 - INFO -   [API] Created new rule: system_System_started__System_1
+2026-01-21 16:57:33,256 - INFO - [RULE] Created: system_System_started__System_1 (System started - System) - Successfully created rule
+2026-01-21 16:57:33,257 - INFO -   [API] Created new rule: system_OpenHAB_system_shutting_down_2
+2026-01-21 16:57:33,257 - INFO - [RULE] Created: system_OpenHAB_system_shutting_down_2 (OpenHAB system shutting down) - Successfully created rule
+2026-01-21 16:57:33,259 - INFO -   [API] Created new rule: color_LEDColorChanging_1
+2026-01-21 16:57:33,259 - INFO - [RULE] Created: color_LEDColorChanging_1 (LEDColorChanging) - Successfully created rule
+2026-01-21 16:57:33,261 - INFO -   [API] Created new rule: color_LEDColorChanging1_2
+2026-01-21 16:57:33,261 - INFO - [RULE] Created: color_LEDColorChanging1_2 (LEDColorChanging1) - Successfully created rule
+2026-01-21 16:57:33,262 - INFO -   [API] Created new rule: color_LEDColorChanging2_3
+2026-01-21 16:57:33,263 - INFO - [RULE] Created: color_LEDColorChanging2_3 (LEDColorChanging2) - Successfully created rule
+2026-01-21 16:57:33,263 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 16:57:33,263 - INFO - Execution completed at 2026-01-21 16:57:33.263302
+2026-01-21 16:57:33,263 - INFO - Total duration: 13.68 seconds
+2026-01-21 16:57:33,263 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 16:57:33,263 - INFO - Items Created: 38
+2026-01-21 16:57:33,263 - INFO - Items Updated: 4
+2026-01-21 16:57:33,263 - INFO - Rules Created: 26
+2026-01-21 16:57:33,263 - INFO - Rules Skipped: 0
+2026-01-21 16:57:33,264 - INFO - Bindings Installed: 1
+2026-01-21 16:57:33,264 - INFO - Bindings Failed: 0
+2026-01-21 16:57:33,264 - INFO - Bindings Not Installable: 0
+2026-01-21 16:57:33,264 - INFO - Errors: 1
+2026-01-21 16:57:33,264 - INFO - Success Rate: 98.55%
+2026-01-21 16:57:33,264 - INFO - 
+All logs saved to: shared_data/20260121_165719_gemini_fully_v8
+2026-01-21 16:57:33,264 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_165719_gemini_fully_v8/complete.txt

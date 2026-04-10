@@ -1,0 +1,20 @@
+rule "Switch jezus off"
+when
+   Item jezus changed to OFF
+then
+	logInfo("rules","Turning Kerstverlichting (off)")
+
+    for(member in gKerst){
+        member.sendCommand(OFF)
+    }
+end
+
+rule "Switch jezus on"
+when
+    Item jezus changed to ON
+then
+    logInfo("rules","Turning Kerstverlichting (on)")
+    for(member in gKerst){
+        member.sendCommand(ON)
+    }
+end

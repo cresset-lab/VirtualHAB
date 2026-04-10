@@ -1,0 +1,49 @@
+   Group   gPersistInfluxEveryUpdate           Switch     Wallplug_firstFloor_kitchen_cofeeMaker       "Moccamaster"     <switch>     (gPersistInfluxEveryUpdate)     { channel="tplinksmarthome:hs100:8F6DBF:led" }  
+
+   Number     Wallplug_firstFloor_kitchen_cofeeMaker_rssi       "Moccamaster signal (dBm)"     <signal>     (gPersistInfluxEveryUpdate)     { channel="tplinksmarthome:hs100:8F6DBF:rssi" }   
+
+   Number     LightSensor_GF_Bedroom_SqueezeboxRadio     "Bedroom squeezebox light sensor value is [%d]"     <lightsensor>     (gRoomBedroom, gPersistInfluxEveryUpdate) 
+
+   Number     LightSensor_FF_Kid1Room_SqueezeboxRadio     "Oldest kid room squeezebox light sensor value is [%d]"     <lightsensor>     (gRoomKid1Room, gPersistInfluxEveryUpdate)    
+
+   Number     EnergyMonitor_Household_Efergy     "Household energy monitor value is [%d]"     <energymonitor>     (gPersistInfluxEveryUpdate)   
+
+   Number     Dimmer_GF_Staircase_SensorPower     "Staircase light power consumption [%.0f W]"     <energymonitor>     (gRoomStaircase, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node5:sensor_power"}    
+
+   Number     Dimmer_GF_DiningRoom_SensorPower     "Dining room light power consumption [%.0f W]"     <energymonitor>     (gRoomStaircase, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node10:sensor_power"}   
+
+   Number     Relay_CL_LaundryRoom_meterWatts     "Laundry room main lights power consumption [%.0f W]"     <energymonitor>     (gRoomLaundryRoom, gPersistInfluxEveryUpdate)     { channel="zwave:device:2c3b27f3:node7:meter_watts" }   
+
+   Number     Sensor_CL_LaundryRoom_sensorTemperature     "Laundry room temperature is [%.0f °C]"     <temperature>     (gRoomLaundryRoom, gPersistInfluxEveryUpdate)     { channel="zwave:device:2c3b27f3:node40:sensor_temperature" } 
+
+   Number     Sensor_CL_LaundryRoom_sensorLuminance     "Laundry room light sensor value is [%d]"     <lightsensor>     (gRoomLaundryRoom, gPersistInfluxEveryUpdate)     { channel="zwave:device:2c3b27f3:node40:sensor_luminance" } 
+
+   Number     Sensor_CL_LaundryRoom_batteryLevel     "Laundry room battery Level is [%.0f %%]"     <battery>     (gRoomLaundryRoom, gPersistInfluxEveryUpdate, gBatteryMonitoredItems)     { channel="zwave:device:2c3b27f3:node40:battery-level" }    
+
+   Number     Sensor_GF_LivingRoomWall_sensorLuminance     "Living room light sensor value is [%d]"     <temperature>     (gRoomLivingRoom, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node18:sensor_luminance"} 
+
+   Number     Sensor_GF_LivingRoomWall_sensorTemperature     "Living room temperature is [%.0f °C]"     <lightsensor>     (gRoomLivingRoom, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node18:sensor_temperature"} 
+
+   Number     Sensor_GF_LivingRoomWall_batteryLevel     "Living room battery Level is [%.0f %%]"     <battery>     (gRoomLivingRoom, gPersistInfluxEveryUpdate, gBatteryMonitoredItems)     {channel="zwave:device:2c3b27f3:node18:battery-level"}  
+
+   Number     Wallplug_CL_LaudryRoom_TumbleDryer_SensorPower     "Laundry room tumble dryer power consumption [%.0f W]"     (gRoomLaundryRoom, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node21:sensor_power"}   
+
+   Number     Wallplug_CL_LaundryRoom_WashingMachine_SensorPower     "Laundry room washing machine power consumption [%.0f W]"     (gRoomLaundryRoom, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node20:sensor_power"}  
+
+   Number     Dimmer_CL_Bathroom_SensorPower     "Bathroom light power consumption [%.0f W]"     <energymonitor>     (gRoomBathroom, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node25:sensor_power"}  
+
+   Number     Dimmer_FF_Kid1Room_SensorPower     "Oldest kid room light power consumption [%.0f W]"     <energymonitor>     (gRoomKid1Room, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node31:sensor_power1"}  
+
+   Number     Sensor_FF_Kid1Room_BatteryLevel     "Oldest kid room battery Level is [%.0f %%]"     (gRoomKid1Room, gPersistInfluxEveryUpdate, gBatteryMonitoredItems)     {channel="zwave:device:2c3b27f3:node29:battery-level"}  
+
+   Number     Dimmer_GF_Bedroom_SensorPower     "Bedroom light power consumption [%.0f W]"     <energymonitor>     (gRoomBedroom, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node30:sensor_power"}  
+
+   Number     Dimmer_FF_Kid2Room_SensorPower     "Youngest kid power consumption [%.0f W]"     <energymonitor>     (gRoomKid2Room, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node32:sensor_power"}  
+
+   Number     Sensor_FF_Kid2Room_BatteryLevel     "Youngest kid room battery Level is [%.0f %%]"     (gRoomKid2Room, gPersistInfluxEveryUpdate, gBatteryMonitoredItems)     {channel="zwave:device:2c3b27f3:node41:battery-level"}  
+
+   Number     Wallswitch_GF_ComputerRoom_batteryLevel     "Computer room wall switch battery level is [%.0f %%]"     (gRoomComputerRoom, gPersistInfluxEveryUpdate)     {channel="zwave:device:2c3b27f3:node37:battery-level"}  
+
+   Number     Sensor_GF_Bedroom_Window1_batterylevel     "Bedroom window 1 battery level is [%.0f %%]"     <battery>     (gRoomBedroom, gPersistInfluxEveryUpdate, gBatteryMonitoredItems)     {channel="zwave:device:2c3b27f3:node38:battery-level"} 
+
+   Number     Sensor_GF_Bedroom_Window2_batterylevel     "Bedroom window 2 battery level is [%.0f %%]"     <battery>     (gRoomBedroom, gPersistInfluxEveryUpdate, gBatteryMonitoredItems)     {channel="zwave:device:2c3b27f3:node39:battery-level"}     

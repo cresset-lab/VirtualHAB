@@ -1,0 +1,13 @@
+
+rule "Initialize light states"
+	when
+		System started
+	then
+    
+		
+        for(light in Lights.members){
+        postUpdate(light, OFF)
+        }
+		
+end
+

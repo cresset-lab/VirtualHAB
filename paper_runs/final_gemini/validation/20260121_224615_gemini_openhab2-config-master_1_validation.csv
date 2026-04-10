@@ -1,0 +1,279 @@
+SUMMARY
+App Name,openhab2-config-master_1
+Experiment Mode,gemini
+Execution Folder,20260121_224615_gemini_openhab2-config-master_1
+Total Expected,226
+Total Created,245
+Correctly Created,209
+Misconfigured,6
+Missing,11
+Extra,30
+Accuracy (%),92.48
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+CNF_SCENE_EditingSceneNum,Number,[MAP(scenemap.map):%s]
+Door_Office,Contact,Office Door
+Light_Living_Room_Towers__Motion,Dimmer,
+WakeUpFadeTime,Number,Wake up Time Step [%d]
+Light_Living_Room,Dimmer,Woonkamer [%.1f]
+Light_Hallway__Rules,Dimmer,
+NauticDawnTime,DateTime,Sunrise [%1$tH:%1$tM]
+Duration_Motion_Overloop_Plafond__Scene_Motion,Number,
+Light_Kitchen_Table_Light__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+Enable_NightMotion_Hal_Achter_Color__Scene_Motion,Switch,Nachtmodus
+Light_Hallway__Scene_Motion,Dimmer,Intensiteit na beweging
+Light_Front_Garden_Right__Scene,Dimmer,
+Light_Front_Garden_Left__Rules,Dimmer,
+Duration_Motion_Kitchen_Table_Light__Scene_Motion,Number,
+Motion_LastMotion_Trap_Boven,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+Motion_LastMotion_Hal_Achter,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+Light_Frontdoor_2_color__Rules,Color,
+Light_Hal_Achter_Color__Scene_Motion_Night,Color,Kleur na beweging nacht
+Light_Kitchen__Motion,Dimmer,
+Countdown_Kitchen_Table_Light__Scene_Motion,Number,Kitchen_Table [%d]
+CNF_SCENE_Ignore_ROOM2,Switch,Ignore ROOM 2
+Light_Frontdoor_2__Rules,Dimmer,
+Enable_NightMotion_Werkkamer_Plafond__Scene_Motion,Switch,Nachtmodus
+Enable_Motion_Kitchen__Scene_Motion,Switch,Reageer op beweging
+Switch_Night_Mode,Switch,
+Light_Kitchen_Table_Light__Button,Dimmer,
+Illumination_Toilet,Number,Illumination Toilet [%d]
+Bedroom_Lamp,Switch,Bedroom Lamp
+Illumination_Huiskamer,Number,Illumination huiskamer [%d]
+Light_Frontdoor_1__Motion,Dimmer,
+Duration_Motion_Werkkamer_Plafond__Scene_Motion,Number,
+Door_Front,Contact,Front Door
+Duration_Motion_Kitchen__Scene_Motion,Number,
+Light_Front_Garden_Left__Proxy,Dimmer,
+Light_Kitchen_Table_Light__Motion,Dimmer,
+Light_Frontdoor_2_color__Proxy,Color,
+Light_Kitchen_Table_Light_color__Motion,Color,
+Light_Kitchen__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+vTimeOfDay,String,Current Time of Day [MAP(weather.map):%s]
+Illumination_Motion_Kitchen__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Countdown_Kitchen__Scene_Motion,Number,Kitchen [%d]
+Light_Frontdoor_1_color__Rules,Color,
+WakeUpAlarmTriggered,Switch,Wake up alarm triggered [%s]
+vSunrise_Time,DateTime,Day [%1$tH:%1$tM]
+Enable_Motion_Toilet__Scene_Motion,Switch,Reageer op beweging
+Illumination_Motion_Toilet__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Light_Living_Room__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+Light_Front_Garden_Left__Scene,Dimmer,
+Switch_hold_Bed,Switch,
+Light_Kitchen_Table_Light_color__Scene_Motion_Night,Color,Kleur na beweging nacht
+WakeUpAlarmSwitch,Switch,Wake up alarm [%s]
+Illumination_Motion_Living_Room_Towers__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Light_Living_Room_Towers,Dimmer,Zuillampen [%.1f]
+Light_Living_Room_Color__Scene_Motion_Night,Color,Kleur na beweging nacht
+Deurbel_Duur,Number,"Deurbel ring time [%d sec], 0 for unlimited"
+Sonos_Volume,Dimmer,Volume [%.1f %%]
+Light_Frontdoor_1__Rules,Dimmer,
+NauticDuskTime,DateTime,Sunset [%1$tH:%1$tM]
+Light_Hal_Achter__Motion,Dimmer,
+Light_Werkkamer_Plafond_color__Scene_Motion,Color,Kleur na beweging
+Motion_Status_Voortuin,Switch,Motion voortuin [%s]
+Light_Bedroom_Color,Color,Slaapkamer kleur [%.1f]
+Light_Garden__Scene,Dimmer,
+Door_Achter,Contact,Achter Door
+Switch_hold_Office,Switch,
+Light_Werkkamer_Plafond__Motion,Dimmer,
+Deurbel_Flood_protection,Number,"Max rings within 3 minutes [%s rings], 0 for unlimited"
+Switch_hold_Overloop,Switch,
+Deurbel_Count_3mins,Number,Rings past 3 minutes [%s]
+Light_Hal_Achter_Color__Scene_Motion,Color,
+Light_Living_Room_Color__Scene_Motion,Color,
+Countdown_Garden__Scene_Motion,Number,Garden [%d]
+Light_Bedroom__Proxy,Dimmer,
+Light_Werkkamer_Plafond__Button,Dimmer,
+Motion_LastMotion_Hal,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+Debug,Switch,debug
+Motion_LastMotion_Toilet,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+WakeUpMusic,Switch,Wake up with Sonos music
+Light_Hal_Achter__Scene_Motion,Dimmer,Intensiteit na beweging
+Countdown_Hal_Achter_Color__Scene_Motion,Number,Hal_Achter [%d]
+Light_Kitchen,Dimmer,Keuken [%.1f]
+Illumination_Schuur,Number,Illumination schuur [%d]
+WakeUpMusicFade,Switch,Fade sound level with light level
+WakeUpHour,Number,Wake up hour [%d]
+Countdown_Living_Room_Towers__Scene_Motion,Number,Living_Room_Towers [%d]
+Light_Frontdoor_1__Proxy,Dimmer,
+CNF_SCENE_Result,String,[%s]
+Duration_Motion_Living_Room__Scene_Motion,Number,
+Countdown_Shed__Scene_Motion,Number,Shed [%d]
+Light_Schuur__Motion,Switch,
+Light_Kitchen__Button,Dimmer,
+Enable_Motion_Shed__Scene_Motion,Switch,Reageer op beweging
+Bed_Job_Voet,Dimmer,Bed voet Job [%.1f]
+Enable_NightMotion_Living_Room__Scene_Motion,Switch,Nachtmodus
+Light_Hallway__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+Motion_LastMotion_Keuken,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+x10rf_Args,String,
+Light_Frontdoor_1,Dimmer,Voordeur 1 [%.1f]
+Illumination_Hal_Achter,Number,Illumination hal achter [%d]
+Illumination_Motion_Overloop_Plafond__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+CNF_SCENE_Ignore_ROOM3,Switch,Ignore ROOM 3
+Light_Frontdoor_2__Proxy,Dimmer,
+Illumination_Motion_Werkkamer_Plafond__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Light_Kitchen_Table_Light,Dimmer,Keuken tafel [%.1f]
+Door_Achter_Binnen,Contact,Toilet Door
+Door_Toilet,Contact,Toilet Door
+Enable_Motion_Hal_Achter__Scene_Motion,Switch,Reageer op beweging
+SecurityArmed,Switch,Security System Armed
+CNF_SCENE_ResultReset,Switch,
+Light_Living_Room_Towers__Button,Dimmer,
+Enable_NightMotion_Overloop_Plafond__Scene_Motion,Switch,Nachtmodus
+CNF_SCENE_Ignore_ROOM1,Switch,Ignore ROOM 1
+Bed_Job_Hoofd,Dimmer,Bed hoofd Job [%.1f]
+Light_Overloop_Plafond,Dimmer,Overloop plafond lamp [%.1f]
+Light_Overloop_Plafond__Button,Dimmer,
+Light_Garden__Motion,Dimmer,
+Switch_hold_Bedroom,Switch,
+Light_Garden_color__Scene,Color,
+Duration_Motion_Hallway__Scene_Motion,Number,
+Brievenbus,Contact,Brievenbus
+Enable_Motion_Overloop_Plafond__Scene_Motion,Switch,Reageer op beweging
+Countdown_Werkkamer_Plafond__Scene_Motion,Number,Werkkamer_Plafond [%d]
+Light_Werkkamer_Plafond__Scene_Motion,Dimmer,Intensiteit na beweging
+NauticNight,Switch,
+Duration_Motion_Toilet__Scene_Motion,Number,[%d]
+Illumination_Motion_Shed__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Light_Frontdoor_1_color__Proxy,Color,
+VoiceCommand,String,
+Countdown_Overloop_Plafond__Scene_Motion,Number,Overloop_Plafond [%d]
+Light_Toilet__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+Door_Tussen,Contact,Tussendeur
+Enable_NightMotion_Kitchen_Table_Light__Scene_Motion,Switch,Nachtmodus
+Countdown_Toilet__Scene_Motion,Number,Toilet [%d]
+Illumination_Aanrecht,Number,Illumination aanrecht [%d]
+Light_Garden_color__Rules,Color,
+x10rf,Switch,
+Light_Garden_2__Rules,Dimmer,
+Deurbel_1,Switch,Deurbel drukker [%s]
+Light_Front_Garden_Right__Rules,Dimmer,
+Motion_LastMotion_Trap_Beneden,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+Light_Kitchen__Scene_Motion,Dimmer,Intensiteit na beweging
+Light_Garden__Rules,Dimmer,
+Light_Hallway,Dimmer,Hal voor [%.1f]
+Light_Frontdoor_2_color,Color,Voordeur 2 Kleur [%.1f]
+Light_Kitchen_Table_Light__Scene_Motion,Dimmer,Intensiteit na beweging
+Deurbel_Count,Number,Rings counter [%s]
+Bed_Marielle_Voet,Dimmer,Bed voet Marielle [%.1f]
+Light_Toilet__Scene_Motion,Dimmer,Intensiteit na beweging
+Enable_Motion_Living_Room_Towers__Scene_Motion,Switch,Reageer op beweging
+Light_Living_Room_Color__Motion,Color,
+Illumination_Motion_Kitchen_Table_Light__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Enable_NightMotion_Kitchen__Scene_Motion,Switch,Nachtmodus
+Light_Kitchen_Table_Light_color__Scene_Motion,Color,
+Duration_Motion_Shed__Scene_Motion,Number,
+CNF_SCENE_EditMode,Switch,Edit Mode
+Light_Garden_2__Motion,Dimmer,
+vBed_Time,DateTime,Bed [%1$tH:%1$tM]
+Light_Toilet__Motion,Dimmer,
+Light_Garden_2_color__Rules,Color,
+Enable_NightMotion_Living_Room_Towers__Scene_Motion,Switch,Nachtmodus
+Enable_Motion_Kitchen_Table_Light__Scene_Motion,Switch,Reageer op beweging
+Enable_Motion_Living_Room__Scene_Motion,Switch,Reageer op beweging
+Motion_LastMotion_Office,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+Illumination_Motion_Hallway__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Door_Bedroom,Contact,Bedroom Door
+Duration_Motion_Hal_Achter__Scene_Motion,Number,
+Light_Werkkamer_Plafond_color__Motion,Color,
+Sonos_Controller,Player,Controller
+Light_Frontdoor_1_color,Color,Voordeur 1 Kleur [%.1f]
+Illumination_Motion_Living_Room__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Illumination_Office,Number,Illumination office [%d]
+Light_Werkkamer_Plafond_color__Scene_Motion_Night,Color,Kleur na beweging nacht
+Light_Overloop_Plafond__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+Enable_Motion_Werkkamer_Plafond__Scene_Motion,Switch,Reageer op beweging
+Duration_Motion_Living_Room_Towers__Scene_Motion,Number,
+Countdown_Living_Room__Scene_Motion,Number,Living_Room [%d]
+Motion_LastMotion_Aanrecht,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+Light_Living_Room__Motion,Dimmer,
+Light_Overloop_Plafond_color__Motion,Color,
+Illumination_Trap_Boven,Number,Illumination trap boven [%d]
+Illumination_Hal,Number,Illumination hal [%d]
+Light_Bedroom,Dimmer,Slaapkamer p[%.1f]
+Light_Hallway__Motion,Dimmer,
+Light_Overloop_Plafond_color__Scene_Motion_Night,Color,Kleur na beweging nacht
+WakeUpMinute,Number,Wake up minute [%d]
+Deurbel_3,Switch,Deurbel [%s]
+vNight_Time,DateTime,Night [%1$tH:%1$tM]
+Motion_LastMotion_Huiskamer,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+Light_Hal_Achter__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+Light_Living_Room__Button,Dimmer,
+Light_Bedroom__Button,Dimmer,
+Light_Front_Garden_Right__Proxy,Dimmer,
+Countdown_Hallway__Scene_Motion,Number,Hallway [%d]
+Light_Werkkamer_Plafond__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+vMorning_Time,DateTime,Morning [%1$tH:%1$tM]
+CNF_SCENE_Action,Number,
+Enable_Motion_Hallway__Scene_Motion,Switch,Reageer op beweging
+Enable_NightMotion_Hallway__Scene_Motion,Switch,Nachtmodus
+Illumination_Keuken,Number,Illumination keuken[%d]
+Motion_LastMotion_Schuur,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+vSunset_Time,DateTime,Evening [%1$tH:%1$tM]
+Light_Shed_Garden__Rules,Dimmer,
+Light_Werkkamer_Plafond__Proxy,Dimmer,
+Light_Overloop_Plafond__Motion,Dimmer,
+Light_Frontdoor_2,Dimmer,Voordeur 2 [%.1f]
+Bed_Marielle_Hoofd,Dimmer,Bed hoofd Marielle [%.1f]
+Light_Hal_Achter_Color__Motion,Color,
+vEvening_Time,DateTime,Afternoon [ %1$tH:%1$tM]
+Deurbel_Enable,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+WakeUpMusicVolume,Number,Dimmer,Type mismatch
+Light_Shed_Garden__Scene,Dimmer,Switch,Type mismatch
+Light_Frontdoor_1_color__Scene,Color,String,Type mismatch
+Light_Frontdoor_1__Scene,Dimmer,Number,Type mismatch
+Light_Frontdoor_2__Scene,Dimmer,Number,Type mismatch
+Light_Frontdoor_2_color__Scene,Color,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+Light_Garden_2_color__Motion,Color,
+Duration_Motion_Garden__Scene_Motion,Number,
+Enable_NightMotion_Garden__Scene_Motion,Switch,#1 Nachtmodus
+Light_Garden_color__Scene_Motion_Night,Color,#1 Kleur na beweging nacht
+Light_Garden_color__Scene_Motion,Color,
+Light_Living_Room__Scene_Motion,Dimmer,Intensiteit na beweging
+Light_Garden_color__Motion,Color,
+Enable_Motion_Garden__Scene_Motion,Switch,#1 Reageer op beweging
+Light_Garden__Scene_Motion_Night,Dimmer,#1 Intensiteit na beweging nacht
+Motion_Trap_Boven,Switch,Motion Trap boven [%s]
+Light_Garden__Scene_Motion,Dimmer,#1 Intensiteit na beweging
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Actual_Light_Dimmer,Dimmer,Created
+Light_Werkkamer_Plafond__UI,Dimmer,Created
+Light_Shed_Garden__Setby,String,Created
+Color_FF_Bed_Sue,Color,Created
+Switch_hold_1,Switch,Created
+Color_FF_Bed_Paul,Color,Created
+Color_FF_Bed_Torch,Color,Created
+CNF_SCENE_Scene1,String,Created
+Light_Proxy_Dimmer,Dimmer,Created
+LightControls,Group,Created
+KitechEcho_Speak,String,Created
+Switch_hold_4,Switch,Created
+BasementFloodSensor_BinarySensorFlood,Switch,Created
+Light_Werkkamer_Plafond__Rules,Dimmer,Created
+zwave_device_6167783f_node8_sensor_door,Contact,Created
+Actual_Light_Switch,Switch,Created
+null_Living_Room_Towers_Color,Dimmer,Created
+zwave_device_6167783f_node8_battery_level,Number:Dimensionless,Created
+KitchenEcho_Speak,Player,Updated
+Light_Proxy_Color,Color,Created
+Switch_hold_3,Switch,Created
+zwave_device_6167783f_node5_alarm_tamper2,Switch,Created
+Countdown,Group,Created
+PatioLight_Dimmer,Dimmer,Created
+Light_Overloop_Plafond_color_temp__Button,Number,Created
+triggeringItem,Dimmer,Created
+Actual_Light_Color,Color,Created
+FF_Bed,Color,Created
+BedRoomColorGroup,Color,Created
+Light_Proxy_Switch,Switch,Created

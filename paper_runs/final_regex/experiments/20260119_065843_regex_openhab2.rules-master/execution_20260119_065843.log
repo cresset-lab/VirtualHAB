@@ -1,0 +1,169 @@
+2026-01-19 06:58:43,376 - INFO - Execution started at 2026-01-19 06:58:43.375884
+2026-01-19 06:58:43,376 - INFO - Output directory: shared_data/20260119_065843_regex_openhab2.rules-master
+2026-01-19 06:58:43,376 - INFO - Output directory: shared_data/20260119_065843_regex_openhab2.rules-master
+2026-01-19 06:58:43,379 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:58:43,380 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:58:43,385 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:58:46,390 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:58:49,431 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:58:52,488 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:58:55,494 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:58:58,584 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:58:58,584 - INFO - Fetched - 3 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:58:58,585 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:58:58,585 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:58:58,585 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:58:58,585 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:58:58,594 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:58:58,594 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:58:58,600 - INFO -   [DELETED] Rule: test_Test_rule_1
+2026-01-19 06:58:58,605 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:58:58,605 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:58:58,605 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:58:58,605 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:58:58,609 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:58:58,610 - INFO - [WARN] No filter specified. Deleting all 3 items.
+2026-01-19 06:58:58,613 - INFO -   [DELETED] Item: Wz_Light_Scene
+2026-01-19 06:58:58,616 - INFO -   [DELETED] Item: Wz_Light_Color
+2026-01-19 06:58:58,619 - INFO -   [DELETED] Item: Wz_Light_Brightness
+2026-01-19 06:58:58,619 - INFO - Deleted 3 items, failed 0.
+2026-01-19 06:58:58,619 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:58:58,624 - INFO - 
+--- Creating 33 Items ---
+2026-01-19 06:58:58,631 - INFO - [API] Created new item: Bad_Waschmaschine_Zustand
+2026-01-19 06:58:58,632 - INFO - [ITEM] Created: Bad_Waschmaschine_Zustand (Switch) - Successfully created item
+2026-01-19 06:58:58,635 - INFO - [API] Created new item: Wohnzimmer_RolladeR_Level
+2026-01-19 06:58:58,635 - INFO - [ITEM] Created: Wohnzimmer_RolladeR_Level (Dimmer) - Successfully created item
+2026-01-19 06:58:58,639 - INFO - [API] Created new item: UWZ_AlertActive
+2026-01-19 06:58:58,639 - INFO - [ITEM] Created: UWZ_AlertActive (Number) - Successfully created item
+2026-01-19 06:58:58,641 - INFO - [API] Created new item: DWD_LastUpdate
+2026-01-19 06:58:58,641 - INFO - [ITEM] Created: DWD_LastUpdate (Switch) - Successfully created item
+2026-01-19 06:58:58,644 - INFO - [API] Created new item: WeatherAlert_Message
+2026-01-19 06:58:58,644 - INFO - [ITEM] Created: WeatherAlert_Message (String) - Successfully created item
+2026-01-19 06:58:58,646 - INFO - [API] Created new item: Diele_Dimmer_Level
+2026-01-19 06:58:58,646 - INFO - [ITEM] Created: Diele_Dimmer_Level (Dimmer) - Successfully created item
+2026-01-19 06:58:58,649 - INFO - [API] Created new item: UWZ_Message
+2026-01-19 06:58:58,650 - INFO - [ITEM] Created: UWZ_Message (String) - Successfully created item
+2026-01-19 06:58:58,652 - INFO - [API] Created new item: WeatherAlert_RAWMessage
+2026-01-19 06:58:58,653 - INFO - [ITEM] Created: WeatherAlert_RAWMessage (Number) - Successfully created item
+2026-01-19 06:58:58,655 - INFO - [API] Created new item: Bad_Waschmaschine_Energieverbrauch
+2026-01-19 06:58:58,655 - INFO - [ITEM] Created: Bad_Waschmaschine_Energieverbrauch (Number) - Successfully created item
+2026-01-19 06:58:58,657 - INFO - [API] Created new item: dwd
+2026-01-19 06:58:58,657 - INFO - [ITEM] Created: dwd (Number) - Successfully created item
+2026-01-19 06:58:58,660 - INFO - [API] Created new item: Diele_Tuer_State
+2026-01-19 06:58:58,660 - INFO - [ITEM] Created: Diele_Tuer_State (Contact) - Successfully created item
+2026-01-19 06:58:58,662 - INFO - [API] Created new item: DWD_Message
+2026-01-19 06:58:58,663 - INFO - [ITEM] Created: DWD_Message (String) - Successfully created item
+2026-01-19 06:58:58,665 - INFO - [API] Created new item: Flur_Briefkasten_Zustand
+2026-01-19 06:58:58,665 - INFO - [ITEM] Created: Flur_Briefkasten_Zustand (String) - Successfully created item
+2026-01-19 06:58:58,667 - INFO - [API] Created new item: AstroSunData_Position_Elevation
+2026-01-19 06:58:58,667 - INFO - [ITEM] Created: AstroSunData_Position_Elevation (Number) - Successfully created item
+2026-01-19 06:58:58,669 - INFO - [API] Created new item: WeatherAlert
+2026-01-19 06:58:58,670 - INFO - [ITEM] Created: WeatherAlert (String) - Successfully created item
+2026-01-19 06:58:58,672 - INFO - [API] Created new item: WohnzimmerSideboard_Eingeschaltet
+2026-01-19 06:58:58,672 - INFO - [ITEM] Created: WohnzimmerSideboard_Eingeschaltet (Switch) - Successfully created item
+2026-01-19 06:58:58,674 - INFO - [API] Created new item: Washingmachine_PowerUsedCycle
+2026-01-19 06:58:58,675 - INFO - [ITEM] Created: Washingmachine_PowerUsedCycle (Number) - Successfully created item
+2026-01-19 06:58:58,677 - INFO - [API] Created new item: Wohnzimmer_RolladeK_Level
+2026-01-19 06:58:58,677 - INFO - [ITEM] Created: Wohnzimmer_RolladeK_Level (Dimmer) - Successfully created item
+2026-01-19 06:58:58,680 - INFO - [API] Created new item: uwz
+2026-01-19 06:58:58,681 - INFO - [ITEM] Created: uwz (Number) - Successfully created item
+2026-01-19 06:58:58,684 - INFO - [API] Created new item: DWD_AlertActive
+2026-01-19 06:58:58,684 - INFO - [ITEM] Created: DWD_AlertActive (Number) - Successfully created item
+2026-01-19 06:58:58,686 - INFO - [API] Created new item: Washingmachine_PowerStart
+2026-01-19 06:58:58,687 - INFO - [ITEM] Created: Washingmachine_PowerStart (Number) - Successfully created item
+2026-01-19 06:58:58,690 - INFO - [API] Created new item: Flur_Tuer_State
+2026-01-19 06:58:58,690 - INFO - [ITEM] Created: Flur_Tuer_State (Contact) - Successfully created item
+2026-01-19 06:58:58,692 - INFO - [API] Created new item: Washingmachine_OpState
+2026-01-19 06:58:58,692 - INFO - [ITEM] Created: Washingmachine_OpState (Number) - Successfully created item
+2026-01-19 06:58:58,708 - INFO - [API] Created new item: KU_RolladenActive
+2026-01-19 06:58:58,708 - INFO - [ITEM] Created: KU_RolladenActive (Rollershutter) - Successfully created item
+2026-01-19 06:58:58,712 - INFO - [API] Created new item: WeatherAlertActive
+2026-01-19 06:58:58,713 - INFO - [ITEM] Created: WeatherAlertActive (Number) - Successfully created item
+2026-01-19 06:58:58,715 - INFO - [API] Created new item: Washingmachine_PowerEnd
+2026-01-19 06:58:58,716 - INFO - [ITEM] Created: Washingmachine_PowerEnd (Number) - Successfully created item
+2026-01-19 06:58:58,719 - INFO - [API] Created new item: Wohnzimmer_RolladeL_Level
+2026-01-19 06:58:58,719 - INFO - [ITEM] Created: Wohnzimmer_RolladeL_Level (Dimmer) - Successfully created item
+2026-01-19 06:58:58,723 - INFO - [API] Created new item: Kueche_Rollade_Level
+2026-01-19 06:58:58,724 - INFO - [ITEM] Created: Kueche_Rollade_Level (Dimmer) - Successfully created item
+2026-01-19 06:58:58,728 - INFO - [API] Created new item: AstroSunData_Position_Azimuth
+2026-01-19 06:58:58,728 - INFO - [ITEM] Created: AstroSunData_Position_Azimuth (Number) - Successfully created item
+2026-01-19 06:58:58,732 - INFO - [API] Created new item: WZ_RolladenActive
+2026-01-19 06:58:58,732 - INFO - [ITEM] Created: WZ_RolladenActive (Rollershutter) - Successfully created item
+2026-01-19 06:58:58,747 - INFO - [API] Created new item: Bad_Waschmaschine_Power_Aktuell
+2026-01-19 06:58:58,748 - INFO - [ITEM] Created: Bad_Waschmaschine_Power_Aktuell (Number) - Successfully created item
+2026-01-19 06:58:58,752 - INFO - [API] Created new item: WittenWetter_Current_CurrentConditions
+2026-01-19 06:58:58,752 - INFO - [ITEM] Created: WittenWetter_Current_CurrentConditions (Number) - Successfully created item
+2026-01-19 06:58:58,756 - INFO - [API] Created new item: WeatherAlert_LastUpdate
+2026-01-19 06:58:58,756 - INFO - [ITEM] Created: WeatherAlert_LastUpdate (Number) - Successfully created item
+2026-01-19 06:58:58,757 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:58:58,759 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:58:58,759 - INFO -   - astro: Astro thing channels (in 6 file(s))
+2026-01-19 06:58:58,759 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:58:58,767 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-19 06:58:58,767 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-19 06:58:58,767 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-19 06:58:58,770 - INFO - 
+--- Creating 18 Rules ---
+2026-01-19 06:58:58,776 - INFO -   [API] Created new rule: wz.evening.shutters_Close_shutters_WZ_half_on_sunset2_1
+2026-01-19 06:58:58,777 - INFO - [RULE] Created: wz.evening.shutters_Close_shutters_WZ_half_on_sunset2_1 (Close shutters WZ half on sunset2) - Successfully created rule
+2026-01-19 06:58:58,780 - INFO -   [API] Created new rule: wz.day.shutters_Close_shutters_half_on_morning_dawn_1
+2026-01-19 06:58:58,781 - INFO - [RULE] Created: wz.day.shutters_Close_shutters_half_on_morning_dawn_1 (Close shutters half on morning dawn) - Successfully created rule
+2026-01-19 06:58:58,784 - INFO -   [API] Created new rule: sz.panel_Panel_Button_4_triggers_short_1
+2026-01-19 06:58:58,784 - INFO - [RULE] Created: sz.panel_Panel_Button_4_triggers_short_1 (Panel Button 4 triggers short) - Successfully created rule
+2026-01-19 06:58:58,786 - INFO -   [API] Created new rule: sz.panel_Panel_Button_4_triggers_long_2
+2026-01-19 06:58:58,787 - INFO - [RULE] Created: sz.panel_Panel_Button_4_triggers_long_2 (Panel Button 4 triggers long) - Successfully created rule
+2026-01-19 06:58:58,790 - INFO -   [API] Created new rule: weather.extremecond_Alert_if_snow_is_falling_1
+2026-01-19 06:58:58,790 - INFO - [RULE] Created: weather.extremecond_Alert_if_snow_is_falling_1 (Alert if snow is falling) - Successfully created rule
+2026-01-19 06:58:58,794 - INFO -   [API] Created new rule: weather.extremecond_Push_UWZ_Alerts_2
+2026-01-19 06:58:58,794 - INFO - [RULE] Created: weather.extremecond_Push_UWZ_Alerts_2 (Push UWZ Alerts) - Successfully created rule
+2026-01-19 06:58:58,797 - INFO -   [API] Created new rule: weather.extremecond_WeatherAlert_RAWMessage_Changed_3
+2026-01-19 06:58:58,798 - INFO - [RULE] Created: weather.extremecond_WeatherAlert_RAWMessage_Changed_3 (WeatherAlert_RAWMessage_Changed) - Successfully created rule
+2026-01-19 06:58:58,800 - INFO -   [API] Created new rule: weather.extremecond_DWD_Changed_4
+2026-01-19 06:58:58,801 - INFO - [RULE] Created: weather.extremecond_DWD_Changed_4 (DWD_Changed) - Successfully created rule
+2026-01-19 06:58:58,803 - INFO -   [API] Created new rule: blinds_sunsetfull_Close_shutters_full_on_night_1
+2026-01-19 06:58:58,804 - INFO - [RULE] Created: blinds_sunsetfull_Close_shutters_full_on_night_1 (Close shutters full on night) - Successfully created rule
+2026-01-19 06:58:58,807 - INFO -   [API] Created new rule: blinds_sunsetfull_Helper_Close_shutters_full_on_night_2
+2026-01-19 06:58:58,807 - INFO - [RULE] Created: blinds_sunsetfull_Helper_Close_shutters_full_on_night_2 (Helper Close shutters full on night) - Successfully created rule
+2026-01-19 06:58:58,810 - INFO -   [API] Created new rule: ku.morning.shutters_Open_shutters_KU_half_on_sunrise_1
+2026-01-19 06:58:58,811 - INFO - [RULE] Created: ku.morning.shutters_Open_shutters_KU_half_on_sunrise_1 (Open shutters KU half on sunrise) - Successfully created rule
+2026-01-19 06:58:58,814 - INFO -   [API] Created new rule: blinds_sunsetdim1_Close_shutters_half_on_sunset2_1
+2026-01-19 06:58:58,814 - INFO - [RULE] Created: blinds_sunsetdim1_Close_shutters_half_on_sunset2_1 (Close shutters half on sunset2) - Successfully created rule
+2026-01-19 06:58:58,817 - INFO -   [API] Created new rule: ku.evening.shutters_Close_shutters_KU_half_on_sunset2_1
+2026-01-19 06:58:58,818 - INFO - [RULE] Created: ku.evening.shutters_Close_shutters_KU_half_on_sunset2_1 (Close shutters KU half on sunset2) - Successfully created rule
+2026-01-19 06:58:58,822 - INFO -   [API] Created new rule: household_Washingmachine_Consumption_State_Machine_Extended_1
+2026-01-19 06:58:58,823 - INFO - [RULE] Created: household_Washingmachine_Consumption_State_Machine_Extended_1 (Washingmachine Consumption State Machine (Extended)) - Successfully created rule
+2026-01-19 06:58:58,826 - INFO -   [API] Created new rule: household_Letterbox_Notification_2
+2026-01-19 06:58:58,826 - INFO - [RULE] Created: household_Letterbox_Notification_2 (Letterbox Notification) - Successfully created rule
+2026-01-19 06:58:58,829 - INFO -   [API] Created new rule: wz.morning.shutters_Open_shutters_WZ_half_on_sunrise_1
+2026-01-19 06:58:58,829 - INFO - [RULE] Created: wz.morning.shutters_Open_shutters_WZ_half_on_sunrise_1 (Open shutters WZ half on sunrise) - Successfully created rule
+2026-01-19 06:58:58,833 - INFO -   [API] Created new rule: wohnzimmer_motion_sideboardbutton_Wohnzimmer_Motion_1_Button_1_triggers_short_1
+2026-01-19 06:58:58,833 - INFO - [RULE] Created: wohnzimmer_motion_sideboardbutton_Wohnzimmer_Motion_1_Button_1_triggers_short_1 (Wohnzimmer Motion 1 Button 1 triggers short) - Successfully created rule
+2026-01-19 06:58:58,837 - INFO -   [API] Created new rule: fl.light.doors_Light_the_hallway_if_door_is_open_1
+2026-01-19 06:58:58,837 - INFO - [RULE] Created: fl.light.doors_Light_the_hallway_if_door_is_open_1 (Light the hallway if door is open) - Successfully created rule
+2026-01-19 06:58:58,837 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:58:58,838 - INFO - Execution completed at 2026-01-19 06:58:58.838129
+2026-01-19 06:58:58,838 - INFO - Total duration: 15.46 seconds
+2026-01-19 06:58:58,838 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:58:58,838 - INFO - Items Created: 33
+2026-01-19 06:58:58,838 - INFO - Items Updated: 0
+2026-01-19 06:58:58,838 - INFO - Rules Created: 18
+2026-01-19 06:58:58,838 - INFO - Rules Skipped: 0
+2026-01-19 06:58:58,838 - INFO - Bindings Installed: 1
+2026-01-19 06:58:58,838 - INFO - Bindings Failed: 0
+2026-01-19 06:58:58,838 - INFO - Bindings Not Installable: 0
+2026-01-19 06:58:58,838 - INFO - Errors: 1
+2026-01-19 06:58:58,839 - INFO - Success Rate: 98.08%
+2026-01-19 06:58:58,839 - INFO - 
+All logs saved to: shared_data/20260119_065843_regex_openhab2.rules-master
+2026-01-19 06:58:58,839 - INFO - Created completion marker: shared_data/20260119_065843_regex_openhab2.rules-master/complete.txt

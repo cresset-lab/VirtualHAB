@@ -1,0 +1,171 @@
+2026-01-21 07:36:39,017 - INFO - Execution started at 2026-01-21 07:36:39.017774
+2026-01-21 07:36:39,018 - INFO - Output directory: shared_data/20260121_073639_gemini_openhab-config-master_4
+2026-01-21 07:36:39,018 - INFO - Output directory: shared_data/20260121_073639_gemini_openhab-config-master_4
+2026-01-21 07:36:39,018 - INFO - === Experiment Configuration ===
+2026-01-21 07:36:39,018 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 07:36:39,018 - INFO - USE_GEMINI: True
+2026-01-21 07:36:39,018 - INFO - ================================
+2026-01-21 07:36:39,019 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:36:39,019 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:36:39,024 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:36:42,030 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:36:45,034 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:36:48,127 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:36:51,152 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:36:54,178 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:36:57,183 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:00,194 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:03,211 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:06,228 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:09,272 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:12,295 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:15,316 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:18,335 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:21,354 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:24,370 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:27,393 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:30,410 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:33,424 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:36,441 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:39,455 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 07:37:39,456 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 07:37:39,456 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 07:37:39,456 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 07:37:39,456 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 07:37:39,504 - INFO - [API] Fetched all rules successfully.
+2026-01-21 07:37:39,505 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 07:37:39,513 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 07:37:39,513 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 07:37:39,513 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 07:37:39,513 - INFO - 
+--- Deleting All Items ---
+2026-01-21 07:37:39,516 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:37:39,516 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 07:37:39,516 - INFO - No items to delete.
+2026-01-21 07:37:39,517 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 07:37:39,517 - INFO - 
+--- Extracting Items from 3 Rule Files ---
+2026-01-21 07:37:39,517 - INFO - [Gemini Mode] Using Gemini API to extract items from 3 rule files
+2026-01-21 07:37:46,174 - INFO - [Extraction Complete] Found 32 items
+2026-01-21 07:37:46,174 - INFO - 
+--- Creating 32 Items ---
+2026-01-21 07:37:46,230 - INFO - [API] Created new item: reloadOnce
+2026-01-21 07:37:46,231 - INFO - [ITEM] Created: reloadOnce (Switch) - Successfully created item
+2026-01-21 07:37:46,237 - INFO - [API] Created new item: elec_price
+2026-01-21 07:37:46,238 - INFO - [ITEM] Created: elec_price (Number) - Successfully created item
+2026-01-21 07:37:46,242 - INFO - [API] Created new item: gas_price
+2026-01-21 07:37:46,242 - INFO - [ITEM] Created: gas_price (Number) - Successfully created item
+2026-01-21 07:37:46,247 - INFO - [API] Created new item: water_price
+2026-01-21 07:37:46,247 - INFO - [ITEM] Created: water_price (Number) - Successfully created item
+2026-01-21 07:37:46,252 - INFO - [API] Created new item: Flukso_Elec_Total
+2026-01-21 07:37:46,252 - INFO - [ITEM] Created: Flukso_Elec_Total (Number) - Successfully created item
+2026-01-21 07:37:46,258 - INFO - [API] Created new item: Elec_Today
+2026-01-21 07:37:46,259 - INFO - [ITEM] Created: Elec_Today (Number) - Successfully created item
+2026-01-21 07:37:46,266 - INFO - [API] Created new item: Elec_Cost_Today
+2026-01-21 07:37:46,266 - INFO - [ITEM] Created: Elec_Cost_Today (Number) - Successfully created item
+2026-01-21 07:37:46,271 - INFO - [API] Created new item: Flukso_Gas_Total
+2026-01-21 07:37:46,271 - INFO - [ITEM] Created: Flukso_Gas_Total (Number) - Successfully created item
+2026-01-21 07:37:46,277 - INFO - [API] Created new item: Gas_Today
+2026-01-21 07:37:46,278 - INFO - [ITEM] Created: Gas_Today (Number) - Successfully created item
+2026-01-21 07:37:46,283 - INFO - [API] Created new item: Gas_Cost_Today
+2026-01-21 07:37:46,284 - INFO - [ITEM] Created: Gas_Cost_Today (Number) - Successfully created item
+2026-01-21 07:37:46,288 - INFO - [API] Created new item: Flukso_Water_Total
+2026-01-21 07:37:46,289 - INFO - [ITEM] Created: Flukso_Water_Total (Number) - Successfully created item
+2026-01-21 07:37:46,293 - INFO - [API] Created new item: Water_Today
+2026-01-21 07:37:46,294 - INFO - [ITEM] Created: Water_Today (Number) - Successfully created item
+2026-01-21 07:37:46,298 - INFO - [API] Created new item: Water_Cost_Today
+2026-01-21 07:37:46,299 - INFO - [ITEM] Created: Water_Cost_Today (Number) - Successfully created item
+2026-01-21 07:37:46,306 - INFO - [API] Created new item: Cost_Today
+2026-01-21 07:37:46,307 - INFO - [ITEM] Created: Cost_Today (Number) - Successfully created item
+2026-01-21 07:37:46,311 - INFO - [API] Created new item: Flukso_Elec
+2026-01-21 07:37:46,312 - INFO - [ITEM] Created: Flukso_Elec (Number) - Successfully created item
+2026-01-21 07:37:46,315 - INFO - [API] Created new item: Flukso_Elec_LastUpdate
+2026-01-21 07:37:46,316 - INFO - [ITEM] Created: Flukso_Elec_LastUpdate (String) - Successfully created item
+2026-01-21 07:37:46,320 - INFO - [API] Created new item: Flukso_Gas
+2026-01-21 07:37:46,321 - INFO - [ITEM] Created: Flukso_Gas (Number) - Successfully created item
+2026-01-21 07:37:46,325 - INFO - [API] Created new item: Flukso_Gas_LastUpdate
+2026-01-21 07:37:46,325 - INFO - [ITEM] Created: Flukso_Gas_LastUpdate (String) - Successfully created item
+2026-01-21 07:37:46,329 - INFO - [API] Created new item: Flukso_Gas_Minute
+2026-01-21 07:37:46,329 - INFO - [ITEM] Created: Flukso_Gas_Minute (Number) - Successfully created item
+2026-01-21 07:37:46,333 - INFO - [API] Created new item: Flukso_Water
+2026-01-21 07:37:46,333 - INFO - [ITEM] Created: Flukso_Water (Number) - Successfully created item
+2026-01-21 07:37:46,337 - INFO - [API] Created new item: Flukso_Water_LastUpdate
+2026-01-21 07:37:46,337 - INFO - [ITEM] Created: Flukso_Water_LastUpdate (String) - Successfully created item
+2026-01-21 07:37:46,341 - INFO - [API] Created new item: Flukso_Water_Minute
+2026-01-21 07:37:46,341 - INFO - [ITEM] Created: Flukso_Water_Minute (Number) - Successfully created item
+2026-01-21 07:37:46,345 - INFO - [API] Created new item: S_Bat01
+2026-01-21 07:37:46,345 - INFO - [ITEM] Created: S_Bat01 (Number) - Successfully created item
+2026-01-21 07:37:46,349 - INFO - [API] Created new item: S_Bat01_LastUpdate
+2026-01-21 07:37:46,349 - INFO - [ITEM] Created: S_Bat01_LastUpdate (DateTime) - Successfully created item
+2026-01-21 07:37:46,353 - INFO - [API] Created new item: S_Bat02
+2026-01-21 07:37:46,353 - INFO - [ITEM] Created: S_Bat02 (Number) - Successfully created item
+2026-01-21 07:37:46,358 - INFO - [API] Created new item: S_Bat02_LastUpdate
+2026-01-21 07:37:46,358 - INFO - [ITEM] Created: S_Bat02_LastUpdate (DateTime) - Successfully created item
+2026-01-21 07:37:46,363 - INFO - [API] Created new item: S_Bat04
+2026-01-21 07:37:46,363 - INFO - [ITEM] Created: S_Bat04 (Number) - Successfully created item
+2026-01-21 07:37:46,367 - INFO - [API] Created new item: S_Bat04_LastUpdate
+2026-01-21 07:37:46,367 - INFO - [ITEM] Created: S_Bat04_LastUpdate (DateTime) - Successfully created item
+2026-01-21 07:37:46,371 - INFO - [API] Created new item: S_Hall01
+2026-01-21 07:37:46,372 - INFO - [ITEM] Created: S_Hall01 (Number) - Successfully created item
+2026-01-21 07:37:46,375 - INFO - [API] Created new item: S_Hall01_LastUpdate
+2026-01-21 07:37:46,375 - INFO - [ITEM] Created: S_Hall01_LastUpdate (DateTime) - Successfully created item
+2026-01-21 07:37:46,379 - INFO - [API] Created new item: CO2
+2026-01-21 07:37:46,379 - INFO - [ITEM] Created: CO2 (Number) - Successfully created item
+2026-01-21 07:37:46,382 - INFO - [API] Created new item: S_CO2_LastUpdate
+2026-01-21 07:37:46,382 - INFO - [ITEM] Created: S_CO2_LastUpdate (DateTime) - Successfully created item
+2026-01-21 07:37:46,383 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 07:37:46,383 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 07:37:46,384 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 07:37:46,384 - INFO - 
+--- Installing Bindings ---
+2026-01-21 07:37:46,384 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 07:37:46,384 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 07:37:46,385 - INFO - 
+--- Creating 12 Rules ---
+2026-01-21 07:37:46,390 - INFO -   [API] Created new rule: flukso_Electricity_conversion_1
+2026-01-21 07:37:46,392 - INFO - [RULE] Created: flukso_Electricity_conversion_1 (Electricity conversion) - Successfully created rule
+2026-01-21 07:37:46,395 - INFO -   [API] Created new rule: flukso_Gas_conversion_2
+2026-01-21 07:37:46,395 - INFO - [RULE] Created: flukso_Gas_conversion_2 (Gas conversion) - Successfully created rule
+2026-01-21 07:37:46,398 - INFO -   [API] Created new rule: flukso_Water_conversion_3
+2026-01-21 07:37:46,399 - INFO - [RULE] Created: flukso_Water_conversion_3 (Water conversion) - Successfully created rule
+2026-01-21 07:37:46,402 - INFO -   [API] Created new rule: flukso_Cost_conversion_4
+2026-01-21 07:37:46,402 - INFO - [RULE] Created: flukso_Cost_conversion_4 (Cost conversion) - Successfully created rule
+2026-01-21 07:37:46,406 - INFO -   [API] Created new rule: flukso_Records_last_Elec_update_time_5
+2026-01-21 07:37:46,407 - INFO - [RULE] Created: flukso_Records_last_Elec_update_time_5 (Records last Elec update time) - Successfully created rule
+2026-01-21 07:37:46,409 - INFO -   [API] Created new rule: flukso_Records_last_Gas_update_time_6
+2026-01-21 07:37:46,409 - INFO - [RULE] Created: flukso_Records_last_Gas_update_time_6 (Records last Gas update time) - Successfully created rule
+2026-01-21 07:37:46,413 - INFO -   [API] Created new rule: flukso_Records_last_Water_update_time_7
+2026-01-21 07:37:46,413 - INFO - [RULE] Created: flukso_Records_last_Water_update_time_7 (Records last Water update time) - Successfully created rule
+2026-01-21 07:37:46,415 - INFO -   [API] Created new rule: sensor_Records_last_bat01_sensor_update_time_1
+2026-01-21 07:37:46,416 - INFO - [RULE] Created: sensor_Records_last_bat01_sensor_update_time_1 (Records last bat01 sensor update time) - Successfully created rule
+2026-01-21 07:37:46,422 - INFO -   [API] Created new rule: sensor_Records_last_bat02_sensor_update_time_2
+2026-01-21 07:37:46,422 - INFO - [RULE] Created: sensor_Records_last_bat02_sensor_update_time_2 (Records last bat02 sensor update time) - Successfully created rule
+2026-01-21 07:37:46,426 - INFO -   [API] Created new rule: sensor_Records_last_bat04_sensor_update_time_3
+2026-01-21 07:37:46,426 - INFO - [RULE] Created: sensor_Records_last_bat04_sensor_update_time_3 (Records last bat04 sensor update time) - Successfully created rule
+2026-01-21 07:37:46,430 - INFO -   [API] Created new rule: sensor_Records_last_hall01_sensor_update_time_4
+2026-01-21 07:37:46,431 - INFO - [RULE] Created: sensor_Records_last_hall01_sensor_update_time_4 (Records last hall01 sensor update time) - Successfully created rule
+2026-01-21 07:37:46,434 - INFO -   [API] Created new rule: sensor_Records_last_CO2_sensor_update_time_5
+2026-01-21 07:37:46,435 - INFO - [RULE] Created: sensor_Records_last_CO2_sensor_update_time_5 (Records last CO2 sensor update time) - Successfully created rule
+2026-01-21 07:37:46,435 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 07:37:46,435 - INFO - Execution completed at 2026-01-21 07:37:46.435641
+2026-01-21 07:37:46,435 - INFO - Total duration: 67.42 seconds
+2026-01-21 07:37:46,436 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 07:37:46,436 - INFO - Items Created: 32
+2026-01-21 07:37:46,436 - INFO - Items Updated: 0
+2026-01-21 07:37:46,436 - INFO - Rules Created: 12
+2026-01-21 07:37:46,436 - INFO - Rules Skipped: 0
+2026-01-21 07:37:46,436 - INFO - Bindings Installed: 0
+2026-01-21 07:37:46,437 - INFO - Bindings Failed: 0
+2026-01-21 07:37:46,437 - INFO - Bindings Not Installable: 1
+2026-01-21 07:37:46,437 - INFO - Errors: 2
+2026-01-21 07:37:46,437 - INFO - Success Rate: 95.56%
+2026-01-21 07:37:46,437 - INFO - 
+All logs saved to: shared_data/20260121_073639_gemini_openhab-config-master_4
+2026-01-21 07:37:46,437 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_073639_gemini_openhab-config-master_4/complete.txt

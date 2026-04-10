@@ -1,0 +1,88 @@
+rule "Heizung_Proxy_Changed"
+when
+    Member of Heizung_Soll_Proxy changed
+then
+    val heizungProxy = triggeringItem
+    logInfo("Heizung.rules","TriggeringItem: "+heizungProxy.name )
+    val heizungString = Bad_Heizung_Soll_Proxy
+    val heizung = WZ_Heizung_Soll
+    val heizungMode = WZ_Heizung_Mode_General
+    if(heizungProxy.state == 99){
+        heizungMode.sendCommand(0)
+    }
+    else{
+        heizung.sendCommand(heizungProxy.state )
+    }
+end
+
+
+
+rule "Heizung_Local_Changed"
+when
+    Member of Heizung_Soll changed
+then
+    val heizung = triggeringItem
+    logInfo("Heizung.rules","TriggeringItem: "+heizung.name )
+    val heizungProxy = Kueche_Heizung_Soll_Proxy
+    heizungProxy.postUpdate(heizung.state )
+end
+
+rule "Heizung_Disable_High_Temperature"
+when
+    Member of Heizung_Ist changed or
+    Member of Heizung_Soll changed
+then
+
+    val heizungChanged = triggeringItem
+    val heizungString  = Kueche_Heizung_Mode
+
+
+    logInfo("Heizung.rules","TriggeringItem: "+heizungChanged.name )
+    val heizungIst = Bad_Heizung_Ist
+    val heizungSoll = Bad_Heizung_Soll
+    val heizungMode = Kueche_Heizung_Mode
+    val heizungModeGeneral = Bad_Heizung_Mode_General
+    val fenster = Tim_Fenster
+
+    if((heizungModeGeneral.state == 1 || heizungModeGeneral.state == "On") && fenster.state == CLOSED) 
+    {
+        if(heizungIst.state > heizungSoll.state+1){
+            heizungMode.sendCommand(0)
+        }
+
+        if((heizungMode.state == 0 || heizungMode.state == "Off") && heizungIst.state < heizungSoll.state){
+            heizungMode.sendCommand(1)
+        }
+    }
+end
+
+rule "Heizung_Mode_General_Changed"
+when
+    Member of Heizung_Mode_General changed
+then
+    val heizungModeGeneral = triggeringItem
+    logInfo("Heizung.rules","TriggeringItem: "+heizungModeGeneral.name )
+    val heizungString  = WZ_Heizung_Mode_General
+    val heizungMode = Kueche_Heizung_Mode
+    heizungMode.sendCommand(heizungModeGeneral.state)
+end
+
+rule "Heizung_Mode_Fenster"
+when
+    Member of Fenster changed
+then
+    val fenster = triggeringItem
+    logInfo("Heizung.rules","TriggeringItem: "+fenster.name )
+
+    val heizung = Kueche_Heizung_Mode
+    val heizungGeneral = Kueche_Heizung_Mode_General
+
+    if(heizungGeneral.state != 0){    
+        if(fenster.state==OPEN){
+            heizung.sendCommand(0)
+        }else {
+        heizung.sendCommand(1)
+        }
+        
+    }  
+end

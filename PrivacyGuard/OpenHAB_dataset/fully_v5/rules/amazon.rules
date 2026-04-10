@@ -1,0 +1,14 @@
+rule "front door open"
+when
+	Item FrontDoorSensor changed to OPEN
+then
+	Echo_Playroom_TTS.sendCommand("Front door is open")
+end
+
+rule "front door closed"
+when
+	Item FrontDoorSensor changed to CLOSED
+then
+	Echo_Playroom_TTS.sendCommand("Front door is closed")
+end
+

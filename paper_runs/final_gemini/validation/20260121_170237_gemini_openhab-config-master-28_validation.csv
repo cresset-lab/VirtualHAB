@@ -1,0 +1,39 @@
+SUMMARY
+App Name,openhab-config-master-28
+Experiment Mode,gemini
+Execution Folder,20260121_170237_gemini_openhab-config-master-28
+Total Expected,9
+Total Created,16
+Correctly Created,9
+Misconfigured,0
+Missing,0
+Extra,7
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+dm_KitchenCabinet,Dimmer,Kitchen
+sw_FrontPorchLight,Switch,Front Porch
+HVAC1_HeatSetPoint,Number,Downstairs Heat Set [%.0f F]
+HVAC2_CoolSetPoint,Number,Upstairs Cool Set [%.0f F]
+HVAC1_CoolSetPoint,Number,Downstairs Cool Set [%.0f F]
+sw_BackPorchLight,Switch,Back Porch
+sw_BedroomVent,Switch,Bedroom Vent
+dm_FamilyRoomLamp,Dimmer,Family Room
+dm_MasterBedroomLamp,Dimmer,Bedroom Lamp
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+sw_WFH,Switch,Updated
+wx_Temperature,Number,Created
+sw_PreSunset,Switch,Created
+sw_CivilDawn,Switch,Created
+sw_WorkDay,Switch,Created
+sw_Vacation,Switch,Created
+sw_Sunrise,Switch,Created

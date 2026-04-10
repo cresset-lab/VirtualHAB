@@ -1,0 +1,52 @@
+SUMMARY
+App Name,full_v4
+Experiment Mode,regex
+Execution Folder,20260119_062315_regex_full_v4
+Total Expected,29
+Total Created,14
+Correctly Created,11
+Misconfigured,3
+Missing,15
+Extra,0
+Accuracy (%),37.93
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ApplianceFreezer_nMode,Number,
+Internet_sUpdate,Switch,
+sNight,Switch,
+ApplianceClothesDryer_nMode,Number,
+ApplianceWashingMachine_nMode,Number,
+ApplianceWashingMachine_nPower,Number,
+sMorning,Switch,
+ApplianceDishwasher_nMode,Number,
+sEvening,Switch,
+ApplianceClothesDryer_nPower,Number,
+B01T001_sReset,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+NRK_sOnline,Switch,Number,Type mismatch
+Yr_sOnline,Switch,Number,Type mismatch
+Get_sOnline,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+ApplianceFreezer_nPower,Number,
+Internet_tLastUpdate,DateTime,
+ApplianceDishwasher_nPower,Number,
+Internet_nUpload,Number,
+Mains_nEnergy24h,Number,
+sDay,Switch,
+Dropbox_sOnline,Switch,
+Internet_sOnline,Switch,
+Mains_nEnergy,Number,
+Google_sOnline,Switch,
+Event,String,
+Internet_nLatency,Number,
+Internet_nDownload,Number,
+ApplianceWaterHeater_nMode,Number,
+ApplianceWaterHeater_nPower,Number,
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

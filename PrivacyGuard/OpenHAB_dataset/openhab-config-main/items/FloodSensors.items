@@ -1,0 +1,33 @@
+/* Flood Sensor Fibaro Wohnzimmer */
+Group   gFloodSensorKitchen "Flood Sensor Kueche"   <rain>  (Kueche)    ["Sensor"] {
+    widget="oh-label-card" [
+        item="Flood_Kitchen_Alert",
+        footer="Küche",
+        icon="oh:rain",
+        title="Flood Sensor",
+        action="group",
+        background="=(items.Flood_Kitchen_Alert.state === 'OFF' ? '' : 'red')"
+    ],
+    listWidget="oh-label-item" [
+        subtitle="Küche",
+        title="Flood Sensor",
+        item="Flood_Kitchen_Alert",
+        icon="oh:rain"
+    ],
+    cellWidget="oh-label-cell" [
+        item="Flood_Kitchen_Alert",
+        footer="State",
+        subtitle="Küche",
+        icon="oh:water",
+        action="group",
+        color="red",
+        title="Flood",
+        actionGroupPopupItem="gFloodSensorKitchen",
+        expandable=false,
+        on="=items.Flood_Kitchen_Alert.state === 'ON'"
+    ]
+}
+Switch	Flood_Kitchen_Alert	"Flood Alert Kueche [%s]"	(gFloodSensorKitchen)		["Alert", "Current"]  { channel="zwave:device:162ba72dc55:node28:alarm_flood" }
+Number	Flood_Kitchen_Temp	"Küche Temperature [%.1f °C]"	<temperature>	(gFloodSensorKitchen, TemperatureSensors)		["Measurement","Temperature"]  { channel="zwave:device:162ba72dc55:node28:sensor_temperature" }
+//Number	Flood_Kitchen_Battery	"Küche Battery [%d %%]"	(gFloodSensorKitchen, BatteryStatus)		["Measurement", "Level"]  { channel="zwave:device:162ba72dc55:node28:battery-level" }
+DateTime Flood_Kitchen_LastAlert	"Flood Alert Kueche [%1$td.%1$tm. %1$tH:%1$tM]"	(gFloodSensorKitchen)  ["Measurement","Timestamp"]

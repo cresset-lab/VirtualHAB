@@ -1,0 +1,66 @@
+ rule "Fische fuettern"
+when
+	Item FischeFuettern changed to ON
+then
+	sendCommand(Wall_Plug, ON)
+	createTimer(now.plusSeconds(60*10))
+    sendCommand(Wall_Plug, OFF)
+        sendCommand(FischeFuettern, OFF)
+end 
+
+rule "TV Power Echo"
+when
+    Item TV_Power_Echo received update
+then
+	if (WP_Universal.state == OFF) {
+        sendCommand(WP_Universal, ON)
+        createTimer(now.plusSeconds(4))
+        LG_TV_Power.postUpdate(ON)
+    } else {
+        if (LG_TV_Power.state == OFF) {
+            LG_TV_Power.postUpdate(ON)
+        }
+	}
+end
+
+rule "Robot Vacuum Echo"
+when
+    Item MiRobot_Vacuum_Echo received update
+then
+    if (MiRobot_Vacuum_Echo.state == ON) {
+        sendCommand (actionControl, "vacuum")  // command aus broadlink.map
+    } else {
+        sendCommand (actionControl, "dock")
+    }
+end
+
+rule "Robot Vacuum Echo Spot"
+when
+    Item MiRobot_Vacuum_Spot_Echo received update
+then
+    if (MiRobot_Vacuum_Spot_Echo.state == ON) {
+        sendCommand (actionControl, "spot")  
+        // command aus broadlink.map
+    } else {
+        sendCommand (actionControl, "dock")
+    }
+end
+
+rule "Switch all"
+when
+    Item All_Echo received update
+then
+    // Geraete OFF -> switch on
+    sendCommand(NAS, ON)
+    
+    if (WP_Universal.state == OFF) {
+        sendCommand(WP_Universal, ON)
+        createTimer(now.plusSeconds(4))
+         LG_TV_Power.postUpdate(ON)
+    } else {
+        if (LG_TV_Power.state == OFF) {
+            LG_TV_Power.postUpdate(ON)
+        }
+	}
+
+end

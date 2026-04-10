@@ -1,0 +1,15 @@
+ 
+
+rule "Температура обогревателя"
+	when
+		Item selHeater received command
+	then
+		switch(receivedCommand) {
+                case 0 : sendCommand(HeaterTemp, 21)
+                case 1 : sendCommand(HeaterTemp, 22)
+                case 2 : sendCommand(HeaterTemp, 22.5)
+                case 3 : sendCommand(HeaterTemp, 23)
+                case 4 : sendCommand(HeaterTemp, 23.5)
+                case 5 : sendCommand(HeaterTemp, 24)
+		}
+	end

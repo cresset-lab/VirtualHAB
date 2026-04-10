@@ -1,0 +1,209 @@
+
+// === MISC RULES ==========================================
+
+rule "Heating safe switch"
+when
+	Time cron "0 00 01,02,03,04 ? * *"
+then
+	logWarn("heating", "Set safe off")
+	g_hz_all.sendCommand(cfgHeatingTempOff.state as Number)
+end
+
+// === TIME RULES ==========================================
+
+rule "Heating NIGHT"
+when
+	Time cron "0 00 22 ? * *"
+then
+	logWarn("heating", "Set NIGHT")
+
+	hz_temp_auto.sendCommand(cfgHeatingTempNight.state as Number)
+end
+
+rule "Heating MORNING"
+when
+	Time cron "0 00 5 ? * *"
+then
+	logWarn("heating", "Set MORNING")
+
+	hz_temp_auto.sendCommand(cfgHeatingTempHeat.state as Number)
+end
+
+rule "Heating DAY"
+when
+	Time cron "0 00 7 ? * *"
+then
+	logWarn("heating", "Set DAY")
+
+	hz_temp_auto.sendCommand(cfgHeatingTempDay.state as Number)
+end
+
+rule "Heating EVENING"
+when
+	Time cron "0 00 18 ? * *"
+then
+	logWarn("heating", "Set EVENING")
+
+	hz_temp_auto.sendCommand(cfgHeatingTempHeat.state as Number)
+end
+
+// This rule is fired if any window open/closed
+// Will stop heating on open
+rule "Windows state changed"
+when
+	Item all_windows received update or
+	Item all_windows received command or
+    Item all_windows changed
+then
+    if (cfgHeatingEnable.state != ON || (cfgHeatingAutoEnable.state != ON && hz_temp_auto.state != cfgHeatingTempOff.state)) {
+		logInfo("heating", "Windows: Auto disabled")
+		return
+	}
+    logInfo("heating", "Windows state changed")
+	for(sensor_group in all_windows.members){
+    val room_name = kg_windows
+
+        if (sensor_group.state == OPEN) {
+            // Stop heating
+            logInfo("heating", "Windows: Room " + room_name + " window is open, stop heating")
+            // Check that we have heating for this room
+
+                room_hz.sendCommand(cfgHeatingTempOff.state as Number)
+        }
+    }
+end
+
+// === RULE CONTROLS ==========================================
+
+rule "Heating Auto command"
+when
+	Item hz_temp_auto changed
+then
+	if (cfgHeatingEnable.state != ON || (cfgHeatingAutoEnable.state != ON && hz_temp_auto.state != cfgHeatingTempOff.state)) {
+		logInfo("heating", "Auto disabled")
+        g_hz_all.sendCommand(cfgHeatingTempOff.state as Number)
+		return
+	}
+
+	// Check perisstance only if setting temp != OFF
+	if (hz_temp_auto.state != cfgHeatingTempOff.state) {
+		// Check that people are here
+		if (cfgHeatingPersistanceEnable.state == ON) {
+			if (presAll.state != ON) {
+				// Nobody at home, skip auto set
+				logInfo("heating", "Nobody at home, skip auto set")
+				g_hz_all.sendCommand(cfgHeatingTempOff.state as Number)
+				return
+			}
+		}
+	}
+
+	logInfo("heating", "Auto temp -> " + hz_temp_auto.state)
+	// g_hz_auto.sendCommand(hz_temp_auto.state as Number)
+
+    // Now we can apply new temp to members
+    for(s in g_hz_auto.members){
+    val room_name = kg_heating_thermostat
+        logWarn("heating", "Item room: " + room_name)
+
+        var room_heating_enabled = true
+        var room_sensors_enabled = true
+
+        // Check that we have master-switch for this room
+        val SwitchItem room_switch = kg_heating_enabled
+            // If we have
+            // logWarn("heating", "Item room sw: " + room_switch)
+            if (room_switch.state == OFF) {
+                logWarn("heating", "Room " + room_name + " switch " + room_switch.name + " is " + room_switch.state)
+                room_heating_enabled = false
+            }
+        // Check that we have window-sensors for this room
+        val GroupItem room_sensors = all_windows
+
+            for(sensor in room_sensors.members){
+                if (room_sensors_enabled) {
+                    if (sensor.state == OFF || sensor.state == OPEN) {
+                        logWarn("heating", "Room " + room_name + " sensor " + sensor.name + " is " + sensor.state)
+                        room_sensors_enabled = false
+                    }
+                }
+            }
+
+        // Apply final state?
+        var set_item = false
+
+        if (room_heating_enabled) {
+            if (room_sensors_enabled) {
+                set_item = true
+            } else {
+                logWarn("heating", "Set room " + room_name + " -> disabled (sensors)")
+            }
+        } else {
+            logWarn("heating", "Set room " + room_name + " -> disabled (switched off)")
+        }
+
+        if (set_item) {
+            logWarn("heating", "Set room " + room_name + " -> " + hz_temp_auto.state)
+            s.sendCommand(hz_temp_auto.state as Number)
+        } else {
+            logWarn("heating", "Set room " + room_name + " -> OFF")
+            s.sendCommand(cfgHeatingTempOff.state as Number)
+        }
+    }
+end
+
+// === HEATING SWITCHES =========================================
+
+rule "Heating NS boost switch"
+when
+	Item ns_heating_boost changed
+then
+	if (ON != cfgHeatingEnable.state) {
+		logInfo("heating", "Heating disabled")
+		return
+	}
+
+	logInfo("heating", "Heating NS boost -> " + ns_heating_boost.state)
+
+	if (ON == ns_heating_boost.state) {
+		ns_heating_boost_power_sw.sendCommand(ON)
+		ns_heating_mode.sendCommand("BOOST")
+	} else {
+        ns_heating_boost_power_sw.sendCommand(OFF)
+		ns_heating_mode.sendCommand("MANUAL")
+	}
+end
+
+rule "Heating presense switch"
+when
+	Item presAll changed
+then
+	if (ON != cfgHeatingEnable.state) {
+		logInfo("heating", "Heating disabled")
+		return
+	}
+
+	if (ON != cfgHeatingPersistanceEnable.state && ON == presAll.state) {
+		logInfo("heating", "Return-heat is disabled")
+		return
+	}
+
+	logInfo("heating", "Heating switched by presence to " + presAll.state)
+
+	if (presAll.state == ON) {
+		g_hz_all.sendCommand(hz_temp_auto.state as Number)
+	} else {
+		g_hz_all.sendCommand(cfgHeatingTempOff.state as Number)
+	}
+end
+
+rule "Heating master switch"
+when
+	Item cfgHeatingEnable changed
+then
+	if (cfgHeatingEnable.state == ON) {
+		g_hz_all.sendCommand(hz_temp_auto.state as Number)
+	} else {
+		g_hz_all.sendCommand(cfgHeatingTempOff.state as Number)
+	}
+end

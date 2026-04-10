@@ -1,0 +1,110 @@
+import org.joda.time.*
+import org.openhab.core.library.types.*
+import org.openhab.core.library.types.PercentType
+import org.openhab.core.library.items.SwitchItem
+import org.openhab.model.script.actions.*
+import org.openhab.model.script.actions.Timer
+import java.util.HashMap
+import java.util.LinkedHashMap
+import java.util.ArrayList
+import java.util.Map
+import java.util.concurrent.locks.Lock
+import java.util.concurrent.locks.ReentrantLock
+
+var Timer timer = null
+
+rule "Utebelysning pxx vid solnedgxxng"
+when
+	Item Sunset_Event received update ON
+then
+	sendCommand(GF_Nexa_Utebelysning, ON)
+	sendCommand(GF_Nexa_Sovrummet, ON)
+end
+
+rule "Sovrummet av klockan 23:00"
+when
+	Time cron "0 0 23 * * ?"
+then
+	sendCommand(GF_Nexa_Sovrummet, OFF)
+end
+
+rule "Utebelysning av vid 00:00 sxxn-tors"
+when
+	Time cron "0 0 0 ? * SUN-THU"
+then
+	sendCommand(GF_Nexa_Utebelysning, OFF)
+end
+
+rule "Utebelysning av vid 02:00 fre-lrxxr"
+when
+	Time cron "0 0 2 ? * FRI-SAT"
+then
+	sendCommand(GF_Nexa_Utebelysning, OFF)
+end
+
+rule "Utebelysning pxx vid morgon"
+when
+	Time cron "0 30 5 * * ?"
+then
+	sendCommand(GF_Nexa_Utebelysning, ON)
+end
+
+rule "Utebelysning av vid soluppgxxng"
+when	
+	Item Sunrise_Event received update ON
+then
+	sendCommand(GF_Nexa_Utebelysning, OFF)
+	sendCommand(GF_Nexa_Sovrummet, OFF)
+end
+
+rule "Sovrumslampan pxx vid morgon veckodagar"
+when
+	Time cron "0 0 6 ? * MON-FRI"
+then
+	sendCommand(GF_Nexa_Sovrummet, ON)
+end
+
+rule "Sovrumslampan pxx vid morgon helg"
+when
+	Time cron "0 0 9 ? * SAT-SUN"
+then
+	sendCommand(GF_Nexa_Sovrummet, ON)
+end
+
+rule "Sovrumslampan axx vid morgon helg"
+when
+	Time cron "0 0 11 ? * SAT-SUN"
+then
+	sendCommand(GF_Nexa_Sovrummet, OFF)
+end
+
+rule "Motorvxxmare veckodagar"
+when
+	Time cron "0 30 5 ? * MON-FRI"
+then
+	logInfo("Timers", "Motorvxxmaruttag pxx ")
+	sendCommand(GF_Nexa_Motorvarmare, ON)
+end
+
+rule "Stxxng av motorvxxmaruttag efter 2 timmar frxxn pxxslag"
+when
+	Item GF_Nexa_Motorvarmare received command
+then
+	if (receivedCommand == ON) {
+                if (timer == null) {
+                        // first ON command, so create a timer to turn the light off again
+                        timer = createTimer(now.plusSeconds(120))
+                        sendCommand(GF_Nexa_Motorvarmare, OFF)
+                } else {
+                        // subsequent ON command, so reschedule the existing timer
+                        timer.reschedule(now.plusMinutes(120))
+                }
+        } else if (receivedCommand == OFF) {
+                // remove any previously scheduled timer
+                if (timer != null) {
+                        timer.cancel
+                        timer = null
+                }
+        }
+end
+

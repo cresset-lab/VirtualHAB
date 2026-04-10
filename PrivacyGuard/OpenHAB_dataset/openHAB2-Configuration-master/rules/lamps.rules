@@ -1,0 +1,19 @@
+rule "Turn Lights off when sun rises or everyone left home"
+when 
+  Item S_Day_S changed from OFF to ON
+  Item G_PresenceAll_s changed from ON to OFF
+then
+  H_Scene.sendCommand("Off")
+end
+
+
+
+rule "Turn Lights on if somebody comes home and it is night"
+when
+  Item S_Night_S changed from OFF to ON or 
+  Item G_PresenceAll_S changed from OFF to ON
+then
+  if (S_Night_S.state == ON && G_PresenceAll_S == ON) {
+    H_Scene.sendCommand("Evening")
+  }
+end

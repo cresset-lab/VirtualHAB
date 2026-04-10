@@ -1,0 +1,57 @@
+SUMMARY
+App Name,fully_swenden
+Experiment Mode,gemini
+Execution Folder,20260121_055332_gemini_fully_swenden
+Total Expected,31
+Total Created,33
+Correctly Created,30
+Misconfigured,0
+Missing,1
+Extra,3
+Accuracy (%),96.77
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+FrontSide_Temp_Sensor,Number,Temperatur [%.1f °C]
+Bathroom_Motion_Sensor,Contact,Rörelsesensor
+Shower_Motion_Sensor,Contact,Rörelsesensor
+Shower_Mirror_Light,Switch,Belysning spegel
+Entre_Motion_Sensor,Contact,Rörelsesensor
+Bathroom_Mirror_Light,Switch,Belysning spegel
+BackSide_Motion_Sensor,Contact,Rörelsesensor
+Bathroom_Dimmer,Dimmer,Dimmer [%d %%]
+KF1_B2Short,Switch,KFOB Short Button 2
+KF1_B3Short,Switch,KFOB Short Button 3
+Mode,Number,Läge:
+Sunrise_Event,Switch,
+Outdoor_Motion_Sensor_Active,Switch,Rörelsesensor aktiv
+Shower_Dimmer,Dimmer,Dimmer [%d %%]
+Shower_Bench_Light,Switch,Belysning bänk
+Sunset_Event,Switch,
+BackSide_Light_Switch,Switch,Belysning baksida
+FrontSide_Engine_Heater,Switch,Motorvärmare
+FrontSide_Motion_Sensor,Contact,Rörelsesensor
+Entre_Light_Sensor,Number,Ljussensor [%d lx]
+Entre_Dimmer,Dimmer,Dimmer [%d %%]
+KF1_B4Short,Switch,KFOB Short Button 4
+KF1_B2Long,Switch,KFOB Long Button 2
+KF1_B3Long,Switch,KFOB Long Button 3
+KF1_B4Long,Switch,KFOB Long Button 4
+Presence,Number,Närvaro:
+KF1_B1Short,Switch,KFOB Short Button 1
+KF1_B1Long,Switch,KFOB Long Button 1
+FrontSide_Light_Switch,Switch,Belysning framsida
+Sunrise_Time,DateTime,Sunrise [%1$tH:%1$tM]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+gMotionSensorIndoor,Group,
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gOutsideLights,Group,Created
+All_Lights_FirstFloor,Switch,Created
+All_Lights_GroundFloor,Switch,Created

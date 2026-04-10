@@ -1,0 +1,30 @@
+SUMMARY
+App Name,openhab-rules-master
+Experiment Mode,regex
+Execution Folder,20260119_065407_regex_openhab-rules-master
+Total Expected,7
+Total Created,7
+Correctly Created,6
+Misconfigured,1
+Missing,0
+Extra,0
+Accuracy (%),85.71
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+vSunrise_Time,DateTime,Day [%1$tH:%1$tM]
+vMorning_Time,DateTime,Morning [%1$tH:%1$tM]
+vEvening_Time,DateTime,Afternoon [ %1$tH:%1$tM]
+vNight_Time,DateTime,Night [%1$tH:%1$tM]
+vSunset_Time,DateTime,Evening [%1$tH:%1$tM]
+vBed_Time,DateTime,Bed [%1$tH:%1$tM]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+FF_Virtual_TimeOfDay,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

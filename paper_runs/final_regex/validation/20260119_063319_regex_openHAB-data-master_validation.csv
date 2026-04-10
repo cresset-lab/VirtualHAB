@@ -1,0 +1,35 @@
+SUMMARY
+App Name,openHAB-data-master
+Experiment Mode,regex
+Execution Folder,20260119_063319_regex_openHAB-data-master
+Total Expected,9
+Total Created,12
+Correctly Created,7
+Misconfigured,2
+Missing,0
+Extra,3
+Accuracy (%),77.78
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+steckdose_iz_mondlampe_anaus,Switch,
+licht_wz_sofalampe_helligkeit,Dimmer,
+nacht_event,Switch,
+licht_bz_duschlampe_helligkeit,Dimmer,
+licht_wz_stehlampe_helligkeit,Dimmer,
+steckdose_bz_wama_watt,Number,
+licht_bz_spiegellampe_helligkeit,Dimmer,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+kodi_control,Player,Switch,Type mismatch
+wama_status,Number,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+koid_control,Switch,Created
+wetter_luftfeuchtigkeit,Number,Created
+wetter_temperatur,Number,Created

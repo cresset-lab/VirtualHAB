@@ -1,0 +1,57 @@
+var Number zloop = 0
+rule "Irrigation zone counting"
+when
+    System started
+	or
+    Item Zone1 changed
+    or
+    Item Zone2 changed
+    or
+    Item Zone3 changed
+    or
+    Item Zone4 changed
+    then
+    
+    if(Zone1.state == ON){
+      zloop = zloop +5  {logInfo("irrigation.rule", "Zloop1:" + zloop)}
+      postUpdate(Zone1_proxy,zloop) { logInfo("Irrigation.rule","Count Zone1") }
+      var Number count1 = Zone1_proxy.previousState.state
+      //var Number countD = Zone1_proxy.sumSince(now.withTimeAtStartOfDay())
+      //var Number countW = Zone1_proxy.sumSince(now.withTimeAtStartOfDay().withDayOfWeek(1))
+      postUpdate(Zone1_count,count1)
+      }
+      if(Zone2.state == ON){
+      zloop = zloop +5  {logInfo("irrigation.rule", "Zloop2:" + zloop)}
+      postUpdate(Zone2_proxy,zloop) { logInfo("Irrigation.rule","Count Zone2") }
+      var Number count2 = Zone2_proxy.previousState.state
+      //var Number countD = Zone1_proxy.sumSince(now.withTimeAtStartOfDay())
+      //var Number countW = Zone1_proxy.sumSince(now.withTimeAtStartOfDay().withDayOfWeek(1))
+      postUpdate(Zone2_count,count2)
+      }
+      if(Zone3.state == ON){
+      zloop = zloop +5  {logInfo("irrigation.rule", "Zloop3:" + zloop)}
+      postUpdate(Zone2_proxy,zloop) { logInfo("Irrigation.rule","Count Zone3") }
+      var Number count3 = Zone3_proxy.previousState.state
+      //var Number countD = Zone1_proxy.sumSince(now.withTimeAtStartOfDay())
+      //var Number countW = Zone1_proxy.sumSince(now.withTimeAtStartOfDay().withDayOfWeek(1))
+      postUpdate(Zone3_count,count3)
+      }
+      if(Zone4.state == ON){
+      zloop = zloop +5  {logInfo("irrigation.rule", "Zloop4:" + zloop)}
+      postUpdate(Zone4_proxy,zloop) { logInfo("Irrigation.rule","Count Zone4") }
+      var Number count4 = Zone4_proxy.previousState.state
+      //var Number countD = Zone1_proxy.sumSince(now.withTimeAtStartOfDay())
+      //var Number countW = Zone1_proxy.sumSince(now.withTimeAtStartOfDay().withDayOfWeek(1))
+      postUpdate(Zone4_count,count4)
+      }
+      
+end    
+
+rule "Reset Daily Counter"
+when
+    //Time cron "0 0 0 * * ?"  // Fires midnight every day
+    Time cron "0 1 0 ? * MON *" // Every Monday one minute after midnight
+then
+    postUpdate(Zone1_proxy,0)
+    
+end

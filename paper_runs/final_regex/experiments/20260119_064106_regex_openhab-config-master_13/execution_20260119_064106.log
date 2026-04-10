@@ -1,0 +1,185 @@
+2026-01-19 06:41:06,202 - INFO - Execution started at 2026-01-19 06:41:06.202324
+2026-01-19 06:41:06,202 - INFO - Output directory: shared_data/20260119_064106_regex_openhab-config-master_13
+2026-01-19 06:41:06,202 - INFO - Output directory: shared_data/20260119_064106_regex_openhab-config-master_13
+2026-01-19 06:41:06,203 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:41:06,203 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:41:06,206 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:41:09,208 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:41:12,248 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:41:15,300 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:41:18,348 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:41:18,348 - INFO - Fetched - 3 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:41:18,349 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:41:18,349 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:41:18,349 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:41:18,349 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:41:18,368 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:41:18,368 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:41:18,381 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:41:18,389 - INFO -   [DELETED] Rule: pool_Last_Temperature_Timestamp_1
+2026-01-19 06:41:18,390 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:41:18,391 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:41:18,391 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:41:18,397 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:41:18,398 - INFO - [WARN] No filter specified. Deleting all 3 items.
+2026-01-19 06:41:18,405 - INFO -   [DELETED] Item: Pool_Controller_Last_Update_DateTime
+2026-01-19 06:41:18,411 - INFO -   [DELETED] Item: Pool_Controller_PoolTemp_Temperature
+2026-01-19 06:41:18,415 - INFO -   [DELETED] Item: Pool_Controller_SolarTemp_Temperature
+2026-01-19 06:41:18,416 - INFO - Deleted 3 items, failed 0.
+2026-01-19 06:41:18,416 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:41:18,426 - INFO - 
+--- Creating 28 Items ---
+2026-01-19 06:41:18,436 - INFO - [API] Created new item: LivingRoom_ThermMode
+2026-01-19 06:41:18,437 - INFO - [ITEM] Created: LivingRoom_ThermMode (Switch) - Successfully created item
+2026-01-19 06:41:18,443 - INFO - [API] Created new item: phoneAlexaOnline
+2026-01-19 06:41:18,444 - INFO - [ITEM] Created: phoneAlexaOnline (Number) - Successfully created item
+2026-01-19 06:41:18,450 - INFO - [API] Created new item: vEverybodyGone
+2026-01-19 06:41:18,451 - INFO - [ITEM] Created: vEverybodyGone (Switch) - Successfully created item
+2026-01-19 06:41:18,456 - INFO - [API] Created new item: item
+2026-01-19 06:41:18,458 - INFO - [ITEM] Created: item (Number) - Successfully created item
+2026-01-19 06:41:18,466 - INFO - [API] Created new item: phoneMichelOnline
+2026-01-19 06:41:18,467 - INFO - [ITEM] Created: phoneMichelOnline (Number) - Successfully created item
+2026-01-19 06:41:18,473 - INFO - [API] Created new item: localCurrentTemperature
+2026-01-19 06:41:18,475 - INFO - [ITEM] Created: localCurrentTemperature (Number) - Successfully created item
+2026-01-19 06:41:18,479 - INFO - [API] Created new item: SpeedtestResultPing
+2026-01-19 06:41:18,482 - INFO - [ITEM] Created: SpeedtestResultPing (Switch) - Successfully created item
+2026-01-19 06:41:18,487 - INFO - [API] Created new item: BathRoom_SetPoint
+2026-01-19 06:41:18,488 - INFO - [ITEM] Created: BathRoom_SetPoint (Number) - Successfully created item
+2026-01-19 06:41:18,492 - INFO - [API] Created new item: SpeedtestSummary
+2026-01-19 06:41:18,493 - INFO - [ITEM] Created: SpeedtestSummary (String) - Successfully created item
+2026-01-19 06:41:18,498 - INFO - [API] Created new item: HeatingTimeLivingRoom
+2026-01-19 06:41:18,501 - INFO - [ITEM] Created: HeatingTimeLivingRoom (Number) - Successfully created item
+2026-01-19 06:41:18,506 - INFO - [API] Created new item: vIsNight
+2026-01-19 06:41:18,506 - INFO - [ITEM] Created: vIsNight (Switch) - Successfully created item
+2026-01-19 06:41:18,511 - INFO - [API] Created new item: BedRoom_ThermMode
+2026-01-19 06:41:18,513 - INFO - [ITEM] Created: BedRoom_ThermMode (Switch) - Successfully created item
+2026-01-19 06:41:18,518 - INFO - [API] Created new item: SpeedtestResultDown
+2026-01-19 06:41:18,520 - INFO - [ITEM] Created: SpeedtestResultDown (Rollershutter) - Successfully created item
+2026-01-19 06:41:18,524 - INFO - [API] Created new item: vAlexaGone
+2026-01-19 06:41:18,525 - INFO - [ITEM] Created: vAlexaGone (Switch) - Successfully created item
+2026-01-19 06:41:18,528 - INFO - [API] Created new item: SpeedtestRerun
+2026-01-19 06:41:18,530 - INFO - [ITEM] Created: SpeedtestRerun (Switch) - Successfully created item
+2026-01-19 06:41:18,533 - INFO - [API] Created new item: SpeedtestRunning
+2026-01-19 06:41:18,536 - INFO - [ITEM] Created: SpeedtestRunning (String) - Successfully created item
+2026-01-19 06:41:18,541 - INFO - [API] Created new item: SpeedtestResultDate
+2026-01-19 06:41:18,542 - INFO - [ITEM] Created: SpeedtestResultDate (String) - Successfully created item
+2026-01-19 06:41:18,547 - INFO - [API] Created new item: SpeedtestResultUp
+2026-01-19 06:41:18,548 - INFO - [ITEM] Created: SpeedtestResultUp (Rollershutter) - Successfully created item
+2026-01-19 06:41:18,554 - INFO - [API] Created new item: vMichelGone
+2026-01-19 06:41:18,556 - INFO - [ITEM] Created: vMichelGone (Switch) - Successfully created item
+2026-01-19 06:41:18,560 - INFO - [API] Created new item: LivingRoom_SetPoint
+2026-01-19 06:41:18,562 - INFO - [ITEM] Created: LivingRoom_SetPoint (Number) - Successfully created item
+2026-01-19 06:41:18,565 - INFO - [API] Created new item: LivingRoom_WallplugTV
+2026-01-19 06:41:18,566 - INFO - [ITEM] Created: LivingRoom_WallplugTV (Switch) - Successfully created item
+2026-01-19 06:41:18,570 - INFO - [API] Created new item: LivingRoom_DoorSensor
+2026-01-19 06:41:18,571 - INFO - [ITEM] Created: LivingRoom_DoorSensor (Contact) - Successfully created item
+2026-01-19 06:41:18,574 - INFO - [API] Created new item: BathRoom_DoorSensor
+2026-01-19 06:41:18,574 - INFO - [ITEM] Created: BathRoom_DoorSensor (Contact) - Successfully created item
+2026-01-19 06:41:18,578 - INFO - [API] Created new item: vHeatingSeason
+2026-01-19 06:41:18,579 - INFO - [ITEM] Created: vHeatingSeason (Switch) - Successfully created item
+2026-01-19 06:41:18,583 - INFO - [API] Created new item: BedRoom_SetPoint
+2026-01-19 06:41:18,583 - INFO - [ITEM] Created: BedRoom_SetPoint (Number) - Successfully created item
+2026-01-19 06:41:18,587 - INFO - [API] Created new item: vMichelWorkBoxOnline
+2026-01-19 06:41:18,588 - INFO - [ITEM] Created: vMichelWorkBoxOnline (Switch) - Successfully created item
+2026-01-19 06:41:18,590 - INFO - [API] Created new item: xps13
+2026-01-19 06:41:18,594 - INFO - [ITEM] Created: xps13 (Switch) - Successfully created item
+2026-01-19 06:41:18,597 - INFO - [API] Created new item: BathRoom_ThermMode
+2026-01-19 06:41:18,598 - INFO - [ITEM] Created: BathRoom_ThermMode (Switch) - Successfully created item
+2026-01-19 06:41:18,598 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:41:18,600 - INFO - Found 3 unique binding(s) referenced in rules
+2026-01-19 06:41:18,600 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:41:18,600 - INFO -   - telegram: Telegram actions (in 3 file(s))
+2026-01-19 06:41:18,600 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-19 06:41:18,601 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:41:18,601 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:41:18,601 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:41:18,611 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 06:41:18,612 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 06:41:18,612 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 06:41:18,615 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-19 06:41:18,616 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-19 06:41:18,616 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-19 06:41:18,618 - INFO - 
+--- Creating 28 Rules ---
+2026-01-19 06:41:18,622 - INFO -   [API] Created new rule: speedtest_Speedtest_init_1
+2026-01-19 06:41:18,623 - INFO - [RULE] Created: speedtest_Speedtest_init_1 (Speedtest init) - Successfully created rule
+2026-01-19 06:41:18,626 - INFO -   [API] Created new rule: speedtest_Speedtest_2
+2026-01-19 06:41:18,627 - INFO - [RULE] Created: speedtest_Speedtest_2 (Speedtest) - Successfully created rule
+2026-01-19 06:41:18,630 - INFO -   [API] Created new rule: general_Init_1
+2026-01-19 06:41:18,630 - INFO - [RULE] Created: general_Init_1 (Init) - Successfully created rule
+2026-01-19 06:41:18,633 - INFO -   [API] Created new rule: general_check_batteries_2
+2026-01-19 06:41:18,635 - INFO - [RULE] Created: general_check_batteries_2 (check batteries) - Successfully created rule
+2026-01-19 06:41:18,638 - INFO -   [API] Created new rule: general_check_heating_season_3
+2026-01-19 06:41:18,638 - INFO - [RULE] Created: general_check_heating_season_3 (check heating season) - Successfully created rule
+2026-01-19 06:41:18,641 - INFO -   [API] Created new rule: awayFromHome_Michel_away_from_home_1
+2026-01-19 06:41:18,641 - INFO - [RULE] Created: awayFromHome_Michel_away_from_home_1 (Michel away from home) - Successfully created rule
+2026-01-19 06:41:18,644 - INFO -   [API] Created new rule: awayFromHome_Michel_came_back_2
+2026-01-19 06:41:18,644 - INFO - [RULE] Created: awayFromHome_Michel_came_back_2 (Michel came back) - Successfully created rule
+2026-01-19 06:41:18,647 - INFO -   [API] Created new rule: awayFromHome_Alexa_away_from_home_3
+2026-01-19 06:41:18,648 - INFO - [RULE] Created: awayFromHome_Alexa_away_from_home_3 (Alexa away from home) - Successfully created rule
+2026-01-19 06:41:18,652 - INFO -   [API] Created new rule: awayFromHome_Alexa_came_back_4
+2026-01-19 06:41:18,653 - INFO - [RULE] Created: awayFromHome_Alexa_came_back_4 (Alexa came back) - Successfully created rule
+2026-01-19 06:41:18,658 - INFO -   [API] Created new rule: awayFromHome_Everybody_is_away_from_home_5
+2026-01-19 06:41:18,659 - INFO - [RULE] Created: awayFromHome_Everybody_is_away_from_home_5 (Everybody is away from home) - Successfully created rule
+2026-01-19 06:41:18,662 - INFO -   [API] Created new rule: awayFromHome_Everybody_is_at_home_6
+2026-01-19 06:41:18,663 - INFO - [RULE] Created: awayFromHome_Everybody_is_at_home_6 (Everybody is at home) - Successfully created rule
+2026-01-19 06:41:18,666 - INFO -   [API] Created new rule: awayFromHome_Michels_workbox_is_online_7
+2026-01-19 06:41:18,667 - INFO - [RULE] Created: awayFromHome_Michels_workbox_is_online_7 (Michel's workbox is online) - Successfully created rule
+2026-01-19 06:41:18,669 - INFO -   [API] Created new rule: awayFromHome_Michels_workbox_is_offline_8
+2026-01-19 06:41:18,672 - INFO - [RULE] Created: awayFromHome_Michels_workbox_is_offline_8 (Michel's workbox is offline) - Successfully created rule
+2026-01-19 06:41:18,675 - INFO -   [API] Created new rule: bedroom_Radiator_bed_room_weekdays_off_1
+2026-01-19 06:41:18,675 - INFO - [RULE] Created: bedroom_Radiator_bed_room_weekdays_off_1 (Radiator bed room weekdays off) - Successfully created rule
+2026-01-19 06:41:18,678 - INFO -   [API] Created new rule: bedroom_Radiator_bed_room_weekdays_on_2
+2026-01-19 06:41:18,679 - INFO - [RULE] Created: bedroom_Radiator_bed_room_weekdays_on_2 (Radiator bed room weekdays on) - Successfully created rule
+2026-01-19 06:41:18,682 - INFO -   [API] Created new rule: livingroom_Radiator_living_room_weekdays_on_1
+2026-01-19 06:41:18,683 - INFO - [RULE] Created: livingroom_Radiator_living_room_weekdays_on_1 (Radiator living room weekdays on) - Successfully created rule
+2026-01-19 06:41:18,685 - INFO -   [API] Created new rule: livingroom_Radiator_living_room_weekend_on_2
+2026-01-19 06:41:18,685 - INFO - [RULE] Created: livingroom_Radiator_living_room_weekend_on_2 (Radiator living room weekend on) - Successfully created rule
+2026-01-19 06:41:18,687 - INFO -   [API] Created new rule: livingroom_Radiator_living_room_off_3
+2026-01-19 06:41:18,688 - INFO - [RULE] Created: livingroom_Radiator_living_room_off_3 (Radiator living room off) - Successfully created rule
+2026-01-19 06:41:18,690 - INFO -   [API] Created new rule: livingroom_Someone_is_here_weekdays_at_9_4
+2026-01-19 06:41:18,690 - INFO - [RULE] Created: livingroom_Someone_is_here_weekdays_at_9_4 (Someone is here weekdays at 9) - Successfully created rule
+2026-01-19 06:41:18,692 - INFO -   [API] Created new rule: livingroom_Someone_is_here_weekdays_5
+2026-01-19 06:41:18,692 - INFO - [RULE] Created: livingroom_Someone_is_here_weekdays_5 (Someone is here weekdays) - Successfully created rule
+2026-01-19 06:41:18,695 - INFO -   [API] Created new rule: livingroom_living_room_door_open_6
+2026-01-19 06:41:18,695 - INFO - [RULE] Created: livingroom_living_room_door_open_6 (living room door open) - Successfully created rule
+2026-01-19 06:41:18,697 - INFO -   [API] Created new rule: livingroom_living_room_door_closed_7
+2026-01-19 06:41:18,698 - INFO - [RULE] Created: livingroom_living_room_door_closed_7 (living room door closed) - Successfully created rule
+2026-01-19 06:41:18,700 - INFO -   [API] Created new rule: bathroom_Radiator_bath_room_weekdays_on_1
+2026-01-19 06:41:18,700 - INFO - [RULE] Created: bathroom_Radiator_bath_room_weekdays_on_1 (Radiator bath room weekdays on) - Successfully created rule
+2026-01-19 06:41:18,702 - INFO -   [API] Created new rule: bathroom_Radiator_bath_room_weekdays_off_2
+2026-01-19 06:41:18,703 - INFO - [RULE] Created: bathroom_Radiator_bath_room_weekdays_off_2 (Radiator bath room weekdays off) - Successfully created rule
+2026-01-19 06:41:18,705 - INFO -   [API] Created new rule: bathroom_Bathroom_window_open_3
+2026-01-19 06:41:18,705 - INFO - [RULE] Created: bathroom_Bathroom_window_open_3 (Bathroom window open) - Successfully created rule
+2026-01-19 06:41:18,707 - INFO -   [API] Created new rule: bathroom_bath_room_window_closed_4
+2026-01-19 06:41:18,708 - INFO - [RULE] Created: bathroom_bath_room_window_closed_4 (bath room window closed) - Successfully created rule
+2026-01-19 06:41:18,710 - INFO -   [API] Created new rule: astro_sunrise_1
+2026-01-19 06:41:18,710 - INFO - [RULE] Created: astro_sunrise_1 (sunrise) - Successfully created rule
+2026-01-19 06:41:18,712 - INFO -   [API] Created new rule: astro_sunset_2
+2026-01-19 06:41:18,712 - INFO - [RULE] Created: astro_sunset_2 (sunset) - Successfully created rule
+2026-01-19 06:41:18,712 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:41:18,712 - INFO - Execution completed at 2026-01-19 06:41:18.712954
+2026-01-19 06:41:18,713 - INFO - Total duration: 12.51 seconds
+2026-01-19 06:41:18,713 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:41:18,713 - INFO - Items Created: 28
+2026-01-19 06:41:18,713 - INFO - Items Updated: 0
+2026-01-19 06:41:18,713 - INFO - Rules Created: 28
+2026-01-19 06:41:18,713 - INFO - Rules Skipped: 0
+2026-01-19 06:41:18,713 - INFO - Bindings Installed: 2
+2026-01-19 06:41:18,713 - INFO - Bindings Failed: 0
+2026-01-19 06:41:18,713 - INFO - Bindings Not Installable: 1
+2026-01-19 06:41:18,713 - INFO - Errors: 1
+2026-01-19 06:41:18,713 - INFO - Success Rate: 98.31%
+2026-01-19 06:41:18,713 - INFO - 
+All logs saved to: shared_data/20260119_064106_regex_openhab-config-master_13
+2026-01-19 06:41:18,714 - INFO - Created completion marker: shared_data/20260119_064106_regex_openhab-config-master_13/complete.txt

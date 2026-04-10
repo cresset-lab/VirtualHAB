@@ -1,0 +1,118 @@
+2026-01-19 06:33:19,348 - INFO - Execution started at 2026-01-19 06:33:19.348581
+2026-01-19 06:33:19,348 - INFO - Output directory: shared_data/20260119_063319_regex_openHAB-data-master
+2026-01-19 06:33:19,348 - INFO - Output directory: shared_data/20260119_063319_regex_openHAB-data-master
+2026-01-19 06:33:19,349 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:33:19,349 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:33:19,351 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:22,353 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:25,425 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:28,974 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:32,013 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:33:32,014 - INFO - Fetched - 3 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:33:32,014 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:33:32,014 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:33:32,015 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:33:32,015 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:33:32,023 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:33:32,027 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:33:32,033 - INFO -   [DELETED] Rule: default_Convert_Temp_CtoF_1
+2026-01-19 06:33:32,047 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:33:32,047 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:33:32,048 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:33:32,049 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:33:32,058 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:33:32,058 - INFO - [WARN] No filter specified. Deleting all 3 items.
+2026-01-19 06:33:32,065 - INFO -   [DELETED] Item: esp_dht22_h
+2026-01-19 06:33:32,070 - INFO -   [DELETED] Item: esp_dht22
+2026-01-19 06:33:32,076 - INFO -   [DELETED] Item: esp_dht22_t
+2026-01-19 06:33:32,076 - INFO - Deleted 3 items, failed 0.
+2026-01-19 06:33:32,079 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:33:32,084 - INFO - 
+--- Creating 12 Items ---
+2026-01-19 06:33:32,097 - INFO - [API] Created new item: wetter_temperatur
+2026-01-19 06:33:32,098 - INFO - [ITEM] Created: wetter_temperatur (Number) - Successfully created item
+2026-01-19 06:33:32,104 - INFO - [API] Created new item: wama_status
+2026-01-19 06:33:32,105 - INFO - [ITEM] Created: wama_status (String) - Successfully created item
+2026-01-19 06:33:32,112 - INFO - [API] Created new item: nacht_event
+2026-01-19 06:33:32,116 - INFO - [ITEM] Created: nacht_event (Switch) - Successfully created item
+2026-01-19 06:33:32,123 - INFO - [API] Created new item: koid_control
+2026-01-19 06:33:32,124 - INFO - [ITEM] Created: koid_control (Switch) - Successfully created item
+2026-01-19 06:33:32,132 - INFO - [API] Created new item: licht_wz_stehlampe_helligkeit
+2026-01-19 06:33:32,133 - INFO - [ITEM] Created: licht_wz_stehlampe_helligkeit (Dimmer) - Successfully created item
+2026-01-19 06:33:32,140 - INFO - [API] Created new item: steckdose_bz_wama_watt
+2026-01-19 06:33:32,141 - INFO - [ITEM] Created: steckdose_bz_wama_watt (Number) - Successfully created item
+2026-01-19 06:33:32,149 - INFO - [API] Created new item: licht_bz_duschlampe_helligkeit
+2026-01-19 06:33:32,153 - INFO - [ITEM] Created: licht_bz_duschlampe_helligkeit (Dimmer) - Successfully created item
+2026-01-19 06:33:32,157 - INFO - [API] Created new item: licht_wz_sofalampe_helligkeit
+2026-01-19 06:33:32,157 - INFO - [ITEM] Created: licht_wz_sofalampe_helligkeit (Dimmer) - Successfully created item
+2026-01-19 06:33:32,162 - INFO - [API] Created new item: licht_bz_spiegellampe_helligkeit
+2026-01-19 06:33:32,163 - INFO - [ITEM] Created: licht_bz_spiegellampe_helligkeit (Dimmer) - Successfully created item
+2026-01-19 06:33:32,167 - INFO - [API] Created new item: wetter_luftfeuchtigkeit
+2026-01-19 06:33:32,168 - INFO - [ITEM] Created: wetter_luftfeuchtigkeit (Number) - Successfully created item
+2026-01-19 06:33:32,173 - INFO - [API] Created new item: kodi_control
+2026-01-19 06:33:32,175 - INFO - [ITEM] Created: kodi_control (Switch) - Successfully created item
+2026-01-19 06:33:32,180 - INFO - [API] Created new item: steckdose_iz_mondlampe_anaus
+2026-01-19 06:33:32,182 - INFO - [ITEM] Created: steckdose_iz_mondlampe_anaus (Switch) - Successfully created item
+2026-01-19 06:33:32,182 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:33:32,185 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-19 06:33:32,185 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-19 06:33:32,185 - INFO -   - telegram: Telegram actions (in 1 file(s))
+2026-01-19 06:33:32,185 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:33:32,200 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-19 06:33:32,203 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-19 06:33:32,203 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-19 06:33:32,209 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 06:33:32,210 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 06:33:32,210 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 06:33:32,213 - INFO - 
+--- Creating 12 Rules ---
+2026-01-19 06:33:32,218 - INFO -   [API] Created new rule: ingasmondlicht_Ingas_Mond_nach_30_Minuten_ausmachen_1
+2026-01-19 06:33:32,219 - INFO - [RULE] Created: ingasmondlicht_Ingas_Mond_nach_30_Minuten_ausmachen_1 (Ingas Mond nach 30 Minuten ausmachen) - Successfully created rule
+2026-01-19 06:33:32,225 - INFO -   [API] Created new rule: nacht_Sonnenaufgang__Nachtende_1
+2026-01-19 06:33:32,225 - INFO - [RULE] Created: nacht_Sonnenaufgang__Nachtende_1 (Sonnenaufgang - Nachtende) - Successfully created rule
+2026-01-19 06:33:32,231 - INFO -   [API] Created new rule: nacht_Sonnenuntergang__Nachtbeginn_2
+2026-01-19 06:33:32,232 - INFO - [RULE] Created: nacht_Sonnenuntergang__Nachtbeginn_2 (Sonnenuntergang - Nachtbeginn) - Successfully created rule
+2026-01-19 06:33:32,239 - INFO -   [API] Created new rule: wama_status_Waschmaschinenstatus_1
+2026-01-19 06:33:32,240 - INFO - [RULE] Created: wama_status_Waschmaschinenstatus_1 (Waschmaschinenstatus) - Successfully created rule
+2026-01-19 06:33:32,245 - INFO -   [API] Created new rule: twitter_Guten_Morgen_Tweet_1
+2026-01-19 06:33:32,246 - INFO - [RULE] Created: twitter_Guten_Morgen_Tweet_1 (Guten Morgen Tweet) - Successfully created rule
+2026-01-19 06:33:32,252 - INFO -   [API] Created new rule: twitter_WaMa_Standby_2
+2026-01-19 06:33:32,253 - INFO - [RULE] Created: twitter_WaMa_Standby_2 (WaMa Standby) - Successfully created rule
+2026-01-19 06:33:32,256 - INFO -   [API] Created new rule: twitter_WaMa_Aktiv_3
+2026-01-19 06:33:32,257 - INFO - [RULE] Created: twitter_WaMa_Aktiv_3 (WaMa Aktiv) - Successfully created rule
+2026-01-19 06:33:32,259 - INFO -   [API] Created new rule: twitter_WaMa_fertig_4
+2026-01-19 06:33:32,260 - INFO - [RULE] Created: twitter_WaMa_fertig_4 (WaMa fertig) - Successfully created rule
+2026-01-19 06:33:32,263 - INFO -   [API] Created new rule: badezimmer_nachtlicht_Nachts_im_Badezimmer_Licht_dimmen_1
+2026-01-19 06:33:32,264 - INFO - [RULE] Created: badezimmer_nachtlicht_Nachts_im_Badezimmer_Licht_dimmen_1 (Nachts im Badezimmer Licht dimmen) - Successfully created rule
+2026-01-19 06:33:32,267 - INFO -   [API] Created new rule: badezimmer_nachtlicht_Morgens_das_Licht_im_Badezimmer_wieder_hell_2
+2026-01-19 06:33:32,267 - INFO - [RULE] Created: badezimmer_nachtlicht_Morgens_das_Licht_im_Badezimmer_wieder_hell_2 (Morgens das Licht im Badezimmer wieder hell) - Successfully created rule
+2026-01-19 06:33:32,275 - INFO -   [API] Created new rule: kodi_Etwas_Licht_wenn_Kodi_pausiert_1
+2026-01-19 06:33:32,279 - INFO - [RULE] Created: kodi_Etwas_Licht_wenn_Kodi_pausiert_1 (Etwas Licht, wenn Kodi pausiert) - Successfully created rule
+2026-01-19 06:33:32,282 - INFO -   [API] Created new rule: kodi_Licht_fast_aus_wenn_Kodi_luft_2
+2026-01-19 06:33:32,289 - INFO - [RULE] Created: kodi_Licht_fast_aus_wenn_Kodi_luft_2 (Licht fast aus, wenn Kodi läuft) - Successfully created rule
+2026-01-19 06:33:32,289 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:33:32,289 - INFO - Execution completed at 2026-01-19 06:33:32.289941
+2026-01-19 06:33:32,290 - INFO - Total duration: 12.94 seconds
+2026-01-19 06:33:32,291 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:33:32,291 - INFO - Items Created: 12
+2026-01-19 06:33:32,291 - INFO - Items Updated: 0
+2026-01-19 06:33:32,291 - INFO - Rules Created: 12
+2026-01-19 06:33:32,292 - INFO - Rules Skipped: 0
+2026-01-19 06:33:32,292 - INFO - Bindings Installed: 2
+2026-01-19 06:33:32,292 - INFO - Bindings Failed: 0
+2026-01-19 06:33:32,292 - INFO - Bindings Not Installable: 0
+2026-01-19 06:33:32,292 - INFO - Errors: 1
+2026-01-19 06:33:32,292 - INFO - Success Rate: 96.15%
+2026-01-19 06:33:32,292 - INFO - 
+All logs saved to: shared_data/20260119_063319_regex_openHAB-data-master
+2026-01-19 06:33:32,293 - INFO - Created completion marker: shared_data/20260119_063319_regex_openHAB-data-master/complete.txt

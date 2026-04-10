@@ -1,0 +1,99 @@
+SUMMARY
+App Name,my-openhab-config-master
+Experiment Mode,regex
+Execution Folder,20260119_062958_regex_my-openhab-config-master
+Total Expected,73
+Total Created,76
+Correctly Created,30
+Misconfigured,43
+Missing,0
+Extra,3
+Accuracy (%),41.10
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Mobile_Stein_Wlan,Switch,Steins iPhone Wlan
+OutdoorTemperature,Number,Ute [%.1f °C]
+mode,Number,Modus:
+right_double_switch,Switch,Høyre knapp
+Weather_Temp_Min,Number,Dagens min [%.1f °C]
+ac_set_temp,Number,Temperatur [%.1f°C]
+light_basement_dimmer,Dimmer,Tak kjellerstue [%d %%]
+BasementTemperature,Number,Kjeller [%.1f °C]
+anette_home,Switch,Anette @ Home
+light_living_room_corner,Switch,Stue hjørnet
+scene_light_livingroom,Number,Lys
+ac_current_temp,Number,Målt temperatur [%.1f °C]
+light_living_old,Switch,Gamlelyset
+push_message_text,String,Default message
+kontor_panelovn,Switch,Panelovn kontor
+motion_detector_basement,Switch,Bevegelse gang nede
+OutdoorHumidity,Number,Luftfuktighet ute [%.1f %%]
+LivingRoomTemperature,Number,Temp stue [%.1f °C]
+ac_error,String,Error [%s]
+Weather_Temp_Max,Number,Dagens max [%.1f °C]
+bathroom_motion,Switch,Sensor [MAP(motion.map):%s]
+sensor_1_motion,Switch,Stuesensor [MAP(motion.map):%s]
+stein_home,Switch,Stein @ Home
+power_freezer,Number,Strøm fryser	[%.1f W]
+OfficeTemperature,Number,Temp kontor [%.1f °C]
+ac_night_temp,Number,Natttemp [%.1f°C]
+light_bathroom_dimmer,Number,Dimmer [%s]
+power_dryer,Number,Strøm tørketrommel	[%.1f W]
+guest_home,Switch,Guests @ Home
+Mobile_Anette_Wlan,Switch,Anettes iPhone Wlan
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+OutdoorTemperature_LastUpdate,DateTime,Contact,Type mismatch
+scene_light_basement,Number,Switch,Type mismatch
+sensor_1_update,DateTime,Switch,Type mismatch
+light_basement_2,Dimmer,Number,Type mismatch
+remote_light_basement_window,Switch,Contact,Type mismatch
+remote_light_living_room_window,Switch,Contact,Type mismatch
+ac_mode_previous,Number,String,Type mismatch
+Weather_Humidex,Number,Switch,Type mismatch
+ac_lastUpdate,DateTime,Switch,Type mismatch
+ac_power,Switch,Number,Type mismatch
+scene_light_hall,Number,Switch,Type mismatch
+dryer,Switch,Number,Type mismatch
+sensor_1_luminance,Number,Switch,Type mismatch
+OfficeTemperature_LastUpdate,DateTime,Number,Type mismatch
+BasementTemperature_LastUpdate,DateTime,Number,Type mismatch
+garage_door_1,Switch,Contact,Type mismatch
+light_hall_4,Dimmer,Number,Type mismatch
+light_basement_3,Dimmer,Number,Type mismatch
+stein_email,String,Number,Type mismatch
+garage_door_2,Switch,Contact,Type mismatch
+light_hall_2,Dimmer,Number,Type mismatch
+light_basement_power,Switch,Number,Type mismatch
+ac_mode,Number,String,Type mismatch
+light_basement_window,Switch,Contact,Type mismatch
+light_bathroom,Switch,Number,Type mismatch
+remote_light_living_room_corner,Switch,Number,Type mismatch
+remote_light_basement_power,Switch,Number,Type mismatch
+nas_lan,Switch,Number,Type mismatch
+light_basement_4,Dimmer,Number,Type mismatch
+light_living_room_window,Switch,Contact,Type mismatch
+LivingRoomTemperature_LastUpdate,DateTime,Number,Type mismatch
+boss_lan,Switch,Number,Type mismatch
+light_hall_3,Dimmer,Number,Type mismatch
+light_basement_1,Dimmer,Number,Type mismatch
+message_received,Switch,Number,Type mismatch
+smoke_detector,String,Switch,Type mismatch
+light_hall_1,Dimmer,Number,Type mismatch
+tv_power,Switch,Number,Type mismatch
+time_capsule_lan,Switch,Number,Type mismatch
+router_wlan,Switch,Number,Type mismatch
+previous_mode,Number,String,Type mismatch
+sensor_1_lu,Number,Switch,Type mismatch
+gang_panelovn,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+BatteryLevel_10,Number,Created
+item,Number,Created
+BatteryLevel_100,Number,Created

@@ -1,0 +1,69 @@
+SUMMARY
+App Name,openhab-config-master_18
+Experiment Mode,regex
+Execution Folder,20260119_064250_regex_openhab-config-master_18
+Total Expected,27
+Total Created,46
+Correctly Created,18
+Misconfigured,9
+Missing,0
+Extra,19
+Accuracy (%),66.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Sunrise_Event,Switch,
+Tim_Wecker_Aktiv,Switch,
+PreviousTimeOfDay,String,
+Bad_Waschmaschine_Steckdose_Power,Number,Waschmaschine
+WZ_Bewegungsmelder_Bewegung,Switch,Wohnzimmer Bewegung
+Sven_Steckdose,Switch,Sven Schreibtisch Steckdose
+TimeOfDay,String,
+WZ_Fenster,Contact,Wohnzimmer Fenster [MAP(fenster.map):%s]
+Twilight_Event,Switch,
+Tim_Wecker_Timestamp,Number,Weckzeit Timestamp [%s]
+Sunset_Event,Switch,
+Bad_Fenster,Contact,Bad Fenster [MAP(fenster.map):%s]
+Twilight_Time,DateTime,Twilight [%1$tr]
+Sunrise_Time,DateTime,Sunrise [%1$tr]
+Sunset_Time,DateTime,Sunset [%1$tr]
+Flur_Bewegungsmelder_Bewegung,Switch,Flur Bewegung
+Bad_Heizung_Soll_Proxy,Number,Heizung Bad Soll Proxy
+Kueche_Bewegungsmelder_Bewegung,Switch,Küche Bewegung
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Kueche_Esstisch,Dimmer,Switch,Type mismatch
+Tim_Wecker_Farbtemperatur,Group,Number,Type mismatch
+Bad_Heizung_Mode,Number,String,Type mismatch
+Kueche_Bewegungsmelder_Helligkeit,Number,Dimmer,Type mismatch
+Flur_Stehlampe_Licht,Dimmer,Switch,Type mismatch
+WZ_Lampen_Rule_Triggered,Switch,Number,Type mismatch
+Kueche_Go_Licht,Dimmer,Switch,Type mismatch
+Bad_Waschmaschine_Status,Number,String,Type mismatch
+Kueche_Heizung_Mode,Number,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Tim_Wecker_Lampen,Dimmer,Created
+WZ_Lampen,Number,Created
+heizungModeGeneral,Number,Created
+heizungGeneral,Number,Created
+Wohnzimmer_Heizung_Mode,String,Created
+Kueche_Fenster,Contact,Created
+Heizung_Sommer_Mode,String,Created
+heizungMode,Number,Created
+heizung,Number,Created
+heizungProxy,Number,Created
+Heizung_Soll_Proxy,Number,Created
+val,Switch,Created
+logInfo,Switch,Created
+fenster,Number,Created
+Tim_Lampen,Switch,Created
+WZ_Decke_Licht,Dimmer,Created
+Anwesenheit,Switch,Created
+heizungSoll,Number,Created
+heizungIst,Number,Created

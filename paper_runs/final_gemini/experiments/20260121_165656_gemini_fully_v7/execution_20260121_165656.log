@@ -1,0 +1,206 @@
+2026-01-21 16:56:56,276 - INFO - Execution started at 2026-01-21 16:56:56.276518
+2026-01-21 16:56:56,276 - INFO - Output directory: shared_data/20260121_165656_gemini_fully_v7
+2026-01-21 16:56:56,276 - INFO - Output directory: shared_data/20260121_165656_gemini_fully_v7
+2026-01-21 16:56:56,276 - INFO - === Experiment Configuration ===
+2026-01-21 16:56:56,277 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 16:56:56,277 - INFO - USE_GEMINI: True
+2026-01-21 16:56:56,277 - INFO - ================================
+2026-01-21 16:56:56,277 - INFO - Waiting for OpenHAB to start...
+2026-01-21 16:56:56,277 - INFO - Waiting for OpenHAB to start...
+2026-01-21 16:56:56,280 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:56:59,282 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:57:02,339 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:57:05,392 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:57:08,467 - INFO - [API] Fetched all items successfully.
+2026-01-21 16:57:08,469 - INFO - Fetched - 534 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 16:57:08,469 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 16:57:08,469 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 16:57:08,470 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 16:57:08,470 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 16:57:08,474 - ERROR - [ERROR] DeleteRules in delete_all_rules for all: Failed to get rules. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 16:57:08,474 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 16:57:08,475 - INFO - 
+--- Deleting All Items ---
+2026-01-21 16:57:08,479 - ERROR - [ERROR] DeleteItems in delete_all_items for all: Failed to get items. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 16:57:08,479 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 16:57:08,480 - INFO - 
+--- Extracting Items from 3 Rule Files ---
+2026-01-21 16:57:08,480 - INFO - [Gemini Mode] Using Gemini API to extract items from 3 rule files
+2026-01-21 16:57:08,495 - INFO - [Extraction Complete] Found 58 items
+2026-01-21 16:57:08,495 - INFO - 
+--- Creating 58 Items ---
+2026-01-21 16:57:08,501 - ERROR - [ERROR] ItemCreation in create_item_from_builder for WohnzimmerDown: Failed to create/update {'type': 'Switch', 'name': 'WohnzimmerDown', 'label': 'Wohnzimmer Down', 'category': 'switch', 'tags': ['Switchable'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 16:57:08,520 - INFO - [API] Created new item: JalousieWohnzimmerGrossDown
+2026-01-21 16:57:08,521 - INFO - [ITEM] Created: JalousieWohnzimmerGrossDown (Switch) - Successfully created item
+2026-01-21 16:57:08,526 - ERROR - [ERROR] ItemCreation in create_item_from_builder for JalousieWohnzimmerKleinDown: Failed to create/update {'type': 'Switch', 'name': 'JalousieWohnzimmerKleinDown', 'label': 'Jalousie Wohnzimmer Klein Down', 'category': 'blinds', 'tags': ['Blinds'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 16:57:08,528 - ERROR - [ERROR] ItemCreation in create_item_from_builder for JalousieWohnzimmerTuerDown: Failed to create/update {'type': 'Switch', 'name': 'JalousieWohnzimmerTuerDown', 'label': 'Jalousie Wohnzimmer Tuer Down', 'category': 'blinds', 'tags': ['Blinds'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 16:57:08,531 - ERROR - [ERROR] ItemCreation in create_item_from_builder for WohnzimmerUp: Failed to create/update {'type': 'Switch', 'name': 'WohnzimmerUp', 'label': 'Wohnzimmer Up', 'category': 'switch', 'tags': ['Switchable'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 16:57:08,534 - ERROR - [ERROR] ItemCreation in create_item_from_builder for JalousieWohnzimmerGrossUp: Failed to create/update {'type': 'Switch', 'name': 'JalousieWohnzimmerGrossUp', 'label': 'Jalousie Wohnzimmer Gross Up', 'category': 'blinds', 'tags': ['Blinds'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 16:57:08,539 - INFO - [API] Created new item: JalousieWohnzimmerKleinUp
+2026-01-21 16:57:08,543 - INFO - [ITEM] Created: JalousieWohnzimmerKleinUp (Switch) - Successfully created item
+2026-01-21 16:57:08,548 - INFO - [API] Created new item: JalousieWohnzimmerTuerUp
+2026-01-21 16:57:08,550 - INFO - [ITEM] Created: JalousieWohnzimmerTuerUp (Switch) - Successfully created item
+2026-01-21 16:57:08,556 - INFO - [API] Created new item: UntenDown
+2026-01-21 16:57:08,557 - INFO - [ITEM] Created: UntenDown (Switch) - Successfully created item
+2026-01-21 16:57:08,562 - INFO - [API] Created new item: JalousieKuecheDown
+2026-01-21 16:57:08,563 - INFO - [ITEM] Created: JalousieKuecheDown (Switch) - Successfully created item
+2026-01-21 16:57:08,567 - INFO - [API] Created new item: UntenUp
+2026-01-21 16:57:08,568 - INFO - [ITEM] Created: UntenUp (Switch) - Successfully created item
+2026-01-21 16:57:08,573 - INFO - [API] Created new item: JalousieKuecheUp
+2026-01-21 16:57:08,574 - INFO - [ITEM] Created: JalousieKuecheUp (Switch) - Successfully created item
+2026-01-21 16:57:08,578 - INFO - [API] Created new item: ObenDown
+2026-01-21 16:57:08,579 - INFO - [ITEM] Created: ObenDown (Switch) - Successfully created item
+2026-01-21 16:57:08,584 - INFO - [API] Created new item: JalousieAnnikaDown
+2026-01-21 16:57:08,585 - INFO - [ITEM] Created: JalousieAnnikaDown (Switch) - Successfully created item
+2026-01-21 16:57:08,589 - INFO - [API] Created new item: JalousieBueroDown
+2026-01-21 16:57:08,590 - INFO - [ITEM] Created: JalousieBueroDown (Switch) - Successfully created item
+2026-01-21 16:57:08,594 - INFO - [API] Created new item: ObenUp
+2026-01-21 16:57:08,595 - INFO - [ITEM] Created: ObenUp (Switch) - Successfully created item
+2026-01-21 16:57:08,599 - INFO - [API] Created new item: JalousieAnnikaUp
+2026-01-21 16:57:08,599 - INFO - [ITEM] Created: JalousieAnnikaUp (Switch) - Successfully created item
+2026-01-21 16:57:08,605 - INFO - [API] Created new item: JalousieBueroUp
+2026-01-21 16:57:08,606 - INFO - [ITEM] Created: JalousieBueroUp (Switch) - Successfully created item
+2026-01-21 16:57:08,609 - INFO - [API] Created new item: AllUp
+2026-01-21 16:57:08,609 - INFO - [ITEM] Created: AllUp (Switch) - Successfully created item
+2026-01-21 16:57:08,613 - INFO - [API] Created new item: AllDown
+2026-01-21 16:57:08,614 - INFO - [ITEM] Created: AllDown (Switch) - Successfully created item
+2026-01-21 16:57:08,620 - INFO - [API] Created new item: TasterObenOn
+2026-01-21 16:57:08,621 - INFO - [ITEM] Created: TasterObenOn (Switch) - Successfully created item
+2026-01-21 16:57:08,625 - INFO - [API] Created new item: LichtBuero
+2026-01-21 16:57:08,626 - INFO - [ITEM] Created: LichtBuero (Switch) - Successfully created item
+2026-01-21 16:57:08,630 - INFO - [API] Created new item: LichtAnnika
+2026-01-21 16:57:08,631 - INFO - [ITEM] Created: LichtAnnika (Switch) - Successfully created item
+2026-01-21 16:57:08,634 - INFO - [API] Created new item: LichtSchlafzimmer
+2026-01-21 16:57:08,635 - INFO - [ITEM] Created: LichtSchlafzimmer (Switch) - Successfully created item
+2026-01-21 16:57:08,638 - INFO - [API] Created new item: TasterSchlafzimmer
+2026-01-21 16:57:08,639 - INFO - [ITEM] Created: TasterSchlafzimmer (Switch) - Successfully created item
+2026-01-21 16:57:08,642 - INFO - [API] Created new item: LichtFlurOG
+2026-01-21 16:57:08,642 - INFO - [ITEM] Created: LichtFlurOG (Switch) - Successfully created item
+2026-01-21 16:57:08,649 - INFO - [API] Created new item: TasterFlurOG
+2026-01-21 16:57:08,651 - INFO - [ITEM] Created: TasterFlurOG (Switch) - Successfully created item
+2026-01-21 16:57:08,657 - INFO - [API] Created new item: TasterObenOff
+2026-01-21 16:57:08,659 - INFO - [ITEM] Created: TasterObenOff (Switch) - Successfully created item
+2026-01-21 16:57:08,664 - INFO - [API] Created new item: TasterBuero
+2026-01-21 16:57:08,666 - INFO - [ITEM] Created: TasterBuero (Switch) - Successfully created item
+2026-01-21 16:57:08,673 - INFO - [API] Created new item: TasterAnnika
+2026-01-21 16:57:08,678 - INFO - [ITEM] Created: TasterAnnika (Switch) - Successfully created item
+2026-01-21 16:57:08,682 - INFO - [API] Created new item: TasterWohnzimmer
+2026-01-21 16:57:08,684 - INFO - [ITEM] Created: TasterWohnzimmer (Switch) - Successfully created item
+2026-01-21 16:57:08,688 - INFO - [API] Created new item: TasterWohnzimmerSofaecke
+2026-01-21 16:57:08,688 - INFO - [ITEM] Created: TasterWohnzimmerSofaecke (Switch) - Successfully created item
+2026-01-21 16:57:08,693 - INFO - [API] Created new item: TasterWohnzimmerMitte
+2026-01-21 16:57:08,695 - INFO - [ITEM] Created: TasterWohnzimmerMitte (Switch) - Successfully created item
+2026-01-21 16:57:08,699 - INFO - [API] Created new item: TasterUnten
+2026-01-21 16:57:08,703 - INFO - [ITEM] Created: TasterUnten (Switch) - Successfully created item
+2026-01-21 16:57:08,707 - INFO - [API] Created new item: TasterFlurEG
+2026-01-21 16:57:08,709 - INFO - [ITEM] Created: TasterFlurEG (Switch) - Successfully created item
+2026-01-21 16:57:08,713 - INFO - [API] Created new item: TasterKueche
+2026-01-21 16:57:08,715 - INFO - [ITEM] Created: TasterKueche (Switch) - Successfully created item
+2026-01-21 16:57:08,720 - INFO - [API] Updated existing item: UntenUp
+2026-01-21 16:57:08,721 - INFO - [ITEM] Updated: UntenUp (Switch) - Successfully updated item
+2026-01-21 16:57:08,726 - INFO - [API] Updated existing item: ObenUp
+2026-01-21 16:57:08,727 - INFO - [ITEM] Updated: ObenUp (Switch) - Successfully updated item
+2026-01-21 16:57:08,730 - INFO - [API] Updated existing item: UntenDown
+2026-01-21 16:57:08,732 - INFO - [ITEM] Updated: UntenDown (Switch) - Successfully updated item
+2026-01-21 16:57:08,736 - INFO - [API] Updated existing item: ObenDown
+2026-01-21 16:57:08,737 - INFO - [ITEM] Updated: ObenDown (Switch) - Successfully updated item
+2026-01-21 16:57:08,742 - INFO - [API] Updated existing item: VoiceCommand
+2026-01-21 16:57:08,743 - INFO - [ITEM] Updated: VoiceCommand (String) - Successfully updated item
+2026-01-21 16:57:08,747 - INFO - [API] Updated existing item: UntenDown
+2026-01-21 16:57:08,750 - INFO - [ITEM] Updated: UntenDown (Switch) - Successfully updated item
+2026-01-21 16:57:08,754 - INFO - [API] Updated existing item: UntenUp
+2026-01-21 16:57:08,756 - INFO - [ITEM] Updated: UntenUp (Switch) - Successfully updated item
+2026-01-21 16:57:08,760 - INFO - [API] Updated existing item: ObenUp
+2026-01-21 16:57:08,762 - INFO - [ITEM] Updated: ObenUp (Switch) - Successfully updated item
+2026-01-21 16:57:08,765 - INFO - [API] Updated existing item: ObenDown
+2026-01-21 16:57:08,766 - INFO - [ITEM] Updated: ObenDown (Switch) - Successfully updated item
+2026-01-21 16:57:08,769 - INFO - [API] Created new item: LichtKueche
+2026-01-21 16:57:08,770 - INFO - [ITEM] Created: LichtKueche (Switch) - Successfully created item
+2026-01-21 16:57:08,773 - INFO - [API] Updated existing item: JalousieBueroUp
+2026-01-21 16:57:08,775 - INFO - [ITEM] Updated: JalousieBueroUp (Switch) - Successfully updated item
+2026-01-21 16:57:08,779 - INFO - [API] Updated existing item: JalousieBueroDown
+2026-01-21 16:57:08,780 - INFO - [ITEM] Updated: JalousieBueroDown (Switch) - Successfully updated item
+2026-01-21 16:57:08,784 - INFO - [API] Updated existing item: TasterBuero
+2026-01-21 16:57:08,790 - INFO - [ITEM] Updated: TasterBuero (Switch) - Successfully updated item
+2026-01-21 16:57:08,795 - INFO - [API] Created new item: JalousieElternUp
+2026-01-21 16:57:08,796 - INFO - [ITEM] Created: JalousieElternUp (Switch) - Successfully created item
+2026-01-21 16:57:08,800 - INFO - [API] Created new item: JalousieElternDown
+2026-01-21 16:57:08,804 - INFO - [ITEM] Created: JalousieElternDown (Switch) - Successfully created item
+2026-01-21 16:57:08,809 - INFO - [API] Updated existing item: TasterSchlafzimmer
+2026-01-21 16:57:08,811 - INFO - [ITEM] Updated: TasterSchlafzimmer (Switch) - Successfully updated item
+2026-01-21 16:57:08,815 - INFO - [API] Updated existing item: JalousieAnnikaUp
+2026-01-21 16:57:08,817 - INFO - [ITEM] Updated: JalousieAnnikaUp (Switch) - Successfully updated item
+2026-01-21 16:57:08,820 - INFO - [API] Updated existing item: JalousieAnnikaDown
+2026-01-21 16:57:08,821 - INFO - [ITEM] Updated: JalousieAnnikaDown (Switch) - Successfully updated item
+2026-01-21 16:57:08,825 - INFO - [API] Updated existing item: TasterAnnika
+2026-01-21 16:57:08,826 - INFO - [ITEM] Updated: TasterAnnika (Switch) - Successfully updated item
+2026-01-21 16:57:08,831 - INFO - [API] Created new item: WohnzimmerUp
+2026-01-21 16:57:08,832 - INFO - [ITEM] Created: WohnzimmerUp (Switch) - Successfully created item
+2026-01-21 16:57:08,835 - INFO - [API] Created new item: WohnzimmerDown
+2026-01-21 16:57:08,836 - INFO - [ITEM] Created: WohnzimmerDown (Switch) - Successfully created item
+2026-01-21 16:57:08,839 - INFO - [API] Created new item: TasterLichtDachboden
+2026-01-21 16:57:08,841 - INFO - [ITEM] Created: TasterLichtDachboden (Switch) - Successfully created item
+2026-01-21 16:57:08,842 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 16:57:08,843 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 16:57:08,843 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 16:57:08,843 - INFO - 
+--- Installing Bindings ---
+2026-01-21 16:57:08,856 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 16:57:08,857 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 16:57:08,858 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 16:57:08,859 - INFO - 
+--- Creating 15 Rules ---
+2026-01-21 16:57:08,867 - INFO -   [API] Created new rule: taster_Wohnzimmer_runter_1
+2026-01-21 16:57:08,868 - INFO - [RULE] Created: taster_Wohnzimmer_runter_1 (Wohnzimmer runter) - Successfully created rule
+2026-01-21 16:57:08,873 - INFO -   [API] Created new rule: taster_Wohnzimmer_hoch_2
+2026-01-21 16:57:08,874 - INFO - [RULE] Created: taster_Wohnzimmer_hoch_2 (Wohnzimmer hoch) - Successfully created rule
+2026-01-21 16:57:08,879 - INFO -   [API] Created new rule: taster_Unten_runter_3
+2026-01-21 16:57:08,880 - INFO - [RULE] Created: taster_Unten_runter_3 (Unten runter) - Successfully created rule
+2026-01-21 16:57:08,884 - INFO -   [API] Created new rule: taster_Unten_hoch_4
+2026-01-21 16:57:08,887 - INFO - [RULE] Created: taster_Unten_hoch_4 (Unten hoch) - Successfully created rule
+2026-01-21 16:57:08,890 - INFO -   [API] Created new rule: taster_Oben_runter_5
+2026-01-21 16:57:08,891 - INFO - [RULE] Created: taster_Oben_runter_5 (Oben runter) - Successfully created rule
+2026-01-21 16:57:08,895 - INFO -   [API] Created new rule: taster_Oben_hoch_6
+2026-01-21 16:57:08,896 - INFO - [RULE] Created: taster_Oben_hoch_6 (Oben hoch) - Successfully created rule
+2026-01-21 16:57:08,898 - INFO -   [API] Created new rule: taster_Alles_hoch_7
+2026-01-21 16:57:08,899 - INFO - [RULE] Created: taster_Alles_hoch_7 (Alles hoch) - Successfully created rule
+2026-01-21 16:57:08,903 - INFO -   [API] Created new rule: taster_Alles_runter_8
+2026-01-21 16:57:08,907 - INFO - [RULE] Created: taster_Alles_runter_8 (Alles runter) - Successfully created rule
+2026-01-21 16:57:08,913 - INFO -   [API] Created new rule: taster_oben_Licht_an_9
+2026-01-21 16:57:08,914 - INFO - [RULE] Created: taster_oben_Licht_an_9 (oben Licht an) - Successfully created rule
+2026-01-21 16:57:08,921 - INFO -   [API] Created new rule: taster_oben_Licht_aus_10
+2026-01-21 16:57:08,922 - INFO - [RULE] Created: taster_oben_Licht_aus_10 (oben Licht aus) - Successfully created rule
+2026-01-21 16:57:08,926 - INFO -   [API] Created new rule: taster_Wohnzimmer_11
+2026-01-21 16:57:08,930 - INFO - [RULE] Created: taster_Wohnzimmer_11 (Wohnzimmer) - Successfully created rule
+2026-01-21 16:57:08,933 - INFO -   [API] Created new rule: taster_unten_List_12
+2026-01-21 16:57:08,934 - INFO - [RULE] Created: taster_unten_List_12 (unten List) - Successfully created rule
+2026-01-21 16:57:08,939 - INFO -   [API] Created new rule: sunrise_Sunrise_Rule_1
+2026-01-21 16:57:08,940 - INFO - [RULE] Created: sunrise_Sunrise_Rule_1 (Sunrise Rule) - Successfully created rule
+2026-01-21 16:57:08,943 - INFO -   [API] Created new rule: sunrise_Sunset_Rule_2
+2026-01-21 16:57:08,944 - INFO - [RULE] Created: sunrise_Sunset_Rule_2 (Sunset Rule) - Successfully created rule
+2026-01-21 16:57:08,947 - INFO -   [API] Created new rule: voice_VoiceControl_1
+2026-01-21 16:57:08,948 - INFO - [RULE] Created: voice_VoiceControl_1 (VoiceControl) - Successfully created rule
+2026-01-21 16:57:08,948 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 16:57:08,948 - INFO - Execution completed at 2026-01-21 16:57:08.948559
+2026-01-21 16:57:08,948 - INFO - Total duration: 12.67 seconds
+2026-01-21 16:57:08,949 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 16:57:08,949 - INFO - Items Created: 37
+2026-01-21 16:57:08,950 - INFO - Items Updated: 16
+2026-01-21 16:57:08,950 - INFO - Rules Created: 15
+2026-01-21 16:57:08,950 - INFO - Rules Skipped: 0
+2026-01-21 16:57:08,950 - INFO - Bindings Installed: 1
+2026-01-21 16:57:08,950 - INFO - Bindings Failed: 0
+2026-01-21 16:57:08,951 - INFO - Bindings Not Installable: 0
+2026-01-21 16:57:08,951 - INFO - Errors: 7
+2026-01-21 16:57:08,951 - INFO - Success Rate: 89.86%
+2026-01-21 16:57:08,951 - INFO - 
+All logs saved to: shared_data/20260121_165656_gemini_fully_v7
+2026-01-21 16:57:08,951 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_165656_gemini_fully_v7/complete.txt

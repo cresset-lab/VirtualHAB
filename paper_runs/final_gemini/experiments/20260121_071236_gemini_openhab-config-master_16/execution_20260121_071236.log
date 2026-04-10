@@ -1,0 +1,163 @@
+2026-01-21 07:12:36,897 - INFO - Execution started at 2026-01-21 07:12:36.897746
+2026-01-21 07:12:36,898 - INFO - Output directory: shared_data/20260121_071236_gemini_openhab-config-master_16
+2026-01-21 07:12:36,898 - INFO - Output directory: shared_data/20260121_071236_gemini_openhab-config-master_16
+2026-01-21 07:12:36,899 - INFO - === Experiment Configuration ===
+2026-01-21 07:12:36,899 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 07:12:36,899 - INFO - USE_GEMINI: True
+2026-01-21 07:12:36,899 - INFO - ================================
+2026-01-21 07:12:36,899 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:12:36,900 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:12:36,909 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:12:39,915 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:12:42,921 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:12:46,003 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:12:49,020 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:12:52,057 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:12:55,075 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:12:58,089 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:01,104 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:04,120 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:07,150 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:10,165 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:13,185 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:16,198 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:19,218 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:22,239 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:25,256 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:28,274 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:31,296 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:34,312 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:37,323 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 07:13:37,324 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 07:13:37,324 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 07:13:37,324 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 07:13:37,324 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 07:13:37,361 - INFO - [API] Fetched all rules successfully.
+2026-01-21 07:13:37,362 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 07:13:37,371 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 07:13:37,371 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 07:13:37,372 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 07:13:37,372 - INFO - 
+--- Deleting All Items ---
+2026-01-21 07:13:37,375 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:13:37,375 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 07:13:37,375 - INFO - No items to delete.
+2026-01-21 07:13:37,375 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 07:13:37,375 - INFO - 
+--- Extracting Items from 2 Rule Files ---
+2026-01-21 07:13:37,376 - INFO - [Gemini Mode] Using Gemini API to extract items from 2 rule files
+2026-01-21 07:14:14,050 - INFO - [Extraction Complete] Found 23 items
+2026-01-21 07:14:14,051 - INFO - 
+--- Creating 23 Items ---
+2026-01-21 07:14:14,119 - INFO - [API] Created new item: NormalMode
+2026-01-21 07:14:14,120 - INFO - [ITEM] Created: NormalMode (Switch) - Successfully created item
+2026-01-21 07:14:14,127 - INFO - [API] Created new item: LightsOn
+2026-01-21 07:14:14,127 - INFO - [ITEM] Created: LightsOn (Switch) - Successfully created item
+2026-01-21 07:14:14,134 - INFO - [API] Created new item: LEDColor
+2026-01-21 07:14:14,135 - INFO - [ITEM] Created: LEDColor (Color) - Successfully created item
+2026-01-21 07:14:14,142 - INFO - [API] Created new item: Monitors
+2026-01-21 07:14:14,142 - INFO - [ITEM] Created: Monitors (Switch) - Successfully created item
+2026-01-21 07:14:14,147 - INFO - [API] Created new item: PartyMode
+2026-01-21 07:14:14,148 - INFO - [ITEM] Created: PartyMode (Switch) - Successfully created item
+2026-01-21 07:14:14,153 - INFO - [API] Created new item: EchoVolume
+2026-01-21 07:14:14,153 - INFO - [ITEM] Created: EchoVolume (Dimmer) - Successfully created item
+2026-01-21 07:14:14,161 - INFO - [API] Created new item: FadeSpeed
+2026-01-21 07:14:14,162 - INFO - [ITEM] Created: FadeSpeed (Number) - Successfully created item
+2026-01-21 07:14:14,167 - INFO - [API] Created new item: IsFading
+2026-01-21 07:14:14,167 - INFO - [ITEM] Created: IsFading (Switch) - Successfully created item
+2026-01-21 07:14:14,172 - INFO - [API] Created new item: SleepMode
+2026-01-21 07:14:14,173 - INFO - [ITEM] Created: SleepMode (Switch) - Successfully created item
+2026-01-21 07:14:14,182 - INFO - [API] Created new item: IsFlashing
+2026-01-21 07:14:14,182 - INFO - [ITEM] Created: IsFlashing (Switch) - Successfully created item
+2026-01-21 07:14:14,188 - INFO - [API] Created new item: AlarmMode
+2026-01-21 07:14:14,188 - INFO - [ITEM] Created: AlarmMode (Switch) - Successfully created item
+2026-01-21 07:14:14,192 - INFO - [API] Created new item: FlashSpeed
+2026-01-21 07:14:14,193 - INFO - [ITEM] Created: FlashSpeed (Number) - Successfully created item
+2026-01-21 07:14:14,203 - INFO - [API] Created new item: ExitMode
+2026-01-21 07:14:14,204 - INFO - [ITEM] Created: ExitMode (Switch) - Successfully created item
+2026-01-21 07:14:14,257 - INFO - [API] Updated existing item: LEDColor
+2026-01-21 07:14:14,258 - INFO - [ITEM] Updated: LEDColor (Color) - Successfully updated item
+2026-01-21 07:14:14,269 - INFO - [API] Updated existing item: IsFading
+2026-01-21 07:14:14,270 - INFO - [ITEM] Updated: IsFading (Switch) - Successfully updated item
+2026-01-21 07:14:14,279 - INFO - [API] Updated existing item: IsFlashing
+2026-01-21 07:14:14,279 - INFO - [ITEM] Updated: IsFlashing (Switch) - Successfully updated item
+2026-01-21 07:14:14,284 - INFO - [API] Updated existing item: LightsOn
+2026-01-21 07:14:14,285 - INFO - [ITEM] Updated: LightsOn (Switch) - Successfully updated item
+2026-01-21 07:14:14,289 - INFO - [API] Updated existing item: Monitors
+2026-01-21 07:14:14,293 - INFO - [ITEM] Updated: Monitors (Switch) - Successfully updated item
+2026-01-21 07:14:14,300 - INFO - [API] Updated existing item: FadeSpeed
+2026-01-21 07:14:14,301 - INFO - [ITEM] Updated: FadeSpeed (Dimmer) - Successfully updated item
+2026-01-21 07:14:14,305 - INFO - [API] Updated existing item: FlashSpeed
+2026-01-21 07:14:14,306 - INFO - [ITEM] Updated: FlashSpeed (Dimmer) - Successfully updated item
+2026-01-21 07:14:14,310 - INFO - [API] Created new item: BroadcastDevices
+2026-01-21 07:14:14,311 - INFO - [ITEM] Created: BroadcastDevices (Switch) - Successfully created item
+2026-01-21 07:14:14,315 - INFO - [API] Updated existing item: EchoVolume
+2026-01-21 07:14:14,316 - INFO - [ITEM] Updated: EchoVolume (Dimmer) - Successfully updated item
+2026-01-21 07:14:14,323 - INFO - [API] Created new item: DimmerDevice
+2026-01-21 07:14:14,324 - INFO - [ITEM] Created: DimmerDevice (Dimmer) - Successfully created item
+2026-01-21 07:14:14,324 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 07:14:14,325 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-21 07:14:14,325 - INFO -   - exec: Exec actions (executeCommandLine) (in 2 file(s))
+2026-01-21 07:14:14,325 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-21 07:14:14,325 - INFO - 
+--- Installing Bindings ---
+2026-01-21 07:14:14,326 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 07:14:14,326 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 07:14:14,332 - INFO - [API] Successfully installed addon: binding-http
+2026-01-21 07:14:14,333 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-21 07:14:14,333 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-21 07:14:14,334 - INFO - 
+--- Creating 15 Rules ---
+2026-01-21 07:14:14,346 - INFO -   [API] Created new rule: modes_Normal_Mode_1
+2026-01-21 07:14:14,347 - INFO - [RULE] Created: modes_Normal_Mode_1 (Normal Mode) - Successfully created rule
+2026-01-21 07:14:14,351 - INFO -   [API] Created new rule: modes_Party_Mode_2
+2026-01-21 07:14:14,352 - INFO - [RULE] Created: modes_Party_Mode_2 (Party Mode) - Successfully created rule
+2026-01-21 07:14:14,355 - INFO -   [API] Created new rule: modes_Sleep_Mode_3
+2026-01-21 07:14:14,356 - INFO - [RULE] Created: modes_Sleep_Mode_3 (Sleep Mode) - Successfully created rule
+2026-01-21 07:14:14,359 - INFO -   [API] Created new rule: modes_Alarm_Mode_4
+2026-01-21 07:14:14,360 - INFO - [RULE] Created: modes_Alarm_Mode_4 (Alarm Mode) - Successfully created rule
+2026-01-21 07:14:14,365 - INFO -   [API] Created new rule: modes_Exit_Mode_5
+2026-01-21 07:14:14,366 - INFO - [RULE] Created: modes_Exit_Mode_5 (Exit Mode) - Successfully created rule
+2026-01-21 07:14:14,372 - INFO -   [API] Created new rule: item-states_get_RGB_Colors_from_ColorItem_1
+2026-01-21 07:14:14,373 - INFO - [RULE] Created: item-states_get_RGB_Colors_from_ColorItem_1 (get RGB Colors from ColorItem) - Successfully created rule
+2026-01-21 07:14:14,376 - INFO -   [API] Created new rule: item-states_LightsChanged_2
+2026-01-21 07:14:14,377 - INFO - [RULE] Created: item-states_LightsChanged_2 (LightsChanged) - Successfully created rule
+2026-01-21 07:14:14,380 - INFO -   [API] Created new rule: item-states_MonitorsChanged_3
+2026-01-21 07:14:14,380 - INFO - [RULE] Created: item-states_MonitorsChanged_3 (MonitorsChanged) - Successfully created rule
+2026-01-21 07:14:14,383 - INFO -   [API] Created new rule: item-states_FadeRule_4
+2026-01-21 07:14:14,384 - INFO - [RULE] Created: item-states_FadeRule_4 (FadeRule) - Successfully created rule
+2026-01-21 07:14:14,387 - INFO -   [API] Created new rule: item-states_UpdateFadeRule_5
+2026-01-21 07:14:14,388 - INFO - [RULE] Created: item-states_UpdateFadeRule_5 (UpdateFadeRule) - Successfully created rule
+2026-01-21 07:14:14,391 - INFO -   [API] Created new rule: item-states_FlashRule_6
+2026-01-21 07:14:14,392 - INFO - [RULE] Created: item-states_FlashRule_6 (FlashRule) - Successfully created rule
+2026-01-21 07:14:14,395 - INFO -   [API] Created new rule: item-states_UpdateFadeRule_7
+2026-01-21 07:14:14,396 - INFO - [RULE] Created: item-states_UpdateFadeRule_7 (UpdateFadeRule) - Successfully created rule
+2026-01-21 07:14:14,399 - INFO -   [API] Created new rule: item-states_Broadcast_Devices_to_Echo_8
+2026-01-21 07:14:14,400 - INFO - [RULE] Created: item-states_Broadcast_Devices_to_Echo_8 (Broadcast Devices to Echo) - Successfully created rule
+2026-01-21 07:14:14,403 - INFO -   [API] Created new rule: item-states_Change_Echo_Volume_9
+2026-01-21 07:14:14,404 - INFO - [RULE] Created: item-states_Change_Echo_Volume_9 (Change Echo Volume) - Successfully created rule
+2026-01-21 07:14:14,407 - INFO -   [API] Created new rule: item-states_UpdateDimmerRule_10
+2026-01-21 07:14:14,408 - INFO - [RULE] Created: item-states_UpdateDimmerRule_10 (UpdateDimmerRule) - Successfully created rule
+2026-01-21 07:14:14,408 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 07:14:14,408 - INFO - Execution completed at 2026-01-21 07:14:14.408604
+2026-01-21 07:14:14,408 - INFO - Total duration: 97.51 seconds
+2026-01-21 07:14:14,409 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 07:14:14,409 - INFO - Items Created: 15
+2026-01-21 07:14:14,409 - INFO - Items Updated: 8
+2026-01-21 07:14:14,410 - INFO - Rules Created: 15
+2026-01-21 07:14:14,410 - INFO - Rules Skipped: 0
+2026-01-21 07:14:14,410 - INFO - Bindings Installed: 1
+2026-01-21 07:14:14,411 - INFO - Bindings Failed: 0
+2026-01-21 07:14:14,411 - INFO - Bindings Not Installable: 1
+2026-01-21 07:14:14,411 - INFO - Errors: 2
+2026-01-21 07:14:14,412 - INFO - Success Rate: 95.00%
+2026-01-21 07:14:14,412 - INFO - 
+All logs saved to: shared_data/20260121_071236_gemini_openhab-config-master_16
+2026-01-21 07:14:14,413 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_071236_gemini_openhab-config-master_16/complete.txt

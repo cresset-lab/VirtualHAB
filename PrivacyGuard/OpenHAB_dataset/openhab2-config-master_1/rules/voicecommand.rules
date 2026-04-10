@@ -1,0 +1,54 @@
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import org.openhab.core.library.types.*
+import java.awt.Color
+
+var hue = 10
+	    var sat = 10
+	    var bri = 10
+	    var  color
+
+rule "Voice control"
+when
+	Item VoiceCommand received command
+then
+			var String command = VoiceCommand.state.toString
+			//var String command = "ligt woonkamer rood"
+	logInfo("Voice.Rec","VoiceCommand received "+command)
+  var String newState = null
+
+	newState = "OFF"
+//logInfo("Voice.Rec",newState)
+	// find room
+	var String room = null
+	var String roomItemPart = null
+	var String roomArticle="in"
+	room = "Woonkamer"
+      roomItemPart = "Living_Room_Towers"
+
+     
+	// purpose
+	var String itemType=null
+	var String itemSubType = "_Color"
+	var String reply=""
+	 
+
+		logInfo("Voice.Rec", "sending "+newState+" to "+itemType+"_"+roomItemPart+itemSubType)
+		if (command.contains("alle")) {
+			if (roomItemPart==null)
+				roomItemPart=""
+			var  itemName = itemType+"_"+roomItemPart+itemSubType
+			var  finalState = newState
+			logInfo("Voice.Rec","searching for  *"+itemName+"* items")
+
+            for(item in All.allMembers){
+                logInfo("Voice.Rec","item  "+item+" found")
+                sendCommand(item,finalState.toString)
+            }
+		} else {
+			sendCommand(itemType+"_"+roomItemPart+itemSubType,newState)
+		}
+		if (reply!="")
+			say(reply)
+
+end

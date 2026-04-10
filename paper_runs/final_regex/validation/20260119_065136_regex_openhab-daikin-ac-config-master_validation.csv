@@ -1,0 +1,63 @@
+SUMMARY
+App Name,openhab-daikin-ac-config-master
+Experiment Mode,regex
+Execution Folder,20260119_065136_regex_openhab-daikin-ac-config-master
+Total Expected,40
+Total Created,40
+Correctly Created,14
+Misconfigured,26
+Missing,0
+Extra,0
+Accuracy (%),35.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SinclairACUnitLR_SetPoint,Number,temp
+DaikinACUnitBR_SetPoint,Number,SetPoint
+DaikinACUnitMR_SetPoint,Number,SetPoint
+DaikinACUnitMR_Mode,String,Mode
+DaikinACUnitLR_Mode,String,Mode
+DaikinACUnitLR_SetPoint,Number,SetPoint
+DaikinACUnitBR_Mode,String,Mode
+ThermostatTargetTemperatureBR,Number,Target temp
+ThermostatTargetTemperatureSR,Number,Target temp
+ThermostatTargetTemperatureLR,Number,Target temp
+DaikinACUnitSR_Mode,String,Mode
+ThermostatSinclairTargetTemperatureLR,Number,Target temp
+DaikinACUnitSR_SetPoint,Number,SetPoint
+ThermostatTargetTemperatureMR,Number,Target temp
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+DaikinACUnitBR_IndoorTemperatureF,Number,Contact,Type mismatch
+ThermostatHeatingCoolingModeSR,String,Number,Type mismatch
+ThermostatCurrentTempSR,Number,Switch,Type mismatch
+ThermostatHeatingCoolingCurModeBR,String,Switch,Type mismatch
+ThermostatHeatingCoolingModeLR,String,Number,Type mismatch
+DaikinACUnitMR_IndoorTemperatureF,Number,Contact,Type mismatch
+DaikinACUnitLR_Power,Switch,Number,Type mismatch
+ThermostatCurrentTempMR,Number,Switch,Type mismatch
+ThermostatCurrentTempLR,Number,Switch,Type mismatch
+SinclairACUnitLR_IndoorTemperatureF,Number,Contact,Type mismatch
+ThermostatHeatingCoolingCurModeMR,String,Switch,Type mismatch
+ThermostatHeatingCoolingCurModeSR,String,Switch,Type mismatch
+ThermostatHeatingCoolingModeMR,String,Number,Type mismatch
+ThermostatCurrentTempBR,Number,Switch,Type mismatch
+SinclairACUnitLR_Power,Switch,Number,Type mismatch
+DaikinACUnitLR_IndoorTemperatureF,Number,Contact,Type mismatch
+DaikinACUnitMR_Power,Switch,Number,Type mismatch
+SinclairACUnitLR_Mode,Number,String,Type mismatch
+ThermostatHeatingCoolingCurModeLR,String,Switch,Type mismatch
+ThermostatSinclairHeatingCoolingCurModeLR,String,Switch,Type mismatch
+ThermostatSinclairCurrentTempLR,Number,Switch,Type mismatch
+ThermostatHeatingCoolingModeBR,String,Number,Type mismatch
+DaikinACUnitSR_IndoorTemperatureF,Number,Contact,Type mismatch
+DaikinACUnitSR_Power,Switch,Number,Type mismatch
+ThermostatSinclairHeatingCoolingModeLR,String,Number,Type mismatch
+DaikinACUnitBR_Power,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

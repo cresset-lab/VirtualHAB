@@ -1,0 +1,30 @@
+SUMMARY
+App Name,openhab-rules-master
+Experiment Mode,gemini
+Execution Folder,20260121_080447_gemini_openhab-rules-master
+Total Expected,7
+Total Created,7
+Correctly Created,7
+Misconfigured,0
+Missing,0
+Extra,0
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+vMorning_Time,DateTime,Morning [%1$tH:%1$tM]
+vBed_Time,DateTime,Bed [%1$tH:%1$tM]
+vSunset_Time,DateTime,Evening [%1$tH:%1$tM]
+FF_Virtual_TimeOfDay,String,Current Time of Day [%s]
+vNight_Time,DateTime,Night [%1$tH:%1$tM]
+vSunrise_Time,DateTime,Day [%1$tH:%1$tM]
+vEvening_Time,DateTime,Afternoon [ %1$tH:%1$tM]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

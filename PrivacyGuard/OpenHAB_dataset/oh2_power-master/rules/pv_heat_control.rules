@@ -1,0 +1,53 @@
+rule HeatingControlerRule
+when
+	Item balanced_power received update
+then
+
+	if(heating_pwm.state == NULL){
+		heating_pwm.postUpdate(0);
+	}
+
+
+	var nxt_pwm = heating_pwm.state as Number;
+	var bal_pow = balanced_power.state as Number;
+
+	if (bal_pow < -120){
+		nxt_pwm = nxt_pwm - (bal_pow/15);
+	}
+
+
+	if((-120 <= bal_pow) && (bal_pow < -20)){
+		nxt_pwm = nxt_pwm+1;
+	}
+
+
+	if ((0 <= bal_pow) && (bal_pow <= 100)){
+		nxt_pwm = nxt_pwm -1
+	}
+
+
+
+	if (100  < bal_pow){
+		nxt_pwm = nxt_pwm - (bal_pow/15);
+	}
+	
+	if(nxt_pwm < 0){
+		nxt_pwm = 0;
+	}
+
+	//aton switches off at 100% PWM (not recognized as PWM signal)
+	if(nxt_pwm > 250){
+		nxt_pwm = 250;
+	}
+
+
+
+	heating_pwm.postUpdate(Math.round(nxt_pwm));
+	pwm_out.sendCommand("pwm:" + nxt_pwm.toString() + "\n");
+end
+
+
+
+
+
+

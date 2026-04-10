@@ -1,0 +1,19 @@
+rule "Night Light"
+  when
+    Item night_light received command
+  then
+    Arduino.sendCommand( receivedCommand );
+end
+
+rule "Night Light Hourly"
+  when
+    Time cron "0 0 * ? * *"
+  then
+    var h = now.getHourOfDay;
+    if (h <= 6 || h >= 22) {
+      night_light.sendCommand(5);
+    } else {
+      night_light.sendCommand(0);
+    }
+end
+

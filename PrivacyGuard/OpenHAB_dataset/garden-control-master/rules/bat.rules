@@ -1,0 +1,35 @@
+
+// display calculated value on change
+rule "battery change" 
+when 
+  Member of gBatteries changed
+then
+  // get the voltage, then calculate percentage and write to variable_name + "_Display"
+  // vcc = 3.6 V -> pct = 10% and 4.2V -> 100%
+  // equation pct = f(vcc) = m(x-x1) + y1
+  // pct = 150*(vcc - 3.6) + 10
+  // e.g. Vcc_Solar1 = 4.2 -> Vcc_Solar1_Display = 100%
+
+  val vcc = triggeringItem.state as DecimalType
+  val pct = (vcc-3.6)*150 +10
+  // use proxy item for display
+  val displayItem = triggeringItem.name+"_Display"
+  displayItem.sendCommand(pct.toString)
+  
+end
+
+
+rule "CHECK batteries"
+when
+    Member of gBatteriesMin changed
+then
+  val batValue =  triggeringItem.state
+  logInfo("CHECK batteries","{} reported value = {}", triggeringItem.name, batValue)
+  if (batValue > 3.7) {
+    logInfo("CHECK batteries","value = {} ABOVE 3.7 -> o.k.", batValue)
+    return
+  }
+  else {
+    StatusText.sendCommand(triggeringItem.name+" only has " + batValue + " V")      
+  }
+end

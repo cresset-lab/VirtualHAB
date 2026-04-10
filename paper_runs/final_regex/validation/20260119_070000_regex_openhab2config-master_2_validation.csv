@@ -1,0 +1,40 @@
+SUMMARY
+App Name,openhab2config-master_2
+Experiment Mode,regex
+Execution Folder,20260119_070000_regex_openhab2config-master_2
+Total Expected,16
+Total Created,17
+Correctly Created,14
+Misconfigured,2
+Missing,0
+Extra,1
+Accuracy (%),87.50
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Heating_FF_BathH,Switch,Heizkörper
+Azimuth,Number,Azimuth [%.2f]
+Window_FF_OpenSpaceG,Contact,Mehrzweck [MAP(de.map):%s]
+Shutter_FF_Bath,Rollershutter,Bad
+SunBackwards,Switch,Sonne hinten
+SunEating,Switch,Sonne Esszimmer
+allShutters,Switch,Rollläden
+WeatherTemp_Outside,Number,Au&szlig;entemperatur [%.1f °C]
+Shutter_FF_BiblioLarge,Rollershutter,Lesezimmer
+Window_FF_Bath,Contact,Bad [MAP(de.map):%s]
+OutsideColder,Switch,Außen kälter
+Temperature_FF_Office,Number,Arbeitszimmer [%.1f °C]
+SunBuero,Switch,Sonne Büro
+Elevation,Number,Elevation [%.2f]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+WeatherRain,Contact,Number,Type mismatch
+Season_Name,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+SunsetEvent,Switch,Created

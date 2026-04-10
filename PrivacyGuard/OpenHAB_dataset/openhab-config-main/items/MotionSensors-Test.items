@@ -1,0 +1,3 @@
+Group gLastUpdated "Last Item Updates"
+DateTime    Eye_Motion_LastMovement2   "Bewegung Bad [%1$tF %1$tR]" (gEye,gLastUpdated)  { channel="zwave:device:162ba72dc55:node20:alarm_motion" [profile="timestamp-update"]}
+

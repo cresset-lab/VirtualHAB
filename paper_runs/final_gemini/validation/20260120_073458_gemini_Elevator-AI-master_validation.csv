@@ -1,0 +1,36 @@
+SUMMARY
+App Name,Elevator-AI-master
+Experiment Mode,gemini
+Execution Folder,20260120_073458_gemini_Elevator-AI-master
+Total Expected,10
+Total Created,13
+Correctly Created,7
+Misconfigured,3
+Missing,0
+Extra,3
+Accuracy (%),70.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+PowerStatus,Switch,Estado [MAP(energia.map):%s]
+B4,Switch,Boton 4
+SwitchAdapter,Switch,Switch Adapter
+PowerMode,String,Modo
+NFCTagID,String,UUID: [%s]
+OptionOutputNFC,String,
+OptionInputNFC,String,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+PisoNFC,String,Number,Type mismatch
+OficinaNFC,String,Number,Type mismatch
+B2,Contact,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+LEDColorStr,String,Created
+results,String,Created
+PisosYOficinas,Switch,Created

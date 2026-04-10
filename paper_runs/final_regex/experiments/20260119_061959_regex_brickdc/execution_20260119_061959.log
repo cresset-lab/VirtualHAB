@@ -1,0 +1,74 @@
+2026-01-19 06:19:59,361 - INFO - Execution started at 2026-01-19 06:19:59.361251
+2026-01-19 06:19:59,361 - INFO - Output directory: shared_data/20260119_061959_regex_brickdc
+2026-01-19 06:19:59,361 - INFO - Output directory: shared_data/20260119_061959_regex_brickdc
+2026-01-19 06:19:59,361 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:19:59,361 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:19:59,363 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:02,365 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:05,447 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:08,545 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:11,584 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:20:11,584 - INFO - Fetched - 6 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:20:11,585 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:20:11,585 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:20:11,587 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:20:11,588 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:20:11,600 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:20:11,600 - INFO - [WARN] No filter specified. Deleting all 5 rules.
+2026-01-19 06:20:11,607 - INFO -   [DELETED] Rule: keepalive_send_lost_connection_alert_2
+2026-01-19 06:20:11,611 - INFO -   [DELETED] Rule: keepalive_send_return_connection_alert_3
+2026-01-19 06:20:11,618 - INFO -   [DELETED] Rule: keepalive_update_gate_keepalive_1
+2026-01-19 06:20:11,623 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:20:11,626 - INFO -   [DELETED] Rule: alarm_catch_switching_from_buttons_1
+2026-01-19 06:20:11,628 - INFO - Deleted 4 rules, failed 1.
+2026-01-19 06:20:11,629 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:20:11,629 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:20:11,636 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:20:11,636 - INFO - [WARN] No filter specified. Deleting all 6 items.
+2026-01-19 06:20:11,640 - INFO -   [DELETED] Item: gate_heartbeat
+2026-01-19 06:20:11,644 - INFO -   [DELETED] Item: gate_alive
+2026-01-19 06:20:11,647 - INFO -   [DELETED] Item: gate_Temperature
+2026-01-19 06:20:11,649 - INFO -   [DELETED] Item: alarm
+2026-01-19 06:20:11,654 - INFO -   [DELETED] Item: alarm_msg
+2026-01-19 06:20:11,658 - INFO -   [DELETED] Item: gate_Humidity
+2026-01-19 06:20:11,658 - INFO - Deleted 6 items, failed 0.
+2026-01-19 06:20:11,658 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:20:11,662 - INFO - 
+--- Creating 2 Items ---
+2026-01-19 06:20:11,675 - INFO - [API] Created new item: DIMMERPERCENT
+2026-01-19 06:20:11,676 - INFO - [ITEM] Created: DIMMERPERCENT (Dimmer) - Successfully created item
+2026-01-19 06:20:11,681 - INFO - [API] Created new item: RULEDIMMER
+2026-01-19 06:20:11,681 - INFO - [ITEM] Created: RULEDIMMER (Dimmer) - Successfully created item
+2026-01-19 06:20:11,681 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:20:11,682 - INFO - No bindings found in rules dataset
+2026-01-19 06:20:11,682 - INFO - 
+--- Creating 2 Rules ---
+2026-01-19 06:20:11,687 - INFO -   [API] Created new rule: tf_percentdimmer_1
+2026-01-19 06:20:11,687 - INFO - [RULE] Created: tf_percentdimmer_1 (percentdimmer) - Successfully created rule
+2026-01-19 06:20:11,690 - INFO -   [API] Created new rule: tf_percentdimmerdecrease_2
+2026-01-19 06:20:11,691 - INFO - [RULE] Created: tf_percentdimmerdecrease_2 (percentdimmerdecrease) - Successfully created rule
+2026-01-19 06:20:11,691 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:20:11,691 - INFO - Execution completed at 2026-01-19 06:20:11.691572
+2026-01-19 06:20:11,691 - INFO - Total duration: 12.33 seconds
+2026-01-19 06:20:11,692 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:20:11,692 - INFO - Items Created: 2
+2026-01-19 06:20:11,692 - INFO - Items Updated: 0
+2026-01-19 06:20:11,692 - INFO - Rules Created: 2
+2026-01-19 06:20:11,692 - INFO - Rules Skipped: 0
+2026-01-19 06:20:11,692 - INFO - Bindings Installed: 0
+2026-01-19 06:20:11,692 - INFO - Bindings Failed: 0
+2026-01-19 06:20:11,692 - INFO - Bindings Not Installable: 0
+2026-01-19 06:20:11,692 - INFO - Errors: 1
+2026-01-19 06:20:11,692 - INFO - Success Rate: 75.00%
+2026-01-19 06:20:11,692 - INFO - 
+All logs saved to: shared_data/20260119_061959_regex_brickdc
+2026-01-19 06:20:11,693 - INFO - Created completion marker: shared_data/20260119_061959_regex_brickdc/complete.txt

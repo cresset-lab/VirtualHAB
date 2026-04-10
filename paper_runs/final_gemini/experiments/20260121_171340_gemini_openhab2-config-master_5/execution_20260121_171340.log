@@ -1,0 +1,461 @@
+2026-01-21 17:13:40,257 - INFO - Execution started at 2026-01-21 17:13:40.257625
+2026-01-21 17:13:40,257 - INFO - Output directory: shared_data/20260121_171340_gemini_openhab2-config-master_5
+2026-01-21 17:13:40,257 - INFO - Output directory: shared_data/20260121_171340_gemini_openhab2-config-master_5
+2026-01-21 17:13:40,258 - INFO - === Experiment Configuration ===
+2026-01-21 17:13:40,258 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:13:40,258 - INFO - USE_GEMINI: True
+2026-01-21 17:13:40,258 - INFO - ================================
+2026-01-21 17:13:40,258 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:13:40,258 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:13:40,260 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:13:43,262 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:13:46,266 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:13:49,350 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:13:52,454 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:13:52,458 - INFO - Fetched - 245 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:13:52,460 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:13:52,460 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:13:52,460 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:13:52,460 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:13:52,482 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:13:52,484 - INFO - [WARN] No filter specified. Deleting all 72 rules.
+2026-01-21 17:13:52,491 - INFO -   [DELETED] Rule: motion_toilet_Aanrecht_motion_trigger_9
+2026-01-21 17:13:52,502 - INFO -   [DELETED] Rule: dim_Motion_detected_voortuin_1
+2026-01-21 17:13:52,506 - INFO -   [DELETED] Rule: voicecommand_Voice_control_1
+2026-01-21 17:13:52,510 - INFO -   [DELETED] Rule: motion_toilet_woonkamer_color_motion_trigger_21
+2026-01-21 17:13:52,514 - INFO -   [DELETED] Rule: motion_toilet_Hal_achter_motion_uit_8
+2026-01-21 17:13:52,518 - INFO -   [DELETED] Rule: motion_toilet_Toilet_trigger_uit_3
+2026-01-21 17:13:52,526 - INFO -   [DELETED] Rule: motion_toilet_Toilet_trigger_uit_4
+2026-01-21 17:13:52,530 - INFO -   [DELETED] Rule: day_section_Calculate_time_of_day_state_1
+2026-01-21 17:13:52,535 - INFO -   [DELETED] Rule: motion_toilet_Keukentafel_motion_trigger_17
+2026-01-21 17:13:52,538 - INFO -   [DELETED] Rule: dimmer_Slaapkamer_Long_press_1
+2026-01-21 17:13:52,541 - INFO -   [DELETED] Rule: wakeup_WakeUpAlarmSwitchOff_3
+2026-01-21 17:13:52,544 - INFO -   [DELETED] Rule: night_mode_Night_mode_start_2
+2026-01-21 17:13:52,547 - INFO -   [DELETED] Rule: proxy_Light_control_received_command_1
+2026-01-21 17:13:52,550 - INFO -   [DELETED] Rule: scene_SCENE_Edit_Status_Reset_4
+2026-01-21 17:13:52,555 - INFO -   [DELETED] Rule: motion_toilet_werkkamer_motion_uit_6
+2026-01-21 17:13:52,558 - INFO -   [DELETED] Rule: motion_toilet_Hal_Achter_motion_trigger_7
+2026-01-21 17:13:52,560 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_living_6
+2026-01-21 17:13:52,562 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_trap_beneden_4
+2026-01-21 17:13:52,565 - INFO -   [DELETED] Rule: motion_toilet_Schuur_motion_trigger_11
+2026-01-21 17:13:52,568 - INFO -   [DELETED] Rule: motion_toilet_Aanrecht_motion_uit_10
+2026-01-21 17:13:52,572 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_overloop_1
+2026-01-21 17:13:52,577 - INFO -   [DELETED] Rule: front_garden_Zigbee_fix_3
+2026-01-21 17:13:52,579 - INFO -   [DELETED] Rule: xiaomi_dimmer_Overloop_Long_press_2
+2026-01-21 17:13:52,584 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_bedroom_3
+2026-01-21 17:13:52,587 - INFO -   [DELETED] Rule: motion_toilet_Hal_motion_trigger_15
+2026-01-21 17:13:52,590 - INFO -   [DELETED] Rule: bed_Bed_Hoofd_Job_3
+2026-01-21 17:13:52,592 - INFO -   [DELETED] Rule: motion_toilet_Werkkamer_motion_trigger_5
+2026-01-21 17:13:52,595 - INFO -   [DELETED] Rule: wakeup_WakeUpAlarmTriggeredOn_2
+2026-01-21 17:13:52,598 - INFO -   [DELETED] Rule: floodsensor_If_flood_sensor_opens_say_it_with_Kitchen_Echo_1
+2026-01-21 17:13:52,601 - INFO -   [DELETED] Rule: scene_SCENE_Selection_Change_3
+2026-01-21 17:13:52,604 - INFO -   [DELETED] Rule: motion_toilet_Hal_motion_uit_16
+2026-01-21 17:13:52,607 - INFO -   [DELETED] Rule: colorgroup_Set_RGBW_Value_of_Downstairs_1
+2026-01-21 17:13:52,613 - INFO -   [DELETED] Rule: bed_Bed_Voet_Marielle_2
+2026-01-21 17:13:52,617 - INFO -   [DELETED] Rule: astro_Turn_off_Patio_Light_at_1am_2
+2026-01-21 17:13:52,622 - INFO -   [DELETED] Rule: scene_SCENE_Configuration_2
+2026-01-21 17:13:52,626 - INFO -   [DELETED] Rule: motion_toilet_Tuinverlichting_motion_trigger_19
+2026-01-21 17:13:52,629 - INFO -   [DELETED] Rule: xiaomi_dimmer_Slaapkamer_Long_press_1
+2026-01-21 17:13:52,633 - INFO -   [DELETED] Rule: motion_toilet_woonkamer_zuilen_dimmer_motion_trigger_23
+2026-01-21 17:13:52,637 - INFO -   [DELETED] Rule: doorbell_Door_Bell_pressed_1
+2026-01-21 17:13:52,641 - INFO -   [DELETED] Rule: scene_SCENE_Edit_Mode_Activation_Change_5
+2026-01-21 17:13:52,646 - INFO -   [DELETED] Rule: front_garden_Evening_started_1
+2026-01-21 17:13:52,651 - INFO -   [DELETED] Rule: astro_Turn_on_Patio_Light_at_Sunset_1
+2026-01-21 17:13:52,659 - INFO -   [DELETED] Rule: frontdoor_If_front_door_opens_say_it_with_Kitchen_Echo_1
+2026-01-21 17:13:52,665 - INFO -   [DELETED] Rule: motion_toilet_Woonkamer_zuilen_dimmer_motion_uit_24
+2026-01-21 17:13:52,669 - INFO -   [DELETED] Rule: doorbell_Door_Bell_released_2
+2026-01-21 17:13:52,685 - INFO -   [DELETED] Rule: x10_Bedroom_Lamp_Control_1
+2026-01-21 17:13:52,694 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_bed_2
+2026-01-21 17:13:52,698 - INFO -   [DELETED] Rule: motion_toilet_Tuinverlichting_motion_uit_20
+2026-01-21 17:13:52,714 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_office_7
+2026-01-21 17:13:52,720 - INFO -   [DELETED] Rule: day_section_Morning_start_nightmode_off_2
+2026-01-21 17:13:52,725 - INFO -   [DELETED] Rule: dimmer_Overloop_Long_press_2
+2026-01-21 17:13:52,733 - INFO -   [DELETED] Rule: bed_Bed_Hoofd_Marielle_1
+2026-01-21 17:13:52,740 - INFO -   [DELETED] Rule: frontdoor_Low_Battery_Alert_for_Front_Door_2
+2026-01-21 17:13:52,746 - INFO -   [DELETED] Rule: night_mode_Night_mode_end_1
+2026-01-21 17:13:52,749 - INFO -   [DELETED] Rule: bed_Bed_Voet_Job_4
+2026-01-21 17:13:52,756 - INFO -   [DELETED] Rule: motion_toilet_Overloop_motion_uit_14
+2026-01-21 17:13:52,763 - INFO -   [DELETED] Rule: motion_toilet_Keukentafel_motion_uit_18
+2026-01-21 17:13:52,768 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_keuken_5
+2026-01-21 17:13:52,775 - INFO -   [DELETED] Rule: motion_toilet_Overloop_motion_trigger_13
+2026-01-21 17:13:52,780 - INFO -   [DELETED] Rule: motion_toilet_Schuur_motion_uit_12
+2026-01-21 17:13:52,786 - INFO -   [DELETED] Rule: motion_toilet_Woonkamer_color_motion_uit_22
+2026-01-21 17:13:52,791 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:13:52,795 - INFO -   [DELETED] Rule: security_If_security_system_is_armed_say_it_with_Kitchen_Echo_1
+2026-01-21 17:13:52,800 - INFO -   [DELETED] Rule: wakeup_WakeUpAlarmSwitchOn_1
+2026-01-21 17:13:52,804 - INFO -   [DELETED] Rule: dim_Brievenbus_changed_to_OPEN_2
+2026-01-21 17:13:52,812 - INFO -   [DELETED] Rule: motion_toilet_Toilet_trigger_2
+2026-01-21 17:13:52,816 - INFO -   [DELETED] Rule: front_garden_Morning_started_2
+2026-01-21 17:13:52,818 - INFO -   [DELETED] Rule: floodsensor_If_flood_sensor_is_tampered_with_say_it_with_Kitchen_Echo_2
+2026-01-21 17:13:52,821 - INFO -   [DELETED] Rule: motion_toilet_Countdown_timers_1
+2026-01-21 17:13:52,826 - INFO -   [DELETED] Rule: dim_Brievenbus_changed_to_CLOSED_3
+2026-01-21 17:13:52,829 - INFO -   [DELETED] Rule: dimmer_Office_Long_press_3
+2026-01-21 17:13:52,832 - INFO -   [DELETED] Rule: scene_System_Started_1
+2026-01-21 17:13:52,832 - INFO - Deleted 71 rules, failed 1.
+2026-01-21 17:13:52,832 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:13:52,832 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:13:52,847 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:13:52,848 - INFO - [WARN] No filter specified. Deleting all 245 items.
+2026-01-21 17:13:52,851 - INFO -   [DELETED] Item: Light_Frontdoor_1__Rules
+2026-01-21 17:13:52,855 - INFO -   [DELETED] Item: triggeringItem
+2026-01-21 17:13:52,858 - INFO -   [DELETED] Item: Deurbel_Duur
+2026-01-21 17:13:52,861 - INFO -   [DELETED] Item: Light_Front_Garden_Right__Proxy
+2026-01-21 17:13:52,863 - INFO -   [DELETED] Item: Enable_Motion_Kitchen_Table_Light__Scene_Motion
+2026-01-21 17:13:52,869 - ERROR - [ERROR] DeleteItem in delete_all_items for WakeUpMusic: Status code: 404
+2026-01-21 17:13:52,872 - ERROR - [ERROR] DeleteItem in delete_all_items for KitchenEcho_Speak: Status code: 404
+2026-01-21 17:13:52,874 - ERROR - [ERROR] DeleteItem in delete_all_items for WakeUpHour: Status code: 404
+2026-01-21 17:13:52,876 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Kitchen_Table_Light_color__Scene_Motion_Night: Status code: 404
+2026-01-21 17:13:52,884 - ERROR - [ERROR] DeleteItem in delete_all_items for Enable_Motion_Shed__Scene_Motion: Status code: 404
+2026-01-21 17:13:52,887 - ERROR - [ERROR] DeleteItem in delete_all_items for Motion_Status_Voortuin: Status code: 404
+2026-01-21 17:13:52,894 - ERROR - [ERROR] DeleteItem in delete_all_items for Switch_hold_Overloop: Status code: 404
+2026-01-21 17:13:52,903 - ERROR - [ERROR] DeleteItem in delete_all_items for Door_Office: Status code: 404
+2026-01-21 17:13:52,907 - ERROR - [ERROR] DeleteItem in delete_all_items for Illumination_Hal_Achter: Status code: 404
+2026-01-21 17:13:52,912 - ERROR - [ERROR] DeleteItem in delete_all_items for Bed_Marielle_Voet: Status code: 404
+2026-01-21 17:13:52,917 - INFO -   [DELETED] Item: Light_Shed_Garden__Scene
+2026-01-21 17:13:52,924 - INFO -   [DELETED] Item: WakeUpAlarmSwitch
+2026-01-21 17:13:52,932 - INFO -   [DELETED] Item: Illumination_Toilet
+2026-01-21 17:13:52,940 - INFO -   [DELETED] Item: Motion_LastMotion_Office
+2026-01-21 17:13:52,950 - INFO -   [DELETED] Item: CNF_SCENE_EditingSceneNum
+2026-01-21 17:13:52,959 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Living_Room_Towers__Button: Status code: 404
+2026-01-21 17:13:52,967 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Hal_Achter_Color__Motion: Status code: 404
+2026-01-21 17:13:52,971 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Schuur__Motion: Status code: 404
+2026-01-21 17:13:52,976 - ERROR - [ERROR] DeleteItem in delete_all_items for CNF_SCENE_Action: Status code: 404
+2026-01-21 17:13:52,981 - INFO -   [DELETED] Item: Light_Front_Garden_Right__Scene
+2026-01-21 17:13:52,984 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Kitchen: Status code: 404
+2026-01-21 17:13:52,987 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Living_Room_Towers__Motion: Status code: 404
+2026-01-21 17:13:52,991 - ERROR - [ERROR] DeleteItem in delete_all_items for Illumination_Motion_Shed__Scene_Motion: Status code: 404
+2026-01-21 17:13:52,999 - INFO -   [DELETED] Item: Countdown
+2026-01-21 17:13:53,002 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Kitchen__Scene_Motion_Night: Status code: 404
+2026-01-21 17:13:53,004 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Werkkamer_Plafond__Scene_Motion_Night: Status code: 404
+2026-01-21 17:13:53,013 - ERROR - [ERROR] DeleteItem in delete_all_items for Door_Toilet: Status code: 404
+2026-01-21 17:13:53,016 - ERROR - [ERROR] DeleteItem in delete_all_items for Duration_Motion_Shed__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,018 - INFO -   [DELETED] Item: WakeUpMusicVolume
+2026-01-21 17:13:53,021 - INFO -   [DELETED] Item: Countdown_Living_Room_Towers__Scene_Motion
+2026-01-21 17:13:53,026 - INFO -   [DELETED] Item: LightControls
+2026-01-21 17:13:53,030 - INFO -   [DELETED] Item: Light_Garden__Motion
+2026-01-21 17:13:53,033 - INFO -   [DELETED] Item: Light_Shed_Garden__Setby
+2026-01-21 17:13:53,036 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Frontdoor_1_color: Status code: 404
+2026-01-21 17:13:53,039 - ERROR - [ERROR] DeleteItem in delete_all_items for Countdown_Kitchen_Table_Light__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,043 - ERROR - [ERROR] DeleteItem in delete_all_items for Enable_NightMotion_Werkkamer_Plafond__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,052 - ERROR - [ERROR] DeleteItem in delete_all_items for Switch_hold_1: Status code: 404
+2026-01-21 17:13:53,055 - INFO -   [DELETED] Item: Enable_NightMotion_Hal_Achter_Color__Scene_Motion
+2026-01-21 17:13:53,058 - INFO -   [DELETED] Item: Switch_hold_4
+2026-01-21 17:13:53,062 - INFO -   [DELETED] Item: Switch_hold_3
+2026-01-21 17:13:53,067 - INFO -   [DELETED] Item: Light_Hallway__Motion
+2026-01-21 17:13:53,069 - INFO -   [DELETED] Item: Light_Proxy_Switch
+2026-01-21 17:13:53,073 - INFO -   [DELETED] Item: Light_Toilet__Scene_Motion
+2026-01-21 17:13:53,077 - INFO -   [DELETED] Item: Light_Frontdoor_2
+2026-01-21 17:13:53,084 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Garden_color__Rules: Status code: 404
+2026-01-21 17:13:53,086 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Kitchen_Table_Light__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,095 - ERROR - [ERROR] DeleteItem in delete_all_items for Countdown_Garden__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,099 - INFO -   [DELETED] Item: Illumination_Motion_Hallway__Scene_Motion
+2026-01-21 17:13:53,103 - INFO -   [DELETED] Item: Switch_Night_Mode
+2026-01-21 17:13:53,108 - INFO -   [DELETED] Item: Light_Garden__Rules
+2026-01-21 17:13:53,122 - INFO -   [DELETED] Item: Light_Overloop_Plafond_color__Scene_Motion_Night
+2026-01-21 17:13:53,127 - INFO -   [DELETED] Item: Enable_NightMotion_Kitchen_Table_Light__Scene_Motion
+2026-01-21 17:13:53,130 - INFO -   [DELETED] Item: Illumination_Motion_Kitchen__Scene_Motion
+2026-01-21 17:13:53,133 - INFO -   [DELETED] Item: Enable_Motion_Overloop_Plafond__Scene_Motion
+2026-01-21 17:13:53,136 - INFO -   [DELETED] Item: x10rf_Args
+2026-01-21 17:13:53,138 - INFO -   [DELETED] Item: Illumination_Keuken
+2026-01-21 17:13:53,141 - ERROR - [ERROR] DeleteItem in delete_all_items for NauticDawnTime: Status code: 404
+2026-01-21 17:13:53,142 - ERROR - [ERROR] DeleteItem in delete_all_items for Deurbel_3: Status code: 404
+2026-01-21 17:13:53,144 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Overloop_Plafond__Button: Status code: 404
+2026-01-21 17:13:53,145 - ERROR - [ERROR] DeleteItem in delete_all_items for Deurbel_1: Status code: 404
+2026-01-21 17:13:53,147 - ERROR - [ERROR] DeleteItem in delete_all_items for Countdown_Kitchen__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,150 - ERROR - [ERROR] DeleteItem in delete_all_items for Motion_LastMotion_Schuur: Status code: 404
+2026-01-21 17:13:53,153 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Werkkamer_Plafond__Proxy: Status code: 404
+2026-01-21 17:13:53,156 - ERROR - [ERROR] DeleteItem in delete_all_items for KitechEcho_Speak: Status code: 404
+2026-01-21 17:13:53,160 - ERROR - [ERROR] DeleteItem in delete_all_items for WakeUpMusicFade: Status code: 404
+2026-01-21 17:13:53,163 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Overloop_Plafond_color_temp__Button: Status code: 404
+2026-01-21 17:13:53,166 - INFO -   [DELETED] Item: Light_Living_Room__Button
+2026-01-21 17:13:53,170 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light__Motion
+2026-01-21 17:13:53,173 - INFO -   [DELETED] Item: Light_Hal_Achter__Motion
+2026-01-21 17:13:53,176 - INFO -   [DELETED] Item: Light_Hallway__Scene_Motion
+2026-01-21 17:13:53,179 - INFO -   [DELETED] Item: Light_Frontdoor_1
+2026-01-21 17:13:53,183 - INFO -   [DELETED] Item: Light_Front_Garden_Left__Rules
+2026-01-21 17:13:53,185 - INFO -   [DELETED] Item: Illumination_Trap_Boven
+2026-01-21 17:13:53,187 - INFO -   [DELETED] Item: Motion_LastMotion_Keuken
+2026-01-21 17:13:53,190 - INFO -   [DELETED] Item: Light_Hallway__Rules
+2026-01-21 17:13:53,194 - INFO -   [DELETED] Item: Light_Frontdoor_1_color__Proxy
+2026-01-21 17:13:53,197 - INFO -   [DELETED] Item: Duration_Motion_Living_Room__Scene_Motion
+2026-01-21 17:13:53,200 - INFO -   [DELETED] Item: Actual_Light_Switch
+2026-01-21 17:13:53,203 - INFO -   [DELETED] Item: Light_Frontdoor_2_color__Rules
+2026-01-21 17:13:53,205 - ERROR - [ERROR] DeleteItem in delete_all_items for Duration_Motion_Toilet__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,207 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Frontdoor_1__Proxy: Status code: 404
+2026-01-21 17:13:53,209 - ERROR - [ERROR] DeleteItem in delete_all_items for Countdown_Hallway__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,211 - ERROR - [ERROR] DeleteItem in delete_all_items for BasementFloodSensor_BinarySensorFlood: Status code: 404
+2026-01-21 17:13:53,216 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Bedroom__Button: Status code: 404
+2026-01-21 17:13:53,219 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Shed_Garden__Rules: Status code: 404
+2026-01-21 17:13:53,221 - ERROR - [ERROR] DeleteItem in delete_all_items for Bedroom_Lamp: Status code: 404
+2026-01-21 17:13:53,222 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Werkkamer_Plafond__Button: Status code: 404
+2026-01-21 17:13:53,225 - ERROR - [ERROR] DeleteItem in delete_all_items for Color_FF_Bed_Torch: Status code: 404
+2026-01-21 17:13:53,228 - INFO -   [DELETED] Item: Deurbel_Flood_protection
+2026-01-21 17:13:53,231 - INFO -   [DELETED] Item: Deurbel_Count
+2026-01-21 17:13:53,237 - ERROR - [ERROR] DeleteItem in delete_all_items for vBed_Time: Status code: 404
+2026-01-21 17:13:53,241 - ERROR - [ERROR] DeleteItem in delete_all_items for Enable_Motion_Werkkamer_Plafond__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,243 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Garden__Scene: Status code: 404
+2026-01-21 17:13:53,246 - ERROR - [ERROR] DeleteItem in delete_all_items for WakeUpFadeTime: Status code: 404
+2026-01-21 17:13:53,248 - INFO -   [DELETED] Item: VoiceCommand
+2026-01-21 17:13:53,251 - INFO -   [DELETED] Item: Switch_hold_Bed
+2026-01-21 17:13:53,253 - INFO -   [DELETED] Item: Light_Garden_2__Motion
+2026-01-21 17:13:53,257 - INFO -   [DELETED] Item: Illumination_Office
+2026-01-21 17:13:53,262 - ERROR - [ERROR] DeleteItem in delete_all_items for Enable_NightMotion_Overloop_Plafond__Scene_Motion: Status code: 404
+2026-01-21 17:13:53,266 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Frontdoor_2_color__Scene: Status code: 404
+2026-01-21 17:13:53,269 - ERROR - [ERROR] DeleteItem in delete_all_items for Illumination_Hal: Status code: 404
+2026-01-21 17:13:53,270 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Living_Room: Status code: 404
+2026-01-21 17:13:53,272 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Werkkamer_Plafond_color__Scene_Motion_Night: Status code: 404
+2026-01-21 17:13:53,273 - ERROR - [ERROR] DeleteItem in delete_all_items for Door_Front: Status code: 404
+2026-01-21 17:13:53,275 - ERROR - [ERROR] DeleteItem in delete_all_items for Light_Frontdoor_1__Scene: Status code: 404
+2026-01-21 17:13:53,277 - INFO -   [DELETED] Item: Enable_NightMotion_Living_Room__Scene_Motion
+2026-01-21 17:13:53,282 - INFO -   [DELETED] Item: Motion_LastMotion_Toilet
+2026-01-21 17:13:53,285 - INFO -   [DELETED] Item: Light_Overloop_Plafond
+2026-01-21 17:13:53,289 - INFO -   [DELETED] Item: WakeUpMinute
+2026-01-21 17:13:53,293 - INFO -   [DELETED] Item: Light_Bedroom
+2026-01-21 17:13:53,297 - INFO -   [DELETED] Item: Color_FF_Bed_Sue
+2026-01-21 17:13:53,300 - INFO -   [DELETED] Item: zwave_device_6167783f_node8_battery_level
+2026-01-21 17:13:53,303 - INFO -   [DELETED] Item: Switch_hold_Bedroom
+2026-01-21 17:13:53,305 - INFO -   [DELETED] Item: Light_Frontdoor_2__Rules
+2026-01-21 17:13:53,308 - INFO -   [DELETED] Item: Countdown_Shed__Scene_Motion
+2026-01-21 17:13:53,311 - INFO -   [DELETED] Item: Bed_Marielle_Hoofd
+2026-01-21 17:13:53,313 - INFO -   [DELETED] Item: Illumination_Schuur
+2026-01-21 17:13:53,315 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond_color__Motion
+2026-01-21 17:13:53,318 - INFO -   [DELETED] Item: Light_Kitchen__Motion
+2026-01-21 17:13:53,320 - INFO -   [DELETED] Item: Light_Kitchen__Button
+2026-01-21 17:13:53,324 - INFO -   [DELETED] Item: Light_Living_Room_Color__Scene_Motion
+2026-01-21 17:13:53,327 - INFO -   [DELETED] Item: Countdown_Overloop_Plafond__Scene_Motion
+2026-01-21 17:13:53,329 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__UI
+2026-01-21 17:13:53,332 - INFO -   [DELETED] Item: Switch_hold_Office
+2026-01-21 17:13:53,336 - INFO -   [DELETED] Item: Duration_Motion_Living_Room_Towers__Scene_Motion
+2026-01-21 17:13:53,339 - INFO -   [DELETED] Item: Illumination_Motion_Living_Room__Scene_Motion
+2026-01-21 17:13:53,346 - INFO -   [DELETED] Item: Door_Achter
+2026-01-21 17:13:53,351 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light__Scene_Motion_Night
+2026-01-21 17:13:53,356 - INFO -   [DELETED] Item: Light_Frontdoor_2_color__Proxy
+2026-01-21 17:13:53,361 - INFO -   [DELETED] Item: Deurbel_Count_3mins
+2026-01-21 17:13:53,364 - INFO -   [DELETED] Item: CNF_SCENE_Result
+2026-01-21 17:13:53,367 - INFO -   [DELETED] Item: null_Living_Room_Towers_Color
+2026-01-21 17:13:53,370 - INFO -   [DELETED] Item: Door_Tussen
+2026-01-21 17:13:53,374 - INFO -   [DELETED] Item: Motion_LastMotion_Huiskamer
+2026-01-21 17:13:53,376 - INFO -   [DELETED] Item: Light_Front_Garden_Left__Scene
+2026-01-21 17:13:53,379 - INFO -   [DELETED] Item: CNF_SCENE_ResultReset
+2026-01-21 17:13:53,383 - INFO -   [DELETED] Item: Light_Living_Room_Towers
+2026-01-21 17:13:53,387 - INFO -   [DELETED] Item: Illumination_Motion_Kitchen_Table_Light__Scene_Motion
+2026-01-21 17:13:53,395 - INFO -   [DELETED] Item: WakeUpAlarmTriggered
+2026-01-21 17:13:53,398 - INFO -   [DELETED] Item: Duration_Motion_Overloop_Plafond__Scene_Motion
+2026-01-21 17:13:53,401 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light
+2026-01-21 17:13:53,406 - INFO -   [DELETED] Item: Sonos_Volume
+2026-01-21 17:13:53,409 - INFO -   [DELETED] Item: Countdown_Werkkamer_Plafond__Scene_Motion
+2026-01-21 17:13:53,413 - INFO -   [DELETED] Item: Bed_Job_Voet
+2026-01-21 17:13:53,417 - INFO -   [DELETED] Item: zwave_device_6167783f_node8_sensor_door
+2026-01-21 17:13:53,422 - INFO -   [DELETED] Item: Light_Overloop_Plafond_color__Motion
+2026-01-21 17:13:53,429 - INFO -   [DELETED] Item: Illumination_Aanrecht
+2026-01-21 17:13:53,433 - INFO -   [DELETED] Item: Motion_LastMotion_Hal_Achter
+2026-01-21 17:13:53,436 - INFO -   [DELETED] Item: Enable_NightMotion_Kitchen__Scene_Motion
+2026-01-21 17:13:53,439 - INFO -   [DELETED] Item: Motion_LastMotion_Aanrecht
+2026-01-21 17:13:53,443 - INFO -   [DELETED] Item: Light_Proxy_Color
+2026-01-21 17:13:53,446 - INFO -   [DELETED] Item: Enable_NightMotion_Hallway__Scene_Motion
+2026-01-21 17:13:53,451 - INFO -   [DELETED] Item: Light_Living_Room_Color__Motion
+2026-01-21 17:13:53,454 - INFO -   [DELETED] Item: Light_Living_Room_Color__Scene_Motion_Night
+2026-01-21 17:13:53,457 - INFO -   [DELETED] Item: vTimeOfDay
+2026-01-21 17:13:53,460 - INFO -   [DELETED] Item: NauticDuskTime
+2026-01-21 17:13:53,464 - INFO -   [DELETED] Item: Light_Hallway
+2026-01-21 17:13:53,468 - INFO -   [DELETED] Item: Light_Kitchen__Scene_Motion
+2026-01-21 17:13:53,474 - INFO -   [DELETED] Item: Light_Hal_Achter_Color__Scene_Motion
+2026-01-21 17:13:53,478 - INFO -   [DELETED] Item: Illumination_Motion_Werkkamer_Plafond__Scene_Motion
+2026-01-21 17:13:53,483 - INFO -   [DELETED] Item: Enable_Motion_Living_Room_Towers__Scene_Motion
+2026-01-21 17:13:53,487 - INFO -   [DELETED] Item: BedRoomColorGroup
+2026-01-21 17:13:53,490 - INFO -   [DELETED] Item: Light_Proxy_Dimmer
+2026-01-21 17:13:53,492 - INFO -   [DELETED] Item: Light_Frontdoor_1_color__Scene
+2026-01-21 17:13:53,497 - INFO -   [DELETED] Item: zwave_device_6167783f_node5_alarm_tamper2
+2026-01-21 17:13:53,500 - INFO -   [DELETED] Item: Light_Frontdoor_1__Motion
+2026-01-21 17:13:53,506 - INFO -   [DELETED] Item: SecurityArmed
+2026-01-21 17:13:53,510 - INFO -   [DELETED] Item: Countdown_Hal_Achter_Color__Scene_Motion
+2026-01-21 17:13:53,514 - INFO -   [DELETED] Item: Light_Toilet__Scene_Motion_Night
+2026-01-21 17:13:53,517 - INFO -   [DELETED] Item: Light_Bedroom__Proxy
+2026-01-21 17:13:53,524 - INFO -   [DELETED] Item: Light_Bedroom_Color
+2026-01-21 17:13:53,530 - INFO -   [DELETED] Item: Light_Front_Garden_Left__Proxy
+2026-01-21 17:13:53,534 - INFO -   [DELETED] Item: Light_Hal_Achter_Color__Scene_Motion_Night
+2026-01-21 17:13:53,539 - INFO -   [DELETED] Item: Light_Frontdoor_2__Proxy
+2026-01-21 17:13:53,543 - INFO -   [DELETED] Item: vEvening_Time
+2026-01-21 17:13:53,547 - INFO -   [DELETED] Item: Actual_Light_Color
+2026-01-21 17:13:53,551 - INFO -   [DELETED] Item: Countdown_Living_Room__Scene_Motion
+2026-01-21 17:13:53,556 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Rules
+2026-01-21 17:13:53,560 - INFO -   [DELETED] Item: vSunrise_Time
+2026-01-21 17:13:53,564 - INFO -   [DELETED] Item: CNF_SCENE_EditMode
+2026-01-21 17:13:53,569 - INFO -   [DELETED] Item: Enable_Motion_Hal_Achter__Scene_Motion
+2026-01-21 17:13:53,573 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light__Button
+2026-01-21 17:13:53,577 - INFO -   [DELETED] Item: PatioLight_Dimmer
+2026-01-21 17:13:53,580 - INFO -   [DELETED] Item: Light_Living_Room__Scene_Motion_Night
+2026-01-21 17:13:53,584 - INFO -   [DELETED] Item: CNF_SCENE_Ignore_ROOM1
+2026-01-21 17:13:53,588 - INFO -   [DELETED] Item: Illumination_Motion_Overloop_Plafond__Scene_Motion
+2026-01-21 17:13:53,591 - INFO -   [DELETED] Item: Light_Garden_color__Scene
+2026-01-21 17:13:53,598 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light_color__Scene_Motion
+2026-01-21 17:13:53,602 - INFO -   [DELETED] Item: Illumination_Motion_Toilet__Scene_Motion
+2026-01-21 17:13:53,608 - INFO -   [DELETED] Item: Light_Hal_Achter__Scene_Motion
+2026-01-21 17:13:53,613 - INFO -   [DELETED] Item: Light_Overloop_Plafond__Motion
+2026-01-21 17:13:53,621 - INFO -   [DELETED] Item: x10rf
+2026-01-21 17:13:53,627 - INFO -   [DELETED] Item: Light_Front_Garden_Right__Rules
+2026-01-21 17:13:53,632 - INFO -   [DELETED] Item: Brievenbus
+2026-01-21 17:13:53,635 - INFO -   [DELETED] Item: Enable_Motion_Toilet__Scene_Motion
+2026-01-21 17:13:53,637 - INFO -   [DELETED] Item: Illumination_Motion_Living_Room_Towers__Scene_Motion
+2026-01-21 17:13:53,639 - INFO -   [DELETED] Item: Deurbel_Enable
+2026-01-21 17:13:53,641 - INFO -   [DELETED] Item: Light_Hallway__Scene_Motion_Night
+2026-01-21 17:13:53,643 - INFO -   [DELETED] Item: Door_Achter_Binnen
+2026-01-21 17:13:53,644 - INFO -   [DELETED] Item: Light_Toilet__Motion
+2026-01-21 17:13:53,646 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light_color__Motion
+2026-01-21 17:13:53,648 - INFO -   [DELETED] Item: Enable_Motion_Living_Room__Scene_Motion
+2026-01-21 17:13:53,651 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond_color__Scene_Motion
+2026-01-21 17:13:53,653 - INFO -   [DELETED] Item: Motion_LastMotion_Hal
+2026-01-21 17:13:53,655 - INFO -   [DELETED] Item: Countdown_Toilet__Scene_Motion
+2026-01-21 17:13:53,658 - INFO -   [DELETED] Item: Light_Living_Room__Motion
+2026-01-21 17:13:53,661 - INFO -   [DELETED] Item: Light_Frontdoor_2_color
+2026-01-21 17:13:53,664 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Motion
+2026-01-21 17:13:53,666 - INFO -   [DELETED] Item: Motion_LastMotion_Trap_Boven
+2026-01-21 17:13:53,668 - INFO -   [DELETED] Item: Light_Frontdoor_2__Scene
+2026-01-21 17:13:53,670 - INFO -   [DELETED] Item: vMorning_Time
+2026-01-21 17:13:53,674 - INFO -   [DELETED] Item: vNight_Time
+2026-01-21 17:13:53,677 - INFO -   [DELETED] Item: Debug
+2026-01-21 17:13:53,679 - INFO -   [DELETED] Item: Light_Garden_2__Rules
+2026-01-21 17:13:53,682 - INFO -   [DELETED] Item: Duration_Motion_Werkkamer_Plafond__Scene_Motion
+2026-01-21 17:13:53,684 - INFO -   [DELETED] Item: Illumination_Huiskamer
+2026-01-21 17:13:53,685 - INFO -   [DELETED] Item: Enable_Motion_Hallway__Scene_Motion
+2026-01-21 17:13:53,688 - INFO -   [DELETED] Item: Bed_Job_Hoofd
+2026-01-21 17:13:53,693 - INFO -   [DELETED] Item: Duration_Motion_Kitchen__Scene_Motion
+2026-01-21 17:13:53,699 - INFO -   [DELETED] Item: Door_Bedroom
+2026-01-21 17:13:53,702 - INFO -   [DELETED] Item: Duration_Motion_Hallway__Scene_Motion
+2026-01-21 17:13:53,704 - INFO -   [DELETED] Item: CNF_SCENE_Scene1
+2026-01-21 17:13:53,707 - INFO -   [DELETED] Item: Light_Frontdoor_1_color__Rules
+2026-01-21 17:13:53,709 - INFO -   [DELETED] Item: Enable_Motion_Kitchen__Scene_Motion
+2026-01-21 17:13:53,711 - INFO -   [DELETED] Item: Light_Overloop_Plafond__Scene_Motion_Night
+2026-01-21 17:13:53,712 - INFO -   [DELETED] Item: Enable_NightMotion_Living_Room_Towers__Scene_Motion
+2026-01-21 17:13:53,717 - INFO -   [DELETED] Item: Color_FF_Bed_Paul
+2026-01-21 17:13:53,719 - INFO -   [DELETED] Item: Motion_LastMotion_Trap_Beneden
+2026-01-21 17:13:53,721 - INFO -   [DELETED] Item: Duration_Motion_Kitchen_Table_Light__Scene_Motion
+2026-01-21 17:13:53,723 - INFO -   [DELETED] Item: NauticNight
+2026-01-21 17:13:53,727 - INFO -   [DELETED] Item: Sonos_Controller
+2026-01-21 17:13:53,731 - INFO -   [DELETED] Item: Light_Hal_Achter__Scene_Motion_Night
+2026-01-21 17:13:53,736 - INFO -   [DELETED] Item: vSunset_Time
+2026-01-21 17:13:53,740 - INFO -   [DELETED] Item: Actual_Light_Dimmer
+2026-01-21 17:13:53,744 - INFO -   [DELETED] Item: CNF_SCENE_Ignore_ROOM2
+2026-01-21 17:13:53,749 - INFO -   [DELETED] Item: CNF_SCENE_Ignore_ROOM3
+2026-01-21 17:13:53,751 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Scene_Motion
+2026-01-21 17:13:53,754 - INFO -   [DELETED] Item: Light_Garden_2_color__Rules
+2026-01-21 17:13:53,757 - INFO -   [DELETED] Item: FF_Bed
+2026-01-21 17:13:53,761 - INFO -   [DELETED] Item: Duration_Motion_Hal_Achter__Scene_Motion
+2026-01-21 17:13:53,761 - INFO - Deleted 187 items, failed 58.
+2026-01-21 17:13:53,761 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:13:53,762 - INFO - 
+--- Extracting Items from 4 Rule Files ---
+2026-01-21 17:13:53,762 - INFO - [Gemini Mode] Using Gemini API to extract items from 4 rule files
+2026-01-21 17:13:53,787 - INFO - [Extraction Complete] Found 20 items
+2026-01-21 17:13:53,787 - INFO - 
+--- Creating 20 Items ---
+2026-01-21 17:13:53,805 - INFO - [API] Created new item: Steckdose_KevinPC
+2026-01-21 17:13:53,806 - INFO - [ITEM] Created: Steckdose_KevinPC (Switch) - Successfully created item
+2026-01-21 17:13:53,810 - INFO - [API] Created new item: Steckdose_Drucker
+2026-01-21 17:13:53,811 - INFO - [ITEM] Created: Steckdose_Drucker (Switch) - Successfully created item
+2026-01-21 17:13:53,814 - INFO - [API] Created new item: Steckdose_NAS
+2026-01-21 17:13:53,815 - INFO - [ITEM] Created: Steckdose_NAS (Switch) - Successfully created item
+2026-01-21 17:13:53,820 - INFO - [API] Created new item: Steckdose_Lampe
+2026-01-21 17:13:53,820 - INFO - [ITEM] Created: Steckdose_Lampe (Switch) - Successfully created item
+2026-01-21 17:13:53,825 - INFO - [API] Created new item: Temperature_FF_Office
+2026-01-21 17:13:53,826 - INFO - [ITEM] Created: Temperature_FF_Office (Number) - Successfully created item
+2026-01-21 17:13:53,832 - INFO - [API] Created new item: Hum_FF_Office
+2026-01-21 17:13:53,834 - INFO - [ITEM] Created: Hum_FF_Office (Number) - Successfully created item
+2026-01-21 17:13:53,838 - INFO - [API] Created new item: Raspberry_Temperature
+2026-01-21 17:13:53,839 - INFO - [ITEM] Created: Raspberry_Temperature (Number) - Successfully created item
+2026-01-21 17:13:53,843 - INFO - [API] Created new item: AZ_Mode
+2026-01-21 17:13:53,843 - INFO - [ITEM] Created: AZ_Mode (Switch) - Successfully created item
+2026-01-21 17:13:53,846 - INFO - [API] Created new item: Heizung_Boost
+2026-01-21 17:13:53,847 - INFO - [ITEM] Created: Heizung_Boost (Switch) - Successfully created item
+2026-01-21 17:13:53,849 - INFO - [API] Created new item: Heizung_FF_Office
+2026-01-21 17:13:53,851 - INFO - [ITEM] Created: Heizung_FF_Office (Number) - Successfully created item
+2026-01-21 17:13:53,856 - INFO - [API] Created new item: Steckdose_sz_kwh
+2026-01-21 17:13:53,858 - INFO - [ITEM] Created: Steckdose_sz_kwh (Number) - Successfully created item
+2026-01-21 17:13:53,861 - INFO - [API] Created new item: Steckdose_sz_kwhKosten
+2026-01-21 17:13:53,862 - INFO - [ITEM] Created: Steckdose_sz_kwhKosten (Number) - Successfully created item
+2026-01-21 17:13:53,865 - INFO - [API] Created new item: Steckdose_sz_watt
+2026-01-21 17:13:53,866 - INFO - [ITEM] Created: Steckdose_sz_watt (Number) - Successfully created item
+2026-01-21 17:13:53,868 - INFO - [API] Created new item: Steckdose_sz_wattKosten
+2026-01-21 17:13:53,869 - INFO - [ITEM] Created: Steckdose_sz_wattKosten (Number) - Successfully created item
+2026-01-21 17:13:53,871 - INFO - [API] Created new item: Weather_Temperature
+2026-01-21 17:13:53,872 - INFO - [ITEM] Created: Weather_Temperature (Number) - Successfully created item
+2026-01-21 17:13:53,875 - INFO - [API] Created new item: Weather_LastUpdate
+2026-01-21 17:13:53,878 - INFO - [ITEM] Created: Weather_LastUpdate (DateTime) - Successfully created item
+2026-01-21 17:13:53,882 - INFO - [API] Created new item: OpenhabCleaner
+2026-01-21 17:13:53,883 - INFO - [ITEM] Created: OpenhabCleaner (Switch) - Successfully created item
+2026-01-21 17:13:53,887 - INFO - [API] Updated existing item: Heizung_FF_Office
+2026-01-21 17:13:53,887 - INFO - [ITEM] Updated: Heizung_FF_Office (Number) - Successfully updated item
+2026-01-21 17:13:53,889 - INFO - [API] Updated existing item: Heizung_Boost
+2026-01-21 17:13:53,890 - INFO - [ITEM] Updated: Heizung_Boost (Switch) - Successfully updated item
+2026-01-21 17:13:53,892 - INFO - [API] Created new item: Heizung_Bat_FF_Office
+2026-01-21 17:13:53,895 - INFO - [ITEM] Created: Heizung_Bat_FF_Office (Switch) - Successfully created item
+2026-01-21 17:13:53,895 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:13:53,896 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-21 17:13:53,896 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 17:13:53,896 - INFO -   - mail: Mail actions (sendMail) (in 2 file(s))
+2026-01-21 17:13:53,896 - INFO - 
+--- Installing Bindings ---
+2026-01-21 17:13:53,896 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 17:13:53,896 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 17:13:53,902 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 17:13:53,902 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 17:13:53,902 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 17:13:53,903 - INFO - 
+--- Creating 16 Rules ---
+2026-01-21 17:13:53,907 - INFO -   [API] Created new rule: az_Item_Steckdose_KevinPC_1
+2026-01-21 17:13:53,908 - INFO - [RULE] Created: az_Item_Steckdose_KevinPC_1 (Item Steckdose_KevinPC) - Successfully created rule
+2026-01-21 17:13:53,911 - INFO -   [API] Created new rule: az_Item_Steckdose_NAS_2
+2026-01-21 17:13:53,911 - INFO - [RULE] Created: az_Item_Steckdose_NAS_2 (Item Steckdose_NAS) - Successfully created rule
+2026-01-21 17:13:53,915 - INFO -   [API] Created new rule: az_Item_Steckdose_Lampe_3
+2026-01-21 17:13:53,916 - INFO - [RULE] Created: az_Item_Steckdose_Lampe_3 (Item Steckdose_Lampe) - Successfully created rule
+2026-01-21 17:13:53,919 - INFO -   [API] Created new rule: az_Item_Steckdose_Drucker_4
+2026-01-21 17:13:53,920 - INFO - [RULE] Created: az_Item_Steckdose_Drucker_4 (Item Steckdose_Drucker) - Successfully created rule
+2026-01-21 17:13:53,923 - INFO -   [API] Created new rule: az_Check_AZ_room_temperatures_5
+2026-01-21 17:13:53,923 - INFO - [RULE] Created: az_Check_AZ_room_temperatures_5 (Check AZ room temperatures) - Successfully created rule
+2026-01-21 17:13:53,925 - INFO -   [API] Created new rule: az_Check_Device_temperature_6
+2026-01-21 17:13:53,925 - INFO - [RULE] Created: az_Check_Device_temperature_6 (Check Device temperature) - Successfully created rule
+2026-01-21 17:13:53,928 - INFO -   [API] Created new rule: az_AZ_Mode_7
+2026-01-21 17:13:53,929 - INFO - [RULE] Created: az_AZ_Mode_7 (AZ Mode) - Successfully created rule
+2026-01-21 17:13:53,931 - INFO -   [API] Created new rule: az_Check_AZ_Mode_8
+2026-01-21 17:13:53,931 - INFO - [RULE] Created: az_Check_AZ_Mode_8 (Check AZ Mode) - Successfully created rule
+2026-01-21 17:13:53,934 - INFO -   [API] Created new rule: sz_Update_Cost_1
+2026-01-21 17:13:53,934 - INFO - [RULE] Created: sz_Update_Cost_1 (Update Cost) - Successfully created rule
+2026-01-21 17:13:53,937 - INFO -   [API] Created new rule: sz_Update_Cost_SZ_Watt_2
+2026-01-21 17:13:53,938 - INFO - [RULE] Created: sz_Update_Cost_SZ_Watt_2 (Update Cost SZ Watt) - Successfully created rule
+2026-01-21 17:13:53,941 - INFO -   [API] Created new rule: demo_Records_last_weather_update_time_1
+2026-01-21 17:13:53,941 - INFO - [RULE] Created: demo_Records_last_weather_update_time_1 (Records last weather update time) - Successfully created rule
+2026-01-21 17:13:53,944 - INFO -   [API] Created new rule: demo_clean_2
+2026-01-21 17:13:53,945 - INFO - [RULE] Created: demo_clean_2 (clean) - Successfully created rule
+2026-01-21 17:13:53,947 - INFO -   [API] Created new rule: heizung-az_Turn_Heizung_Off_1
+2026-01-21 17:13:53,947 - INFO - [RULE] Created: heizung-az_Turn_Heizung_Off_1 (Turn Heizung Off) - Successfully created rule
+2026-01-21 17:13:53,950 - INFO -   [API] Created new rule: heizung-az_Check_Boost_2
+2026-01-21 17:13:53,950 - INFO - [RULE] Created: heizung-az_Check_Boost_2 (Check Boost) - Successfully created rule
+2026-01-21 17:13:53,952 - INFO -   [API] Created new rule: heizung-az_Boost_3
+2026-01-21 17:13:53,952 - INFO - [RULE] Created: heizung-az_Boost_3 (Boost) - Successfully created rule
+2026-01-21 17:13:53,955 - INFO -   [API] Created new rule: heizung-az_Check_Battery_4
+2026-01-21 17:13:53,955 - INFO - [RULE] Created: heizung-az_Check_Battery_4 (Check Battery) - Successfully created rule
+2026-01-21 17:13:53,955 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:13:53,955 - INFO - Execution completed at 2026-01-21 17:13:53.955790
+2026-01-21 17:13:53,955 - INFO - Total duration: 13.70 seconds
+2026-01-21 17:13:53,956 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:13:53,956 - INFO - Items Created: 18
+2026-01-21 17:13:53,956 - INFO - Items Updated: 2
+2026-01-21 17:13:53,956 - INFO - Rules Created: 16
+2026-01-21 17:13:53,956 - INFO - Rules Skipped: 0
+2026-01-21 17:13:53,956 - INFO - Bindings Installed: 1
+2026-01-21 17:13:53,956 - INFO - Bindings Failed: 0
+2026-01-21 17:13:53,956 - INFO - Bindings Not Installable: 1
+2026-01-21 17:13:53,956 - INFO - Errors: 59
+2026-01-21 17:13:53,956 - INFO - Success Rate: -55.26%
+2026-01-21 17:13:53,956 - INFO - 
+All logs saved to: shared_data/20260121_171340_gemini_openhab2-config-master_5
+2026-01-21 17:13:53,957 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_171340_gemini_openhab2-config-master_5/complete.txt

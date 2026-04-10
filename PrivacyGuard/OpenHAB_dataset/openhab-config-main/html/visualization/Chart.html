@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <Title>Table</Title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+    <link rel="stylesheet" type="text/css" href="../css/visualizationStyle.css">
+
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.0/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+
+    <!-- https://github.com/evanplaice/jquery-csv  -->
+    <script type="text/javascript" src="../javascript/jquery.csv.min.js"></script>
+    <script type="text/javascript" src="../javascript/date.js"></script>
+    <script type="text/javascript" src="../javascript/openHAB.js"></script>
+
+    <script type="application/javascript">
+        var baseURL = "../../../";
+        var serviceId = "jdbc";  //rrd4j";
+        var openHABItemNames = [];
+        
+        var groupParameter = GetParameter("Group");
+        var itemParameter  = GetParameter("Item");
+        
+        if (groupParameter != null) {
+            openHABItemNames = GetGroupItemNames(GetParameter("Group"));
+        }
+        if (itemParameter != null) {
+            openHABItemNames.push(itemParameter);
+            //openHABItemNames.push('DCH_Kontakt'); // TEST
+            
+        }
+           
+        var numberOfDays = 2;
+
+        function filterStateChanges(data) {
+            var filteredData = [];
+            for (var i = 0; i < data.length; i++) {
+                // always keep the 1st entry ...
+                if (i == 0) {
+                    //if (data[i][1] == "OPEN")
+                        filteredData.push(data[i]);
+                } else {
+                    // only keep transitions ...
+                    if (data[i][1] != data[i - 1][1]) {
+                        filteredData.push(data[i]);
+                    }
+                }
+            }
+
+            return filteredData;
+        }
+
+        function addItemToChart(itemName, numberOfDays, serviceId, chartData) {
+            var openHABItem = GetOpenHABItem(itemName);
+            var openHABHistoryData = GetOpenHABHistory(itemName, numberOfDays, serviceId);
+            var stateChanges = filterStateChanges(openHABHistoryData);
+
+            for (var i = 0; i < stateChanges.length; i++) {
+                var entry = [];
+                //entry[0] = openHABItem.label;
+                entry[0] = new Date(parseInt(stateChanges[i][0]));//.toLocaleDateString();
+                entry[1] = stateChanges[i][1];
+                
+
+                chartData.addRow(entry);
+            }
+
+            return chartData;
+        }
+
+        function getChartData() {
+            var data = new google.visualization.DataTable();
+            //data.addColumn('string', 'Raum');
+            data.addColumn('datetime', 'Datum');
+            data.addColumn('number', 'RH');
+            //data.addColumn('string', '0/1');
+            var date_formatter = new google.visualization.DateFormat({pattern: "dd.MM. HH:mm"});
+            
+
+
+            openHABItemNames.forEach(function(itemName) {
+                data = addItemToChart(itemName, numberOfDays, serviceId, data);
+            });
+
+            date_formatter.format(data, 1);
+            return data
+        }
+
+        function drawTable() {
+    
+            var options = {
+                //curveType: 'function',
+               // legend: { position: 'top' }
+               legend: {position: 'none'}
+            };
+            
+      
+
+            var chart = new google.charts.Line(document.getElementById('chart_div'));
+    
+            chart.draw(getChartData(), options);
+
+            setInterval(function() {
+                chart.draw(getChartData(), options);
+            }, 3000);
+
+
+          }
+
+        // on document ready ...
+        $(document).ready(function() {
+            // load google charts ...
+            google.charts.load("current", {
+                packages: ["line"]
+            });
+            // set callback ...
+            google.charts.setOnLoadCallback(drawTable);
+
+        });
+
+    </script>
+</head>
+
+<body>
+    <center>
+        <div id="chart_div"></div>
+    </center>
+</body>
+
+</html>

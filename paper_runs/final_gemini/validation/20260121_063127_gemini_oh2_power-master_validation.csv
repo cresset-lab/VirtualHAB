@@ -1,0 +1,30 @@
+SUMMARY
+App Name,oh2_power-master
+Experiment Mode,gemini
+Execution Folder,20260121_063127_gemini_oh2_power-master
+Total Expected,6
+Total Created,7
+Correctly Created,6
+Misconfigured,0
+Missing,0
+Extra,1
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+balanced_power,Number,Balanced Power [%.0f W]
+heating_pwm,Number,PWM Heating [%.2f]
+power_l2,Number,Active Power L2 [%.0f W]
+power_l1,Number,Active Power L1 [%.0f W]
+power_l3,Number,Active Power L3 [%.0f W]
+pwm_out,String,String out: [%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+power_grid,Number,Created

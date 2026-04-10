@@ -1,0 +1,120 @@
+ 
+def lockDioder = null
+
+
+rule "MySensorID6RGBState updated"
+when 
+	Item MySensorID6RGBState received update
+then
+lockDioder.lock()
+
+logInfo("rules","MySensorID6RGBState received an update.")
+	
+	var r = MySensorID6RGBState.state
+	var g = MySensorID6RGBState.state
+	var b = MySensorID6RGBState.state
+	var hue 
+	var bright
+	var saturation
+
+	if(r!=0 || g!=0 || b!=0)
+	{
+
+		var r_d = r
+		var g_d = g
+		var b_d = b
+
+		r_d = r_d / 255
+		g_d = g_d / 255
+		b_d = b_d / 255
+
+		var min
+		var max
+		var channel		
+
+		if(r_d >= g_d)
+		{
+			min = g_d
+			max = r_d
+			channel = 0
+		}
+		else
+		{
+			min = r_d
+			max = g_d
+			channel = 1
+		}
+
+		if(b_d > max)
+		{
+			max = b_d
+			channel = 2
+		}
+
+		if(b_d < min)
+			min = b_d
+
+		if(channel == 0)
+			hue = 60*((g_d-b_d)/(max-min))
+		if(channel == 1)
+			hue = 60*(2 + ((b_d-r_d)/(max-min)))
+		if(channel == 2)
+			hue = 60*(4 + ((r_d-g_d)/(max-min)))
+
+		if (hue < 0)
+			hue = hue + 360
+			
+		bright = (max+min)/2
+		
+		if(min==max)
+			saturation = 0
+		else
+		{
+			if(saturation < 0.5)
+				saturation = (max-min)/(max+min)
+			else
+				saturation = (max-min)/(2-max-min)
+		}
+		
+ 
+
+		logInfo("rules","no zero RGB received converted to hue. Send the hue to the Bedroom Dioder strip.")
+	
+		var scene = hue+","+saturation+","+bright
+		postUpdate(Color_Bedroom_Dioder, scene)
+	}
+	
+// release the lock - we are ready to process the next event
+	lockDioder.unlock()
+end
+
+rule "Color Bedroom Dioder update"
+when
+	Item Color_Bedroom_Dioder received command
+then
+	logInfo("rules","Color Bedroom Dioder received a command.")
+	
+	var currentState = Color_Bedroom_Dioder.state
+	
+	var hue = currentState.getHue()
+	var red = currentState.getRed()
+	var green = currentState.getGreen()
+	var blue = currentState.getBlue()
+	var sat = currentState.getSaturation()
+	var bright = currentState.getBrightness()
+	
+	var redI =  red * 255 / 100
+	var greenI =  green * 255 / 100
+	var blueI = blue * 255  / 100	
+	
+	var redS = redI
+	var greenS = greenI
+	var blueS = blueI
+	
+	logInfo("rules","Send RGB in hex to MySensorID6RGB.")
+	sendCommand(MySensorID6RGBCommand,redS + greenS + blueS)
+	
+	logInfo("rules","Send Dimmer value to MySensorID6Dimmer.")
+	sendCommand(MySensorID6DimmerCommand,bright.toString)
+
+end

@@ -1,0 +1,74 @@
+2026-01-21 06:56:12,930 - INFO - Execution started at 2026-01-21 06:56:12.930445
+2026-01-21 06:56:12,930 - INFO - Output directory: shared_data/20260121_065612_gemini_openhab-config-master-26
+2026-01-21 06:56:12,931 - INFO - Output directory: shared_data/20260121_065612_gemini_openhab-config-master-26
+2026-01-21 06:56:12,931 - INFO - === Experiment Configuration ===
+2026-01-21 06:56:12,931 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:56:12,931 - INFO - USE_GEMINI: True
+2026-01-21 06:56:12,932 - INFO - ================================
+2026-01-21 06:56:12,932 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:56:12,932 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:56:12,935 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:56:15,938 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:56:18,974 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:56:22,028 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:56:25,050 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:56:25,051 - INFO - Fetched - 3 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:56:25,051 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:56:25,051 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:56:25,051 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:56:25,051 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:56:25,060 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:56:25,060 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-21 06:56:25,065 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:56:25,070 - INFO -   [DELETED] Rule: pool_Last_Temperature_Timestamp_1
+2026-01-21 06:56:25,070 - INFO - Deleted 1 rules, failed 1.
+2026-01-21 06:56:25,071 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:56:25,071 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:56:25,075 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:56:25,075 - INFO - [WARN] No filter specified. Deleting all 3 items.
+2026-01-21 06:56:25,080 - INFO -   [DELETED] Item: Pool_Controller_Last_Update_DateTime
+2026-01-21 06:56:25,083 - INFO -   [DELETED] Item: Pool_Controller_PoolTemp_Temperature
+2026-01-21 06:56:25,087 - INFO -   [DELETED] Item: Pool_Controller_SolarTemp_Temperature
+2026-01-21 06:56:25,087 - INFO - Deleted 3 items, failed 0.
+2026-01-21 06:56:25,087 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:56:25,088 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 06:56:25,088 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 06:56:54,151 - INFO - [Extraction Complete] Found 2 items
+2026-01-21 06:56:54,152 - INFO - 
+--- Creating 2 Items ---
+2026-01-21 06:56:54,199 - INFO - [API] Created new item: WM01_Scene
+2026-01-21 06:56:54,200 - INFO - [ITEM] Created: WM01_Scene (Number) - Successfully created item
+2026-01-21 06:56:54,205 - INFO - [API] Created new item: LSWITCH_MASTERBDRM_LIGHTS
+2026-01-21 06:56:54,205 - INFO - [ITEM] Created: LSWITCH_MASTERBDRM_LIGHTS (Switch) - Successfully created item
+2026-01-21 06:56:54,205 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:56:54,206 - INFO - No bindings found in rules dataset
+2026-01-21 06:56:54,206 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 06:56:54,219 - INFO -   [API] Created new rule: home_WallMote01Control_1
+2026-01-21 06:56:54,220 - INFO - [RULE] Created: home_WallMote01Control_1 (WallMote01Control) - Successfully created rule
+2026-01-21 06:56:54,220 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:56:54,220 - INFO - Execution completed at 2026-01-21 06:56:54.220404
+2026-01-21 06:56:54,220 - INFO - Total duration: 41.29 seconds
+2026-01-21 06:56:54,221 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:56:54,221 - INFO - Items Created: 2
+2026-01-21 06:56:54,221 - INFO - Items Updated: 0
+2026-01-21 06:56:54,221 - INFO - Rules Created: 1
+2026-01-21 06:56:54,221 - INFO - Rules Skipped: 0
+2026-01-21 06:56:54,221 - INFO - Bindings Installed: 0
+2026-01-21 06:56:54,221 - INFO - Bindings Failed: 0
+2026-01-21 06:56:54,221 - INFO - Bindings Not Installable: 0
+2026-01-21 06:56:54,221 - INFO - Errors: 1
+2026-01-21 06:56:54,221 - INFO - Success Rate: 66.67%
+2026-01-21 06:56:54,221 - INFO - 
+All logs saved to: shared_data/20260121_065612_gemini_openhab-config-master-26
+2026-01-21 06:56:54,222 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_065612_gemini_openhab-config-master-26/complete.txt

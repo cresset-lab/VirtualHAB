@@ -1,0 +1,195 @@
+import org.openhab.model.script.actions.*
+import org.joda.time.*
+
+rule "Vacation On"
+when
+	Item sw_Vacation update ON
+then
+	sendCommand(HVAC1_HeatSetPoint, 62)
+end
+
+rule "Vacation Off"
+when
+	Item sw_Vacation update OFF
+then
+	sendCommand(HVAC1_HeatSetPoint, 68)
+end
+
+rule "WFH On"
+when
+        Item sw_WFH received update ON
+then
+	if(sw_WorkDay.state == ON) {
+		sendCommand(HVAC1_HeatSetPoint, 68)
+	}
+end
+
+rule "Downstairs HVAC - Before Work"
+when
+	Time cron "0 45 5 ? * MON-FRI"
+then
+	if(sw_Vacation.state == OFF) {
+		sendCommand(HVAC1_HeatSetPoint, 68)
+	}
+end	
+
+rule "Downstairs HVAC - Before Work on Workout Mornings"
+when
+	Time cron "0 30 5 ? * TUE-THU"
+then
+	if(sw_Vacation.state == OFF) {
+		sendCommand(HVAC1_HeatSetPoint, 68)
+	}
+end
+
+rule "Downstairs HVAC - During Work"
+when
+	Time cron "0 15 7 ? * MON-FRI"
+then
+	sendCommand(sw_BedroomVent, OFF)
+	sendCommand(sw_WorkDay, ON)
+	if(sw_WFH.state == OFF) {
+		sendCommand(HVAC1_HeatSetPoint, 62)
+		sendCommand(HVAC1_CoolSetPoint, 78)
+		sendCommand(HVAC2_CoolSetPoint, 82)
+	}
+end
+
+rule "Upstairs HVAC - Afternoon Checkpoint 1"
+when
+	Time cron "0 0 14 ? * SUN-SAT"
+then
+	if(wx_Temperature.state > 80.0) {
+		sendCommand(sw_BedroomVent, ON)
+	}
+	if(wx_Temperature.state < 50.0) {
+		sendCommand(sw_BedroomVent, ON)
+	}
+end
+
+rule "HVAC - Afternoon Checkpoint 1"
+when
+	Time cron "0 45 15 ? * MON-FRI"
+then
+	if(sw_Vacation.state == OFF) {
+		if(wx_Temperature.state < 30.0) {
+			if(HVAC1_HeatSetPoint.state < 66) {
+				sendCommand(HVAC1_HeatSetPoint, 66)
+			}
+		}
+		if(wx_Temperature.state > 90.0) {
+			if(HVAC2_CoolSetPoint.state > 80) {
+				sendCommand(HVAC2_CoolSetPoint, 80)
+			}
+		}
+	}
+end
+
+rule "Pre-dawn Bedroom Vent"
+when
+	Time cron "0 0 4 ? * SUN-SAT"
+then
+	if(sw_Vacation.state == OFF) {
+		if(wx_Temperature.state < 50) {
+			sendCommand(sw_BedroomVent, ON)
+		}
+	}
+end
+
+rule "Weekday Morning Vent 6:35"
+when
+	Time cron "0 35 6 ? * MON-FRI"
+then
+	sendCommand(sw_BedroomVent, OFF)
+end
+
+rule "Downstairs HVAC - Afternoon Checkpoint 2"
+when
+	Time cron "0 0 16 ? * MON-FRI"
+then
+	if(sw_Vacation.state == OFF) {
+		if(wx_Temperature.state < 40.0) {
+			if(HVAC1_HeatSetPoint.state < 66) {
+				sendCommand(HVAC1_HeatSetPoint, 66)
+			}
+		}
+		if(wx_Temperature.state > 90.0) {
+			if(HVAC1_CoolSetPoint.state > 74) {
+				sendCommand(HVAC1_CoolSetPoint, 74)
+			}
+		}
+	}
+end
+
+rule "Downstairs HVAC - Home From Work"
+when
+	Time cron "0 30 16 ? * MON-FRI"
+then
+	if(sw_Vacation.state == OFF) {
+		sendCommand(HVAC1_HeatSetPoint, 68)
+		if(wx_Temperature.state > 90.0) {
+			sendCommand(HVAC1_CoolSetPoint, 74)
+		}
+		else {
+			sendCommand(HVAC1_CoolSetPoint, 76)
+		}
+		sendCommand(HVAC2_CoolSetPoint, 76)
+		sendCommand(sw_BedroomVent, ON)
+	}
+	else {
+		sendCommand(HVAC1_HeatSetPoint, 62)
+	}
+	sendCommand(sw_WorkDay, OFF)
+	sendCommand(sw_WFH, OFF)
+end
+
+rule "HVAC 7:15pm"
+when
+	Time cron "0 15 19 ? * MON-FRI"
+then
+	if(sw_Vacation.state == OFF) {
+		sendCommand(HVAC1_CoolSetPoint, 76)
+		sendCommand(HVAC2_CoolSetPoint, 76)
+	}
+end
+
+rule "Pre-Bedtime"
+when
+	Time cron "0 45 21 ? * MON-SUN"
+then
+	if(wx_Temperature.state > 40) {
+		sendCommand(sw_BedroomVent, OFF)
+	}
+end
+
+rule "Downstairs HVAC - Bedtime"
+when
+	Time cron "0 15 22 ? * MON-SUN"
+then
+	if(sw_Vacation.state == OFF) {
+		sendCommand(HVAC1_HeatSetPoint, 65)
+	}
+end
+
+rule "Downstairs HVAC - Night Check"
+when
+	Time cron "0 0 2 ? * MON-SUN"
+then
+	if(wx_Temperature.state < 70.0) {
+		if(HVAC1_CoolSetPoint < 76) {
+			sendCommand(HVAC1_CoolSetPoint, 76)
+		}
+	}
+end
+
+rule "Downstairs HVAC - Weekend"
+when
+	Time cron "0 0 7 ? * SAT-SUN"
+then
+	if(sw_Vacation.state == OFF) {
+		sendCommand(HVAC1_HeatSetPoint, 68)
+	}
+	else {
+		sendCommand(HVAC1_HeatSetPoint, 62)
+	}
+end

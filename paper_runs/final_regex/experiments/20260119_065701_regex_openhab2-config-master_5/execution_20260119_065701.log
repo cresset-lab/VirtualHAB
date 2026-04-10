@@ -1,0 +1,159 @@
+2026-01-19 06:57:01,135 - INFO - Execution started at 2026-01-19 06:57:01.135269
+2026-01-19 06:57:01,135 - INFO - Output directory: shared_data/20260119_065701_regex_openhab2-config-master_5
+2026-01-19 06:57:01,135 - INFO - Output directory: shared_data/20260119_065701_regex_openhab2-config-master_5
+2026-01-19 06:57:01,135 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:57:01,135 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:57:01,137 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:57:04,140 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:57:07,214 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:57:10,276 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:57:13,282 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:57:16,328 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:57:16,328 - INFO - Fetched - 14 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:57:16,328 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:57:16,328 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:57:16,328 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:57:16,329 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:57:16,338 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:57:16,338 - INFO - [WARN] No filter specified. Deleting all 12 rules.
+2026-01-19 06:57:16,344 - INFO -   [DELETED] Rule: lightGroups_Commons_Lights_1
+2026-01-19 06:57:16,349 - INFO -   [DELETED] Rule: test_Sign_1
+2026-01-19 06:57:16,355 - INFO -   [DELETED] Rule: fablabVent_fan_status_indicator_2
+2026-01-19 06:57:16,359 - INFO -   [DELETED] Rule: disco_Disco_fever_1
+2026-01-19 06:57:16,364 - INFO -   [DELETED] Rule: testing_Fan_on_1
+2026-01-19 06:57:16,368 - INFO -   [DELETED] Rule: fablabVent_fan_state_control_1
+2026-01-19 06:57:16,372 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:57:16,375 - INFO -   [DELETED] Rule: lightGroups_Tool_Crib_Lights_2
+2026-01-19 06:57:16,378 - INFO -   [DELETED] Rule: dashButtons_Tool_Crib_Dash_button_pressed_1
+2026-01-19 06:57:16,380 - INFO -   [DELETED] Rule: motion_Motion_1
+2026-01-19 06:57:16,383 - INFO -   [DELETED] Rule: trafficSignal_Traffic_Signal_Stop_1
+2026-01-19 06:57:16,385 - INFO -   [DELETED] Rule: testing_Fan_off_2
+2026-01-19 06:57:16,385 - INFO - Deleted 11 rules, failed 1.
+2026-01-19 06:57:16,385 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:57:16,385 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:57:16,389 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:57:16,389 - INFO - [WARN] No filter specified. Deleting all 14 items.
+2026-01-19 06:57:16,393 - INFO -   [DELETED] Item: TrafficLightRed
+2026-01-19 06:57:16,398 - INFO -   [DELETED] Item: FLV_Status
+2026-01-19 06:57:16,400 - INFO -   [DELETED] Item: virtualSignBuffer
+2026-01-19 06:57:16,402 - INFO -   [DELETED] Item: FLV_Fan
+2026-01-19 06:57:16,404 - INFO -   [DELETED] Item: TrafficLightGreen
+2026-01-19 06:57:16,406 - INFO -   [DELETED] Item: display16seg
+2026-01-19 06:57:16,408 - INFO -   [DELETED] Item: TrafficLightYellow
+2026-01-19 06:57:16,410 - INFO -   [DELETED] Item: toolCribLights
+2026-01-19 06:57:16,412 - INFO -   [DELETED] Item: FLV_Request
+2026-01-19 06:57:16,414 - INFO -   [DELETED] Item: light
+2026-01-19 06:57:16,416 - INFO -   [DELETED] Item: DiscoBall
+2026-01-19 06:57:16,418 - INFO -   [DELETED] Item: MachineShopMotion
+2026-01-19 06:57:16,420 - INFO -   [DELETED] Item: displayLEDmatrix
+2026-01-19 06:57:16,422 - INFO -   [DELETED] Item: commonsLights
+2026-01-19 06:57:16,422 - INFO - Deleted 14 items, failed 0.
+2026-01-19 06:57:16,422 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:57:16,427 - INFO - 
+--- Creating 18 Items ---
+2026-01-19 06:57:16,434 - INFO - [API] Created new item: Steckdose_Drucker
+2026-01-19 06:57:16,434 - INFO - [ITEM] Created: Steckdose_Drucker (Number) - Successfully created item
+2026-01-19 06:57:16,437 - INFO - [API] Created new item: Weather_LastUpdate
+2026-01-19 06:57:16,437 - INFO - [ITEM] Created: Weather_LastUpdate (Switch) - Successfully created item
+2026-01-19 06:57:16,439 - INFO - [API] Created new item: Steckdose_NAS
+2026-01-19 06:57:16,440 - INFO - [ITEM] Created: Steckdose_NAS (Switch) - Successfully created item
+2026-01-19 06:57:16,442 - INFO - [API] Created new item: Hum_FF_Office
+2026-01-19 06:57:16,442 - INFO - [ITEM] Created: Hum_FF_Office (Switch) - Successfully created item
+2026-01-19 06:57:16,445 - INFO - [API] Created new item: Steckdose_sz_watt
+2026-01-19 06:57:16,445 - INFO - [ITEM] Created: Steckdose_sz_watt (Number) - Successfully created item
+2026-01-19 06:57:16,447 - INFO - [API] Created new item: OpenhabCleaner
+2026-01-19 06:57:16,448 - INFO - [ITEM] Created: OpenhabCleaner (Switch) - Successfully created item
+2026-01-19 06:57:16,450 - INFO - [API] Created new item: Heizung_Boost
+2026-01-19 06:57:16,451 - INFO - [ITEM] Created: Heizung_Boost (Switch) - Successfully created item
+2026-01-19 06:57:16,453 - INFO - [API] Created new item: Temperature_FF_Office
+2026-01-19 06:57:16,453 - INFO - [ITEM] Created: Temperature_FF_Office (Switch) - Successfully created item
+2026-01-19 06:57:16,456 - INFO - [API] Created new item: Steckdose_sz_kwhKosten
+2026-01-19 06:57:16,456 - INFO - [ITEM] Created: Steckdose_sz_kwhKosten (Number) - Successfully created item
+2026-01-19 06:57:16,458 - INFO - [API] Created new item: Heizung_Bat_FF_Office
+2026-01-19 06:57:16,458 - INFO - [ITEM] Created: Heizung_Bat_FF_Office (Switch) - Successfully created item
+2026-01-19 06:57:16,461 - INFO - [API] Created new item: AZ_Mode
+2026-01-19 06:57:16,461 - INFO - [ITEM] Created: AZ_Mode (Switch) - Successfully created item
+2026-01-19 06:57:16,463 - INFO - [API] Created new item: Steckdose_KevinPC
+2026-01-19 06:57:16,463 - INFO - [ITEM] Created: Steckdose_KevinPC (Switch) - Successfully created item
+2026-01-19 06:57:16,465 - INFO - [API] Created new item: Heizung_FF_Office
+2026-01-19 06:57:16,465 - INFO - [ITEM] Created: Heizung_FF_Office (Number) - Successfully created item
+2026-01-19 06:57:16,467 - INFO - [API] Created new item: Raspberry_Temperature
+2026-01-19 06:57:16,468 - INFO - [ITEM] Created: Raspberry_Temperature (Number) - Successfully created item
+2026-01-19 06:57:16,470 - INFO - [API] Created new item: Steckdose_sz_wattKosten
+2026-01-19 06:57:16,470 - INFO - [ITEM] Created: Steckdose_sz_wattKosten (Number) - Successfully created item
+2026-01-19 06:57:16,472 - INFO - [API] Created new item: Steckdose_Lampe
+2026-01-19 06:57:16,472 - INFO - [ITEM] Created: Steckdose_Lampe (Switch) - Successfully created item
+2026-01-19 06:57:16,474 - INFO - [API] Created new item: Steckdose_sz_kwh
+2026-01-19 06:57:16,474 - INFO - [ITEM] Created: Steckdose_sz_kwh (Number) - Successfully created item
+2026-01-19 06:57:16,476 - INFO - [API] Created new item: Weather_Temperature
+2026-01-19 06:57:16,476 - INFO - [ITEM] Created: Weather_Temperature (Number) - Successfully created item
+2026-01-19 06:57:16,477 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:57:16,477 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-19 06:57:16,477 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:57:16,477 - INFO -   - mail: Mail actions (sendMail) (in 2 file(s))
+2026-01-19 06:57:16,477 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:57:16,477 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:57:16,477 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:57:16,483 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-19 06:57:16,484 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-19 06:57:16,484 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-19 06:57:16,485 - INFO - 
+--- Creating 16 Rules ---
+2026-01-19 06:57:16,489 - INFO -   [API] Created new rule: az_Item_Steckdose_KevinPC_1
+2026-01-19 06:57:16,489 - INFO - [RULE] Created: az_Item_Steckdose_KevinPC_1 (Item Steckdose_KevinPC) - Successfully created rule
+2026-01-19 06:57:16,491 - INFO -   [API] Created new rule: az_Item_Steckdose_NAS_2
+2026-01-19 06:57:16,492 - INFO - [RULE] Created: az_Item_Steckdose_NAS_2 (Item Steckdose_NAS) - Successfully created rule
+2026-01-19 06:57:16,494 - INFO -   [API] Created new rule: az_Item_Steckdose_Lampe_3
+2026-01-19 06:57:16,494 - INFO - [RULE] Created: az_Item_Steckdose_Lampe_3 (Item Steckdose_Lampe) - Successfully created rule
+2026-01-19 06:57:16,497 - INFO -   [API] Created new rule: az_Item_Steckdose_Drucker_4
+2026-01-19 06:57:16,497 - INFO - [RULE] Created: az_Item_Steckdose_Drucker_4 (Item Steckdose_Drucker) - Successfully created rule
+2026-01-19 06:57:16,499 - INFO -   [API] Created new rule: az_Check_AZ_room_temperatures_5
+2026-01-19 06:57:16,499 - INFO - [RULE] Created: az_Check_AZ_room_temperatures_5 (Check AZ room temperatures) - Successfully created rule
+2026-01-19 06:57:16,501 - INFO -   [API] Created new rule: az_Check_Device_temperature_6
+2026-01-19 06:57:16,501 - INFO - [RULE] Created: az_Check_Device_temperature_6 (Check Device temperature) - Successfully created rule
+2026-01-19 06:57:16,505 - INFO -   [API] Created new rule: az_AZ_Mode_7
+2026-01-19 06:57:16,505 - INFO - [RULE] Created: az_AZ_Mode_7 (AZ Mode) - Successfully created rule
+2026-01-19 06:57:16,507 - INFO -   [API] Created new rule: az_Check_AZ_Mode_8
+2026-01-19 06:57:16,507 - INFO - [RULE] Created: az_Check_AZ_Mode_8 (Check AZ Mode) - Successfully created rule
+2026-01-19 06:57:16,510 - INFO -   [API] Created new rule: sz_Update_Cost_1
+2026-01-19 06:57:16,510 - INFO - [RULE] Created: sz_Update_Cost_1 (Update Cost) - Successfully created rule
+2026-01-19 06:57:16,512 - INFO -   [API] Created new rule: sz_Update_Cost_SZ_Watt_2
+2026-01-19 06:57:16,513 - INFO - [RULE] Created: sz_Update_Cost_SZ_Watt_2 (Update Cost SZ Watt) - Successfully created rule
+2026-01-19 06:57:16,515 - INFO -   [API] Created new rule: demo_Records_last_weather_update_time_1
+2026-01-19 06:57:16,515 - INFO - [RULE] Created: demo_Records_last_weather_update_time_1 (Records last weather update time) - Successfully created rule
+2026-01-19 06:57:16,517 - INFO -   [API] Created new rule: demo_clean_2
+2026-01-19 06:57:16,517 - INFO - [RULE] Created: demo_clean_2 (clean) - Successfully created rule
+2026-01-19 06:57:16,519 - INFO -   [API] Created new rule: heizung-az_Turn_Heizung_Off_1
+2026-01-19 06:57:16,520 - INFO - [RULE] Created: heizung-az_Turn_Heizung_Off_1 (Turn Heizung Off) - Successfully created rule
+2026-01-19 06:57:16,522 - INFO -   [API] Created new rule: heizung-az_Check_Boost_2
+2026-01-19 06:57:16,522 - INFO - [RULE] Created: heizung-az_Check_Boost_2 (Check Boost) - Successfully created rule
+2026-01-19 06:57:16,525 - INFO -   [API] Created new rule: heizung-az_Boost_3
+2026-01-19 06:57:16,525 - INFO - [RULE] Created: heizung-az_Boost_3 (Boost) - Successfully created rule
+2026-01-19 06:57:16,531 - INFO -   [API] Created new rule: heizung-az_Check_Battery_4
+2026-01-19 06:57:16,531 - INFO - [RULE] Created: heizung-az_Check_Battery_4 (Check Battery) - Successfully created rule
+2026-01-19 06:57:16,531 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:57:16,531 - INFO - Execution completed at 2026-01-19 06:57:16.531876
+2026-01-19 06:57:16,531 - INFO - Total duration: 15.40 seconds
+2026-01-19 06:57:16,532 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:57:16,532 - INFO - Items Created: 18
+2026-01-19 06:57:16,532 - INFO - Items Updated: 0
+2026-01-19 06:57:16,532 - INFO - Rules Created: 16
+2026-01-19 06:57:16,532 - INFO - Rules Skipped: 0
+2026-01-19 06:57:16,532 - INFO - Bindings Installed: 1
+2026-01-19 06:57:16,533 - INFO - Bindings Failed: 0
+2026-01-19 06:57:16,533 - INFO - Bindings Not Installable: 1
+2026-01-19 06:57:16,533 - INFO - Errors: 1
+2026-01-19 06:57:16,533 - INFO - Success Rate: 97.22%
+2026-01-19 06:57:16,533 - INFO - 
+All logs saved to: shared_data/20260119_065701_regex_openhab2-config-master_5
+2026-01-19 06:57:16,533 - INFO - Created completion marker: shared_data/20260119_065701_regex_openhab2-config-master_5/complete.txt

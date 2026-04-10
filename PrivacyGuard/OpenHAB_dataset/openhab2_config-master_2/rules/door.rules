@@ -1,0 +1,54 @@
+
+
+var doorAlarmTimer = null
+var lock1 = null
+
+rule "Door open"
+when
+    Item Door changed to OPEN
+then
+    lock1.lock()
+
+    netStateProxy_Door.postUpdate(ON)
+
+        DoorLastOpen.postUpdate("0,100,100")
+
+        if (doorAlarmTimer == null)
+        {
+            doorAlarmTimer = createTimer(now.plusMinutes(4))
+            var  timeDiff =  DoorLastOpen.state
+
+                pushover("Двері відчинено вже  хвилин!", 1)
+                
+                doorAlarmTimer.reschedule(now.plusMinutes(1))
+        }
+        
+        
+        pushover("Двері відчинено")
+        logInfo("TestRule", "Двері відчинено")
+
+     lock1.unlock()
+end
+
+rule "Door closed"
+when
+    Item Door changed to CLOSED
+then
+    lock1.lock()
+    netStateProxy_Door.postUpdate(ON)
+
+        DoorLastClosed.postUpdate("0,100,100")
+
+        var  timeDiff = now.minus(DoorLastOpen.state)
+
+        if (doorAlarmTimer != null)
+        {
+            doorAlarmTimer.cancel()
+            doorAlarmTimer = null
+        }
+
+        pushover("Двері зачинено (було відчинено  сек)")
+        
+
+    lock1.unlock()
+end

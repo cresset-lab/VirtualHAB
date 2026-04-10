@@ -1,0 +1,16 @@
+Group Habpanel "Habpanel Items"
+String showHabPanel "Show Panel [%s]" (Habpanel)
+Number HP_Helligkeit "Helligkeit [%.0f %%]" (Habpanel)
+Contact HP_Bewegung "Bewegung [MAP(OpenClosed_JaNein.map):%s]" (Habpanel)
+Number HP_Verbunden "Letzte Verbindung [%.0f]" (Habpanel)
+Contact HP_BatterieLeer "Batterie Leer [MAP(OpenClosed_JaNein.map):%s]" (Habpanel)
+Contact HP_BatterieLaedt "Batterie wird geladen [MAP(OpenClosed_JaNein.map):%s]" (Habpanel) 
+Number HP_Batterie "Batterie [%.0f %%]" (Habpanel)
+Contact HP_Meldung "Bildschirm [MAP(OpenClosed_JaNein.map):%s]" (Habpanel)
+Contact HP_Benutzung "Benutzung (aktiv) [MAP(OpenClosed_JaNein.map):%s]" (Habpanel)
+Number HP_Lautstaerke "Lautstaerke [%.0f]" (Habpanel)
+String HP_Command
+Switch	HP_Command_UpdateItems	"Items aktualisieren"   (Habpanel)
+Dimmer  HP_Command_DisplayLight "Display Helligkeit"    (Habpanel)
+Switch	HP_Command_BlinkFlash	"Blinken"   (Habpanel)
+Switch	HP_Command_DimScreen	"Tablet"	(Habpanel,SwitchesOffInAlertMode)   [ "Switchable" ]

@@ -1,0 +1,16 @@
+rule "Switch coffee machine off"
+when
+    //Time cron "0 0 9 * * 1,3,4,5"
+    Time cron "0 0 9 ? * MON,WED,THU,FRI *"
+then
+	logInfo("rules","Rule espresso runs (off)")
+   	 Espressotimer.sendCommand(OFF)
+end
+
+rule "Switch coffee machine on"
+when
+    Time cron "0 45 6 * * ?"
+then
+    logInfo("rules","Rule espresso runs (on)")
+    Espressotimer.sendCommand(ON)
+end

@@ -1,0 +1,58 @@
+
+rule "Turn on at SunSet"
+when
+    Channel 'astro:sun:home:set#event' triggered START
+then
+    ZWaveNode2ZMNHDAFlushDimmer_Dimmer.sendCommand(35)
+	Thread::sleep(200)
+	ZWaveNode3ZMNHDAFlushDimmer_Dimmer.sendCommand(35)
+end
+
+
+
+rule "Turn off message at 23:29:50 SUN-THU"
+when
+    Time cron "50 29 23 ? * SUN-THU" // 23:29:50, every day, every month, from SUN to THU
+then
+    LG_TV0_Toast.sendCommand("Licht gaat zo uit ...")
+end
+
+rule "Turn off at 23:30:00 SUN-THU"
+when
+    Time cron "0 30 23 ? * SUN-THU" // 23:30:00, every day, every month, from SUN to THU
+then
+    Lights.send(OFF)
+end
+
+
+
+rule "Turn off message at 23:44:50 FRI-SAT"
+when
+    Time cron "50 44 23 ? * FRI-SAT" // 23:44:50, every day, every month, on FRI and SAT
+then
+    LG_TV0_Toast.sendCommand("Licht gaat zo uit ...")
+end
+
+rule "Turn off at 23:45:00 FRI-SAT"
+when
+    Time cron "0 45 23 ? * FRI-SAT" // 23:45:00, every day, every month, on FRI and SAT
+then
+    Lights.send(OFF)
+end
+
+
+
+rule "All lights off"
+when
+   Item Lights received command OFF
+then
+
+   for(D in Lights.members){
+   D.sendCommand(0)
+  D.send(OFF)
+    Thread::sleep(200)
+   }
+end
+
+
+ 

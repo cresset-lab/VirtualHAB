@@ -1,0 +1,23 @@
+//Close Awning daily at 8pm
+rule "close awning"
+when
+    Time cron "0 0 20 1/1 * ? *"
+then
+    Awning.sendCommand(UP)
+end
+
+
+rule "homekit sync - out"
+when
+	Item Awning2 received command ON
+then
+	Awning.sendCommand(STOP)
+end
+
+rule "homekit sync - in"
+when
+	Item Awning2 received command OFF
+then
+	Awning.sendCommand(UP)
+end
+ 

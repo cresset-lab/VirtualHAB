@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Wohnungstuer_TimerActive",
+    "type": "Switch",
+    "label": "Wohnungst\u00fcr Timer Aktiv",
+    "category": "qualityofservice",
+    "tags": [
+      "Control",
+      "Status",
+      "Timer",
+      "Entrance"
+    ]
+  },
+  {
+    "name": "Wohnungstuer_TimerEnd",
+    "type": "DateTime",
+    "label": "Wohnungst\u00fcr Timer Ende",
+    "category": "time",
+    "tags": [
+      "Control",
+      "Status",
+      "Timestamp",
+      "Timer",
+      "Entrance"
+    ]
+  },
+  {
+    "name": "Wohnungstuer_TimerDuration",
+    "type": "Number",
+    "label": "Wohnungst\u00fcr Timer Dauer",
+    "category": "time",
+    "tags": [
+      "Status",
+      "Measurement",
+      "Timer",
+      "Entrance"
+    ]
+  },
+  {
+    "name": "Wohnungstuer_State",
+    "type": "Contact",
+    "label": "Wohnungst\u00fcr Status",
+    "category": "door",
+    "tags": [
+      "Entrance",
+      "Hallway",
+      "Sensor",
+      "Status",
+      "Opening"
+    ]
+  },
+  {
+    "name": "Night_State",
+    "type": "Switch",
+    "label": "Nacht Status",
+    "category": "moon",
+    "tags": [
+      "Status",
+      "Scene",
+      "Lighting"
+    ]
+  },
+  {
+    "name": "KU_Edison_Dimmer_Level",
+    "type": "Dimmer",
+    "label": "K\u00fcche Edison Dimmer Level",
+    "category": "light",
+    "tags": [
+      "Kitchen",
+      "Lighting",
+      "Control",
+      "Point",
+      "Dimmer"
+    ]
+  },
+  {
+    "name": "Presence_Th_Phone",
+    "type": "Switch",
+    "label": "Anwesenheit Thomas Telefon",
+    "category": "present",
+    "tags": [
+      "Presence",
+      "Status",
+      "Sensor",
+      "Person"
+    ]
+  },
+  {
+    "name": "KU_Weihnachtsbaum",
+    "type": "Switch",
+    "label": "K\u00fcche Weihnachtsbaum",
+    "category": "light",
+    "tags": [
+      "Kitchen",
+      "Lighting",
+      "Control",
+      "Point",
+      "Holiday"
+    ]
+  },
+  {
+    "name": "KU_Sonos_Control",
+    "type": "Player",
+    "label": "K\u00fcche Sonos Steuerung",
+    "category": "speaker",
+    "tags": [
+      "Kitchen",
+      "Player",
+      "Control"
+    ]
+  },
+  {
+    "name": "Rule_WhgDoor_Notification",
+    "type": "Switch",
+    "label": "Regel Wohnungst\u00fcr Benachrichtigung",
+    "category": "siren",
+    "tags": [
+      "Control",
+      "Notification",
+      "Rule",
+      "Entrance"
+    ]
+  },
+  {
+    "name": "BD_Deckenlicht",
+    "type": "Switch",
+    "label": "Bad Deckenlicht",
+    "category": "light",
+    "tags": [
+      "Bathroom",
+      "Lighting",
+      "Control",
+      "Point"
+    ]
+  }
+]

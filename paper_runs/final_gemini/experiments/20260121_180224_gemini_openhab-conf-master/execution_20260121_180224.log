@@ -1,0 +1,63 @@
+2026-01-21 18:02:24,373 - INFO - Execution started at 2026-01-21 18:02:24.373479
+2026-01-21 18:02:24,373 - INFO - Output directory: shared_data/20260121_180224_gemini_openhab-conf-master
+2026-01-21 18:02:24,373 - INFO - Output directory: shared_data/20260121_180224_gemini_openhab-conf-master
+2026-01-21 18:02:24,373 - INFO - === Experiment Configuration ===
+2026-01-21 18:02:24,374 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 18:02:24,374 - INFO - USE_GEMINI: True
+2026-01-21 18:02:24,374 - INFO - ================================
+2026-01-21 18:02:24,374 - INFO - Waiting for OpenHAB to start...
+2026-01-21 18:02:24,375 - INFO - Waiting for OpenHAB to start...
+2026-01-21 18:02:24,377 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 18:02:27,385 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 18:02:30,395 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 18:02:33,508 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 18:02:36,543 - INFO - [API] Fetched all items successfully.
+2026-01-21 18:02:36,544 - INFO - Fetched - 38 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 18:02:36,544 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 18:02:36,545 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 18:02:36,545 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 18:02:36,545 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 18:02:36,552 - ERROR - [ERROR] DeleteRules in delete_all_rules for all: Failed to get rules. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 18:02:36,553 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 18:02:36,553 - INFO - 
+--- Deleting All Items ---
+2026-01-21 18:02:36,558 - ERROR - [ERROR] DeleteItems in delete_all_items for all: Failed to get items. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 18:02:36,558 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 18:02:36,558 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 18:02:36,559 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 18:02:37,740 - INFO - [Extraction Complete] Found 1 items
+2026-01-21 18:02:37,741 - INFO - 
+--- Creating 1 Items ---
+2026-01-21 18:02:37,756 - INFO - [API] Created new item: garageDoorSensor
+2026-01-21 18:02:37,756 - INFO - [ITEM] Created: garageDoorSensor (Switch) - Successfully created item
+2026-01-21 18:02:37,757 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 18:02:37,757 - INFO - No bindings found in rules dataset
+2026-01-21 18:02:37,758 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 18:02:37,763 - INFO -   [API] Created new rule: verisure_Verisure_DoorWindow_Event_Triggers_1
+2026-01-21 18:02:37,764 - INFO - [RULE] Created: verisure_Verisure_DoorWindow_Event_Triggers_1 (Verisure DoorWindow Event Triggers) - Successfully created rule
+2026-01-21 18:02:37,764 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 18:02:37,764 - INFO - Execution completed at 2026-01-21 18:02:37.764724
+2026-01-21 18:02:37,764 - INFO - Total duration: 13.39 seconds
+2026-01-21 18:02:37,765 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 18:02:37,765 - INFO - Items Created: 1
+2026-01-21 18:02:37,765 - INFO - Items Updated: 0
+2026-01-21 18:02:37,765 - INFO - Rules Created: 1
+2026-01-21 18:02:37,765 - INFO - Rules Skipped: 0
+2026-01-21 18:02:37,765 - INFO - Bindings Installed: 0
+2026-01-21 18:02:37,766 - INFO - Bindings Failed: 0
+2026-01-21 18:02:37,766 - INFO - Bindings Not Installable: 0
+2026-01-21 18:02:37,766 - INFO - Errors: 2
+2026-01-21 18:02:37,766 - INFO - Success Rate: 0.00%
+2026-01-21 18:02:37,766 - INFO - 
+All logs saved to: shared_data/20260121_180224_gemini_openhab-conf-master
+2026-01-21 18:02:37,766 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_180224_gemini_openhab-conf-master/complete.txt

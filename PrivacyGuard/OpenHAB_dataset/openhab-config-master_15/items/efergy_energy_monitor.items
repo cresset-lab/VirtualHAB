@@ -1,0 +1,9 @@
+ String     EnergyMonitor_Household_chartPeriod     "Chart period"     <line>   
+
+ DateTime     EnergyMonitor_Household_Efergy_LastReadout     "Household energy monitor last readout [%1$td.%1$tm.%1$tY]"     <updatedate> 
+
+ String     EnergyMonitor_Household_Efergy_ValueString     "Household energy monitor string value is [%s]"     <lastreading> 
+
+ DateTime     EnergyMonitor_Household_Efergy_LastValidReadout     "Household energy monitor last valid readout [%1$td.%1$tm.%1$tY]"     <updatedate>   
+
+ Number     EnergyMonitor_Household_Efergy     "Household energy monitor value is [%d]"     <energymonitor>     (gPersistInfluxEveryUpdate)     

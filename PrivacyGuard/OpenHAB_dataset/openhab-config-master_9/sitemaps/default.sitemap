@@ -1,0 +1,17 @@
+sitemap default label="Marinvägen 14"
+{
+	Frame label="Switchar" {
+		Switch item=GF_Nexa_Utebelysning label="Utebelysning"
+		Switch item=GF_Nexa_Sovrummet label="Sovrummet"
+	}
+
+	Frame label="Motorvärmare" {
+		Switch item=GF_Nexa_Motorvarmare label="Starta 2 timmar"
+		Text item=motorvarmareTimer icon="clock"
+	}
+
+	Frame label="Väder" {
+		Text item=Sunrise_Time icon="sun"
+		Text item=Sunset_Time icon="moon"
+	}
+}

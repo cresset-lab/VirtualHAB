@@ -1,0 +1,69 @@
+SUMMARY
+App Name,fully_ver2
+Experiment Mode,regex
+Execution Folder,20260119_062614_regex_fully_ver2
+Total Expected,42
+Total Created,46
+Correctly Created,10
+Misconfigured,32
+Missing,0
+Extra,4
+Accuracy (%),23.81
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ctl_btn_b,Switch,ctl btn B [%d %%]
+zSensor4Bin,Switch,ZSensor4 Binary: [%s]
+zSensor1Bin,Switch,ZSensor1 Binary: [%s]
+presence,Switch,Presence
+ensuite_fan,Switch,Ensuite Fan
+zSensor1Hum,Number,ZSensor1 Hum [%.1f]
+iolinc,Switch,Fireplace
+douglasFir,Switch,Douglas
+zSensor3Bin,Switch,ZSensor3 Binary: [%s]
+zSensor2Bin,Switch,ZSensor2 Binary: [%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+roamControl,Player,Switch,Type mismatch
+office_2,Color,Switch,Type mismatch
+roamNotification,String,Switch,Type mismatch
+Toggle_9,Color,Switch,Type mismatch
+ensuite_r,Color,Switch,Type mismatch
+foyer,Dimmer,Switch,Type mismatch
+livingNotification,String,Switch,Type mismatch
+familyLamp,Dimmer,Switch,Type mismatch
+connControl,Player,Switch,Type mismatch
+tardis,Switch,Number,Type mismatch
+office_1,Color,Switch,Type mismatch
+Toggle_10,Color,Switch,Type mismatch
+livingControl,Player,Switch,Type mismatch
+doorFront,Contact,Switch,Type mismatch
+Toggle_11,Color,Switch,Type mismatch
+laundry,Dimmer,Switch,Type mismatch
+doorLockAlarmString,String,Switch,Type mismatch
+foyerLamp,Color,Switch,Type mismatch
+ensuite_l,Color,Switch,Type mismatch
+bedroomControl,Player,Switch,Type mismatch
+Toggle_5,Dimmer,Switch,Type mismatch
+doorBack,Contact,Number,Type mismatch
+livingFav,String,Switch,Type mismatch
+officeLamp,Color,Switch,Type mismatch
+Toggle_2,Color,Switch,Type mismatch
+livingVol,Number,Switch,Type mismatch
+dayLight,Switch,Number,Type mismatch
+Toggle_8,Color,Switch,Type mismatch
+master_fan,Number,Switch,Type mismatch
+Toggle_3,Color,Switch,Type mismatch
+Toggle_4,Dimmer,Switch,Type mismatch
+doorLock,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+s,Number,Created
+foyerTimer,Number,Created
+gMobiles,Group,Created
+actualTemperature,Number,Created

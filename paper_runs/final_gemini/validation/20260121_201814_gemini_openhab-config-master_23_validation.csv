@@ -1,0 +1,46 @@
+SUMMARY
+App Name,openhab-config-master_23
+Experiment Mode,gemini
+Execution Folder,20260121_201814_gemini_openhab-config-master_23
+Total Expected,19
+Total Created,23
+Correctly Created,19
+Misconfigured,0
+Missing,0
+Extra,4
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SLZ_Heizung_Manu,Number,SLZ_Heizung Manu-Mode [%.1f °C]
+BD_Heizung_Manu,Number,BD_Heizung Manu-Mode [%.1f °C]
+WZ_Heizung_Manu,Number,WZ_Heizung Manu-Mode [%.1f °C]
+BR_Heizung_Fault,String,BR_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+FG_Heizung_Fault,String,FG_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+WZ_Heizung_PresetTemp,Number,WZ_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+BR_Heizung_Preset,Number,BR_Heizung Soll-Temperatur Schnellauswahl
+BR_Heizung_PresetTemp,Number,BR_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+BD_Fenster_State,Contact,Bad Fenster [MAP(window.map):%s]
+BD_Heizung_Fault,String,BD_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+SLZ_Heizung_PresetTemp,Number,SLZ_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+BD_Heizung_PresetTemp,Number,BD_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+BR_Heizung_Manu,Number,BR_Heizung Manu-Mode [%.1f °C]
+Whg_Heating_UpdateHeater,Switch,Sende Soll-Temperaturen an Heizkörper
+FG_Heizung_Manu,Number,FG_Heizung Manu-Mode [%.1f °C]
+Whg_Heating_Mode,String,Wohnung Heizmodus [%s]
+WZ_Heizung_Fault,String,WZ_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+SLZ_Heizung_Fault,String,SLZ_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+FG_Heizung_PresetTemp,Number,FG_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Heating_TargetPresets,Group,Created
+FK_Heizung_PresetTemp,Number,Created
+SZ_Heizung_PresetTemp,Number,Created
+KU_Heizung_PresetTemp,Number,Created

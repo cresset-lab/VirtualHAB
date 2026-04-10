@@ -1,0 +1,417 @@
+[
+  {
+    "name": "Lux_Grenzwert_Sonnenschutz_morgens_niedrig",
+    "type": "Number",
+    "label": "Lux Grenzwert Sonnenschutz morgens niedrig",
+    "category": "sun protection",
+    "tags": []
+  },
+  {
+    "name": "Lux_Grenzwert_Sonnenschutz_morgens_hoch",
+    "type": "Number",
+    "label": "Lux Grenzwert Sonnenschutz morgens hoch",
+    "category": "sun protection",
+    "tags": []
+  },
+  {
+    "name": "Lux_Grenzwert_Sonnenschutz_mittags_niedrig",
+    "type": "Number",
+    "label": "Lux Grenzwert Sonnenschutz mittags niedrig",
+    "category": "sun protection",
+    "tags": []
+  },
+  {
+    "name": "Lux_Grenzwert_Sonnenschutz_mittags_hoch",
+    "type": "Number",
+    "label": "Lux Grenzwert Sonnenschutz mittags hoch",
+    "category": "sun protection",
+    "tags": []
+  },
+  {
+    "name": "Aussentemp_Grenzwert_Sonnenschutz",
+    "type": "Number",
+    "label": "Aussentemperatur Grenzwert Sonnenschutz",
+    "category": "temperature",
+    "tags": [
+      "Temperature"
+    ]
+  },
+  {
+    "name": "Innentemp_Grenzwert_Sonnenschutz",
+    "type": "Number",
+    "label": "Innentemperatur Grenzwert Sonnenschutz",
+    "category": "temperature",
+    "tags": [
+      "Temperature"
+    ]
+  },
+  {
+    "name": "Aussentemp_Hysterese_Sonnenschutz",
+    "type": "Number",
+    "label": "Aussentemperatur Hysterese Sonnenschutz",
+    "category": "temperature",
+    "tags": [
+      "Temperature"
+    ]
+  },
+  {
+    "name": "Innentemp_Hysterese_Sonnenschutz",
+    "type": "Number",
+    "label": "Innentemperatur Hysterese Sonnenschutz",
+    "category": "temperature",
+    "tags": [
+      "Temperature"
+    ]
+  },
+  {
+    "name": "Hysterese_Rollaeden",
+    "type": "Number",
+    "label": "Hysterese Rollaeden",
+    "category": "blinds",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "Nachtschaltung",
+    "type": "Switch",
+    "label": "Nachtschaltung",
+    "category": "scene",
+    "tags": [
+      "Scene"
+    ]
+  },
+  {
+    "name": "Sonnenschutzschaltung",
+    "type": "Switch",
+    "label": "Sonnenschutzschaltung",
+    "category": "sun protection",
+    "tags": [
+      "SunProtection"
+    ]
+  },
+  {
+    "name": "LuxAussen",
+    "type": "Number",
+    "label": "Lux Aussen",
+    "category": "light",
+    "tags": [
+      "Illuminance"
+    ]
+  },
+  {
+    "name": "AussenTueren",
+    "type": "Contact",
+    "label": "Aussen Tueren",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "WohnraumTueren",
+    "type": "Contact",
+    "label": "Wohnraum Tueren",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "Garten_Auge_Lux",
+    "type": "Number",
+    "label": "Garten Auge Lux",
+    "category": "light",
+    "tags": [
+      "Illuminance"
+    ]
+  },
+  {
+    "name": "Soll_Temp_Wohnen",
+    "type": "Number",
+    "label": "Soll Temperatur Wohnen",
+    "category": "temperature",
+    "tags": [
+      "Temperature"
+    ]
+  },
+  {
+    "name": "Szene",
+    "type": "Number",
+    "label": "Szene",
+    "category": "scene",
+    "tags": [
+      "Scene"
+    ]
+  },
+  {
+    "name": "Sonnenschutz",
+    "type": "Number",
+    "label": "Sonnenschutz",
+    "category": "sun protection",
+    "tags": [
+      "SunProtection"
+    ]
+  },
+  {
+    "name": "Tageslicht",
+    "type": "Switch",
+    "label": "Tageslicht",
+    "category": "scene",
+    "tags": [
+      "Scene"
+    ]
+  },
+  {
+    "name": "Lux_Durchschnitt_morgens",
+    "type": "Number",
+    "label": "Lux Durchschnitt morgens",
+    "category": "light",
+    "tags": [
+      "Illuminance"
+    ]
+  },
+  {
+    "name": "Lux_Durchschnitt_mittags",
+    "type": "Number",
+    "label": "Lux Durchschnitt mittags",
+    "category": "light",
+    "tags": [
+      "Illuminance"
+    ]
+  },
+  {
+    "name": "aktuell_Bewoelkung",
+    "type": "Number",
+    "label": "Aktuell Bewoelkung",
+    "category": "cloudiness",
+    "tags": [
+      "Cloudiness"
+    ]
+  },
+  {
+    "name": "TempTerrasseRohwerte",
+    "type": "Number",
+    "label": "Temperatur Terrasse Rohwerte",
+    "category": "temperature",
+    "tags": [
+      "Temperature"
+    ]
+  },
+  {
+    "name": "Temp_max",
+    "type": "Number",
+    "label": "Temperatur Max",
+    "category": "temperature",
+    "tags": [
+      "Temperature"
+    ]
+  },
+  {
+    "name": "EG_Kueche_Rolladen_Tuer",
+    "type": "Rollershutter",
+    "label": "EG Kueche Rolladen Tuer",
+    "category": "rollershutter",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Kueche_Tuer_Kontakt",
+    "type": "Contact",
+    "label": "EG Kueche Tuer Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Kueche_Rolladen_Fenster",
+    "type": "Rollershutter",
+    "label": "EG Kueche Rolladen Fenster",
+    "category": "rollershutter",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Kueche_Fenster_Kontakt",
+    "type": "Contact",
+    "label": "EG Kueche Fenster Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Essen_Rolladen",
+    "type": "Rollershutter",
+    "label": "EG Essen Rolladen",
+    "category": "rollershutter",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Essen_Fenster_Kontakt",
+    "type": "Contact",
+    "label": "EG Essen Fenster Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_links",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie links",
+    "category": "blinds",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_li1_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen li1 Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_li2_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen li2 Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_Mitte",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie Mitte",
+    "category": "blinds",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Mitte_li_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen Mitte li Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Mitte_re_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen Mitte re Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_links_Lamellen",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie links Lamellen",
+    "category": "blinds",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_Mitte_Lamellen",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie Mitte Lamellen",
+    "category": "blinds",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_rechts",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie rechts",
+    "category": "blinds",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_re1_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen re1 Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_re2_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen re2 Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_rechts_Lamellen",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie rechts Lamellen",
+    "category": "blinds",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "Sonnenschutz_Bianca",
+    "type": "Switch",
+    "label": "Sonnenschutz Bianca",
+    "category": "sun protection",
+    "tags": [
+      "SunProtection"
+    ]
+  },
+  {
+    "name": "EG_Bianca_Rolladen",
+    "type": "Rollershutter",
+    "label": "EG Bianca Rolladen",
+    "category": "rollershutter",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Bianca_Tuer_Kontakt",
+    "type": "Contact",
+    "label": "EG Bianca Tuer Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_Rolladen",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Rolladen",
+    "category": "rollershutter",
+    "tags": [
+      "Blinds"
+    ]
+  },
+  {
+    "name": "EG_Wohnen_alt_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen alt Kontakt",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  }
+]

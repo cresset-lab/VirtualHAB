@@ -1,0 +1,40 @@
+SUMMARY
+App Name,openhab2config-master_2
+Experiment Mode,gemini
+Execution Folder,20260121_205155_gemini_openhab2config-master_2
+Total Expected,16
+Total Created,17
+Correctly Created,14
+Misconfigured,2
+Missing,0
+Extra,1
+Accuracy (%),87.50
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+OutsideColder,Switch,Außen kälter
+Azimuth,Number,Azimuth [%.2f]
+Heating_FF_BathH,Switch,Heizkörper
+Elevation,Number,Elevation [%.2f]
+Window_FF_OpenSpaceG,Contact,Mehrzweck [MAP(de.map):%s]
+Season_Name,String,Jahreszeit [MAP(season.map):%s]
+Shutter_FF_Bath,Rollershutter,Bad
+Temperature_FF_Office,Number,Arbeitszimmer [%.1f °C]
+SunBackwards,Switch,Sonne hinten
+Shutter_FF_BiblioLarge,Rollershutter,Lesezimmer
+SunBuero,Switch,Sonne Büro
+WeatherTemp_Outside,Number,Au&szlig;entemperatur [%.1f °C]
+SunEating,Switch,Sonne Esszimmer
+Window_FF_Bath,Contact,Bad [MAP(de.map):%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+allShutters,Switch,Rollershutter,Type mismatch
+WeatherRain,Contact,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+SunsetEvent,Switch,Created

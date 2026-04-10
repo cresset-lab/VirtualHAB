@@ -1,0 +1,91 @@
+import java.util.concurrent.locks.ReentrantLock
+
+val Number MODE_OFF = 0
+val Number MODE_STANDBY = 1
+val Number MODE_ACTIVE = 2
+val Number MODE_FINISHED = 3
+var ReentrantLock finishLock  = null
+
+rule "Washingmachine Consumption State Machine (Extended)"
+when
+    Item Bad_Waschmaschine_Power_Aktuell changed
+then
+    if(Washingmachine_OpState == NULL) {
+        Washingmachine_OpState.postUpdate(MODE_OFF)
+    }
+    if (Bad_Waschmaschine_Power_Aktuell.state < 0.2) { 
+        logInfo("INFO","Waschmaschine: Waschmaschine aus...")
+        Washingmachine_OpState.postUpdate(MODE_OFF)
+    }
+    else if (Bad_Waschmaschine_Power_Aktuell.state > 10) {
+        if (Washingmachine_OpState.state == MODE_OFF) {
+            logInfo("INFO","Waschmaschine: Waschmaschine aus --> ein...")
+            //pushover("Waschmaschine: Eingeschaltet (aus off).", 0)
+            pushover("Waschmaschine: Waschprogramm gestartet.", 0)
+            Washingmachine_OpState.postUpdate(MODE_ACTIVE)
+            Washingmachine_PowerStart.postUpdate(Bad_Waschmaschine_Energieverbrauch.state)
+        } else if (Washingmachine_OpState.state == MODE_STANDBY) {
+            logInfo("INFO","Waschmaschine: Waschmaschine standby --> ein...")
+            pushover("Waschmaschine: Waschprogramm gestartet.", 0)
+            Washingmachine_OpState.postUpdate(MODE_ACTIVE)
+            Washingmachine_PowerStart.postUpdate(Bad_Waschmaschine_Energieverbrauch.state)
+        }
+    }
+    else if (Bad_Waschmaschine_Power_Aktuell.state < 4.5) {
+        if (Washingmachine_OpState.state == MODE_OFF) {
+            logInfo("INFO","Waschmaschine: Waschmaschine aus --> standby...")
+            //pushover("Waschmaschine: Standby.", 0)
+            Washingmachine_OpState.postUpdate(MODE_STANDBY)
+        }
+        else if (Washingmachine_OpState.state == MODE_ACTIVE) {
+            logInfo("INFO","Waschmaschine: Erkunde Status mit Debounce...")
+            finishLock.lock()
+
+            Thread::sleep(15000) // Debounce for 10 seconds
+                if (Bad_Waschmaschine_Power_Aktuell.state < 4.5) {
+                    logInfo("INFO","Waschmaschine: Debounce 1 OK...")
+                    Thread::sleep(1000) // Debounce for 10 seconds
+                    if (Bad_Waschmaschine_Power_Aktuell.state < 4.5) {
+                        logInfo("INFO","Waschmaschine: Debounce 2 OK...")
+                        logInfo("INFO","Waschmaschine: Waschmaschine ist fertig...")
+
+                        pushover("Waschmaschine: Wäsche ist fertig.", 0)
+                        Washingmachine_OpState.postUpdate(MODE_FINISHED)
+                        Washingmachine_PowerEnd.postUpdate(Bad_Waschmaschine_Energieverbrauch.state)
+
+                        Thread::sleep(1000) // Debounce for 1 second
+
+                        var float energyStart = (Washingmachine_PowerStart.state as DecimalType).floatValue
+                        var float energyEnd = (Washingmachine_PowerEnd.state as DecimalType).floatValue
+                        var float cycleConsumed = energyEnd - energyStart
+                        
+                        Washingmachine_PowerUsedCycle.postUpdate(cycleConsumed)
+                        logInfo("INFO","Waschmaschine: Waschprogramm mit Verbrauch von " + cycleConsumed + "Wh abgeschlossen.")
+                        logInfo("test", "test: {} ({} : {})", cycleConsumed, energyStart, energyEnd)
+                        pushover("Waschmaschine: Waschprogramm mit Verbrauch von " + cycleConsumed + "Wh abgeschlossen.", -1)
+
+                        Washingmachine_OpState.postUpdate(MODE_STANDBY)
+                        Bad_Waschmaschine_Zustand.postUpdate(OFF)
+                        logInfo("INFO","Waschmaschine: ausgeschaltet.")
+                    } else {
+                        logInfo("INFO","Waschmaschine: Waschmaschine läuft noch...")
+                    }
+                } else {
+                    logInfo("INFO","Waschmaschine: Waschmaschine läuft noch...")
+                }
+
+           finishLock.unlock()
+        }
+    }
+end
+
+rule "Letterbox Notification"
+when
+    Item Flur_Briefkasten_Zustand changed
+then
+    if( Flur_Briefkasten_Zustand.state == OPEN ) {
+		logInfo("INFO","Flur: Post im Briefkasten...")
+		pushover("Briefkasten: Sie haben Post!", 0)
+        Thread::sleep(10000)
+	}
+end

@@ -1,0 +1,29 @@
+
+
+rule "Hue: Flur Nachtlicht"
+when
+	Item DCH_BM_Motion changed to ON
+then
+    if (AstroIsNight.state == ON) {
+        HueZoneKorridorSwitch.sendCommand(ON)
+        FlurStatus.postUpdate("Licht eingeschaltet")
+        FlurStatusType.postUpdate("LIGHT")
+        createTimer(now.plusSeconds(10)) 
+        HueZoneKorridorSwitch.sendCommand(OFF)
+            FlurStatus.postUpdate("")
+            FlurStatusType.postUpdate("")
+    }
+end
+
+
+rule "Hue: Fernseherlicht"
+when
+    Item LG_TV_Power received update
+then
+    if (LG_TV_Power.state == ON) {
+        HueZoneTVSwitch.sendCommand(ON)
+        HueZoneTVBrightness.sendCommand(20)
+    } else {
+        HueZoneTVSwitch.sendCommand(OFF)
+    }
+end

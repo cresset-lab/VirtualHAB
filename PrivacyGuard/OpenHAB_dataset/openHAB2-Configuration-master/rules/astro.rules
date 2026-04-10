@@ -1,0 +1,49 @@
+import org.joda.time.*
+import org.openhab.core.library.types.*
+
+rule "Astro Times Changes"
+when 
+  Item Time_Sunrise changed or
+  Item Time_Sunset changed or
+  System started
+then
+  Time_SunriseLampsOff.postUpdate(Time_Sunrise.state)
+  Time_SunsetLampsOn.postUpdate(Time_Sunset.state)
+end
+
+
+
+rule "Refresh Astro Timings"
+when
+  Time cron "0 * * * * ? *" 
+then
+  var DateTime startDay = Time_SunriseLampsOff.state
+  var DateTime startNight = Time_SunsetLampsOn.state
+
+  if (now.getHourOfDay() == startDay.getHourOfDay() && now.getMinuteOfHour() == startDay.getMinuteOfHour()) {
+    Time_Day_S.sendCommand(ON)
+  } 
+  if (now.getHourOfDay() == startNight.getHourOfDay() && now.getMinuteOfHour() == startNight.getMinuteOfHour()) {
+    Time_Night_S.sendCommand(ON)
+  }
+end
+
+
+
+rule "Manual Override Day"
+when
+  Item Time_Day_S received command ON
+then
+  Time_TimeOfDay.sendCommand("Day")
+  Time_Night_S.sendCommand(OFF)
+end
+
+
+
+rule "Manual Override Night" 
+when   
+  Item Time_Night_S received command ON
+then
+  Time_TimeOfDay.sendCommand("Night")
+  Time_Day_S.sendCommand(OFF)  
+end

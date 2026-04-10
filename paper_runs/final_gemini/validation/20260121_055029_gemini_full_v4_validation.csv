@@ -1,0 +1,53 @@
+SUMMARY
+App Name,full_v4
+Experiment Mode,gemini
+Execution Folder,20260121_055029_gemini_full_v4
+Total Expected,29
+Total Created,30
+Correctly Created,29
+Misconfigured,0
+Missing,0
+Extra,1
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Internet_nUpload,Number,
+Google_sOnline,Switch,
+Mains_nEnergy,Number,
+ApplianceClothesDryer_nPower,Number,
+ApplianceDishwasher_nMode,Number,
+Yr_sOnline,Switch,
+NRK_sOnline,Switch,
+ApplianceFreezer_nMode,Number,
+Event,String,
+ApplianceWashingMachine_nMode,Number,
+sEvening,Switch,
+ApplianceDishwasher_nPower,Number,
+sDay,Switch,
+Get_sOnline,Switch,
+ApplianceWashingMachine_nPower,Number,
+Internet_sOnline,Switch,
+sNight,Switch,
+Dropbox_sOnline,Switch,
+ApplianceWaterHeater_nPower,Number,
+Internet_nDownload,Number,
+Internet_nLatency,Number,
+Mains_nEnergy24h,Number,
+Internet_sUpdate,Switch,
+Internet_tLastUpdate,DateTime,
+ApplianceWaterHeater_nMode,Number,
+ApplianceFreezer_nPower,Number,
+ApplianceClothesDryer_nMode,Number,
+B01T001_sReset,Switch,
+sMorning,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+sInternet,Switch,Created

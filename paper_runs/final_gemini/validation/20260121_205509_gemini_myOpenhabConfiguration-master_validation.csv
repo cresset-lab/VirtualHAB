@@ -1,0 +1,34 @@
+SUMMARY
+App Name,myOpenhabConfiguration-master
+Experiment Mode,gemini
+Execution Folder,20260121_205509_gemini_myOpenhabConfiguration-master
+Total Expected,11
+Total Created,11
+Correctly Created,5
+Misconfigured,6
+Missing,0
+Extra,0
+Accuracy (%),45.45
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+td_device_21,Switch,Lampa baksida
+td_sensor_11_1_min,Number,Temperatur min [%.1f °C]
+td_device_43,Switch,
+td_sensor_11_1_max,Number,Temperatur max [%.1f °C]
+td_sensor_mandolyn_11_1,Number,Temperatur [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+SunSetTime,String,DateTime,Type mismatch
+SunSet,String,DateTime,Type mismatch
+SunRise,String,DateTime,Type mismatch
+SunRiseTimer,String,DateTime,Type mismatch
+SunSetTimer,String,DateTime,Type mismatch
+SunRiseTime,String,DateTime,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

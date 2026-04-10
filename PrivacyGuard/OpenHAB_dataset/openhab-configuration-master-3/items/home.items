@@ -1,0 +1,84 @@
+Group gPresenceHome
+Group gPresenceWork
+Group gMobiles
+
+Number ElectricityUsage "Electricity Usage [%.1f W]" <energy> (zPower) { mqtt="<[localbroker:wsn/electric_meter/power:state:default]"}
+String sunriseTime "Sunrise [%s]" <clock> { http="<[http://localhost/data/weather.xml:1800000:XSLT(sunrise.xsl)]" }
+String sunsetTime "Sunset [%s]" <clock> { http="<[http://localhost/data/weather.xml:1800000:XSLT(sunset.xsl)]" }
+
+Group Temperature_Chart 
+Number Temperature_Chart_Period "Temperature Chart Period"
+
+Switch Switch1
+Switch Switch2
+Switch Switch3
+Switch Switch4
+Switch Switch5
+Switch Switch21_BTN0 { autoupdate="false" }
+Switch Switch21_BTN1 { autoupdate="false" }
+Switch Switch21_BTN2 { autoupdate="false" }
+Switch SwitchProjector "Projector"
+
+Switch garageDoorLeft "Garage Door Left [%s]" <switch> (GContact,GGarage,GPersist) {mios="unit:house,device:9/service/SecuritySensor1/Tripped,in:MAP(miosSwitchIn.map)", autoupdate="false"}
+Switch garageDoorRight "Garage Door Right [%s]" <switch> (GContact,GGarage,GPersist) {mios="unit:house,device:8/service/SecuritySensor1/Tripped,in:MAP(miosSwitchIn.map)", autoupdate="false"}
+
+Switch onkyoPower  {onkyo="ON:hometheater:POWER_ON, OFF:hometheater:POWER_OFF"}
+Dimmer onkyoVolume {onkyo="INCREASE:hometheater:VOLUME_UP, DECREASE:hometheater:VOLUME_DOWN"}
+
+String dryer "Dryer [%s]" { http="<[http://192.168.0.108:8080/api/dryer/state:60000:REGEX((.*))]" }
+
+Switch  Presence
+Switch  SomeoneIsAwake
+Switch  ManualOverride
+Switch  PresenceSusheel_Home   "Susheel @ Home" (gPresenceHome) { mqttitude="securebroker:location/susheel:home", autoupdate="false" }
+Switch  PresenceSusheel_Work   "Susheel @ Work" (gPresenceWork) { mqttitude="securebroker:location/susheel:work", autoupdate="false" }
+Switch  PresenceBlanca_Home   "Blanca @ Home" (gPresenceHome) { mqttitude="securebroker:location/blanca:home", autoupdate="false" }
+Switch  PresenceBlanca_Work   "Blanca @ Work" (gPresenceWork) { mqttitude="securebroker:location/blanca:work", autoupdate="false" }
+Switch  phoneCarmen (gMobiles) {nh="192.168.0.122:5061"}
+Switch  phoneBlanca (gMobiles) {nh="192.168.0.6"}
+Switch  phoneSusheel (gMobiles) {nh="192.168.0.7"}
+
+Number   ThermostatUpstairsId "ID [%d]" {mios="unit:house,device:7/id"}
+String   ThermostatUpstairsDeviceStatus "Device Status [%s]" (GThermostatUpstairs) {mios="unit:house,device:7/status"}
+Number   ThermostatUpstairsCurrentTemperature "Upstairs Temperature [%.1f F]" <temperature> (GThermostatUpstairs, GTemperature) {mios="unit:house,device:7/service/TemperatureSensor1/CurrentTemperature"}
+Number   ThermostatUpstairsHeatCurrentSetpoint "Heat Setpoint [%.1f F]" <temperature> (GThermostatUpstairs) {mios="unit:house,device:7/service/TemperatureSetpoint1_Heat/CurrentSetpoint"}
+Number   ThermostatUpstairsCoolCurrentSetpoint "Cool Setpoint [%.1f F]" <temperature> (GThermostatUpstairs) {mios="unit:house,device:7/service/TemperatureSetpoint1_Cool/CurrentSetpoint"}
+String   ThermostatUpstairsFanMode "Fan Mode" (GThermostatUpstairs) {mios="unit:house,device:7/service/HVAC_FanOperatingMode1/Mode"}
+String   ThermostatUpstairsFanStatus "Fan Status [%s]" (GThermostatUpstairs) {mios="unit:house,device:7/service/HVAC_FanOperatingMode1/FanStatus"}
+String   ThermostatUpstairsModeStatus "Mode Status" (GThermostatUpstairs) {mios="unit:house,device:7/service/HVAC_UserOperatingMode1/ModeStatus"}
+String   ThermostatUpstairsModeState "Mode State [%s]" (GThermostatUpstairs) {mios="unit:house,device:7/service/HVAC_OperatingState1/ModeState"}
+Number   ThermostatUpstairsBatteryLevel "Battery Level [%d] %" (GThermostatUpstairs) {mios="unit:house,device:7/service/HaDevice1/BatteryLevel"}
+Number   ThermostatUpstairsSetpoint
+Number   ThermostatUpstairsHeatSetpointWhenOn  "Heat Setpoint When On [%.1f F]" <temperature>
+Number   ThermostatUpstairsHeatSetpointWhenOff  "Heat Setpoint When Off [%.1f F]" <temperature>
+Number   ThermostatUpstairsCoolSetpointWhenOn  "Cool Setpoint When On [%.1f F]" <temperature>
+Number   ThermostatUpstairsCoolSetpointWhenOff  "Coolt Setpoint When Off [%.1f F]" <temperature>
+Number   ThermostatUpstairsState "State [%.1f]"
+
+Number   ThermostatOfficeId "ID [%d]" {mios="unit:house,device:13/id"}
+String   ThermostatOfficeDeviceStatus "Device Status [%s]" (GThermostatOffice) {mios="unit:house,device:13/status"}
+Number   ThermostatOfficeHumidityCurrentLevel "Office Humidity [%.1f]" (GThermostatOffice, GTemperature) {mios="unit:house,device:15/service/HumiditySensor1/CurrentLevel"}
+Number   ThermostatOfficeCurrentTemperature "Office Temperature [%.1f F]" <temperature> (GThermostatOffice, GTemperature, Temperature_Chart) {mios="unit:house,device:13/service/TemperatureSensor1/CurrentTemperature"}
+Number   ThermostatOfficeHeatCurrentSetpoint "Heat Setpoint [%.1f F]" <temperature> (GThermostatOffice) {mios="unit:house,device:13/service/TemperatureSetpoint1_Heat/CurrentSetpoint"}
+Number   ThermostatOfficeCoolCurrentSetpoint "Cool Setpoint [%.1f F]" <temperature> (GThermostatOffice) {mios="unit:house,device:13/service/TemperatureSetpoint1_Cool/CurrentSetpoint"}
+String   ThermostatOfficeFanMode "Fan Mode" (GThermostatOffice) {mios="unit:house,device:13/service/HVAC_FanOperatingMode1/Mode"}
+String   ThermostatOfficeFanStatus "Fan Status [%s]" (GThermostatOffice) {mios="unit:house,device:13/service/HVAC_FanOperatingMode1/FanStatus"}
+String   ThermostatOfficeModeStatus "Mode Status" (GThermostatOffice) {mios="unit:house,device:13/service/HVAC_UserOperatingMode1/ModeStatus"}
+String   ThermostatOfficeModeState "Mode State [%s]" (GThermostatOffice) {mios="unit:house,device:13/service/HVAC_OperatingState1/ModeState"}
+Number   ThermostatOfficeBatteryLevel "Battery Level [%d] %" (GThermostatOffice) {mios="unit:house,device:13/service/HaDevice1/BatteryLevel"}
+DateTime ThermostatOfficeBatteryDate "Battery Date [%1$ta, %1$tm/%1$te %1$tR]" <calendar> (GThermostatOffice) {mios="unit:house,device:13/service/HaDevice1/BatteryDate"}
+DateTime ThermostatOfficeLastUpdate "Last Update [%1$ta, %1$tm/%1$te %1$tR]" <calendar> (GThermostatOffice) {mios="unit:house,device:13/service/HaDevice1/LastUpdate"}
+Number   ThermostatOfficeSetpoint
+Number   ThermostatOfficeHeatSetpointWhenOn  "Heat Setpoint When On [%.1f F]" <temperature>
+Number   ThermostatOfficeHeatSetpointWhenOff  "Heat Setpoint When Off [%.1f F]" <temperature>
+Number   ThermostatOfficeState
+
+Dimmer MusicVolumeLivingRoom      "Volume LR [%.1f %%]" { squeeze="LivingRoom:volume" }
+String MusicTitleLivingRoom       "Title LR [%s]"     { squeeze="LivingRoom:title" }
+Switch MusicPlayLivingRoom        "Play LR"       { squeeze="LivingRoom:play" }
+Switch MusicSyncLivingRoom        "Sync Office"       { squeeze="LivingRoom:sync:Office" }
+
+Dimmer MusicVolumeOffice      "Volume Office [%.1f %%]" { squeeze="Office:volume" }
+String MusicTitleOffice       "Title Office [%s]"     { squeeze="Office:title" }
+Switch MusicPlayOffice        "Play Office"       { squeeze="Office:play" }
+Switch MusicSyncOffice        "Sync LR"       { squeeze="Office:sync:LivingRoom" }

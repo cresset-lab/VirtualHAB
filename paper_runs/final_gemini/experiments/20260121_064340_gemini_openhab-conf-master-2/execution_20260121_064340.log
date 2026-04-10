@@ -1,0 +1,219 @@
+2026-01-21 06:43:40,617 - INFO - Execution started at 2026-01-21 06:43:40.617903
+2026-01-21 06:43:40,618 - INFO - Output directory: shared_data/20260121_064340_gemini_openhab-conf-master-2
+2026-01-21 06:43:40,618 - INFO - Output directory: shared_data/20260121_064340_gemini_openhab-conf-master-2
+2026-01-21 06:43:40,618 - INFO - === Experiment Configuration ===
+2026-01-21 06:43:40,618 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:43:40,619 - INFO - USE_GEMINI: True
+2026-01-21 06:43:40,619 - INFO - ================================
+2026-01-21 06:43:40,619 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:43:40,619 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:43:40,622 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:43:43,629 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:43:46,682 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:43:49,744 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:43:52,759 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:43:55,787 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:43:58,793 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:01,802 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:04,814 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:07,828 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:10,872 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:13,893 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:16,908 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:19,921 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:22,934 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:25,957 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:28,974 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:31,986 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:35,000 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:38,025 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:41,030 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 06:44:41,031 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:44:41,031 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:44:41,032 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:44:41,032 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:44:41,074 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:44:41,074 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-21 06:44:41,082 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:44:41,087 - INFO -   [DELETED] Rule: verisure_Verisure_DoorWindow_Event_Triggers_1
+2026-01-21 06:44:41,087 - INFO - Deleted 1 rules, failed 1.
+2026-01-21 06:44:41,087 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:44:41,087 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:44:41,091 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:44:41,091 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 06:44:41,091 - INFO - No items to delete.
+2026-01-21 06:44:41,091 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:44:41,092 - INFO - 
+--- Extracting Items from 7 Rule Files ---
+2026-01-21 06:44:41,092 - INFO - [Gemini Mode] Using Gemini API to extract items from 7 rule files
+2026-01-21 06:46:40,024 - INFO - [Extraction Complete] Found 45 items
+2026-01-21 06:46:40,024 - INFO - 
+--- Creating 45 Items ---
+2026-01-21 06:46:40,099 - INFO - [API] Created new item: Bedroom_Entrance_Motion_1
+2026-01-21 06:46:40,100 - INFO - [ITEM] Created: Bedroom_Entrance_Motion_1 (Switch) - Successfully created item
+2026-01-21 06:46:40,107 - INFO - [API] Created new item: Bedroom_Entrance_Motion_2
+2026-01-21 06:46:40,108 - INFO - [ITEM] Created: Bedroom_Entrance_Motion_2 (Switch) - Successfully created item
+2026-01-21 06:46:40,114 - INFO - [API] Created new item: Bedroom_Entrance_Lights_Switch
+2026-01-21 06:46:40,115 - INFO - [ITEM] Created: Bedroom_Entrance_Lights_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,123 - INFO - [API] Created new item: Bedroom_Entrance_Lights_Dimmer
+2026-01-21 06:46:40,124 - INFO - [ITEM] Created: Bedroom_Entrance_Lights_Dimmer (Dimmer) - Successfully created item
+2026-01-21 06:46:40,134 - INFO - [API] Created new item: Vacuum_Zone_Cleaning
+2026-01-21 06:46:40,135 - INFO - [ITEM] Created: Vacuum_Zone_Cleaning (String) - Successfully created item
+2026-01-21 06:46:40,142 - INFO - [API] Created new item: XiaVac_action_Command
+2026-01-21 06:46:40,143 - INFO - [ITEM] Created: XiaVac_action_Command (String) - Successfully created item
+2026-01-21 06:46:40,147 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Vacuum_Zone_Clean_Switches: Failed to create/update {'type': 'Group:Switch:OR()', 'name': 'Vacuum_Zone_Clean_Switches', 'label': 'Vacuum Zone Clean Switches', 'category': 'vacuum', 'tags': ['Group'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 06:46:40,153 - INFO - [API] Created new item: Vacuum_Switch
+2026-01-21 06:46:40,153 - INFO - [ITEM] Created: Vacuum_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,158 - INFO - [API] Created new item: XiaVac_status_State
+2026-01-21 06:46:40,158 - INFO - [ITEM] Created: XiaVac_status_State (String) - Successfully created item
+2026-01-21 06:46:40,164 - INFO - [API] Created new item: Vacuum_Guest_Bedroom_Zone_Switch
+2026-01-21 06:46:40,164 - INFO - [ITEM] Created: Vacuum_Guest_Bedroom_Zone_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,169 - INFO - [API] Created new item: Vacuum_Guest_Bathroom_Zone_Switch
+2026-01-21 06:46:40,170 - INFO - [ITEM] Created: Vacuum_Guest_Bathroom_Zone_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,174 - INFO - [API] Created new item: Vacuum_Children_Bedroom_Zone_Switch
+2026-01-21 06:46:40,175 - INFO - [ITEM] Created: Vacuum_Children_Bedroom_Zone_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,181 - INFO - [API] Created new item: Vacuum_Hallway_Zone_Switch
+2026-01-21 06:46:40,181 - INFO - [ITEM] Created: Vacuum_Hallway_Zone_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,186 - INFO - [API] Created new item: Vacuum_Kitchen_Zone_Switch
+2026-01-21 06:46:40,186 - INFO - [ITEM] Created: Vacuum_Kitchen_Zone_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,193 - INFO - [API] Created new item: Vacuum_Living_Room_Zone_Switch
+2026-01-21 06:46:40,193 - INFO - [ITEM] Created: Vacuum_Living_Room_Zone_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,199 - INFO - [API] Created new item: Vacuum_Bedroom_Zone_Switch
+2026-01-21 06:46:40,201 - INFO - [ITEM] Created: Vacuum_Bedroom_Zone_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,208 - INFO - [API] Created new item: Vacuum_Bathroom_Zone_Switch
+2026-01-21 06:46:40,209 - INFO - [ITEM] Created: Vacuum_Bathroom_Zone_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,213 - INFO - [API] Created new item: MM_Bedroom_Plug_Active
+2026-01-21 06:46:40,214 - INFO - [ITEM] Created: MM_Bedroom_Plug_Active (Switch) - Successfully created item
+2026-01-21 06:46:40,219 - INFO - [API] Created new item: MM_Bedroom_Plug_Switch
+2026-01-21 06:46:40,219 - INFO - [ITEM] Created: MM_Bedroom_Plug_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,226 - INFO - [API] Created new item: MM_Bedroom_Plug_Long_Switch_Proxy
+2026-01-21 06:46:40,226 - INFO - [ITEM] Created: MM_Bedroom_Plug_Long_Switch_Proxy (Switch) - Successfully created item
+2026-01-21 06:46:40,230 - INFO - [API] Created new item: MM_Bedroom_Plug_Short_Switch_Proxy
+2026-01-21 06:46:40,231 - INFO - [ITEM] Created: MM_Bedroom_Plug_Short_Switch_Proxy (Switch) - Successfully created item
+2026-01-21 06:46:40,233 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Nursery_Story_Switch: Failed to create/update {'type': 'Group:Switch', 'name': 'Nursery_Story_Switch', 'label': 'Nursery Story Selector', 'category': 'sound', 'tags': ['Nursery', 'Story', 'Control'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 06:46:40,237 - INFO - [API] Created new item: Nursery_Speaker_URL
+2026-01-21 06:46:40,237 - INFO - [ITEM] Created: Nursery_Speaker_URL (String) - Successfully created item
+2026-01-21 06:46:40,242 - INFO - [API] Created new item: Nursery_Random_Story
+2026-01-21 06:46:40,243 - INFO - [ITEM] Created: Nursery_Random_Story (Switch) - Successfully created item
+2026-01-21 06:46:40,247 - INFO - [API] Created new item: Nursery_Speaker
+2026-01-21 06:46:40,248 - INFO - [ITEM] Created: Nursery_Speaker (Player) - Successfully created item
+2026-01-21 06:46:40,251 - INFO - [API] Created new item: Nursery_Speaker_Status
+2026-01-21 06:46:40,252 - INFO - [ITEM] Created: Nursery_Speaker_Status (String) - Successfully created item
+2026-01-21 06:46:40,257 - INFO - [API] Created new item: Bravia_Input_Switch
+2026-01-21 06:46:40,258 - INFO - [ITEM] Created: Bravia_Input_Switch (String) - Successfully created item
+2026-01-21 06:46:40,262 - INFO - [API] Created new item: Bravia_Input_HDMI1
+2026-01-21 06:46:40,263 - INFO - [ITEM] Created: Bravia_Input_HDMI1 (Switch) - Successfully created item
+2026-01-21 06:46:40,267 - INFO - [API] Created new item: Bravia_Input_HDMI2
+2026-01-21 06:46:40,267 - INFO - [ITEM] Created: Bravia_Input_HDMI2 (Switch) - Successfully created item
+2026-01-21 06:46:40,273 - INFO - [API] Created new item: Bravia_Input_HDMI3
+2026-01-21 06:46:40,273 - INFO - [ITEM] Created: Bravia_Input_HDMI3 (Switch) - Successfully created item
+2026-01-21 06:46:40,277 - INFO - [API] Created new item: Bravia_Input_HDMI4
+2026-01-21 06:46:40,277 - INFO - [ITEM] Created: Bravia_Input_HDMI4 (Switch) - Successfully created item
+2026-01-21 06:46:40,280 - INFO - [API] Created new item: Bravia_Power
+2026-01-21 06:46:40,281 - INFO - [ITEM] Created: Bravia_Power (Switch) - Successfully created item
+2026-01-21 06:46:40,284 - INFO - [API] Created new item: Bravia_Power_WOL
+2026-01-21 06:46:40,285 - INFO - [ITEM] Created: Bravia_Power_WOL (Switch) - Successfully created item
+2026-01-21 06:46:40,290 - INFO - [API] Created new item: Entrance_MotionTimer_1
+2026-01-21 06:46:40,290 - INFO - [ITEM] Created: Entrance_MotionTimer_1 (Number) - Successfully created item
+2026-01-21 06:46:40,294 - INFO - [API] Created new item: Hallway_MotionTimer_1
+2026-01-21 06:46:40,295 - INFO - [ITEM] Created: Hallway_MotionTimer_1 (Number) - Successfully created item
+2026-01-21 06:46:40,298 - INFO - [API] Created new item: Hallway_Motion
+2026-01-21 06:46:40,299 - INFO - [ITEM] Created: Hallway_Motion (Switch) - Successfully created item
+2026-01-21 06:46:40,302 - INFO - [API] Created new item: Hallway_Motion_1
+2026-01-21 06:46:40,302 - INFO - [ITEM] Created: Hallway_Motion_1 (Switch) - Successfully created item
+2026-01-21 06:46:40,307 - INFO - [API] Created new item: Entrance_Motion_1
+2026-01-21 06:46:40,307 - INFO - [ITEM] Created: Entrance_Motion_1 (Switch) - Successfully created item
+2026-01-21 06:46:40,312 - INFO - [API] Created new item: Hallway_Lights_Switch_Proxy
+2026-01-21 06:46:40,313 - INFO - [ITEM] Created: Hallway_Lights_Switch_Proxy (Switch) - Successfully created item
+2026-01-21 06:46:40,319 - INFO - [API] Created new item: Hallway_Exit_Door
+2026-01-21 06:46:40,319 - INFO - [ITEM] Created: Hallway_Exit_Door (Contact) - Successfully created item
+2026-01-21 06:46:40,324 - INFO - [API] Created new item: Hallway_Lights_Dimmer
+2026-01-21 06:46:40,324 - INFO - [ITEM] Created: Hallway_Lights_Dimmer (Dimmer) - Successfully created item
+2026-01-21 06:46:40,328 - INFO - [API] Created new item: vTimeOfDay
+2026-01-21 06:46:40,329 - INFO - [ITEM] Created: vTimeOfDay (String) - Successfully created item
+2026-01-21 06:46:40,333 - INFO - [API] Created new item: Hallway_Luminance
+2026-01-21 06:46:40,333 - INFO - [ITEM] Created: Hallway_Luminance (Number) - Successfully created item
+2026-01-21 06:46:40,337 - INFO - [API] Created new item: Hallway_Lights_Switch
+2026-01-21 06:46:40,337 - INFO - [ITEM] Created: Hallway_Lights_Switch (Switch) - Successfully created item
+2026-01-21 06:46:40,366 - INFO - [API] Updated existing item: vTimeOfDay
+2026-01-21 06:46:40,366 - INFO - [ITEM] Updated: vTimeOfDay (String) - Successfully updated item
+2026-01-21 06:46:40,366 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:46:40,369 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 06:46:40,369 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 06:46:40,369 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:46:40,376 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 06:46:40,377 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 06:46:40,377 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 06:46:40,378 - INFO - 
+--- Creating 23 Rules ---
+2026-01-21 06:46:40,386 - INFO -   [API] Created new rule: bedroom_entrance_Bedroom_Entrance_turn_ON_lights_on_bendroom_entrance_motion_1
+2026-01-21 06:46:40,387 - INFO - [RULE] Created: bedroom_entrance_Bedroom_Entrance_turn_ON_lights_on_bendroom_entrance_motion_1 (Bedroom Entrance: turn ON lights on bendroom entrance motion) - Successfully created rule
+2026-01-21 06:46:40,392 - INFO -   [API] Created new rule: bedroom_entrance_Bedroom_Entrance_dim_light_after_power_reset_2
+2026-01-21 06:46:40,392 - INFO - [RULE] Created: bedroom_entrance_Bedroom_Entrance_dim_light_after_power_reset_2 (Bedroom Entrance: dim light after power reset) - Successfully created rule
+2026-01-21 06:46:40,395 - INFO -   [API] Created new rule: bedroom_entrance_Bedroom_Entrance_set_brightness_3
+2026-01-21 06:46:40,395 - INFO - [RULE] Created: bedroom_entrance_Bedroom_Entrance_set_brightness_3 (Bedroom Entrance: set brightness) - Successfully created rule
+2026-01-21 06:46:40,400 - INFO -   [API] Created new rule: vacuum_Zone_Cleaning_1
+2026-01-21 06:46:40,402 - INFO - [RULE] Created: vacuum_Zone_Cleaning_1 (Zone Cleaning) - Successfully created rule
+2026-01-21 06:46:40,407 - INFO -   [API] Created new rule: vacuum_Zone_Switch_ON_2
+2026-01-21 06:46:40,407 - INFO - [RULE] Created: vacuum_Zone_Switch_ON_2 (Zone Switch ON) - Successfully created rule
+2026-01-21 06:46:40,412 - INFO -   [API] Created new rule: vacuum_Return_to_the_base_3
+2026-01-21 06:46:40,413 - INFO - [RULE] Created: vacuum_Return_to_the_base_3 (Return to the base) - Successfully created rule
+2026-01-21 06:46:40,418 - INFO -   [API] Created new rule: vacuum_Update_switches_when_charging_4
+2026-01-21 06:46:40,419 - INFO - [RULE] Created: vacuum_Update_switches_when_charging_4 (Update switches when charging) - Successfully created rule
+2026-01-21 06:46:40,422 - INFO -   [API] Created new rule: vacuum_Clean_home_5
+2026-01-21 06:46:40,422 - INFO - [RULE] Created: vacuum_Clean_home_5 (Clean home) - Successfully created rule
+2026-01-21 06:46:40,425 - INFO -   [API] Created new rule: mm_bedroom_Fan_Switch_1
+2026-01-21 06:46:40,425 - INFO - [RULE] Created: mm_bedroom_Fan_Switch_1 (Fan Switch) - Successfully created rule
+2026-01-21 06:46:40,428 - INFO -   [API] Created new rule: mm_bedroom_MM_Bedroom_forward_short_and_long_proxy_switch_2
+2026-01-21 06:46:40,428 - INFO - [RULE] Created: mm_bedroom_MM_Bedroom_forward_short_and_long_proxy_switch_2 (MM Bedroom: forward short and long proxy switch) - Successfully created rule
+2026-01-21 06:46:40,431 - INFO -   [API] Created new rule: mm_bedroom_MM_Bedroom_forward_short_and_long_proxy_switch_updates_3
+2026-01-21 06:46:40,431 - INFO - [RULE] Created: mm_bedroom_MM_Bedroom_forward_short_and_long_proxy_switch_updates_3 (MM Bedroom: forward short and long proxy switch updates) - Successfully created rule
+2026-01-21 06:46:40,434 - INFO -   [API] Created new rule: nursery_Play_a_story_1
+2026-01-21 06:46:40,434 - INFO - [RULE] Created: nursery_Play_a_story_1 (Play a story) - Successfully created rule
+2026-01-21 06:46:40,436 - INFO -   [API] Created new rule: nursery_Play_a_random_story_2
+2026-01-21 06:46:40,437 - INFO - [RULE] Created: nursery_Play_a_random_story_2 (Play a random story) - Successfully created rule
+2026-01-21 06:46:40,439 - INFO -   [API] Created new rule: nursery_Stop_Speaker_3
+2026-01-21 06:46:40,439 - INFO - [RULE] Created: nursery_Stop_Speaker_3 (Stop Speaker) - Successfully created rule
+2026-01-21 06:46:40,442 - INFO -   [API] Created new rule: nursery_Switch_off_stories_4
+2026-01-21 06:46:40,442 - INFO - [RULE] Created: nursery_Switch_off_stories_4 (Switch off stories) - Successfully created rule
+2026-01-21 06:46:40,444 - INFO -   [API] Created new rule: living_room_Turn_ON_TV_1
+2026-01-21 06:46:40,445 - INFO - [RULE] Created: living_room_Turn_ON_TV_1 (Turn ON TV) - Successfully created rule
+2026-01-21 06:46:40,447 - INFO -   [API] Created new rule: hallway_Xiaomi_default_values_1
+2026-01-21 06:46:40,447 - INFO - [RULE] Created: hallway_Xiaomi_default_values_1 (Xiaomi default values) - Successfully created rule
+2026-01-21 06:46:40,449 - INFO -   [API] Created new rule: hallway_Hallway_turn_ON_lights_on_motion_2
+2026-01-21 06:46:40,450 - INFO - [RULE] Created: hallway_Hallway_turn_ON_lights_on_motion_2 (Hallway: turn ON lights on motion) - Successfully created rule
+2026-01-21 06:46:40,452 - INFO -   [API] Created new rule: hallway_Hallway_turn_ON_lights_when_Exit_door_opened_3
+2026-01-21 06:46:40,453 - INFO - [RULE] Created: hallway_Hallway_turn_ON_lights_when_Exit_door_opened_3 (Hallway: turn ON lights when Exit door opened) - Successfully created rule
+2026-01-21 06:46:40,455 - INFO -   [API] Created new rule: hallway_Hallway_dim_light_after_power_reset_4
+2026-01-21 06:46:40,456 - INFO - [RULE] Created: hallway_Hallway_dim_light_after_power_reset_4 (Hallway: dim light after power reset) - Successfully created rule
+2026-01-21 06:46:40,458 - INFO -   [API] Created new rule: hallway_Hallway_forward_proxy_switch_5
+2026-01-21 06:46:40,458 - INFO - [RULE] Created: hallway_Hallway_forward_proxy_switch_5 (Hallway: forward proxy switch) - Successfully created rule
+2026-01-21 06:46:40,461 - INFO -   [API] Created new rule: hallway_Hallway_set_brightness_6
+2026-01-21 06:46:40,461 - INFO - [RULE] Created: hallway_Hallway_set_brightness_6 (Hallway: set brightness) - Successfully created rule
+2026-01-21 06:46:40,464 - INFO -   [API] Created new rule: astro_Calculate_time_of_day_state_1
+2026-01-21 06:46:40,464 - INFO - [RULE] Created: astro_Calculate_time_of_day_state_1 (Calculate time of day state) - Successfully created rule
+2026-01-21 06:46:40,464 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:46:40,464 - INFO - Execution completed at 2026-01-21 06:46:40.464554
+2026-01-21 06:46:40,464 - INFO - Total duration: 179.85 seconds
+2026-01-21 06:46:40,465 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:46:40,465 - INFO - Items Created: 42
+2026-01-21 06:46:40,465 - INFO - Items Updated: 1
+2026-01-21 06:46:40,465 - INFO - Rules Created: 23
+2026-01-21 06:46:40,465 - INFO - Rules Skipped: 0
+2026-01-21 06:46:40,465 - INFO - Bindings Installed: 1
+2026-01-21 06:46:40,465 - INFO - Bindings Failed: 0
+2026-01-21 06:46:40,465 - INFO - Bindings Not Installable: 0
+2026-01-21 06:46:40,465 - INFO - Errors: 4
+2026-01-21 06:46:40,465 - INFO - Success Rate: 94.03%
+2026-01-21 06:46:40,465 - INFO - 
+All logs saved to: shared_data/20260121_064340_gemini_openhab-conf-master-2
+2026-01-21 06:46:40,466 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_064340_gemini_openhab-conf-master-2/complete.txt

@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Door",
+    "type": "Switch",
+    "label": "Door",
+    "category": "door",
+    "tags": [
+      "Status",
+      "OpenClosed"
+    ]
+  },
+  {
+    "name": "netStateProxy_Door",
+    "type": "Switch",
+    "label": "Net State Proxy Door",
+    "category": "state",
+    "tags": [
+      "State"
+    ]
+  },
+  {
+    "name": "DoorLastOpen",
+    "type": "DateTime",
+    "label": "Door Last Open",
+    "category": "calendar",
+    "tags": [
+      "Timestamp",
+      "LastOpen"
+    ]
+  },
+  {
+    "name": "DoorLastClosed",
+    "type": "DateTime",
+    "label": "Door Last Closed",
+    "category": "calendar",
+    "tags": [
+      "Timestamp",
+      "LastClosed"
+    ]
+  }
+]

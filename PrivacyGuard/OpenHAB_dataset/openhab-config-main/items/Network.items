@@ -1,0 +1,40 @@
+// Network
+Group:Switch:OR(ON,OFF)   Personen    "[%s]"  <presence>
+//OLD: Switch  iPhone_Joerg	"Joerg iPhone [%s]"	(Personen)	{ channel="network:pingdevice:192_168_178_141:online" }
+Switch  iPhone_Joerg	"Joerg iPhone [%s]"	(Personen)	["Sensor","Presence"]    { channel="tr064:subdeviceLan:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6b_2D3CA62F44B416:macOnline_7A_3AE7_3AEE_3AC3_3A1F_3AF2",
+cellWidget="oh-label-cell" [
+        item="iPhone_Joerg",
+        subtitle="Presence",
+        icon="oh:man_1",
+        label="=items.iPhone_Joerg.state",
+        title="Julia",
+        expandable=false,
+        color="green",
+        footer="=\"Last Seen: \"+dayjs(items.iPhone_Joerg_LastSeen.state).fromNow()",
+        on="=items.iPhone_Joerg.state === 'ON'"
+    ]
+}
+
+DateTime    iPhone_Joerg_LastSeen    "iPhone Joerg Last Seen [%1$tH:%1$tM]"  <time>  { channel="network:pingdevice:192_168_178_141:lastseen" }
+
+//OLD: Switch  iPhone_Julia	"Julia iPhone [%s]"	(Personen)	{ channel="network:pingdevice:192_168_178_126:online" }
+Switch  iPhone_Julia	"Julia iPhone [%s]"	(Personen) ["Sensor","Presence"]	{ channel="tr064:subdeviceLan:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6b_2D3CA62F44B416:macOnline_2E_3AFC_3A4C_3A1D_3AC4_3A5A",
+    cellWidget="oh-label-cell" [
+        item="iPhone_Julia",
+        subtitle="Presence",
+        icon="oh:woman_3",
+        label="=items.iPhone_Julia.state",
+        title="Julia",
+        expandable=false,
+        color="green",
+        footer="=\"Last Seen: \"+dayjs(items.iPhone_Julia_LastSeen.state).fromNow()",
+        on="=items.iPhone_Julia.state === 'ON'"
+    ]
+}
+DateTime    iPhone_Julia_LastSeen    "iPhone Julia Last Seen [%1$tH:%1$tM]"  <time>  { channel="network:pingdevice:192_168_178_126:lastseen" }
+
+// NAS
+Switch  NetworkDevice_NAS	"DS718+ [%s]" { channel="network:pingdevice:jhnas:online" }
+DateTime    NetworkDevice_NAS_LastSeen    "DS718+ Last Seen [%1$td.%1$tm. %1$tH:%1$tM]"  <time>  { channel="network:pingdevice:jhnas:lastseen" }
+Switch  NetworkDevice_NAS2	"DS212+ [%s]" { channel="network:pingdevice:jhnas2:online" }
+DateTime    NetworkDevice_NAS2_LastSeen    "DS212+ Last Seen [%1$td.%1$tm. %1$tH:%1$tM]"  <time>  { channel="network:pingdevice:jhnas2:lastseen" }

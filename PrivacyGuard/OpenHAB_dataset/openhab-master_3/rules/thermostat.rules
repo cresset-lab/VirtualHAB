@@ -1,0 +1,72 @@
+// set program.  0 = winter, 1 = summer.  presence - 0 = here, 1 = away
+
+var Number presence = 1
+var Number season = 1
+
+
+rule "Test1"
+when
+    Time cron "0 51 11 * * ?"
+then
+        if (season == 0 ) {
+                sendCommand(HVAC_CoolSetPoint,75)
+        }
+end
+
+rule "Test2"
+when
+    Time cron "0 54 11 * * ?"
+then
+	if (season == 0) {
+    		sendCommand(HVAC_CoolSetPoint,85)
+	}
+end
+
+rule "Wake"
+when
+    Time cron "0 0 6 * * ?"
+then
+	if (season == 0) {
+		sendCommand(HVAC_HeatSetPoint,68)
+		sendCommand(HVAC_CoolSetPoint,85)
+	}
+end
+
+rule "AM Fan Off"
+when
+    Time cron "0 0 10 * 1,2,3,11,12 ?"
+then
+        if (season == 0) {
+		sendCommand(HVAC_Fan_Mode,0)
+	}
+end
+
+rule "AM Cool Up"
+when
+    Time cron "0 0 12 * * ?"
+then
+        if (season == 0) {
+		sendCommand(HVAC_CoolSetPoint,85)
+	}
+end
+
+rule "PM Fan On, Cool Down"
+when
+    Time cron "0 0 20 * * ?"
+then
+        if (season == 0) {
+		sendCommand(HVAC_CoolSetPoint,85)
+        sendCommand(HVAC_Fan_Mode,1)
+	}
+end
+
+
+rule "Sleep"
+when
+    Time cron "0 0 23 * * ?"
+then
+        if (season == 0) {
+		sendCommand(HVAC_HeatSetPoint, 65)
+	}
+end
+

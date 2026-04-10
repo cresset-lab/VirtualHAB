@@ -1,0 +1,54 @@
+SUMMARY
+App Name,my-openhab-config-master_3
+Experiment Mode,regex
+Execution Folder,20260119_063024_regex_my-openhab-config-master_3
+Total Expected,17
+Total Created,31
+Correctly Created,11
+Misconfigured,6
+Missing,0
+Extra,14
+Accuracy (%),64.71
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+light_corridor_trigger_by,String,Corridor Light Trigger By
+m_all_off,Switch,Macro: All Off
+light_toilet_trigger_by,String,Toilet Light Trigger By
+m_living_tv_off,Switch,Macro: Living TV Off
+sw_toilet_fan_trigger_by,String,Toilet Fan Trigger By
+m_living_ac_off,Switch,Macro: Living AC Off
+sw_toilet_warmer_trigger_by,String,Toilet Warmer Trigger By
+m_public_off,Switch,Macro: Public Off
+v_away,Switch,Away Home
+v_sunup,Switch,Sun is up
+sw_toilet_heater_trigger_by,String,Toilet Heater Trigger By
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+sw_toilet_fan_countdown,Switch,Number,Type mismatch
+light_toilet_countdown,Switch,Number,Type mismatch
+light_corridor_countdown,Switch,Number,Type mismatch
+sw_toilet_fan_on_countdown,Switch,Number,Type mismatch
+sw_toilet_warmer_countdown,Switch,Number,Type mismatch
+sw_toilet_heater_countdown,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+i,Switch,Created
+sw_toilet_fan,Switch,Created
+g_master,Switch,Created
+light_toilet,Switch,Created
+sw_disable_automation,Number,Created
+g_room2,Switch,Created
+motion_toilet,Switch,Created
+g_room1,Switch,Created
+light_corridor,Switch,Created
+motion_corridor,Switch,Created
+g_activity,Switch,Created
+motion_shower,Switch,Created
+sw_toilet_heater,Switch,Created
+sw_toilet_warmer,Switch,Created

@@ -1,0 +1,25 @@
+
+
+rule "Voice control"
+when
+    Item VoiceCommand received command
+then
+    var String command = VoiceCommand.state 
+    logInfo("Voice.Rec","VoiceCommand received "+command)
+
+	var newState = null
+    if (command.contains("увімк")) {
+    	logInfo("Voice.Rec","ON")
+    	newState = ON
+    } else if (command.contains("вимкн")) {
+    	logInfo("Voice.Rec","OFF")
+    	newState = OFF
+    }
+    
+    if (newState != null) {
+    	if (command.contains("ламп")) {
+	    	Light_Bedroom_lamp.sendCommand(newState)
+    	}
+    }
+
+end

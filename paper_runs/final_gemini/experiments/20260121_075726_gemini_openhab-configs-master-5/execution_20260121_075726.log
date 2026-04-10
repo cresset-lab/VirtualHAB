@@ -1,0 +1,282 @@
+2026-01-21 07:57:26,920 - INFO - Execution started at 2026-01-21 07:57:26.920022
+2026-01-21 07:57:26,920 - INFO - Output directory: shared_data/20260121_075726_gemini_openhab-configs-master-5
+2026-01-21 07:57:26,920 - INFO - Output directory: shared_data/20260121_075726_gemini_openhab-configs-master-5
+2026-01-21 07:57:26,920 - INFO - === Experiment Configuration ===
+2026-01-21 07:57:26,920 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 07:57:26,920 - INFO - USE_GEMINI: True
+2026-01-21 07:57:26,920 - INFO - ================================
+2026-01-21 07:57:26,920 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:57:26,921 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:57:26,923 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:57:29,931 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:57:32,938 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:57:36,040 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:57:39,080 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:57:39,082 - INFO - Fetched - 7 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 07:57:39,083 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 07:57:39,084 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 07:57:39,084 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 07:57:39,085 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 07:57:39,095 - INFO - [API] Fetched all rules successfully.
+2026-01-21 07:57:39,096 - INFO - [WARN] No filter specified. Deleting all 13 rules.
+2026-01-21 07:57:39,103 - INFO -   [DELETED] Rule: india_Reading_Lights__Off_at_1030pm_2
+2026-01-21 07:57:39,111 - INFO -   [DELETED] Rule: garage-door_Garage_Door_Closes_2
+2026-01-21 07:57:39,116 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 07:57:39,120 - INFO -   [DELETED] Rule: virtual_Reset_Config_Switch_1
+2026-01-21 07:57:39,125 - INFO -   [DELETED] Rule: arden_Reading_Lights__Off_at_1030pm_2
+2026-01-21 07:57:39,132 - INFO -   [DELETED] Rule: garage-door_Garage_Door_Opens_1
+2026-01-21 07:57:39,135 - INFO -   [DELETED] Rule: bedtime_Bathroom_Lights__75_at_8_1
+2026-01-21 07:57:39,138 - INFO -   [DELETED] Rule: arden_Reading_Lights__On_At_Sunset_1
+2026-01-21 07:57:39,141 - INFO -   [DELETED] Rule: bedtime_Bathroom_Lights__25_at_10_3
+2026-01-21 07:57:39,144 - INFO -   [DELETED] Rule: patio_Patio_Illumination__On_At_Sunset_1
+2026-01-21 07:57:39,150 - INFO -   [DELETED] Rule: bedtime_Bathroom_Lights__50_at_9_2
+2026-01-21 07:57:39,154 - INFO -   [DELETED] Rule: india_Reading_Lights__On_At_Sunset_1
+2026-01-21 07:57:39,158 - INFO -   [DELETED] Rule: patio_Patio_Illumination__Off_At_Midnight_2
+2026-01-21 07:57:39,158 - INFO - Deleted 12 rules, failed 1.
+2026-01-21 07:57:39,158 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 07:57:39,158 - INFO - 
+--- Deleting All Items ---
+2026-01-21 07:57:39,164 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:57:39,165 - INFO - [WARN] No filter specified. Deleting all 7 items.
+2026-01-21 07:57:39,171 - INFO -   [DELETED] Item: Sunset_Event
+2026-01-21 07:57:39,174 - INFO -   [DELETED] Item: ArdenReadingLights
+2026-01-21 07:57:39,177 - INFO -   [DELETED] Item: MasterBathLights
+2026-01-21 07:57:39,179 - INFO -   [DELETED] Item: PatioWallLight
+2026-01-21 07:57:39,182 - INFO -   [DELETED] Item: IndiaReadingLights
+2026-01-21 07:57:39,184 - INFO -   [DELETED] Item: Github_Pull_Configs
+2026-01-21 07:57:39,188 - INFO -   [DELETED] Item: GarageDoorSensor
+2026-01-21 07:57:39,188 - INFO - Deleted 7 items, failed 0.
+2026-01-21 07:57:39,188 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 07:57:39,189 - INFO - 
+--- Extracting Items from 7 Rule Files ---
+2026-01-21 07:57:39,189 - INFO - [Gemini Mode] Using Gemini API to extract items from 7 rule files
+2026-01-21 07:57:51,962 - INFO - [Extraction Complete] Found 57 items
+2026-01-21 07:57:51,963 - INFO - 
+--- Creating 57 Items ---
+2026-01-21 07:57:51,988 - INFO - [API] Created new item: healthNormal
+2026-01-21 07:57:51,989 - INFO - [ITEM] Created: healthNormal (Switch) - Successfully created item
+2026-01-21 07:57:51,995 - INFO - [API] Created new item: Echo_AZ_TTS
+2026-01-21 07:57:51,995 - INFO - [ITEM] Created: Echo_AZ_TTS (String) - Successfully created item
+2026-01-21 07:57:52,000 - INFO - [API] Created new item: Echo_WZ_TTS
+2026-01-21 07:57:52,001 - INFO - [ITEM] Created: Echo_WZ_TTS (String) - Successfully created item
+2026-01-21 07:57:52,005 - INFO - [API] Created new item: Echo_Kueche_TTS
+2026-01-21 07:57:52,005 - INFO - [ITEM] Created: Echo_Kueche_TTS (String) - Successfully created item
+2026-01-21 07:57:52,009 - INFO - [API] Created new item: healthEmergency
+2026-01-21 07:57:52,009 - INFO - [ITEM] Created: healthEmergency (Switch) - Successfully created item
+2026-01-21 07:57:52,013 - INFO - [API] Created new item: Plex_Playstation_State
+2026-01-21 07:57:52,014 - INFO - [ITEM] Created: Plex_Playstation_State (String) - Successfully created item
+2026-01-21 07:57:52,017 - INFO - [API] Created new item: Kinomodus
+2026-01-21 07:57:52,018 - INFO - [ITEM] Created: Kinomodus (Switch) - Successfully created item
+2026-01-21 07:57:52,021 - INFO - [API] Created new item: Wohnzimmer_Light_Brightness
+2026-01-21 07:57:52,021 - INFO - [ITEM] Created: Wohnzimmer_Light_Brightness (Dimmer) - Successfully created item
+2026-01-21 07:57:52,025 - INFO - [API] Created new item: Wohnzimmer_Light_Switch
+2026-01-21 07:57:52,025 - INFO - [ITEM] Created: Wohnzimmer_Light_Switch (Switch) - Successfully created item
+2026-01-21 07:57:52,029 - INFO - [API] Created new item: Plex_Playstation_Title
+2026-01-21 07:57:52,029 - INFO - [ITEM] Created: Plex_Playstation_Title (String) - Successfully created item
+2026-01-21 07:57:52,041 - INFO - [API] Updated existing item: Echo_WZ_TTS
+2026-01-21 07:57:52,041 - INFO - [ITEM] Updated: Echo_WZ_TTS (String) - Successfully updated item
+2026-01-21 07:57:52,045 - INFO - [API] Created new item: bathroomShutter
+2026-01-21 07:57:52,045 - INFO - [ITEM] Created: bathroomShutter (Rollershutter) - Successfully created item
+2026-01-21 07:57:52,048 - INFO - [API] Created new item: bathlock
+2026-01-21 07:57:52,048 - INFO - [ITEM] Created: bathlock (Switch) - Successfully created item
+2026-01-21 07:57:52,051 - INFO - [API] Created new item: FensterBad
+2026-01-21 07:57:52,052 - INFO - [ITEM] Created: FensterBad (Contact) - Successfully created item
+2026-01-21 07:57:52,055 - INFO - [API] Created new item: bathShutter
+2026-01-21 07:57:52,055 - INFO - [ITEM] Created: bathShutter (Rollershutter) - Successfully created item
+2026-01-21 07:57:52,058 - INFO - [API] Updated existing item: Echo_AZ_TTS
+2026-01-21 07:57:52,059 - INFO - [ITEM] Updated: Echo_AZ_TTS (String) - Successfully updated item
+2026-01-21 07:57:52,062 - INFO - [API] Updated existing item: Echo_WZ_TTS
+2026-01-21 07:57:52,062 - INFO - [ITEM] Updated: Echo_WZ_TTS (String) - Successfully updated item
+2026-01-21 07:57:52,065 - INFO - [API] Updated existing item: Echo_Kueche_TTS
+2026-01-21 07:57:52,065 - INFO - [ITEM] Updated: Echo_Kueche_TTS (String) - Successfully updated item
+2026-01-21 07:57:52,068 - INFO - [API] Created new item: FensterBad_LowBattery
+2026-01-21 07:57:52,069 - INFO - [ITEM] Created: FensterBad_LowBattery (Switch) - Successfully created item
+2026-01-21 07:57:52,072 - INFO - [API] Created new item: WaschmaschineECurrent
+2026-01-21 07:57:52,072 - INFO - [ITEM] Created: WaschmaschineECurrent (Number) - Successfully created item
+2026-01-21 07:57:52,075 - INFO - [API] Updated existing item: Echo_AZ_TTS
+2026-01-21 07:57:52,076 - INFO - [ITEM] Updated: Echo_AZ_TTS (String) - Successfully updated item
+2026-01-21 07:57:52,079 - INFO - [API] Updated existing item: Echo_WZ_TTS
+2026-01-21 07:57:52,079 - INFO - [ITEM] Updated: Echo_WZ_TTS (String) - Successfully updated item
+2026-01-21 07:57:52,082 - INFO - [API] Updated existing item: Echo_Kueche_TTS
+2026-01-21 07:57:52,083 - INFO - [ITEM] Updated: Echo_Kueche_TTS (String) - Successfully updated item
+2026-01-21 07:57:52,086 - INFO - [API] Created new item: Schrank
+2026-01-21 07:57:52,086 - INFO - [ITEM] Created: Schrank (Switch) - Successfully created item
+2026-01-21 07:57:52,089 - INFO - [API] Created new item: LichtWandschrank
+2026-01-21 07:57:52,089 - INFO - [ITEM] Created: LichtWandschrank (Switch) - Successfully created item
+2026-01-21 07:57:52,092 - INFO - [API] Created new item: TV
+2026-01-21 07:57:52,093 - INFO - [ITEM] Created: TV (Switch) - Successfully created item
+2026-01-21 07:57:52,096 - INFO - [API] Created new item: Receiver
+2026-01-21 07:57:52,096 - INFO - [ITEM] Created: Receiver (Switch) - Successfully created item
+2026-01-21 07:57:52,100 - INFO - [API] Created new item: FPower
+2026-01-21 07:57:52,100 - INFO - [ITEM] Created: FPower (Switch) - Successfully created item
+2026-01-21 07:57:52,104 - INFO - [API] Created new item: FOn
+2026-01-21 07:57:52,104 - INFO - [ITEM] Created: FOn (Switch) - Successfully created item
+2026-01-21 07:57:52,107 - INFO - [API] Created new item: Kino
+2026-01-21 07:57:52,107 - INFO - [ITEM] Created: Kino (Switch) - Successfully created item
+2026-01-21 07:57:52,111 - INFO - [API] Created new item: FMute
+2026-01-21 07:57:52,112 - INFO - [ITEM] Created: FMute (Switch) - Successfully created item
+2026-01-21 07:57:52,115 - INFO - [API] Created new item: Playstation
+2026-01-21 07:57:52,115 - INFO - [ITEM] Created: Playstation (Switch) - Successfully created item
+2026-01-21 07:57:52,118 - INFO - [API] Created new item: SPower
+2026-01-21 07:57:52,119 - INFO - [ITEM] Created: SPower (Switch) - Successfully created item
+2026-01-21 07:57:52,121 - INFO - [API] Created new item: SOn
+2026-01-21 07:57:52,122 - INFO - [ITEM] Created: SOn (Switch) - Successfully created item
+2026-01-21 07:57:52,125 - INFO - [API] Created new item: STV
+2026-01-21 07:57:52,125 - INFO - [ITEM] Created: STV (Switch) - Successfully created item
+2026-01-21 07:57:52,128 - INFO - [API] Created new item: Musik
+2026-01-21 07:57:52,128 - INFO - [ITEM] Created: Musik (Switch) - Successfully created item
+2026-01-21 07:57:52,132 - INFO - [API] Created new item: Bluetooth
+2026-01-21 07:57:52,132 - INFO - [ITEM] Created: Bluetooth (Switch) - Successfully created item
+2026-01-21 07:57:52,135 - INFO - [API] Created new item: SBluetooth
+2026-01-21 07:57:52,135 - INFO - [ITEM] Created: SBluetooth (Switch) - Successfully created item
+2026-01-21 07:57:52,138 - INFO - [API] Created new item: Unterhaltung
+2026-01-21 07:57:52,138 - INFO - [ITEM] Created: Unterhaltung (Switch) - Successfully created item
+2026-01-21 07:57:52,141 - INFO - [API] Created new item: Rundfunk
+2026-01-21 07:57:52,141 - INFO - [ITEM] Created: Rundfunk (Switch) - Successfully created item
+2026-01-21 07:57:52,144 - INFO - [API] Created new item: SRadio
+2026-01-21 07:57:52,144 - INFO - [ITEM] Created: SRadio (Switch) - Successfully created item
+2026-01-21 07:57:52,147 - INFO - [API] Created new item: Computer
+2026-01-21 07:57:52,147 - INFO - [ITEM] Created: Computer (Switch) - Successfully created item
+2026-01-21 07:57:52,150 - INFO - [API] Created new item: Drucker
+2026-01-21 07:57:52,150 - INFO - [ITEM] Created: Drucker (Switch) - Successfully created item
+2026-01-21 07:57:52,153 - INFO - [API] Created new item: BildschirmMarc
+2026-01-21 07:57:52,154 - INFO - [ITEM] Created: BildschirmMarc (Switch) - Successfully created item
+2026-01-21 07:57:52,157 - INFO - [API] Created new item: ComputerMarc
+2026-01-21 07:57:52,157 - INFO - [ITEM] Created: ComputerMarc (Switch) - Successfully created item
+2026-01-21 07:57:52,161 - INFO - [API] Created new item: Spielen
+2026-01-21 07:57:52,161 - INFO - [ITEM] Created: Spielen (Switch) - Successfully created item
+2026-01-21 07:57:52,164 - INFO - [API] Created new item: LautsprecherPC
+2026-01-21 07:57:52,164 - INFO - [ITEM] Created: LautsprecherPC (Switch) - Successfully created item
+2026-01-21 07:57:52,167 - INFO - [API] Created new item: Internet
+2026-01-21 07:57:52,167 - INFO - [ITEM] Created: Internet (Switch) - Successfully created item
+2026-01-21 07:57:52,170 - INFO - [API] Created new item: DLAN
+2026-01-21 07:57:52,170 - INFO - [ITEM] Created: DLAN (Switch) - Successfully created item
+2026-01-21 07:57:52,173 - INFO - [API] Created new item: BatzisPlatz
+2026-01-21 07:57:52,173 - INFO - [ITEM] Created: BatzisPlatz (Switch) - Successfully created item
+2026-01-21 07:57:52,176 - INFO - [API] Created new item: Staubsauger
+2026-01-21 07:57:52,177 - INFO - [ITEM] Created: Staubsauger (Switch) - Successfully created item
+2026-01-21 07:57:52,179 - INFO - [API] Created new item: Telefondose
+2026-01-21 07:57:52,180 - INFO - [ITEM] Created: Telefondose (Switch) - Successfully created item
+2026-01-21 07:57:52,183 - INFO - [API] Created new item: GridUpcoming
+2026-01-21 07:57:52,183 - INFO - [ITEM] Created: GridUpcoming (String) - Successfully created item
+2026-01-21 07:57:52,186 - INFO - [API] Created new item: NextRecord
+2026-01-21 07:57:52,186 - INFO - [ITEM] Created: NextRecord (DateTime) - Successfully created item
+2026-01-21 07:57:52,189 - INFO - [API] Created new item: NextRecordTitle
+2026-01-21 07:57:52,189 - INFO - [ITEM] Created: NextRecordTitle (String) - Successfully created item
+2026-01-21 07:57:52,192 - INFO - [API] Created new item: NextRecordStatus
+2026-01-21 07:57:52,193 - INFO - [ITEM] Created: NextRecordStatus (String) - Successfully created item
+2026-01-21 07:57:52,195 - INFO - [API] Created new item: NextRecordComment
+2026-01-21 07:57:52,196 - INFO - [ITEM] Created: NextRecordComment (String) - Successfully created item
+2026-01-21 07:57:52,196 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 07:57:52,197 - INFO - Found 3 unique binding(s) referenced in rules
+2026-01-21 07:57:52,198 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 07:57:52,198 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 07:57:52,198 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 07:57:52,198 - INFO - 
+--- Installing Bindings ---
+2026-01-21 07:57:52,203 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 07:57:52,203 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 07:57:52,203 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 07:57:52,206 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 07:57:52,206 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 07:57:52,207 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 07:57:52,207 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 07:57:52,207 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 07:57:52,209 - INFO - 
+--- Creating 36 Rules ---
+2026-01-21 07:57:52,214 - INFO -   [API] Created new rule: health_Health_normal_1
+2026-01-21 07:57:52,214 - INFO - [RULE] Created: health_Health_normal_1 (Health normal) - Successfully created rule
+2026-01-21 07:57:52,217 - INFO -   [API] Created new rule: health_Health_emergency_2
+2026-01-21 07:57:52,217 - INFO - [RULE] Created: health_Health_emergency_2 (Health emergency) - Successfully created rule
+2026-01-21 07:57:52,221 - INFO -   [API] Created new rule: plex_Kinomodus_Lichter_ein_1
+2026-01-21 07:57:52,221 - INFO - [RULE] Created: plex_Kinomodus_Lichter_ein_1 (Kinomodus Lichter ein) - Successfully created rule
+2026-01-21 07:57:52,224 - INFO -   [API] Created new rule: plex_Kinomodus_Lichter_aus_2
+2026-01-21 07:57:52,224 - INFO - [RULE] Created: plex_Kinomodus_Lichter_aus_2 (Kinomodus Lichter aus) - Successfully created rule
+2026-01-21 07:57:52,227 - INFO -   [API] Created new rule: plex_Alexa_Ankndigung_Beginn_3
+2026-01-21 07:57:52,227 - INFO - [RULE] Created: plex_Alexa_Ankndigung_Beginn_3 (Alexa Ankündigung Beginn) - Successfully created rule
+2026-01-21 07:57:52,230 - INFO -   [API] Created new rule: plex_Alexa_Ankndigung_nach_Pause_4
+2026-01-21 07:57:52,230 - INFO - [RULE] Created: plex_Alexa_Ankndigung_nach_Pause_4 (Alexa Ankündigung nach Pause) - Successfully created rule
+2026-01-21 07:57:52,233 - INFO -   [API] Created new rule: rollershutter_Rollladen_Bad_1
+2026-01-21 07:57:52,234 - INFO - [RULE] Created: rollershutter_Rollladen_Bad_1 (Rollladen Bad) - Successfully created rule
+2026-01-21 07:57:52,236 - INFO -   [API] Created new rule: rollershutter_Badfenster_Rollladen_schlieen_2
+2026-01-21 07:57:52,237 - INFO - [RULE] Created: rollershutter_Badfenster_Rollladen_schlieen_2 (Badfenster Rollladen schließen) - Successfully created rule
+2026-01-21 07:57:52,239 - INFO -   [API] Created new rule: rollershutter_Rollladen_Bad_sperrenfreigeben_Fenster_offen_3
+2026-01-21 07:57:52,240 - INFO - [RULE] Created: rollershutter_Rollladen_Bad_sperrenfreigeben_Fenster_offen_3 (Rollladen Bad sperren/freigeben Fenster offen) - Successfully created rule
+2026-01-21 07:57:52,242 - INFO -   [API] Created new rule: rollershutter_Rollladen_Bad_sperrenfreigeben_Batterie_4
+2026-01-21 07:57:52,242 - INFO - [RULE] Created: rollershutter_Rollladen_Bad_sperrenfreigeben_Batterie_4 (Rollladen Bad sperren/freigeben Batterie) - Successfully created rule
+2026-01-21 07:57:52,245 - INFO -   [API] Created new rule: rollershutter_Rollladen_automatisch_ffen_5
+2026-01-21 07:57:52,246 - INFO - [RULE] Created: rollershutter_Rollladen_automatisch_ffen_5 (Rollladen automatisch öffen) - Successfully created rule
+2026-01-21 07:57:52,249 - INFO -   [API] Created new rule: waschmaschine_Waschmaschine_fertig_1
+2026-01-21 07:57:52,249 - INFO - [RULE] Created: waschmaschine_Waschmaschine_fertig_1 (Waschmaschine fertig) - Successfully created rule
+2026-01-21 07:57:52,252 - INFO -   [API] Created new rule: waschmaschine_Zhler_zurcksetzen_2
+2026-01-21 07:57:52,252 - INFO - [RULE] Created: waschmaschine_Zhler_zurcksetzen_2 (Zähler zurücksetzen) - Successfully created rule
+2026-01-21 07:57:52,254 - INFO -   [API] Created new rule: wandschrank_Wandschrank_Licht_an_1
+2026-01-21 07:57:52,255 - INFO - [RULE] Created: wandschrank_Wandschrank_Licht_an_1 (Wandschrank Licht an) - Successfully created rule
+2026-01-21 07:57:52,257 - INFO -   [API] Created new rule: wandschrank_Wandschrank_Licht_aus_2
+2026-01-21 07:57:52,258 - INFO - [RULE] Created: wandschrank_Wandschrank_Licht_aus_2 (Wandschrank Licht aus) - Successfully created rule
+2026-01-21 07:57:52,260 - INFO -   [API] Created new rule: funktionen_FernsehenON_1
+2026-01-21 07:57:52,261 - INFO - [RULE] Created: funktionen_FernsehenON_1 (FernsehenON) - Successfully created rule
+2026-01-21 07:57:52,263 - INFO -   [API] Created new rule: funktionen_FernsehenOFF_2
+2026-01-21 07:57:52,263 - INFO - [RULE] Created: funktionen_FernsehenOFF_2 (FernsehenOFF) - Successfully created rule
+2026-01-21 07:57:52,265 - INFO -   [API] Created new rule: funktionen_KinoON_3
+2026-01-21 07:57:52,266 - INFO - [RULE] Created: funktionen_KinoON_3 (KinoON) - Successfully created rule
+2026-01-21 07:57:52,268 - INFO -   [API] Created new rule: funktionen_KinoOFF_4
+2026-01-21 07:57:52,269 - INFO - [RULE] Created: funktionen_KinoOFF_4 (KinoOFF) - Successfully created rule
+2026-01-21 07:57:52,271 - INFO -   [API] Created new rule: funktionen_PlayerON_5
+2026-01-21 07:57:52,271 - INFO - [RULE] Created: funktionen_PlayerON_5 (PlayerON) - Successfully created rule
+2026-01-21 07:57:52,274 - INFO -   [API] Created new rule: funktionen_PlayerOFF_6
+2026-01-21 07:57:52,274 - INFO - [RULE] Created: funktionen_PlayerOFF_6 (PlayerOFF) - Successfully created rule
+2026-01-21 07:57:52,276 - INFO -   [API] Created new rule: funktionen_UnterhaltungON_7
+2026-01-21 07:57:52,276 - INFO - [RULE] Created: funktionen_UnterhaltungON_7 (UnterhaltungON) - Successfully created rule
+2026-01-21 07:57:52,279 - INFO -   [API] Created new rule: funktionen_UnterhaltungOFF_8
+2026-01-21 07:57:52,279 - INFO - [RULE] Created: funktionen_UnterhaltungOFF_8 (UnterhaltungOFF) - Successfully created rule
+2026-01-21 07:57:52,281 - INFO -   [API] Created new rule: funktionen_RadioON_9
+2026-01-21 07:57:52,282 - INFO - [RULE] Created: funktionen_RadioON_9 (RadioON) - Successfully created rule
+2026-01-21 07:57:52,284 - INFO -   [API] Created new rule: funktionen_RadioOFF_10
+2026-01-21 07:57:52,285 - INFO - [RULE] Created: funktionen_RadioOFF_10 (RadioOFF) - Successfully created rule
+2026-01-21 07:57:52,287 - INFO -   [API] Created new rule: funktionen_ComputerON_11
+2026-01-21 07:57:52,288 - INFO - [RULE] Created: funktionen_ComputerON_11 (ComputerON) - Successfully created rule
+2026-01-21 07:57:52,290 - INFO -   [API] Created new rule: funktionen_ComputerOFF_12
+2026-01-21 07:57:52,290 - INFO - [RULE] Created: funktionen_ComputerOFF_12 (ComputerOFF) - Successfully created rule
+2026-01-21 07:57:52,293 - INFO -   [API] Created new rule: funktionen_SpielenON_13
+2026-01-21 07:57:52,293 - INFO - [RULE] Created: funktionen_SpielenON_13 (SpielenON) - Successfully created rule
+2026-01-21 07:57:52,295 - INFO -   [API] Created new rule: funktionen_SpielenOFF_14
+2026-01-21 07:57:52,296 - INFO - [RULE] Created: funktionen_SpielenOFF_14 (SpielenOFF) - Successfully created rule
+2026-01-21 07:57:52,298 - INFO -   [API] Created new rule: funktionen_InternetON_15
+2026-01-21 07:57:52,298 - INFO - [RULE] Created: funktionen_InternetON_15 (InternetON) - Successfully created rule
+2026-01-21 07:57:52,300 - INFO -   [API] Created new rule: funktionen_InternetOFF_16
+2026-01-21 07:57:52,301 - INFO - [RULE] Created: funktionen_InternetOFF_16 (InternetOFF) - Successfully created rule
+2026-01-21 07:57:52,303 - INFO -   [API] Created new rule: funktionen_StaubsaugerON_17
+2026-01-21 07:57:52,303 - INFO - [RULE] Created: funktionen_StaubsaugerON_17 (StaubsaugerON) - Successfully created rule
+2026-01-21 07:57:52,305 - INFO -   [API] Created new rule: funktionen_StuabsaugerOFF_18
+2026-01-21 07:57:52,306 - INFO - [RULE] Created: funktionen_StuabsaugerOFF_18 (StuabsaugerOFF) - Successfully created rule
+2026-01-21 07:57:52,308 - INFO -   [API] Created new rule: funktionen_TelefondoseON_19
+2026-01-21 07:57:52,309 - INFO - [RULE] Created: funktionen_TelefondoseON_19 (TelefondoseON) - Successfully created rule
+2026-01-21 07:57:52,311 - INFO -   [API] Created new rule: funktionen_TelefondoseOFF_20
+2026-01-21 07:57:52,311 - INFO - [RULE] Created: funktionen_TelefondoseOFF_20 (TelefondoseOFF) - Successfully created rule
+2026-01-21 07:57:52,314 - INFO -   [API] Created new rule: tvheadend_TVHeadend_updated_1
+2026-01-21 07:57:52,314 - INFO - [RULE] Created: tvheadend_TVHeadend_updated_1 (TVHeadend updated) - Successfully created rule
+2026-01-21 07:57:52,314 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 07:57:52,314 - INFO - Execution completed at 2026-01-21 07:57:52.314607
+2026-01-21 07:57:52,314 - INFO - Total duration: 25.39 seconds
+2026-01-21 07:57:52,315 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 07:57:52,315 - INFO - Items Created: 50
+2026-01-21 07:57:52,315 - INFO - Items Updated: 7
+2026-01-21 07:57:52,315 - INFO - Rules Created: 36
+2026-01-21 07:57:52,315 - INFO - Rules Skipped: 0
+2026-01-21 07:57:52,315 - INFO - Bindings Installed: 2
+2026-01-21 07:57:52,315 - INFO - Bindings Failed: 0
+2026-01-21 07:57:52,315 - INFO - Bindings Not Installable: 1
+2026-01-21 07:57:52,315 - INFO - Errors: 1
+2026-01-21 07:57:52,315 - INFO - Success Rate: 98.96%
+2026-01-21 07:57:52,315 - INFO - 
+All logs saved to: shared_data/20260121_075726_gemini_openhab-configs-master-5
+2026-01-21 07:57:52,316 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_075726_gemini_openhab-configs-master-5/complete.txt

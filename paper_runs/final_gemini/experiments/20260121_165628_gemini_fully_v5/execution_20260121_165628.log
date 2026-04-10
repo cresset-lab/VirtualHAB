@@ -1,0 +1,651 @@
+2026-01-21 16:56:28,971 - INFO - Execution started at 2026-01-21 16:56:28.971103
+2026-01-21 16:56:28,971 - INFO - Output directory: shared_data/20260121_165628_gemini_fully_v5
+2026-01-21 16:56:28,971 - INFO - Output directory: shared_data/20260121_165628_gemini_fully_v5
+2026-01-21 16:56:28,971 - INFO - === Experiment Configuration ===
+2026-01-21 16:56:28,972 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 16:56:28,972 - INFO - USE_GEMINI: True
+2026-01-21 16:56:28,972 - INFO - ================================
+2026-01-21 16:56:28,972 - INFO - Waiting for OpenHAB to start...
+2026-01-21 16:56:28,972 - INFO - Waiting for OpenHAB to start...
+2026-01-21 16:56:28,975 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:56:31,978 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:56:35,036 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:56:38,081 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:56:41,175 - INFO - [API] Fetched all items successfully.
+2026-01-21 16:56:41,177 - INFO - Fetched - 459 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 16:56:41,177 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 16:56:41,177 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 16:56:41,178 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 16:56:41,178 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 16:56:41,199 - INFO - [API] Fetched all rules successfully.
+2026-01-21 16:56:41,204 - INFO - [WARN] No filter specified. Deleting all 202 rules.
+2026-01-21 16:56:41,212 - INFO -   [DELETED] Rule: Steuerung_Nachtschaltung_aktiviert_11
+2026-01-21 16:56:41,220 - INFO -   [DELETED] Rule: Keller_Waschkeller_verlassen_8
+2026-01-21 16:56:41,226 - INFO -   [DELETED] Rule: Heizung_Waermecheck_3
+2026-01-21 16:56:41,232 - INFO -   [DELETED] Rule: Keller_Waschkeller_Ventilator_15
+2026-01-21 16:56:41,236 - INFO -   [DELETED] Rule: Wohnen-Essen_JalousienRaffstore_oeffnen_bei_Tueroeffnung_8
+2026-01-21 16:56:41,244 - INFO -   [DELETED] Rule: WC_WC_Licht_Nachlauf_2
+2026-01-21 16:56:41,254 - INFO -   [DELETED] Rule: WC_WC_Licht_an_1
+2026-01-21 16:56:41,265 - INFO -   [DELETED] Rule: Diele_Dielenlicht_aus_4
+2026-01-21 16:56:41,271 - INFO -   [DELETED] Rule: Szenen_Szene_0_Aus_6
+2026-01-21 16:56:41,276 - INFO -   [DELETED] Rule: Garage_Garageninnenlicht_aus_6
+2026-01-21 16:56:41,280 - INFO -   [DELETED] Rule: Garten_Drainagepumpe_zuverlaessig_aus_15
+2026-01-21 16:56:41,283 - INFO -   [DELETED] Rule: Energie_USV_Alarm_Zustandswechsel_2
+2026-01-21 16:56:41,287 - INFO -   [DELETED] Rule: Garten_Garten_Helligkeit_Sonnenschutz_6
+2026-01-21 16:56:41,292 - INFO -   [DELETED] Rule: Praesenz_Update_Lutz_daheim_4
+2026-01-21 16:56:41,296 - INFO -   [DELETED] Rule: Garage_Garagenschalter_doppelt_9
+2026-01-21 16:56:41,301 - INFO -   [DELETED] Rule: Heizung_Pumpenzustandswechsel_Radiatoren_4
+2026-01-21 16:56:41,307 - INFO -   [DELETED] Rule: Lueftung_Get_AirQualityIndex_9
+2026-01-21 16:56:41,316 - INFO -   [DELETED] Rule: Steuerung_Ferien_Status_setzen_12
+2026-01-21 16:56:41,322 - INFO -   [DELETED] Rule: Garten_Garten_Init_virtual_Items_1
+2026-01-21 16:56:41,329 - INFO -   [DELETED] Rule: Lueftung_LuftgueteSensorStick_auslesen_12
+2026-01-21 16:56:41,333 - INFO -   [DELETED] Rule: Garten_Landroid_zeitgesteuerter_Start_19
+2026-01-21 16:56:41,339 - INFO -   [DELETED] Rule: Keller_Kellerabgangsraum_betreten_2
+2026-01-21 16:56:41,344 - INFO -   [DELETED] Rule: Garten_Es_regnet_nicht_mehr_5
+2026-01-21 16:56:41,349 - INFO -   [DELETED] Rule: Sonnenschutz_Sonnenschutzcheck_2
+2026-01-21 16:56:41,354 - INFO -   [DELETED] Rule: Keller_Kellertreppe_innen_manuell_angestellt_5
+2026-01-21 16:56:41,358 - INFO -   [DELETED] Rule: Keller_Waschmaschine_verbrauchsbasierte_State_Machine_20
+2026-01-21 16:56:41,362 - INFO -   [DELETED] Rule: Wohnen-Essen_Saeule_doppelt_4
+2026-01-21 16:56:41,365 - INFO -   [DELETED] Rule: Garten_Landroid_Start_20
+2026-01-21 16:56:41,370 - INFO -   [DELETED] Rule: Wohnen-Essen_Hombot_Pause_14
+2026-01-21 16:56:41,376 - INFO -   [DELETED] Rule: Praesenz_daheim_Timer_expired_6
+2026-01-21 16:56:41,383 - INFO -   [DELETED] Rule: Test_debug_ICAL_1
+2026-01-21 16:56:41,391 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_morgens_an_Buero_ELW_und_Bianca_Homeoffice_15
+2026-01-21 16:56:41,396 - INFO -   [DELETED] Rule: Wohnen-Essen_Rollaeden_Wohnen_oeffnen_bei_Tueroeffnung_13
+2026-01-21 16:56:41,404 - INFO -   [DELETED] Rule: Steuerung_Rollaeden_schalten_4
+2026-01-21 16:56:41,409 - INFO -   [DELETED] Rule: Keller_Telegram_Antwort_Waschmaschine_ausgeraeumt_24
+2026-01-21 16:56:41,414 - INFO -   [DELETED] Rule: Lueftung_Lueftung_Bianca_temporaer_abstellen_4
+2026-01-21 16:56:41,418 - INFO -   [DELETED] Rule: Bad_Bad_verlassen_Nachlauf_2
+2026-01-21 16:56:41,426 - INFO -   [DELETED] Rule: Garten_Landroid_StatusUpdate_18
+2026-01-21 16:56:41,432 - INFO -   [DELETED] Rule: Steuerung_Morgenschaltung_wochentags_6
+2026-01-21 16:56:41,452 - INFO -   [DELETED] Rule: Garten_Regenansage_3
+2026-01-21 16:56:41,461 - INFO -   [DELETED] Rule: Garten_Terrassenbeleuchtung_kurze_Seite_einschalten_7
+2026-01-21 16:56:41,472 - INFO -   [DELETED] Rule: Keller_Waschmaschine_fertig_22
+2026-01-21 16:56:41,477 - INFO -   [DELETED] Rule: Steuerung_Steuerung_Init_virtual_Items_1
+2026-01-21 16:56:41,480 - INFO -   [DELETED] Rule: Diele_Diele_Init_virtual_Items_1
+2026-01-21 16:56:41,483 - INFO -   [DELETED] Rule: Wohnen-Essen_Raffstore_rechts_oeffnen_bei_Tueroeffnung_12
+2026-01-21 16:56:41,487 - INFO -   [DELETED] Rule: Garten_Garten_Terrassenbeleuchtung_lange_Seite_TimerAus_11
+2026-01-21 16:56:41,491 - INFO -   [DELETED] Rule: Lueftung_Erdwaermetauscherpumpe_Check_3
+2026-01-21 16:56:41,502 - INFO -   [DELETED] Rule: Heizung_Temperaturkorrekturen_2
+2026-01-21 16:56:41,508 - INFO -   [DELETED] Rule: Keller_Waschkeller_ausschalten_11
+2026-01-21 16:56:41,512 - INFO -   [DELETED] Rule: Bianca_Bianca_is_in_da_house_4
+2026-01-21 16:56:41,516 - INFO -   [DELETED] Rule: Keller_ELW_Aussentuer_geoeffnet_13
+2026-01-21 16:56:41,522 - INFO -   [DELETED] Rule: Garten_Landroid_kommt_evtl_zurueck_24
+2026-01-21 16:56:41,527 - INFO -   [DELETED] Rule: Empore_Emporenschalter_Doppeldruck_3
+2026-01-21 16:56:41,535 - INFO -   [DELETED] Rule: Keller_Kellerflur_betreten_4
+2026-01-21 16:56:41,539 - INFO -   [DELETED] Rule: Steuerung_Guten_Morgen_Kaffee_1_19
+2026-01-21 16:56:41,543 - INFO -   [DELETED] Rule: Keller_Waschkeller_Decke_manuell_angestellt_6
+2026-01-21 16:56:41,549 - INFO -   [DELETED] Rule: Garten_Garagenstrahler_wieder_aus_29
+2026-01-21 16:56:41,555 - INFO -   [DELETED] Rule: Steuerung_Saugroboter_starten_13
+2026-01-21 16:56:41,559 - INFO -   [DELETED] Rule: Heizung_Heizungsnachtschaltung_an_1_20
+2026-01-21 16:56:41,568 - INFO -   [DELETED] Rule: Garten_Drainagepumpe_an_wegen_Regens_14
+2026-01-21 16:56:41,576 - INFO -   [DELETED] Rule: Heizung_Biancas_Heizung_aus_23
+2026-01-21 16:56:41,586 - INFO -   [DELETED] Rule: Szenen_AlexaSzenen_Aus_8
+2026-01-21 16:56:41,592 - INFO -   [DELETED] Rule: Bad_Bad_Helligkeit_setzen_4
+2026-01-21 16:56:41,597 - INFO -   [DELETED] Rule: Szenen_Szene2_tags_2
+2026-01-21 16:56:41,602 - INFO -   [DELETED] Rule: Heizung_Heizungsurlaubsschaltung_aktiviert_8
+2026-01-21 16:56:41,609 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_nachmittags_an_14
+2026-01-21 16:56:41,615 - INFO -   [DELETED] Rule: Bad_Badtuer_innen_doppelt_gedrueckt_6
+2026-01-21 16:56:41,621 - INFO -   [DELETED] Rule: Energie_USV_Alarm_Restlaufzeit_3
+2026-01-21 16:56:41,627 - INFO -   [DELETED] Rule: Heizung_Heizung_Init_virtual_Items_1
+2026-01-21 16:56:41,634 - INFO -   [DELETED] Rule: Lueftung_Lueftung_wieder_hochfahren_8
+2026-01-21 16:56:41,640 - INFO -   [DELETED] Rule: Empore_Treppennachtlicht_wieder_aus_4
+2026-01-21 16:56:41,645 - INFO -   [DELETED] Rule: Garten_speichere_Zeitpunkt_der_letzten_Wettervorhersage_13
+2026-01-21 16:56:41,649 - INFO -   [DELETED] Rule: Kueche_Kueche_Haengeschrank_ausschalten_7
+2026-01-21 16:56:41,654 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_nachmittags_an_Tim_18
+2026-01-21 16:56:41,658 - INFO -   [DELETED] Rule: Diele_Dielenlicht_Nachlauf_3
+2026-01-21 16:56:41,663 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_nachmittags_aus_Buero_ELW_16
+2026-01-21 16:56:41,667 - INFO -   [DELETED] Rule: Empore_Emporenschalter_Dreifachdruck_5
+2026-01-21 16:56:41,673 - INFO -   [DELETED] Rule: Garten_Landroid_festgefahren_23
+2026-01-21 16:56:41,679 - INFO -   [DELETED] Rule: Steuerung_Saugroboter_ist_zurueck_15
+2026-01-21 16:56:41,684 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_morgens_aus_oder_an_arbeitsfreien_Tagen_und_in_den_Ferien_anlassen_13
+2026-01-21 16:56:41,695 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_morgens_an_wochentags_11
+2026-01-21 16:56:41,700 - INFO -   [DELETED] Rule: Lueftung_Lueftung_Init_EWT_2
+2026-01-21 16:56:41,705 - INFO -   [DELETED] Rule: WC_WC_Helligkeit_setzen_4
+2026-01-21 16:56:41,708 - INFO -   [DELETED] Rule: Heizung_Biancas_Heizung_einzeln_an_22
+2026-01-21 16:56:41,711 - INFO -   [DELETED] Rule: Sonnenschutz_Sonnenschutz_Init_virtual_Items_1
+2026-01-21 16:56:41,716 - INFO -   [DELETED] Rule: Dachboden_Dachboden_Licht_aus_2
+2026-01-21 16:56:41,722 - INFO -   [DELETED] Rule: Wohnen-Essen_Raffstore_links_oeffnen_bei_Tueroeffnung_10
+2026-01-21 16:56:41,727 - INFO -   [DELETED] Rule: Kueche_Haengeschrank_einschalten_2
+2026-01-21 16:56:41,731 - INFO -   [DELETED] Rule: Garten_Landroid_Stop_21
+2026-01-21 16:56:41,739 - INFO -   [DELETED] Rule: Energie_USV_Statusaenderung_1
+2026-01-21 16:56:41,746 - INFO -   [DELETED] Rule: Heizung_Heizungsnachtschaltung_gesetzt_7
+2026-01-21 16:56:41,750 - INFO -   [DELETED] Rule: Keller_Waschkeller_betreten_7
+2026-01-21 16:56:41,755 - INFO -   [DELETED] Rule: Garage_Aussenlicht_an_1
+2026-01-21 16:56:41,760 - INFO -   [DELETED] Rule: Garage_Auto_Frostschutz_11
+2026-01-21 16:56:41,766 - INFO -   [DELETED] Rule: Kueche_Rolladenoeffnung_Kueche_1
+2026-01-21 16:56:41,770 - INFO -   [DELETED] Rule: Bianca_Bianca_is_out_da_house_6
+2026-01-21 16:56:41,776 - ERROR - [ERROR] DeleteRule in delete_all_rules for Bad_Badtuer_innen_einfach_gedrueckt_5: Status code: 404
+2026-01-21 16:56:41,780 - ERROR - [ERROR] DeleteRule in delete_all_rules for Wohnen-Essen_Init_virtual_Items_1: Status code: 404
+2026-01-21 16:56:41,783 - ERROR - [ERROR] DeleteRule in delete_all_rules for Kueche_Kueche_Deckenstrip_einschalten_4: Status code: 404
+2026-01-21 16:56:41,787 - ERROR - [ERROR] DeleteRule in delete_all_rules for Keller_Ventilator_fuer_Luftfeuchtigkeit_19: Status code: 404
+2026-01-21 16:56:41,793 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Tagschaltung_8: Status code: 404
+2026-01-21 16:56:41,796 - ERROR - [ERROR] DeleteRule in delete_all_rules for Praesenz_Coming_home_8: Status code: 404
+2026-01-21 16:56:41,801 - ERROR - [ERROR] DeleteRule in delete_all_rules for Dachboden_Dachboden_Licht_an_1: Status code: 404
+2026-01-21 16:56:41,805 - INFO -   [DELETED] Rule: Bianca_Heizung_Bianca_wieder_aktivieren_bei_Tueroeffnung_3
+2026-01-21 16:56:41,807 - ERROR - [ERROR] DeleteRule in delete_all_rules for Empore_Emporenschalter_Einfachdruck_neu_2: Status code: 404
+2026-01-21 16:56:41,809 - ERROR - [ERROR] DeleteRule in delete_all_rules for Wohnen-Essen_TV_Szene_anaus_3: Status code: 404
+2026-01-21 16:56:41,811 - ERROR - [ERROR] DeleteRule in delete_all_rules for Keller_ELW_Aussentuer_geschlossen_14: Status code: 404
+2026-01-21 16:56:41,817 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garage_Garageninnenlicht_an_5: Status code: 404
+2026-01-21 16:56:41,820 - INFO -   [DELETED] Rule: Garten_update_proxy_temperature_values_31
+2026-01-21 16:56:41,823 - INFO -   [DELETED] Rule: Keller_Sauna_Ventilator_17
+2026-01-21 16:56:41,827 - INFO -   [DELETED] Rule: Praesenz_daheim_Gruppe_upgedated_mind_ein_Sensor_upgedated_5
+2026-01-21 16:56:41,830 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_nachmittags_an_Lutz_17
+2026-01-21 16:56:41,840 - INFO -   [DELETED] Rule: Steuerung_Saugroboter_Job_14
+2026-01-21 16:56:41,846 - ERROR - [ERROR] DeleteRule in delete_all_rules for Keller_Kellerabgangsraum_verlassen_3: Status code: 404
+2026-01-21 16:56:41,849 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Garagenstrahler_an_27: Status code: 404
+2026-01-21 16:56:41,852 - ERROR - [ERROR] DeleteRule in delete_all_rules for Empore_Empore_Init_virtual_Items_1: Status code: 404
+2026-01-21 16:56:41,855 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garage_Aussenlicht_AusTimer_2: Status code: 404
+2026-01-21 16:56:41,858 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Sonnenuntergang_9: Status code: 404
+2026-01-21 16:56:41,861 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Morgenschaltung_Sonnenaufgang_Wochenende_3: Status code: 404
+2026-01-21 16:56:41,863 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Drainageschwimmer_an_angeschlagen_16: Status code: 404
+2026-01-21 16:56:41,865 - ERROR - [ERROR] DeleteRule in delete_all_rules for Lueftung_Lueftung_Waschkeller_10: Status code: 404
+2026-01-21 16:56:41,866 - ERROR - [ERROR] DeleteRule in delete_all_rules for Lueftung_Fenster_offen__13: Status code: 404
+2026-01-21 16:56:41,868 - ERROR - [ERROR] DeleteRule in delete_all_rules for Lueftung_Lueftung_Init_virtual_Items_1: Status code: 404
+2026-01-21 16:56:41,870 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Landroid_ist_zurueck_26: Status code: 404
+2026-01-21 16:56:41,874 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Regen_Ansagen_Reset_4: Status code: 404
+2026-01-21 16:56:41,876 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garage_Aussenlicht_wieder_aus_3: Status code: 404
+2026-01-21 16:56:41,877 - ERROR - [ERROR] DeleteRule in delete_all_rules for Keller_Kellerkuehlschrank_aktivieren_12: Status code: 404
+2026-01-21 16:56:41,879 - ERROR - [ERROR] DeleteRule in delete_all_rules for Keller_Waschkeller_Ventilator_wieder_aus_16: Status code: 404
+2026-01-21 16:56:41,880 - ERROR - [ERROR] DeleteRule in delete_all_rules for Lueftung_Lueftung_temporaer_abstellen_um_Geruchsbelaestigung_durch_Kamine_vorzubeugen_7: Status code: 404
+2026-01-21 16:56:41,881 - ERROR - [ERROR] DeleteRule in delete_all_rules for Sonnenschutz_Sonnenschutz_implementieren_3: Status code: 404
+2026-01-21 16:56:41,884 - ERROR - [ERROR] DeleteRule in delete_all_rules for Szenen_Szene_100_TV_3: Status code: 404
+2026-01-21 16:56:41,887 - INFO -   [DELETED] Rule: Garage_Garagenschalter_dreifach_10
+2026-01-21 16:56:41,889 - INFO -   [DELETED] Rule: Wohnen-Essen_wurde_TV_wirklich_ausgeschaltet_2
+2026-01-21 16:56:41,891 - INFO -   [DELETED] Rule: Praesenz_Update_Markus_daheim_1
+2026-01-21 16:56:41,896 - INFO -   [DELETED] Rule: Szenen_Szene1_morgens_1
+2026-01-21 16:56:41,898 - INFO -   [DELETED] Rule: Garage_Garagenschalter_einfach_8
+2026-01-21 16:56:41,900 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Rolladen_passend_zur_Szene_setzen_10: Status code: 404
+2026-01-21 16:56:41,902 - ERROR - [ERROR] DeleteRule in delete_all_rules for Keller_Waschmaschine_ausgeraeumt__23: Status code: 404
+2026-01-21 16:56:41,903 - ERROR - [ERROR] DeleteRule in delete_all_rules for Kueche_Kueche_Deckenstrip_und_Haengeschrank_Nachlauf_5: Status code: 404
+2026-01-21 16:56:41,905 - ERROR - [ERROR] DeleteRule in delete_all_rules for Bianca_Heizung_Bianca_abstellen_bei_Tueroeffnung_2: Status code: 404
+2026-01-21 16:56:41,910 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Landroid_startet_selbst_25: Status code: 404
+2026-01-21 16:56:41,912 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Garten_Terrassenbeleuchtung_kurze_Seite_wieder_aus_9: Status code: 404
+2026-01-21 16:56:41,915 - ERROR - [ERROR] DeleteRule in delete_all_rules for Init_Init_virtual_Items_1: Status code: 404
+2026-01-21 16:56:41,917 - INFO -   [DELETED] Rule: Energie_Fenster_offen__4
+2026-01-21 16:56:41,920 - INFO -   [DELETED] Rule: Heizung_Heizungsautomatik_morgens_an_wochenends_und_Ferien_12
+2026-01-21 16:56:41,930 - INFO -   [DELETED] Rule: Steuerung_Kaffeeansage_abspielen_20
+2026-01-21 16:56:41,935 - INFO -   [DELETED] Rule: Kueche_Kuechen_Helligkeit_setzen_8
+2026-01-21 16:56:41,941 - INFO -   [DELETED] Rule: Keller_Keller_ausschalten_10
+2026-01-21 16:56:41,947 - INFO -   [DELETED] Rule: Praesenz_Update_Tim_daheim_3
+2026-01-21 16:56:41,951 - ERROR - [ERROR] DeleteRule in delete_all_rules for Keller_Keller_Initialisierung_1: Status code: 404
+2026-01-21 16:56:41,953 - ERROR - [ERROR] DeleteRule in delete_all_rules for Diele_Helligkeit_Diele_setzen_5: Status code: 404
+2026-01-21 16:56:41,956 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Morgenschaltung_Sonnenaufgang_wochentags_2: Status code: 404
+2026-01-21 16:56:41,958 - ERROR - [ERROR] DeleteRule in delete_all_rules for Bad_Bad_verlassen_3: Status code: 404
+2026-01-21 16:56:41,959 - ERROR - [ERROR] DeleteRule in delete_all_rules for Heizung_Heizungsautomatik_FBH_morgens_vorwaermen_10: Status code: 404
+2026-01-21 16:56:41,965 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Es_regnet_2: Status code: 404
+2026-01-21 16:56:41,972 - ERROR - [ERROR] DeleteRule in delete_all_rules for Wohnen-Essen_Saeule_dreifach_5: Status code: 404
+2026-01-21 16:56:41,976 - INFO -   [DELETED] Rule: WC_Schalter_dreifach_gedrueckt_5
+2026-01-21 16:56:41,981 - INFO -   [DELETED] Rule: Kueche_Insel_einschalten_3
+2026-01-21 16:56:41,985 - INFO -   [DELETED] Rule: Lueftung_Feuchtigkeitscheck_Reset_11
+2026-01-21 16:56:41,988 - INFO -   [DELETED] Rule: Garten_Dynamische_Korrektur_Terrassentemperatursensoren_30
+2026-01-21 16:56:42,002 - INFO -   [DELETED] Rule: Diele_Dielenlicht_an_2
+2026-01-21 16:56:42,005 - INFO -   [DELETED] Rule: Garten_Landroid_ProxyBefehl_22
+2026-01-21 16:56:42,011 - INFO -   [DELETED] Rule: Steuerung_Morgenschaltung_wochenends_und_Ferien_7
+2026-01-21 16:56:42,017 - INFO -   [DELETED] Rule: Wohnen-Essen_Bianca_dreifach_6
+2026-01-21 16:56:42,022 - ERROR - [ERROR] DeleteRule in delete_all_rules for Szenen_AlexaSzenen_An_7: Status code: 404
+2026-01-21 16:56:42,027 - ERROR - [ERROR] DeleteRule in delete_all_rules for Lueftung_Lueftung_temporaer_drosseln_6: Status code: 404
+2026-01-21 16:56:42,030 - ERROR - [ERROR] DeleteRule in delete_all_rules for Lueftung_Lueftung_Bianca_wieder_anstellen_5: Status code: 404
+2026-01-21 16:56:42,033 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Rolladenschaltung_5: Status code: 404
+2026-01-21 16:56:42,036 - ERROR - [ERROR] DeleteRule in delete_all_rules for Wohnen-Essen_TV_an__aus_7: Status code: 404
+2026-01-21 16:56:42,039 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_CoronaHomeofficeTage_21: Status code: 404
+2026-01-21 16:56:42,042 - ERROR - [ERROR] DeleteRule in delete_all_rules for Diele_geklingelt_6: Status code: 404
+2026-01-21 16:56:42,045 - ERROR - [ERROR] DeleteRule in delete_all_rules for Keller_Kabuff_ausschalten_9: Status code: 404
+2026-01-21 16:56:42,050 - INFO -   [DELETED] Rule: Garage_Garagenlicht_wieder_aus_7
+2026-01-21 16:56:42,055 - INFO -   [DELETED] Rule: Heizung_Pumpenzustandswechsel_FBH_5
+2026-01-21 16:56:42,058 - INFO -   [DELETED] Rule: Wohnen-Essen_Rolladen_Esszimmer_oeffnen_bei_Fensteroeffnung_9
+2026-01-21 16:56:42,062 - INFO -   [DELETED] Rule: Szenen_Szene_4_Nacht_5
+2026-01-21 16:56:42,066 - INFO -   [DELETED] Rule: Bad_Bad_betreten_1
+2026-01-21 16:56:42,070 - INFO -   [DELETED] Rule: Praesenz_Handys_auf_Praesenz_checken_7
+2026-01-21 16:56:42,073 - INFO -   [DELETED] Rule: Wohnen-Essen_Raffstore_Mitte_oeffnen_bei_Tueroeffnung_11
+2026-01-21 16:56:42,076 - INFO -   [DELETED] Rule: Keller_Sauna_Ventilator_wieder_aus_18
+2026-01-21 16:56:42,081 - INFO -   [DELETED] Rule: Garage_Aussenhelligkeit_setzen_Garage_4
+2026-01-21 16:56:42,086 - INFO -   [DELETED] Rule: Garten_Terrassenbeleuchtung_lange_Seite_einschalten_10
+2026-01-21 16:56:42,090 - INFO -   [DELETED] Rule: Heizung_Heizungstagschaltung_gesetzt_6
+2026-01-21 16:56:42,093 - ERROR - [ERROR] DeleteRule in delete_all_rules for Heizung_Heizungsautomatik_nachmittags_an_Markus_19: Status code: 404
+2026-01-21 16:56:42,096 - ERROR - [ERROR] DeleteRule in delete_all_rules for Heizung_Heizungsnachtschaltung_an_2_21: Status code: 404
+2026-01-21 16:56:42,098 - ERROR - [ERROR] DeleteRule in delete_all_rules for Praesenz_Update_Bianca_daheim_2: Status code: 404
+2026-01-21 16:56:42,099 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Markus_aufgestanden_17: Status code: 404
+2026-01-21 16:56:42,100 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Landroid_Befehl_17: Status code: 404
+2026-01-21 16:56:42,103 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 16:56:42,111 - ERROR - [ERROR] DeleteRule in delete_all_rules for Bianca_Rolladen_Bianca_oeffnen_bei_Tueroeffnung_1: Status code: 404
+2026-01-21 16:56:42,120 - ERROR - [ERROR] DeleteRule in delete_all_rules for Bianca_Bianca_Nachlauf_5: Status code: 404
+2026-01-21 16:56:42,123 - INFO -   [DELETED] Rule: Kueche_Kueche_Deckenstrip_ausschalten_6
+2026-01-21 16:56:42,125 - INFO -   [DELETED] Rule: Keller_Waschmaschine_angestellt_21
+2026-01-21 16:56:42,130 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Garten_Terrassenbeleuchtung_lange_Seite_wieder_aus_12: Status code: 404
+2026-01-21 16:56:42,132 - ERROR - [ERROR] DeleteRule in delete_all_rules for WC_WC_Licht_aus_3: Status code: 404
+2026-01-21 16:56:42,134 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Garten_Terrassenbeleuchtung_kurze_Seite_TimerAus_8: Status code: 404
+2026-01-21 16:56:42,136 - ERROR - [ERROR] DeleteRule in delete_all_rules for Szenen_Szene_3_abends_4: Status code: 404
+2026-01-21 16:56:42,139 - ERROR - [ERROR] DeleteRule in delete_all_rules for Bad_Badtuer_innen_dreifach_gedrueckt_7: Status code: 404
+2026-01-21 16:56:42,140 - ERROR - [ERROR] DeleteRule in delete_all_rules for Heizung_Heizungsurlaubsschaltung_beendet_9: Status code: 404
+2026-01-21 16:56:42,141 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Kinder_sind_aufgestanden_18: Status code: 404
+2026-01-21 16:56:42,142 - ERROR - [ERROR] DeleteRule in delete_all_rules for Steuerung_Bianca_aufgestanden_16: Status code: 404
+2026-01-21 16:56:42,144 - ERROR - [ERROR] DeleteRule in delete_all_rules for Garten_Garagenstrahler_AusTimer_28: Status code: 404
+2026-01-21 16:56:42,144 - INFO - Deleted 134 rules, failed 68.
+2026-01-21 16:56:42,144 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 16:56:42,144 - INFO - 
+--- Deleting All Items ---
+2026-01-21 16:56:42,145 - ERROR - [ERROR] DeleteItems in delete_all_items for all: Failed to get items. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 16:56:42,145 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 16:56:42,146 - INFO - 
+--- Extracting Items from 17 Rule Files ---
+2026-01-21 16:56:42,146 - INFO - [Gemini Mode] Using Gemini API to extract items from 17 rule files
+2026-01-21 16:56:45,140 - INFO - [Extraction Complete] Found 108 items
+2026-01-21 16:56:45,140 - INFO - 
+--- Creating 108 Items ---
+2026-01-21 16:56:45,167 - INFO - [API] Created new item: MikeGarageSensor
+2026-01-21 16:56:45,168 - INFO - [ITEM] Created: MikeGarageSensor (Contact) - Successfully created item
+2026-01-21 16:56:45,173 - INFO - [API] Created new item: frontdoorD
+2026-01-21 16:56:45,173 - INFO - [ITEM] Created: frontdoorD (Switch) - Successfully created item
+2026-01-21 16:56:45,177 - INFO - [API] Created new item: frontdoorH
+2026-01-21 16:56:45,177 - INFO - [ITEM] Created: frontdoorH (Switch) - Successfully created item
+2026-01-21 16:56:45,181 - INFO - [API] Created new item: MikeGarageVirtual
+2026-01-21 16:56:45,181 - INFO - [ITEM] Created: MikeGarageVirtual (Switch) - Successfully created item
+2026-01-21 16:56:45,184 - INFO - [API] Created new item: MikeGarage
+2026-01-21 16:56:45,185 - INFO - [ITEM] Created: MikeGarage (Switch) - Successfully created item
+2026-01-21 16:56:45,188 - INFO - [API] Created new item: DianeGarageSensor
+2026-01-21 16:56:45,188 - INFO - [ITEM] Created: DianeGarageSensor (Contact) - Successfully created item
+2026-01-21 16:56:45,191 - INFO - [API] Created new item: frontdoorG
+2026-01-21 16:56:45,192 - INFO - [ITEM] Created: frontdoorG (Switch) - Successfully created item
+2026-01-21 16:56:45,195 - INFO - [API] Created new item: DianeGarageVirtual
+2026-01-21 16:56:45,196 - INFO - [ITEM] Created: DianeGarageVirtual (Switch) - Successfully created item
+2026-01-21 16:56:45,199 - INFO - [API] Created new item: DianeGarage
+2026-01-21 16:56:45,200 - INFO - [ITEM] Created: DianeGarage (Switch) - Successfully created item
+2026-01-21 16:56:45,203 - INFO - [API] Created new item: TestSwitchDiane
+2026-01-21 16:56:45,204 - INFO - [ITEM] Created: TestSwitchDiane (Switch) - Successfully created item
+2026-01-21 16:56:45,207 - INFO - [API] Created new item: TestSwitchMike
+2026-01-21 16:56:45,208 - INFO - [ITEM] Created: TestSwitchMike (Switch) - Successfully created item
+2026-01-21 16:56:45,210 - INFO - [API] Created new item: frontdoorC
+2026-01-21 16:56:45,211 - INFO - [ITEM] Created: frontdoorC (Switch) - Successfully created item
+2026-01-21 16:56:45,213 - INFO - [API] Created new item: DebugSwitch
+2026-01-21 16:56:45,214 - INFO - [ITEM] Created: DebugSwitch (Switch) - Successfully created item
+2026-01-21 16:56:45,217 - INFO - [API] Created new item: Echo_Playroom_TTS
+2026-01-21 16:56:45,218 - INFO - [ITEM] Created: Echo_Playroom_TTS (String) - Successfully created item
+2026-01-21 16:56:45,222 - INFO - [API] Created new item: Landscape_Light
+2026-01-21 16:56:45,223 - INFO - [ITEM] Created: Landscape_Light (Switch) - Successfully created item
+2026-01-21 16:56:45,226 - INFO - [API] Updated existing item: DebugSwitch
+2026-01-21 16:56:45,227 - INFO - [ITEM] Updated: DebugSwitch (Switch) - Successfully updated item
+2026-01-21 16:56:45,229 - INFO - [API] Created new item: NightState
+2026-01-21 16:56:45,230 - INFO - [ITEM] Created: NightState (Switch) - Successfully created item
+2026-01-21 16:56:45,233 - INFO - [API] Created new item: Master_Fan2
+2026-01-21 16:56:45,233 - INFO - [ITEM] Created: Master_Fan2 (Switch) - Successfully created item
+2026-01-21 16:56:45,235 - INFO - [API] Created new item: Master_Fan
+2026-01-21 16:56:45,236 - INFO - [ITEM] Created: Master_Fan (Number) - Successfully created item
+2026-01-21 16:56:45,238 - INFO - [API] Created new item: OutdoorPortable
+2026-01-21 16:56:45,238 - INFO - [ITEM] Created: OutdoorPortable (Switch) - Successfully created item
+2026-01-21 16:56:45,240 - INFO - [API] Created new item: Awning
+2026-01-21 16:56:45,240 - INFO - [ITEM] Created: Awning (Rollershutter) - Successfully created item
+2026-01-21 16:56:45,242 - INFO - [API] Created new item: Awning2
+2026-01-21 16:56:45,242 - INFO - [ITEM] Created: Awning2 (Switch) - Successfully created item
+2026-01-21 16:56:45,244 - INFO - [API] Updated existing item: DebugSwitch
+2026-01-21 16:56:45,245 - INFO - [ITEM] Updated: DebugSwitch (Switch) - Successfully updated item
+2026-01-21 16:56:45,246 - INFO - [API] Created new item: Outside_Lights
+2026-01-21 16:56:45,247 - INFO - [ITEM] Created: Outside_Lights (Switch) - Successfully created item
+2026-01-21 16:56:45,248 - INFO - [API] Created new item: Pool_Heater
+2026-01-21 16:56:45,249 - INFO - [ITEM] Created: Pool_Heater (Switch) - Successfully created item
+2026-01-21 16:56:45,251 - INFO - [API] Created new item: MainFloorHallway
+2026-01-21 16:56:45,251 - INFO - [ITEM] Created: MainFloorHallway (Dimmer) - Successfully created item
+2026-01-21 16:56:45,253 - INFO - [API] Created new item: Living_Room_Accent
+2026-01-21 16:56:45,253 - INFO - [ITEM] Created: Living_Room_Accent (Dimmer) - Successfully created item
+2026-01-21 16:56:45,255 - INFO - [API] Created new item: PowderRoomFoyer
+2026-01-21 16:56:45,255 - INFO - [ITEM] Created: PowderRoomFoyer (Dimmer) - Successfully created item
+2026-01-21 16:56:45,257 - INFO - [API] Created new item: TVRoomAccent
+2026-01-21 16:56:45,257 - INFO - [ITEM] Created: TVRoomAccent (Dimmer) - Successfully created item
+2026-01-21 16:56:45,259 - INFO - [API] Created new item: DiningRoomMain
+2026-01-21 16:56:45,260 - INFO - [ITEM] Created: DiningRoomMain (Dimmer) - Successfully created item
+2026-01-21 16:56:45,261 - INFO - [API] Created new item: DiningRoomCentre
+2026-01-21 16:56:45,262 - INFO - [ITEM] Created: DiningRoomCentre (Dimmer) - Successfully created item
+2026-01-21 16:56:45,264 - INFO - [API] Updated existing item: Landscape_Light
+2026-01-21 16:56:45,264 - INFO - [ITEM] Updated: Landscape_Light (Switch) - Successfully updated item
+2026-01-21 16:56:45,266 - INFO - [API] Created new item: Bookshelf
+2026-01-21 16:56:45,267 - INFO - [ITEM] Created: Bookshelf (Dimmer) - Successfully created item
+2026-01-21 16:56:45,269 - INFO - [API] Created new item: GarageLight
+2026-01-21 16:56:45,269 - INFO - [ITEM] Created: GarageLight (Switch) - Successfully created item
+2026-01-21 16:56:45,272 - INFO - [API] Updated existing item: Master_Fan
+2026-01-21 16:56:45,272 - INFO - [ITEM] Updated: Master_Fan (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,275 - INFO - [API] Created new item: Living_Room_Switch
+2026-01-21 16:56:45,275 - INFO - [ITEM] Created: Living_Room_Switch (Dimmer) - Successfully created item
+2026-01-21 16:56:45,277 - INFO - [API] Created new item: Living_Room_Lamp_Left
+2026-01-21 16:56:45,277 - INFO - [ITEM] Created: Living_Room_Lamp_Left (Dimmer) - Successfully created item
+2026-01-21 16:56:45,279 - INFO - [API] Created new item: Living_Room_Lamp_Right
+2026-01-21 16:56:45,280 - INFO - [ITEM] Created: Living_Room_Lamp_Right (Dimmer) - Successfully created item
+2026-01-21 16:56:45,282 - INFO - [API] Created new item: Pool_Pump
+2026-01-21 16:56:45,282 - INFO - [ITEM] Created: Pool_Pump (Number) - Successfully created item
+2026-01-21 16:56:45,283 - INFO - [API] Created new item: TVRoomScene
+2026-01-21 16:56:45,284 - INFO - [ITEM] Created: TVRoomScene (Number) - Successfully created item
+2026-01-21 16:56:45,285 - INFO - [API] Created new item: TVRoom
+2026-01-21 16:56:45,286 - INFO - [ITEM] Created: TVRoom (Dimmer) - Successfully created item
+2026-01-21 16:56:45,287 - INFO - [API] Created new item: TVRoomFireplace
+2026-01-21 16:56:45,288 - INFO - [ITEM] Created: TVRoomFireplace (Dimmer) - Successfully created item
+2026-01-21 16:56:45,289 - INFO - [API] Created new item: Bedtime
+2026-01-21 16:56:45,290 - INFO - [ITEM] Created: Bedtime (Switch) - Successfully created item
+2026-01-21 16:56:45,292 - INFO - [API] Created new item: BasementStairsScene
+2026-01-21 16:56:45,292 - INFO - [ITEM] Created: BasementStairsScene (Number) - Successfully created item
+2026-01-21 16:56:45,294 - INFO - [API] Created new item: BasementStairsTop
+2026-01-21 16:56:45,294 - INFO - [ITEM] Created: BasementStairsTop (Switch) - Successfully created item
+2026-01-21 16:56:45,295 - INFO - [API] Created new item: LaundryRoom
+2026-01-21 16:56:45,296 - INFO - [ITEM] Created: LaundryRoom (Switch) - Successfully created item
+2026-01-21 16:56:45,298 - INFO - [API] Created new item: WashingMachineEnergyW
+2026-01-21 16:56:45,298 - INFO - [ITEM] Created: WashingMachineEnergyW (Number) - Successfully created item
+2026-01-21 16:56:45,300 - INFO - [API] Created new item: WashingMachineEnergyA
+2026-01-21 16:56:45,300 - INFO - [ITEM] Created: WashingMachineEnergyA (Number) - Successfully created item
+2026-01-21 16:56:45,302 - INFO - [API] Created new item: Powder_Room
+2026-01-21 16:56:45,302 - INFO - [ITEM] Created: Powder_Room (Dimmer) - Successfully created item
+2026-01-21 16:56:45,304 - INFO - [API] Created new item: Powder_Room_Sconce
+2026-01-21 16:56:45,304 - INFO - [ITEM] Created: Powder_Room_Sconce (Dimmer) - Successfully created item
+2026-01-21 16:56:45,306 - INFO - [API] Updated existing item: DebugSwitch
+2026-01-21 16:56:45,306 - INFO - [ITEM] Updated: DebugSwitch (Switch) - Successfully updated item
+2026-01-21 16:56:45,308 - INFO - [API] Created new item: Outside_Lights_Fast
+2026-01-21 16:56:45,308 - INFO - [ITEM] Created: Outside_Lights_Fast (Switch) - Successfully created item
+2026-01-21 16:56:45,311 - INFO - [API] Updated existing item: DebugSwitch
+2026-01-21 16:56:45,311 - INFO - [ITEM] Updated: DebugSwitch (Switch) - Successfully updated item
+2026-01-21 16:56:45,313 - INFO - [API] Updated existing item: Outside_Lights
+2026-01-21 16:56:45,314 - INFO - [ITEM] Updated: Outside_Lights (Switch) - Successfully updated item
+2026-01-21 16:56:45,316 - INFO - [API] Created new item: frontdoorB
+2026-01-21 16:56:45,316 - INFO - [ITEM] Created: frontdoorB (Switch) - Successfully created item
+2026-01-21 16:56:45,318 - INFO - [API] Created new item: SchoolMorning
+2026-01-21 16:56:45,318 - INFO - [ITEM] Created: SchoolMorning (Switch) - Successfully created item
+2026-01-21 16:56:45,320 - INFO - [API] Updated existing item: DebugSwitch
+2026-01-21 16:56:45,321 - INFO - [ITEM] Updated: DebugSwitch (Switch) - Successfully updated item
+2026-01-21 16:56:45,323 - INFO - [API] Updated existing item: PowderRoomFoyer
+2026-01-21 16:56:45,323 - INFO - [ITEM] Updated: PowderRoomFoyer (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,325 - INFO - [API] Created new item: Upstairs_Hallway
+2026-01-21 16:56:45,325 - INFO - [ITEM] Created: Upstairs_Hallway (Dimmer) - Successfully created item
+2026-01-21 16:56:45,327 - INFO - [API] Updated existing item: MainFloorHallway
+2026-01-21 16:56:45,327 - INFO - [ITEM] Updated: MainFloorHallway (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,329 - INFO - [API] Created new item: Master_Light
+2026-01-21 16:56:45,330 - INFO - [ITEM] Created: Master_Light (Dimmer) - Successfully created item
+2026-01-21 16:56:45,332 - INFO - [API] Created new item: StartingWork
+2026-01-21 16:56:45,332 - INFO - [ITEM] Created: StartingWork (Switch) - Successfully created item
+2026-01-21 16:56:45,334 - INFO - [API] Created new item: GroundFloor
+2026-01-21 16:56:45,334 - INFO - [ITEM] Created: GroundFloor (Switch) - Successfully created item
+2026-01-21 16:56:45,336 - INFO - [API] Created new item: BasementRoom
+2026-01-21 16:56:45,337 - INFO - [ITEM] Created: BasementRoom (Switch) - Successfully created item
+2026-01-21 16:56:45,338 - INFO - [API] Created new item: Upstairs
+2026-01-21 16:56:45,338 - INFO - [ITEM] Created: Upstairs (Switch) - Successfully created item
+2026-01-21 16:56:45,340 - INFO - [API] Updated existing item: GarageLight
+2026-01-21 16:56:45,341 - INFO - [ITEM] Updated: GarageLight (Switch) - Successfully updated item
+2026-01-21 16:56:45,342 - INFO - [API] Updated existing item: Bedtime
+2026-01-21 16:56:45,342 - INFO - [ITEM] Updated: Bedtime (Switch) - Successfully updated item
+2026-01-21 16:56:45,345 - INFO - [API] Created new item: Basement
+2026-01-21 16:56:45,345 - INFO - [ITEM] Created: Basement (Switch) - Successfully created item
+2026-01-21 16:56:45,347 - INFO - [API] Created new item: Master_Mike
+2026-01-21 16:56:45,347 - INFO - [ITEM] Created: Master_Mike (Dimmer) - Successfully created item
+2026-01-21 16:56:45,349 - INFO - [API] Created new item: Master_Diane
+2026-01-21 16:56:45,349 - INFO - [ITEM] Created: Master_Diane (Dimmer) - Successfully created item
+2026-01-21 16:56:45,351 - INFO - [API] Updated existing item: LaundryRoom
+2026-01-21 16:56:45,351 - INFO - [ITEM] Updated: LaundryRoom (Switch) - Successfully updated item
+2026-01-21 16:56:45,353 - INFO - [API] Updated existing item: BasementStairsTop
+2026-01-21 16:56:45,354 - INFO - [ITEM] Updated: BasementStairsTop (Switch) - Successfully updated item
+2026-01-21 16:56:45,355 - INFO - [API] Created new item: Playroom
+2026-01-21 16:56:45,356 - INFO - [ITEM] Created: Playroom (Switch) - Successfully created item
+2026-01-21 16:56:45,357 - INFO - [API] Created new item: LivingRoomLamps
+2026-01-21 16:56:45,358 - INFO - [ITEM] Created: LivingRoomLamps (Switch) - Successfully created item
+2026-01-21 16:56:45,360 - INFO - [API] Updated existing item: Living_Room_Accent
+2026-01-21 16:56:45,361 - INFO - [ITEM] Updated: Living_Room_Accent (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,363 - INFO - [API] Created new item: MainHallway
+2026-01-21 16:56:45,363 - INFO - [ITEM] Created: MainHallway (Switch) - Successfully created item
+2026-01-21 16:56:45,365 - INFO - [API] Created new item: frontdoorE
+2026-01-21 16:56:45,366 - INFO - [ITEM] Created: frontdoorE (Switch) - Successfully created item
+2026-01-21 16:56:45,368 - INFO - [API] Created new item: Backyard
+2026-01-21 16:56:45,368 - INFO - [ITEM] Created: Backyard (Switch) - Successfully created item
+2026-01-21 16:56:45,371 - INFO - [API] Updated existing item: Landscape_Light
+2026-01-21 16:56:45,372 - INFO - [ITEM] Updated: Landscape_Light (Switch) - Successfully updated item
+2026-01-21 16:56:45,375 - INFO - [API] Created new item: Pool_Light
+2026-01-21 16:56:45,375 - INFO - [ITEM] Created: Pool_Light (Switch) - Successfully created item
+2026-01-21 16:56:45,378 - INFO - [API] Created new item: FrontDoorSensor
+2026-01-21 16:56:45,379 - INFO - [ITEM] Created: FrontDoorSensor (Contact) - Successfully created item
+2026-01-21 16:56:45,382 - INFO - [API] Updated existing item: Echo_Playroom_TTS
+2026-01-21 16:56:45,383 - INFO - [ITEM] Updated: Echo_Playroom_TTS (String) - Successfully updated item
+2026-01-21 16:56:45,386 - INFO - [API] Created new item: Pool_Request_Status
+2026-01-21 16:56:45,387 - INFO - [ITEM] Created: Pool_Request_Status (Switch) - Successfully created item
+2026-01-21 16:56:45,389 - INFO - [API] Updated existing item: Pool_Light
+2026-01-21 16:56:45,390 - INFO - [ITEM] Updated: Pool_Light (Switch) - Successfully updated item
+2026-01-21 16:56:45,392 - INFO - [API] Updated existing item: Pool_Heater
+2026-01-21 16:56:45,392 - INFO - [ITEM] Updated: Pool_Heater (Switch) - Successfully updated item
+2026-01-21 16:56:45,394 - INFO - [API] Updated existing item: Pool_Pump
+2026-01-21 16:56:45,395 - INFO - [ITEM] Updated: Pool_Pump (Switch) - Successfully updated item
+2026-01-21 16:56:45,397 - INFO - [API] Updated existing item: Pool_Heater
+2026-01-21 16:56:45,397 - INFO - [ITEM] Updated: Pool_Heater (Switch) - Successfully updated item
+2026-01-21 16:56:45,399 - INFO - [API] Created new item: Pool_Heat_Timer
+2026-01-21 16:56:45,399 - INFO - [ITEM] Created: Pool_Heat_Timer (String) - Successfully created item
+2026-01-21 16:56:45,402 - INFO - [API] Updated existing item: Pool_Pump
+2026-01-21 16:56:45,402 - INFO - [ITEM] Updated: Pool_Pump (Number) - Successfully updated item
+2026-01-21 16:56:45,405 - INFO - [API] Updated existing item: FrontDoorSensor
+2026-01-21 16:56:45,405 - INFO - [ITEM] Updated: FrontDoorSensor (Contact) - Successfully updated item
+2026-01-21 16:56:45,407 - INFO - [API] Created new item: Laundry_Room
+2026-01-21 16:56:45,407 - INFO - [ITEM] Created: Laundry_Room (Switch) - Successfully created item
+2026-01-21 16:56:45,409 - INFO - [API] Created new item: Laundry_Room_Hallway
+2026-01-21 16:56:45,410 - INFO - [ITEM] Created: Laundry_Room_Hallway (Dimmer) - Successfully created item
+2026-01-21 16:56:45,412 - INFO - [API] Updated existing item: DebugSwitch
+2026-01-21 16:56:45,412 - INFO - [ITEM] Updated: DebugSwitch (Switch) - Successfully updated item
+2026-01-21 16:56:45,414 - INFO - [API] Created new item: Laundry_Room_Freezer
+2026-01-21 16:56:45,414 - INFO - [ITEM] Created: Laundry_Room_Freezer (Dimmer) - Successfully created item
+2026-01-21 16:56:45,416 - INFO - [API] Updated existing item: DebugSwitch
+2026-01-21 16:56:45,417 - INFO - [ITEM] Updated: DebugSwitch (Switch) - Successfully updated item
+2026-01-21 16:56:45,420 - INFO - [API] Created new item: Echo_Office_TTS
+2026-01-21 16:56:45,420 - INFO - [ITEM] Created: Echo_Office_TTS (String) - Successfully created item
+2026-01-21 16:56:45,422 - INFO - [API] Created new item: SunsetTime
+2026-01-21 16:56:45,422 - INFO - [ITEM] Created: SunsetTime (DateTime) - Successfully created item
+2026-01-21 16:56:45,424 - INFO - [API] Created new item: SunriseTime
+2026-01-21 16:56:45,424 - INFO - [ITEM] Created: SunriseTime (DateTime) - Successfully created item
+2026-01-21 16:56:45,426 - INFO - [API] Updated existing item: NightState
+2026-01-21 16:56:45,426 - INFO - [ITEM] Updated: NightState (Switch) - Successfully updated item
+2026-01-21 16:56:45,428 - INFO - [API] Created new item: Elevation
+2026-01-21 16:56:45,428 - INFO - [ITEM] Created: Elevation (Number) - Successfully created item
+2026-01-21 16:56:45,430 - INFO - [API] Updated existing item: DebugSwitch
+2026-01-21 16:56:45,430 - INFO - [ITEM] Updated: DebugSwitch (Switch) - Successfully updated item
+2026-01-21 16:56:45,432 - INFO - [API] Updated existing item: Outside_Lights
+2026-01-21 16:56:45,432 - INFO - [ITEM] Updated: Outside_Lights (Switch) - Successfully updated item
+2026-01-21 16:56:45,434 - INFO - [API] Updated existing item: TVRoomAccent
+2026-01-21 16:56:45,434 - INFO - [ITEM] Updated: TVRoomAccent (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,436 - INFO - [API] Updated existing item: Living_Room_Accent
+2026-01-21 16:56:45,436 - INFO - [ITEM] Updated: Living_Room_Accent (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,438 - INFO - [API] Updated existing item: MainFloorHallway
+2026-01-21 16:56:45,438 - INFO - [ITEM] Updated: MainFloorHallway (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,440 - INFO - [API] Updated existing item: Bookshelf
+2026-01-21 16:56:45,440 - INFO - [ITEM] Updated: Bookshelf (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,442 - INFO - [API] Updated existing item: Upstairs_Hallway
+2026-01-21 16:56:45,442 - INFO - [ITEM] Updated: Upstairs_Hallway (Dimmer) - Successfully updated item
+2026-01-21 16:56:45,444 - INFO - [API] Created new item: DiningRoom
+2026-01-21 16:56:45,445 - INFO - [ITEM] Created: DiningRoom (Switch) - Successfully created item
+2026-01-21 16:56:45,445 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 16:56:45,447 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-21 16:56:45,447 - INFO -   - mqtt: MQTT thing channels (in 1 file(s))
+2026-01-21 16:56:45,447 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 16:56:45,447 - INFO - 
+--- Installing Bindings ---
+2026-01-21 16:56:45,453 - INFO - [API] Successfully installed addon: binding-mqtt
+2026-01-21 16:56:45,454 - INFO - [BINDING] Installed: mqtt - MQTT thing channels
+2026-01-21 16:56:45,454 - INFO -   [BINDING] Success: Binding 'mqtt' installed
+2026-01-21 16:56:45,456 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 16:56:45,457 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 16:56:45,457 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 16:56:45,461 - INFO - 
+--- Creating 81 Rules ---
+2026-01-21 16:56:45,465 - INFO -   [API] Created new rule: garage_Garage_Sensor__Mike_1
+2026-01-21 16:56:45,466 - INFO - [RULE] Created: garage_Garage_Sensor__Mike_1 (Garage Sensor - Mike) - Successfully created rule
+2026-01-21 16:56:45,469 - INFO -   [API] Created new rule: garage_Garage_Sensor__Mike_closed_2
+2026-01-21 16:56:45,469 - INFO - [RULE] Created: garage_Garage_Sensor__Mike_closed_2 (Garage Sensor - Mike closed) - Successfully created rule
+2026-01-21 16:56:45,472 - INFO -   [API] Created new rule: garage_mike_garage_virtual_turned_off_3
+2026-01-21 16:56:45,472 - INFO - [RULE] Created: garage_mike_garage_virtual_turned_off_3 (mike garage virtual turned off) - Successfully created rule
+2026-01-21 16:56:45,475 - INFO -   [API] Created new rule: garage_mike_garage_virtual_turned_on_4
+2026-01-21 16:56:45,475 - INFO - [RULE] Created: garage_mike_garage_virtual_turned_on_4 (mike garage virtual turned on) - Successfully created rule
+2026-01-21 16:56:45,478 - INFO -   [API] Created new rule: garage_Garage_Sensor__Diane_5
+2026-01-21 16:56:45,478 - INFO - [RULE] Created: garage_Garage_Sensor__Diane_5 (Garage Sensor - Diane) - Successfully created rule
+2026-01-21 16:56:45,480 - INFO -   [API] Created new rule: garage_Garage_Sensor__Diane_closed_6
+2026-01-21 16:56:45,480 - INFO - [RULE] Created: garage_Garage_Sensor__Diane_closed_6 (Garage Sensor - Diane closed) - Successfully created rule
+2026-01-21 16:56:45,483 - INFO -   [API] Created new rule: garage_diane_garage_virtual_turned_off_7
+2026-01-21 16:56:45,483 - INFO - [RULE] Created: garage_diane_garage_virtual_turned_off_7 (diane garage virtual turned off) - Successfully created rule
+2026-01-21 16:56:45,486 - INFO -   [API] Created new rule: garage_diane_garage_virtual_turned_on_8
+2026-01-21 16:56:45,486 - INFO - [RULE] Created: garage_diane_garage_virtual_turned_on_8 (diane garage virtual turned on) - Successfully created rule
+2026-01-21 16:56:45,488 - INFO -   [API] Created new rule: garage_testswitchdianeon_9
+2026-01-21 16:56:45,489 - INFO - [RULE] Created: garage_testswitchdianeon_9 (test-switch-diane-on) - Successfully created rule
+2026-01-21 16:56:45,491 - INFO -   [API] Created new rule: garage_testswitchdianeoff_10
+2026-01-21 16:56:45,491 - INFO - [RULE] Created: garage_testswitchdianeoff_10 (test-switch-diane-off) - Successfully created rule
+2026-01-21 16:56:45,493 - INFO -   [API] Created new rule: garage_testswitchmikeon_11
+2026-01-21 16:56:45,494 - INFO - [RULE] Created: garage_testswitchmikeon_11 (test-switch-mike-on) - Successfully created rule
+2026-01-21 16:56:45,497 - INFO -   [API] Created new rule: garage_testswitchmikeoff_12
+2026-01-21 16:56:45,497 - INFO - [RULE] Created: garage_testswitchmikeoff_12 (test-switch-mike-off) - Successfully created rule
+2026-01-21 16:56:45,499 - INFO -   [API] Created new rule: garage_frontdoorcon_13
+2026-01-21 16:56:45,500 - INFO - [RULE] Created: garage_frontdoorcon_13 (frontdoorc-on) - Successfully created rule
+2026-01-21 16:56:45,502 - INFO -   [API] Created new rule: garage_frontdoorcoff_14
+2026-01-21 16:56:45,502 - INFO - [RULE] Created: garage_frontdoorcoff_14 (frontdoorc-off) - Successfully created rule
+2026-01-21 16:56:45,505 - INFO -   [API] Created new rule: garage_frontdoordon_15
+2026-01-21 16:56:45,505 - INFO - [RULE] Created: garage_frontdoordon_15 (frontdoord-on) - Successfully created rule
+2026-01-21 16:56:45,507 - INFO -   [API] Created new rule: garage_frontdoordoff_16
+2026-01-21 16:56:45,507 - INFO - [RULE] Created: garage_frontdoordoff_16 (frontdoord-off) - Successfully created rule
+2026-01-21 16:56:45,509 - INFO -   [API] Created new rule: garage_Mike_Garage__sync_as_needed_17
+2026-01-21 16:56:45,509 - INFO - [RULE] Created: garage_Mike_Garage__sync_as_needed_17 (Mike Garage - sync as needed) - Successfully created rule
+2026-01-21 16:56:45,512 - INFO -   [API] Created new rule: garage_Diane_Garage__sync_as_needed_18
+2026-01-21 16:56:45,512 - INFO - [RULE] Created: garage_Diane_Garage__sync_as_needed_18 (Diane Garage - sync as needed) - Successfully created rule
+2026-01-21 16:56:45,514 - INFO -   [API] Created new rule: garage_9pm_close_garages_19
+2026-01-21 16:56:45,514 - INFO - [RULE] Created: garage_9pm_close_garages_19 (9pm close garages) - Successfully created rule
+2026-01-21 16:56:45,517 - INFO -   [API] Created new rule: landscape_Landscape_Lights_off_during_day_1
+2026-01-21 16:56:45,517 - INFO - [RULE] Created: landscape_Landscape_Lights_off_during_day_1 (Landscape Lights off during day) - Successfully created rule
+2026-01-21 16:56:45,519 - INFO -   [API] Created new rule: masterfan_homekit_sync__master_fan__virtual_to_real_on_1
+2026-01-21 16:56:45,520 - INFO - [RULE] Created: masterfan_homekit_sync__master_fan__virtual_to_real_on_1 (homekit sync - master fan - virtual to real on) - Successfully created rule
+2026-01-21 16:56:45,523 - INFO -   [API] Created new rule: masterfan_homekit_sync__master_fan__virtual_to_real_off_2
+2026-01-21 16:56:45,523 - INFO - [RULE] Created: masterfan_homekit_sync__master_fan__virtual_to_real_off_2 (homekit sync - master fan - virtual to real off) - Successfully created rule
+2026-01-21 16:56:45,525 - INFO -   [API] Created new rule: masterfan_homekit_sync__master_fan__real_to_virtual_on_3
+2026-01-21 16:56:45,526 - INFO - [RULE] Created: masterfan_homekit_sync__master_fan__real_to_virtual_on_3 (homekit sync - master fan - real to virtual on) - Successfully created rule
+2026-01-21 16:56:45,528 - INFO -   [API] Created new rule: masterfan_homekit_sync__master_fan__real_to_virtual_off_4
+2026-01-21 16:56:45,528 - INFO - [RULE] Created: masterfan_homekit_sync__master_fan__real_to_virtual_off_4 (homekit sync - master fan - real to virtual off) - Successfully created rule
+2026-01-21 16:56:45,530 - INFO -   [API] Created new rule: xmas_Christmas_Lights___off_1
+2026-01-21 16:56:45,531 - INFO - [RULE] Created: xmas_Christmas_Lights___off_1 (Christmas Lights  - off) - Successfully created rule
+2026-01-21 16:56:45,533 - INFO -   [API] Created new rule: xmas_Christmas_Lights__on_2
+2026-01-21 16:56:45,534 - INFO - [RULE] Created: xmas_Christmas_Lights__on_2 (Christmas Lights - on) - Successfully created rule
+2026-01-21 16:56:45,536 - INFO -   [API] Created new rule: awning_close_awning_1
+2026-01-21 16:56:45,537 - INFO - [RULE] Created: awning_close_awning_1 (close awning) - Successfully created rule
+2026-01-21 16:56:45,539 - INFO -   [API] Created new rule: awning_homekit_sync__out_2
+2026-01-21 16:56:45,540 - INFO - [RULE] Created: awning_homekit_sync__out_2 (homekit sync - out) - Successfully created rule
+2026-01-21 16:56:45,542 - INFO -   [API] Created new rule: awning_homekit_sync__in_3
+2026-01-21 16:56:45,542 - INFO - [RULE] Created: awning_homekit_sync__in_3 (homekit sync - in) - Successfully created rule
+2026-01-21 16:56:45,545 - INFO -   [API] Created new rule: trigger_Outside_lights__off_1
+2026-01-21 16:56:45,546 - INFO - [RULE] Created: trigger_Outside_lights__off_1 (Outside lights - off) - Successfully created rule
+2026-01-21 16:56:45,549 - INFO -   [API] Created new rule: trigger_pool_heater__off_2
+2026-01-21 16:56:45,550 - INFO - [RULE] Created: trigger_pool_heater__off_2 (pool heater - off) - Successfully created rule
+2026-01-21 16:56:45,552 - INFO -   [API] Created new rule: trigger_1159pm_Off_3
+2026-01-21 16:56:45,553 - INFO - [RULE] Created: trigger_1159pm_Off_3 (11:59pm Off) - Successfully created rule
+2026-01-21 16:56:45,555 - INFO -   [API] Created new rule: trigger_11pm_Off_4
+2026-01-21 16:56:45,556 - INFO - [RULE] Created: trigger_11pm_Off_4 (11pm Off) - Successfully created rule
+2026-01-21 16:56:45,559 - INFO -   [API] Created new rule: trigger_1030pm_off_5
+2026-01-21 16:56:45,559 - INFO - [RULE] Created: trigger_1030pm_off_5 (10:30pm off) - Successfully created rule
+2026-01-21 16:56:45,562 - INFO -   [API] Created new rule: trigger_730am_Off_6
+2026-01-21 16:56:45,562 - INFO - [RULE] Created: trigger_730am_Off_6 (7:30am Off) - Successfully created rule
+2026-01-21 16:56:45,564 - INFO -   [API] Created new rule: trigger_bathroom_Foyer__Summer_7
+2026-01-21 16:56:45,565 - INFO - [RULE] Created: trigger_bathroom_Foyer__Summer_7 (bathroom Foyer - Summer) - Successfully created rule
+2026-01-21 16:56:45,567 - INFO -   [API] Created new rule: trigger_bathroom_Foyer__Winter_8
+2026-01-21 16:56:45,568 - INFO - [RULE] Created: trigger_bathroom_Foyer__Winter_8 (bathroom Foyer - Winter) - Successfully created rule
+2026-01-21 16:56:45,570 - INFO -   [API] Created new rule: trigger_Landscape_light_On_9
+2026-01-21 16:56:45,571 - INFO - [RULE] Created: trigger_Landscape_light_On_9 (Landscape light On) - Successfully created rule
+2026-01-21 16:56:45,573 - INFO -   [API] Created new rule: trigger_sync_living_room_lamps_10
+2026-01-21 16:56:45,574 - INFO - [RULE] Created: trigger_sync_living_room_lamps_10 (sync living room lamps) - Successfully created rule
+2026-01-21 16:56:45,576 - INFO -   [API] Created new rule: trigger_pool_heater_notify_11
+2026-01-21 16:56:45,576 - INFO - [RULE] Created: trigger_pool_heater_notify_11 (pool heater notify) - Successfully created rule
+2026-01-21 16:56:45,579 - INFO -   [API] Created new rule: trigger_TV_Room_all_on_12
+2026-01-21 16:56:45,579 - INFO - [RULE] Created: trigger_TV_Room_all_on_12 (TV Room all on) - Successfully created rule
+2026-01-21 16:56:45,581 - INFO -   [API] Created new rule: trigger_TV_Room_full_bright_13
+2026-01-21 16:56:45,582 - INFO - [RULE] Created: trigger_TV_Room_full_bright_13 (TV Room full bright) - Successfully created rule
+2026-01-21 16:56:45,584 - INFO -   [API] Created new rule: trigger_TV_Room_all_off_14
+2026-01-21 16:56:45,584 - INFO - [RULE] Created: trigger_TV_Room_all_off_14 (TV Room all off) - Successfully created rule
+2026-01-21 16:56:45,587 - INFO -   [API] Created new rule: trigger_Going_to_bed__3_clicks_15
+2026-01-21 16:56:45,587 - INFO - [RULE] Created: trigger_Going_to_bed__3_clicks_15 (Going to bed - 3 clicks) - Successfully created rule
+2026-01-21 16:56:45,590 - INFO -   [API] Created new rule: trigger_Basement_Stairs_Command_Button_16
+2026-01-21 16:56:45,590 - INFO - [RULE] Created: trigger_Basement_Stairs_Command_Button_16 (Basement Stairs Command Button) - Successfully created rule
+2026-01-21 16:56:45,593 - INFO -   [API] Created new rule: trigger_Basement_Stairs_2x_down_17
+2026-01-21 16:56:45,593 - INFO - [RULE] Created: trigger_Basement_Stairs_2x_down_17 (Basement Stairs 2x down) - Successfully created rule
+2026-01-21 16:56:45,595 - INFO -   [API] Created new rule: trigger_Basement_Stairs_2x_up_18
+2026-01-21 16:56:45,595 - INFO - [RULE] Created: trigger_Basement_Stairs_2x_up_18 (Basement Stairs 2x up) - Successfully created rule
+2026-01-21 16:56:45,597 - INFO -   [API] Created new rule: washingmachine_WashingMachine_cycle_complete_1
+2026-01-21 16:56:45,598 - INFO - [RULE] Created: washingmachine_WashingMachine_cycle_complete_1 (WashingMachine cycle complete) - Successfully created rule
+2026-01-21 16:56:45,600 - INFO -   [API] Created new rule: washingmachine_WashingMachine_cycle_finished_2
+2026-01-21 16:56:45,600 - INFO - [RULE] Created: washingmachine_WashingMachine_cycle_finished_2 (WashingMachine cycle finished) - Successfully created rule
+2026-01-21 16:56:45,603 - INFO -   [API] Created new rule: powderroom_set_timer_for_powder_room_1
+2026-01-21 16:56:45,603 - INFO - [RULE] Created: powderroom_set_timer_for_powder_room_1 (set timer for powder room) - Successfully created rule
+2026-01-21 16:56:45,606 - INFO -   [API] Created new rule: powderroom_cancel_powder_room_timer_if_running_2
+2026-01-21 16:56:45,606 - INFO - [RULE] Created: powderroom_cancel_powder_room_timer_if_running_2 (cancel powder room timer if running) - Successfully created rule
+2026-01-21 16:56:45,609 - INFO -   [API] Created new rule: outside_Outside_lights_15_min_timer_1
+2026-01-21 16:56:45,609 - INFO - [RULE] Created: outside_Outside_lights_15_min_timer_1 (Outside lights 15 min timer) - Successfully created rule
+2026-01-21 16:56:45,612 - INFO -   [API] Created new rule: virtual_School_day_moring_scene_rule_1
+2026-01-21 16:56:45,612 - INFO - [RULE] Created: virtual_School_day_moring_scene_rule_1 (School day moring scene rule) - Successfully created rule
+2026-01-21 16:56:45,622 - INFO -   [API] Created new rule: virtual_Starting_Work_Rule_2
+2026-01-21 16:56:45,623 - INFO - [RULE] Created: virtual_Starting_Work_Rule_2 (Starting Work Rule) - Successfully created rule
+2026-01-21 16:56:45,628 - INFO -   [API] Created new rule: virtual_Bedtime_Rule_3
+2026-01-21 16:56:45,629 - INFO - [RULE] Created: virtual_Bedtime_Rule_3 (Bedtime Rule) - Successfully created rule
+2026-01-21 16:56:45,634 - INFO -   [API] Created new rule: virtual_Basement_Off_4
+2026-01-21 16:56:45,635 - INFO - [RULE] Created: virtual_Basement_Off_4 (Basement Off) - Successfully created rule
+2026-01-21 16:56:45,639 - INFO -   [API] Created new rule: virtual_Playroom_lights_on_5
+2026-01-21 16:56:45,639 - INFO - [RULE] Created: virtual_Playroom_lights_on_5 (Playroom lights on) - Successfully created rule
+2026-01-21 16:56:45,646 - INFO -   [API] Created new rule: virtual_Playroom_lights_off_6
+2026-01-21 16:56:45,647 - INFO - [RULE] Created: virtual_Playroom_lights_off_6 (Playroom lights off) - Successfully created rule
+2026-01-21 16:56:45,650 - INFO -   [API] Created new rule: virtual_Hallway_lights_on_7
+2026-01-21 16:56:45,651 - INFO - [RULE] Created: virtual_Hallway_lights_on_7 (Hallway lights on) - Successfully created rule
+2026-01-21 16:56:45,653 - INFO -   [API] Created new rule: virtual_Hallway_lights_off_8
+2026-01-21 16:56:45,653 - INFO - [RULE] Created: virtual_Hallway_lights_off_8 (Hallway lights off) - Successfully created rule
+2026-01-21 16:56:45,655 - INFO -   [API] Created new rule: virtual_Front_Door_E_ON__all_off_9
+2026-01-21 16:56:45,656 - INFO - [RULE] Created: virtual_Front_Door_E_ON__all_off_9 (Front Door E ON - all off) - Successfully created rule
+2026-01-21 16:56:45,658 - INFO -   [API] Created new rule: virtual_Backyard_lights_on_10
+2026-01-21 16:56:45,658 - INFO - [RULE] Created: virtual_Backyard_lights_on_10 (Backyard lights on) - Successfully created rule
+2026-01-21 16:56:45,660 - INFO -   [API] Created new rule: virtual_Backyard_lights_off_11
+2026-01-21 16:56:45,660 - INFO - [RULE] Created: virtual_Backyard_lights_off_11 (Backyard lights off) - Successfully created rule
+2026-01-21 16:56:45,662 - INFO -   [API] Created new rule: amazon_front_door_open_1
+2026-01-21 16:56:45,663 - INFO - [RULE] Created: amazon_front_door_open_1 (front door open) - Successfully created rule
+2026-01-21 16:56:45,665 - INFO -   [API] Created new rule: amazon_front_door_closed_2
+2026-01-21 16:56:45,665 - INFO - [RULE] Created: amazon_front_door_closed_2 (front door closed) - Successfully created rule
+2026-01-21 16:56:45,667 - INFO -   [API] Created new rule: poolstatus_Pool_Status_Rule_1
+2026-01-21 16:56:45,668 - INFO - [RULE] Created: poolstatus_Pool_Status_Rule_1 (Pool Status Rule) - Successfully created rule
+2026-01-21 16:56:45,670 - INFO -   [API] Created new rule: poolHeaterTimer_CaptureHeaterStateChangedToOff_1
+2026-01-21 16:56:45,670 - INFO - [RULE] Created: poolHeaterTimer_CaptureHeaterStateChangedToOff_1 (CaptureHeaterStateChangedToOff) - Successfully created rule
+2026-01-21 16:56:45,673 - INFO -   [API] Created new rule: poolHeaterTimer_HeaterTimer_2
+2026-01-21 16:56:45,673 - INFO - [RULE] Created: poolHeaterTimer_HeaterTimer_2 (HeaterTimer) - Successfully created rule
+2026-01-21 16:56:45,675 - INFO -   [API] Created new rule: door_Front_Door_Open_1
+2026-01-21 16:56:45,676 - INFO - [RULE] Created: door_Front_Door_Open_1 (Front Door Open) - Successfully created rule
+2026-01-21 16:56:45,678 - INFO -   [API] Created new rule: laundryroom_set_timer_for_laundry_room_1
+2026-01-21 16:56:45,678 - INFO - [RULE] Created: laundryroom_set_timer_for_laundry_room_1 (set timer for laundry room) - Successfully created rule
+2026-01-21 16:56:45,681 - INFO -   [API] Created new rule: laundryroom_cancel_laundry_timer_if_running_2
+2026-01-21 16:56:45,682 - INFO - [RULE] Created: laundryroom_cancel_laundry_timer_if_running_2 (cancel laundry timer if running) - Successfully created rule
+2026-01-21 16:56:45,684 - INFO -   [API] Created new rule: laundryroom_set_timer_for_freezer_room_3
+2026-01-21 16:56:45,685 - INFO - [RULE] Created: laundryroom_set_timer_for_freezer_room_3 (set timer for freezer room) - Successfully created rule
+2026-01-21 16:56:45,688 - INFO -   [API] Created new rule: laundryroom_cancel_freezer_timer_if_running_4
+2026-01-21 16:56:45,688 - INFO - [RULE] Created: laundryroom_cancel_freezer_timer_if_running_4 (cancel freezer timer if running) - Successfully created rule
+2026-01-21 16:56:45,690 - INFO -   [API] Created new rule: debug_DebugEnabled_1
+2026-01-21 16:56:45,691 - INFO - [RULE] Created: debug_DebugEnabled_1 (DebugEnabled) - Successfully created rule
+2026-01-21 16:56:45,693 - INFO -   [API] Created new rule: debug_DebugDisabled_2
+2026-01-21 16:56:45,694 - INFO - [RULE] Created: debug_DebugDisabled_2 (DebugDisabled) - Successfully created rule
+2026-01-21 16:56:45,696 - INFO -   [API] Created new rule: astro_OpenHAB_system_started__astro_1
+2026-01-21 16:56:45,697 - INFO - [RULE] Created: astro_OpenHAB_system_started__astro_1 (OpenHAB system started - astro) - Successfully created rule
+2026-01-21 16:56:45,699 - INFO -   [API] Created new rule: astro_Update_NightState_2
+2026-01-21 16:56:45,700 - INFO - [RULE] Created: astro_Update_NightState_2 (Update NightState) - Successfully created rule
+2026-01-21 16:56:45,702 - INFO -   [API] Created new rule: astro_sunrise_3
+2026-01-21 16:56:45,703 - INFO - [RULE] Created: astro_sunrise_3 (sunrise) - Successfully created rule
+2026-01-21 16:56:45,705 - INFO -   [API] Created new rule: astro_Civil_Dawn_4
+2026-01-21 16:56:45,706 - INFO - [RULE] Created: astro_Civil_Dawn_4 (Civil Dawn) - Successfully created rule
+2026-01-21 16:56:45,708 - INFO -   [API] Created new rule: astro_sunset_5
+2026-01-21 16:56:45,708 - INFO - [RULE] Created: astro_sunset_5 (sunset) - Successfully created rule
+2026-01-21 16:56:45,710 - INFO -   [API] Created new rule: astro_Civil_Dusk_6
+2026-01-21 16:56:45,710 - INFO - [RULE] Created: astro_Civil_Dusk_6 (Civil Dusk) - Successfully created rule
+2026-01-21 16:56:45,710 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 16:56:45,710 - INFO - Execution completed at 2026-01-21 16:56:45.710953
+2026-01-21 16:56:45,711 - INFO - Total duration: 16.74 seconds
+2026-01-21 16:56:45,711 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 16:56:45,711 - INFO - Items Created: 75
+2026-01-21 16:56:45,711 - INFO - Items Updated: 33
+2026-01-21 16:56:45,711 - INFO - Rules Created: 81
+2026-01-21 16:56:45,711 - INFO - Rules Skipped: 0
+2026-01-21 16:56:45,711 - INFO - Bindings Installed: 2
+2026-01-21 16:56:45,712 - INFO - Bindings Failed: 0
+2026-01-21 16:56:45,712 - INFO - Bindings Not Installable: 0
+2026-01-21 16:56:45,712 - INFO - Errors: 69
+2026-01-21 16:56:45,712 - INFO - Success Rate: 63.87%
+2026-01-21 16:56:45,712 - INFO - 
+All logs saved to: shared_data/20260121_165628_gemini_fully_v5
+2026-01-21 16:56:45,712 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_165628_gemini_fully_v5/complete.txt

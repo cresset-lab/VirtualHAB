@@ -1,0 +1,86 @@
+2026-01-21 05:20:08,477 - INFO - Execution started at 2026-01-21 05:20:08.476977
+2026-01-21 05:20:08,477 - INFO - Output directory: shared_data/20260121_052008_gemini_brickdc
+2026-01-21 05:20:08,478 - INFO - Output directory: shared_data/20260121_052008_gemini_brickdc
+2026-01-21 05:20:08,478 - INFO - === Experiment Configuration ===
+2026-01-21 05:20:08,478 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 05:20:08,478 - INFO - USE_GEMINI: True
+2026-01-21 05:20:08,479 - INFO - ================================
+2026-01-21 05:20:08,479 - INFO - Waiting for OpenHAB to start...
+2026-01-21 05:20:08,479 - INFO - Waiting for OpenHAB to start...
+2026-01-21 05:20:08,493 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:20:11,495 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:20:14,497 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:20:17,577 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:20:20,584 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:20:23,623 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:26,642 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:29,651 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:32,675 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:35,695 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:38,702 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:41,717 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:44,761 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:47,779 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:50,806 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:53,817 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:56,833 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:20:59,847 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:21:02,869 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:21:05,895 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:21:08,907 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 05:21:08,909 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 05:21:08,909 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 05:21:08,909 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 05:21:08,910 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 05:21:08,963 - INFO - [API] Fetched all rules successfully.
+2026-01-21 05:21:08,964 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 05:21:08,974 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 05:21:08,974 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 05:21:08,974 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 05:21:08,974 - INFO - 
+--- Deleting All Items ---
+2026-01-21 05:21:08,978 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:21:08,978 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 05:21:08,978 - INFO - No items to delete.
+2026-01-21 05:21:08,978 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 05:21:08,978 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 05:21:08,978 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 05:21:09,737 - INFO - [Extraction Complete] Found 2 items
+2026-01-21 05:21:09,738 - INFO - 
+--- Creating 2 Items ---
+2026-01-21 05:21:09,780 - INFO - [API] Created new item: RULEDIMMER
+2026-01-21 05:21:09,781 - INFO - [ITEM] Created: RULEDIMMER (Switch) - Successfully created item
+2026-01-21 05:21:09,785 - INFO - [API] Created new item: DIMMERPERCENT
+2026-01-21 05:21:09,786 - INFO - [ITEM] Created: DIMMERPERCENT (Dimmer) - Successfully created item
+2026-01-21 05:21:09,786 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 05:21:09,786 - INFO - No bindings found in rules dataset
+2026-01-21 05:21:09,787 - INFO - 
+--- Creating 2 Rules ---
+2026-01-21 05:21:09,801 - INFO -   [API] Created new rule: tf_percentdimmer_1
+2026-01-21 05:21:09,802 - INFO - [RULE] Created: tf_percentdimmer_1 (percentdimmer) - Successfully created rule
+2026-01-21 05:21:09,806 - INFO -   [API] Created new rule: tf_percentdimmerdecrease_2
+2026-01-21 05:21:09,807 - INFO - [RULE] Created: tf_percentdimmerdecrease_2 (percentdimmerdecrease) - Successfully created rule
+2026-01-21 05:21:09,807 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 05:21:09,807 - INFO - Execution completed at 2026-01-21 05:21:09.807733
+2026-01-21 05:21:09,807 - INFO - Total duration: 61.33 seconds
+2026-01-21 05:21:09,808 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 05:21:09,808 - INFO - Items Created: 2
+2026-01-21 05:21:09,808 - INFO - Items Updated: 0
+2026-01-21 05:21:09,808 - INFO - Rules Created: 2
+2026-01-21 05:21:09,808 - INFO - Rules Skipped: 0
+2026-01-21 05:21:09,808 - INFO - Bindings Installed: 0
+2026-01-21 05:21:09,808 - INFO - Bindings Failed: 0
+2026-01-21 05:21:09,808 - INFO - Bindings Not Installable: 0
+2026-01-21 05:21:09,808 - INFO - Errors: 2
+2026-01-21 05:21:09,808 - INFO - Success Rate: 50.00%
+2026-01-21 05:21:09,808 - INFO - 
+All logs saved to: shared_data/20260121_052008_gemini_brickdc
+2026-01-21 05:21:09,809 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_052008_gemini_brickdc/complete.txt

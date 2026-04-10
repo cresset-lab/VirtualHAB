@@ -1,0 +1,488 @@
+sitemap Wohnung label="Wohnung" 
+{
+	// Webview url="/weather?locationId=ehningen&layout=example&iconset=flat_colorful" height=3
+	Frame label="Logbuch" {
+		Webview url="/static/visualization/Book4.html?Days=2&PresenceGroup=Personen&WindowGroup=ContactSensors&BatteryGroup=BatteryStatus" height=5
+	}
+
+// Im Winter nicht noetig:
+//	Frame label="Luftfeuchtigkeit" {
+//		Webview url="/static/visualization/Chart.html?Item=MS_Humid" height=5		
+//	}
+
+	//Frame label="Lueftungen" {
+		// Kein Auto-Update möglich:: 
+	//	Webview url="/static/visualization/Lueftungen.html?Group=Init" height=7	
+	//}
+
+	// Frame label="Gauge" {
+	// 	// Kein Auto-Update möglich:: 
+	// 	Webview url="/static/visualization/WPMeters.html?Item=WP_Universal_Power" height=7		
+	// }
+	
+	Frame label="Wetter" {
+		
+		Text item=owmSummaryToday icon="weatherug" {
+
+			Frame label="Heute" {
+				Text item=owmSummaryToday icon="weatherug"
+				Text item=owmTemperatureToday icon="temperature2"
+				Text item=owmTemperatureCurrent icon="temperature2"
+				Text item=owmTempMinToday icon="temperature_min_max"
+				Text item=owmTempMaxToday icon="temperature_min_max"
+				Text item=owmRainfallToday icon="water"
+				Text item=owmSnowToday icon="snow"
+				Text item=owmWindSpeedToday icon="wind"
+			}
+			
+			Frame label="Informationen" {
+				Text item=owmObservation
+			}
+		}
+	}
+
+	
+	
+	Frame label="Generelles" {
+		Switch item=OperationMode mappings=[1=Standard,2="At Home",3=Away] icon="scene"
+		
+		// Aktuell nicht benötigt
+		//Text label="Auto-Dimmer" {
+		//	Switch item=Dimmer_Maria
+		//	Switch item=Dimmer_Schlafzimmer
+		//	Switch item=Dimmer_Sofa
+		//	Slider item=Dimmer_Duration
+		//}
+
+		// Noch befuellt?? : NEIN (Feb. 2020)
+		// TODO: Remove items!
+		//Text item=Health icon="health" {
+		//	Text item=HealthDetails icon="info2"
+		//}
+
+		Switch item=MAN_AlarmMode icon="alarm"
+		Switch item=NightMode icon="moon3"
+		Text item=iPhone_Joerg icon="presence"
+		Text item=iPhone_Julia icon="presence"
+		Group item=Personen label="Anwesende [%d]" {
+			Frame label="Logbuch" {
+				Webview url="/static/visualization/Logging.html?Group=Personen" height=10
+			}
+		}
+
+		Group item=gLastUpdated label="Letzte Updates" icon="clock"
+
+/*
+		Text label="Ferbedienung" icon="remote" {
+			Frame label="Fernseher" {
+				Switch item=RM3 label="TV Power []" icon="screen" mappings=[TV_POWER="ON", TV_POWER="OFF"]
+				Switch item=RM3 label="TV Volume []" icon="screen" mappings=[TV_VOLUME_PLUS="+", TV_VOLUME_MINUS="-"]
+				Switch item=RM3 label="TV Source []" icon="screen" mappings=[TV_SOURCE="Source"]
+				Switch item=RM3 label="TV Navigation []" icon="screen" mappings=[TV_NAV_UP="UP", TV_NAV_DOWN="DOWN", TV_NAV_OK="OK"]
+			}
+			Frame label="AV Receiver" {
+				Switch item=RM3 label="AVR Power []" icon="receiver" mappings=[AV_POWER="ON", AV_POWER="OFF"]
+				Switch item=RM3 label="AVR Volume []" icon="receiver" mappings=[AV_VOLUME_PLUS="+", AV_VOLUME_MINUS="-"]
+				Switch item=RM3 label="AVR Input []" icon="receiver" mappings=[AV_INPUT_TV="TV", AV_INPUT_BD="BD"]
+			}
+
+			Frame label="Küchen LED" {
+				Switch item=RM3 label="LED Power []" icon="colorwheel" mappings=[LED_KITCHEN_ON="ON", LED_KITCHEN_OFF="OFF"]
+				Switch item=RM3 label="LED Color []" icon="color" mappings=[LED_KITCHEN_RED="Rot", LED_KITCHEN_GREEN="Grün", LED_KITCHEN_BLUE="Blau", LED_KITCHEN_WHITE="Weiß"]
+				Switch item=RM3 label="LED Intensity []" icon="light" mappings=[LED_KITCHEN_PLUS="+", LED_KITCHEN_MINUS="-"]
+				
+			}
+		}
+*/
+
+		Group item=gReceiverDenonAVR label="AV Receiver" icon="receiver" {
+			Default   item=denon_avr_power
+			Default   item=denon_avr_mute	visibility=[denon_avr_power==ON]
+			Setpoint  item=denon_avr_volume	label="Volume [%.1f]" minValue=0 maxValue=40 step=0.5  visibility=[denon_avr_power==ON]
+			Selection item=denon_avr_input	visibility=[denon_avr_power==ON]
+		}
+
+		Group item=FritzBox label="Fritz!Box" icon="network" {
+			Text item=fboxUptime label="FitzBox Uptime [%d d]"
+			Switch item=fboxWifi24
+			Switch item=fboxWifi50
+			Switch item=fboxGuestWifi
+			Switch item=fboxDslEnable
+			Text item=fboxWanPppConnStatus
+			Text item=fboxPppUptime label="PPP Uptime [%d h]"
+			Text item=fboxWanAccesssType
+			Text item=fboxWanLinkStatus
+			Text item=fboxWanMaxDownstream label="WAN Max. Downstram [%.2f MB/s]"
+			Text item=fboxWanMaxUpstream label="WAN Max. Upstream [%.2f MB/s]"
+			Text item=fboxDslFecErrors
+			Text item=fboxDslHecErrors
+		}
+
+		Group item=gVac icon="mirobot" {
+			Switch item=actionControl mappings=[vacuum="Vacuum", pause="Pause",spot="Spot", dock="Dock"]
+			Switch item=actionFan mappings=[38="Silent", 60="Normal", 77="Power",90="Full", -1="Custom"]
+			Default item=statusBat 
+			Default item=statusArea 
+			Default item=statusTime 
+			Group  item=gVacStat
+			Group  item=gVacCons
+			Group  item=gVacDND
+			Group  item=gVacHist
+		}
+
+		Text label="Hue" icon="lightbulb" {
+			Group item=gHueLightstrip label="Hue Lightstrip TV (Zone)"
+			Group item=gHueKuechenschrank label="Hue Küchenschrank"
+			Group item=gHueZoneKorridor label="Hue Zone: Vorderer Flur (Zone)" 
+			Group item=gHueZoneSofa label="Hue Zone: Sofa (Zone)" 
+			Group item=gHueEsstisch label="Hue: Esstisch" 
+			Group item=gHueKueche label="Hue: Küche" 
+			Group item=gHueEingang label="Hue: Eingang" 
+			Group item=gHueMaria label="Hue: Maria" 
+		}
+
+		Text item=LastMovementOverall icon="motion" {
+			Text item=MS_Motion icon="motion"
+			Text item=MS_Motion_LastMovement icon="clock"
+			Text item=DCH_BM_Motion icon="motion"
+			Text item=DCH_BM_Motion_LastMovement icon="clock"
+			Text item=EyeMotion icon="motion"
+			Text item=Eye_Motion_LastMovement icon="motion"
+			// TODO: Woanders unterbringen! -> 
+			//Group item=gEye
+		}
+		Text label="Gruppen" icon="details" {
+			Group item=ContactSensors
+			Group item=BatteryStatus
+			Group item=TemperatureSensors
+			Group item=ContactSensors
+			Group item=WallPlugs
+			Group item=MotionSensors
+		}
+		
+		Text label="Details nach Räumen" icon="details" {
+			Frame label="Wassersensoren" {
+				Text item=Flood_Kitchen_Alert valuecolor=["Alarm"="red","OK"="green"] icon="water" label="Flood Kueche [%s]"
+				Text item=Flood_Kitchen_LastAlert icon="motion"
+			}
+			Frame label="Temperaturen" {
+				Text item=MS_Temp icon="temperature" label="Wohnzimmer Regal [%.1f °C]"
+				Text item=DCH_Temperatur icon="temperature" label="Wohnzimmer Terrassentür [%.1f °C]"
+				Text item=DCH_WT_Temperatur icon="temperature" label="Schlafzimmer [%.1f °C]"
+				Text item=DCH_BM_Temperatur icon="temperature" label="Flur [%.1f °C]"
+				Text item=DCH_KID_Temperatur icon="temperature" label="Maria [%.1f °C]"
+				Text item=DCH_WORK_Temperatur icon="temperature" label="Arbeitszimmer [%.1f °C]"
+				Text item=Flood_Kitchen_Temp icon="temperature" label="Flood Sensor Kueche [%.1f °C]"
+			}
+			Frame label="Fensterstatus" {
+				Text item=DCH_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="window" label="Terrassentür [MAP(OpenClosed_Window.map):%s]"
+				Text item=DCH_WT_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="window" label="Schlafzimmer [MAP(OpenClosed_Window.map):%s]"
+				Text item=DCH_KID_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="window" label="Maria [MAP(OpenClosed_Window.map):%s]"
+				Text item=DCH_WORK_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="window" label="Arbeitszimmer [MAP(OpenClosed_Window.map):%s]"
+			}
+			Frame label="Letzte Bewegung" {
+				Text item=MS_Motion_LastMovement icon="motion" 
+				Text item=DCH_BM_Motion_LastMovement icon="motion"
+				Text item=Eye_Motion_LastMovement icon="motion"
+			}
+			Frame label="Fensteröffnungen" {
+				Text item=DCH_Kontakt_LastOpen label="Wohnzimmer [%1$td.%1$tm. %1$tH:%1$tM]" icon="window-open"
+				Text item=DCH_WT_Kontakt_LastOpen label="Schlafzimmer [%1$td.%1$tm. %1$tH:%1$tM]" icon="window-open"
+				Text item=DCH_KID_Kontakt_LastOpen label="Maria [%1$td.%1$tm. %1$tH:%1$tM]" icon="window-open"
+				Text item=DCH_WORK_Kontakt_LastOpen label="Arbeitszimmer [%1$td.%1$tm. %1$tH:%1$tM]" icon="window-open"
+			}
+			Frame label="Lüftungen pro Woche" {
+				Text item=DCH_Kontakt_LueftungenProWoche label="Wohnzimmer [%d]" icon="gauge"
+				Text item=DCH_KID_Kontakt_LueftungenProWoche label="Maria [%d]" icon="gauge"
+				Text item=DCH_WT_Kontakt_LueftungenProWoche label="Schlafzimmer [%d]" icon="gauge"
+				Text item=DCH_WORK_Kontakt_LueftungenProWoche label="Arbeitszimmer [%d]" icon="gauge"
+			}
+			Frame label="Helligkeit" {
+				Text item=MS_Lumin icon="sun" label="Wohnzimmer [%.0f lux]"
+				Text item=DCH_Helligkeit icon="sun" label="Terrassentür [%.0f %%]"
+				Text item=DCH_BM_Helligkeit icon="sun" label="Flur [%.0f %%]"
+				Text item=DCH_WT_Helligkeit icon="sun" label="Schlafzimmer [%.0f %%]"
+				Text item=DCH_KID_Helligkeit icon="sun" label="Maria [%.0f %%]"
+				Text item=DCH_WORK_Helligkeit icon="sun" label="Arbeitszimmer [%.0f %%]"
+				Text item=EyeLuminance icon="sun" label="Bad [%.0f lux]"				
+			}
+			
+			Frame label="Batterien" {
+				Text item=DCH_Battery icon="battery" label="Wohnzimmer Terrassentür [%d %%]"
+				Text item=DCH_BM_Battery icon="battery" label="Flur [%d %%]"
+				Text item=DCH_KID_Battery icon="battery" label="Maria [%d %%]"
+				Text item=DCH_WT_Battery icon="battery" label="Schlafzimmer [%d %%]"
+				Text item=DCH_WORK_Battery icon="battery" label="Arbeitszimmer [%d %%]"
+				Text item=EyeBattery icon="battery" label="Bad [%d %%]"
+				Text item=Flood_Kitchen_Battery icon="battery" label="Flood Kueche [%d %%]"
+			}
+
+			Frame label="System Info" {
+				Text item=piCPULoad
+				Text item=piMemoryUsedPercent
+				Text item=piStorageUsedPercent
+			}
+		}
+		
+		Text item=OpenWindowsOverall icon="window-open" {
+			Text item=DCH_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="window" {
+				Text item=DCH_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="contact"
+				Text item=DCH_Kontakt_LastOpen
+				Text item=DCH_Kontakt_Lueftungsdauer icon="clock" valuecolor=[<10="red",<20="olive",>=20="green"]
+				Text item=DCH_Kontakt_LueftungenProWoche icon="window-open"
+				Text item=DCH_Helligkeit icon="sun"
+				Text item=DCH_Temperatur icon="temperature"
+				Text item=DCH_Battery icon="battery"
+				Chart item=DCH_Temperatur period=W refresh=3600
+				Chart item=DCH_Kontakt_Lueftungsdauer period=W refresh=3600
+			}
+			//Text item=DCH_Kontakt_OpenLast6 // nicht mehr noetig eigentlich
+			Text item=DCH_WT_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="window" {
+				Text item=DCH_WT_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="contact"
+				Text item=DCH_WT_Kontakt_LastOpen
+				Text item=DCH_WT_Kontakt_Lueftungsdauer icon="clock" valuecolor=[<10="red",<20="olive",>=20="green"]
+				Text item=DCH_WT_Kontakt_LueftungenProWoche icon="window-open"
+				Text item=DCH_WT_Helligkeit icon="sun"
+				Text item=DCH_WT_Temperatur icon="temperature"
+				Text item=DCH_WT_Battery icon="battery"
+				Chart item=DCH_WT_Temperatur period=W refresh=3600
+			}
+			Text item=DCH_KID_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="window" {
+				Text item=DCH_KID_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="contact"
+				Text item=DCH_KID_Kontakt_LastOpen
+				Text item=DCH_KID_Kontakt_Lueftungsdauer icon="clock" valuecolor=[<10="red",<20="olive",>=20="green"]
+				Text item=DCH_KID_Kontakt_LueftungenProWoche icon="window-open"
+				Text item=DCH_KID_Helligkeit icon="sun"
+				Text item=DCH_KID_Temperatur icon="temperature"
+				Text item=DCH_KID_Battery icon="battery"
+				Chart item=DCH_KID_Temperatur period=W refresh=3600
+			}
+			Text item=DCH_WORK_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="window" {
+				Text item=DCH_WORK_Kontakt valuecolor=["OPEN"="red","CLOSED"="green"] icon="contact"
+				Text item=DCH_WORK_Kontakt_LastOpen
+				Text item=DCH_WORK_Kontakt_Lueftungsdauer icon="clock" valuecolor=[<10="red",<20="olive",>=20="green"]
+				Text item=DCH_WORK_Kontakt_LueftungenProWoche icon="window-open"
+				Text item=DCH_WORK_Helligkeit icon="sun"
+				Text item=DCH_WORK_Temperatur icon="temperature"
+				Text item=DCH_WORK_Battery icon="battery"
+				Chart item=DCH_WORK_Temperatur period=W refresh=3600
+			}
+		}
+		Text label="Steckdosen" icon="wallswitch" {
+			Frame label="Kontrolle" {
+				Switch item=WallPlug_AutoOff
+			}
+			Frame label="Kaffeemaschine" {
+				Switch item=Wall_Plug label="Kaffeemaschine" icon="wallswitch"
+				Text item=Wall_Plug_Power icon="gauge"
+				Text item=Wall_Plug_Energy icon="energy4"
+				Switch item=WP_BadColor	mappings=[0=Steps_Watts, 1=Continous_Watts, 2=White, 3=Red, 4=Green, 5=Blue, 6=Yellow, 7=Cyan, 8=Magenta, 9=Off]
+				Switch item=WP_BadColorOff 	mappings=[0=Steps_Predef, 1=White, 2=Red, 3=Green, 4=Blue, 5=Yellow, 6=Cyan, 7=Magenta, 8=Off]
+			}
+			
+			Frame label="IP Kamera Wohnzimmer (automatisch)" {
+				Switch item=WP_Wohnzimmer label="IP Kamera" icon="wallswitch"
+				Text item=WP_Wohnzimmer_Power icon="gauge"
+				Text item=WP_Wohnzimmer_Energy icon="energy4"
+				Switch item=WP_WohnzimmerColor 	mappings=[0=Steps_Watts, 1=Continous_Watts, 2=White, 3=Red, 4=Green, 5=Blue, 6=Yellow, 7=Cyan, 8=Magenta, 9=Off]
+				Switch item=WP_WohnzimmerColorOff	mappings=[0=Steps_Predef, 1=White, 2=Red, 3=Green, 4=Blue, 5=Yellow, 6=Cyan, 7=Magenta, 8=Off]
+				
+			}
+			
+			Frame label="Hifi Geräte Wohnzimmer" {
+				Switch item=WP_Universal label="Hifi Geräte" icon="wallswitch"
+				Text item=WP_Universal_Power icon="gauge"
+				Text item=WP_Universal_Energy icon="energy4"
+				Switch item=WP_UniversalColor 	mappings=[0=Steps_Watts, 1=Continous_Watts, 2=White, 3=Red, 4=Green, 5=Blue, 6=Yellow, 7=Cyan, 8=Magenta, 9=Off]
+				Switch item=WP_UniversalColorOff 	mappings=[0=Steps_Predef, 1=White, 2=Red, 3=Green, 4=Blue, 5=Yellow, 6=Cyan, 7=Magenta, 8=Off]
+				Text item=WP_Universal_AutoOff_State
+			}
+
+			// Akutell nicht benoetigt
+			//Frame label="Kaffeemaschine" {
+			//	Switch item=Aussensteckdose label="Kaffeemaschine"
+			//}
+		}
+	}
+
+	Frame label="LG TV" {
+		Switch item=LG_TV_Power
+		Switch item=LG_TV_Mute
+		Text item=LG_TV_Volume
+		Switch item=LG_TV_VolDummy icon="soundvolume" label="Volume" mappings=[1="▲", 0="▼"]
+		Default item=LG_TV_Channel
+		Switch item=LG_TV_ChannelDummy icon="television" label="Channel" mappings=[1="▲", 0="▼"]
+		Default item=LG_TV_Player label="Player"
+		Default item=LG_TV_Application
+		Switch item=PlayPS4_Dummy label="Play PS4"
+	}
+	
+	/* 
+	Frame label="TRADFRI" {
+		Slider item=tradfriSofaleuchteHelligkeit label="Sofa %" icon="light"
+		Slider item=tradfriSchlafzimmerHelligkeit label="Schlafzimmer %" icon="light"
+		Slider item=tradfriMariaHelligkeit label="Maria %" icon="light"
+	}
+	
+	Frame label="Bosch Indego" {
+	    Switch item=IndegoStatus mappings=[ 1="Mow", 2="Return",3="Pause" ]
+	    Text item=IndegoStateCode label="Status"
+	}
+	 */
+	
+	Frame label="Räume" {
+		Text item=WohnzimmerHealth icon="sofa" {
+			Frame label="Admin" {
+				Switch item=PresenceDetection icon="present"
+			}
+			Frame label="Basics" {
+				Text item=WohnzimmerHealth1 icon="temperature"
+				Text item=WohnzimmerHealth2 icon="motion"
+				Text item=WohnzimmerHealth3 icon="clock"
+				Text item=DCH_Kontakt_LueftungenProWoche icon="window-open"
+				Text item=DCH_Kontakt_Lueftungsdauer icon="clock" valuecolor=[<10="red",<20="olive",>=20="green"]
+			}
+			Frame label="Hauptsensor" {
+				Text item=MS_Motion valuecolor=["OPEN"="red","CLOSED"="green"]
+				Text item=MS_Temp icon="temperature"
+				Text item=MS_Humid icon="water"
+				Text item=MS_Lumin icon="sun"
+				//Text item=MS_Battery valuecolor=[<20="red",<50="yellow",>=50="green"] icon="battery"
+				Text item=MS_Chart_Entry {
+					// Temp und Humid.
+					Switch item=MS_Chart_Period label="" mappings=[0=" 1H ",3=" 4H ",1=" 1D ",2=" 1W ",4=" M ",5=" 2M ", 6=" 4M ",7=" Y "] // M,2M,4M,Y
+					Chart item=MS_Temp period=h refresh=600 visibility=[MS_Chart_Period==0, MS_Chart_Period=="Uninitialized"]
+					Chart item=MS_Temp period=D refresh=1800 visibility=[MS_Chart_Period==1]
+					Chart item=MS_Temp period=W refresh=3600 visibility=[MS_Chart_Period==2]
+					Chart item=MS_Temp period=4h refresh=600 visibility=[MS_Chart_Period==3]
+					Chart item=MS_Temp period=M refresh=3600 visibility=[MS_Chart_Period==4]
+					Chart item=MS_Temp period=2M refresh=3600 visibility=[MS_Chart_Period==5]
+					Chart item=MS_Temp period=4M refresh=3600 visibility=[MS_Chart_Period==6]
+					Chart item=MS_Temp period=Y refresh=3600 visibility=[MS_Chart_Period==7]
+					// Humid
+					Chart item=MS_Humid period=h refresh=600 visibility=[MS_Chart_Period==0, MS_Chart_Period=="Uninitialized"]
+					Chart item=MS_Humid period=D refresh=1800 visibility=[MS_Chart_Period==1]
+					Chart item=MS_Humid period=W refresh=3600 visibility=[MS_Chart_Period==2]
+					Chart item=MS_Humid period=4h refresh=600 visibility=[MS_Chart_Period==3]
+					Chart item=MS_Humid period=M refresh=3600 visibility=[MS_Chart_Period==4]
+					Chart item=MS_Humid period=2M refresh=3600 visibility=[MS_Chart_Period==5]
+					Chart item=MS_Humid period=4M refresh=3600 visibility=[MS_Chart_Period==6]
+					Chart item=MS_Humid period=Y refresh=3600 visibility=[MS_Chart_Period==7]
+					// Lumin 
+					Chart item=MS_Lumin period=h refresh=600 visibility=[MS_Chart_Period==0, MS_Chart_Period=="Uninitialized"]
+					Chart item=MS_Lumin period=D refresh=1800 visibility=[MS_Chart_Period==1]
+					Chart item=MS_Lumin period=W refresh=3600 visibility=[MS_Chart_Period==2]
+					Chart item=MS_Lumin period=4h refresh=600 visibility=[MS_Chart_Period==3]
+					Chart item=MS_Lumin period=M refresh=3600 visibility=[MS_Chart_Period==4]
+					Chart item=MS_Lumin period=2M refresh=3600 visibility=[MS_Chart_Period==5]
+					Chart item=MS_Lumin period=4M refresh=3600 visibility=[MS_Chart_Period==6]
+					Chart item=MS_Lumin period=Y refresh=3600 visibility=[MS_Chart_Period==7]
+					
+					Chart item=DCH_Kontakt_Lueftungsdauer period=h refresh=600 visibility=[MS_Chart_Period==0, MS_Chart_Period=="Uninitialized"]
+					Chart item=DCH_Kontakt_Lueftungsdauer period=D refresh=1800 visibility=[MS_Chart_Period==1]
+					Chart item=DCH_Kontakt_Lueftungsdauer period=W refresh=3600 visibility=[MS_Chart_Period==2]
+					Chart item=DCH_Kontakt_Lueftungsdauer period=4h refresh=600 visibility=[MS_Chart_Period==3]
+					Chart item=DCH_Kontakt_Lueftungsdauer period=M refresh=3600 visibility=[MS_Chart_Period==4]
+					Chart item=DCH_Kontakt_Lueftungsdauer period=2M refresh=3600 visibility=[MS_Chart_Period==5]
+					Chart item=DCH_Kontakt_Lueftungsdauer period=4M refresh=3600 visibility=[MS_Chart_Period==6]
+					Chart item=DCH_Kontakt_Lueftungsdauer period=Y refresh=3600 visibility=[MS_Chart_Period==7]
+					
+					// Webview url="http://192.168.178.54:8080/habmin/chart.html?chart=Temp_Humid_MS_Habmin&service=rrd4j&period=W&refresh=600" height=10
+					// Webview url="http://192.168.178.54:8080/rrdchart.png?items=MS_Temp,MS_Humid&period=W" height=8
+					
+					/* 
+					Chart item=MS_Chart period=h refresh=600 visibility=[MS_Chart_Period==0, MS_Chart_Period=="Uninitialized"]
+					Chart item=MS_Chart period=D refresh=1800 visibility=[MS_Chart_Period==1]
+					Chart item=MS_Chart period=W refresh=3600 visibility=[MS_Chart_Period==2]
+					Chart item=MS_Chart period=4h refresh=600 visibility=[MS_Chart_Period==3]
+					*/
+				}
+			}
+			Frame label="LED Band" {
+				//Group item=gwzRGBW label="RGBW Dimmer" icon="switch-on" 
+				//Slider item=wzRGBW_All icon="slider" 
+				Switch item=LEDManualMode icon="led_manual" label="Manuelle Steuerung"
+				Switch item=RGB_SelectedColor mappings=[4=On, 5=Off, 6=Weiss, 1=Rot, 2=Gruen, 3=Blau] icon="rgb" 
+				Text label="Steuerung RGB Werte" icon="config" {
+					Text item=wzRGBWState
+					Switch item=wzRGBW_ManualTrigger
+					Switch item=wzRGBW_Programs mappings=[1="Standard",6="Fireplace", 7="Storm", 8="Rainbow", 9="Aurora", 10="Police"]
+					Colorpicker item=zwRGBW_Color icon="colorwheel"
+					Slider item=wzRGBW_All
+					//Slider item=wzRGBW_R
+					//Slider item=wzRGBW_G
+					//Slider item=wzRGBW_B
+					Text item=wzRGBW_Power icon="gauge"
+					Text item=wzRGBW_Energy icon="energy2"
+					Chart label="Wochenverlauf" item=wzRGBW_Power period=W refresh=3600
+				}
+			}
+		}
+		Text item=SchlafzimmerHealth icon="bedroom" {
+			Text item=SchlafzimmerHealth1 icon="temperature"
+			Text item=SchlafzimmerHealth2 icon="window-open"
+			Text item=SchlafzimmerHealth3 icon="clock"
+			Chart item=DCH_WT_Temperatur period=W refresh=3600
+			Chart item=DCH_WT_Kontakt_LueftungenProWoche period=2M refresh=3600
+		}
+		Text item=KinderzimmerHealth icon="girl_1" {
+			Text item=KinderzimmerHealth1 icon="temperature"
+			Text item=KinderzimmerHealth2 icon="window-open"
+			Text item=KinderzimmerHealth3 icon="clock"
+			Chart item=DCH_KID_Temperatur period=W refresh=3600
+			Chart item=DCH_KID_Kontakt_LueftungenProWoche period=2M refresh=3600
+		}
+		Text item=ArbeitszimmerHealth icon="office" {
+			Text item=ArbeitszimmerHealth1 icon="temperature"
+			Text item=ArbeitszimmerHealth2 icon="window-open"
+			Text item=ArbeitszimmerHealth3 icon="clock"
+			Chart item=DCH_WORK_Temperatur period=W refresh=3600
+			Chart item=DCH_WORK_Kontakt_LueftungenProWoche period=2M refresh=3600
+		}
+		Text item=FlurHealth icon="corridor" {
+			Text item=FlurHealth1 icon="temperature"
+			Text item=FlurHealth2 icon="motion"
+			//Text item=FlurHealth3 icon="clock" // nicht benoetigt grad
+			Chart item=DCH_BM_Temperatur period=W refresh=3600
+		}
+		Text item=BadHealth icon="bath" {
+			Text item=Eye_Motion_LastMovement
+			Text item=EyeLuminance
+			Text item=EyeTemperature
+		}
+	}
+
+	Frame label="NAS" {
+		Switch item=NAS label="DS718+"
+		Text item=NetworkDevice_NAS
+		Text item=NetworkDevice_NAS_LastSeen
+		Switch item=NAS1 label="DS212+"
+		Text item=NetworkDevice_NAS2
+		Text item=NetworkDevice_NAS2_LastSeen
+	}
+
+	Frame label="Astro" {
+		Group item=gAstro label="Astro Binding"
+	}
+
+	Frame label="Room Status Habpanel" {
+		Group item=gRoomStatus label="Room Status"
+	}
+
+	/*
+	Frame label="Fenster" {
+		Webview url="/static/visualization/Timeline.html?Group=ContactSensors" height=5
+	}
+	*/
+	/*
+	Frame label="Bewegung" {
+		Webview url="/static/visualization/Timeline.html?Group=MotionSensors" height=5
+	}
+	Frame label="Anwesende" {
+		Webview url="/static/visualization/Timeline.html?Group=Personen" height=4
+	}
+	Frame label="Steckdosen" {
+		Webview url="/static/visualization/Timeline.html?Group=WallPlugs" height=5
+	}
+	*/
+}

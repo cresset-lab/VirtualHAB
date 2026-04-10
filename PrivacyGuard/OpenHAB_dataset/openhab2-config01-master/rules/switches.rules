@@ -1,0 +1,120 @@
+
+rule "React on staris light switch (T1_3_109_Switch_1) change/update off"
+when
+    Item T1_3_109_Switch_1 changed from OFF
+then
+    TR_1_BackLight.sendCommand(100)
+    TR_1_ExternalLight.sendCommand(0)
+    //if between 22 and 6 set timer to switch off within 30 mins
+end
+
+rule "React on staris light switch (T1_3_109_Switch_1) change/update on"
+when
+    Item T1_3_109_Switch_1 changed from ON
+then
+    TR_1_BackLight.sendCommand(50)
+    TR_1_ExternalLight.sendCommand(100)
+    //if between 6 and 22 set timer to switch on within 10 mins
+end
+
+rule "Disable stairs light for night time"
+when
+    Time cron "0 0 22 1/1 * ? *"
+then
+    T1_3_109_Switch_1.sendCommand(OFF)
+end
+
+rule "Enable stairs light for day time"
+when
+    Time cron "0 0 6 1/1 * ? *"
+then
+    T1_3_109_Switch_1.sendCommand(ON)
+end
+
+
+
+
+
+
+rule "Operating the big lamp switch from living ON"
+when
+    Item T1_3_108_Switch_3 changed from OFF
+then
+    D1__126_Dimmer.sendCommand(ON)
+    D1__126_Dimmer.sendCommand(50)
+    T1_2_105_Switch_1.postUpdate(ON)
+end
+
+rule "Operating the big lamp switch from living OFF"
+when
+    Item T1_3_108_Switch_3 changed from ON
+then
+    D1__126_Dimmer.sendCommand(OFF)
+    T1_2_105_Switch_1.postUpdate(OFF)
+end
+
+rule "Operating the big lamp switch from dining ON"
+when
+    Item T1_2_105_Switch_1 changed from OFF
+then
+    D1__126_Dimmer.sendCommand(ON)
+    D1__126_Dimmer.sendCommand(50)
+    T1_3_108_Switch_3.postUpdate(ON)
+end
+
+rule "Operating the big lamp switch from dining OFF"
+when
+    Item T1_2_105_Switch_1 changed from ON
+then
+    D1__126_Dimmer.sendCommand(OFF)
+    T1_3_108_Switch_3.postUpdate(OFF)
+end
+
+
+
+
+
+
+
+rule "Operations at sunset"
+when
+    Channel "astro:sun:local:set#event" triggered
+then
+    switch(receivedEvent.getEvent()) {
+        case "START": {
+            //bathroom sink light
+            SV__119_Dimmer.sendCommand(50)
+            //ground front window curtain
+            //WFCS_2_131_Close.sendCommand(ON)
+            T1_3_112_Close.sendCommand(ON)
+            //ground back door curtain
+            WFCS_2_130_Close.sendCommand(ON)
+            D1__126_Dimmer.sendCommand(30)
+        }
+    }
+end
+
+rule "Operations at sunrise"
+when
+    Channel "astro:sun:local:rise#event" triggered
+then
+    switch(receivedEvent.getEvent()) {
+        case "START": {
+            //bathroom sink light
+            SV__119_Switch_2.sendCommand(OFF)
+            //ground front window curtain
+            //WFCS_2_130_Open.sendCommand(ON)
+            T1_3_112_Open.sendCommand(ON)
+            //ground back door curtain
+            WFCS_2_130_Open.sendCommand(ON)
+            //Switch off the lights ground floor - in case they are on
+            T1_3_108_Switch_1.sendCommand(OFF)
+            T1_3_108_Switch_2.sendCommand(OFF)
+            T1_2_105_Switch_1.sendCommand(OFF)
+            D1__126_Switch_1.sendCommand(OFF)
+        }
+    }
+end
+
+
+

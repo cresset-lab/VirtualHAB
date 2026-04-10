@@ -1,0 +1,6 @@
+
+// PI
+Number  piMemoryUsedPercent "RAM benutzt [%.1f %%]" {channel="systeminfo:computer:zbox:memory#usedPercent"}
+Number  piStorageUsedPercent "Speicher benutzt [%.1f %%]" {channel="systeminfo:computer:zbox:storage#usedPercent"}
+Number  piCPULoad   "CPU load 1min [%.1f %%]"  {channel="systeminfo:computer:zbox:cpu#load"}
+

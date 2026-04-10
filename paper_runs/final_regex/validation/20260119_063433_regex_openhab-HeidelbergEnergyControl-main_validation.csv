@@ -1,0 +1,39 @@
+SUMMARY
+App Name,openhab-HeidelbergEnergyControl-main
+Experiment Mode,regex
+Execution Folder,20260119_063433_regex_openhab-HeidelbergEnergyControl-main
+Total Expected,15
+Total Created,16
+Correctly Created,12
+Misconfigured,3
+Missing,0
+Extra,1
+Accuracy (%),80.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+WBGarage_EnergySinceInstallationLow,Number,Energie seit Installation LowByte
+WBVorne_ChargingState,Number,Lade Status: [MAP(wallbox.map):%s]
+WBGarage_SavedCurrent_Hold,Number,Maximale Ladeleistung
+WBVorne_EnergySinceInstallationLow,Number,Energie seit Installation LowByte
+WBGarage_MaximumCurrent,Number,Maximale Ladeleistung
+WBGarage_ChargingState,Number,Lade Status: [MAP(wallbox.map):%s]
+WBGarage_MaximumCurrent_UI,Number,Maximale Ladeleistung
+WBVorne_EnergySinceInstallationHigh,Number,Energie seit Installation HighByte
+WBVorne_MaximumCurrent,Number,Maximale Ladeleistung
+WBVorne_MaximumCurrent_UI,Number,Maximale Ladeleistung
+WBVorne_SavedCurrent_Hold,Number,Maximale Ladeleistung
+WBGarage_EnergySinceInstallationHigh,Number,Energie seit Installation HighByte
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+WBVorne_EnergySinceInstallation,Number:Energy,Switch,Type mismatch
+WBGarage_FailsafeCurrent,Number:ElectricCurrent,Switch,Type mismatch
+WBGarage_EnergySinceInstallation,Number:Energy,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+TeslaModel3_Geofence,Switch,Created

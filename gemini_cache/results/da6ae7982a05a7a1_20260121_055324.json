@@ -1,0 +1,592 @@
+[
+  {
+    "name": "Ausschlafen_Karenzzeit_statisch",
+    "type": "Number",
+    "label": "Ausschlafen Karenzzeit statisch",
+    "category": "interval",
+    "tags": []
+  },
+  {
+    "name": "lowBatteryThreshold",
+    "type": "Number",
+    "label": "Low Battery Threshold",
+    "category": "battery",
+    "tags": []
+  },
+  {
+    "name": "geschlossen",
+    "type": "Number",
+    "label": "Geschlossen",
+    "category": "state",
+    "tags": []
+  },
+  {
+    "name": "Rolladen_lichtundurchlaessig",
+    "type": "Number",
+    "label": "Rolladen lichtundurchlaessig",
+    "category": "shutter",
+    "tags": []
+  },
+  {
+    "name": "Rolladen_offen",
+    "type": "Number",
+    "label": "Rolladen offen",
+    "category": "shutter",
+    "tags": []
+  },
+  {
+    "name": "Lamellen_offen",
+    "type": "Number",
+    "label": "Lamellen offen",
+    "category": "blinds",
+    "tags": []
+  },
+  {
+    "name": "GutenMorgenAnsage",
+    "type": "String",
+    "label": "Guten Morgen Ansage",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "normaleGutenMorgenAnsage",
+    "type": "String",
+    "label": "Normale Guten Morgen Ansage",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "ZimmerAufraeumenAnsage",
+    "type": "String",
+    "label": "Zimmer Aufraeumen Ansage",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "BiancaGutenMorgenAnsage",
+    "type": "String",
+    "label": "Bianca Guten Morgen Ansage",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "MarkusGutenMorgenAnsage",
+    "type": "String",
+    "label": "Markus Guten Morgen Ansage",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "ElternGutenMorgenAnsage",
+    "type": "String",
+    "label": "Eltern Guten Morgen Ansage",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "Ansage_Anfang_wochentags_statisch",
+    "type": "Number",
+    "label": "Ansage Anfang wochentags statisch",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "Ansage_Ende_wochentags_statisch",
+    "type": "Number",
+    "label": "Ansage Ende wochentags statisch",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "Ansage_Anfang_Wochenende_statisch",
+    "type": "Number",
+    "label": "Ansage Anfang Wochenende statisch",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "Ansage_Ende_Wochenende_statisch",
+    "type": "Number",
+    "label": "Ansage Ende Wochenende statisch",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "Bewegung_Rueckschau",
+    "type": "Number",
+    "label": "Bewegung Rueckschau",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "Ansage_Anfang_wochentags",
+    "type": "Number",
+    "label": "Ansage Anfang wochentags",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "Ansage_Ende_wochentags",
+    "type": "Number",
+    "label": "Ansage Ende wochentags",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "Ansage_Anfang_Wochenende",
+    "type": "Number",
+    "label": "Ansage Anfang Wochenende",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "Ansage_Ende_Wochenende",
+    "type": "Number",
+    "label": "Ansage Ende Wochenende",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "RestschaltungTimer",
+    "type": "Timer",
+    "label": "Restschaltung Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "maxKaffeeAnsagen",
+    "type": "Number",
+    "label": "Max Kaffee Ansagen",
+    "category": "counter",
+    "tags": []
+  },
+  {
+    "name": "KaffeeAnsagen",
+    "type": "Number",
+    "label": "Kaffee Ansagen",
+    "category": "counter",
+    "tags": []
+  },
+  {
+    "name": "Kaffeeansage",
+    "type": "Switch",
+    "label": "Kaffeeansage",
+    "category": "sound",
+    "tags": []
+  },
+  {
+    "name": "Guten_Morgen_Ansage",
+    "type": "Switch",
+    "label": "Guten Morgen Ansage",
+    "category": "action",
+    "tags": []
+  },
+  {
+    "name": "arbeitsfreierTag",
+    "type": "Switch",
+    "label": "Arbeitsfreier Tag",
+    "category": "calendar",
+    "tags": []
+  },
+  {
+    "name": "Tageslicht",
+    "type": "Switch",
+    "label": "Tageslicht",
+    "category": "light",
+    "tags": []
+  },
+  {
+    "name": "Anwesenheitsmodus",
+    "type": "Number",
+    "label": "Anwesenheitsmodus",
+    "category": "mode",
+    "tags": []
+  },
+  {
+    "name": "Ferienschaltung",
+    "type": "Switch",
+    "label": "Ferienschaltung",
+    "category": "mode",
+    "tags": []
+  },
+  {
+    "name": "Nachtschaltung",
+    "type": "Switch",
+    "label": "Nachtschaltung",
+    "category": "mode",
+    "tags": []
+  },
+  {
+    "name": "Szene",
+    "type": "Dimmer",
+    "label": "Szene",
+    "category": "scene",
+    "tags": []
+  },
+  {
+    "name": "Rolladenautomatik",
+    "type": "Switch",
+    "label": "Rolladenautomatik",
+    "category": "blinds",
+    "tags": [
+      "rollershutter.automation"
+    ]
+  },
+  {
+    "name": "Rollaedenstatus",
+    "type": "Dimmer",
+    "label": "Rollaedenstatus",
+    "category": "scene",
+    "tags": []
+  },
+  {
+    "name": "Rollaeden_setzen",
+    "type": "Dimmer",
+    "label": "Rollaeden setzen",
+    "category": "scene",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_links",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie links",
+    "category": "blinds",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_Mitte",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie Mitte",
+    "category": "blinds",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_rechts",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie rechts",
+    "category": "blinds",
+    "tags": []
+  },
+  {
+    "name": "EG_Kueche_Rolladen_Tuer",
+    "type": "Rollershutter",
+    "label": "EG Kueche Rolladen Tuer",
+    "category": "shutter",
+    "tags": []
+  },
+  {
+    "name": "EG_Kueche_Rolladen_Fenster",
+    "type": "Rollershutter",
+    "label": "EG Kueche Rolladen Fenster",
+    "category": "shutter",
+    "tags": []
+  },
+  {
+    "name": "EG_Essen_Rolladen",
+    "type": "Rollershutter",
+    "label": "EG Essen Rolladen",
+    "category": "shutter",
+    "tags": []
+  },
+  {
+    "name": "EG_WC_Rolladen",
+    "type": "Rollershutter",
+    "label": "EG WC Rolladen",
+    "category": "shutter",
+    "tags": []
+  },
+  {
+    "name": "EG_Bianca_Rolladen",
+    "type": "Rollershutter",
+    "label": "EG Bianca Rolladen",
+    "category": "shutter",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Rolladen",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Rolladen",
+    "category": "shutter",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_links_Lamellen",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie links Lamellen",
+    "category": "blinds",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_Mitte_Lamellen",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie Mitte Lamellen",
+    "category": "blinds",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Jalousie_rechts_Lamellen",
+    "type": "Rollershutter",
+    "label": "EG Wohnen Jalousie rechts Lamellen",
+    "category": "blinds",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_li1_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen li1 Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_li2_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen li2 Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Mitte_li_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen Mitte li Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_Mitte_re_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen Mitte re Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_re1_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen re1 Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_re2_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen re2 Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "EG_Kueche_Tuer_Kontakt",
+    "type": "Contact",
+    "label": "EG Kueche Tuer Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "EG_Bianca_Tuer_Kontakt",
+    "type": "Contact",
+    "label": "EG Bianca Tuer Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "EG_Wohnen_alt_Kontakt",
+    "type": "Contact",
+    "label": "EG Wohnen alt Kontakt",
+    "category": "door",
+    "tags": []
+  },
+  {
+    "name": "gesaugt",
+    "type": "Switch",
+    "label": "Gesaugt",
+    "category": "cleaning",
+    "tags": []
+  },
+  {
+    "name": "FeiertagICAL",
+    "type": "String",
+    "label": "FeiertagICAL",
+    "category": "calendar",
+    "tags": []
+  },
+  {
+    "name": "FerienICAL",
+    "type": "String",
+    "label": "FerienICAL",
+    "category": "calendar",
+    "tags": []
+  },
+  {
+    "name": "Schulferien",
+    "type": "Switch",
+    "label": "Schulferien",
+    "category": "calendar",
+    "tags": []
+  },
+  {
+    "name": "SchulferienName",
+    "type": "String",
+    "label": "Schulferien Name",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "Feiertag",
+    "type": "Switch",
+    "label": "Feiertag",
+    "category": "calendar",
+    "tags": []
+  },
+  {
+    "name": "VoiceCommand",
+    "type": "String",
+    "label": "Voice Command",
+    "category": "multimedia",
+    "tags": []
+  },
+  {
+    "name": "Garage_Aussenlampe",
+    "type": "Switch",
+    "label": "Garage Aussenlampe",
+    "category": "light",
+    "tags": []
+  },
+  {
+    "name": "OG_Tim_Decke",
+    "type": "Switch",
+    "label": "OG Tim Decke",
+    "category": "light",
+    "tags": []
+  },
+  {
+    "name": "EG_Bianca_Decke",
+    "type": "Switch",
+    "label": "EG Bianca Decke",
+    "category": "light",
+    "tags": []
+  },
+  {
+    "name": "HomBot_State",
+    "type": "String",
+    "label": "HomBot State",
+    "category": "cleaning",
+    "tags": []
+  },
+  {
+    "name": "markus_telegram_chatid",
+    "type": "String",
+    "label": "Markus Telegram ChatID",
+    "category": "messaging",
+    "tags": []
+  },
+  {
+    "name": "HomBot_Clean",
+    "type": "Switch",
+    "label": "HomBot Clean",
+    "category": "cleaning",
+    "tags": []
+  },
+  {
+    "name": "HomBot_Start",
+    "type": "Switch",
+    "label": "HomBot Start",
+    "category": "cleaning",
+    "tags": []
+  },
+  {
+    "name": "HomBot_Job",
+    "type": "Number",
+    "label": "HomBot Job",
+    "category": "cleaning",
+    "tags": []
+  },
+  {
+    "name": "HomBot_Pause",
+    "type": "Switch",
+    "label": "HomBot Pause",
+    "category": "cleaning",
+    "tags": []
+  },
+  {
+    "name": "HomBot_Home",
+    "type": "Switch",
+    "label": "HomBot Home",
+    "category": "cleaning",
+    "tags": []
+  },
+  {
+    "name": "HomBot_Charge",
+    "type": "Switch",
+    "label": "HomBot Charge",
+    "category": "cleaning",
+    "tags": []
+  },
+  {
+    "name": "EG_Bianca_Auge",
+    "type": "Switch",
+    "label": "EG Bianca Auge",
+    "category": "motion",
+    "tags": []
+  },
+  {
+    "name": "OG_Markus_Auge",
+    "type": "Switch",
+    "label": "OG Markus Auge",
+    "category": "motion",
+    "tags": []
+  },
+  {
+    "name": "OG_Tim_Auge",
+    "type": "Switch",
+    "label": "OG Tim Auge",
+    "category": "motion",
+    "tags": []
+  },
+  {
+    "name": "OG_Lutz_Auge",
+    "type": "Switch",
+    "label": "OG Lutz Auge",
+    "category": "motion",
+    "tags": []
+  },
+  {
+    "name": "EG_Kueche_Auge",
+    "type": "Switch",
+    "label": "EG Kueche Auge",
+    "category": "motion",
+    "tags": []
+  },
+  {
+    "name": "OG_Lutz_Decke",
+    "type": "Switch",
+    "label": "OG Lutz Decke",
+    "category": "light",
+    "tags": []
+  },
+  {
+    "name": "OG_Markus_Decke",
+    "type": "Switch",
+    "label": "OG Markus Decke",
+    "category": "light",
+    "tags": []
+  },
+  {
+    "name": "OG_Bad_Decke",
+    "type": "Switch",
+    "label": "OG Bad Decke",
+    "category": "light",
+    "tags": []
+  },
+  {
+    "name": "EG_Essen_Decke",
+    "type": "Switch",
+    "label": "EG Essen Decke",
+    "category": "light",
+    "tags": []
+  },
+  {
+    "name": "Dreambox",
+    "type": "Player",
+    "label": "Dreambox",
+    "category": "media",
+    "tags": []
+  }
+]

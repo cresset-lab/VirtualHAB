@@ -1,0 +1,73 @@
+SUMMARY
+App Name,openhab-configs-master-5
+Experiment Mode,gemini
+Execution Folder,20260121_075726_gemini_openhab-configs-master-5
+Total Expected,23
+Total Created,50
+Correctly Created,20
+Misconfigured,3
+Missing,0
+Extra,27
+Accuracy (%),86.96
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SBluetooth,Switch,Eingang Bluetooth
+Computer,Switch,Computer
+GridUpcoming,String,[%s]
+Unterhaltung,Switch,Unterhaltung
+Spielen,Switch,Spielen
+SOn,Switch,Stereoanlage
+healthNormal,Switch,
+Kino,Switch,Kino
+Musik,Switch,Player
+Rundfunk,Switch,Rundfunk
+SPower,Switch,Stereoanlage Strom
+Internet,Switch,Netzwerk
+healthEmergency,Switch,
+NextRecordStatus,String,Status
+STV,Switch,Eingang TV
+bathlock,Switch,Badezimmer sperren
+SRadio,Switch,Radio
+NextRecordComment,String,Kommentar
+TV,Switch,Fernsehen
+NextRecordTitle,String,Titel
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+bathShutter,String,Rollershutter,Type mismatch
+bathroomShutter,String,Rollershutter,Type mismatch
+NextRecord,String,DateTime,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Schrank,Switch,Created
+Drucker,Switch,Created
+FMute,Switch,Created
+Bluetooth,Switch,Created
+FOn,Switch,Created
+BatzisPlatz,Switch,Created
+Playstation,Switch,Created
+Echo_Kueche_TTS,String,Updated
+BildschirmMarc,Switch,Created
+Wohnzimmer_Light_Brightness,Dimmer,Created
+DLAN,Switch,Created
+FensterBad,Contact,Created
+Wohnzimmer_Light_Switch,Switch,Created
+Staubsauger,Switch,Created
+LautsprecherPC,Switch,Created
+Plex_Playstation_State,String,Created
+Kinomodus,Switch,Created
+Plex_Playstation_Title,String,Created
+LichtWandschrank,Switch,Created
+Receiver,Switch,Created
+Echo_AZ_TTS,String,Updated
+FPower,Switch,Created
+ComputerMarc,Switch,Created
+Telefondose,Switch,Created
+Echo_WZ_TTS,String,Updated
+FensterBad_LowBattery,Switch,Created
+WaschmaschineECurrent,Number,Created

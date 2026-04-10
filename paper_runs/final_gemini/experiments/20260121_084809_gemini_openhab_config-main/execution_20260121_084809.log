@@ -1,0 +1,122 @@
+2026-01-21 08:48:09,856 - INFO - Execution started at 2026-01-21 08:48:09.856063
+2026-01-21 08:48:09,856 - INFO - Output directory: shared_data/20260121_084809_gemini_openhab_config-main
+2026-01-21 08:48:09,856 - INFO - Output directory: shared_data/20260121_084809_gemini_openhab_config-main
+2026-01-21 08:48:09,856 - INFO - === Experiment Configuration ===
+2026-01-21 08:48:09,856 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:48:09,857 - INFO - USE_GEMINI: True
+2026-01-21 08:48:09,857 - INFO - ================================
+2026-01-21 08:48:09,857 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:48:09,857 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:48:09,860 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:48:12,865 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:48:15,870 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:48:18,935 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:48:21,969 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:24,990 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:27,996 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:31,006 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:34,030 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:37,093 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:40,114 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:43,131 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:46,153 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:49,166 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:52,183 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:55,213 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:48:58,228 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:49:01,242 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:49:04,255 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:49:07,268 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:49:10,276 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 08:49:10,276 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:49:10,276 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:49:10,277 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:49:10,277 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:49:10,322 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:49:10,323 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 08:49:10,331 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:49:10,332 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 08:49:10,332 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:49:10,332 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:49:10,335 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:49:10,335 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 08:49:10,335 - INFO - No items to delete.
+2026-01-21 08:49:10,335 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:49:10,336 - INFO - 
+--- Extracting Items from 3 Rule Files ---
+2026-01-21 08:49:10,336 - INFO - [Gemini Mode] Using Gemini API to extract items from 3 rule files
+2026-01-21 08:49:14,286 - INFO - [Extraction Complete] Found 13 items
+2026-01-21 08:49:14,286 - INFO - 
+--- Creating 13 Items ---
+2026-01-21 08:49:14,334 - INFO - [API] Created new item: vTimeOfDay
+2026-01-21 08:49:14,334 - INFO - [ITEM] Created: vTimeOfDay (String) - Successfully created item
+2026-01-21 08:49:14,341 - INFO - [API] Created new item: FrontPorchLight_Power
+2026-01-21 08:49:14,342 - INFO - [ITEM] Created: FrontPorchLight_Power (Switch) - Successfully created item
+2026-01-21 08:49:14,350 - INFO - [API] Created new item: ZWaveNode008ZW100Multisensor6_MotionAlarm
+2026-01-21 08:49:14,351 - INFO - [ITEM] Created: ZWaveNode008ZW100Multisensor6_MotionAlarm (Switch) - Successfully created item
+2026-01-21 08:49:14,356 - INFO - [API] Created new item: vMorning_Time
+2026-01-21 08:49:14,357 - INFO - [ITEM] Created: vMorning_Time (DateTime) - Successfully created item
+2026-01-21 08:49:14,363 - INFO - [API] Created new item: vNight_Time
+2026-01-21 08:49:14,364 - INFO - [ITEM] Created: vNight_Time (DateTime) - Successfully created item
+2026-01-21 08:49:14,369 - INFO - [API] Created new item: vBed_Time
+2026-01-21 08:49:14,370 - INFO - [ITEM] Created: vBed_Time (DateTime) - Successfully created item
+2026-01-21 08:49:14,377 - INFO - [API] Created new item: vSunrise_Time
+2026-01-21 08:49:14,377 - INFO - [ITEM] Created: vSunrise_Time (DateTime) - Successfully created item
+2026-01-21 08:49:14,382 - INFO - [API] Created new item: vSunset_Time
+2026-01-21 08:49:14,382 - INFO - [ITEM] Created: vSunset_Time (DateTime) - Successfully created item
+2026-01-21 08:49:14,389 - INFO - [API] Created new item: vEvening_Time
+2026-01-21 08:49:14,389 - INFO - [ITEM] Created: vEvening_Time (DateTime) - Successfully created item
+2026-01-21 08:49:14,420 - INFO - [API] Updated existing item: vTimeOfDay
+2026-01-21 08:49:14,422 - INFO - [ITEM] Updated: vTimeOfDay (String) - Successfully updated item
+2026-01-21 08:49:14,429 - INFO - [API] Updated existing item: ZWaveNode008ZW100Multisensor6_MotionAlarm
+2026-01-21 08:49:14,430 - INFO - [ITEM] Updated: ZWaveNode008ZW100Multisensor6_MotionAlarm (Switch) - Successfully updated item
+2026-01-21 08:49:14,436 - INFO - [API] Updated existing item: vTimeOfDay
+2026-01-21 08:49:14,437 - INFO - [ITEM] Updated: vTimeOfDay (String) - Successfully updated item
+2026-01-21 08:49:14,443 - INFO - [API] Updated existing item: FrontPorchLight_Power
+2026-01-21 08:49:14,444 - INFO - [ITEM] Updated: FrontPorchLight_Power (Switch) - Successfully updated item
+2026-01-21 08:49:14,444 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:49:14,445 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 08:49:14,445 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 08:49:14,445 - INFO - 
+--- Installing Bindings ---
+2026-01-21 08:49:14,451 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 08:49:14,451 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 08:49:14,451 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 08:49:14,452 - INFO - 
+--- Creating 6 Rules ---
+2026-01-21 08:49:14,461 - INFO -   [API] Created new rule: nightlight_Light_ON_at_dark_1
+2026-01-21 08:49:14,462 - INFO - [RULE] Created: nightlight_Light_ON_at_dark_1 (Light ON at dark) - Successfully created rule
+2026-01-21 08:49:14,466 - INFO -   [API] Created new rule: nightlight_Light_OFF_at_BED_unless_motion_detected_2
+2026-01-21 08:49:14,466 - INFO - [RULE] Created: nightlight_Light_OFF_at_BED_unless_motion_detected_2 (Light OFF at BED unless motion detected) - Successfully created rule
+2026-01-21 08:49:14,470 - INFO -   [API] Created new rule: nightlight_Light_OFF_at_DAY_3
+2026-01-21 08:49:14,470 - INFO - [RULE] Created: nightlight_Light_OFF_at_DAY_3 (Light OFF at DAY) - Successfully created rule
+2026-01-21 08:49:14,473 - INFO -   [API] Created new rule: timeofday_Calculate_time_of_day_state_1
+2026-01-21 08:49:14,473 - INFO - [RULE] Created: timeofday_Calculate_time_of_day_state_1 (Calculate time of day state) - Successfully created rule
+2026-01-21 08:49:14,477 - INFO -   [API] Created new rule: front_motion_Motion_detect_front_ON_if_not_DAY_1
+2026-01-21 08:49:14,477 - INFO - [RULE] Created: front_motion_Motion_detect_front_ON_if_not_DAY_1 (Motion detect front ON if not DAY) - Successfully created rule
+2026-01-21 08:49:14,484 - INFO -   [API] Created new rule: front_motion_Motion_detect_front_OFF_during_DAY_or_BED_2
+2026-01-21 08:49:14,484 - INFO - [RULE] Created: front_motion_Motion_detect_front_OFF_during_DAY_or_BED_2 (Motion detect front OFF during DAY or BED) - Successfully created rule
+2026-01-21 08:49:14,484 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:49:14,485 - INFO - Execution completed at 2026-01-21 08:49:14.485171
+2026-01-21 08:49:14,485 - INFO - Total duration: 64.63 seconds
+2026-01-21 08:49:14,486 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:49:14,486 - INFO - Items Created: 9
+2026-01-21 08:49:14,486 - INFO - Items Updated: 4
+2026-01-21 08:49:14,486 - INFO - Rules Created: 6
+2026-01-21 08:49:14,486 - INFO - Rules Skipped: 0
+2026-01-21 08:49:14,487 - INFO - Bindings Installed: 1
+2026-01-21 08:49:14,487 - INFO - Bindings Failed: 0
+2026-01-21 08:49:14,487 - INFO - Bindings Not Installable: 0
+2026-01-21 08:49:14,487 - INFO - Errors: 2
+2026-01-21 08:49:14,487 - INFO - Success Rate: 90.00%
+2026-01-21 08:49:14,487 - INFO - 
+All logs saved to: shared_data/20260121_084809_gemini_openhab_config-main
+2026-01-21 08:49:14,488 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_084809_gemini_openhab_config-main/complete.txt

@@ -1,0 +1,66 @@
+SUMMARY
+App Name,openhab_configuration-master
+Experiment Mode,gemini
+Execution Folder,20260121_085054_gemini_openhab_configuration-master
+Total Expected,27
+Total Created,43
+Correctly Created,27
+Misconfigured,0
+Missing,0
+Extra,16
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Operating_Mode_Summer,Switch,Is summer
+Heater_Mode,Number,Heizmodus
+Sensor_FF_Corridor_Stairs,Number,Temperature Sensor FF Corridor Stairs
+Movement_FF_DressingRoom,Switch,Bewegungsstatus vor Ankleideraum
+IsNight,Switch,Is night
+Sensor_FF_Office_Door,Number,Temperature Sensor FF Office_Door
+Movement_Laundry,Switch,Bewegungsstatus Waschküche
+Sunrise_Event,Switch,
+Socket_GF_LivingRoom_TV_Controll_State,Number,Steckdose Schaltlogik Status
+Sensor_GF_Corridor_Stairs,Number,Temperature Sensor GF Corridor Stairs
+Is_Someone_Present,Switch,Ist jemand im Haus
+Sunset_Event,Switch,
+Movement_GF,Switch,Bewegungsstatus Hausgang Unten
+Sensor_GF_Kitchen,Number,Temperature Sensor GF Kitchen
+Sensor_FF_BedRoom,Number,Temperature Sensor FF BedRoom
+NetworkDevice_iPhone1,Switch,
+Heater_Presence,Switch,Anwesenheitsstatus für Heizung
+Presence_State_Pulsed,Number,Impuls für Anwensenheit
+Movement_FF_BedRoom,Switch,Bewegungsstatus vor Schlafzimmer
+Sensor_GF_LivingRoom,Number,Temperature Sensor GF LivingRoom
+Socket_GF_LivingRoom_TV,Switch,Steckdose Fernseher
+IsDay,Switch,Is day
+Socket_GF_LivingRoom_TV_Controll,Switch,Steckdose Schaltlogik
+Sensor_OD_Window_Livingroom,Number,Temperature Sensor OD Livingroom
+Sensor_FF_DressingRoom,Number,Temperature Sensor FF DressingRoom
+Socket_GF_LivingRoom_TV_Controll_LED,Switch,Steckdose Schaltlogik LED
+Presence_State_TV,Switch,Anwesenheit: TV
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Temperature_GF_Corridor_Stairs,Number,Created
+HeaterOperatingModes,Group,Created
+Error_Actuator_Heating_GF,Switch,Created
+Error_Actuator_Heating_FF,Switch,Created
+Temperature_GF_LivingRoom,Number,Created
+HeaterManualZone,Group,Created
+Temperature_FF_Office,Number,Created
+PresenceStateSwitches,Group,Created
+OneWireClearCacheOneItem,String,Created
+Temperature_FF_Corridor_Stairs,Number,Created
+HeaterOutbuildings,Group,Created
+Temperature_GF_Kitchen,Number,Created
+HeaterComfortZone,Group,Created
+Temperature_FF_BedRoom,Number,Created
+Temperature_OD_Window_Livingroom,Number,Updated
+Temperature_FF_DressingRoom,Number,Created

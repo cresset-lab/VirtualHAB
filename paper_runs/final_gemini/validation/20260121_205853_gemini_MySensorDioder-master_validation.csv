@@ -1,0 +1,27 @@
+SUMMARY
+App Name,MySensorDioder-master
+Experiment Mode,gemini
+Execution Folder,20260121_205853_gemini_MySensorDioder-master
+Total Expected,4
+Total Created,4
+Correctly Created,2
+Misconfigured,2
+Missing,0
+Extra,0
+Accuracy (%),50.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Color_Bedroom_Dioder,Color,Bedroom Ikea Dioder
+MySensorID6RGBCommand,String,Bedroom Color Command
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+MySensorID6RGBState,String,Color,Type mismatch
+MySensorID6DimmerCommand,Number,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

@@ -1,0 +1,29 @@
+SUMMARY
+App Name,VG-silets_openhab_config-master
+Experiment Mode,gemini
+Execution Folder,20260120_073816_gemini_VG-silets_openhab_config-master
+Total Expected,6
+Total Created,6
+Correctly Created,6
+Misconfigured,0
+Missing,0
+Extra,0
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+alarm,Switch,Alarm on
+gate_heartbeat,String,
+gate_Temperature,Number,Температура [%.1f °C]
+gate_alive,Switch,Gate alive
+alarm_msg,String,Alarm messages
+gate_Humidity,Number,Вологість [%d %%]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

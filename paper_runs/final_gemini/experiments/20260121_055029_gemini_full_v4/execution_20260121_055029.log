@@ -1,0 +1,181 @@
+2026-01-21 05:50:29,504 - INFO - Execution started at 2026-01-21 05:50:29.504580
+2026-01-21 05:50:29,505 - INFO - Output directory: shared_data/20260121_055029_gemini_full_v4
+2026-01-21 05:50:29,506 - INFO - Output directory: shared_data/20260121_055029_gemini_full_v4
+2026-01-21 05:50:29,507 - INFO - === Experiment Configuration ===
+2026-01-21 05:50:29,509 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 05:50:29,509 - INFO - USE_GEMINI: True
+2026-01-21 05:50:29,511 - INFO - ================================
+2026-01-21 05:50:29,511 - INFO - Waiting for OpenHAB to start...
+2026-01-21 05:50:29,512 - INFO - Waiting for OpenHAB to start...
+2026-01-21 05:50:29,526 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:50:32,530 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:50:35,537 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:50:38,620 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:50:41,635 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:50:44,702 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:50:47,769 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:50:50,776 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:50:53,807 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:50:56,827 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:50:59,847 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:02,862 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:05,876 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:08,892 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:11,905 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:14,913 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:17,929 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:20,942 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:23,980 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:26,997 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:30,003 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 05:51:30,004 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 05:51:30,004 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 05:51:30,005 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 05:51:30,005 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 05:51:30,042 - INFO - [API] Fetched all rules successfully.
+2026-01-21 05:51:30,042 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 05:51:30,050 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 05:51:30,050 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 05:51:30,050 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 05:51:30,050 - INFO - 
+--- Deleting All Items ---
+2026-01-21 05:51:30,053 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:51:30,053 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 05:51:30,053 - INFO - No items to delete.
+2026-01-21 05:51:30,053 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 05:51:30,054 - INFO - 
+--- Extracting Items from 4 Rule Files ---
+2026-01-21 05:51:30,054 - INFO - [Gemini Mode] Using Gemini API to extract items from 4 rule files
+2026-01-21 05:51:33,724 - INFO - [Extraction Complete] Found 30 items
+2026-01-21 05:51:33,726 - INFO - 
+--- Creating 30 Items ---
+2026-01-21 05:51:33,817 - INFO - [API] Created new item: sMorning
+2026-01-21 05:51:33,818 - INFO - [ITEM] Created: sMorning (Switch) - Successfully created item
+2026-01-21 05:51:33,823 - INFO - [API] Created new item: sDay
+2026-01-21 05:51:33,824 - INFO - [ITEM] Created: sDay (Switch) - Successfully created item
+2026-01-21 05:51:33,828 - INFO - [API] Created new item: sEvening
+2026-01-21 05:51:33,828 - INFO - [ITEM] Created: sEvening (Switch) - Successfully created item
+2026-01-21 05:51:33,836 - INFO - [API] Created new item: sNight
+2026-01-21 05:51:33,837 - INFO - [ITEM] Created: sNight (Switch) - Successfully created item
+2026-01-21 05:51:33,843 - INFO - [API] Created new item: Event
+2026-01-21 05:51:33,844 - INFO - [ITEM] Created: Event (String) - Successfully created item
+2026-01-21 05:51:33,848 - INFO - [API] Created new item: Google_sOnline
+2026-01-21 05:51:33,848 - INFO - [ITEM] Created: Google_sOnline (Switch) - Successfully created item
+2026-01-21 05:51:33,853 - INFO - [API] Created new item: Get_sOnline
+2026-01-21 05:51:33,853 - INFO - [ITEM] Created: Get_sOnline (Switch) - Successfully created item
+2026-01-21 05:51:33,857 - INFO - [API] Created new item: Dropbox_sOnline
+2026-01-21 05:51:33,858 - INFO - [ITEM] Created: Dropbox_sOnline (Switch) - Successfully created item
+2026-01-21 05:51:33,862 - INFO - [API] Created new item: Yr_sOnline
+2026-01-21 05:51:33,862 - INFO - [ITEM] Created: Yr_sOnline (Switch) - Successfully created item
+2026-01-21 05:51:33,869 - INFO - [API] Created new item: NRK_sOnline
+2026-01-21 05:51:33,870 - INFO - [ITEM] Created: NRK_sOnline (Switch) - Successfully created item
+2026-01-21 05:51:33,876 - INFO - [API] Created new item: sInternet
+2026-01-21 05:51:33,877 - INFO - [ITEM] Created: sInternet (Switch) - Successfully created item
+2026-01-21 05:51:33,881 - INFO - [API] Created new item: Internet_sOnline
+2026-01-21 05:51:33,881 - INFO - [ITEM] Created: Internet_sOnline (Switch) - Successfully created item
+2026-01-21 05:51:33,886 - INFO - [API] Created new item: Internet_tLastUpdate
+2026-01-21 05:51:33,886 - INFO - [ITEM] Created: Internet_tLastUpdate (DateTime) - Successfully created item
+2026-01-21 05:51:33,891 - INFO - [API] Created new item: Internet_sUpdate
+2026-01-21 05:51:33,891 - INFO - [ITEM] Created: Internet_sUpdate (Switch) - Successfully created item
+2026-01-21 05:51:33,895 - INFO - [API] Created new item: Internet_nLatency
+2026-01-21 05:51:33,896 - INFO - [ITEM] Created: Internet_nLatency (Number) - Successfully created item
+2026-01-21 05:51:33,900 - INFO - [API] Created new item: Internet_nDownload
+2026-01-21 05:51:33,901 - INFO - [ITEM] Created: Internet_nDownload (Number) - Successfully created item
+2026-01-21 05:51:33,905 - INFO - [API] Created new item: Internet_nUpload
+2026-01-21 05:51:33,905 - INFO - [ITEM] Created: Internet_nUpload (Number) - Successfully created item
+2026-01-21 05:51:33,909 - INFO - [API] Created new item: Mains_nEnergy24h
+2026-01-21 05:51:33,910 - INFO - [ITEM] Created: Mains_nEnergy24h (Number) - Successfully created item
+2026-01-21 05:51:33,916 - INFO - [API] Created new item: Mains_nEnergy
+2026-01-21 05:51:33,916 - INFO - [ITEM] Created: Mains_nEnergy (Number) - Successfully created item
+2026-01-21 05:51:33,923 - INFO - [API] Created new item: B01T001_sReset
+2026-01-21 05:51:33,924 - INFO - [ITEM] Created: B01T001_sReset (Switch) - Successfully created item
+2026-01-21 05:51:33,928 - INFO - [API] Created new item: ApplianceWashingMachine_nPower
+2026-01-21 05:51:33,929 - INFO - [ITEM] Created: ApplianceWashingMachine_nPower (Number) - Successfully created item
+2026-01-21 05:51:33,933 - INFO - [API] Created new item: ApplianceWashingMachine_nMode
+2026-01-21 05:51:33,933 - INFO - [ITEM] Created: ApplianceWashingMachine_nMode (Number) - Successfully created item
+2026-01-21 05:51:33,937 - INFO - [API] Created new item: ApplianceClothesDryer_nPower
+2026-01-21 05:51:33,937 - INFO - [ITEM] Created: ApplianceClothesDryer_nPower (Number) - Successfully created item
+2026-01-21 05:51:33,942 - INFO - [API] Created new item: ApplianceClothesDryer_nMode
+2026-01-21 05:51:33,942 - INFO - [ITEM] Created: ApplianceClothesDryer_nMode (Number) - Successfully created item
+2026-01-21 05:51:33,946 - INFO - [API] Created new item: ApplianceDishwasher_nPower
+2026-01-21 05:51:33,946 - INFO - [ITEM] Created: ApplianceDishwasher_nPower (Number) - Successfully created item
+2026-01-21 05:51:33,955 - INFO - [API] Created new item: ApplianceDishwasher_nMode
+2026-01-21 05:51:33,956 - INFO - [ITEM] Created: ApplianceDishwasher_nMode (Number) - Successfully created item
+2026-01-21 05:51:33,961 - INFO - [API] Created new item: ApplianceFreezer_nPower
+2026-01-21 05:51:33,961 - INFO - [ITEM] Created: ApplianceFreezer_nPower (Number) - Successfully created item
+2026-01-21 05:51:33,966 - INFO - [API] Created new item: ApplianceFreezer_nMode
+2026-01-21 05:51:33,966 - INFO - [ITEM] Created: ApplianceFreezer_nMode (Number) - Successfully created item
+2026-01-21 05:51:33,971 - INFO - [API] Created new item: ApplianceWaterHeater_nPower
+2026-01-21 05:51:33,971 - INFO - [ITEM] Created: ApplianceWaterHeater_nPower (Number) - Successfully created item
+2026-01-21 05:51:33,975 - INFO - [API] Created new item: ApplianceWaterHeater_nMode
+2026-01-21 05:51:33,975 - INFO - [ITEM] Created: ApplianceWaterHeater_nMode (Number) - Successfully created item
+2026-01-21 05:51:33,975 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 05:51:33,976 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 05:51:33,976 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 05:51:33,976 - INFO - 
+--- Installing Bindings ---
+2026-01-21 05:51:33,976 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 05:51:33,976 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 05:51:33,978 - INFO - 
+--- Creating 19 Rules ---
+2026-01-21 05:51:33,983 - INFO -   [API] Created new rule: s_general_Initialize_1
+2026-01-21 05:51:33,983 - INFO - [RULE] Created: s_general_Initialize_1 (Initialize) - Successfully created rule
+2026-01-21 05:51:33,986 - INFO -   [API] Created new rule: s_general_Start_of_morning_2
+2026-01-21 05:51:33,986 - INFO - [RULE] Created: s_general_Start_of_morning_2 (Start of morning) - Successfully created rule
+2026-01-21 05:51:34,038 - INFO -   [API] Created new rule: s_general_Start_of_day_3
+2026-01-21 05:51:34,038 - INFO - [RULE] Created: s_general_Start_of_day_3 (Start of day) - Successfully created rule
+2026-01-21 05:51:34,044 - INFO -   [API] Created new rule: s_general_Start_of_evening_4
+2026-01-21 05:51:34,044 - INFO - [RULE] Created: s_general_Start_of_evening_4 (Start of evening) - Successfully created rule
+2026-01-21 05:51:34,048 - INFO -   [API] Created new rule: s_general_Start_of_night_5
+2026-01-21 05:51:34,049 - INFO - [RULE] Created: s_general_Start_of_night_5 (Start of night) - Successfully created rule
+2026-01-21 05:51:34,063 - INFO -   [API] Created new rule: s_network_Internet__Connectivity_1
+2026-01-21 05:51:34,064 - INFO - [RULE] Created: s_network_Internet__Connectivity_1 (Internet - Connectivity) - Successfully created rule
+2026-01-21 05:51:34,068 - INFO -   [API] Created new rule: s_network_Internet__Speed_test_2
+2026-01-21 05:51:34,069 - INFO - [RULE] Created: s_network_Internet__Speed_test_2 (Internet - Speed test) - Successfully created rule
+2026-01-21 05:51:34,075 - INFO -   [API] Created new rule: s_electricity_Update_1
+2026-01-21 05:51:34,075 - INFO - [RULE] Created: s_electricity_Update_1 (Update) - Successfully created rule
+2026-01-21 05:51:34,080 - INFO -   [API] Created new rule: s_appliances_Appliance__Washing_machine__rule_1_1
+2026-01-21 05:51:34,080 - INFO - [RULE] Created: s_appliances_Appliance__Washing_machine__rule_1_1 (Appliance - Washing machine - rule #1) - Successfully created rule
+2026-01-21 05:51:34,083 - INFO -   [API] Created new rule: s_appliances_Appliance__Washing_machine__rule_2_2
+2026-01-21 05:51:34,084 - INFO - [RULE] Created: s_appliances_Appliance__Washing_machine__rule_2_2 (Appliance - Washing machine - rule #2) - Successfully created rule
+2026-01-21 05:51:34,087 - INFO -   [API] Created new rule: s_appliances_Appliance__Washing_machine__rule_3_3
+2026-01-21 05:51:34,088 - INFO - [RULE] Created: s_appliances_Appliance__Washing_machine__rule_3_3 (Appliance - Washing machine - rule #3) - Successfully created rule
+2026-01-21 05:51:34,092 - INFO -   [API] Created new rule: s_appliances_Appliance__Clothes_dryer__rule_1_4
+2026-01-21 05:51:34,093 - INFO - [RULE] Created: s_appliances_Appliance__Clothes_dryer__rule_1_4 (Appliance - Clothes dryer - rule #1) - Successfully created rule
+2026-01-21 05:51:34,097 - INFO -   [API] Created new rule: s_appliances_Appliance__Clothes_dryer__rule_2_5
+2026-01-21 05:51:34,098 - INFO - [RULE] Created: s_appliances_Appliance__Clothes_dryer__rule_2_5 (Appliance - Clothes dryer - rule #2) - Successfully created rule
+2026-01-21 05:51:34,104 - INFO -   [API] Created new rule: s_appliances_Appliance__Clothes_dryer__rule_3_6
+2026-01-21 05:51:34,106 - INFO - [RULE] Created: s_appliances_Appliance__Clothes_dryer__rule_3_6 (Appliance - Clothes dryer - rule #3) - Successfully created rule
+2026-01-21 05:51:34,110 - INFO -   [API] Created new rule: s_appliances_Appliance__Dishwasher__rule_1_7
+2026-01-21 05:51:34,111 - INFO - [RULE] Created: s_appliances_Appliance__Dishwasher__rule_1_7 (Appliance - Dishwasher - rule #1) - Successfully created rule
+2026-01-21 05:51:34,115 - INFO -   [API] Created new rule: s_appliances_Appliance__Dishwasher__rule_2_8
+2026-01-21 05:51:34,116 - INFO - [RULE] Created: s_appliances_Appliance__Dishwasher__rule_2_8 (Appliance - Dishwasher - rule #2) - Successfully created rule
+2026-01-21 05:51:34,121 - INFO -   [API] Created new rule: s_appliances_Appliance__Dishwasher__rule_3_9
+2026-01-21 05:51:34,121 - INFO - [RULE] Created: s_appliances_Appliance__Dishwasher__rule_3_9 (Appliance - Dishwasher - rule #3) - Successfully created rule
+2026-01-21 05:51:34,125 - INFO -   [API] Created new rule: s_appliances_Appliance__Freezer__rule_1_10
+2026-01-21 05:51:34,125 - INFO - [RULE] Created: s_appliances_Appliance__Freezer__rule_1_10 (Appliance - Freezer - rule #1) - Successfully created rule
+2026-01-21 05:51:34,128 - INFO -   [API] Created new rule: s_appliances_Appliance__Water_heater__rule_1_11
+2026-01-21 05:51:34,129 - INFO - [RULE] Created: s_appliances_Appliance__Water_heater__rule_1_11 (Appliance - Water heater - rule #1) - Successfully created rule
+2026-01-21 05:51:34,129 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 05:51:34,129 - INFO - Execution completed at 2026-01-21 05:51:34.129363
+2026-01-21 05:51:34,129 - INFO - Total duration: 64.62 seconds
+2026-01-21 05:51:34,130 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 05:51:34,130 - INFO - Items Created: 30
+2026-01-21 05:51:34,130 - INFO - Items Updated: 0
+2026-01-21 05:51:34,130 - INFO - Rules Created: 19
+2026-01-21 05:51:34,130 - INFO - Rules Skipped: 0
+2026-01-21 05:51:34,130 - INFO - Bindings Installed: 0
+2026-01-21 05:51:34,130 - INFO - Bindings Failed: 0
+2026-01-21 05:51:34,131 - INFO - Bindings Not Installable: 1
+2026-01-21 05:51:34,131 - INFO - Errors: 2
+2026-01-21 05:51:34,131 - INFO - Success Rate: 96.00%
+2026-01-21 05:51:34,131 - INFO - 
+All logs saved to: shared_data/20260121_055029_gemini_full_v4
+2026-01-21 05:51:34,131 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_055029_gemini_full_v4/complete.txt

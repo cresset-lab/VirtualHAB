@@ -1,0 +1,150 @@
+2026-01-19 06:31:41,617 - INFO - Execution started at 2026-01-19 06:31:41.617515
+2026-01-19 06:31:41,617 - INFO - Output directory: shared_data/20260119_063141_regex_my_openhab_config-master
+2026-01-19 06:31:41,618 - INFO - Output directory: shared_data/20260119_063141_regex_my_openhab_config-master
+2026-01-19 06:31:41,618 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:31:41,618 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:31:41,621 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:44,624 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:47,679 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:50,738 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:53,760 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:31:53,760 - INFO - Fetched - 12 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:31:53,760 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:31:53,760 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:31:53,760 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:31:53,760 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:31:53,767 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:31:53,767 - INFO - [WARN] No filter specified. Deleting all 7 rules.
+2026-01-19 06:31:53,771 - INFO -   [DELETED] Rule: outdoor_lights_React_to_sunrise_1
+2026-01-19 06:31:53,778 - INFO -   [DELETED] Rule: outdoor_lights_Controller_43_3
+2026-01-19 06:31:53,782 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:31:53,785 - INFO -   [DELETED] Rule: sun2_Derive_Local_Sunrise_Time_1
+2026-01-19 06:31:53,788 - INFO -   [DELETED] Rule: temp_Update_max_and_min_temperatures_1
+2026-01-19 06:31:53,791 - INFO -   [DELETED] Rule: sun2_Derive_Local_Sunset_Time_2
+2026-01-19 06:31:53,794 - INFO -   [DELETED] Rule: outdoor_lights_React_to_sunset_2
+2026-01-19 06:31:53,794 - INFO - Deleted 6 rules, failed 1.
+2026-01-19 06:31:53,794 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:31:53,794 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:31:53,798 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:31:53,798 - INFO - [WARN] No filter specified. Deleting all 12 items.
+2026-01-19 06:31:53,801 - INFO -   [DELETED] Item: SunRiseTime
+2026-01-19 06:31:53,804 - INFO -   [DELETED] Item: td_sensor_11_1_min
+2026-01-19 06:31:53,806 - INFO -   [DELETED] Item: SunSetTime
+2026-01-19 06:31:53,809 - INFO -   [DELETED] Item: SunSet
+2026-01-19 06:31:53,811 - INFO -   [DELETED] Item: Switch
+2026-01-19 06:31:53,813 - INFO -   [DELETED] Item: SunRiseTimer
+2026-01-19 06:31:53,815 - INFO -   [DELETED] Item: SunRise
+2026-01-19 06:31:53,817 - INFO -   [DELETED] Item: SunSetTimer
+2026-01-19 06:31:53,820 - INFO -   [DELETED] Item: td_sensor_11_1_max
+2026-01-19 06:31:53,822 - INFO -   [DELETED] Item: td_sensor_mandolyn_11_1
+2026-01-19 06:31:53,824 - INFO -   [DELETED] Item: td_device_21
+2026-01-19 06:31:53,826 - INFO -   [DELETED] Item: td_device_43
+2026-01-19 06:31:53,826 - INFO - Deleted 12 items, failed 0.
+2026-01-19 06:31:53,826 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:31:53,829 - INFO - 
+--- Creating 24 Items ---
+2026-01-19 06:31:53,836 - INFO - [API] Created new item: nilan_user_tempset_div
+2026-01-19 06:31:53,837 - INFO - [ITEM] Created: nilan_user_tempset_div (Number) - Successfully created item
+2026-01-19 06:31:53,841 - INFO - [API] Created new item: nilan_t12_div
+2026-01-19 06:31:53,841 - INFO - [ITEM] Created: nilan_t12_div (Number) - Successfully created item
+2026-01-19 06:31:53,844 - INFO - [API] Created new item: nilan_boiler_nighttime_reset_event
+2026-01-19 06:31:53,844 - INFO - [ITEM] Created: nilan_boiler_nighttime_reset_event (Switch) - Successfully created item
+2026-01-19 06:31:53,846 - INFO - [API] Created new item: nilan_t12_tempset_div
+2026-01-19 06:31:53,847 - INFO - [ITEM] Created: nilan_t12_tempset_div (Number) - Successfully created item
+2026-01-19 06:31:53,849 - INFO - [API] Created new item: nilanuser_en_t12_autoreduction
+2026-01-19 06:31:53,850 - INFO - [ITEM] Created: nilanuser_en_t12_autoreduction (Switch) - Successfully created item
+2026-01-19 06:31:53,852 - INFO - [API] Created new item: nilan_boiler_nighttime_end
+2026-01-19 06:31:53,852 - INFO - [ITEM] Created: nilan_boiler_nighttime_end (Number) - Successfully created item
+2026-01-19 06:31:53,855 - INFO - [API] Created new item: nilanuser_t12_currently_reduced
+2026-01-19 06:31:53,855 - INFO - [ITEM] Created: nilanuser_t12_currently_reduced (Switch) - Successfully created item
+2026-01-19 06:31:53,857 - INFO - [API] Created new item: nilan_user_tempset
+2026-01-19 06:31:53,858 - INFO - [ITEM] Created: nilan_user_tempset (Number) - Successfully created item
+2026-01-19 06:31:53,860 - INFO - [API] Created new item: nilanuser_t12_reduced
+2026-01-19 06:31:53,860 - INFO - [ITEM] Created: nilanuser_t12_reduced (Number) - Successfully created item
+2026-01-19 06:31:53,862 - INFO - [API] Created new item: nilan_t12_tempset
+2026-01-19 06:31:53,862 - INFO - [ITEM] Created: nilan_t12_tempset (Number) - Successfully created item
+2026-01-19 06:31:53,865 - INFO - [API] Created new item: sourceEl
+2026-01-19 06:31:53,865 - INFO - [ITEM] Created: sourceEl (Number) - Successfully created item
+2026-01-19 06:31:53,867 - INFO - [API] Created new item: nilanuser_t12_nonreduced_backup
+2026-01-19 06:31:53,867 - INFO - [ITEM] Created: nilanuser_t12_nonreduced_backup (Number) - Successfully created item
+2026-01-19 06:31:53,869 - INFO - [API] Created new item: targetEl
+2026-01-19 06:31:53,869 - INFO - [ITEM] Created: targetEl (Number) - Successfully created item
+2026-01-19 06:31:53,872 - INFO - [API] Created new item: gRRD4J_1
+2026-01-19 06:31:53,872 - INFO - [ITEM] Created: gRRD4J_1 (Group) - Successfully created item
+2026-01-19 06:31:53,874 - INFO - [API] Created new item: Sunset_Event_2hPre
+2026-01-19 06:31:53,875 - INFO - [ITEM] Created: Sunset_Event_2hPre (Switch) - Successfully created item
+2026-01-19 06:31:53,876 - INFO - [API] Created new item: nilan_t11_tempset
+2026-01-19 06:31:53,877 - INFO - [ITEM] Created: nilan_t11_tempset (Number) - Successfully created item
+2026-01-19 06:31:53,878 - INFO - [API] Created new item: nilan_t12_estimated_finished
+2026-01-19 06:31:53,879 - INFO - [ITEM] Created: nilan_t12_estimated_finished (Switch) - Successfully created item
+2026-01-19 06:31:53,881 - INFO - [API] Created new item: nilan_boiler_nighttime_begin
+2026-01-19 06:31:53,881 - INFO - [ITEM] Created: nilan_boiler_nighttime_begin (Number) - Successfully created item
+2026-01-19 06:31:53,883 - INFO - [API] Created new item: Sunrise_Event_2hPost
+2026-01-19 06:31:53,883 - INFO - [ITEM] Created: Sunrise_Event_2hPost (Switch) - Successfully created item
+2026-01-19 06:31:53,885 - INFO - [API] Created new item: nilan_boiler_nighttime
+2026-01-19 06:31:53,885 - INFO - [ITEM] Created: nilan_boiler_nighttime (Switch) - Successfully created item
+2026-01-19 06:31:53,887 - INFO - [API] Created new item: heat_nilan
+2026-01-19 06:31:53,888 - INFO - [ITEM] Created: heat_nilan (Switch) - Successfully created item
+2026-01-19 06:31:53,889 - INFO - [API] Created new item: nilan_t11_tempset_div
+2026-01-19 06:31:53,890 - INFO - [ITEM] Created: nilan_t11_tempset_div (Number) - Successfully created item
+2026-01-19 06:31:53,892 - INFO - [API] Created new item: nilan_t12_trend_k
+2026-01-19 06:31:53,892 - INFO - [ITEM] Created: nilan_t12_trend_k (String) - Successfully created item
+2026-01-19 06:31:53,894 - INFO - [API] Created new item: nilan_boiler_nighttime_set_event
+2026-01-19 06:31:53,894 - INFO - [ITEM] Created: nilan_boiler_nighttime_set_event (Number) - Successfully created item
+2026-01-19 06:31:53,894 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:31:53,895 - INFO - No bindings found in rules dataset
+2026-01-19 06:31:53,896 - INFO - 
+--- Creating 14 Rules ---
+2026-01-19 06:31:53,900 - INFO -   [API] Created new rule: nilan_boilerdata_estimation_Nilan_boiler_estimation_values_init_1
+2026-01-19 06:31:53,901 - INFO - [RULE] Created: nilan_boilerdata_estimation_Nilan_boiler_estimation_values_init_1 (Nilan boiler estimation values init) - Successfully created rule
+2026-01-19 06:31:53,904 - INFO -   [API] Created new rule: nilan_boilerdata_estimation_Nilan_calculate_boiler_estimation_data_2
+2026-01-19 06:31:53,904 - INFO - [RULE] Created: nilan_boilerdata_estimation_Nilan_calculate_boiler_estimation_data_2 (Nilan calculate boiler estimation data) - Successfully created rule
+2026-01-19 06:31:53,907 - INFO -   [API] Created new rule: nilan_nighttime_reduction_nighttime_mode_updater_1
+2026-01-19 06:31:53,907 - INFO - [RULE] Created: nilan_nighttime_reduction_nighttime_mode_updater_1 (nighttime mode updater) - Successfully created rule
+2026-01-19 06:31:53,910 - INFO -   [API] Created new rule: nilan_nighttime_reduction_Nilan_Init_virtual_Items_of_nilan_night_time_reduction_2
+2026-01-19 06:31:53,910 - INFO - [RULE] Created: nilan_nighttime_reduction_Nilan_Init_virtual_Items_of_nilan_night_time_reduction_2 (Nilan Init virtual Items of nilan night time reduction) - Successfully created rule
+2026-01-19 06:31:53,913 - INFO -   [API] Created new rule: nilan_nighttime_reduction_react_on_Astro_nighttime_events_3
+2026-01-19 06:31:53,913 - INFO - [RULE] Created: nilan_nighttime_reduction_react_on_Astro_nighttime_events_3 (react on Astro nighttime events) - Successfully created rule
+2026-01-19 06:31:53,916 - INFO -   [API] Created new rule: nilan_nighttime_reduction_check_if_nighttime_has_been_interrupted_by_user_changes_on_nilan_t12_tempset_4
+2026-01-19 06:31:53,916 - INFO - [RULE] Created: nilan_nighttime_reduction_check_if_nighttime_has_been_interrupted_by_user_changes_on_nilan_t12_tempset_4 (check if nighttime has been interrupted by user changes (on nilan_t12_tempset)) - Successfully created rule
+2026-01-19 06:31:53,918 - INFO -   [API] Created new rule: sun_events_reset_Sunrise_Event_2hPost_1
+2026-01-19 06:31:53,919 - INFO - [RULE] Created: sun_events_reset_Sunrise_Event_2hPost_1 (reset Sunrise_Event_2hPost) - Successfully created rule
+2026-01-19 06:31:53,921 - INFO -   [API] Created new rule: sun_events_reset_Sunset_Event_2hPre_2
+2026-01-19 06:31:53,921 - INFO - [RULE] Created: sun_events_reset_Sunset_Event_2hPre_2 (reset Sunset_Event_2hPre) - Successfully created rule
+2026-01-19 06:31:53,925 - INFO -   [API] Created new rule: nilan_set_systemUpAndRunning_shortly_after_boot_1
+2026-01-19 06:31:53,927 - INFO - [RULE] Created: nilan_set_systemUpAndRunning_shortly_after_boot_1 (set systemUpAndRunning shortly after boot) - Successfully created rule
+2026-01-19 06:31:53,931 - INFO -   [API] Created new rule: nilan_nilan_t015_sensor_division_100_2
+2026-01-19 06:31:53,931 - INFO - [RULE] Created: nilan_nilan_t015_sensor_division_100_2 (nilan t0-15 sensor division 100) - Successfully created rule
+2026-01-19 06:31:53,934 - INFO -   [API] Created new rule: nilan_nilan_user_tempset_div_restore100_3
+2026-01-19 06:31:53,935 - INFO - [RULE] Created: nilan_nilan_user_tempset_div_restore100_3 (nilan_user_tempset_div restore*100) - Successfully created rule
+2026-01-19 06:31:53,938 - INFO -   [API] Created new rule: nilan_nilan_t11_tempset_div_restore100_4
+2026-01-19 06:31:53,938 - INFO - [RULE] Created: nilan_nilan_t11_tempset_div_restore100_4 (nilan_t11_tempset_div restore*100) - Successfully created rule
+2026-01-19 06:31:53,941 - INFO -   [API] Created new rule: nilan_nilan_hotwater_t12_div_restore100_5
+2026-01-19 06:31:53,941 - INFO - [RULE] Created: nilan_nilan_hotwater_t12_div_restore100_5 (nilan_hotwater_t12_div restore*100) - Successfully created rule
+2026-01-19 06:31:53,944 - INFO -   [API] Created new rule: init_virtual_values_Init_virtual_Items_1
+2026-01-19 06:31:53,944 - INFO - [RULE] Created: init_virtual_values_Init_virtual_Items_1 (Init virtual Items) - Successfully created rule
+2026-01-19 06:31:53,944 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:31:53,944 - INFO - Execution completed at 2026-01-19 06:31:53.944760
+2026-01-19 06:31:53,944 - INFO - Total duration: 12.33 seconds
+2026-01-19 06:31:53,945 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:31:53,945 - INFO - Items Created: 24
+2026-01-19 06:31:53,945 - INFO - Items Updated: 0
+2026-01-19 06:31:53,945 - INFO - Rules Created: 14
+2026-01-19 06:31:53,945 - INFO - Rules Skipped: 0
+2026-01-19 06:31:53,945 - INFO - Bindings Installed: 0
+2026-01-19 06:31:53,945 - INFO - Bindings Failed: 0
+2026-01-19 06:31:53,945 - INFO - Bindings Not Installable: 0
+2026-01-19 06:31:53,945 - INFO - Errors: 1
+2026-01-19 06:31:53,945 - INFO - Success Rate: 97.37%
+2026-01-19 06:31:53,945 - INFO - 
+All logs saved to: shared_data/20260119_063141_regex_my_openhab_config-master
+2026-01-19 06:31:53,946 - INFO - Created completion marker: shared_data/20260119_063141_regex_my_openhab_config-master/complete.txt

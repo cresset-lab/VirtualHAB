@@ -1,0 +1,64 @@
+SUMMARY
+App Name,OpenHAB_configuration-master_2
+Experiment Mode,regex
+Execution Folder,20260119_061845_regex_OpenHAB_configuration-master_2
+Total Expected,32
+Total Created,37
+Correctly Created,7
+Misconfigured,21
+Missing,4
+Extra,9
+Accuracy (%),21.88
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+sLightsAll,Number,Сцены
+sLightsHallMainHold,Switch,Сцена долгое нажатия
+Illuminance,Number,Освещенность [%d лк]
+YandexTraffic,Number,Пробки
+SensorHallMotion,Switch,Движение [MAP(motion.map):%s]
+LightHallMainDimmer,Dimmer,Диммер [%d]
+TvBedroomHdmi,Switch,HDMI
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+HeaterState,Switch,Number,Type mismatch
+LightBedroomMainDimmer,Dimmer,Number,Type mismatch
+NightlightBedroomBrightness,Dimmer,Number,Type mismatch
+LightHallMainLevel,Dimmer,Switch,Type mismatch
+TvBedroomSource,Number,Switch,Type mismatch
+HeaterTemp,Number,Switch,Type mismatch
+DawnStart,DateTime,Number,Type mismatch
+sNobodyhome,Switch,Number,Type mismatch
+NightlightBedroomKelvin,Dimmer,Number,Type mismatch
+LightLivingMainLevel,Dimmer,Switch,Type mismatch
+sLightsBedroom,Number,Switch,Type mismatch
+DuskEnd,DateTime,Number,Type mismatch
+NightlightBedroomColor,Color,Number,Type mismatch
+LightHallMainSwitch,Switch,Number,Type mismatch
+sLights,Group,Switch,Type mismatch
+LightBedroomMainLevel,Dimmer,Switch,Type mismatch
+sLightsHall,Number,Switch,Type mismatch
+selHeater,Number,Switch,Type mismatch
+NightlightBedroomSaturation,Dimmer,Number,Type mismatch
+sLightsLiving,Number,Switch,Type mismatch
+NightlightBedroomHue,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+TvBedroomTv,Switch,TV
+LightLivingMainDimmer,Dimmer,Диммер [%d]
+HeaterStateAck,Switch,
+TempOut,Number,Температура [%.1f °C]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+LightBedroomMain,Number,Created
+item,Switch,Created
+vNightlightBedroomHue,Number,Created
+vNightlightBedroomSaturation,Number,Created
+iPhone1Longitude,Switch,Created
+iPhone1Accuracy,Switch,Created
+iPhone1Battery,Number,Created
+iPhone1Latitude,Switch,Created
+vNightlightBedroomKelvin,Number,Created

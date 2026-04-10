@@ -1,0 +1,67 @@
+2026-01-19 07:05:49,605 - INFO - Execution started at 2026-01-19 07:05:49.605141
+2026-01-19 07:05:49,605 - INFO - Output directory: shared_data/20260119_070549_regex_toprod
+2026-01-19 07:05:49,605 - INFO - Output directory: shared_data/20260119_070549_regex_toprod
+2026-01-19 07:05:49,605 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:05:49,605 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:05:49,607 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:05:52,610 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:05:55,650 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:05:58,715 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:06:01,741 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:06:04,772 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:06:04,772 - INFO - Fetched - 2 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:06:04,772 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:06:04,773 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:06:04,773 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:06:04,773 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:06:04,781 - INFO - [API] Fetched all rules successfully.
+2026-01-19 07:06:04,781 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-19 07:06:04,785 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 07:06:04,790 - INFO -   [DELETED] Rule: tf_Relay_Status_2
+2026-01-19 07:06:04,793 - INFO -   [DELETED] Rule: tf_change_every_5_seconds_1
+2026-01-19 07:06:04,793 - INFO - Deleted 2 rules, failed 1.
+2026-01-19 07:06:04,793 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:06:04,793 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:06:04,796 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:06:04,796 - INFO - [WARN] No filter specified. Deleting all 2 items.
+2026-01-19 07:06:04,799 - INFO -   [DELETED] Item: relaystatus
+2026-01-19 07:06:04,801 - INFO -   [DELETED] Item: relay
+2026-01-19 07:06:04,802 - INFO - Deleted 2 items, failed 0.
+2026-01-19 07:06:04,802 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:06:04,803 - INFO - 
+--- Creating 1 Items ---
+2026-01-19 07:06:04,809 - INFO - [API] Created new item: Light_GF_LV_Aquarium
+2026-01-19 07:06:04,810 - INFO - [ITEM] Created: Light_GF_LV_Aquarium (Switch) - Successfully created item
+2026-01-19 07:06:04,810 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:06:04,810 - INFO - No bindings found in rules dataset
+2026-01-19 07:06:04,810 - INFO - 
+--- Creating 2 Rules ---
+2026-01-19 07:06:04,814 - INFO -   [API] Created new rule: default_Switchoff_Aquarium_Light_1
+2026-01-19 07:06:04,815 - INFO - [RULE] Created: default_Switchoff_Aquarium_Light_1 (Switch-off Aquarium Light) - Successfully created rule
+2026-01-19 07:06:04,819 - INFO -   [API] Created new rule: default_Switchon_Aquarium_Light_2
+2026-01-19 07:06:04,820 - INFO - [RULE] Created: default_Switchon_Aquarium_Light_2 (Switch-on Aquarium Light) - Successfully created rule
+2026-01-19 07:06:04,820 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:06:04,820 - INFO - Execution completed at 2026-01-19 07:06:04.820715
+2026-01-19 07:06:04,820 - INFO - Total duration: 15.22 seconds
+2026-01-19 07:06:04,821 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:06:04,821 - INFO - Items Created: 1
+2026-01-19 07:06:04,821 - INFO - Items Updated: 0
+2026-01-19 07:06:04,821 - INFO - Rules Created: 2
+2026-01-19 07:06:04,822 - INFO - Rules Skipped: 0
+2026-01-19 07:06:04,822 - INFO - Bindings Installed: 0
+2026-01-19 07:06:04,822 - INFO - Bindings Failed: 0
+2026-01-19 07:06:04,822 - INFO - Bindings Not Installable: 0
+2026-01-19 07:06:04,822 - INFO - Errors: 1
+2026-01-19 07:06:04,822 - INFO - Success Rate: 66.67%
+2026-01-19 07:06:04,822 - INFO - 
+All logs saved to: shared_data/20260119_070549_regex_toprod
+2026-01-19 07:06:04,822 - INFO - Created completion marker: shared_data/20260119_070549_regex_toprod/complete.txt

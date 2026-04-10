@@ -1,0 +1,67 @@
+rule "Smart Natalie Room Rule"
+when
+	Item SmartNatalieBedroom received command
+then
+	logWarn("Bigboxer23", "Smart Natalie: " + receivedCommand + " " + now.getHourOfDay + " " + NatalieRoomLight.state)
+	var aPurple = "1,2,3"
+    aPurple = "5,2,6"
+
+    
+	if (receivedCommand == OFF || receivedCommand == 0)
+	{
+		if (NatalieRoomLight.state == 0)
+		{
+			NatalieReadingLamp.sendCommand(receivedCommand);
+		}
+		NatalieRoomLight.sendCommand(receivedCommand);
+		NatalieRoomWindow.sendCommand(receivedCommand);
+		if (now.getHourOfDay >= 7 && now.getHourOfDay < 19)
+		{
+			NatalieFan.sendCommand(receivedCommand);
+			NatatalieLamp.sendCommand(receivedCommand);
+			NataliesAccent.sendCommand(receivedCommand);
+			NatalieFan.sendCommand(OFF);
+		} else
+		{
+			NatatalieLamp.sendCommand(aPurple)
+            NataliesAccent.sendCommand(aPurple)
+            Hallway.sendCommand(receivedCommand);
+			Upstairs.sendCommand(receivedCommand);
+			EntryWay.sendCommand(receivedCommand);
+			LaundryRoom.sendCommand(receivedCommand);
+			NatalieFan.sendCommand(ON);
+		}
+		if (now.getHourOfDay < 7 && now.getHourOfDay > 21)
+        {
+            SmartUpstairsBathroom.sendCommand(receivedCommand);
+        }
+
+	} else
+	{
+		if (now.getHourOfDay >= 7 && now.getHourOfDay < 19)
+		{
+			if (receivedCommand == ON)
+			{
+				NatalieRoomLight.sendCommand(100);
+				NatalieRoomWindow.sendCommand(100);
+			} else
+			{
+				NatalieRoomLight.sendCommand(receivedCommand);
+				NatalieRoomWindow.sendCommand(receivedCommand);
+			}
+			NatalieFan.sendCommand(OFF);
+		} else
+		{
+			if (receivedCommand == ON)
+			{
+                NatalieReadingLamp.sendCommand(40)
+                NatatalieLamp.sendCommand(aPurple)
+                NataliesAccent.sendCommand(aPurple)
+                NatalieFan.sendCommand(ON)
+			} else
+			{
+				NatalieReadingLamp.sendCommand(receivedCommand);
+			}
+		}
+	}
+end

@@ -1,0 +1,32 @@
+SUMMARY
+App Name,openhab_config-main
+Experiment Mode,gemini
+Execution Folder,20260121_084809_gemini_openhab_config-main
+Total Expected,6
+Total Created,9
+Correctly Created,6
+Misconfigured,0
+Missing,0
+Extra,3
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+vMorning_Time,DateTime,Morning [%1$tH:%1$tM]
+vBed_Time,DateTime,Bed [%1$tH:%1$tM]
+vSunset_Time,DateTime,Evening [%1$tH:%1$tM]
+vTimeOfDay,String,Current Time of Day [MAP(weather.map):%s]
+vNight_Time,DateTime,Night [%1$tH:%1$tM]
+vEvening_Time,DateTime,Afternoon [ %1$tH:%1$tM]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+ZWaveNode008ZW100Multisensor6_MotionAlarm,Switch,Updated
+FrontPorchLight_Power,Switch,Updated
+vSunrise_Time,DateTime,Created

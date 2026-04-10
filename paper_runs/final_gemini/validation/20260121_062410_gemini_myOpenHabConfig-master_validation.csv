@@ -1,0 +1,38 @@
+SUMMARY
+App Name,myOpenHabConfig-master
+Experiment Mode,gemini
+Execution Folder,20260121_062410_gemini_myOpenHabConfig-master
+Total Expected,14
+Total Created,15
+Correctly Created,14
+Misconfigured,0
+Missing,0
+Extra,1
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Light_hoek,Switch,TV-hoek
+Muur_strip,Dimmer,Strip 2 [%d %%]
+Scene_Radio,Number,Receiver Setting
+Weather_Temp_Min,Number,Today's Minimum [%.1f °C]
+dimmer_bed,Dimmer,Dimmer [%d %%]
+Msp,String,eval mspServer
+Weather_Temp_Balcony,Number,Weather Balcony  [%.1f °C]
+sleepTimer,Switch,Sleep Timer 10 minutes
+Weather_Temp_Max,Number,Today's Maximum [%.1f °C]
+Light_kast,Switch,Kastje
+Kast_led,Dimmer,Strip 1 [%d %%]
+Weather_Temperature,Number,Weather Outside [%.1f °C]
+Light_bureau,Switch,Bureau Hallogeen
+Scene_General,Number,Scene
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+netIPhone,Switch,Created

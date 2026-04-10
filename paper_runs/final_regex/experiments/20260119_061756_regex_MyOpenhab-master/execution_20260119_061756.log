@@ -1,0 +1,210 @@
+2026-01-19 06:17:56,146 - INFO - Execution started at 2026-01-19 06:17:56.146537
+2026-01-19 06:17:56,146 - INFO - Output directory: shared_data/20260119_061756_regex_MyOpenhab-master
+2026-01-19 06:17:56,146 - INFO - Output directory: shared_data/20260119_061756_regex_MyOpenhab-master
+2026-01-19 06:17:56,146 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:17:56,147 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:17:56,148 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:59,152 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:18:02,228 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:18:05,284 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:18:08,310 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:18:08,310 - INFO - Fetched - 4 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:18:08,311 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:18:08,311 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:18:08,311 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:18:08,311 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:18:08,318 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:18:08,319 - INFO - [WARN] No filter specified. Deleting all 4 rules.
+2026-01-19 06:18:08,326 - INFO -   [DELETED] Rule: default_2D_Diffusor_dimmen_3
+2026-01-19 06:18:08,333 - INFO -   [DELETED] Rule: default_set_gpio_to_pwm_on_startup_1
+2026-01-19 06:18:08,341 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:18:08,349 - INFO -   [DELETED] Rule: default_Fabis_Phone_Shake_2
+2026-01-19 06:18:08,349 - INFO - Deleted 3 rules, failed 1.
+2026-01-19 06:18:08,350 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:18:08,350 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:18:08,356 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:18:08,356 - INFO - [WARN] No filter specified. Deleting all 4 items.
+2026-01-19 06:18:08,361 - INFO -   [DELETED] Item: fabse_phone_shake
+2026-01-19 06:18:08,365 - INFO -   [DELETED] Item: Light_2DDiffusor_Links
+2026-01-19 06:18:08,369 - INFO -   [DELETED] Item: Light_2DDiffusor_Links_hw
+2026-01-19 06:18:08,373 - INFO -   [DELETED] Item: Scene_General
+2026-01-19 06:18:08,374 - INFO - Deleted 4 items, failed 0.
+2026-01-19 06:18:08,374 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:18:08,387 - INFO - 
+--- Creating 61 Items ---
+2026-01-19 06:18:08,395 - INFO - [API] Created new item: panasonic_heat_pump_RoomTherTemp
+2026-01-19 06:18:08,396 - INFO - [ITEM] Created: panasonic_heat_pump_RoomTherTemp (Number) - Successfully created item
+2026-01-19 06:18:08,400 - INFO - [API] Created new item: Zone4
+2026-01-19 06:18:08,403 - INFO - [ITEM] Created: Zone4 (Number) - Successfully created item
+2026-01-19 06:18:08,406 - INFO - [API] Created new item: Zone2_proxy
+2026-01-19 06:18:08,408 - INFO - [ITEM] Created: Zone2_proxy (Switch) - Successfully created item
+2026-01-19 06:18:08,411 - INFO - [API] Created new item: Lueftung_Filterlaufzeit_Message
+2026-01-19 06:18:08,412 - INFO - [ITEM] Created: Lueftung_Filterlaufzeit_Message (String) - Successfully created item
+2026-01-19 06:18:08,414 - INFO - [API] Created new item: GateDoors
+2026-01-19 06:18:08,415 - INFO - [ITEM] Created: GateDoors (Contact) - Successfully created item
+2026-01-19 06:18:08,418 - INFO - [API] Created new item: Lueftung_FilterfehlerI
+2026-01-19 06:18:08,419 - INFO - [ITEM] Created: Lueftung_FilterfehlerI (String) - Successfully created item
+2026-01-19 06:18:08,424 - INFO - [API] Created new item: panasonic_hwater
+2026-01-19 06:18:08,426 - INFO - [ITEM] Created: panasonic_hwater (Number) - Successfully created item
+2026-01-19 06:18:08,432 - INFO - [API] Created new item: HeatDemandMode
+2026-01-19 06:18:08,433 - INFO - [ITEM] Created: HeatDemandMode (Number) - Successfully created item
+2026-01-19 06:18:08,437 - INFO - [API] Created new item: Lueftung_Innentemperatur_Message
+2026-01-19 06:18:08,438 - INFO - [ITEM] Created: Lueftung_Innentemperatur_Message (String) - Successfully created item
+2026-01-19 06:18:08,441 - INFO - [API] Created new item: Auto_Mode
+2026-01-19 06:18:08,444 - INFO - [ITEM] Created: Auto_Mode (String) - Successfully created item
+2026-01-19 06:18:08,447 - INFO - [API] Created new item: Zone3_count
+2026-01-19 06:18:08,448 - INFO - [ITEM] Created: Zone3_count (Number) - Successfully created item
+2026-01-19 06:18:08,451 - INFO - [API] Created new item: panasonic_heat_pump_walve_state
+2026-01-19 06:18:08,455 - INFO - [ITEM] Created: panasonic_heat_pump_walve_state (Number) - Successfully created item
+2026-01-19 06:18:08,459 - INFO - [API] Created new item: panasonic_kwh_heatdiff
+2026-01-19 06:18:08,463 - INFO - [ITEM] Created: panasonic_kwh_heatdiff (Number) - Successfully created item
+2026-01-19 06:18:08,467 - INFO - [API] Created new item: VoiceCommand
+2026-01-19 06:18:08,470 - INFO - [ITEM] Created: VoiceCommand (Number) - Successfully created item
+2026-01-19 06:18:08,474 - INFO - [API] Created new item: panasonic_heat_pump_Mode
+2026-01-19 06:18:08,476 - INFO - [ITEM] Created: panasonic_heat_pump_Mode (Number) - Successfully created item
+2026-01-19 06:18:08,481 - INFO - [API] Created new item: panasonic_heat_pump_Holiday
+2026-01-19 06:18:08,482 - INFO - [ITEM] Created: panasonic_heat_pump_Holiday (Number) - Successfully created item
+2026-01-19 06:18:08,489 - INFO - [API] Created new item: previousState
+2026-01-19 06:18:08,491 - INFO - [ITEM] Created: previousState (Number) - Successfully created item
+2026-01-19 06:18:08,496 - INFO - [API] Created new item: Lueftung_Aussentemperatur_Message
+2026-01-19 06:18:08,499 - INFO - [ITEM] Created: Lueftung_Aussentemperatur_Message (String) - Successfully created item
+2026-01-19 06:18:08,505 - INFO - [API] Created new item: Zone1
+2026-01-19 06:18:08,506 - INFO - [ITEM] Created: Zone1 (Number) - Successfully created item
+2026-01-19 06:18:08,509 - INFO - [API] Created new item: Zone3
+2026-01-19 06:18:08,510 - INFO - [ITEM] Created: Zone3 (Number) - Successfully created item
+2026-01-19 06:18:08,515 - INFO - [API] Created new item: Zone2
+2026-01-19 06:18:08,516 - INFO - [ITEM] Created: Zone2 (Number) - Successfully created item
+2026-01-19 06:18:08,520 - INFO - [API] Created new item: Zone4_proxy
+2026-01-19 06:18:08,523 - INFO - [ITEM] Created: Zone4_proxy (Switch) - Successfully created item
+2026-01-19 06:18:08,527 - INFO - [API] Created new item: panasonic_heat_pump_PumpFlow
+2026-01-19 06:18:08,529 - INFO - [ITEM] Created: panasonic_heat_pump_PumpFlow (Number) - Successfully created item
+2026-01-19 06:18:08,533 - INFO - [API] Created new item: panasonic_kwh_watercons
+2026-01-19 06:18:08,534 - INFO - [ITEM] Created: panasonic_kwh_watercons (Number) - Successfully created item
+2026-01-19 06:18:08,538 - INFO - [API] Created new item: panasonic_cons_coolnew
+2026-01-19 06:18:08,539 - INFO - [ITEM] Created: panasonic_cons_coolnew (Switch) - Successfully created item
+2026-01-19 06:18:08,550 - INFO - [API] Created new item: Lueftung_Bypass
+2026-01-19 06:18:08,551 - INFO - [ITEM] Created: Lueftung_Bypass (Dimmer) - Successfully created item
+2026-01-19 06:18:08,555 - INFO - [API] Created new item: GateButton
+2026-01-19 06:18:08,556 - INFO - [ITEM] Created: GateButton (Switch) - Successfully created item
+2026-01-19 06:18:08,560 - INFO - [API] Created new item: Paradox_Arm0
+2026-01-19 06:18:08,564 - INFO - [ITEM] Created: Paradox_Arm0 (Number) - Successfully created item
+2026-01-19 06:18:08,567 - INFO - [API] Created new item: Proxy_Paradox_Arm0
+2026-01-19 06:18:08,568 - INFO - [ITEM] Created: Proxy_Paradox_Arm0 (Switch) - Successfully created item
+2026-01-19 06:18:08,574 - INFO - [API] Created new item: Lueftung_eff
+2026-01-19 06:18:08,575 - INFO - [ITEM] Created: Lueftung_eff (Switch) - Successfully created item
+2026-01-19 06:18:08,580 - INFO - [API] Created new item: Lauko_TP
+2026-01-19 06:18:08,582 - INFO - [ITEM] Created: Lauko_TP (Number) - Successfully created item
+2026-01-19 06:18:08,587 - INFO - [API] Created new item: Real_inlet
+2026-01-19 06:18:08,588 - INFO - [ITEM] Created: Real_inlet (Number) - Successfully created item
+2026-01-19 06:18:08,593 - INFO - [API] Created new item: Lueftung_Fan_Level
+2026-01-19 06:18:08,595 - INFO - [ITEM] Created: Lueftung_Fan_Level (Dimmer) - Successfully created item
+2026-01-19 06:18:08,599 - INFO - [API] Created new item: Lueftung_Fehlermeldung
+2026-01-19 06:18:08,601 - INFO - [ITEM] Created: Lueftung_Fehlermeldung (String) - Successfully created item
+2026-01-19 06:18:08,605 - INFO - [API] Created new item: Real_cop
+2026-01-19 06:18:08,606 - INFO - [ITEM] Created: Real_cop (Switch) - Successfully created item
+2026-01-19 06:18:08,611 - INFO - [API] Created new item: Zone1_count
+2026-01-19 06:18:08,613 - INFO - [ITEM] Created: Zone1_count (Number) - Successfully created item
+2026-01-19 06:18:08,619 - INFO - [API] Created new item: Lueftung_FilterfehlerE
+2026-01-19 06:18:08,622 - INFO - [ITEM] Created: Lueftung_FilterfehlerE (String) - Successfully created item
+2026-01-19 06:18:08,626 - INFO - [API] Created new item: Real_outlet
+2026-01-19 06:18:08,627 - INFO - [ITEM] Created: Real_outlet (Number) - Successfully created item
+2026-01-19 06:18:08,631 - INFO - [API] Created new item: Zone2_count
+2026-01-19 06:18:08,632 - INFO - [ITEM] Created: Zone2_count (Number) - Successfully created item
+2026-01-19 06:18:08,636 - INFO - [API] Created new item: Zhender_baypass
+2026-01-19 06:18:08,637 - INFO - [ITEM] Created: Zhender_baypass (Switch) - Successfully created item
+2026-01-19 06:18:08,641 - INFO - [API] Created new item: Lueftung_Abluft
+2026-01-19 06:18:08,645 - INFO - [ITEM] Created: Lueftung_Abluft (Number) - Successfully created item
+2026-01-19 06:18:08,651 - INFO - [API] Created new item: Lueftung_Status_Message
+2026-01-19 06:18:08,651 - INFO - [ITEM] Created: Lueftung_Status_Message (String) - Successfully created item
+2026-01-19 06:18:08,655 - INFO - [API] Created new item: panasonic_heat_pump_Shift_mode
+2026-01-19 06:18:08,656 - INFO - [ITEM] Created: panasonic_heat_pump_Shift_mode (String) - Successfully created item
+2026-01-19 06:18:08,660 - INFO - [API] Created new item: HeatDemand
+2026-01-19 06:18:08,662 - INFO - [ITEM] Created: HeatDemand (Number) - Successfully created item
+2026-01-19 06:18:08,669 - INFO - [API] Created new item: Zone1_proxy
+2026-01-19 06:18:08,669 - INFO - [ITEM] Created: Zone1_proxy (Switch) - Successfully created item
+2026-01-19 06:18:08,674 - INFO - [API] Created new item: Lueftung_Aussenlufttemperatur
+2026-01-19 06:18:08,677 - INFO - [ITEM] Created: Lueftung_Aussenlufttemperatur (Number) - Successfully created item
+2026-01-19 06:18:08,682 - INFO - [API] Created new item: panasonic_kwh_hwater
+2026-01-19 06:18:08,683 - INFO - [ITEM] Created: panasonic_kwh_hwater (Number) - Successfully created item
+2026-01-19 06:18:08,687 - INFO - [API] Created new item: Lueftung_Zulufttemperatur
+2026-01-19 06:18:08,687 - INFO - [ITEM] Created: Lueftung_Zulufttemperatur (Number) - Successfully created item
+2026-01-19 06:18:08,691 - INFO - [API] Created new item: panasonic_avg
+2026-01-19 06:18:08,695 - INFO - [ITEM] Created: panasonic_avg (Switch) - Successfully created item
+2026-01-19 06:18:08,701 - INFO - [API] Created new item: Lueftung_Auto_Mode
+2026-01-19 06:18:08,703 - INFO - [ITEM] Created: Lueftung_Auto_Mode (String) - Successfully created item
+2026-01-19 06:18:08,713 - INFO - [API] Created new item: Zone4_count
+2026-01-19 06:18:08,717 - INFO - [ITEM] Created: Zone4_count (Number) - Successfully created item
+2026-01-19 06:18:08,729 - INFO - [API] Created new item: Lueftung_Ablufttemperatur
+2026-01-19 06:18:08,740 - INFO - [ITEM] Created: Lueftung_Ablufttemperatur (Number) - Successfully created item
+2026-01-19 06:18:08,750 - INFO - [API] Created new item: Outlet_delta
+2026-01-19 06:18:08,752 - INFO - [ITEM] Created: Outlet_delta (Switch) - Successfully created item
+2026-01-19 06:18:08,761 - INFO - [API] Created new item: Lueftung_Ventilator_Message
+2026-01-19 06:18:08,767 - INFO - [ITEM] Created: Lueftung_Ventilator_Message (String) - Successfully created item
+2026-01-19 06:18:08,804 - ERROR - [ERROR] ItemCreation in create_item_from_builder for panasonic_kwh_heat: Failed to create/update {'type': 'Number', 'name': 'panasonic_kwh_heat', 'label': 'Virtual: panasonic kwh heat', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 500, Response: 
+2026-01-19 06:18:08,807 - ERROR - [ERROR] ItemCreation in create_item_from_builder for In_air_temp: Failed to create/update {'type': 'Number', 'name': 'In_air_temp', 'label': 'Virtual: In air temp', 'category': 'temperature', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,808 - ERROR - [ERROR] ItemCreation in create_item_from_builder for panasonic_w: Failed to create/update {'type': 'Number', 'name': 'panasonic_w', 'label': 'Virtual: panasonic w', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,810 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Lueftung_Fortlufttemperatur: Failed to create/update {'type': 'Number', 'name': 'Lueftung_Fortlufttemperatur', 'label': 'Virtual: Lueftung Fortlufttemperatur', 'category': 'temperature', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,811 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Lueftung_Filterlaufzeit: Failed to create/update {'type': 'Number', 'name': 'Lueftung_Filterlaufzeit', 'label': 'Virtual: Lueftung Filterlaufzeit', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,813 - ERROR - [ERROR] ItemCreation in create_item_from_builder for panasonic_cons_heatnew: Failed to create/update {'type': 'Switch', 'name': 'panasonic_cons_heatnew', 'label': 'Virtual: panasonic cons heatnew', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,818 - INFO - [API] Created new item: Lueftung_Zuluft
+2026-01-19 06:18:08,819 - INFO - [ITEM] Created: Lueftung_Zuluft (Number) - Successfully created item
+2026-01-19 06:18:08,819 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:18:08,820 - INFO - No bindings found in rules dataset
+2026-01-19 06:18:08,822 - INFO - 
+--- Creating 24 Rules ---
+2026-01-19 06:18:08,831 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for panasonic_Calculate_Kwh_Heat_water_comsumption_1: Failed to create/update {'uid': 'panasonic_Calculate_Kwh_Heat_water_comsumption_1', 'name': 'Calculate Kwh Heat water comsumption', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item panasonic_kwh_heat changed', 'configuration': {'itemName': 'panasonic_kwh_heat'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item panasonic_hwater changed', 'configuration': {'itemName': 'panasonic_hwater'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'var Number kwhwater = panasonic_kwh_heat.state as DecimalType\nif( (panasonic_hwater.state as Number)  == 1 || (panasonic_heat_pump_walve_state.state as Number) == 1 ) {\npostUpdate(panasonic_kwh_hwater,kwhwater)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Calculate Kwh Heat water comsumption', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,834 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for panasonic_Calculate_Kwh_HeatCool_and_water_comsumption_in_seperate_graphs_2: Failed to create/update {'uid': 'panasonic_Calculate_Kwh_HeatCool_and_water_comsumption_in_seperate_graphs_2', 'name': 'Calculate Kwh Heat/Cool and water comsumption in seperate graphs', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item panasonic_kwh_heat changed', 'configuration': {'itemName': 'panasonic_kwh_heat'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item panasonic_kwh_hwater changed', 'configuration': {'itemName': 'panasonic_kwh_hwater'}}, {'id': 'trigger_3', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item panasonic_heat_pump_Mode changed', 'configuration': {'itemName': 'panasonic_heat_pump_Mode'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'var Number kwhHeatdiff = panasonic_kwh_heat.deltaSince(now.withTimeAtStartOfDay())\nvar Number kwhwatercalc = panasonic_kwh_waterdiff1minute.sumSince(now.withTimeAtStartOfDay())\nvar Number diffnew = kwhHeatdiff - kwhwatercalc\nif( (panasonic_heat_pump_Mode.state as Number)  == 4 || (panasonic_heat_pump_Mode.state as Number) == 0 ) {\npostUpdate(panasonic_kwh_heatdiff,kwhHeatdiff)\npostUpdate(panasonic_kwh_watercons,kwhwatercalc)\npostUpdate(panasonic_cons_heatnew,diffnew)\npostUpdate(panasonic_cons_coolnew,0)\n}\nvar Number kwhCooldiff = panasonic_kwh_cool.deltaSince(now.withTimeAtStartOfDay())\nvar Number diffneww = kwhCooldiff - kwhwatercalc\nif( (panasonic_heat_pump_Mode.state as Number)  == 5 || (panasonic_heat_pump_Mode.state as Number) == 1 ) {\npostUpdate(panasonic_kwh_watercons,kwhwatercalc)\npostUpdate(panasonic_cons_coolnew,diffneww)\npostUpdate(panasonic_cons_heatnew,0)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Calculate Kwh Heat/Cool and water comsumption in seperate graphs', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,836 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for panasonic_COP_Calulation_3: Failed to create/update {'uid': 'panasonic_COP_Calulation_3', 'name': 'COP Calulation', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item panasonic_heat_pump_PumpFlow changed', 'configuration': {'itemName': 'panasonic_heat_pump_PumpFlow'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Real_outlet changed', 'configuration': {'itemName': 'Real_outlet'}}, {'id': 'trigger_3', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Real_inlet changed', 'configuration': {'itemName': 'Real_inlet'}}, {'id': 'trigger_4', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item panasonic_w changed', 'configuration': {'itemName': 'panasonic_w'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'var Outlet = Real_outlet.state as Number\nvar Inlet = Real_inlet.state as Number\nvar Number flow = panasonic_heat_pump_PumpFlow.state as DecimalType\nvar power = panasonic_w.state as Number\nif (Outlet > Inlet) {\nvar Number deltaT = Outlet - Inlet\nvar Number heatProd = ((flow / 60) * 4181) * deltaT\nvar Number realCop = heatProd / power\npostUpdate(Real_cop,realCop)\n}\nelse {\npostUpdate(Real_cop,0)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: COP Calulation', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,855 - INFO -   [API] Created new rule: panasonic_Sun_detection_4
+2026-01-19 06:18:08,856 - INFO - [RULE] Created: panasonic_Sun_detection_4 (Sun detection) - Successfully created rule
+2026-01-19 06:18:08,860 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for panasonic_Heating_demand_5: Failed to create/update {'uid': 'panasonic_Heating_demand_5', 'name': 'Heating demand', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item In_air_temp changed', 'configuration': {'itemName': 'In_air_temp'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'var Number TempNow = In_air_temp.state as Number\nvar Number TempBefore = In_air_temp.deltaSince(now.minusMinutes(40))\nif(TempBefore >= 0.45) {\npostUpdate(HeatDemand,0)\n}\nelse if (TempNow < 22.7){\npostUpdate(HeatDemand,1)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Heating demand', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,868 - INFO -   [API] Created new rule: panasonic_Auto_Heating_StopStart_6
+2026-01-19 06:18:08,869 - INFO - [RULE] Created: panasonic_Auto_Heating_StopStart_6 (Auto Heating Stop/Start) - Successfully created rule
+2026-01-19 06:18:08,886 - INFO -   [API] Created new rule: irrigation_Irrigation_zone_counting_1
+2026-01-19 06:18:08,887 - INFO - [RULE] Created: irrigation_Irrigation_zone_counting_1 (Irrigation zone counting) - Successfully created rule
+2026-01-19 06:18:08,891 - INFO -   [API] Created new rule: irrigation_Reset_Daily_Counter_2
+2026-01-19 06:18:08,894 - INFO - [RULE] Created: irrigation_Reset_Daily_Counter_2 (Reset Daily Counter) - Successfully created rule
+2026-01-19 06:18:08,897 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Heat_recovery_efficiency_1: Failed to create/update {'uid': 'airflow_Heat_recovery_efficiency_1', 'name': 'Heat recovery efficiency', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Aussenlufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Aussenlufttemperatur'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Fortlufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Fortlufttemperatur'}}, {'id': 'trigger_3', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item  Lueftung_Zulufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Zulufttemperatur'}}, {'id': 'trigger_4', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Ablufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Ablufttemperatur'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'var Tpaduodama = Lueftung_Zulufttemperatur.state\nvar Tlauko = Lueftung_Fortlufttemperatur.state\nvar Tvidaus = Lueftung_Ablufttemperatur.state\nvar effi = ( (Tpaduodama - Tlauko) / (Tvidaus - Tlauko) ) * 100\npostUpdate(Lueftung_eff,effi)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Heat recovery efficiency', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,899 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Filter_Status_2: Failed to create/update {'uid': 'airflow_Filter_Status_2', 'name': 'Filter Status', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Filterlaufzeit changed', 'configuration': {'itemName': 'Lueftung_Filterlaufzeit'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'var laufzeit = Lueftung_Filterlaufzeit.state\nvar weeks = laufzeit/168\nvar days = ((laufzeit-(weeks*168))/24)\nvar String msg = ""\nif( weeks > 0 ){\nif( weeks == 1 ) msg = weeks + " Week"\nelse msg = weeks + " Weeks"\n}\nif( days > 0 ){\nif( msg.length > 0 ) msg = msg + ", "\nif( days == 1 ) msg = msg + days + " Day"\nelse msg = msg + days + " Days"\n}\npostUpdate(Lueftung_Filterlaufzeit_Message,msg)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Filter Status', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,902 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Status_Meldung_3: Failed to create/update {'uid': 'airflow_Status_Meldung_3', 'name': 'Status Meldung', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Fehlermeldung changed', 'configuration': {'itemName': 'Lueftung_Fehlermeldung'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_FilterfehlerI changed', 'configuration': {'itemName': 'Lueftung_FilterfehlerI'}}, {'id': 'trigger_3', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_FilterfehlerE changed', 'configuration': {'itemName': 'Lueftung_FilterfehlerE'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'var String msg = ""\nif( (Lueftung_FilterfehlerI.state ) == 1 || (Lueftung_FilterfehlerE.state ) == 1 ){\nif( msg.length > 0 ) msg = msg + ", "\nmsg = msg + "Filter: "\nif( (Lueftung_FilterfehlerI.state ) == 1 ) msg = msg + "I"\nif( (Lueftung_FilterfehlerI.state ) == 1 && (Lueftung_FilterfehlerE.state ) == 1) msg = msg + " & "\nif( (Lueftung_FilterfehlerE.state ) == 1 ) msg = msg + "E"\n}\nif(  Lueftung_Fehlermeldung.state!= "Ok" ){\nif( msg.length > 0 ) msg = msg + ", "\nmsg = msg + "Error: " + Lueftung_Fehlermeldung.state\n}\nif( msg.length == 0 ){\nmsg = "Everything OK"\n}\npostUpdate(Lueftung_Status_Message,msg)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Status Meldung', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,907 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Aussentemperatur_Meldung_4: Failed to create/update {'uid': 'airflow_Aussentemperatur_Meldung_4', 'name': 'Aussentemperatur Meldung', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Aussenlufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Aussenlufttemperatur'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Fortlufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Fortlufttemperatur'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'postUpdate(Lueftung_Aussentemperatur_Message,"→ " + Lueftung_Aussenlufttemperatur +"°C, ← " + Lueftung_Fortlufttemperatur + "°C")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Aussentemperatur Meldung', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,912 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Innentemperatur_Meldung_5: Failed to create/update {'uid': 'airflow_Innentemperatur_Meldung_5', 'name': 'Innentemperatur Meldung', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Zulufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Zulufttemperatur'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Ablufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Ablufttemperatur'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'postUpdate(Lueftung_Innentemperatur_Message,"→ " + Lueftung_Zulufttemperatur +"°C, ← " + Lueftung_Ablufttemperatur + "°C")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Innentemperatur Meldung', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,923 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Ventilator_Meldung_6: Failed to create/update {'uid': 'airflow_Ventilator_Meldung_6', 'name': 'Ventilator Meldung', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Zuluft changed', 'configuration': {'itemName': 'Lueftung_Zuluft'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Abluft changed', 'configuration': {'itemName': 'Lueftung_Abluft'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'postUpdate(Lueftung_Ventilator_Message,"→ " + Lueftung_Zuluft.state +"%, ← " + Lueftung_Abluft.state + "%")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Ventilator Meldung', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,930 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Filter_Fehler_7: Failed to create/update {'uid': 'airflow_Filter_Fehler_7', 'name': 'Filter Fehler', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Fehlermeldung changed', 'configuration': {'itemName': 'Lueftung_Fehlermeldung'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if( Lueftung_Fehlermeldung.state != "Ok" ){\ns'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Filter Fehler', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,939 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Filter_wechseln_8: Failed to create/update {'uid': 'airflow_Filter_wechseln_8', 'name': 'Filter wechseln', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_FilterfehlerI changed', 'configuration': {'itemName': 'Lueftung_FilterfehlerI'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_FilterfehlerE changed', 'configuration': {'itemName': 'Lueftung_FilterfehlerE'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'Lueftung_FilterfehlerI.state == 1 || Lueftung_FilterfehlerE.state == 1', 'configuration': {'itemName': 'Lueftung_FilterfehlerI', 'state': '1', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if( Lueftung_FilterfehlerI.state == 1 || Lueftung_FilterfehlerE.state == 1 ){\ns'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Filter wechseln', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,953 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Manueller_Eingriff_9: Failed to create/update {'uid': 'airflow_Manueller_Eingriff_9', 'name': 'Manueller Eingriff', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Fan_Level changed', 'configuration': {'itemName': 'Lueftung_Fan_Level'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if( autoChangeInProgress ){\nautoChangeInProgress = false\n}\nelse{\npostUpdate(Lueftung_Auto_Mode,0)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Manueller Eingriff', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,958 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Winter_fix_10: Failed to create/update {'uid': 'airflow_Winter_fix_10', 'name': 'Winter fix', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Auto_Mode changed', 'configuration': {'itemName': 'Lueftung_Auto_Mode'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Ablufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Ablufttemperatur'}}, {'id': 'trigger_3', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lauko_TP changed', 'configuration': {'itemName': 'Lauko_TP'}}, {'id': 'trigger_4', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Zulufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Zulufttemperatur'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'Lueftung_Auto_Mode.state == 1', 'configuration': {'itemName': 'Lueftung_Auto_Mode', 'state': '1', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if( Lueftung_Auto_Mode.state == 1 ){\nvar tloop =1\nvar TistrisNamo = Lueftung_Ablufttemperatur.state\nvar TpadavimoNamo = Lueftung_Zulufttemperatur.state\nvar corr = TistrisNamo - TpadavimoNamo\nvar LaukoTikra = Lauko_TP.state\nvar isSummer = false\nif( LaukoTikra > 14 ) isSummer = true\nif(!isSummer){\nif(corr >= 4 && TistrisNamo <= 22.5){\nsendCommand(Lueftung_Fan_Level,4)\nlogInfo("efficiency.rule", "fix recovey 4")\nThread::sleep(75000)\nsendCommand(Lueftung_Auto_Mode,1)\nlogInfo("efficiency.rule", "fix recovey 1")\n}\n}\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Winter fix', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,963 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for airflow_Lfterstufe_11: Failed to create/update {'uid': 'airflow_Lfterstufe_11', 'name': 'Lüfterstufe', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Auto_Mode changed', 'configuration': {'itemName': 'Lueftung_Auto_Mode'}}, {'id': 'trigger_2', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Bypass changed', 'configuration': {'itemName': 'Lueftung_Bypass'}}, {'id': 'trigger_3', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item  Lueftung_Aussenlufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Aussenlufttemperatur'}}, {'id': 'trigger_4', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Zulufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Zulufttemperatur'}}, {'id': 'trigger_5', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lauko_TP changed', 'configuration': {'itemName': 'Lauko_TP'}}, {'id': 'trigger_6', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Lueftung_Ablufttemperatur changed', 'configuration': {'itemName': 'Lueftung_Ablufttemperatur'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'Lueftung_Auto_Mode.state == 1', 'configuration': {'itemName': 'Lueftung_Auto_Mode', 'state': '1', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if( Lueftung_Auto_Mode.state == 1 ){\nvar TistrisNamo = Lueftung_Ablufttemperatur.state\nvar TpadavimoNamo = Lueftung_Zulufttemperatur.state\nvar LaukoTikra = Lauko_TP.state\nvar isSummer = false\nif( TistrisNamo > 22.5 ) isSummer = true\nvar currentLevel = Lueftung_Fan_Level.state\nvar newLevel = 3\nif (isSummer){\nnewLevel = 3  { logInfo("Zhender.rules", "Summer mode") }\nif( TistrisNamo <=23.5 || TpadavimoNamo <=11.5 || LaukoTikra >= 11.8 ){\nsendCommand(Zhender_baypass, OFF)  { logInfo("Zhender.rules", "Bypass OFF") }\nsendCommand(Lueftung_Fan_Level,newLevel)\n}\nelse if (TistrisNamo >= 23.5 && LaukoTikra <= 12.1 && (Lueftung_Bypass.state  == 0) ){\nsendCommand(Zhender_baypass, ON)  { logInfo("Zhender.rules", "Bypass ON") }\nsendCommand(Lueftung_Fan_Level,newLevel)\n}\n}\nif( newLevel != currentLevel ){\nautoChangeInProgress=true\nsendCommand(Lueftung_Fan_Level,newLevel)\n}\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Lüfterstufe', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,968 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for gate_Gate_Voice_Control_1: Failed to create/update {'uid': 'gate_Gate_Voice_Control_1', 'name': 'Gate Voice Control', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item VoiceCommand received update', 'configuration': {'itemName': 'VoiceCommand'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'val open = VoiceCommand.state.toString.toLowerCase\nlogInfo("Test","VoiceCommand received "+open)\nsendCommand(GateDoors, ON)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Gate Voice Control', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:08,974 - INFO -   [API] Created new rule: paradox_Manual_Mode_1
+2026-01-19 06:18:08,975 - INFO - [RULE] Created: paradox_Manual_Mode_1 (Manual Mode) - Successfully created rule
+2026-01-19 06:18:08,981 - INFO -   [API] Created new rule: paradox_Auto_arm_and_disarm_2
+2026-01-19 06:18:08,985 - INFO - [RULE] Created: paradox_Auto_arm_and_disarm_2 (Auto arm and disarm) - Successfully created rule
+2026-01-19 06:18:08,993 - INFO -   [API] Created new rule: paradox_Paradox_Arm0_proxy_3
+2026-01-19 06:18:08,997 - INFO - [RULE] Created: paradox_Paradox_Arm0_proxy_3 (Paradox_Arm0 proxy) - Successfully created rule
+2026-01-19 06:18:09,003 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for paradox_Gate_Button_disable_4: Failed to create/update {'uid': 'paradox_Gate_Button_disable_4', 'name': 'Gate Button disable', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Paradox_Arm0 changed', 'configuration': {'itemName': 'Paradox_Arm0'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if( Paradox_Arm0.state == "disarmed" && GateButton == "ON"){\nsendCommand(GateButton, OFF)\n}\nelse {\nsendCommand(GateButton, ON)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Gate Button disable', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:09,003 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:18:09,003 - INFO - Execution completed at 2026-01-19 06:18:09.003884
+2026-01-19 06:18:09,004 - INFO - Total duration: 12.86 seconds
+2026-01-19 06:18:09,004 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:18:09,005 - INFO - Items Created: 55
+2026-01-19 06:18:09,005 - INFO - Items Updated: 0
+2026-01-19 06:18:09,005 - INFO - Rules Created: 7
+2026-01-19 06:18:09,005 - INFO - Rules Skipped: 0
+2026-01-19 06:18:09,005 - INFO - Bindings Installed: 0
+2026-01-19 06:18:09,005 - INFO - Bindings Failed: 0
+2026-01-19 06:18:09,005 - INFO - Bindings Not Installable: 0
+2026-01-19 06:18:09,005 - INFO - Errors: 24
+2026-01-19 06:18:09,005 - INFO - Success Rate: 61.29%
+2026-01-19 06:18:09,006 - INFO - 
+All logs saved to: shared_data/20260119_061756_regex_MyOpenhab-master
+2026-01-19 06:18:09,006 - INFO - Created completion marker: shared_data/20260119_061756_regex_MyOpenhab-master/complete.txt

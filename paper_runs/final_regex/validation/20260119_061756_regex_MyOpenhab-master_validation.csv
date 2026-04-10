@@ -1,0 +1,84 @@
+SUMMARY
+App Name,MyOpenhab-master
+Experiment Mode,regex
+Execution Folder,20260119_061756_regex_MyOpenhab-master
+Total Expected,60
+Total Created,55
+Correctly Created,30
+Misconfigured,24
+Missing,6
+Extra,1
+Accuracy (%),50.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+panasonic_heat_pump_Holiday,Number,Mode
+panasonic_heat_pump_PumpFlow,Number,Flow [%.2f L/min]
+panasonic_kwh_heatdiff,Number,Kwh [%.2f Kwh]
+Real_inlet,Number,Temp [%.2f °C]
+panasonic_heat_pump_RoomTherTemp,Number,Temp [%.0f °C]
+Lueftung_Aussentemperatur_Message,String,Outside [%s]
+Lueftung_Status_Message,String,Status [%s]
+Lueftung_Ablufttemperatur,Number,Raumabluft [%.1f °C]
+Lauko_TP,Number,OutsideTemp [%.1f °C]
+Lueftung_Innentemperatur_Message,String,Inside [%s]
+Real_outlet,Number,Temp [%.2f °C]
+Lueftung_Aussenlufttemperatur,Number,Aussenzuluft [%.1f °C]
+Zhender_baypass,Switch,Baypass Status
+Lueftung_Filterlaufzeit_Message,String,Filter Status [%s]
+Zone4_count,Number,South Side2 Count [%.0f min]
+panasonic_kwh_hwater,Number,Kwh [%.1f Kwh]
+Lueftung_Ventilator_Message,String,Fan Speed [%s]
+Lueftung_Zuluft,Number,Ventilator Zuluft [%d %%]
+Zone1_count,Number,North Side Count [%.0f min]
+Zone3_count,Number,South Side1 Count [%.0f min]
+panasonic_heat_pump_walve_state,Number,walve_state
+Lueftung_Abluft,Number,Ventilator Abluft [%d %%]
+HeatDemand,Number,Status [%d]
+panasonic_heat_pump_Mode,Number,Mode
+Lueftung_Fehlermeldung,String,Fehlercode [%s]
+GateButton,Switch,Gate Doors
+Lueftung_Zulufttemperatur,Number,Raumzuluft [%.1f °C]
+Zone2_count,Number,East Side Count [%.0f min]
+panasonic_hwater,Number,Mode
+panasonic_kwh_watercons,Number,Kwh [%.2f Kwh]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Zone4_proxy,Number,Switch,Type mismatch
+panasonic_heat_pump_Shift_mode,Number,String,Type mismatch
+Zone2,Switch,Number,Type mismatch
+Lueftung_Auto_Mode,Number,String,Type mismatch
+Real_cop,Number,Switch,Type mismatch
+panasonic_cons_coolnew,Number,Switch,Type mismatch
+Zone2_proxy,Number,Switch,Type mismatch
+Zone1_proxy,Number,Switch,Type mismatch
+Lueftung_Bypass,Number,Dimmer,Type mismatch
+Lueftung_FilterfehlerI,Number,String,Type mismatch
+HeatDemandMode,Switch,Number,Type mismatch
+Zone1,Switch,Number,Type mismatch
+Lueftung_eff,Number,Switch,Type mismatch
+Lueftung_Fan_Level,Number,Dimmer,Type mismatch
+Outlet_delta,Number,Switch,Type mismatch
+panasonic_avg,Number,Switch,Type mismatch
+Auto_Mode,Number,String,Type mismatch
+GateDoors,Switch,Contact,Type mismatch
+Lueftung_FilterfehlerE,Number,String,Type mismatch
+VoiceCommand,String,Number,Type mismatch
+Zone3,Switch,Number,Type mismatch
+Zone4,Switch,Number,Type mismatch
+Proxy_Paradox_Arm0,String,Switch,Type mismatch
+Paradox_Arm0,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+panasonic_w,Number,power [%.1f W]
+panasonic_cons_heatnew,Number,Kwh [%.2f Kwh]
+In_air_temp,Number,temp [%.1f °C]
+panasonic_kwh_heat,Number,Kwh [%.1f Kwh]
+Lueftung_Filterlaufzeit,Number,Filter Usage [%d h]
+Lueftung_Fortlufttemperatur,Number,Aussenabluft [%.1f °C]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+previousState,Number,Created

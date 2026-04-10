@@ -1,0 +1,13 @@
+// Overloop Schakelaar
+rule "Overloop Schakelaar"
+when
+        Item OverloopZWScene changed
+then
+      
+	if( OverloopAchterScene.state > 0 ) {
+				sendCommand(OverloopAchterScene, 0)
+			} else {
+				sendCommand(OverloopAchterScene, 1)
+			}
+
+end

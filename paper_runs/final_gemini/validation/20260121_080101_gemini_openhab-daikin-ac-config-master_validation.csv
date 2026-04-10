@@ -1,0 +1,63 @@
+SUMMARY
+App Name,openhab-daikin-ac-config-master
+Experiment Mode,gemini
+Execution Folder,20260121_080101_gemini_openhab-daikin-ac-config-master
+Total Expected,40
+Total Created,40
+Correctly Created,39
+Misconfigured,1
+Missing,0
+Extra,0
+Accuracy (%),97.50
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+DaikinACUnitBR_Power,Switch,Power
+DaikinACUnitMR_Mode,String,Mode
+SinclairACUnitLR_Power,Switch,Power
+ThermostatSinclairHeatingCoolingCurModeLR,String,
+DaikinACUnitBR_SetPoint,Number,SetPoint
+DaikinACUnitSR_Mode,String,Mode
+DaikinACUnitLR_IndoorTemperatureF,Number,IndoorTemp
+DaikinACUnitSR_IndoorTemperatureF,Number,IndoorTemp
+ThermostatHeatingCoolingCurModeLR,String,
+DaikinACUnitLR_Power,Switch,Power
+DaikinACUnitBR_Mode,String,Mode
+DaikinACUnitBR_IndoorTemperatureF,Number,IndoorTemp
+ThermostatHeatingCoolingModeSR,String,
+ThermostatTargetTemperatureBR,Number,Target temp
+ThermostatHeatingCoolingCurModeSR,String,
+ThermostatHeatingCoolingCurModeMR,String,
+DaikinACUnitLR_Mode,String,Mode
+DaikinACUnitMR_IndoorTemperatureF,Number,IndoorTemp
+ThermostatSinclairTargetTemperatureLR,Number,Target temp
+DaikinACUnitMR_Power,Switch,Power
+ThermostatHeatingCoolingModeMR,String,
+DaikinACUnitSR_Power,Switch,Power
+ThermostatTargetTemperatureMR,Number,Target temp
+ThermostatSinclairCurrentTempLR,Number,Current temp
+ThermostatCurrentTempBR,Number,Current temp
+DaikinACUnitSR_SetPoint,Number,SetPoint
+ThermostatCurrentTempMR,Number,Current temp
+ThermostatHeatingCoolingModeLR,String,
+ThermostatSinclairHeatingCoolingModeLR,String,
+ThermostatCurrentTempSR,Number,Current temp
+ThermostatTargetTemperatureLR,Number,Target temp
+DaikinACUnitMR_SetPoint,Number,SetPoint
+SinclairACUnitLR_SetPoint,Number,temp
+ThermostatCurrentTempLR,Number,Current temp
+SinclairACUnitLR_IndoorTemperatureF,Number,tempSensor
+ThermostatHeatingCoolingModeBR,String,
+ThermostatHeatingCoolingCurModeBR,String,
+ThermostatTargetTemperatureSR,Number,Target temp
+DaikinACUnitLR_SetPoint,Number,SetPoint
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+SinclairACUnitLR_Mode,Number,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

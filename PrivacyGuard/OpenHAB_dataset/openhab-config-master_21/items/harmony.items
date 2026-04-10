@@ -1,0 +1,9 @@
+// Items controlled via Logitech Harmony Hub
+String HARMONY_LGTV     "HMY TV"        (gMain)         {channel="harmonyhub:device:HarmonyHub:46066669:buttonPress"}
+String HARMONY_APLTV    "HMY ATV"       (gMain)         {channel="harmonyhub:device:HarmonyHub:46066735:buttonPress"}
+String HARMONY_HKAVR    "HMY AVR"       (gMain)         {channel="harmonyhub:device:HarmonyHub:46066704:buttonPress"}
+
+// Items to control media devices
+Switch SWITCH_LGTV      "TV"             
+Switch SWITCH_APLTV     "Apple TV"      
+Switch SWITCH_HKAVR     "Receiver"       

@@ -1,0 +1,219 @@
+2026-01-21 08:01:01,364 - INFO - Execution started at 2026-01-21 08:01:01.364365
+2026-01-21 08:01:01,364 - INFO - Output directory: shared_data/20260121_080101_gemini_openhab-daikin-ac-config-master
+2026-01-21 08:01:01,364 - INFO - Output directory: shared_data/20260121_080101_gemini_openhab-daikin-ac-config-master
+2026-01-21 08:01:01,364 - INFO - === Experiment Configuration ===
+2026-01-21 08:01:01,364 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:01:01,364 - INFO - USE_GEMINI: True
+2026-01-21 08:01:01,365 - INFO - ================================
+2026-01-21 08:01:01,365 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:01:01,365 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:01:01,367 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:01:04,370 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:01:07,419 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:01:10,481 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:01:13,525 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:01:13,525 - INFO - Fetched - 17 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:01:13,525 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:01:13,526 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:01:13,526 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:01:13,526 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:01:13,535 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:01:13,536 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-21 08:01:13,543 - INFO -   [DELETED] Rule: focusHAB_Light_scene_1
+2026-01-21 08:01:13,548 - INFO -   [DELETED] Rule: focusHAB_Adjust_living_room_lighting_when_XBMC_startsstops_2
+2026-01-21 08:01:13,554 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:01:13,555 - INFO - Deleted 2 rules, failed 1.
+2026-01-21 08:01:13,555 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:01:13,555 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:01:13,562 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:01:13,562 - INFO - [WARN] No filter specified. Deleting all 17 items.
+2026-01-21 08:01:13,567 - INFO -   [DELETED] Item: XbmcLiving_State
+2026-01-21 08:01:13,571 - INFO -   [DELETED] Item: Fing_NumHosts
+2026-01-21 08:01:13,574 - INFO -   [DELETED] Item: Netatmo_Winti_Indoor_Noise
+2026-01-21 08:01:13,580 - INFO -   [DELETED] Item: Hue_Color_3
+2026-01-21 08:01:13,585 - INFO -   [DELETED] Item: Hue_Color_2
+2026-01-21 08:01:13,591 - INFO -   [DELETED] Item: Hue_Color_1
+2026-01-21 08:01:13,596 - INFO -   [DELETED] Item: Hue_OnOff
+2026-01-21 08:01:13,601 - INFO -   [DELETED] Item: DeviceOwner
+2026-01-21 08:01:13,603 - INFO -   [DELETED] Item: HueLights
+2026-01-21 08:01:13,605 - INFO -   [DELETED] Item: XMBC_Player_Title
+2026-01-21 08:01:13,610 - INFO -   [DELETED] Item: NetworkHealth_OwnersDevice
+2026-01-21 08:01:13,614 - INFO -   [DELETED] Item: Lamp_Scene
+2026-01-21 08:01:13,618 - INFO -   [DELETED] Item: hue
+2026-01-21 08:01:13,623 - INFO -   [DELETED] Item: XbmcLiving_Stop
+2026-01-21 08:01:13,628 - INFO -   [DELETED] Item: Mail_Test
+2026-01-21 08:01:13,633 - INFO -   [DELETED] Item: VoiceCommand
+2026-01-21 08:01:13,637 - INFO -   [DELETED] Item: Twitter_Test
+2026-01-21 08:01:13,638 - INFO - Deleted 17 items, failed 0.
+2026-01-21 08:01:13,638 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:01:13,639 - INFO - 
+--- Extracting Items from 5 Rule Files ---
+2026-01-21 08:01:13,639 - INFO - [Gemini Mode] Using Gemini API to extract items from 5 rule files
+2026-01-21 08:01:25,368 - INFO - [Extraction Complete] Found 40 items
+2026-01-21 08:01:25,369 - INFO - 
+--- Creating 40 Items ---
+2026-01-21 08:01:25,395 - INFO - [API] Created new item: SinclairACUnitLR_Power
+2026-01-21 08:01:25,395 - INFO - [ITEM] Created: SinclairACUnitLR_Power (Switch) - Successfully created item
+2026-01-21 08:01:25,401 - INFO - [API] Created new item: SinclairACUnitLR_Mode
+2026-01-21 08:01:25,401 - INFO - [ITEM] Created: SinclairACUnitLR_Mode (String) - Successfully created item
+2026-01-21 08:01:25,406 - INFO - [API] Created new item: ThermostatSinclairHeatingCoolingModeLR
+2026-01-21 08:01:25,406 - INFO - [ITEM] Created: ThermostatSinclairHeatingCoolingModeLR (String) - Successfully created item
+2026-01-21 08:01:25,411 - INFO - [API] Created new item: ThermostatSinclairHeatingCoolingCurModeLR
+2026-01-21 08:01:25,411 - INFO - [ITEM] Created: ThermostatSinclairHeatingCoolingCurModeLR (String) - Successfully created item
+2026-01-21 08:01:25,417 - INFO - [API] Created new item: SinclairACUnitLR_IndoorTemperatureF
+2026-01-21 08:01:25,418 - INFO - [ITEM] Created: SinclairACUnitLR_IndoorTemperatureF (Number:Temperature) - Successfully created item
+2026-01-21 08:01:25,422 - INFO - [API] Created new item: ThermostatSinclairCurrentTempLR
+2026-01-21 08:01:25,422 - INFO - [ITEM] Created: ThermostatSinclairCurrentTempLR (Number:Temperature) - Successfully created item
+2026-01-21 08:01:25,426 - INFO - [API] Created new item: SinclairACUnitLR_SetPoint
+2026-01-21 08:01:25,426 - INFO - [ITEM] Created: SinclairACUnitLR_SetPoint (Number:Temperature) - Successfully created item
+2026-01-21 08:01:25,430 - INFO - [API] Created new item: ThermostatSinclairTargetTemperatureLR
+2026-01-21 08:01:25,430 - INFO - [ITEM] Created: ThermostatSinclairTargetTemperatureLR (Number:Temperature) - Successfully created item
+2026-01-21 08:01:25,434 - INFO - [API] Created new item: DaikinACUnitMR_Power
+2026-01-21 08:01:25,434 - INFO - [ITEM] Created: DaikinACUnitMR_Power (Switch) - Successfully created item
+2026-01-21 08:01:25,437 - INFO - [API] Created new item: DaikinACUnitMR_Mode
+2026-01-21 08:01:25,437 - INFO - [ITEM] Created: DaikinACUnitMR_Mode (String) - Successfully created item
+2026-01-21 08:01:25,440 - INFO - [API] Created new item: ThermostatHeatingCoolingModeMR
+2026-01-21 08:01:25,441 - INFO - [ITEM] Created: ThermostatHeatingCoolingModeMR (String) - Successfully created item
+2026-01-21 08:01:25,444 - INFO - [API] Created new item: ThermostatHeatingCoolingCurModeMR
+2026-01-21 08:01:25,444 - INFO - [ITEM] Created: ThermostatHeatingCoolingCurModeMR (String) - Successfully created item
+2026-01-21 08:01:25,447 - INFO - [API] Created new item: DaikinACUnitMR_IndoorTemperatureF
+2026-01-21 08:01:25,448 - INFO - [ITEM] Created: DaikinACUnitMR_IndoorTemperatureF (Number) - Successfully created item
+2026-01-21 08:01:25,451 - INFO - [API] Created new item: ThermostatCurrentTempMR
+2026-01-21 08:01:25,451 - INFO - [ITEM] Created: ThermostatCurrentTempMR (Number) - Successfully created item
+2026-01-21 08:01:25,454 - INFO - [API] Created new item: DaikinACUnitMR_SetPoint
+2026-01-21 08:01:25,455 - INFO - [ITEM] Created: DaikinACUnitMR_SetPoint (Number) - Successfully created item
+2026-01-21 08:01:25,460 - INFO - [API] Created new item: ThermostatTargetTemperatureMR
+2026-01-21 08:01:25,460 - INFO - [ITEM] Created: ThermostatTargetTemperatureMR (Number) - Successfully created item
+2026-01-21 08:01:25,463 - INFO - [API] Created new item: DaikinACUnitLR_Power
+2026-01-21 08:01:25,464 - INFO - [ITEM] Created: DaikinACUnitLR_Power (Switch) - Successfully created item
+2026-01-21 08:01:25,467 - INFO - [API] Created new item: DaikinACUnitLR_Mode
+2026-01-21 08:01:25,467 - INFO - [ITEM] Created: DaikinACUnitLR_Mode (String) - Successfully created item
+2026-01-21 08:01:25,470 - INFO - [API] Created new item: ThermostatHeatingCoolingModeLR
+2026-01-21 08:01:25,471 - INFO - [ITEM] Created: ThermostatHeatingCoolingModeLR (String) - Successfully created item
+2026-01-21 08:01:25,474 - INFO - [API] Created new item: ThermostatHeatingCoolingCurModeLR
+2026-01-21 08:01:25,475 - INFO - [ITEM] Created: ThermostatHeatingCoolingCurModeLR (String) - Successfully created item
+2026-01-21 08:01:25,478 - INFO - [API] Created new item: DaikinACUnitLR_IndoorTemperatureF
+2026-01-21 08:01:25,478 - INFO - [ITEM] Created: DaikinACUnitLR_IndoorTemperatureF (Number) - Successfully created item
+2026-01-21 08:01:25,481 - INFO - [API] Created new item: ThermostatCurrentTempLR
+2026-01-21 08:01:25,481 - INFO - [ITEM] Created: ThermostatCurrentTempLR (Number) - Successfully created item
+2026-01-21 08:01:25,484 - INFO - [API] Created new item: DaikinACUnitLR_SetPoint
+2026-01-21 08:01:25,485 - INFO - [ITEM] Created: DaikinACUnitLR_SetPoint (Number) - Successfully created item
+2026-01-21 08:01:25,488 - INFO - [API] Created new item: ThermostatTargetTemperatureLR
+2026-01-21 08:01:25,488 - INFO - [ITEM] Created: ThermostatTargetTemperatureLR (Number) - Successfully created item
+2026-01-21 08:01:25,491 - INFO - [API] Created new item: DaikinACUnitSR_Power
+2026-01-21 08:01:25,491 - INFO - [ITEM] Created: DaikinACUnitSR_Power (Switch) - Successfully created item
+2026-01-21 08:01:25,494 - INFO - [API] Created new item: DaikinACUnitSR_Mode
+2026-01-21 08:01:25,495 - INFO - [ITEM] Created: DaikinACUnitSR_Mode (String) - Successfully created item
+2026-01-21 08:01:25,498 - INFO - [API] Created new item: ThermostatHeatingCoolingModeSR
+2026-01-21 08:01:25,498 - INFO - [ITEM] Created: ThermostatHeatingCoolingModeSR (String) - Successfully created item
+2026-01-21 08:01:25,501 - INFO - [API] Created new item: ThermostatHeatingCoolingCurModeSR
+2026-01-21 08:01:25,502 - INFO - [ITEM] Created: ThermostatHeatingCoolingCurModeSR (String) - Successfully created item
+2026-01-21 08:01:25,504 - INFO - [API] Created new item: DaikinACUnitSR_IndoorTemperatureF
+2026-01-21 08:01:25,505 - INFO - [ITEM] Created: DaikinACUnitSR_IndoorTemperatureF (Number) - Successfully created item
+2026-01-21 08:01:25,508 - INFO - [API] Created new item: ThermostatCurrentTempSR
+2026-01-21 08:01:25,508 - INFO - [ITEM] Created: ThermostatCurrentTempSR (Number) - Successfully created item
+2026-01-21 08:01:25,512 - INFO - [API] Created new item: DaikinACUnitSR_SetPoint
+2026-01-21 08:01:25,512 - INFO - [ITEM] Created: DaikinACUnitSR_SetPoint (Number) - Successfully created item
+2026-01-21 08:01:25,516 - INFO - [API] Created new item: ThermostatTargetTemperatureSR
+2026-01-21 08:01:25,516 - INFO - [ITEM] Created: ThermostatTargetTemperatureSR (Number) - Successfully created item
+2026-01-21 08:01:25,520 - INFO - [API] Created new item: DaikinACUnitBR_Power
+2026-01-21 08:01:25,520 - INFO - [ITEM] Created: DaikinACUnitBR_Power (Switch) - Successfully created item
+2026-01-21 08:01:25,524 - INFO - [API] Created new item: DaikinACUnitBR_Mode
+2026-01-21 08:01:25,524 - INFO - [ITEM] Created: DaikinACUnitBR_Mode (String) - Successfully created item
+2026-01-21 08:01:25,528 - INFO - [API] Created new item: ThermostatHeatingCoolingModeBR
+2026-01-21 08:01:25,528 - INFO - [ITEM] Created: ThermostatHeatingCoolingModeBR (String) - Successfully created item
+2026-01-21 08:01:25,532 - INFO - [API] Created new item: DaikinACUnitBR_IndoorTemperatureF
+2026-01-21 08:01:25,532 - INFO - [ITEM] Created: DaikinACUnitBR_IndoorTemperatureF (Number) - Successfully created item
+2026-01-21 08:01:25,535 - INFO - [API] Created new item: ThermostatCurrentTempBR
+2026-01-21 08:01:25,536 - INFO - [ITEM] Created: ThermostatCurrentTempBR (Number) - Successfully created item
+2026-01-21 08:01:25,539 - INFO - [API] Created new item: DaikinACUnitBR_SetPoint
+2026-01-21 08:01:25,539 - INFO - [ITEM] Created: DaikinACUnitBR_SetPoint (Number) - Successfully created item
+2026-01-21 08:01:25,542 - INFO - [API] Created new item: ThermostatTargetTemperatureBR
+2026-01-21 08:01:25,543 - INFO - [ITEM] Created: ThermostatTargetTemperatureBR (Number) - Successfully created item
+2026-01-21 08:01:25,546 - INFO - [API] Created new item: ThermostatHeatingCoolingCurModeBR
+2026-01-21 08:01:25,546 - INFO - [ITEM] Created: ThermostatHeatingCoolingCurModeBR (String) - Successfully created item
+2026-01-21 08:01:25,546 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:01:25,547 - INFO - No bindings found in rules dataset
+2026-01-21 08:01:25,549 - INFO - 
+--- Creating 28 Rules ---
+2026-01-21 08:01:25,553 - INFO -   [API] Created new rule: sinclair_nappali_ThermostatLRSinclairPower_1
+2026-01-21 08:01:25,554 - INFO - [RULE] Created: sinclair_nappali_ThermostatLRSinclairPower_1 (ThermostatLRSinclair-Power) - Successfully created rule
+2026-01-21 08:01:25,556 - INFO -   [API] Created new rule: sinclair_nappali_ThermostatLRSinclairAppleMode_2
+2026-01-21 08:01:25,556 - INFO - [RULE] Created: sinclair_nappali_ThermostatLRSinclairAppleMode_2 (ThermostatLRSinclair-AppleMode) - Successfully created rule
+2026-01-21 08:01:25,558 - INFO -   [API] Created new rule: sinclair_nappali_ThermostatLRSinclairAppleTemp_3
+2026-01-21 08:01:25,559 - INFO - [RULE] Created: sinclair_nappali_ThermostatLRSinclairAppleTemp_3 (ThermostatLRSinclair-AppleTemp) - Successfully created rule
+2026-01-21 08:01:25,561 - INFO -   [API] Created new rule: sinclair_nappali_ThermostatLRSinclairStart_4
+2026-01-21 08:01:25,561 - INFO - [RULE] Created: sinclair_nappali_ThermostatLRSinclairStart_4 (ThermostatLRSinclair-Start) - Successfully created rule
+2026-01-21 08:01:25,563 - INFO -   [API] Created new rule: daikin_kozepso_szoba_ThermostatMRPower_1
+2026-01-21 08:01:25,564 - INFO - [RULE] Created: daikin_kozepso_szoba_ThermostatMRPower_1 (ThermostatMR-Power) - Successfully created rule
+2026-01-21 08:01:25,566 - INFO -   [API] Created new rule: daikin_kozepso_szoba_ThermostatMRAppleMode_2
+2026-01-21 08:01:25,566 - INFO - [RULE] Created: daikin_kozepso_szoba_ThermostatMRAppleMode_2 (ThermostatMR-AppleMode) - Successfully created rule
+2026-01-21 08:01:25,568 - INFO -   [API] Created new rule: daikin_kozepso_szoba_ThermostatMRInTemp_3
+2026-01-21 08:01:25,569 - INFO - [RULE] Created: daikin_kozepso_szoba_ThermostatMRInTemp_3 (ThermostatMR-InTemp) - Successfully created rule
+2026-01-21 08:01:25,571 - INFO -   [API] Created new rule: daikin_kozepso_szoba_ThermostatMRTemp_4
+2026-01-21 08:01:25,571 - INFO - [RULE] Created: daikin_kozepso_szoba_ThermostatMRTemp_4 (ThermostatMR-Temp) - Successfully created rule
+2026-01-21 08:01:25,573 - INFO -   [API] Created new rule: daikin_kozepso_szoba_ThermostatMRAppleTemp_5
+2026-01-21 08:01:25,573 - INFO - [RULE] Created: daikin_kozepso_szoba_ThermostatMRAppleTemp_5 (ThermostatMR-AppleTemp) - Successfully created rule
+2026-01-21 08:01:25,575 - INFO -   [API] Created new rule: daikin_kozepso_szoba_ThermostatMRStart_6
+2026-01-21 08:01:25,576 - INFO - [RULE] Created: daikin_kozepso_szoba_ThermostatMRStart_6 (ThermostatMR-Start) - Successfully created rule
+2026-01-21 08:01:25,578 - INFO -   [API] Created new rule: daikin_nappali_ThermostatLRPower_1
+2026-01-21 08:01:25,578 - INFO - [RULE] Created: daikin_nappali_ThermostatLRPower_1 (ThermostatLR-Power) - Successfully created rule
+2026-01-21 08:01:25,580 - INFO -   [API] Created new rule: daikin_nappali_ThermostatLRAppleMode_2
+2026-01-21 08:01:25,580 - INFO - [RULE] Created: daikin_nappali_ThermostatLRAppleMode_2 (ThermostatLR-AppleMode) - Successfully created rule
+2026-01-21 08:01:25,582 - INFO -   [API] Created new rule: daikin_nappali_ThermostatLRInTemp_3
+2026-01-21 08:01:25,583 - INFO - [RULE] Created: daikin_nappali_ThermostatLRInTemp_3 (ThermostatLR-InTemp) - Successfully created rule
+2026-01-21 08:01:25,585 - INFO -   [API] Created new rule: daikin_nappali_ThermostatLRTemp_4
+2026-01-21 08:01:25,585 - INFO - [RULE] Created: daikin_nappali_ThermostatLRTemp_4 (ThermostatLR-Temp) - Successfully created rule
+2026-01-21 08:01:25,587 - INFO -   [API] Created new rule: daikin_nappali_ThermostatLRAppleTemp_5
+2026-01-21 08:01:25,587 - INFO - [RULE] Created: daikin_nappali_ThermostatLRAppleTemp_5 (ThermostatLR-AppleTemp) - Successfully created rule
+2026-01-21 08:01:25,589 - INFO -   [API] Created new rule: daikin_nappali_ThermostatLRStart_6
+2026-01-21 08:01:25,589 - INFO - [RULE] Created: daikin_nappali_ThermostatLRStart_6 (ThermostatLR-Start) - Successfully created rule
+2026-01-21 08:01:25,592 - INFO -   [API] Created new rule: daikin_kisszoba_ThermostatSRPower_1
+2026-01-21 08:01:25,592 - INFO - [RULE] Created: daikin_kisszoba_ThermostatSRPower_1 (ThermostatSR-Power) - Successfully created rule
+2026-01-21 08:01:25,594 - INFO -   [API] Created new rule: daikin_kisszoba_ThermostatSRAppleMode_2
+2026-01-21 08:01:25,594 - INFO - [RULE] Created: daikin_kisszoba_ThermostatSRAppleMode_2 (ThermostatSR-AppleMode) - Successfully created rule
+2026-01-21 08:01:25,596 - INFO -   [API] Created new rule: daikin_kisszoba_ThermostatSRInTemp_3
+2026-01-21 08:01:25,597 - INFO - [RULE] Created: daikin_kisszoba_ThermostatSRInTemp_3 (ThermostatSR-InTemp) - Successfully created rule
+2026-01-21 08:01:25,599 - INFO -   [API] Created new rule: daikin_kisszoba_ThermostatSRTemp_4
+2026-01-21 08:01:25,599 - INFO - [RULE] Created: daikin_kisszoba_ThermostatSRTemp_4 (ThermostatSR-Temp) - Successfully created rule
+2026-01-21 08:01:25,601 - INFO -   [API] Created new rule: daikin_kisszoba_ThermostatSRAppleTemp_5
+2026-01-21 08:01:25,601 - INFO - [RULE] Created: daikin_kisszoba_ThermostatSRAppleTemp_5 (ThermostatSR-AppleTemp) - Successfully created rule
+2026-01-21 08:01:25,603 - INFO -   [API] Created new rule: daikin_kisszoba_ThermostatSRStart_6
+2026-01-21 08:01:25,604 - INFO - [RULE] Created: daikin_kisszoba_ThermostatSRStart_6 (ThermostatSR-Start) - Successfully created rule
+2026-01-21 08:01:25,606 - INFO -   [API] Created new rule: daikin_nagyszoba_ThermostatBRPower_1
+2026-01-21 08:01:25,606 - INFO - [RULE] Created: daikin_nagyszoba_ThermostatBRPower_1 (ThermostatBR-Power) - Successfully created rule
+2026-01-21 08:01:25,609 - INFO -   [API] Created new rule: daikin_nagyszoba_ThermostatBRAppleMode_2
+2026-01-21 08:01:25,610 - INFO - [RULE] Created: daikin_nagyszoba_ThermostatBRAppleMode_2 (ThermostatBR-AppleMode) - Successfully created rule
+2026-01-21 08:01:25,612 - INFO -   [API] Created new rule: daikin_nagyszoba_ThermostatBRInTemp_3
+2026-01-21 08:01:25,613 - INFO - [RULE] Created: daikin_nagyszoba_ThermostatBRInTemp_3 (ThermostatBR-InTemp) - Successfully created rule
+2026-01-21 08:01:25,615 - INFO -   [API] Created new rule: daikin_nagyszoba_ThermostatBRTemp_4
+2026-01-21 08:01:25,615 - INFO - [RULE] Created: daikin_nagyszoba_ThermostatBRTemp_4 (ThermostatBR-Temp) - Successfully created rule
+2026-01-21 08:01:25,618 - INFO -   [API] Created new rule: daikin_nagyszoba_ThermostatBRAppleTemp_5
+2026-01-21 08:01:25,618 - INFO - [RULE] Created: daikin_nagyszoba_ThermostatBRAppleTemp_5 (ThermostatBR-AppleTemp) - Successfully created rule
+2026-01-21 08:01:25,620 - INFO -   [API] Created new rule: daikin_nagyszoba_ThermostatBRStart_6
+2026-01-21 08:01:25,620 - INFO - [RULE] Created: daikin_nagyszoba_ThermostatBRStart_6 (ThermostatBR-Start) - Successfully created rule
+2026-01-21 08:01:25,621 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:01:25,621 - INFO - Execution completed at 2026-01-21 08:01:25.621144
+2026-01-21 08:01:25,621 - INFO - Total duration: 24.26 seconds
+2026-01-21 08:01:25,621 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:01:25,621 - INFO - Items Created: 40
+2026-01-21 08:01:25,621 - INFO - Items Updated: 0
+2026-01-21 08:01:25,621 - INFO - Rules Created: 28
+2026-01-21 08:01:25,621 - INFO - Rules Skipped: 0
+2026-01-21 08:01:25,622 - INFO - Bindings Installed: 0
+2026-01-21 08:01:25,622 - INFO - Bindings Failed: 0
+2026-01-21 08:01:25,622 - INFO - Bindings Not Installable: 0
+2026-01-21 08:01:25,622 - INFO - Errors: 1
+2026-01-21 08:01:25,622 - INFO - Success Rate: 98.53%
+2026-01-21 08:01:25,622 - INFO - 
+All logs saved to: shared_data/20260121_080101_gemini_openhab-daikin-ac-config-master
+2026-01-21 08:01:25,622 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_080101_gemini_openhab-daikin-ac-config-master/complete.txt

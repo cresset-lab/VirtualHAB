@@ -1,0 +1,69 @@
+SUMMARY
+App Name,openhab-configuration-master-3
+Experiment Mode,gemini
+Execution Folder,20260121_215958_gemini_openhab-configuration-master-3
+Total Expected,30
+Total Created,46
+Correctly Created,29
+Misconfigured,1
+Missing,0
+Extra,16
+Accuracy (%),96.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ThermostatOfficeSetpoint,Number,
+ThermostatOfficeModeStatus,String,Mode Status
+SomeoneIsAwake,Switch,
+Switch2,Switch,
+Switch4,Switch,
+sunriseTime,String,Sunrise [%s]
+ThermostatOfficeHeatCurrentSetpoint,Number,Heat Setpoint [%.1f F]
+ThermostatOfficeHeatSetpointWhenOn,Number,Heat Setpoint When On [%.1f F]
+ThermostatUpstairsHeatSetpointWhenOn,Number,Heat Setpoint When On [%.1f F]
+PresenceBlanca_Home,Switch,Blanca @ Home
+ThermostatUpstairsModeStatus,String,Mode Status
+garageDoorRight,Switch,Garage Door Right [%s]
+phoneBlanca,Switch,
+ThermostatUpstairsSetpoint,Number,
+PresenceSusheel_Home,Switch,Susheel @ Home
+sunsetTime,String,Sunset [%s]
+ThermostatUpstairsHeatCurrentSetpoint,Number,Heat Setpoint [%.1f F]
+phoneSusheel,Switch,
+ThermostatUpstairsModeState,String,Mode State [%s]
+ThermostatUpstairsCoolSetpointWhenOn,Number,Cool Setpoint When On [%.1f F]
+garageDoorLeft,Switch,Garage Door Left [%s]
+ThermostatOfficeHeatSetpointWhenOff,Number,Heat Setpoint When Off [%.1f F]
+ThermostatUpstairsCoolCurrentSetpoint,Number,Cool Setpoint [%.1f F]
+ThermostatUpstairsCurrentTemperature,Number,Upstairs Temperature [%.1f F]
+ThermostatOfficeCurrentTemperature,Number,Office Temperature [%.1f F]
+ThermostatUpstairsHeatSetpointWhenOff,Number,Heat Setpoint When Off [%.1f F]
+ManualOverride,Switch,
+Presence,Switch,
+Switch3,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+dryer,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gMobiles,Group,Created
+ThermostatUpstairsState,Number,Created
+WinkBulb2,Switch,Created
+Projector_button,Switch,Created
+SmokeDetectorHallway,Contact,Created
+manualOverrideGarage,Switch,Created
+garageDoorRightArmed,Number,Created
+gPresenceHome,Group,Created
+MotionSensorOffice,Contact,Created
+MotionSensorLivingRoom,Contact,Created
+isDark,Switch,Created
+Wifi_Switch_1,Switch,Created
+garageDoorLeftArmed,Number,Created
+WinkBulb1,Switch,Created
+DoorSensorOffice,Contact,Created
+ThermostatUpstairsCoolSetpointWhenOff,Number,Created

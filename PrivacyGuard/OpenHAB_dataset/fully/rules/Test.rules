@@ -1,0 +1,18 @@
+
+
+
+rule "debug ICAL"
+when
+	Item Testschalter received command
+then
+	var ferien = sendHttpGetRequest("https://www.schulferien.org/media/ical/deutschland/ferien_nordrhein-westfalen_2020.ics?k=Z-RCusfVPE4nXwLNhcXk4Dr94v10KjXTJGOJg48TZ1L2nar4VPfqbmEt0YuPLrxrqRCXeXJ8SgTolQUwjsL-gP4ixYKvfNtLea0ADFJkhf4", 3000)
+	var feiertag = sendHttpGetRequest("https://www.schulferien.org/media/ical/deutschland/feiertage_nordrhein-westfalen_2020.ics?k=QGUz9zPIs9IbKM6dCQXhlfQCXyUDAoRVy4VkJaTJZkuRkp9WZRrPmObcmkOLkIfj1Mzvoiuec50gFd1KWpH-5lb0sMYikp6omuvUqMheY5k", 3000)
+        logDebug("Test","fetched : " + ferien)
+
+        var f1 = ferien
+        var f2 = feiertag
+
+        logDebug("Test","result : " + f1 + " / " + f2)
+end
+
+

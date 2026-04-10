@@ -1,0 +1,35 @@
+SUMMARY
+App Name,openhab-configurations-master-2
+Experiment Mode,regex
+Execution Folder,20260119_065044_regex_openhab-configurations-master-2
+Total Expected,11
+Total Created,12
+Correctly Created,7
+Misconfigured,4
+Missing,0
+Extra,1
+Accuracy (%),63.64
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+CarOutlet,Switch,Kupévärmare
+Bortabelysning,Switch,Bortabelysning
+GarageOutlet,Switch,Uttag garage
+Sunset_Event_Offset,Switch,
+Sunrise_Event_Offset,Switch,
+Ute_Temp,Number,Ute Temperatur [%.1f °C]
+MvWeekDaysDynamic,Number,Avresetid vardagsmorgon
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+MvTimerStart,Number,Switch,Type mismatch
+MvTimerNow,Number,Switch,Type mismatch
+MvTimerDelay,Number,Switch,Type mismatch
+MvStatus,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+light,Number,Created

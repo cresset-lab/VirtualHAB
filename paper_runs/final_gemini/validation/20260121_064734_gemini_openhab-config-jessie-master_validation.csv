@@ -1,0 +1,31 @@
+SUMMARY
+App Name,openhab-config-jessie-master
+Experiment Mode,gemini
+Execution Folder,20260121_064734_gemini_openhab-config-jessie-master
+Total Expected,5
+Total Created,8
+Correctly Created,5
+Misconfigured,0
+Missing,0
+Extra,3
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+flux_ble_1,Dimmer,Bedroom
+esp1_dht22_t,Number,Living Room Temp [%.1f °F]
+esp3_dht22_t,Number,Bathroom Temp [%.1f °F]
+esp2_dht22_t,Number,Bedroom Temp [%.1f °F]
+temperatures_avg,Number,Avg. Temp. [%.1f °F]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+esp_dht22_h,Number:Dimensionless,Created
+esp_dht22,String,Created
+esp_dht22_t,Number:Temperature,Created

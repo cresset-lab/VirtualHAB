@@ -1,0 +1,38 @@
+SUMMARY
+App Name,openhab-config-master_16
+Experiment Mode,regex
+Execution Folder,20260119_064224_regex_openhab-config-master_16
+Total Expected,15
+Total Created,15
+Correctly Created,12
+Misconfigured,3
+Missing,0
+Extra,0
+Accuracy (%),80.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+IsFlashing,Switch,Flashing
+AlarmMode,Switch,Alarm Mode
+Monitors,Switch,
+LightsOn,Switch,Lights
+SleepMode,Switch,Sleep Mode
+LEDColor,Color,Hue
+IsFading,Switch,Fading
+NormalMode,Switch,Normal Mode
+PartyMode,Switch,Party Mode
+BroadcastDevices,Switch,Broadcast Devices
+DimmerDevice,Dimmer,Dimmer
+ExitMode,Switch,Exit Mode
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+FlashSpeed,Dimmer,Number,Type mismatch
+FadeSpeed,Dimmer,Number,Type mismatch
+EchoVolume,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

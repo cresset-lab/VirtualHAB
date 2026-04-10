@@ -1,0 +1,122 @@
+//==================================================================================================
+// astro.items - Items for the Astro binding providing sun, moon, time of day related info.
+//==================================================================================================
+//	v03 20191226	Reformatted file.
+//	v02	20191130	Renamed Items.
+//	v01 20181020	Initial version.
+//==================================================================================================
+
+// Group for all Astro Items
+Group							gAstro
+								<sun_clouds>
+
+//--------------------------------------------------------------------------------------------------
+// Date and time related Items
+
+// The NTP-synced local date and time
+DateTime						Astro_Day_Time
+								"Vandaag [%1$tA, %1$td.%1$tm.%1$tY]"
+								<clock>
+								(gAstro)
+								{channel="ntp:ntp:local:dateTime"}
+
+// Current day phase (SUN_RISE, ASTRO_DAWN, NAUTIC_DAWN, CIVIL_DAWN, CIVIL_DUSK, NAUTIC_DUSK, ASTRO_DUSK, SUN_SET, DAYLIGHT, NIGHT)
+String							Astro_Day_Phase
+								"Dagfase [%s]"
+								(gAstro,gPersist)
+								{channel="astro:sun:home:phase#name"}
+
+Number							Astro_Day_Light
+								"Daglicht duur [%1$tH:%1$tM]"
+								(gAstro,gPersist)
+								{channel="astro:sun:home:daylight#duration"}
+
+// Current season name
+String							Astro_Season_Name
+								"Seizoen [%s]"
+								(gAstro,gPersist)
+								{channel="astro:sun:home:season#name"}
+
+//--------------------------------------------------------------------------------------------------
+// Sunrise and sunset related Items
+
+// Today's sunset time
+DateTime						Astro_Sun_SetTime
+								"Zonsondergang [%1$tH:%1$tM]"
+								<sunset>
+								(gAstro)
+								{channel="astro:sun:home:set#start"}
+
+// Today's sunrise time
+DateTime						Astro_Sun_RiseTime
+								"Zonsopkomst [%1$tH:%1$tM]"
+								<sunrise>
+								(gAstro,gPersist)
+								{channel="astro:sun:home:rise#start"}
+
+// Sun position Items
+Number							Astro_Sun_Elevation
+								"Zonhoogte [%.0f °]"
+								<sun>
+								(gAstro)
+								{channel="astro:sun:home:position#elevation"}
+
+Number							Astro_Sun_Azimuth
+								"Zonrichting [SCALE(windDirection.scale):%s]"
+								<sun>
+								(gAstro)
+								{channel="astro:sun:home:position#azimuth"}
+
+//--------------------------------------------------------------------------------------------------
+// Moon related Items
+Number							Astro_Moon_Distance
+								"Maan afstand [%.0f km]"
+								<moon>
+								(gAstro)
+								{channel="astro:moon:home:distance#distance"}
+
+String							Astro_Moon_Phase
+								"Maanfase [MAP(astro.map):%s]"
+								<moon>
+								(gAstro)
+								{channel="astro:moon:home:phase#name"}
+
+								//[MAP(astro.map):%s]
+DateTime						Astro_Moon_FullNext
+								"Vollemaan [%1$td.%1$tm.%1$tY]"
+								<moon>
+								(gAstro)
+								{channel="astro:moon:home:phase#full"}
+
+DateTime						Astro_Moon_NewNext
+								"Nieuwe maan [%1$td.%1$tm.%1$tY]"
+								<moon>
+								(gAstro)
+								{channel="astro:moon:home:phase#new"}
+
+//--------------------------------------------------------------------------------------------------
+// Radiation related Items
+//--------------------------------------------------------------------------------------------------
+Number							Astro_Radiation_Total
+								"Zonnekracht [%.2f %unit%]"
+								(gAstro)
+								{channel="astro:sun:home:radiation#total"}
+
+Number							Astro_Radiation_Direct
+								"Directe straling [%.2f %unit%]"
+								(gAstro)
+								{channel="astro:sun:home:radiation#direct"}
+
+Number:Intensity				Astro_Radiation_Diffuse
+								"Indirecte straling [%.0f W/m\u00B2]"
+								<sun>
+								(gAstro,gHist5)
+								{channel="astro:sun:home:radiation#diffuse"}
+
+//--------------------------------------------------------------------------------------------------
+// Other non-binding channel related Items.
+//--------------------------------------------------------------------------------------------------
+
+// AlarmCLock of Ron's Android device
+DateTime						AlarmClock
+								"Volgende alarmtijd"

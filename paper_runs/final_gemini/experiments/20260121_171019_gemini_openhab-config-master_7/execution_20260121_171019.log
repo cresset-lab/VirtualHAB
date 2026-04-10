@@ -1,0 +1,587 @@
+2026-01-21 17:10:19,664 - INFO - Execution started at 2026-01-21 17:10:19.664315
+2026-01-21 17:10:19,664 - INFO - Output directory: shared_data/20260121_171019_gemini_openhab-config-master_7
+2026-01-21 17:10:19,664 - INFO - Output directory: shared_data/20260121_171019_gemini_openhab-config-master_7
+2026-01-21 17:10:19,664 - INFO - === Experiment Configuration ===
+2026-01-21 17:10:19,664 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:10:19,665 - INFO - USE_GEMINI: True
+2026-01-21 17:10:19,665 - INFO - ================================
+2026-01-21 17:10:19,665 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:10:19,666 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:10:19,669 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:10:22,672 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:10:25,746 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:10:28,813 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:10:31,821 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:10:34,936 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:10:34,937 - INFO - Fetched - 204 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:10:34,937 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:10:34,937 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:10:34,937 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:10:34,937 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:10:34,957 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:10:34,958 - INFO - [WARN] No filter specified. Deleting all 96 rules.
+2026-01-21 17:10:34,968 - INFO -   [DELETED] Rule: badtuer_BadtrAutomatik_Lichtschalter_berschreibt_4
+2026-01-21 17:10:34,974 - INFO -   [DELETED] Rule: heizung-modus_2030_Uhr_10
+2026-01-21 17:10:34,979 - INFO -   [DELETED] Rule: wakeup_Licht_aus_3
+2026-01-21 17:10:34,983 - INFO -   [DELETED] Rule: verbraucher_Waschmaschine_berwachung_Benachrichtigung_3
+2026-01-21 17:10:34,986 - INFO -   [DELETED] Rule: badtuer_BadtrAutomatik_Init_1
+2026-01-21 17:10:34,989 - INFO -   [DELETED] Rule: medientechnik_Sound_System_Switch_via_Infrared_4
+2026-01-21 17:10:34,993 - INFO -   [DELETED] Rule: kodi_Kodi_Notification_triggered_4
+2026-01-21 17:10:34,995 - INFO -   [DELETED] Rule: heizung-modus_Wochenendtrip_Ende_Montag_1300_Uhr_5
+2026-01-21 17:10:34,998 - INFO -   [DELETED] Rule: badtuer_BadtrAutomatik_Tuersensor_schaltet_Deckenlicht_3
+2026-01-21 17:10:35,001 - INFO -   [DELETED] Rule: lichtprogramm_Schlsselanhnger_Taste_3_15
+2026-01-21 17:10:35,004 - INFO -   [DELETED] Rule: verbraucher_Waschmaschine_berwachung_Init_1
+2026-01-21 17:10:35,007 - INFO -   [DELETED] Rule: medientechnik_BirkePC_Command_1
+2026-01-21 17:10:35,011 - INFO -   [DELETED] Rule: lichtprogramm_Schranktaster_Arbeitsbeleuchtung_OFF_3
+2026-01-21 17:10:35,013 - INFO -   [DELETED] Rule: lichtprogramm_Fernbedienung_Regel_5_9
+2026-01-21 17:10:35,016 - INFO -   [DELETED] Rule: lichtprogramm_Whg_Light_Preset_Sitemap__Homematic_4
+2026-01-21 17:10:35,018 - INFO -   [DELETED] Rule: verbraucher_Spuelmaschine_berwachung_Verbrauchszuordnung_4
+2026-01-21 17:10:35,021 - INFO -   [DELETED] Rule: energy_Energieverbrauch_init_1
+2026-01-21 17:10:35,023 - INFO -   [DELETED] Rule: lichtprogramm_Fernbedienung_Regel_3_7
+2026-01-21 17:10:35,025 - INFO -   [DELETED] Rule: sonos_Lautstrke_Morgens_2
+2026-01-21 17:10:35,027 - INFO -   [DELETED] Rule: wohnungstuer_WohnungstrAutomatik_Init_1
+2026-01-21 17:10:35,032 - INFO -   [DELETED] Rule: lichtprogramm_Fernbedienung_Regel_1_5
+2026-01-21 17:10:35,036 - INFO -   [DELETED] Rule: wohnungstuer_Willkommenslicht_Timer_mit_Badlicht_loeschen_5
+2026-01-21 17:10:35,039 - INFO -   [DELETED] Rule: sonos_Sonos_Summary_update_5
+2026-01-21 17:10:35,042 - INFO -   [DELETED] Rule: verbraucher_Waschmaschine_berwachung_Verbrauchszuordnung_2
+2026-01-21 17:10:35,044 - INFO -   [DELETED] Rule: lichtprogramm_Flur_beide_Taster_oben_lang_20
+2026-01-21 17:10:35,047 - INFO -   [DELETED] Rule: ailight_AiLight_RGBW__HSBCW_1
+2026-01-21 17:10:35,050 - INFO -   [DELETED] Rule: wakeup_Licht_an_1
+2026-01-21 17:10:35,053 - INFO -   [DELETED] Rule: lichtprogramm_Wohnzimmer_Taster_unten_kurz_18
+2026-01-21 17:10:35,055 - INFO -   [DELETED] Rule: wakeup_Licht_an_2
+2026-01-21 17:10:35,057 - INFO -   [DELETED] Rule: heizung-modus_Heizmodus_umschalten_und_Stellglieder_setzen_2
+2026-01-21 17:10:35,059 - INFO -   [DELETED] Rule: astro_OpenHAB_system_started__astro_1
+2026-01-21 17:10:35,062 - INFO -   [DELETED] Rule: lichtprogramm_Fernbedienung_Regel_6_10
+2026-01-21 17:10:35,064 - INFO -   [DELETED] Rule: heizung-modus_1000_Uhr_Woche_Homeoffice_8
+2026-01-21 17:10:35,066 - INFO -   [DELETED] Rule: kodi_Kodi_init_1
+2026-01-21 17:10:35,068 - INFO -   [DELETED] Rule: kodi_Kodi_Summary_update_2
+2026-01-21 17:10:35,070 - INFO -   [DELETED] Rule: senseoWifi_Senseo_1Cup_1
+2026-01-21 17:10:35,073 - INFO -   [DELETED] Rule: wohnungstuer_Willkommenslicht_nach_Wohnungstuer_3
+2026-01-21 17:10:35,075 - INFO -   [DELETED] Rule: ailight_AiLight_HSBCW__RGBW_2
+2026-01-21 17:10:35,077 - INFO -   [DELETED] Rule: nurzen100_Sonoff_Touch_virtuelles_Item_updaten_3
+2026-01-21 17:10:35,079 - INFO -   [DELETED] Rule: lichtprogramm_Schlsselanhnger_Taste_2_14
+2026-01-21 17:10:35,081 - INFO -   [DELETED] Rule: medientechnik_Sound_System_Kodi_Play_Switch_INPUT_5
+2026-01-21 17:10:35,084 - INFO -   [DELETED] Rule: weihnachtsbaum_Weihnachtsbaum_an_1
+2026-01-21 17:10:35,085 - INFO -   [DELETED] Rule: sonoff_Sonoff_init_1
+2026-01-21 17:10:35,087 - INFO -   [DELETED] Rule: sonos_Lautstrke_Abends_3
+2026-01-21 17:10:35,090 - INFO -   [DELETED] Rule: heizung-modus_Wohnzimmer_Wandthermostat_folgt_Stellglied_3
+2026-01-21 17:10:35,092 - INFO -   [DELETED] Rule: nurzen100_Aquarium_Beleuchtung_ein_4
+2026-01-21 17:10:35,094 - INFO -   [DELETED] Rule: wohnungstuer_Wohnungstuer_Benachrichtigung_4
+2026-01-21 17:10:35,096 - INFO -   [DELETED] Rule: wartung_Wartung_Unreach_1
+2026-01-21 17:10:35,098 - INFO -   [DELETED] Rule: heizung-modus_System_started_1
+2026-01-21 17:10:35,101 - INFO -   [DELETED] Rule: badtuer_BadtrAutomatik_Duration_Update_2
+2026-01-21 17:10:35,103 - INFO -   [DELETED] Rule: miflora_Time_to_water_plants_1
+2026-01-21 17:10:35,105 - INFO -   [DELETED] Rule: medientechnik_Sound_System_Turn_onoff_following_PC_2
+2026-01-21 17:10:35,107 - INFO -   [DELETED] Rule: nurzen100_Aquarium_Beleuchtung_aus_5
+2026-01-21 17:10:35,109 - INFO -   [DELETED] Rule: heizung-modus_900_Uhr_Wochenende_7
+2026-01-21 17:10:35,111 - INFO -   [DELETED] Rule: weihnachtsbaum_Weihnachtsbaum_aus_2
+2026-01-21 17:10:35,113 - INFO -   [DELETED] Rule: heizung-modus_130_Uhr_6
+2026-01-21 17:10:35,114 - INFO -   [DELETED] Rule: sonos_Lautstrke_Nacht_4
+2026-01-21 17:10:35,116 - INFO -   [DELETED] Rule: heizung-modus_1800_Uhr_9
+2026-01-21 17:10:35,118 - INFO -   [DELETED] Rule: lichtprogramm_Fernbedienung_Regel_7_11
+2026-01-21 17:10:35,120 - INFO -   [DELETED] Rule: lichtprogramm_Schranktaster_Arbeitsbeleuchtung_ON_2
+2026-01-21 17:10:35,122 - INFO -   [DELETED] Rule: wartung_Wartung_FehlerItems_2
+2026-01-21 17:10:35,125 - INFO -   [DELETED] Rule: sonos_Sonos_init_1
+2026-01-21 17:10:35,135 - INFO -   [DELETED] Rule: medientechnik_Sound_System_Detect_current_OpState_from_Power_3
+2026-01-21 17:10:35,139 - INFO -   [DELETED] Rule: lichtprogramm_Flur_beide_Taster_unten_lang_22
+2026-01-21 17:10:35,142 - INFO -   [DELETED] Rule: medientechnik_Sound_System_Sonos_Play_Switch_INPUT_6
+2026-01-21 17:10:35,144 - INFO -   [DELETED] Rule: lichtprogramm_Schlsselanhnger_Taste_1_13
+2026-01-21 17:10:35,162 - INFO -   [DELETED] Rule: lichtprogramm_Fernbedienung_Regel_4_8
+2026-01-21 17:10:35,165 - INFO -   [DELETED] Rule: system_System_started__System_1
+2026-01-21 17:10:35,167 - INFO -   [DELETED] Rule: kodi_Kodi_reset_PlayPause_controls_3
+2026-01-21 17:10:35,169 - INFO -   [DELETED] Rule: senseoWifi_Senseo_Fertig_Benachrichtigung_3
+2026-01-21 17:10:35,171 - INFO -   [DELETED] Rule: lichtprogramm_Fernbedienung_Regel_2_6
+2026-01-21 17:10:35,173 - INFO -   [DELETED] Rule: sonoff_Sonoff_Maintenance_2
+2026-01-21 17:10:35,175 - INFO -   [DELETED] Rule: astro_Update_Night_State_2
+2026-01-21 17:10:35,177 - INFO -   [DELETED] Rule: nurzen100_Sonoff_100_Vorbau_mit_Irene_einschalten_2
+2026-01-21 17:10:35,179 - INFO -   [DELETED] Rule: amazondashbutton_Dash_button_pressed_1
+2026-01-21 17:10:35,181 - INFO -   [DELETED] Rule: speedtest_Speedtest_2
+2026-01-21 17:10:35,183 - INFO -   [DELETED] Rule: lichtprogramm_Wohnzimmer_Taster_oben_kurz_17
+2026-01-21 17:10:35,185 - INFO -   [DELETED] Rule: senseoWifi_Senseo_2Cup_2
+2026-01-21 17:10:35,187 - INFO -   [DELETED] Rule: heizung-raeume_System_started__Heizung_1
+2026-01-21 17:10:35,201 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:10:35,203 - INFO -   [DELETED] Rule: balkonmagic_Balkonmagic_aus_um_130_Uhr_2
+2026-01-21 17:10:35,205 - INFO -   [DELETED] Rule: balkonmagic_Balkonmagic_an_bei_Sonnenuntergang_und_wenn_Anwesend_1
+2026-01-21 17:10:35,207 - INFO -   [DELETED] Rule: speedtest_Speedtest_init_1
+2026-01-21 17:10:35,209 - INFO -   [DELETED] Rule: lichtprogramm_Fernbedienung_Regel_8_12
+2026-01-21 17:10:35,211 - INFO -   [DELETED] Rule: verbraucher_Spuelmaschine_berwachung_Benachrichtigung_5
+2026-01-21 17:10:35,213 - INFO -   [DELETED] Rule: lichtprogramm_Flur_beide_Taster_unten_kurz_21
+2026-01-21 17:10:35,215 - INFO -   [DELETED] Rule: heizung-modus_Party_Modus_Ende_200_Uhr_4
+2026-01-21 17:10:35,218 - INFO -   [DELETED] Rule: lichtprogramm_Schlsselanhnger_Taste_4_16
+2026-01-21 17:10:35,220 - INFO -   [DELETED] Rule: sonoff_Sonoff_Kuehlschrank_Summary_3
+2026-01-21 17:10:35,223 - INFO -   [DELETED] Rule: astro_Calculate_time_of_day_state_3
+2026-01-21 17:10:35,225 - INFO -   [DELETED] Rule: wohnungstuer_WohnungstrAutomatik_Duration_Update_2
+2026-01-21 17:10:35,227 - INFO -   [DELETED] Rule: nurzen100_Sonoff_Touch_Vorbau_verschiedene_Tastarten_1
+2026-01-21 17:10:35,229 - INFO -   [DELETED] Rule: lichtprogramm_Flur_beide_Taster_oben_kurz_19
+2026-01-21 17:10:35,231 - INFO -   [DELETED] Rule: wartung_Wartung_Batterien_3
+2026-01-21 17:10:35,233 - INFO -   [DELETED] Rule: system_OpenHAB_system_shutting_down_2
+2026-01-21 17:10:35,235 - INFO -   [DELETED] Rule: lichtprogramm_Lichtprogramm_Init_1
+2026-01-21 17:10:35,235 - INFO - Deleted 95 rules, failed 1.
+2026-01-21 17:10:35,235 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:10:35,235 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:10:35,252 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:10:35,253 - INFO - [WARN] No filter specified. Deleting all 204 items.
+2026-01-21 17:10:35,256 - INFO -   [DELETED] Item: BD_Deckenlicht_TimerActive
+2026-01-21 17:10:35,258 - INFO -   [DELETED] Item: BD_Sonos_Volume
+2026-01-21 17:10:35,261 - INFO -   [DELETED] Item: Flur_Deckenlicht_Power
+2026-01-21 17:10:35,263 - INFO -   [DELETED] Item: KU_Taster_Tokyo_2Short
+2026-01-21 17:10:35,266 - INFO -   [DELETED] Item: Whg_Heating_UpdateHeater
+2026-01-21 17:10:35,270 - INFO -   [DELETED] Item: Heating_OpModes
+2026-01-21 17:10:35,273 - INFO -   [DELETED] Item: WZ_Taster_2Short
+2026-01-21 17:10:35,274 - INFO -   [DELETED] Item: KU_Edison_Dimmer_Power
+2026-01-21 17:10:35,276 - INFO -   [DELETED] Item: Flur_Deckenlicht
+2026-01-21 17:10:35,278 - INFO -   [DELETED] Item: Alexa_KU_Senseo_Brew1Cup
+2026-01-21 17:10:35,280 - INFO -   [DELETED] Item: WZ_Goldfruchtpalme_Power
+2026-01-21 17:10:35,282 - INFO -   [DELETED] Item: SZ_Deckenlicht_Power
+2026-01-21 17:10:35,283 - INFO -   [DELETED] Item: N100_Hoflicht_Pferdestall
+2026-01-21 17:10:35,288 - INFO -   [DELETED] Item: Wattages
+2026-01-21 17:10:35,290 - INFO -   [DELETED] Item: KU_Sonos_Coordinator
+2026-01-21 17:10:35,292 - INFO -   [DELETED] Item: N100_Aquarium
+2026-01-21 17:10:35,294 - INFO -   [DELETED] Item: KU_KuehlschrankTemp_Summary
+2026-01-21 17:10:35,295 - INFO -   [DELETED] Item: KU_Sonos_Control
+2026-01-21 17:10:35,297 - INFO -   [DELETED] Item: BD_Sonos_Repeat
+2026-01-21 17:10:35,299 - INFO -   [DELETED] Item: WZ_SoundSystem_PowerHigh
+2026-01-21 17:10:35,301 - INFO -   [DELETED] Item: WZ_Heizung_Valve
+2026-01-21 17:10:35,302 - INFO -   [DELETED] Item: SZ_Heizung_Fault
+2026-01-21 17:10:35,304 - INFO -   [DELETED] Item: BD_Sonos_Coordinator
+2026-01-21 17:10:35,306 - INFO -   [DELETED] Item: WZ_Expedit_Power
+2026-01-21 17:10:35,311 - INFO -   [DELETED] Item: Unreach_Group
+2026-01-21 17:10:35,313 - INFO -   [DELETED] Item: Presence_PC
+2026-01-21 17:10:35,316 - INFO -   [DELETED] Item: BD_Heizung_Manu
+2026-01-21 17:10:35,319 - INFO -   [DELETED] Item: SpeedtestResultDown
+2026-01-21 17:10:35,324 - INFO -   [DELETED] Item: WZ_SoundSystem_OpState
+2026-01-21 17:10:35,326 - INFO -   [DELETED] Item: N100_Hoflicht_Vorbau
+2026-01-21 17:10:35,329 - INFO -   [DELETED] Item: WZ_Lacks_LEDs_Power
+2026-01-21 17:10:35,331 - INFO -   [DELETED] Item: KU_Heizung_Fault
+2026-01-21 17:10:35,333 - INFO -   [DELETED] Item: KU_Sonos_LocalCoordinator
+2026-01-21 17:10:35,334 - INFO -   [DELETED] Item: WZ_Sonos_Control
+2026-01-21 17:10:35,336 - INFO -   [DELETED] Item: BD_Tuer_State
+2026-01-21 17:10:35,338 - INFO -   [DELETED] Item: KU_Senseo_BrewedSize
+2026-01-21 17:10:35,341 - INFO -   [DELETED] Item: BD_Sonos_CurrenttrackURI
+2026-01-21 17:10:35,343 - INFO -   [DELETED] Item: KU_Sonos_State
+2026-01-21 17:10:35,344 - INFO -   [DELETED] Item: KU_Spuelmaschine_Power
+2026-01-21 17:10:35,346 - INFO -   [DELETED] Item: Kodi_NotificationText
+2026-01-21 17:10:35,349 - INFO -   [DELETED] Item: Heating_WindowModes
+2026-01-21 17:10:35,351 - INFO -   [DELETED] Item: KU_Taster_Schrank_2Short
+2026-01-21 17:10:35,353 - INFO -   [DELETED] Item: Homematic_Reload_Datapoints
+2026-01-21 17:10:35,354 - INFO -   [DELETED] Item: BD_Heizung_WindowMode
+2026-01-21 17:10:35,356 - INFO -   [DELETED] Item: BD_Heizung_Preset
+2026-01-21 17:10:35,357 - INFO -   [DELETED] Item: KU_Senseo_Brew
+2026-01-21 17:10:35,359 - INFO -   [DELETED] Item: SZ_Sonos_Coordinator
+2026-01-21 17:10:35,360 - INFO -   [DELETED] Item: WZ_Wandtherm_Manu
+2026-01-21 17:10:35,362 - INFO -   [DELETED] Item: SZ_Orakel_CWDimmer
+2026-01-21 17:10:35,364 - INFO -   [DELETED] Item: Kodi_Summary
+2026-01-21 17:10:35,366 - INFO -   [DELETED] Item: KU_Heizung_WindowMode
+2026-01-21 17:10:35,367 - INFO -   [DELETED] Item: WZ_Heizung_Mode
+2026-01-21 17:10:35,369 - INFO -   [DELETED] Item: KU_Heizung_ActTemp
+2026-01-21 17:10:35,371 - INFO -   [DELETED] Item: KU_Taster_Fuse_2Short
+2026-01-21 17:10:35,373 - INFO -   [DELETED] Item: Whg_Light_Preset
+2026-01-21 17:10:35,374 - INFO -   [DELETED] Item: KU_Heizung_Manu
+2026-01-21 17:10:35,376 - INFO -   [DELETED] Item: Kodi_PlayPause
+2026-01-21 17:10:35,377 - INFO -   [DELETED] Item: BK_Balkonmagic
+2026-01-21 17:10:35,379 - INFO -   [DELETED] Item: BD_Heizung_PresetTemp
+2026-01-21 17:10:35,382 - INFO -   [DELETED] Item: Heating_TargetPresets
+2026-01-21 17:10:35,384 - INFO -   [DELETED] Item: WZ_Lacks_Lampe
+2026-01-21 17:10:35,386 - INFO -   [DELETED] Item: WZ_Expedit
+2026-01-21 17:10:35,387 - INFO -   [DELETED] Item: SpeedtestRunning
+2026-01-21 17:10:35,392 - INFO -   [DELETED] Item: Bat_Volts
+2026-01-21 17:10:35,394 - INFO -   [DELETED] Item: Kodi_NotificationId
+2026-01-21 17:10:35,395 - INFO -   [DELETED] Item: SZ_Heizung_Manu
+2026-01-21 17:10:35,397 - INFO -   [DELETED] Item: BD_Deckenlicht_Power
+2026-01-21 17:10:35,399 - INFO -   [DELETED] Item: N100_Hoflicht_Irene
+2026-01-21 17:10:35,400 - INFO -   [DELETED] Item: SpeedtestResultUp
+2026-01-21 17:10:35,403 - INFO -   [DELETED] Item: BD_Heizung_Summary
+2026-01-21 17:10:35,404 - INFO -   [DELETED] Item: WZ_Heizung_Preset
+2026-01-21 17:10:35,406 - INFO -   [DELETED] Item: Kodi_Title_Show
+2026-01-21 17:10:35,407 - INFO -   [DELETED] Item: Alexa_KU_Senseo_Brew2Cup
+2026-01-21 17:10:35,409 - INFO -   [DELETED] Item: Wohnungstuer_TimerActive
+2026-01-21 17:10:35,410 - INFO -   [DELETED] Item: SZ_Heizung_WindowMode
+2026-01-21 17:10:35,412 - INFO -   [DELETED] Item: SZ_Orakel_ColorHSB
+2026-01-21 17:10:35,413 - INFO -   [DELETED] Item: SZ_Heizung_Summary
+2026-01-21 17:10:35,415 - INFO -   [DELETED] Item: KU_Taster_Fuse_1Short
+2026-01-21 17:10:35,416 - INFO -   [DELETED] Item: Night_Start_Event
+2026-01-21 17:10:35,418 - INFO -   [DELETED] Item: BK_Balkonmagic_Power
+2026-01-21 17:10:35,420 - INFO -   [DELETED] Item: KU_Taster_Fuse_2Long
+2026-01-21 17:10:35,423 - INFO -   [DELETED] Item: KU_Sonos_Repeat
+2026-01-21 17:10:35,424 - INFO -   [DELETED] Item: Time_Of_Day
+2026-01-21 17:10:35,426 - INFO -   [DELETED] Item: KU_Heizung_Valve
+2026-01-21 17:10:35,427 - INFO -   [DELETED] Item: WZ_Heizung_PresetTemp
+2026-01-21 17:10:35,428 - INFO -   [DELETED] Item: Kueche_Deckenlicht
+2026-01-21 17:10:35,430 - INFO -   [DELETED] Item: Rule_WhgDoor_Notification
+2026-01-21 17:10:35,433 - INFO -   [DELETED] Item: Bat_Percent
+2026-01-21 17:10:35,434 - INFO -   [DELETED] Item: BD_Waschmaschine_Power
+2026-01-21 17:10:35,436 - INFO -   [DELETED] Item: KU_Taster_Schrank_1Short
+2026-01-21 17:10:35,438 - INFO -   [DELETED] Item: Rule_BD_Door_Light
+2026-01-21 17:10:35,440 - INFO -   [DELETED] Item: BD_Fenster_State
+2026-01-21 17:10:35,442 - INFO -   [DELETED] Item: BD_Waschmaschine_OpState
+2026-01-21 17:10:35,446 - INFO -   [DELETED] Item: SZ_Heizung_Valve
+2026-01-21 17:10:35,448 - INFO -   [DELETED] Item: Wohnungstuer_State
+2026-01-21 17:10:35,450 - INFO -   [DELETED] Item: Kueche_Deckenlicht_Power
+2026-01-21 17:10:35,452 - INFO -   [DELETED] Item: N100_Hoflicht_Irene_Status
+2026-01-21 17:10:35,453 - INFO -   [DELETED] Item: WZ_BirkePC_Command
+2026-01-21 17:10:35,455 - INFO -   [DELETED] Item: Kodi_Player_State
+2026-01-21 17:10:35,456 - INFO -   [DELETED] Item: Keychain_Taste3
+2026-01-21 17:10:35,457 - INFO -   [DELETED] Item: Keychain_Taste4
+2026-01-21 17:10:35,459 - INFO -   [DELETED] Item: KU_Heizung_SetTemp
+2026-01-21 17:10:35,460 - INFO -   [DELETED] Item: SpeedtestRerun
+2026-01-21 17:10:35,462 - INFO -   [DELETED] Item: Sonos_Volumes
+2026-01-21 17:10:35,463 - INFO -   [DELETED] Item: Keychain_Taste1
+2026-01-21 17:10:35,464 - INFO -   [DELETED] Item: Keychain_Taste2
+2026-01-21 17:10:35,466 - INFO -   [DELETED] Item: KU_Sonos_CurrentArtist
+2026-01-21 17:10:35,467 - INFO -   [DELETED] Item: BD_Sonos_CurrentAVtransportURI
+2026-01-21 17:10:35,468 - INFO -   [DELETED] Item: SpeedtestResultDate
+2026-01-21 17:10:35,470 - INFO -   [DELETED] Item: KU_Taster_Tokyo_1Short
+2026-01-21 17:10:35,471 - INFO -   [DELETED] Item: WZ_Lacks_Lampe_Power
+2026-01-21 17:10:35,473 - INFO -   [DELETED] Item: KU_Heizung_Preset
+2026-01-21 17:10:35,474 - INFO -   [DELETED] Item: BD_Heizung_SetTemp
+2026-01-21 17:10:35,476 - INFO -   [DELETED] Item: WZ_Taster_1Short
+2026-01-21 17:10:35,477 - INFO -   [DELETED] Item: Kodi_Title
+2026-01-21 17:10:35,479 - INFO -   [DELETED] Item: BD_Deckenlicht
+2026-01-21 17:10:35,481 - INFO -   [DELETED] Item: Wohnungstuer_TimerEnd
+2026-01-21 17:10:35,482 - INFO -   [DELETED] Item: KU_Heizung_Mode
+2026-01-21 17:10:35,484 - INFO -   [DELETED] Item: WZ_Heizung_Manu
+2026-01-21 17:10:35,485 - INFO -   [DELETED] Item: SZ_Heizung_SetTemp
+2026-01-21 17:10:35,486 - INFO -   [DELETED] Item: WZ_Heizung_WindowMode
+2026-01-21 17:10:35,488 - INFO -   [DELETED] Item: KU_Fenster_State
+2026-01-21 17:10:35,489 - INFO -   [DELETED] Item: WZ_Heizung_ActTemp
+2026-01-21 17:10:35,491 - INFO -   [DELETED] Item: Bat_Binary
+2026-01-21 17:10:35,493 - INFO -   [DELETED] Item: WZ_Sonos_CurrentAVtransportURI
+2026-01-21 17:10:35,495 - INFO -   [DELETED] Item: Whg_Heating_Mode
+2026-01-21 17:10:35,497 - INFO -   [DELETED] Item: SZ_Sonos_Repeat
+2026-01-21 17:10:35,499 - INFO -   [DELETED] Item: gSoilMoisture
+2026-01-21 17:10:35,501 - INFO -   [DELETED] Item: KU_Heizung_Summary
+2026-01-21 17:10:35,503 - INFO -   [DELETED] Item: KU_Taster_Tokyo_2Long
+2026-01-21 17:10:35,504 - INFO -   [DELETED] Item: WZ_Fenster_State
+2026-01-21 17:10:35,506 - INFO -   [DELETED] Item: KU_Taster_Schrank_2Long
+2026-01-21 17:10:35,509 - INFO -   [DELETED] Item: Heating_TargetTemps
+2026-01-21 17:10:35,510 - INFO -   [DELETED] Item: N100_Hoflicht_Vorbau_Button
+2026-01-21 17:10:35,512 - INFO -   [DELETED] Item: KU_KuehlschrankTemp_Gefrier
+2026-01-21 17:10:35,513 - INFO -   [DELETED] Item: KU_Weihnachtsbaum
+2026-01-21 17:10:35,515 - INFO -   [DELETED] Item: SZ_Heizung_ActTemp
+2026-01-21 17:10:35,516 - INFO -   [DELETED] Item: WZ_Sonos_Repeat
+2026-01-21 17:10:35,519 - INFO -   [DELETED] Item: Error_Group
+2026-01-21 17:10:35,521 - INFO -   [DELETED] Item: SZ_Heizung_PresetTemp
+2026-01-21 17:10:35,526 - INFO -   [DELETED] Item: KU_Taster_Fuse_1Long
+2026-01-21 17:10:35,528 - INFO -   [DELETED] Item: KU_Edison_Dimmer_Level
+2026-01-21 17:10:35,530 - INFO -   [DELETED] Item: Sonos_Summary
+2026-01-21 17:10:35,532 - INFO -   [DELETED] Item: Heating_ValveSettings
+2026-01-21 17:10:35,533 - INFO -   [DELETED] Item: SZ_Heizung_Preset
+2026-01-21 17:10:35,534 - INFO -   [DELETED] Item: WZ_Origami
+2026-01-21 17:10:35,536 - INFO -   [DELETED] Item: WZ_Heizung_SetTemp
+2026-01-21 17:10:35,537 - INFO -   [DELETED] Item: Sun_Elevation
+2026-01-21 17:10:35,539 - INFO -   [DELETED] Item: WZ_Heizung_Fault
+2026-01-21 17:10:35,540 - INFO -   [DELETED] Item: WZ_zMote_sendkey
+2026-01-21 17:10:35,542 - INFO -   [DELETED] Item: SZ_Sonos_CurrentAVtransportURI
+2026-01-21 17:10:35,543 - INFO -   [DELETED] Item: WZ_Sonos_Volume
+2026-01-21 17:10:35,545 - INFO -   [DELETED] Item: WZ_Sonos_Coordinator
+2026-01-21 17:10:35,547 - INFO -   [DELETED] Item: BD_Heizung_Mode
+2026-01-21 17:10:35,548 - INFO -   [DELETED] Item: Fernbedienung_Taste1
+2026-01-21 17:10:35,550 - INFO -   [DELETED] Item: Fernbedienung_Taste2
+2026-01-21 17:10:35,552 - INFO -   [DELETED] Item: BD_Deckenlicht_TimerEnd
+2026-01-21 17:10:35,554 - INFO -   [DELETED] Item: N100_Hoflicht_Scheune
+2026-01-21 17:10:35,555 - INFO -   [DELETED] Item: SZ_Deckenlicht
+2026-01-21 17:10:35,557 - INFO -   [DELETED] Item: Fernbedienung_Taste7
+2026-01-21 17:10:35,558 - INFO -   [DELETED] Item: Fernbedienung_Taste8
+2026-01-21 17:10:35,559 - INFO -   [DELETED] Item: KU_Arbeit
+2026-01-21 17:10:35,561 - INFO -   [DELETED] Item: Fernbedienung_Taste5
+2026-01-21 17:10:35,562 - INFO -   [DELETED] Item: SpeedtestSummary
+2026-01-21 17:10:35,563 - INFO -   [DELETED] Item: Fernbedienung_Taste6
+2026-01-21 17:10:35,564 - INFO -   [DELETED] Item: N100_Hoflicht_Irene_Relay
+2026-01-21 17:10:35,566 - INFO -   [DELETED] Item: WZ_Goldfruchtpalme
+2026-01-21 17:10:35,567 - INFO -   [DELETED] Item: Fernbedienung_Taste3
+2026-01-21 17:10:35,569 - INFO -   [DELETED] Item: Night_State
+2026-01-21 17:10:35,570 - INFO -   [DELETED] Item: Fernbedienung_Taste4
+2026-01-21 17:10:35,572 - INFO -   [DELETED] Item: Presence_Th_Phone
+2026-01-21 17:10:35,573 - INFO -   [DELETED] Item: Sunset_Time
+2026-01-21 17:10:35,574 - INFO -   [DELETED] Item: SZ_Fenster_State
+2026-01-21 17:10:35,576 - INFO -   [DELETED] Item: WZ_Heizung_Summary
+2026-01-21 17:10:35,577 - INFO -   [DELETED] Item: SZ_Sonos_CurrenttrackURI
+2026-01-21 17:10:35,578 - INFO -   [DELETED] Item: KU_Taster_Tokyo_1Long
+2026-01-21 17:10:35,580 - INFO -   [DELETED] Item: Sonoff_Action
+2026-01-21 17:10:35,581 - INFO -   [DELETED] Item: WZ_Lacks_LEDs
+2026-01-21 17:10:35,582 - INFO -   [DELETED] Item: SZ_Orakel_ColorRGBWString
+2026-01-21 17:10:35,584 - INFO -   [DELETED] Item: KU_KuehlschrankTemp_Kuehl
+2026-01-21 17:10:35,585 - INFO -   [DELETED] Item: WZ_zMote_sendcode
+2026-01-21 17:10:35,586 - INFO -   [DELETED] Item: BD_Heizung_Fault
+2026-01-21 17:10:35,588 - INFO -   [DELETED] Item: KU_Sonos_Volume
+2026-01-21 17:10:35,589 - INFO -   [DELETED] Item: WZ_Origami_Power
+2026-01-21 17:10:35,591 - INFO -   [DELETED] Item: Sunrise_Time
+2026-01-21 17:10:35,592 - INFO -   [DELETED] Item: Wohnungstuer_TimerDuration
+2026-01-21 17:10:35,593 - INFO -   [DELETED] Item: SZ_Orakel
+2026-01-21 17:10:35,595 - INFO -   [DELETED] Item: KU_Heizung_PresetTemp
+2026-01-21 17:10:35,596 - INFO -   [DELETED] Item: WZ_Sonos_CurrenttrackURI
+2026-01-21 17:10:35,597 - INFO -   [DELETED] Item: Kodi_System_State
+2026-01-21 17:10:35,599 - INFO -   [DELETED] Item: SpeedtestResultPing
+2026-01-21 17:10:35,600 - INFO -   [DELETED] Item: KU_Sonos_CurrentTitle
+2026-01-21 17:10:35,601 - INFO -   [DELETED] Item: SZ_Heizung_Mode
+2026-01-21 17:10:35,603 - INFO -   [DELETED] Item: KU_Sonos_CurrentAVtransportURI
+2026-01-21 17:10:35,604 - INFO -   [DELETED] Item: Whg_Wartung_Trigger
+2026-01-21 17:10:35,605 - INFO -   [DELETED] Item: KU_Sonos_CurrenttrackURI
+2026-01-21 17:10:35,607 - INFO -   [DELETED] Item: SZ_Sonos_Volume
+2026-01-21 17:10:35,608 - INFO -   [DELETED] Item: KU_Spuelmaschine_OpState
+2026-01-21 17:10:35,610 - INFO -   [DELETED] Item: BD_Heizung_Valve
+2026-01-21 17:10:35,611 - INFO -   [DELETED] Item: Lights
+2026-01-21 17:10:35,613 - INFO -   [DELETED] Item: KU_Taster_Schrank_1Long
+2026-01-21 17:10:35,614 - INFO -   [DELETED] Item: BD_Deckenlicht_TimerDuration
+2026-01-21 17:10:35,615 - INFO -   [DELETED] Item: KU_Arbeit_Power
+2026-01-21 17:10:35,616 - INFO -   [DELETED] Item: BD_Heizung_ActTemp
+2026-01-21 17:10:35,617 - INFO - Deleted 204 items, failed 0.
+2026-01-21 17:10:35,617 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:10:35,617 - INFO - 
+--- Extracting Items from 17 Rule Files ---
+2026-01-21 17:10:35,617 - INFO - [Gemini Mode] Using Gemini API to extract items from 17 rule files
+2026-01-21 17:10:35,664 - INFO - [Extraction Complete] Found 84 items
+2026-01-21 17:10:35,664 - INFO - 
+--- Creating 84 Items ---
+2026-01-21 17:10:35,673 - INFO - [API] Created new item: HTPCPowerMacro
+2026-01-21 17:10:35,673 - INFO - [ITEM] Created: HTPCPowerMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,675 - INFO - [API] Created new item: AV_HELPeR_IP_WoL
+2026-01-21 17:10:35,676 - INFO - [ITEM] Created: AV_HELPeR_IP_WoL (Switch) - Successfully created item
+2026-01-21 17:10:35,678 - INFO - [API] Created new item: AV_TV_IP_Power
+2026-01-21 17:10:35,678 - INFO - [ITEM] Created: AV_TV_IP_Power (Switch) - Successfully created item
+2026-01-21 17:10:35,680 - INFO - [API] Created new item: AV_Denon3300_IP_Power
+2026-01-21 17:10:35,681 - INFO - [ITEM] Created: AV_Denon3300_IP_Power (Switch) - Successfully created item
+2026-01-21 17:10:35,684 - INFO - [API] Created new item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,686 - INFO - [ITEM] Created: AV_TV_IP_InputHDMI4 (Switch) - Successfully created item
+2026-01-21 17:10:35,693 - INFO - [API] Created new item: AV_Denon3300_IP_AudioDirect
+2026-01-21 17:10:35,694 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioDirect (Switch) - Successfully created item
+2026-01-21 17:10:35,699 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputMediaPlayer
+2026-01-21 17:10:35,700 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputMediaPlayer (Switch) - Successfully created item
+2026-01-21 17:10:35,704 - INFO - [API] Created new item: WiiStateMacro
+2026-01-21 17:10:35,704 - INFO - [ITEM] Created: WiiStateMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,709 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,710 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,714 - INFO - [API] Created new item: AV_Denon3300_IP_AudioGame
+2026-01-21 17:10:35,714 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioGame (Switch) - Successfully created item
+2026-01-21 17:10:35,717 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputAUX2
+2026-01-21 17:10:35,718 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputAUX2 (Switch) - Successfully created item
+2026-01-21 17:10:35,721 - INFO - [API] Created new item: BatcomputerPowerMacro
+2026-01-21 17:10:35,722 - INFO - [ITEM] Created: BatcomputerPowerMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,725 - INFO - [API] Created new item: AV_Batcomputer_IP_WoL
+2026-01-21 17:10:35,725 - INFO - [ITEM] Created: AV_Batcomputer_IP_WoL (Switch) - Successfully created item
+2026-01-21 17:10:35,729 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 17:10:35,729 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,732 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 17:10:35,733 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,736 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,736 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,740 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioDirect
+2026-01-21 17:10:35,740 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioDirect (Switch) - Successfully updated item
+2026-01-21 17:10:35,742 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputDVD
+2026-01-21 17:10:35,743 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputDVD (Switch) - Successfully created item
+2026-01-21 17:10:35,744 - INFO - [API] Created new item: AllPowerOffMacro
+2026-01-21 17:10:35,745 - INFO - [ITEM] Created: AllPowerOffMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,747 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 17:10:35,747 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,749 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 17:10:35,750 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,751 - INFO - [API] Created new item: BlurayStateMacro
+2026-01-21 17:10:35,751 - INFO - [ITEM] Created: BlurayStateMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,753 - INFO - [API] Created new item: AV_Bluray_IR_Power
+2026-01-21 17:10:35,754 - INFO - [ITEM] Created: AV_Bluray_IR_Power (Switch) - Successfully created item
+2026-01-21 17:10:35,756 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,756 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,758 - INFO - [API] Created new item: AV_Denon3300_IP_AudioMovie
+2026-01-21 17:10:35,759 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioMovie (Switch) - Successfully created item
+2026-01-21 17:10:35,762 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputBluray
+2026-01-21 17:10:35,762 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputBluray (Switch) - Successfully created item
+2026-01-21 17:10:35,764 - INFO - [API] Created new item: PS4StateMacro
+2026-01-21 17:10:35,764 - INFO - [ITEM] Created: PS4StateMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,766 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,767 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,773 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioGame
+2026-01-21 17:10:35,774 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioGame (Switch) - Successfully updated item
+2026-01-21 17:10:35,779 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputGame
+2026-01-21 17:10:35,780 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputGame (Switch) - Successfully created item
+2026-01-21 17:10:35,784 - INFO - [API] Created new item: DirecTVStateMacro
+2026-01-21 17:10:35,784 - INFO - [ITEM] Created: DirecTVStateMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,788 - INFO - [API] Created new item: AV_DirecTV_IR_Power
+2026-01-21 17:10:35,788 - INFO - [ITEM] Created: AV_DirecTV_IR_Power (Switch) - Successfully created item
+2026-01-21 17:10:35,803 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,804 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,808 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioMovie
+2026-01-21 17:10:35,809 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioMovie (Switch) - Successfully updated item
+2026-01-21 17:10:35,811 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputCBLSAT
+2026-01-21 17:10:35,812 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputCBLSAT (Switch) - Successfully created item
+2026-01-21 17:10:35,814 - INFO - [API] Created new item: OTATVPowerMacro
+2026-01-21 17:10:35,815 - INFO - [ITEM] Created: OTATVPowerMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,818 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 17:10:35,819 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,821 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 17:10:35,821 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,823 - INFO - [API] Created new item: AV_TV_IP_InputTV
+2026-01-21 17:10:35,823 - INFO - [ITEM] Created: AV_TV_IP_InputTV (Switch) - Successfully created item
+2026-01-21 17:10:35,825 - INFO - [API] Created new item: AV_Denon3300_IP_AudioMusic
+2026-01-21 17:10:35,825 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioMusic (Switch) - Successfully created item
+2026-01-21 17:10:35,827 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputTV
+2026-01-21 17:10:35,828 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputTV (Switch) - Successfully created item
+2026-01-21 17:10:35,831 - INFO - [API] Created new item: ExecTest
+2026-01-21 17:10:35,831 - INFO - [ITEM] Created: ExecTest (Switch) - Successfully created item
+2026-01-21 17:10:35,833 - INFO - [API] Created new item: OTATVStateMacro
+2026-01-21 17:10:35,833 - INFO - [ITEM] Created: OTATVStateMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,835 - INFO - [API] Updated existing item: AV_TV_IP_InputTV
+2026-01-21 17:10:35,836 - INFO - [ITEM] Updated: AV_TV_IP_InputTV (Switch) - Successfully updated item
+2026-01-21 17:10:35,838 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioMusic
+2026-01-21 17:10:35,838 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioMusic (Switch) - Successfully updated item
+2026-01-21 17:10:35,841 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputTV
+2026-01-21 17:10:35,841 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputTV (Switch) - Successfully updated item
+2026-01-21 17:10:35,843 - INFO - [API] Created new item: DirecTVPowerMacro
+2026-01-21 17:10:35,843 - INFO - [ITEM] Created: DirecTVPowerMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,845 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 17:10:35,845 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,846 - INFO - [API] Created new item: AV_Denon3300_IP_MainPower
+2026-01-21 17:10:35,847 - INFO - [ITEM] Created: AV_Denon3300_IP_MainPower (Switch) - Successfully created item
+2026-01-21 17:10:35,848 - INFO - [API] Updated existing item: AV_DirecTV_IR_Power
+2026-01-21 17:10:35,848 - INFO - [ITEM] Updated: AV_DirecTV_IR_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,850 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,850 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,852 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioMovie
+2026-01-21 17:10:35,852 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioMovie (Switch) - Successfully updated item
+2026-01-21 17:10:35,854 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputCBLSAT
+2026-01-21 17:10:35,854 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputCBLSAT (Switch) - Successfully updated item
+2026-01-21 17:10:35,856 - INFO - [API] Created new item: BatcomputerStateMacro
+2026-01-21 17:10:35,857 - INFO - [ITEM] Created: BatcomputerStateMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,858 - INFO - [API] Updated existing item: AV_Batcomputer_IP_WoL
+2026-01-21 17:10:35,858 - INFO - [ITEM] Updated: AV_Batcomputer_IP_WoL (Switch) - Successfully updated item
+2026-01-21 17:10:35,860 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,860 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,862 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioDirect
+2026-01-21 17:10:35,862 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioDirect (Switch) - Successfully updated item
+2026-01-21 17:10:35,864 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputDVD
+2026-01-21 17:10:35,864 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputDVD (Switch) - Successfully updated item
+2026-01-21 17:10:35,866 - INFO - [API] Created new item: BlurayPowerMacro
+2026-01-21 17:10:35,866 - INFO - [ITEM] Created: BlurayPowerMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,867 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 17:10:35,868 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,869 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 17:10:35,869 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,871 - INFO - [API] Updated existing item: AV_Bluray_IR_Power
+2026-01-21 17:10:35,871 - INFO - [ITEM] Updated: AV_Bluray_IR_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,873 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,873 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,875 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioMovie
+2026-01-21 17:10:35,875 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioMovie (Switch) - Successfully updated item
+2026-01-21 17:10:35,877 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputBluray
+2026-01-21 17:10:35,877 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputBluray (Switch) - Successfully updated item
+2026-01-21 17:10:35,879 - INFO - [API] Created new item: PS4PowerMacro
+2026-01-21 17:10:35,879 - INFO - [ITEM] Created: PS4PowerMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,881 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 17:10:35,881 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,882 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 17:10:35,883 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,884 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,884 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,886 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioGame
+2026-01-21 17:10:35,886 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioGame (Switch) - Successfully updated item
+2026-01-21 17:10:35,888 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputGame
+2026-01-21 17:10:35,888 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputGame (Switch) - Successfully updated item
+2026-01-21 17:10:35,890 - INFO - [API] Created new item: HTPCStateMacro
+2026-01-21 17:10:35,890 - INFO - [ITEM] Created: HTPCStateMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,891 - INFO - [API] Updated existing item: AV_HELPeR_IP_WoL
+2026-01-21 17:10:35,892 - INFO - [ITEM] Updated: AV_HELPeR_IP_WoL (Switch) - Successfully updated item
+2026-01-21 17:10:35,893 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,893 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,895 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioDirect
+2026-01-21 17:10:35,895 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioDirect (Switch) - Successfully updated item
+2026-01-21 17:10:35,897 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputMediaPlayer
+2026-01-21 17:10:35,897 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputMediaPlayer (Switch) - Successfully updated item
+2026-01-21 17:10:35,898 - INFO - [API] Created new item: ExecTest2
+2026-01-21 17:10:35,899 - INFO - [ITEM] Created: ExecTest2 (Switch) - Successfully created item
+2026-01-21 17:10:35,901 - INFO - [API] Created new item: WiiUPowerMacro
+2026-01-21 17:10:35,901 - INFO - [ITEM] Created: WiiUPowerMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,903 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 17:10:35,903 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 17:10:35,905 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainPower
+2026-01-21 17:10:35,905 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainPower (Switch) - Successfully updated item
+2026-01-21 17:10:35,907 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 17:10:35,907 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 17:10:35,909 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioGame
+2026-01-21 17:10:35,910 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioGame (Switch) - Successfully updated item
+2026-01-21 17:10:35,912 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputAUX2
+2026-01-21 17:10:35,912 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputAUX2 (Switch) - Successfully updated item
+2026-01-21 17:10:35,914 - INFO - [API] Created new item: WiiPowerMacro
+2026-01-21 17:10:35,915 - INFO - [ITEM] Created: WiiPowerMacro (Switch) - Successfully created item
+2026-01-21 17:10:35,915 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:10:35,916 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 17:10:35,916 - INFO -   - exec: Exec actions (executeCommandLine) (in 2 file(s))
+2026-01-21 17:10:35,916 - INFO - 
+--- Installing Bindings ---
+2026-01-21 17:10:35,917 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 17:10:35,917 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 17:10:35,919 - INFO - 
+--- Creating 25 Rules ---
+2026-01-21 17:10:35,923 - INFO -   [API] Created new rule: HTPCPowerMacro_HTPC_Power_Macro_ON_1
+2026-01-21 17:10:35,924 - INFO - [RULE] Created: HTPCPowerMacro_HTPC_Power_Macro_ON_1 (HTPC Power Macro ON) - Successfully created rule
+2026-01-21 17:10:35,926 - INFO -   [API] Created new rule: HTPCPowerMacro_HTPC_Power_Macro_OFF_2
+2026-01-21 17:10:35,926 - INFO - [RULE] Created: HTPCPowerMacro_HTPC_Power_Macro_OFF_2 (HTPC Power Macro OFF) - Successfully created rule
+2026-01-21 17:10:35,928 - INFO -   [API] Created new rule: WiiStateMacro_Wii_State_Macro_1
+2026-01-21 17:10:35,929 - INFO - [RULE] Created: WiiStateMacro_Wii_State_Macro_1 (Wii State Macro) - Successfully created rule
+2026-01-21 17:10:35,931 - INFO -   [API] Created new rule: BatcomputerPowerMacro_Batcomputer_Power_Macro_ON_1
+2026-01-21 17:10:35,931 - INFO - [RULE] Created: BatcomputerPowerMacro_Batcomputer_Power_Macro_ON_1 (Batcomputer Power Macro ON) - Successfully created rule
+2026-01-21 17:10:35,933 - INFO -   [API] Created new rule: BatcomputerPowerMacro_Batcomputer_Power_Macro_OFF_2
+2026-01-21 17:10:35,934 - INFO - [RULE] Created: BatcomputerPowerMacro_Batcomputer_Power_Macro_OFF_2 (Batcomputer Power Macro OFF) - Successfully created rule
+2026-01-21 17:10:35,936 - INFO -   [API] Created new rule: AllPowerOffMacro_All_Power_OFF_Macro_ON_1
+2026-01-21 17:10:35,937 - INFO - [RULE] Created: AllPowerOffMacro_All_Power_OFF_Macro_ON_1 (All Power OFF Macro ON) - Successfully created rule
+2026-01-21 17:10:35,939 - INFO -   [API] Created new rule: AllPowerOffMacro_All_Power_OFF_Macro_OFF_2
+2026-01-21 17:10:35,940 - INFO - [RULE] Created: AllPowerOffMacro_All_Power_OFF_Macro_OFF_2 (All Power OFF Macro OFF) - Successfully created rule
+2026-01-21 17:10:35,942 - INFO -   [API] Created new rule: BlurayStateMacro_Bluray_State_Macro_1
+2026-01-21 17:10:35,943 - INFO - [RULE] Created: BlurayStateMacro_Bluray_State_Macro_1 (Bluray State Macro) - Successfully created rule
+2026-01-21 17:10:35,945 - INFO -   [API] Created new rule: PS4StateMacro_PS4_State_Macro_1
+2026-01-21 17:10:35,946 - INFO - [RULE] Created: PS4StateMacro_PS4_State_Macro_1 (PS4 State Macro) - Successfully created rule
+2026-01-21 17:10:35,948 - INFO -   [API] Created new rule: DirecTVStateMacro_DirecTV_State_Macro_1
+2026-01-21 17:10:35,949 - INFO - [RULE] Created: DirecTVStateMacro_DirecTV_State_Macro_1 (DirecTV State Macro) - Successfully created rule
+2026-01-21 17:10:35,951 - INFO -   [API] Created new rule: OTATVPowerMacro_OTA_TV_Power_Macro_ON_1
+2026-01-21 17:10:35,952 - INFO - [RULE] Created: OTATVPowerMacro_OTA_TV_Power_Macro_ON_1 (OTA TV Power Macro ON) - Successfully created rule
+2026-01-21 17:10:35,954 - INFO -   [API] Created new rule: OTATVPowerMacro_OTA_TV_Power_Macro_OFF_2
+2026-01-21 17:10:35,954 - INFO - [RULE] Created: OTATVPowerMacro_OTA_TV_Power_Macro_OFF_2 (OTA TV Power Macro OFF) - Successfully created rule
+2026-01-21 17:10:35,956 - INFO -   [API] Created new rule: exectest_ExecTest_1
+2026-01-21 17:10:35,956 - INFO - [RULE] Created: exectest_ExecTest_1 (ExecTest) - Successfully created rule
+2026-01-21 17:10:35,959 - INFO -   [API] Created new rule: OTATVStateMacro_OTA_TV_State_Macro_1
+2026-01-21 17:10:35,960 - INFO - [RULE] Created: OTATVStateMacro_OTA_TV_State_Macro_1 (OTA TV State Macro) - Successfully created rule
+2026-01-21 17:10:35,962 - INFO -   [API] Created new rule: DirecTVPowerMacro_DirecTV_Power_Macro_ON_1
+2026-01-21 17:10:35,962 - INFO - [RULE] Created: DirecTVPowerMacro_DirecTV_Power_Macro_ON_1 (DirecTV Power Macro ON) - Successfully created rule
+2026-01-21 17:10:35,964 - INFO -   [API] Created new rule: DirecTVPowerMacro_DirecTV_Power_Macro_OFF_2
+2026-01-21 17:10:35,964 - INFO - [RULE] Created: DirecTVPowerMacro_DirecTV_Power_Macro_OFF_2 (DirecTV Power Macro OFF) - Successfully created rule
+2026-01-21 17:10:35,966 - INFO -   [API] Created new rule: BatcomputerStateMacro_Batcomputer_State_Macro_1
+2026-01-21 17:10:35,966 - INFO - [RULE] Created: BatcomputerStateMacro_Batcomputer_State_Macro_1 (Batcomputer State Macro) - Successfully created rule
+2026-01-21 17:10:35,968 - INFO -   [API] Created new rule: BlurayPowerMacro_Bluray_Power_Macro_ON_1
+2026-01-21 17:10:35,969 - INFO - [RULE] Created: BlurayPowerMacro_Bluray_Power_Macro_ON_1 (Bluray Power Macro ON) - Successfully created rule
+2026-01-21 17:10:35,971 - INFO -   [API] Created new rule: BlurayPowerMacro_Bluray_Power_Macro_OFF_2
+2026-01-21 17:10:35,971 - INFO - [RULE] Created: BlurayPowerMacro_Bluray_Power_Macro_OFF_2 (Bluray Power Macro OFF) - Successfully created rule
+2026-01-21 17:10:35,973 - INFO -   [API] Created new rule: PS4PowerMacro_PS4_Power_Macro_ON_1
+2026-01-21 17:10:35,973 - INFO - [RULE] Created: PS4PowerMacro_PS4_Power_Macro_ON_1 (PS4 Power Macro ON) - Successfully created rule
+2026-01-21 17:10:35,975 - INFO -   [API] Created new rule: PS4PowerMacro_PS4_Power_Macro_OFF_2
+2026-01-21 17:10:35,975 - INFO - [RULE] Created: PS4PowerMacro_PS4_Power_Macro_OFF_2 (PS4 Power Macro OFF) - Successfully created rule
+2026-01-21 17:10:35,977 - INFO -   [API] Created new rule: HTPCStateMacro_HTPC_State_Macro_1
+2026-01-21 17:10:35,977 - INFO - [RULE] Created: HTPCStateMacro_HTPC_State_Macro_1 (HTPC State Macro) - Successfully created rule
+2026-01-21 17:10:35,981 - INFO -   [API] Created new rule: exectest2_ExecTest2_1
+2026-01-21 17:10:35,981 - INFO - [RULE] Created: exectest2_ExecTest2_1 (ExecTest2) - Successfully created rule
+2026-01-21 17:10:35,983 - INFO -   [API] Created new rule: WiiPowerMacro_WiiU_Power_Macro_ON_1
+2026-01-21 17:10:35,983 - INFO - [RULE] Created: WiiPowerMacro_WiiU_Power_Macro_ON_1 (WiiU Power Macro ON) - Successfully created rule
+2026-01-21 17:10:35,985 - INFO -   [API] Created new rule: WiiPowerMacro_Wii_Power_Macro_OFF_2
+2026-01-21 17:10:35,985 - INFO - [RULE] Created: WiiPowerMacro_Wii_Power_Macro_OFF_2 (Wii Power Macro OFF) - Successfully created rule
+2026-01-21 17:10:35,985 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:10:35,985 - INFO - Execution completed at 2026-01-21 17:10:35.985747
+2026-01-21 17:10:35,985 - INFO - Total duration: 16.32 seconds
+2026-01-21 17:10:35,986 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:10:35,986 - INFO - Items Created: 38
+2026-01-21 17:10:35,986 - INFO - Items Updated: 46
+2026-01-21 17:10:35,986 - INFO - Rules Created: 25
+2026-01-21 17:10:35,986 - INFO - Rules Skipped: 0
+2026-01-21 17:10:35,986 - INFO - Bindings Installed: 0
+2026-01-21 17:10:35,986 - INFO - Bindings Failed: 0
+2026-01-21 17:10:35,986 - INFO - Bindings Not Installable: 1
+2026-01-21 17:10:35,986 - INFO - Errors: 1
+2026-01-21 17:10:35,986 - INFO - Success Rate: 99.09%
+2026-01-21 17:10:35,986 - INFO - 
+All logs saved to: shared_data/20260121_171019_gemini_openhab-config-master_7
+2026-01-21 17:10:35,986 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_171019_gemini_openhab-config-master_7/complete.txt

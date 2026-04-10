@@ -1,0 +1,309 @@
+2026-01-21 06:15:12,932 - INFO - Execution started at 2026-01-21 06:15:12.932773
+2026-01-21 06:15:12,933 - INFO - Output directory: shared_data/20260121_061512_gemini_garden-control-master
+2026-01-21 06:15:12,933 - INFO - Output directory: shared_data/20260121_061512_gemini_garden-control-master
+2026-01-21 06:15:12,933 - INFO - === Experiment Configuration ===
+2026-01-21 06:15:12,933 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:15:12,933 - INFO - USE_GEMINI: True
+2026-01-21 06:15:12,933 - INFO - ================================
+2026-01-21 06:15:12,933 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:15:12,933 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:15:12,936 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:15:15,948 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:15:18,952 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:15:22,035 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:15:25,070 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:15:25,071 - INFO - Fetched - 46 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:15:25,071 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:15:25,071 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:15:25,071 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:15:25,071 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:15:25,079 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:15:25,080 - INFO - [WARN] No filter specified. Deleting all 23 rules.
+2026-01-21 06:15:25,085 - INFO -   [DELETED] Rule: presence_Periodically_check_presence_1
+2026-01-21 06:15:25,088 - INFO -   [DELETED] Rule: pork_sunset_13
+2026-01-21 06:15:25,092 - INFO -   [DELETED] Rule: pork_Startup_Notice_2
+2026-01-21 06:15:25,096 - INFO -   [DELETED] Rule: pork_Log_Timers_1
+2026-01-21 06:15:25,099 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:15:25,102 - INFO -   [DELETED] Rule: ensuite_ensuite_humidity_1
+2026-01-21 06:15:25,104 - INFO -   [DELETED] Rule: sonos_saystuff_1
+2026-01-21 06:15:25,107 - INFO -   [DELETED] Rule: pork_office_motion_11
+2026-01-21 06:15:25,110 - INFO -   [DELETED] Rule: pork_ensuite_motion_9
+2026-01-21 06:15:25,113 - INFO -   [DELETED] Rule: presence_presence_3
+2026-01-21 06:15:25,115 - INFO -   [DELETED] Rule: pork_sunrise_12
+2026-01-21 06:15:25,118 - INFO -   [DELETED] Rule: pork_backOpen_5
+2026-01-21 06:15:25,121 - INFO -   [DELETED] Rule: pork_sauna_motion_10
+2026-01-21 06:15:25,123 - INFO -   [DELETED] Rule: pork_frontClose_4
+2026-01-21 06:15:25,126 - INFO -   [DELETED] Rule: pork_basement_motion_end_8
+2026-01-21 06:15:25,128 - INFO -   [DELETED] Rule: presence_Coming_home_2
+2026-01-21 06:15:25,130 - INFO -   [DELETED] Rule: sonos_tardis_2
+2026-01-21 06:15:25,132 - INFO -   [DELETED] Rule: lock_lock1_1
+2026-01-21 06:15:25,134 - INFO -   [DELETED] Rule: pork_basement_motion_7
+2026-01-21 06:15:25,136 - INFO -   [DELETED] Rule: pork_backClose_6
+2026-01-21 06:15:25,138 - INFO -   [DELETED] Rule: pork_frontOpen_3
+2026-01-21 06:15:25,140 - INFO -   [DELETED] Rule: pork_alloff_14
+2026-01-21 06:15:25,142 - INFO -   [DELETED] Rule: lock_lock2_2
+2026-01-21 06:15:25,142 - INFO - Deleted 22 rules, failed 1.
+2026-01-21 06:15:25,142 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:15:25,142 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:15:25,148 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:15:25,148 - INFO - [WARN] No filter specified. Deleting all 46 items.
+2026-01-21 06:15:25,151 - INFO -   [DELETED] Item: zSensor1Hum
+2026-01-21 06:15:25,153 - INFO -   [DELETED] Item: zSensor3Bin
+2026-01-21 06:15:25,155 - INFO -   [DELETED] Item: doorLock
+2026-01-21 06:15:25,157 - INFO -   [DELETED] Item: zSensor1Bin
+2026-01-21 06:15:25,159 - INFO -   [DELETED] Item: iolinc
+2026-01-21 06:15:25,161 - INFO -   [DELETED] Item: doorBack
+2026-01-21 06:15:25,162 - INFO -   [DELETED] Item: foyer
+2026-01-21 06:15:25,164 - INFO -   [DELETED] Item: livingVol
+2026-01-21 06:15:25,166 - INFO -   [DELETED] Item: livingControl
+2026-01-21 06:15:25,167 - INFO -   [DELETED] Item: doorLockAlarmString
+2026-01-21 06:15:25,170 - INFO -   [DELETED] Item: gMobiles
+2026-01-21 06:15:25,171 - INFO -   [DELETED] Item: Toggle_3
+2026-01-21 06:15:25,173 - INFO -   [DELETED] Item: Toggle_2
+2026-01-21 06:15:25,175 - INFO -   [DELETED] Item: connControl
+2026-01-21 06:15:25,177 - INFO -   [DELETED] Item: ensuite_r
+2026-01-21 06:15:25,178 - INFO -   [DELETED] Item: livingFav
+2026-01-21 06:15:25,180 - INFO -   [DELETED] Item: tardis
+2026-01-21 06:15:25,181 - INFO -   [DELETED] Item: actualTemperature
+2026-01-21 06:15:25,183 - INFO -   [DELETED] Item: Toggle_9
+2026-01-21 06:15:25,185 - INFO -   [DELETED] Item: Toggle_8
+2026-01-21 06:15:25,186 - INFO -   [DELETED] Item: Toggle_5
+2026-01-21 06:15:25,188 - INFO -   [DELETED] Item: Toggle_4
+2026-01-21 06:15:25,190 - INFO -   [DELETED] Item: ctl_btn_b
+2026-01-21 06:15:25,191 - INFO -   [DELETED] Item: roamNotification
+2026-01-21 06:15:25,193 - INFO -   [DELETED] Item: familyLamp
+2026-01-21 06:15:25,195 - INFO -   [DELETED] Item: zSensor4Bin
+2026-01-21 06:15:25,197 - INFO -   [DELETED] Item: foyerLamp
+2026-01-21 06:15:25,198 - INFO -   [DELETED] Item: bedroomControl
+2026-01-21 06:15:25,200 - INFO -   [DELETED] Item: ensuite_l
+2026-01-21 06:15:25,202 - INFO -   [DELETED] Item: zSensor2Bin
+2026-01-21 06:15:25,204 - INFO -   [DELETED] Item: office_2
+2026-01-21 06:15:25,206 - INFO -   [DELETED] Item: master_fan
+2026-01-21 06:15:25,209 - INFO -   [DELETED] Item: ensuite_fan
+2026-01-21 06:15:25,211 - INFO -   [DELETED] Item: office_1
+2026-01-21 06:15:25,213 - INFO -   [DELETED] Item: livingNotification
+2026-01-21 06:15:25,215 - INFO -   [DELETED] Item: douglasFir
+2026-01-21 06:15:25,217 - INFO -   [DELETED] Item: doorFront
+2026-01-21 06:15:25,218 - INFO -   [DELETED] Item: Toggle_10
+2026-01-21 06:15:25,220 - INFO -   [DELETED] Item: Lights
+2026-01-21 06:15:25,222 - INFO -   [DELETED] Item: dayLight
+2026-01-21 06:15:25,224 - INFO -   [DELETED] Item: officeLamp
+2026-01-21 06:15:25,227 - INFO -   [DELETED] Item: Toggle_11
+2026-01-21 06:15:25,233 - INFO -   [DELETED] Item: laundry
+2026-01-21 06:15:25,235 - INFO -   [DELETED] Item: presence
+2026-01-21 06:15:25,237 - INFO -   [DELETED] Item: Outdoor
+2026-01-21 06:15:25,239 - INFO -   [DELETED] Item: roamControl
+2026-01-21 06:15:25,239 - INFO - Deleted 46 items, failed 0.
+2026-01-21 06:15:25,239 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:15:25,239 - INFO - 
+--- Extracting Items from 4 Rule Files ---
+2026-01-21 06:15:25,240 - INFO - [Gemini Mode] Using Gemini API to extract items from 4 rule files
+2026-01-21 06:15:38,385 - INFO - [Extraction Complete] Found 69 items
+2026-01-21 06:15:38,386 - INFO - 
+--- Creating 69 Items ---
+2026-01-21 06:15:38,454 - INFO - [API] Created new item: wanAddress
+2026-01-21 06:15:38,455 - INFO - [ITEM] Created: wanAddress (String) - Successfully created item
+2026-01-21 06:15:38,461 - INFO - [API] Created new item: IgnoreWeatherSwitch
+2026-01-21 06:15:38,461 - INFO - [ITEM] Created: IgnoreWeatherSwitch (Switch) - Successfully created item
+2026-01-21 06:15:38,466 - INFO - [API] Created new item: NoIrrigationPreset
+2026-01-21 06:15:38,466 - INFO - [ITEM] Created: NoIrrigationPreset (Switch) - Successfully created item
+2026-01-21 06:15:38,476 - INFO - [API] Created new item: isRaining_out
+2026-01-21 06:15:38,476 - INFO - [ITEM] Created: isRaining_out (Switch) - Successfully created item
+2026-01-21 06:15:38,481 - INFO - [API] Created new item: ForecastRainVolumesGroup
+2026-01-21 06:15:38,482 - INFO - [ITEM] Created: ForecastRainVolumesGroup (Number) - Successfully created item
+2026-01-21 06:15:38,486 - INFO - [API] Created new item: RainAverage
+2026-01-21 06:15:38,487 - INFO - [ITEM] Created: RainAverage (Number) - Successfully created item
+2026-01-21 06:15:38,492 - INFO - [API] Created new item: SoilHumTreshold
+2026-01-21 06:15:38,493 - INFO - [ITEM] Created: SoilHumTreshold (Number) - Successfully created item
+2026-01-21 06:15:38,498 - INFO - [API] Created new item: Hum_Solar1
+2026-01-21 06:15:38,498 - INFO - [ITEM] Created: Hum_Solar1 (Number) - Successfully created item
+2026-01-21 06:15:38,503 - INFO - [API] Created new item: FillTimerActive
+2026-01-21 06:15:38,503 - INFO - [ITEM] Created: FillTimerActive (Switch) - Successfully created item
+2026-01-21 06:15:38,508 - INFO - [API] Created new item: water_on_off
+2026-01-21 06:15:38,509 - INFO - [ITEM] Created: water_on_off (Switch) - Successfully created item
+2026-01-21 06:15:38,513 - INFO - [API] Created new item: Fill_Switch
+2026-01-21 06:15:38,513 - INFO - [ITEM] Created: Fill_Switch (Switch) - Successfully created item
+2026-01-21 06:15:38,516 - INFO - [API] Created new item: GardencontrolPowerSupply
+2026-01-21 06:15:38,517 - INFO - [ITEM] Created: GardencontrolPowerSupply (Switch) - Successfully created item
+2026-01-21 06:15:38,524 - INFO - [API] Created new item: Level_out
+2026-01-21 06:15:38,526 - INFO - [ITEM] Created: Level_out (String) - Successfully created item
+2026-01-21 06:15:38,531 - INFO - [API] Created new item: Display_level_out
+2026-01-21 06:15:38,531 - INFO - [ITEM] Created: Display_level_out (String) - Successfully created item
+2026-01-21 06:15:38,536 - INFO - [API] Created new item: StatusText
+2026-01-21 06:15:38,536 - INFO - [ITEM] Created: StatusText (String) - Successfully created item
+2026-01-21 06:15:38,541 - INFO - [API] Created new item: LocalCurrentRainVolume
+2026-01-21 06:15:38,544 - INFO - [ITEM] Created: LocalCurrentRainVolume (Number) - Successfully created item
+2026-01-21 06:15:38,548 - INFO - [API] Created new item: TempAverage
+2026-01-21 06:15:38,548 - INFO - [ITEM] Created: TempAverage (Number) - Successfully created item
+2026-01-21 06:15:38,553 - INFO - [API] Created new item: Temp_Solar1
+2026-01-21 06:15:38,553 - INFO - [ITEM] Created: Temp_Solar1 (Number) - Successfully created item
+2026-01-21 06:15:38,558 - INFO - [API] Created new item: UpdateLevelSwitch
+2026-01-21 06:15:38,558 - INFO - [ITEM] Created: UpdateLevelSwitch (Switch) - Successfully created item
+2026-01-21 06:15:38,562 - INFO - [API] Created new item: Irr_Switch
+2026-01-21 06:15:38,562 - INFO - [ITEM] Created: Irr_Switch (Switch) - Successfully created item
+2026-01-21 06:15:38,566 - INFO - [API] Created new item: irr_on_off
+2026-01-21 06:15:38,566 - INFO - [ITEM] Created: irr_on_off (Switch) - Successfully created item
+2026-01-21 06:15:38,570 - INFO - [API] Created new item: Irrigating
+2026-01-21 06:15:38,571 - INFO - [ITEM] Created: Irrigating (Switch) - Successfully created item
+2026-01-21 06:15:38,576 - INFO - [API] Created new item: gBatteries
+2026-01-21 06:15:38,576 - INFO - [ITEM] Created: gBatteries (Group) - Successfully created item
+2026-01-21 06:15:38,580 - INFO - [API] Created new item: gBatteriesMin
+2026-01-21 06:15:38,581 - INFO - [ITEM] Created: gBatteriesMin (Group) - Successfully created item
+2026-01-21 06:15:38,607 - INFO - [API] Updated existing item: StatusText
+2026-01-21 06:15:38,608 - INFO - [ITEM] Updated: StatusText (String) - Successfully updated item
+2026-01-21 06:15:38,612 - INFO - [API] Created new item: DEPRESSURE_TIME
+2026-01-21 06:15:38,613 - INFO - [ITEM] Created: DEPRESSURE_TIME (Number) - Successfully created item
+2026-01-21 06:15:38,617 - INFO - [API] Created new item: LAWN_IRRIGATION_TIME
+2026-01-21 06:15:38,617 - INFO - [ITEM] Created: LAWN_IRRIGATION_TIME (Number) - Successfully created item
+2026-01-21 06:15:38,622 - INFO - [API] Created new item: MANUAL_IRRIGATION_TIME
+2026-01-21 06:15:38,622 - INFO - [ITEM] Created: MANUAL_IRRIGATION_TIME (Number) - Successfully created item
+2026-01-21 06:15:38,626 - INFO - [API] Created new item: SCRIPT_DIR
+2026-01-21 06:15:38,626 - INFO - [ITEM] Created: SCRIPT_DIR (String) - Successfully created item
+2026-01-21 06:15:38,629 - ERROR - [ERROR] ItemCreation in create_item_from_builder for valveTimer: Failed to create/update {'type': 'Timer', 'name': 'valveTimer', 'label': 'Valve Timer', 'category': 'timer', 'tags': [], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 06:15:38,631 - ERROR - [ERROR] ItemCreation in create_item_from_builder for irrTimer: Failed to create/update {'type': 'Timer', 'name': 'irrTimer', 'label': 'Irrigation Timer', 'category': 'timer', 'tags': [], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 06:15:38,635 - INFO - [API] Created new item: SOIL_HUM_TRESHOLD
+2026-01-21 06:15:38,635 - INFO - [ITEM] Created: SOIL_HUM_TRESHOLD (Number) - Successfully created item
+2026-01-21 06:15:38,639 - INFO - [API] Updated existing item: isRaining_out
+2026-01-21 06:15:38,640 - INFO - [ITEM] Updated: isRaining_out (Switch) - Successfully updated item
+2026-01-21 06:15:38,643 - INFO - [API] Updated existing item: IgnoreWeatherSwitch
+2026-01-21 06:15:38,644 - INFO - [ITEM] Updated: IgnoreWeatherSwitch (Switch) - Successfully updated item
+2026-01-21 06:15:38,647 - INFO - [API] Updated existing item: ForecastRainVolumesGroup
+2026-01-21 06:15:38,648 - INFO - [ITEM] Updated: ForecastRainVolumesGroup (Group) - Successfully updated item
+2026-01-21 06:15:38,651 - INFO - [API] Updated existing item: Irrigating
+2026-01-21 06:15:38,652 - INFO - [ITEM] Updated: Irrigating (Switch) - Successfully updated item
+2026-01-21 06:15:38,655 - INFO - [API] Updated existing item: water_on_off
+2026-01-21 06:15:38,655 - INFO - [ITEM] Updated: water_on_off (Number) - Successfully updated item
+2026-01-21 06:15:38,659 - INFO - [API] Updated existing item: GardencontrolPowerSupply
+2026-01-21 06:15:38,660 - INFO - [ITEM] Updated: GardencontrolPowerSupply (Switch) - Successfully updated item
+2026-01-21 06:15:38,663 - INFO - [API] Updated existing item: StatusText
+2026-01-21 06:15:38,664 - INFO - [ITEM] Updated: StatusText (String) - Successfully updated item
+2026-01-21 06:15:38,667 - INFO - [API] Created new item: Valve_Switch
+2026-01-21 06:15:38,668 - INFO - [ITEM] Created: Valve_Switch (Switch) - Successfully created item
+2026-01-21 06:15:38,671 - INFO - [API] Updated existing item: irr_on_off
+2026-01-21 06:15:38,671 - INFO - [ITEM] Updated: irr_on_off (Number) - Successfully updated item
+2026-01-21 06:15:38,674 - INFO - [API] Updated existing item: Irr_Switch
+2026-01-21 06:15:38,675 - INFO - [ITEM] Updated: Irr_Switch (Switch) - Successfully updated item
+2026-01-21 06:15:38,678 - INFO - [API] Created new item: LawnIrrigationSwitch
+2026-01-21 06:15:38,678 - INFO - [ITEM] Created: LawnIrrigationSwitch (Switch) - Successfully created item
+2026-01-21 06:15:38,682 - INFO - [API] Created new item: LawnIrrigationTimeLeft
+2026-01-21 06:15:38,682 - INFO - [ITEM] Created: LawnIrrigationTimeLeft (Number) - Successfully created item
+2026-01-21 06:15:38,685 - INFO - [API] Created new item: LawnIrrigationInterVal
+2026-01-21 06:15:38,685 - INFO - [ITEM] Created: LawnIrrigationInterVal (Number) - Successfully created item
+2026-01-21 06:15:38,689 - INFO - [API] Created new item: LocalCurrentCloudiness
+2026-01-21 06:15:38,689 - INFO - [ITEM] Created: LocalCurrentCloudiness (Number) - Successfully created item
+2026-01-21 06:15:38,692 - INFO - [API] Created new item: Set_alive
+2026-01-21 06:15:38,692 - INFO - [ITEM] Created: Set_alive (Switch) - Successfully created item
+2026-01-21 06:15:38,695 - INFO - [API] Created new item: RainProb
+2026-01-21 06:15:38,696 - INFO - [ITEM] Created: RainProb (Number) - Successfully created item
+2026-01-21 06:15:38,699 - INFO - [API] Created new item: TestModeSwitch
+2026-01-21 06:15:38,699 - INFO - [ITEM] Created: TestModeSwitch (Switch) - Successfully created item
+2026-01-21 06:15:38,705 - INFO - [API] Created new item: InitSwitch
+2026-01-21 06:15:38,705 - INFO - [ITEM] Created: InitSwitch (Switch) - Successfully created item
+2026-01-21 06:15:38,710 - INFO - [API] Created new item: SystemStatusText
+2026-01-21 06:15:38,711 - INFO - [ITEM] Created: SystemStatusText (String) - Successfully created item
+2026-01-21 06:15:38,715 - INFO - [API] Updated existing item: Fill_Switch
+2026-01-21 06:15:38,716 - INFO - [ITEM] Updated: Fill_Switch (Switch) - Successfully updated item
+2026-01-21 06:15:38,720 - INFO - [API] Updated existing item: FillTimerActive
+2026-01-21 06:15:38,720 - INFO - [ITEM] Updated: FillTimerActive (Switch) - Successfully updated item
+2026-01-21 06:15:38,724 - INFO - [API] Updated existing item: Display_level_out
+2026-01-21 06:15:38,725 - INFO - [ITEM] Updated: Display_level_out (Number) - Successfully updated item
+2026-01-21 06:15:38,729 - INFO - [API] Created new item: gWeatherItems
+2026-01-21 06:15:38,729 - INFO - [ITEM] Created: gWeatherItems (Group) - Successfully created item
+2026-01-21 06:15:38,733 - INFO - [API] Updated existing item: UpdateLevelSwitch
+2026-01-21 06:15:38,733 - INFO - [ITEM] Updated: UpdateLevelSwitch (Switch) - Successfully updated item
+2026-01-21 06:15:38,736 - INFO - [API] Updated existing item: Level_out
+2026-01-21 06:15:38,737 - INFO - [ITEM] Updated: Level_out (String) - Successfully updated item
+2026-01-21 06:15:38,740 - INFO - [API] Updated existing item: NoIrrigationPreset
+2026-01-21 06:15:38,740 - INFO - [ITEM] Updated: NoIrrigationPreset (Switch) - Successfully updated item
+2026-01-21 06:15:38,743 - INFO - [API] Updated existing item: SoilHumTreshold
+2026-01-21 06:15:38,744 - INFO - [ITEM] Updated: SoilHumTreshold (Number) - Successfully updated item
+2026-01-21 06:15:38,747 - INFO - [API] Created new item: Azimuth
+2026-01-21 06:15:38,747 - INFO - [ITEM] Created: Azimuth (Number) - Successfully created item
+2026-01-21 06:15:38,750 - INFO - [API] Created new item: MoonPhase
+2026-01-21 06:15:38,750 - INFO - [ITEM] Created: MoonPhase (String) - Successfully created item
+2026-01-21 06:15:38,753 - INFO - [API] Created new item: Sunrise_Time
+2026-01-21 06:15:38,754 - INFO - [ITEM] Created: Sunrise_Time (DateTime) - Successfully created item
+2026-01-21 06:15:38,757 - INFO - [API] Created new item: Sunset_Time
+2026-01-21 06:15:38,757 - INFO - [ITEM] Created: Sunset_Time (DateTime) - Successfully created item
+2026-01-21 06:15:38,760 - INFO - [API] Created new item: MoonRise
+2026-01-21 06:15:38,762 - INFO - [ITEM] Created: MoonRise (DateTime) - Successfully created item
+2026-01-21 06:15:38,776 - INFO - [API] Created new item: MoonSet
+2026-01-21 06:15:38,777 - INFO - [ITEM] Created: MoonSet (DateTime) - Successfully created item
+2026-01-21 06:15:38,781 - INFO - [API] Created new item: Elevation
+2026-01-21 06:15:38,781 - INFO - [ITEM] Created: Elevation (Number) - Successfully created item
+2026-01-21 06:15:38,784 - INFO - [API] Created new item: MoonDistance
+2026-01-21 06:15:38,785 - INFO - [ITEM] Created: MoonDistance (Number) - Successfully created item
+2026-01-21 06:15:38,789 - INFO - [API] Created new item: SunCulm1
+2026-01-21 06:15:38,789 - INFO - [ITEM] Created: SunCulm1 (Number) - Successfully created item
+2026-01-21 06:15:38,793 - INFO - [API] Created new item: LastEvent
+2026-01-21 06:15:38,793 - INFO - [ITEM] Created: LastEvent (String) - Successfully created item
+2026-01-21 06:15:38,793 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:15:38,795 - INFO - Found 4 unique binding(s) referenced in rules
+2026-01-21 06:15:38,795 - INFO -   - exec: Exec actions (executeCommandLine) (in 2 file(s))
+2026-01-21 06:15:38,795 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 06:15:38,795 - INFO -   - mqtt: MQTT thing channels (in 1 file(s))
+2026-01-21 06:15:38,795 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 06:15:38,795 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:15:38,796 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 06:15:38,796 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 06:15:38,807 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 06:15:38,808 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 06:15:38,808 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 06:15:38,810 - INFO - [API] Successfully installed addon: binding-mqtt
+2026-01-21 06:15:38,811 - INFO - [BINDING] Installed: mqtt - MQTT thing channels
+2026-01-21 06:15:38,811 - INFO -   [BINDING] Success: Binding 'mqtt' installed
+2026-01-21 06:15:38,813 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 06:15:38,813 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 06:15:38,813 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 06:15:38,815 - INFO - 
+--- Creating 12 Rules ---
+2026-01-21 06:15:38,822 - INFO -   [API] Created new rule: proc_Update_Water_Level_Switch_1
+2026-01-21 06:15:38,822 - INFO - [RULE] Created: proc_Update_Water_Level_Switch_1 (Update Water Level Switch) - Successfully created rule
+2026-01-21 06:15:38,824 - INFO -   [API] Created new rule: proc_Irrigation_ON_2
+2026-01-21 06:15:38,825 - INFO - [RULE] Created: proc_Irrigation_ON_2 (Irrigation ON) - Successfully created rule
+2026-01-21 06:15:38,827 - INFO -   [API] Created new rule: proc_Irrigation_OFF_3
+2026-01-21 06:15:38,827 - INFO - [RULE] Created: proc_Irrigation_OFF_3 (Irrigation OFF) - Successfully created rule
+2026-01-21 06:15:38,830 - INFO -   [API] Created new rule: proc_WAN_Address_change_4
+2026-01-21 06:15:38,830 - INFO - [RULE] Created: proc_WAN_Address_change_4 (WAN Address change) - Successfully created rule
+2026-01-21 06:15:38,832 - INFO -   [API] Created new rule: bat_battery_change_1
+2026-01-21 06:15:38,833 - INFO - [RULE] Created: bat_battery_change_1 (battery change) - Successfully created rule
+2026-01-21 06:15:38,835 - INFO -   [API] Created new rule: bat_CHECK_batteries_2
+2026-01-21 06:15:38,836 - INFO - [RULE] Created: bat_CHECK_batteries_2 (CHECK batteries) - Successfully created rule
+2026-01-21 06:15:38,838 - INFO -   [API] Created new rule: weather_Lawn_irrigation_1
+2026-01-21 06:15:38,839 - INFO - [RULE] Created: weather_Lawn_irrigation_1 (Lawn irrigation) - Successfully created rule
+2026-01-21 06:15:38,842 - INFO -   [API] Created new rule: weather_Depressure_2
+2026-01-21 06:15:38,842 - INFO - [RULE] Created: weather_Depressure_2 (Depressure) - Successfully created rule
+2026-01-21 06:15:38,844 - INFO -   [API] Created new rule: weather_daemon_3
+2026-01-21 06:15:38,845 - INFO - [RULE] Created: weather_daemon_3 (daemon) - Successfully created rule
+2026-01-21 06:15:38,847 - INFO -   [API] Created new rule: weather_SysStart_4
+2026-01-21 06:15:38,848 - INFO - [RULE] Created: weather_SysStart_4 (SysStart) - Successfully created rule
+2026-01-21 06:15:38,850 - INFO -   [API] Created new rule: astro_noon_1
+2026-01-21 06:15:38,850 - INFO - [RULE] Created: astro_noon_1 (noon) - Successfully created rule
+2026-01-21 06:15:38,852 - INFO -   [API] Created new rule: astro_astro_event_2
+2026-01-21 06:15:38,853 - INFO - [RULE] Created: astro_astro_event_2 (astro event) - Successfully created rule
+2026-01-21 06:15:38,853 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:15:38,853 - INFO - Execution completed at 2026-01-21 06:15:38.853262
+2026-01-21 06:15:38,853 - INFO - Total duration: 25.92 seconds
+2026-01-21 06:15:38,853 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:15:38,853 - INFO - Items Created: 50
+2026-01-21 06:15:38,853 - INFO - Items Updated: 17
+2026-01-21 06:15:38,853 - INFO - Rules Created: 12
+2026-01-21 06:15:38,853 - INFO - Rules Skipped: 0
+2026-01-21 06:15:38,853 - INFO - Bindings Installed: 3
+2026-01-21 06:15:38,853 - INFO - Bindings Failed: 0
+2026-01-21 06:15:38,854 - INFO - Bindings Not Installable: 1
+2026-01-21 06:15:38,854 - INFO - Errors: 3
+2026-01-21 06:15:38,854 - INFO - Success Rate: 96.39%
+2026-01-21 06:15:38,854 - INFO - 
+All logs saved to: shared_data/20260121_061512_gemini_garden-control-master
+2026-01-21 06:15:38,854 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_061512_gemini_garden-control-master/complete.txt

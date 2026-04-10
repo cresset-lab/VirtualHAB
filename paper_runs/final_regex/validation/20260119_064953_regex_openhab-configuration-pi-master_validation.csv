@@ -1,0 +1,34 @@
+SUMMARY
+App Name,openhab-configuration-pi-master
+Experiment Mode,regex
+Execution Folder,20260119_064953_regex_openhab-configuration-pi-master
+Total Expected,9
+Total Created,11
+Correctly Created,7
+Misconfigured,2
+Missing,0
+Extra,2
+Accuracy (%),77.78
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SchlafzimmerAlle,Switch,Schlafzimmer Alle
+BueroAlle,Switch,Buero Alle
+MOBILE_SONY_Z3_MICHAEL,Switch,Phone Michael
+BUERO_SCHRANK,Switch,Schrank-Lampe
+MOBILE_IPAD,Switch,Ipad Mini
+MOBILE_SAMSUNG_SERENA,Switch,Phone Serena
+XBMC_PLAYER_STATE,String,XBMC Living Room
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+BRIGDE_2_1_BUERO_FENSTERBANK,Dimmer,Contact,Type mismatch
+ALL_WZ_Alle,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+a,Switch,Created
+b,Switch,Created

@@ -1,0 +1,268 @@
+[
+  {
+    "name": "mode",
+    "type": "Number",
+    "label": "Mode",
+    "category": "settings",
+    "tags": [
+      "Point",
+      "Control",
+      "Setpoint"
+    ]
+  },
+  {
+    "name": "OutdoorTemperature",
+    "type": "Number:Temperature",
+    "label": "Outdoor Temperature",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "ac_power",
+    "type": "Switch",
+    "label": "AC Power",
+    "category": "power",
+    "tags": [
+      "Point",
+      "Control",
+      "Switch"
+    ]
+  },
+  {
+    "name": "previous_mode",
+    "type": "String",
+    "label": "Previous Mode",
+    "category": "settings",
+    "tags": [
+      "Point",
+      "Status",
+      "String"
+    ]
+  },
+  {
+    "name": "garage_door_1",
+    "type": "Contact",
+    "label": "Garage Door 1",
+    "category": "garagedoor",
+    "tags": [
+      "Point",
+      "Status",
+      "Opening"
+    ]
+  },
+  {
+    "name": "garage_door_2",
+    "type": "Contact",
+    "label": "Garage Door 2",
+    "category": "garagedoor",
+    "tags": [
+      "Point",
+      "Status",
+      "Opening"
+    ]
+  },
+  {
+    "name": "LivingRoomTemperature",
+    "type": "Number:Temperature",
+    "label": "Living Room Temperature",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "guest_home",
+    "type": "Switch",
+    "label": "Guest Home",
+    "category": "presence",
+    "tags": [
+      "Point",
+      "Control",
+      "Switch"
+    ]
+  },
+  {
+    "name": "dryer",
+    "type": "Switch",
+    "label": "Dryer",
+    "category": "washingmachine",
+    "tags": [
+      "Point",
+      "Control",
+      "Switch",
+      "Appliance"
+    ]
+  },
+  {
+    "name": "push_message_text",
+    "type": "String",
+    "label": "Push Message Text",
+    "category": "text",
+    "tags": [
+      "Point",
+      "Status",
+      "String",
+      "Notification"
+    ]
+  },
+  {
+    "name": "night_group",
+    "type": "Group",
+    "label": "Night Group",
+    "category": "group",
+    "tags": [
+      "Group"
+    ]
+  },
+  {
+    "name": "sensor_1_motion",
+    "type": "Switch",
+    "label": "Sensor 1 Motion",
+    "category": "motion",
+    "tags": [
+      "Point",
+      "Status",
+      "Motion"
+    ]
+  },
+  {
+    "name": "scene_light_livingroom",
+    "type": "Number",
+    "label": "Scene Light Livingroom",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Control",
+      "Scene"
+    ]
+  },
+  {
+    "name": "light_basement_power",
+    "type": "Switch",
+    "label": "Light Basement Power",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Control",
+      "Switch"
+    ]
+  },
+  {
+    "name": "kontor_panelovn",
+    "type": "Switch",
+    "label": "Office Panel Heater",
+    "category": "heating",
+    "tags": [
+      "Point",
+      "Control",
+      "Switch",
+      "Heating"
+    ]
+  },
+  {
+    "name": "gang_panelovn",
+    "type": "Switch",
+    "label": "Hallway Panel Heater",
+    "category": "heating",
+    "tags": [
+      "Point",
+      "Control",
+      "Switch",
+      "Heating"
+    ]
+  },
+  {
+    "name": "scene_light_hall",
+    "type": "Number",
+    "label": "Scene Light Hall",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Control",
+      "Scene"
+    ]
+  },
+  {
+    "name": "power_dryer",
+    "type": "Number:Power",
+    "label": "Power Dryer",
+    "category": "energy",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Power"
+    ]
+  },
+  {
+    "name": "tv_power",
+    "type": "Switch",
+    "label": "TV Power",
+    "category": "television",
+    "tags": [
+      "Point",
+      "Control",
+      "Switch",
+      "Appliance"
+    ]
+  },
+  {
+    "name": "ac_night_temp",
+    "type": "Number:Temperature",
+    "label": "AC Night Temp",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "ac_set_temp",
+    "type": "Number:Temperature",
+    "label": "AC Set Temp",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "ac_mode",
+    "type": "Number",
+    "label": "AC Mode",
+    "category": "climate",
+    "tags": [
+      "Point",
+      "Control",
+      "Setpoint",
+      "Mode"
+    ]
+  },
+  {
+    "name": "away_group",
+    "type": "Group",
+    "label": "Away Group",
+    "category": "group",
+    "tags": [
+      "Group"
+    ]
+  },
+  {
+    "name": "light_bathroom",
+    "type": "Switch",
+    "label": "Light Bathroom",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Control",
+      "Switch"
+    ]
+  }
+]

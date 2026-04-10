@@ -1,0 +1,16 @@
+String uwz      "Warnstufe UWZ: [MAP(uwz_de.map):%s]" (Weather) { http="<[http://www.unwetterzentrale.de/uwz/getwarning_de.php?plz=58453&uwz=UWZ-DE&lang=de:80:JS(uwzWarning.js)]" }
+String dwd      "Wetterwarnung DWD" (Weather) { http="<[https://getdwdwarnings.azurewebsites.net/api/HttpTriggerCSharp1?code=tZXUwTT2pvpZcebuNaby57cQ9vJC06L8Mhs6CsvbRSPnrT8Ox5jTHQ==:600:JS(dwdWarning.js)]" }
+
+//String WeatherAlert "Unwetterwarnung [%s]" (gWetter)
+//Switch WeatherAlertActive (gWetter)
+//String WeatherAlert_RAWMessage (gWetter) {http="<[cacheWeatherAlertsWunderground:300000:XSLT(wunderground_weather_alert.xsl)]" } 
+//String WeatherAlert_Message
+//DateTime WeatherAlert_LastUpdate
+
+Switch DWD_AlertActive (gWetter)
+String DWD_Message (gWetter)
+DateTime DWD_LastUpdate
+
+Switch UWZ_AlertActive (gWetter)
+String UWZ_Message (gWetter)
+DateTime UWZ_LastUpdate

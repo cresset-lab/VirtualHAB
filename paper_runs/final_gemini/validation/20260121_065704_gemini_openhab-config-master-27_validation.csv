@@ -1,0 +1,30 @@
+SUMMARY
+App Name,openhab-config-master-27
+Experiment Mode,gemini
+Execution Folder,20260121_065704_gemini_openhab-config-master-27
+Total Expected,4
+Total Created,7
+Correctly Created,3
+Misconfigured,1
+Missing,0
+Extra,3
+Accuracy (%),75.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Sonos_Controller,Player,Controller
+LG_TV0_Toast,String,
+PV_CurrentStatus,String,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+PV_CurrentPower,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+ZWaveNode2ZMNHDAFlushDimmer_Dimmer,Dimmer,Created
+Lights,Group,Created
+ZWaveNode3ZMNHDAFlushDimmer_Dimmer,Dimmer,Created

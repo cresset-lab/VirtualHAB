@@ -1,0 +1,41 @@
+SUMMARY
+App Name,openhab2-config-master_5
+Experiment Mode,gemini
+Execution Folder,20260121_171340_gemini_openhab2-config-master_5
+Total Expected,17
+Total Created,18
+Correctly Created,16
+Misconfigured,1
+Missing,0
+Extra,1
+Accuracy (%),94.12
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Weather_LastUpdate,DateTime,Letztes Update [%1$ta %1$tR]
+Heizung_FF_Office,Number,Arbeitszimmer Thermostat Temp [%.1f °C]
+Steckdose_sz_wattKosten,Number,Kosten (Aktuell pro h) [%.3f Euro]
+Steckdose_sz_kwhKosten,Number,Kosten (Gesamt) [%.2f Euro]
+Heizung_Boost,Switch,
+Hum_FF_Office,Number,Feuchtigkeit [%.1f %%]
+Steckdose_sz_kwh,Number,Verbrauch (Gesamt) [%.1f kwh]
+Steckdose_Lampe,Switch,Arbeitszimmer Lampe
+Steckdose_sz_watt,Number,Verbrauch (aktuell) [%.1f Watt]
+AZ_Mode,Switch,
+Temperature_FF_Office,Number,Temperature [%.1f °C]
+Steckdose_Drucker,Switch,Strom Monitor
+Steckdose_NAS,Switch,NAS
+Steckdose_KevinPC,Switch,Strom Kevin's PC
+Weather_Temperature,Number,Aussen Temperature [%.1f °C]
+Raspberry_Temperature,Number,CPU-Temperatur [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Heizung_Bat_FF_Office,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+OpenhabCleaner,Switch,Created

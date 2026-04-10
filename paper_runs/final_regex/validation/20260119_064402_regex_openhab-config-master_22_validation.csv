@@ -1,0 +1,50 @@
+SUMMARY
+App Name,openhab-config-master_22
+Experiment Mode,regex
+Execution Folder,20260119_064402_regex_openhab-config-master_22
+Total Expected,26
+Total Created,27
+Correctly Created,14
+Misconfigured,12
+Missing,0
+Extra,1
+Accuracy (%),53.85
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+bathroom_light,Switch,תאורה אמבטיה
+ac_i_feel,Switch,I Feel
+bathroom_heater,Switch,תנור אמבטיה
+rollershutter_livingroom,Rollershutter,תריס סלון [%d %%]
+ac_temp,Number,Temperature [%d °C]
+boiler_d,Number,Duration[%d]
+leavingHome,Switch,כיבוי כללי
+boiler_p,Number,Power
+boiler_sw,Switch,
+ac_fan,Number,Fan Speed
+livingroom_nuc_suspend,Switch,livingroom nuc suspend
+boiler_h,Number,Start (Hours)[%d]
+livingroom_nuc_wol,Switch,livingroom nuc
+boiler_m,Number,Start (Minutes)[%02d]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+ac_state,Number,String,Type mismatch
+kitchen_light,Dimmer,Switch,Type mismatch
+ac_power,Switch,Number,Type mismatch
+livingTemp01,Number,Switch,Type mismatch
+ac_mode,Number,String,Type mismatch
+livingroom_tv,String,Switch,Type mismatch
+VoiceCommand,String,Switch,Type mismatch
+Arduino,String,Number,Type mismatch
+night_light,Number,Switch,Type mismatch
+livingHum01,Number,Switch,Type mismatch
+livingroom_receiver,String,Switch,Type mismatch
+livingroom_mediacenter,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+when,Switch,Created

@@ -1,0 +1,29 @@
+SUMMARY
+App Name,VG-silets_openhab_config-master
+Experiment Mode,regex
+Execution Folder,20260119_061933_regex_VG-silets_openhab_config-master
+Total Expected,6
+Total Created,6
+Correctly Created,3
+Misconfigured,3
+Missing,0
+Extra,0
+Accuracy (%),50.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+gate_Humidity,Number,Вологість [%d %%]
+gate_Temperature,Number,Температура [%.1f °C]
+gate_alive,Switch,Gate alive
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+alarm_msg,String,Number,Type mismatch
+gate_heartbeat,String,Number,Type mismatch
+alarm,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

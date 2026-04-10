@@ -1,0 +1,45 @@
+SUMMARY
+App Name,openhab-config-master_23
+Experiment Mode,regex
+Execution Folder,20260119_064428_regex_openhab-config-master_23
+Total Expected,19
+Total Created,13
+Correctly Created,7
+Misconfigured,3
+Missing,9
+Extra,3
+Accuracy (%),36.84
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+WZ_Heizung_Fault,String,WZ_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+BD_Heizung_Fault,String,BD_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+FG_Heizung_PresetTemp,Number,FG_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+WZ_Heizung_PresetTemp,Number,WZ_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+SLZ_Heizung_Fault,String,SLZ_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+BR_Heizung_Fault,String,BR_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+FG_Heizung_Fault,String,FG_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+BR_Heizung_Manu,Number,Switch,Type mismatch
+FG_Heizung_Manu,Number,Switch,Type mismatch
+BR_Heizung_Preset,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+WZ_Heizung_Manu,Number,WZ_Heizung Manu-Mode [%.1f °C]
+Whg_Heating_Mode,String,Wohnung Heizmodus [%s]
+SLZ_Heizung_PresetTemp,Number,SLZ_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+Whg_Heating_UpdateHeater,Switch,Sende Soll-Temperaturen an Heizkörper
+BD_Fenster_State,Contact,Bad Fenster [MAP(window.map):%s]
+BD_Heizung_Manu,Number,BD_Heizung Manu-Mode [%.1f °C]
+BD_Heizung_PresetTemp,Number,BD_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+SLZ_Heizung_Manu,Number,SLZ_Heizung Manu-Mode [%.1f °C]
+BR_Heizung_PresetTemp,Number,BR_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+KU_Heizung_PresetTemp,Number,Created
+item,Switch,Created
+SZ_Heizung_PresetTemp,Number,Created

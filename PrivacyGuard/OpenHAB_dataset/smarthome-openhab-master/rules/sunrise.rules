@@ -1,0 +1,99 @@
+// Sinrise emulation
+
+import java.time.temporal.ChronoUnit
+
+// === Configuration
+
+// How long full programm runs (seconds)
+
+val sunriseBrightPeriod = 60 * 60
+
+// Persentage to be change on each step
+// Inrease this value to reduce command traffic, decrease for better smooth
+
+val sunriseBrightPeriodStep = 1
+
+// === Configuration
+
+// Global vars
+var Timer sunriseTimer
+var sunriseStarted = false
+var sunriseBrightness = 0
+var sunriseModeValue = 0
+
+rule "Sunrise emulation auto off"
+when
+    Channel "astro:sun:home:daylight#event" triggered START
+then
+    logWarn("light", "Sunrise emulation daylight switch off")
+
+    if (light_sunrise_enabled.state == OFF) {
+        logWarn("light", "Sunrise emulation disabled")
+        return
+    }
+
+    g_light_eg_sz_night.sendCommand(OFF)
+end
+
+rule "Sunrise emulation start"
+when
+    Time cron "0 00 05 ? * MON-FRI"
+    or Item test_sw_check_sunrize received update
+then
+    logWarn("light", "Sunrise emulation started")
+
+    if (light_sunrise_enabled.state == OFF) {
+        logWarn("light", "Sunrise emulation disabled")
+        return
+    }
+
+    sunriseBrightness = 0;
+    sunriseStarted = false;
+
+    sunriseTimer = createTimer(now)
+    if (sunriseStarted) {
+            if (g_light_eg_sz_night.state == OFF) {
+                logWarn("light", "Sunrise emulation stopped: group switched off")
+                return
+            }
+            if (light_sunrise_enabled.state == OFF) {
+                logWarn("light", "Sunrise emulation disabled")
+                return
+            }
+        }
+
+        sunriseStarted = true
+
+        // We do not use groups, we must have exact order of lamps defined
+        var lightGroupItems = null
+
+
+
+        // Calculate timer
+        var brightTimerMs = (sunriseBrightPeriod * 1000) / ( (100 / sunriseBrightPeriodStep) * lightGroupItems.size)
+
+        sunriseModeValue = sunriseBrightness
+
+
+        for( s in lightGroupItems){
+        var setBright = sunriseModeValue
+            sunriseModeValue = sunriseModeValue - 100
+
+            // If current bright position out of range - we should check other item
+            if (setBright < 0 || setBright > 100) {
+                return
+            }
+
+            logWarn("light", "Sunrise item " + s + " -> " + setBright)
+            sendCommand(s, setBright.toString())
+        }
+
+        // All items 100% ?
+        if (sunriseBrightness > (lightGroupItems.size * 100)) {
+            logWarn("light", "Sunrise emulation done")
+        } else {
+            // New timer loop
+            sunriseBrightness = sunriseBrightness + sunriseBrightPeriodStep
+            sunriseTimer.reschedule(ZonedDateTime.now.plus(brightTimerMs, ChronoUnit ))
+        }
+end

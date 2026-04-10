@@ -1,0 +1,23 @@
+Group     gLivingRoomWallLightAutoOff     "Living room wall light auto off group"     <time>   
+
+Number     LivingRoom_WallLights_AutoOff_setTime     "Auto off time set is [%d min]"     <time>     (gLivingRoomWallLightAutoOff) 
+
+Number     LivingRoom_WallLights_AutoOff_control     "Auto off control"     <selfenergy>     (gLivingRoomWallLightAutoOff) 
+
+Switch     LivingRoom_WallLights_MotionTrigger_control     "Living room wall light on by motion is [%s]"     <motion>     (gLivingRoomWallLightAutoOff)   
+
+Switch     Sensor_GF_LivingRoomWall_sensorBinary     "Living room Binary Sensor state is [%s]"     (gRoomLivingRoom)     {channel="zwave:device:2c3b27f3:node18:alarm_motion"}   
+
+Switch     Sensor_GF_LivingRoomWall_alarmBurglar     "Living room motion sensor state is [%s]"     (gRoomLivingRoom)     {channel="zwave:device:2c3b27f3:node18:alarm_burglar"}  
+
+Number     Sensor_GF_LivingRoomWall_sensorLuminance     "Living room light sensor value is [%d]"     (gRoomLivingRoom)     {channel="zwave:device:2c3b27f3:node18:sensor_luminance"}   
+
+Number     Sensor_GF_LivingRoomWall_sensorTemperature     "Living room temperature is [%.0f °C]"     (gRoomLivingRoom)     {channel="zwave:device:2c3b27f3:node18:sensor_temperature"}  
+
+Number     Sensor_GF_LivingRoomWall_batteryLevel     "Living room battery Level is [%.0f %%]"     (gRoomLivingRoom, gBatteryMonitoredItems)     {channel="zwave:device:2c3b27f3:node18:battery-level"}  
+
+Group:Switch:OR(ON, OFF)     gLightsLivingRoomWallLights     "Living room wall lights"     <walllamp>     (gRoomLivingRoom)  
+
+Switch     Wallplug_GF_LivingRoomWall_switch1     "Living room wall lights switch 1 state is [%s]"     <walllamp>     (gRoomLivingRoom,gLightsLivingRoomWallLights)     {channel="zwave:device:2c3b27f3:node12:switch_binary"} 
+
+Switch     Wallplug_GF_LivingRoomWall_switch2     "Living room wall lights switch 2 state is [%s]"     <walllamp>     (gRoomLivingRoom,gLightsLivingRoomWallLights)     {channel="zwave:device:2c3b27f3:node13:switch_binary"}     

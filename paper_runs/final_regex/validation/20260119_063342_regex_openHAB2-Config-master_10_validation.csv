@@ -1,0 +1,71 @@
+SUMMARY
+App Name,openHAB2-Config-master_10
+Experiment Mode,regex
+Execution Folder,20260119_063342_regex_openHAB2-Config-master_10
+Total Expected,44
+Total Created,48
+Correctly Created,33
+Misconfigured,11
+Missing,0
+Extra,4
+Accuracy (%),75.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Wetterstation_Temperature_Avg_7D,Number,
+Wetterstation_Temperature_Min_Yesterday,Number,
+Messdose1_Power_Avg_24h,Number,
+Wettermast_Temperature_Max_Week,Number,
+TuerOffen,Switch,
+SpeedtestSummary,String,Speedtest [%s]
+Messdose1_Power_Avg_7D,Number,
+Schaltdose3_State,Switch,Fake TV
+SpeedtestRunning,String,Speedtest running ... [%s]
+Wettermast_Temperature_Min_Today,Number,
+Wettermast_Temperature_Min_Yesterday,Number,
+Wetterstation_Temperature_Min_Today,Number,
+Wettermast_Temperature_Min_Week,Number,
+Wettermast_Temperature_Avg_24h,Number,
+Wetterstation_Temperature,Number,Wetterstation Temperatur
+SpeedtestRerun,Switch,Manuell starten
+Wetterstation_Temperature_Max_Week,Number,
+Tuergriff_State,String,Türgriff Zustand
+fboxRinging_Out,Switch,Phone ringing [%s]
+Wettermast_Temperature_Avg_7D,Number,
+Messdose1_Power,Number,Messdose 1 Leistung
+Wettermast_Temperature_Max_Today,Number,
+Wettermast_Temperature,Number,Wettermast Temperatur
+tag,Switch,
+wochentag,Switch,
+Wetterstation_Temperature_Max_Today,Number,
+Wettermast_Temperature_Max_Yesterday,Number,
+fboxRinging,Switch,Phone ringing [%s]
+Hochgefahren,Switch,
+Schaltdose1_State,Switch,Kugeln draußen
+Wetterstation_Temperature_Max_Yesterday,Number,
+Wetterstation_Temperature_Min_Week,Number,
+Wetterstation_Temperature_Avg_24h,Number,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+SpeedtestResultDown,Number,Rollershutter,Type mismatch
+SpeedtestResultPing,Number,Switch,Type mismatch
+SpeedtestResultDate,DateTime,String,Type mismatch
+SpeedtestResultUp,Number,Rollershutter,Type mismatch
+KuecheOst_Level,Rollershutter,Dimmer,Type mismatch
+KuecheSued_Level,Rollershutter,Dimmer,Type mismatch
+WohnzimmerRechts_Level,Rollershutter,Number,Type mismatch
+Markiese_Level,Rollershutter,Dimmer,Type mismatch
+WohnzimmerLinks_Level,Rollershutter,Dimmer,Type mismatch
+WohnzimmerErker_Level,Rollershutter,Dimmer,Type mismatch
+fboxIncomingCall,Call,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Sonne,Number,Created
+praesenz,Switch,Created
+down,Switch,Created
+Ringing,Switch,Created

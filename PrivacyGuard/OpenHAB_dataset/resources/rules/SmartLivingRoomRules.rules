@@ -1,0 +1,31 @@
+rule "Smart Living Room Rule"
+when
+	Item SmartLivingRoom received command
+then
+		if (receivedCommand == OFF || receivedCommand == 0)
+		{
+			//LivingRoomCornerLamp.sendCommand(receivedCommand)
+			LivingRoomBack.sendCommand(receivedCommand)
+			LivingRoomFront.sendCommand(receivedCommand)
+			LivingRoomAccent.sendCommand(receivedCommand)
+		} else
+		{
+			//var aShouldNotExecute = aCommand == ON && LivingRoomBack.state == 100 && IsNight.state == ON && IsLateNight.state == OFF
+			var aCommand = receivedCommand
+			var aCornerCommand = receivedCommand
+			logWarn("Bigboxer23", "SmartLivingRoom: " + aCommand + " " + LivingRoomBack.state + " " + IsNight.state + " " + IsLateNight.state)
+			if (aCommand == ON || aCommand == 100)
+			{
+				aCommand = 70
+				aCornerCommand = 100
+			}
+			if (now.getHourOfDay < 7 || now.getHourOfDay >= 22)
+			{
+				aCommand = 50
+				aCornerCommand = 50
+			}
+			//LivingRoomCornerLamp.sendCommand(aCornerCommand as Number)
+			LivingRoomBack.sendCommand(aCommand as Number)
+			LivingRoomAccent.sendCommand(aCornerCommand as Number)
+		}
+end

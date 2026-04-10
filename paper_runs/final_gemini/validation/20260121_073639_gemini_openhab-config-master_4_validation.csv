@@ -1,0 +1,55 @@
+SUMMARY
+App Name,openhab-config-master_4
+Experiment Mode,gemini
+Execution Folder,20260121_073639_gemini_openhab-config-master_4
+Total Expected,17
+Total Created,32
+Correctly Created,17
+Misconfigured,0
+Missing,0
+Extra,15
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+S_Hall01_LastUpdate,DateTime,Garage Door Last Update [%1$tm/%1$td %1$tH:%1$tM:%1$tS]
+Gas_Cost_Today,Number,Cost Gas [%.2f EUR]
+CO2,Number,CO2 [%.0f ppm]
+Gas_Today,Number,Today Gas [%.3f m3]
+S_Bat02_LastUpdate,DateTime,Bed Last Update [%1$tm/%1$td %1$tH:%1$tM:%1$tS]
+S_Bat01_LastUpdate,DateTime,Guest Last Update [%1$tm/%1$td %1$tH:%1$tM:%1$tS]
+Elec_Cost_Today,Number,Cost Electricity [%.2f EUR]
+S_Hall01,Number,Garage Door [%.0f]
+Cost_Today,Number,Cost Total [%.2f EUR]
+S_Bat04_LastUpdate,DateTime,Garage Battery Last Update [%1$tm/%1$td %1$tH:%1$tM:%1$tS]
+S_Bat01,Number,Battery Guest [%.0f %%]
+S_Bat02,Number,Battery Bed [%.0f %%]
+S_Bat04,Number,Battery Garage [%.0f %%]
+S_CO2_LastUpdate,DateTime,CO2 Last Update [%1$tm/%1$td %1$tH:%1$tM:%1$tS]
+Water_Today,Number,Today Water [%.1f l]
+Water_Cost_Today,Number,Cost Water [%.2f EUR]
+Elec_Today,Number,Today Electricity [%.3f kWh]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Flukso_Water,Number,Created
+water_price,Number,Created
+Flukso_Water_Total,Number,Created
+reloadOnce,Switch,Created
+Flukso_Water_Minute,Number,Created
+Flukso_Water_LastUpdate,String,Created
+Flukso_Gas_Total,Number,Created
+elec_price,Number,Created
+gas_price,Number,Created
+Flukso_Gas_Minute,Number,Created
+Flukso_Elec,Number,Created
+Flukso_Elec_Total,Number,Created
+Flukso_Gas,Number,Created
+Flukso_Elec_LastUpdate,String,Created
+Flukso_Gas_LastUpdate,String,Created

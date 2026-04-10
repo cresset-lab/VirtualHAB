@@ -1,0 +1,39 @@
+Group  gVac     "Xiaomi Robot Vacuum"      <fan>
+Group  gVacStat "Status Details"           <status> (gVac)
+Group  gVacCons "Consumables Usage"        <line-increase> (gVac)
+Group  gVacDND  "Do Not Disturb Settings"  <moon> (gVac)
+Group  gVacHist "Cleaning History"         <calendar> (gVac)
+
+String actionControl  "Vacuum Control"     (gVac)     {channel="miio:vacuum:03D93FB7:actions#control" }
+Number actionFan      "Vacuum Fan"         (gVac)   {channel="miio:vacuum:03D93FB7:actions#fan" }
+String actionCommand  "Vacuum Command"          {channel="miio:vacuum:03D93FB7:actions#commands" }
+
+Number statusBat    "Battery Level [%1.0f%%]" <battery>   (gVac,gVacStat) {channel="miio:vacuum:03D93FB7:status#battery" }
+Number statusArea    "Cleaned Area [%1.0fm²]" <zoom>   (gVac,gVacStat) {channel="miio:vacuum:03D93FB7:status#clean_area" }
+Number statusTime    "Cleaning Time [%1.0f']" <clock>   (gVac,gVacStat) {channel="miio:vacuum:03D93FB7:status#clean_time" }
+String  statusError    "Error [%s]"  <error>  (gVac,gVacStat) {channel="miio:vacuum:03D93FB7:status#error_code" }
+Number statusFanPow    "Fan Power [%1.0f %%]"  <signal>   (gVacStat) {channel="miio:vacuum:03D93FB7:status#fan_power" } 
+Number statusClean    "In Cleaning Status [%1.0f]"   <switch>  (gVacStat) {channel="miio:vacuum:03D93FB7:status#in_cleaning" }
+Switch statusDND    "DND Activated"    (gVacStat) {channel="miio:vacuum:03D93FB7:status#dnd_enabled" }
+String statusStatus    "Status [%s]"  <status>  (gVacStat) {channel="miio:vacuum:03D93FB7:status#state"} 
+
+Number consumableMainT    "Main Brush [%1.0f]"    (gVacCons) {channel="miio:vacuum:03D93FB7:consumables#main_brush_time"}
+Number consumableMainP    "Main Brush [%1.0f%%]"    (gVacCons) {channel="miio:vacuum:03D93FB7:consumables#main_brush_percent"}
+Number consumableSideT    "Side Brush [%1.0f]"    (gVacCons) {channel="miio:vacuum:03D93FB7:consumables#side_brush_time"}
+Number consumableSideP    "Side Brush [%1.0f%%]"    (gVacCons) {channel="miio:vacuum:03D93FB7:consumables#side_brush_percent"}
+Number consumableFilterT    "Filter Time[%1.0f]"    (gVacCons) {channel="miio:vacuum:03D93FB7:consumables#filter_time" }
+Number consumableFilterP    "Filter Time[%1.0f%%]"    (gVacCons) {channel="miio:vacuum:03D93FB7:consumables#filter_percent" }
+Number consumableSensorT    "Sensor [%1.0f]"    (gVacCons) {channel="miio:vacuum:03D93FB7:consumables#sensor_dirt_time"}
+Number consumableSensorP    "Sensor [%1.0f%%]"    (gVacCons) {channel="miio:vacuum:03D93FB7:consumables#sensor_dirt_percent"}
+
+
+Switch dndFunction   "DND Function" <moon>   (gVacDND) {channel="miio:vacuum:03D93FB7:dnd#dnd_function"}
+String dndStart   "DND Start Time [%s]" <clock>   (gVacDND) {channel="miio:vacuum:03D93FB7:dnd#dnd_start"}
+String dndEnd   "DND End Time [%s]"   <clock-on>  (gVacDND) {channel="miio:vacuum:03D93FB7:dnd#dnd_end"}
+
+Number historyArea    "Total Cleaned Area [%1.0fm²]" <zoom>    (gVacHist) {channel="miio:vacuum:03D93FB7:history#total_clean_area"}
+Number historyTime    "Total Clean Time [%1.0f']"   <clock>     (gVacHist) {channel="miio:vacuum:03D93FB7:history#total_clean_time"}
+Number historyCount    "Total # Cleanings [%1.0f]"  <office>  (gVacHist) {channel="miio:vacuum:03D93FB7:history#total_clean_count"}
+
+Switch  MiRobot_Vacuum_Echo "Staubsauger"  [ "Switchable" ]
+Switch  MiRobot_Vacuum_Spot_Echo "Spotsauger"  [ "Switchable" ]

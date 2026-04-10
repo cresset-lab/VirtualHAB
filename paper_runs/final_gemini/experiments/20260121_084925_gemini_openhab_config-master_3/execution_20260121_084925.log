@@ -1,0 +1,74 @@
+2026-01-21 08:49:25,499 - INFO - Execution started at 2026-01-21 08:49:25.499151
+2026-01-21 08:49:25,499 - INFO - Output directory: shared_data/20260121_084925_gemini_openhab_config-master_3
+2026-01-21 08:49:25,499 - INFO - Output directory: shared_data/20260121_084925_gemini_openhab_config-master_3
+2026-01-21 08:49:25,500 - INFO - === Experiment Configuration ===
+2026-01-21 08:49:25,500 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:49:25,500 - INFO - USE_GEMINI: True
+2026-01-21 08:49:25,501 - INFO - ================================
+2026-01-21 08:49:25,501 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:49:25,501 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:49:25,503 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:49:28,509 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:49:31,512 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:49:34,593 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:49:37,625 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:49:37,627 - INFO - Fetched - 9 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:49:37,628 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:49:37,628 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:49:37,628 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:49:37,628 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:49:37,637 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:49:37,638 - INFO - [WARN] No filter specified. Deleting all 7 rules.
+2026-01-21 08:49:37,646 - INFO -   [DELETED] Rule: nightlight_Light_OFF_at_DAY_3
+2026-01-21 08:49:37,652 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:49:37,657 - INFO -   [DELETED] Rule: nightlight_Light_OFF_at_BED_unless_motion_detected_2
+2026-01-21 08:49:37,662 - INFO -   [DELETED] Rule: front_motion_Motion_detect_front_ON_if_not_DAY_1
+2026-01-21 08:49:37,666 - INFO -   [DELETED] Rule: front_motion_Motion_detect_front_OFF_during_DAY_or_BED_2
+2026-01-21 08:49:37,670 - INFO -   [DELETED] Rule: timeofday_Calculate_time_of_day_state_1
+2026-01-21 08:49:37,674 - ERROR - [ERROR] DeleteRule in delete_all_rules for nightlight_Light_ON_at_dark_1: Status code: 404
+2026-01-21 08:49:37,675 - INFO - Deleted 5 rules, failed 2.
+2026-01-21 08:49:37,675 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:49:37,675 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:49:37,677 - ERROR - [ERROR] DeleteItems in delete_all_items for all: Failed to get items. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-21 08:49:37,679 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:49:37,679 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 08:49:37,679 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 08:49:38,489 - INFO - [Extraction Complete] Found 2 items
+2026-01-21 08:49:38,489 - INFO - 
+--- Creating 2 Items ---
+2026-01-21 08:49:38,496 - INFO - [API] Created new item: WemosLightRGBColor
+2026-01-21 08:49:38,497 - INFO - [ITEM] Created: WemosLightRGBColor (Color) - Successfully created item
+2026-01-21 08:49:38,501 - INFO - [API] Created new item: WemosLightColorRGBString
+2026-01-21 08:49:38,501 - INFO - [ITEM] Created: WemosLightColorRGBString (String) - Successfully created item
+2026-01-21 08:49:38,501 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:49:38,502 - INFO - No bindings found in rules dataset
+2026-01-21 08:49:38,502 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 08:49:38,507 - INFO -   [API] Created new rule: wemos_Set_Light_RGB_Color_value_1
+2026-01-21 08:49:38,507 - INFO - [RULE] Created: wemos_Set_Light_RGB_Color_value_1 (Set Light RGB Color value) - Successfully created rule
+2026-01-21 08:49:38,508 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:49:38,508 - INFO - Execution completed at 2026-01-21 08:49:38.508146
+2026-01-21 08:49:38,508 - INFO - Total duration: 13.01 seconds
+2026-01-21 08:49:38,508 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:49:38,508 - INFO - Items Created: 2
+2026-01-21 08:49:38,508 - INFO - Items Updated: 0
+2026-01-21 08:49:38,508 - INFO - Rules Created: 1
+2026-01-21 08:49:38,508 - INFO - Rules Skipped: 0
+2026-01-21 08:49:38,508 - INFO - Bindings Installed: 0
+2026-01-21 08:49:38,509 - INFO - Bindings Failed: 0
+2026-01-21 08:49:38,509 - INFO - Bindings Not Installable: 0
+2026-01-21 08:49:38,509 - INFO - Errors: 3
+2026-01-21 08:49:38,509 - INFO - Success Rate: 0.00%
+2026-01-21 08:49:38,509 - INFO - 
+All logs saved to: shared_data/20260121_084925_gemini_openhab_config-master_3
+2026-01-21 08:49:38,509 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_084925_gemini_openhab_config-master_3/complete.txt

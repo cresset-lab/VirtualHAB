@@ -1,0 +1,40 @@
+var Timer bathroomTimer = null
+
+rule "set timer for powder room"
+when
+    Item Powder_Room changed from 0 or
+    Item Powder_Room_Sconce changed from 0
+then
+	if(DebugSwitch.state == ON){
+		sendPushoverMessage(pushoverBuilder("starting bathroom timer"))
+	}
+	logInfo("PowderRoomTimer", "Staring powder room timer")
+	bathroomTimer?.cancel()
+    bathroomTimer = createTimer(now.plusMinutes(20))
+     logInfo("PowderRoomTimer", "Powder Room timer expired")
+        if(DebugSwitch.state == ON){
+            sendPushoverMessage(pushoverBuilder("bathroom timer expired"))
+        }
+                bathroomTimer.cancel()
+                bathroomTimer = null
+        if(Powder_Room.state > 0){
+            if(DebugSwitch.state == ON){
+                sendPushoverMessage(pushoverBuilder("Powder room off"))
+            }
+                    Powder_Room.sendCommand(OFF)
+        }
+        if(Powder_Room_Sconce.state > 0){
+                    Powder_Room_Sconce.sendCommand(OFF)
+            if(DebugSwitch.state == ON){
+                sendPushoverMessage(pushoverBuilder("Powder room sconce off"))
+            }
+        }
+end
+
+rule "cancel powder room timer if running"
+when
+        Item Powder_Room changed to 0 or
+        Item Powder_Room_Sconce changed to 0
+then
+        bathroomTimer?.cancel()
+end

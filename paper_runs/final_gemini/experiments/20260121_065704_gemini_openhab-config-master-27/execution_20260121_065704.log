@@ -1,0 +1,113 @@
+2026-01-21 06:57:04,297 - INFO - Execution started at 2026-01-21 06:57:04.297476
+2026-01-21 06:57:04,297 - INFO - Output directory: shared_data/20260121_065704_gemini_openhab-config-master-27
+2026-01-21 06:57:04,298 - INFO - Output directory: shared_data/20260121_065704_gemini_openhab-config-master-27
+2026-01-21 06:57:04,298 - INFO - === Experiment Configuration ===
+2026-01-21 06:57:04,298 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:57:04,298 - INFO - USE_GEMINI: True
+2026-01-21 06:57:04,298 - INFO - ================================
+2026-01-21 06:57:04,298 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:57:04,298 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:57:04,301 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:57:07,320 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:57:10,363 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:57:13,408 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:57:16,458 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:57:16,458 - INFO - Fetched - 2 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:57:16,458 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:57:16,459 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:57:16,459 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:57:16,459 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:57:16,467 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:57:16,467 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-21 06:57:16,473 - INFO -   [DELETED] Rule: home_WallMote01Control_1
+2026-01-21 06:57:16,478 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:57:16,478 - INFO - Deleted 1 rules, failed 1.
+2026-01-21 06:57:16,478 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:57:16,478 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:57:16,482 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:57:16,483 - INFO - [WARN] No filter specified. Deleting all 2 items.
+2026-01-21 06:57:16,488 - INFO -   [DELETED] Item: WM01_Scene
+2026-01-21 06:57:16,491 - INFO -   [DELETED] Item: LSWITCH_MASTERBDRM_LIGHTS
+2026-01-21 06:57:16,492 - INFO - Deleted 2 items, failed 0.
+2026-01-21 06:57:16,492 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:57:16,492 - INFO - 
+--- Extracting Items from 4 Rule Files ---
+2026-01-21 06:57:16,493 - INFO - [Gemini Mode] Using Gemini API to extract items from 4 rule files
+2026-01-21 06:59:00,330 - INFO - [Extraction Complete] Found 9 items
+2026-01-21 06:59:00,331 - INFO - 
+--- Creating 9 Items ---
+2026-01-21 06:59:00,400 - INFO - [API] Created new item: PV_CurrentPower
+2026-01-21 06:59:00,400 - INFO - [ITEM] Created: PV_CurrentPower (Number) - Successfully created item
+2026-01-21 06:59:00,406 - INFO - [API] Created new item: PV_CurrentStatus
+2026-01-21 06:59:00,407 - INFO - [ITEM] Created: PV_CurrentStatus (String) - Successfully created item
+2026-01-21 06:59:00,413 - INFO - [API] Created new item: LG_TV0_Toast
+2026-01-21 06:59:00,414 - INFO - [ITEM] Created: LG_TV0_Toast (String) - Successfully created item
+2026-01-21 06:59:00,421 - INFO - [API] Created new item: Sonos_Controller
+2026-01-21 06:59:00,422 - INFO - [ITEM] Created: Sonos_Controller (Player) - Successfully created item
+2026-01-21 06:59:00,451 - INFO - [API] Updated existing item: LG_TV0_Toast
+2026-01-21 06:59:00,452 - INFO - [ITEM] Updated: LG_TV0_Toast (String) - Successfully updated item
+2026-01-21 06:59:00,458 - INFO - [API] Created new item: ZWaveNode2ZMNHDAFlushDimmer_Dimmer
+2026-01-21 06:59:00,459 - INFO - [ITEM] Created: ZWaveNode2ZMNHDAFlushDimmer_Dimmer (Dimmer) - Successfully created item
+2026-01-21 06:59:00,464 - INFO - [API] Created new item: ZWaveNode3ZMNHDAFlushDimmer_Dimmer
+2026-01-21 06:59:00,465 - INFO - [ITEM] Created: ZWaveNode3ZMNHDAFlushDimmer_Dimmer (Dimmer) - Successfully created item
+2026-01-21 06:59:00,470 - INFO - [API] Updated existing item: LG_TV0_Toast
+2026-01-21 06:59:00,470 - INFO - [ITEM] Updated: LG_TV0_Toast (String) - Successfully updated item
+2026-01-21 06:59:00,476 - INFO - [API] Created new item: Lights
+2026-01-21 06:59:00,476 - INFO - [ITEM] Created: Lights (Group) - Successfully created item
+2026-01-21 06:59:00,476 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:59:00,477 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-21 06:59:00,477 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-21 06:59:00,478 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 06:59:00,478 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:59:00,483 - INFO - [API] Successfully installed addon: binding-http
+2026-01-21 06:59:00,484 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-21 06:59:00,484 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-21 06:59:00,487 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 06:59:00,487 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 06:59:00,487 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 06:59:00,488 - INFO - 
+--- Creating 9 Rules ---
+2026-01-21 06:59:00,499 - INFO -   [API] Created new rule: pv_Get_PV_Data__every_5_minutes_1
+2026-01-21 06:59:00,500 - INFO - [RULE] Created: pv_Get_PV_Data__every_5_minutes_1 (Get PV Data - every 5 minutes) - Successfully created rule
+2026-01-21 06:59:00,503 - INFO -   [API] Created new rule: lg_tv_Send_Journaal_Toast_message_1755_MONSUN_1
+2026-01-21 06:59:00,504 - INFO - [RULE] Created: lg_tv_Send_Journaal_Toast_message_1755_MONSUN_1 (Send Journaal Toast message 17:55 MON-SUN) - Successfully created rule
+2026-01-21 06:59:00,507 - INFO -   [API] Created new rule: sonos_Pause_Sonos_1758_MONSUN_1
+2026-01-21 06:59:00,507 - INFO - [RULE] Created: sonos_Pause_Sonos_1758_MONSUN_1 (Pause Sonos 17:58 MON-SUN) - Successfully created rule
+2026-01-21 06:59:00,510 - INFO -   [API] Created new rule: lighting_Turn_on_at_SunSet_1
+2026-01-21 06:59:00,510 - INFO - [RULE] Created: lighting_Turn_on_at_SunSet_1 (Turn on at SunSet) - Successfully created rule
+2026-01-21 06:59:00,513 - INFO -   [API] Created new rule: lighting_Turn_off_message_at_232950_SUNTHU_2
+2026-01-21 06:59:00,514 - INFO - [RULE] Created: lighting_Turn_off_message_at_232950_SUNTHU_2 (Turn off message at 23:29:50 SUN-THU) - Successfully created rule
+2026-01-21 06:59:00,517 - INFO -   [API] Created new rule: lighting_Turn_off_at_233000_SUNTHU_3
+2026-01-21 06:59:00,517 - INFO - [RULE] Created: lighting_Turn_off_at_233000_SUNTHU_3 (Turn off at 23:30:00 SUN-THU) - Successfully created rule
+2026-01-21 06:59:00,520 - INFO -   [API] Created new rule: lighting_Turn_off_message_at_234450_FRISAT_4
+2026-01-21 06:59:00,520 - INFO - [RULE] Created: lighting_Turn_off_message_at_234450_FRISAT_4 (Turn off message at 23:44:50 FRI-SAT) - Successfully created rule
+2026-01-21 06:59:00,523 - INFO -   [API] Created new rule: lighting_Turn_off_at_234500_FRISAT_5
+2026-01-21 06:59:00,523 - INFO - [RULE] Created: lighting_Turn_off_at_234500_FRISAT_5 (Turn off at 23:45:00 FRI-SAT) - Successfully created rule
+2026-01-21 06:59:00,529 - INFO -   [API] Created new rule: lighting_All_lights_off_6
+2026-01-21 06:59:00,529 - INFO - [RULE] Created: lighting_All_lights_off_6 (All lights off) - Successfully created rule
+2026-01-21 06:59:00,529 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:59:00,530 - INFO - Execution completed at 2026-01-21 06:59:00.530108
+2026-01-21 06:59:00,530 - INFO - Total duration: 116.23 seconds
+2026-01-21 06:59:00,530 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:59:00,530 - INFO - Items Created: 7
+2026-01-21 06:59:00,530 - INFO - Items Updated: 2
+2026-01-21 06:59:00,531 - INFO - Rules Created: 9
+2026-01-21 06:59:00,531 - INFO - Rules Skipped: 0
+2026-01-21 06:59:00,531 - INFO - Bindings Installed: 2
+2026-01-21 06:59:00,531 - INFO - Bindings Failed: 0
+2026-01-21 06:59:00,531 - INFO - Bindings Not Installable: 0
+2026-01-21 06:59:00,531 - INFO - Errors: 1
+2026-01-21 06:59:00,531 - INFO - Success Rate: 95.00%
+2026-01-21 06:59:00,531 - INFO - 
+All logs saved to: shared_data/20260121_065704_gemini_openhab-config-master-27
+2026-01-21 06:59:00,531 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_065704_gemini_openhab-config-master-27/complete.txt

@@ -1,0 +1,79 @@
+SUMMARY
+App Name,openhab-configurations-master
+Experiment Mode,gemini
+Execution Folder,20260121_075930_gemini_openhab-configurations-master
+Total Expected,49
+Total Created,56
+Correctly Created,47
+Misconfigured,2
+Missing,0
+Extra,7
+Accuracy (%),95.92
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+UnoSensorsT1,String,Uno: Therm Sensor 	[%s]
+MegaSensorsT8,String,Mega Sensor 8 [%s]
+Weather_Temp_Min,Number,Todays Minimum [%.1f °C]
+UnoSensorsT5,String,Uno: Forecast 		[%s %%]
+MegaSensorsT4,String,Mega Sensor 4 [%s]
+MegaSensorsT11,String,Mega Sensor 11 [%s]
+V_LIGHT_209_16,Switch,Etek E (uno)
+MegaSensorsT1,String,Mega Sensor 1 [%s]
+MegaSensorsT2,String,Mega Sensor 2 [%s]
+MegaSensorsT6,String,Mega Sensor 6 [%s]
+UnoSensorsT3,String,Uno: Temp Sensor 	[%s °F]
+NanoDimmer,Dimmer,Nano Dimmer[%d %%]
+MegaSensorsT0,String,Mega Sensor 0 [%s]
+MegaDimmer,Dimmer,Mega Dimmer[%d %%]
+NanoSensorsT3,String,Nano: Forecast 	[%s %%]
+Sensor_Temperature,Number,Burlington Cur Temp [%.1f °F]
+MegaSensorsT7,String,Mega Sensor 7 [%s]
+V_LIGHT_205_14,Switch,Etek C
+MegaSensorsT5,String,Mega Sensor 5 [%s]
+UnoSwitch,Switch,Uno Switch
+V_LIGHT_205_12,Switch,Etek A
+V_LIGHT_209_13,Switch,Etek B (uno)
+V_LIGHT_209_14,Switch,Etek C (uno)
+MegaSensorsT3,String,Mega Sensor 3 [%s]
+UnoSensorsT0,String,Uno: LDR Sensor 	[%s]
+MegaSensorsT10,String,Mega Sensor 10 [%s]
+Arduino,String,Arduino
+NanoSensorsT2,String,Nano: Baro Sensor 	[%s inHg]
+Weather_Humidity,Number,Outside Humidity [%.1f %%]
+NanoSensorsT1,String,Nano: Temp Sensor 	[%s °F]
+MegaSwitch,Switch,Mega Switch
+V_LIGHT_209_12,Switch,Etek A (uno)
+UnoSensorsT2,String,Uno: PIR Sensor 	[%s]
+Weather_Temp_Max,Number,Todays Maximum [%.1f °C]
+NanoSensorsT0,String,Nano: LDR Sensor 	[%s]
+Weather_Temperature,Number,Outside Temperature [%.1f °F]
+V_LIGHT_205_16,Switch,Etek E
+NanoSwitch,Switch,Nano Switch
+Sensor_Pressure,Number,Home Cur Baro (Hg) [%.1f Hg]
+RGB_LED,Color,RGB LED
+V_LIGHT_205_15,Switch,Etek D
+UnoDimmer,Dimmer,Uno Dimmer[%d %%]
+V_LIGHT_209_15,Switch,Etek D (uno)
+V_LIGHT_205_13,Switch,Etek B
+MegaSensorsT9,String,Mega Sensor 9 [%s]
+UnoSensorsT4,String,Uno: Baro Sensor 	[%s inHg]
+Weather_Humidex,Number,Humidex [SCALE(humidex.scale):%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Weather_LastUpdate,DateTime,String,Type mismatch
+DemoLocation,Location,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Node_Nano,Group,Created
+Node_Mega,Group,Created
+MS_MAIN_TEST,Number,Created
+MS_BMP_TEMP,String,Created
+ChartSensorData,Group,Created
+Messages,Group,Created
+Etek,Group,Created

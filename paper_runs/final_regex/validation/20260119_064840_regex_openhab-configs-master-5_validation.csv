@@ -1,0 +1,57 @@
+SUMMARY
+App Name,openhab-configs-master-5
+Experiment Mode,regex
+Execution Folder,20260119_064840_regex_openhab-configs-master-5
+Total Expected,23
+Total Created,23
+Correctly Created,9
+Misconfigured,3
+Missing,11
+Extra,11
+Accuracy (%),39.13
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+healthNormal,Switch,
+SBluetooth,Switch,Eingang Bluetooth
+Spielen,Switch,Spielen
+Rundfunk,Switch,Rundfunk
+STV,Switch,Eingang TV
+TV,Switch,Fernsehen
+Kino,Switch,Kino
+healthEmergency,Switch,
+bathlock,Switch,Badezimmer sperren
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+NextRecordTitle,String,Switch,Type mismatch
+NextRecordStatus,String,Switch,Type mismatch
+NextRecordComment,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+Internet,Switch,Netzwerk
+Computer,Switch,Computer
+SRadio,Switch,Radio
+NextRecord,String,Nächste Aufnahme [JS(TimeFormatWithDay.js):%s]
+Unterhaltung,Switch,Unterhaltung
+bathroomShutter,String,Rollladen Badezimmer
+SPower,Switch,Stereoanlage Strom
+GridUpcoming,String,[%s]
+bathShutter,String,Rollladen Bad
+SOn,Switch,Stereoanlage
+Musik,Switch,Player
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Plex_Playstation_Title,Number,Created
+Schrank,Switch,Created
+Plex_Playstation_State,String,Created
+FensterBad,Number,Created
+Bluetooth,Switch,Created
+LichtWandschrank,Dimmer,Created
+FOn,Switch,Created
+WaschmaschineECurrent,Number,Created
+DLAN,Switch,Created
+Echo_Kueche_TTS,Switch,Created
+Wohnzimmer_Light_Switch,Switch,Created

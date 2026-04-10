@@ -1,0 +1,20 @@
+rule "sunrise"
+when
+    Channel 'astro:sun:home:rise#event' triggered START
+then
+{    
+    postUpdate(vIsNight, OFF)
+    logInfo("RULE", "sunrise")
+}
+end
+
+rule "sunset"
+when
+    Channel 'astro:sun:home:set#event' triggered START
+then
+{    
+    postUpdate(vIsNight, ON)
+    logInfo("RULE", "sunset")
+}
+end
+ 

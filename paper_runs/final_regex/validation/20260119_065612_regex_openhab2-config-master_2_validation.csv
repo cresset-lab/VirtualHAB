@@ -1,0 +1,31 @@
+SUMMARY
+App Name,openhab2-config-master_2
+Experiment Mode,regex
+Execution Folder,20260119_065612_regex_openhab2-config-master_2
+Total Expected,8
+Total Created,8
+Correctly Created,4
+Misconfigured,4
+Missing,0
+Extra,0
+Accuracy (%),50.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Zone1Power,Switch,Power
+Zone2Power,Switch,Power
+Zone1Mute,Switch,Mute
+Zone2Mute,Switch,Mute
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Zone1Volume,Dimmer,Switch,Type mismatch
+Zone2InputSource,String,Switch,Type mismatch
+Zone1InputSource,String,Switch,Type mismatch
+Zone2Volume,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

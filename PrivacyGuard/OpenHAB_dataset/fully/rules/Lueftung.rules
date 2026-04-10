@@ -1,0 +1,337 @@
+val telegramAction = getActions("telegram","telegram:telegramBot:openhab")
+
+val Number EXEC_TIMEOUT = 20000
+
+val Number static_Stummschaltung_Lueftung = 15
+val Number static_Stosslueftung = 15
+val Number static_Stummschaltung_Minimum = 10.0
+val Number static_Aussentemperatur = 20.0
+val Number Dauer_Anfeuer_Stummschaltung = 60
+
+val Number EWT_Schaltabstand = 0.5
+val Number EWT_default_kuehlen = 21.0	// EWT kuehlt, wenn Aussentemperatur oder Tagesminimum über diesem Wert liegt
+
+
+var Timer waitTimer1
+var Timer waitTimer2
+var Timer waitTimer3
+
+var Number EWT_Heizung_statisch
+var Number EWT_Kuehlung_statisch
+var Number Erdtemperatur
+
+var boolean Feuchtigkeitscheck = false
+
+
+def calculateDewPoint(temperature, humidity){
+    var a
+    var b
+    var SDD
+    var DD
+    var v
+    var TD
+    
+
+//    logDebug("Lueftung","calculateDewPoint debug 0: temperature = " + temperature + "; humidity = " + humidity)
+    if (temperature >= 0.0){ // T >= 0 °C
+        a = 7.5
+        b = 237.3
+    } else { // T < 0 °C über Wasser
+        a = 7.6
+        b = 240.7
+    }
+    SDD=(6.1078 *  pow(10.0, ((a*temperature)/(b+temperature))))
+//    logDebug("Lueftung","calculateDewPoint debug 1: SDD = " + SDD)
+    DD = (humidity/100*SDD).doubleValue
+    v = log10((DD/6.107))
+//    logDebug("Lueftung","calculateDewPoint debug 2: DD = " + DD + "; v = " + v)
+    TD = ((b*v)/(a-v))
+//    logDebug("Lueftung","calculateDewPoint debug 3: TD = " + TD)
+
+    // Return Value is TD
+    TD
+}
+
+
+rule "Lueftung Init virtual Items"
+when
+	System started
+then
+	Stummschaltung_Lueftung.postUpdate(static_Stummschaltung_Lueftung)
+	Stummschaltung_Lueftung_Bianca.postUpdate(static_Stummschaltung_Lueftung)
+	Stosslueftung_Dauer.postUpdate(static_Stosslueftung)
+end
+
+
+rule "Lueftung Init EWT"
+when
+	System started
+	or
+	Time is midnight
+then
+	// gemaess https://www.lanuv.nrw.de/fileadmin/lanuv/boden/bodenschutz_nrw/klima/pdf/Langzeit-Entwicklung_der_Bodentemperaturen_in_verschiedenen_Naturraeumen_Nordrhein-Westfalens.pdf
+	val Erdtemperaturen = null
+
+
+	logDebug("Lueftung","debug Lüftung Initialisierung: Erdtemperatur=" + Erdtemperatur + "; EWT_Schaltabstand=" + EWT_Schaltabstand + "; EWT_Kuehlung_statisch=" + EWT_Kuehlung_statisch + "; EWT_Heizung_statisch=" + EWT_Heizung_statisch + "; temp_min=" + Temp_min)
+
+	Erdtemperatur = Erdtemperaturen.get(now.getMonthOfYear - 1)
+	if (Temp_min !== null && Temp_min.state > Erdtemperatur) {
+//		logDebug("Lueftung","debug a")
+		EWT_Heizung_statisch = Temp_min.state - EWT_Schaltabstand
+	} else {
+//		logDebug("Lueftung","debug b")
+		EWT_Heizung_statisch = Erdtemperatur - EWT_Schaltabstand
+	}
+
+//	logDebug("Lueftung","debug c")
+	EWT_Kuehlung_statisch = EWT_default_kuehlen + EWT_Schaltabstand
+
+	logDebug("Lueftung","Lüftung Initialisierung. Wir haben Monat " + now.getMonthOfYear + "; EWT heizt/kühlt, wenn Tagesminimum < " + Erdtemperatur + "°C oder (Minimum > " + EWT_Kuehlung_statisch + "°C und Minimum > vorhergesagten " + Temp_min.state + "°C).")
+
+	EWT_Zuheizung.postUpdate(EWT_Heizung_statisch)
+	EWT_Kuehlung.postUpdate(EWT_Kuehlung_statisch)
+end
+
+
+ 
+
+
+rule "Erdwaermetauscherpumpe Check"
+when
+	Item Temp_min changed
+	or
+	Item Temp_max changed
+	or
+	Item EWT_Zuheizung changed
+	or
+	Item EWT_Kuehlung changed
+	or
+	Time cron "0 2/15 * * * ?"
+then
+	var boolean Heizbedarf = aktuell_Temp.state < EWT_Zuheizung.state || Temp_min.state < EWT_Zuheizung.state || morgen_Temp_min.state < EWT_Zuheizung.state
+	var boolean Kuehlbedarf = (Temp_min.state > EWT_Kuehlung.state || morgen_Temp_min.state > EWT_Kuehlung.state) && aktuell_Temp.state > Erdtemperatur
+
+	if (Heizbedarf)
+		logInfo("Lueftung","EWT-Check: Aussentemperatur " + aktuell_Temp.state + " oder erwartete Tagesminimumtemperatur heute/morgen = " + Temp_min.state + "/" + morgen_Temp_min.state + " liegen unterhalb EWT-Schwellwert = " + EWT_Zuheizung.state.toString + "°C, aktiviere Erdwärmetauscher.")
+	if (Kuehlbedarf)
+		logInfo("Lueftung","EWT-Check: Aussentemperatur " + aktuell_Temp.state + " oder erwartete Tageshöchsttemperatur heute/morgen = " + Temp_max.state + "/" + morgen_Temp_max.state + " liegen oberhalb " + EWT_Kuehlung.state.toString + "°C, aktiviere Erdwärmetauscher.")
+
+	if (Kuehlbedarf || Heizbedarf) {
+		D_Lueftung_EWT_Pumpe.sendCommand(ON)
+	} else {
+		D_Lueftung_EWT_Pumpe.sendCommand(OFF)
+		logDebug("Lueftung","EWT-Check: Aussentemperatur " + aktuell_Temp.state + " oder erwartete Tagesmaximaltemperaturen heute = " + Temp_minMax.state + "°C oder morgen = " + morgen_Temp_minMax.state + "°C liegen zwischen " + EWT_Zuheizung.state.toString + " und " + EWT_Kuehlung.state.toString + "°C, deaktiviere Erdwärmetauscher.")
+	}
+end
+
+
+rule "Lueftung Bianca temporaer abstellen"
+when
+	Item EG_Bianca_Auge changed to ON
+then
+	var Number Luft = Lueftung_TempIncoming.state
+
+	if ((Luft < static_Stummschaltung_Minimum) && (D_Lueftung_Ventil_Bianca.state == OFF)) {
+		logDebug("Lueftung","debug Absperrventil: Bianca ist im Zimmer, Lueftung wird deaktiviert.")
+		D_Lueftung_Ventil_Bianca.sendCommand(ON)
+	}
+end
+
+
+rule "Lueftung Bianca wieder anstellen"
+when
+	Item EG_Bianca_Auge changed to OFF
+then
+	var Number Dauer = Stummschaltung_Lueftung_Bianca.state
+
+
+	if (waitTimer2 !== null) {
+		waitTimer2.cancel
+		waitTimer2 = null
+        }
+
+//	logDebug("Lueftung","debug Absperrventil: Auge in Biancas Zimmer wieder CLOSED, Absperrventilstatus = " + D_Lueftung_Ventil_Bianca.state)
+        waitTimer2 = createTimer(now.plusMinutes((Dauer + 1).intValue))
+        if ((EG_Bianca_Auge.state == OFF) && (D_Lueftung_Ventil_Bianca.state == ON) && (! EG_Bianca_Auge.changedSince(now.minusMinutes(Dauer.intValue)))) {
+			D_Lueftung_Ventil_Bianca.sendCommand(OFF)
+//			logDebug("Lueftung","debug Absperrventil: Biancas Zimmer seit " + Dauer + " Minuten unbenutzt, Lueftung wird wieder aktiviert.")
+		}
+end
+
+
+rule "Lueftung temporaer drosseln"
+when
+	Item OG_Markus_Auge changed to ON
+then
+	if ((Nachtschaltung.state == ON) && (Lueftung_Modus.state != 2)) {
+		logDebug("Lueftung","Bewegung in Markus Raum registriert, drossele Lüftungsanlagenleistung von " + Lueftung_Modus.state + " auf ")
+		Lueftung_Modus.sendCommand(2)
+	}
+end
+
+
+rule "Lueftung temporaer abstellen um Geruchsbelaestigung durch Kamine vorzubeugen"
+when
+	Channel 'astro:sun:local:set#event' triggered START
+then
+	val month = now.getMonthOfYear
+
+	logDebug("Lueftung","Lüftung Trigger month = " + month)
+	// nur im Winter
+	if (month > 3 && month < 10 || Lueftung_Modus.state == 2)
+		return;
+
+	logInfo("Lueftung","Lüftung wird temporär niedriger gestellt um Geruchsbelästigung durch Kamine vorzubeugen.")
+	Lueftung_Modus.sendCommand(2)
+
+	if (waitTimer1 !== null) {
+		waitTimer1.cancel
+		waitTimer1 = null
+        }
+
+        waitTimer1 = createTimer(now.plusMinutes(Dauer_Anfeuer_Stummschaltung.intValue)) 
+        Lueftung_Modus.sendCommand(2)
+		logInfo("Lueftung","Lüftungsdrosselungs-Ende: Kamin-Anfeuerzeit ist (hoffentlich) vorbei, Lüftung wird wieder auf Normalniveau hochgefahren.")
+end
+
+
+rule "Lueftung wieder hochfahren"
+when
+	Item OG_Markus_Auge changed to OFF
+then
+	var Number Dauer = Stummschaltung_Lueftung.state
+
+
+	if (Nachtschaltung.state == OFF)
+		return;
+
+	if (waitTimer3 !== null) {
+		waitTimer3.cancel
+		waitTimer3 = null
+        }
+
+        waitTimer3 = createTimer(now.plusMinutes((Dauer + 1).intValue))
+        if ((Nachtschaltung.state == ON) && OG_Markus_Auge.state == OFF && Lueftung_Modus.state == 2 && (! OG_Markus_Auge.changedSince(now.minusMinutes(Dauer.intValue)))) {
+			Lueftung_Modus.sendCommand(3)
+			logDebug("Lueftung","Lüftungsdrosselungs-Ende: keine Bewegung in Markus' Zimmer seit " + Dauer + " Minuten, Lüftung wird wieder auf Normalniveau hochgefahren (Modus " + Lueftung_Modus.state + ").")
+		}
+end
+
+
+// siehe aqicn.org
+// Werte siehe https://en.wikipedia.org/wiki/Air_quality_index#The_hourly_and_daily_common_indices
+rule "Get AirQualityIndex"
+when
+	Time cron "0 2/15 * * * ?"
+then
+	var String coordinates = "51.6898199;8.6889056"
+	var String token = "d40b82b6fcc25270797ce493454714f6a8a559f8"
+	var response = sendHttpGetRequest("http://api.waqi.info/feed/geo:" + coordinates + "/?token=" + token, 3000)
+	logDebug("Lueftung","LuftqualitätsWebantwort: " + response + ".")
+
+	if (response === null)
+		return;
+
+	var aqi = response.data.aqi
+
+	if (aqi !== null) {
+		AirQualityIndex.postUpdate(aqi)
+		AirQuality.postUpdate(aqi)
+		logInfo("Lueftung","Luftqualitäts-Index AQI/Rohwert = " + aqi + "/" + response + ".")
+	}
+end
+
+
+ 
+rule "Lueftung Waschkeller"
+when 
+	Item K_Waschkeller_Feuchtigkeit changed
+	or
+	Item Garten_Auge_Feuche changed
+	or
+	Item K_Waschkeller_Temp changed
+	or
+	Item Garten_Auge2_Temp changed
+then
+	var double TPinnen
+	var double TPaussen
+	val double Taupunkt_Temperaturdifferenz = 5.0
+    
+
+        if (Waschkeller_Lueftung.state == OFF)
+		return;
+
+	if (Feuchtigkeitscheck)
+                return;
+
+        Feuchtigkeitscheck = true
+
+	TPaussen = calculateDewPoint.apply(Garten_Auge2_Temp.state, Garten_Auge_Feuchte.state)
+	TPinnen = calculateDewPoint.apply(K_Waschkeller_Temp.state, K_Waschkeller_Feuchtigkeit.state)
+
+	// ACHTUNG ich benutze Switch statt im Original Contact, und im Original bedeutet CLOSED Lueftungsbedarf,
+	// bei mir ist es andersherum, das Gruppen-Item heisst Waschkeller_Lueftungsbedarf ist in diesem Fall ON statt OFF
+	// daher: CLOSED durch ON und OPEN durch OFF ersetzen, das ist umgekehrt als bei der Beziehung Switch - Contact
+	if ((TPaussen + Taupunkt_Temperaturdifferenz <= TPinnen) && (Waschkeller_Lueftungsbedarf.state != ON)) {
+		if ((K_Waschkeller_Feuchtigkeit.state > Schwellwert_max_Luftfeuchte_Waschkeller.state) ||
+			(K_Waschkeller_Feuchtigkeit.state > Schwellwert_min_Luftfeuchte_Waschkeller.state && K_Waschkeller_Feuchtigkeit.state > Garten_Auge_Feuchte.state &&
+			K_Waschkeller_Temp.state > Schwellwert_min_Temperatur_Waschkeller.state)) {
+
+			Waschkeller_Lueftungsbedarf.sendCommand(ON)
+                	logInfo("Lueftung","Lüftungsbedarf im Waschkeller: TPaussen + mind. Differenz = " + TPaussen + " + " + Taupunkt_Temperaturdifferenz + " <= TPinnen = " + TPinnen)
+		}
+	} else 
+		Waschkeller_Lueftungsbedarf.sendCommand(OFF)
+
+        Feuchtigkeitscheck = false
+end
+
+
+rule "Feuchtigkeitscheck Reset"
+when
+	Time cron "0 * * * * ?"
+then
+	Feuchtigkeitscheck = false
+end
+
+
+rule "Luftguete-Sensor-Stick auslesen"
+when
+	Time cron "0 1/2 * * * ?"
+then
+	val String rawout = executeCommandLine("/usr/sbin/airsensor -o", EXEC_TIMEOUT)
+	val String value = rawout
+	logDebug("Lueftung", "airsensor running resulted in " + rawout + "; transformed: " + value + "\n")
+	Luftguete.postUpdate(value)
+end
+
+
+rule "Fenster offen ?"
+when
+        Item Fensteroeffnung_ueberpruefen changed
+	or
+	Member of Fenster changed
+	or
+	Time cron "30 * * ? * *"
+then
+	val Boolean offeneFenster = false
+	var String msg = "Fenster zu lange offen:"
+
+
+
+	
+	for(s in Fenster.members) {
+		if(s.state==OPEN){
+			offeneFenster = true
+		}
+	}
+
+        if (offeneFenster) {
+		logWarn("Energie", msg)
+		getActions("telegram","telegram:telegramBot:openhab")
+		telegramAction.sendTelegram(markus_telegram_chatid.state, msg)
+	}
+end
+
+// vim: syntax=Xtend

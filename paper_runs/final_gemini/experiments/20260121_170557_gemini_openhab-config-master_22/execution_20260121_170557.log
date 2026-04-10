@@ -1,0 +1,212 @@
+2026-01-21 17:05:57,099 - INFO - Execution started at 2026-01-21 17:05:57.099568
+2026-01-21 17:05:57,099 - INFO - Output directory: shared_data/20260121_170557_gemini_openhab-config-master_22
+2026-01-21 17:05:57,099 - INFO - Output directory: shared_data/20260121_170557_gemini_openhab-config-master_22
+2026-01-21 17:05:57,100 - INFO - === Experiment Configuration ===
+2026-01-21 17:05:57,100 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:05:57,100 - INFO - USE_GEMINI: True
+2026-01-21 17:05:57,100 - INFO - ================================
+2026-01-21 17:05:57,100 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:05:57,101 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:05:57,104 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:06:00,106 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:06:03,118 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:06:06,297 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:06:09,341 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:06:12,363 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:06:12,363 - INFO - Fetched - 29 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:06:12,363 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:06:12,363 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:06:12,363 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:06:12,363 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:06:12,375 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:06:12,375 - INFO - [WARN] No filter specified. Deleting all 15 rules.
+2026-01-21 17:06:12,380 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:06:12,386 - INFO -   [DELETED] Rule: media_Play_on_Apple_TV_3
+2026-01-21 17:06:12,392 - INFO -   [DELETED] Rule: motion_Hue_Motion_Kueche_2
+2026-01-21 17:06:12,400 - INFO -   [DELETED] Rule: remote_Hue_Remote_Schlafzimmer_2
+2026-01-21 17:06:12,406 - INFO -   [DELETED] Rule: light_Schlafzimmerlicht_2
+2026-01-21 17:06:12,410 - INFO -   [DELETED] Rule: alarm-system_SWITCH_ALARM_SYSTEM_1
+2026-01-21 17:06:12,413 - INFO -   [DELETED] Rule: media_Power_AVR_onoff_2
+2026-01-21 17:06:12,416 - INFO -   [DELETED] Rule: media_Power_TV_onoff_1
+2026-01-21 17:06:12,421 - INFO -   [DELETED] Rule: motion_Hue_Motion_Flur_1
+2026-01-21 17:06:12,424 - INFO -   [DELETED] Rule: light_All_lights_1
+2026-01-21 17:06:12,427 - INFO -   [DELETED] Rule: light_Wohnzimmerlicht_CT_5
+2026-01-21 17:06:12,429 - INFO -   [DELETED] Rule: settings_Fernsehen_an_1
+2026-01-21 17:06:12,432 - INFO -   [DELETED] Rule: light_Wohnzimmerlicht_3
+2026-01-21 17:06:12,434 - INFO -   [DELETED] Rule: light_Kchenlicht_4
+2026-01-21 17:06:12,436 - INFO -   [DELETED] Rule: remote_Hue_Remote_Flur_1
+2026-01-21 17:06:12,436 - INFO - Deleted 14 rules, failed 1.
+2026-01-21 17:06:12,436 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:06:12,436 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:06:12,441 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:06:12,441 - INFO - [WARN] No filter specified. Deleting all 29 items.
+2026-01-21 17:06:12,444 - INFO -   [DELETED] Item: OSRAM_WOHNWAND
+2026-01-21 17:06:12,446 - INFO -   [DELETED] Item: SW_SETTINGS_FERNSEHEN
+2026-01-21 17:06:12,447 - INFO -   [DELETED] Item: HUE_LAMP_WZW
+2026-01-21 17:06:12,449 - INFO -   [DELETED] Item: Hue_Remote_Flur
+2026-01-21 17:06:12,451 - INFO -   [DELETED] Item: Hue_Motion_Flur
+2026-01-21 17:06:12,453 - INFO -   [DELETED] Item: HARMONY_LGTV
+2026-01-21 17:06:12,455 - INFO -   [DELETED] Item: HUE_MODE_WZ_CT
+2026-01-21 17:06:12,458 - INFO -   [DELETED] Item: HUE_MODE_WZ
+2026-01-21 17:06:12,460 - INFO -   [DELETED] Item: Hue_Remote_SZ
+2026-01-21 17:06:12,462 - INFO -   [DELETED] Item: HUE_MODE_ALL
+2026-01-21 17:06:12,464 - INFO -   [DELETED] Item: HUE_LAMP_EZD_CT
+2026-01-21 17:06:12,466 - INFO -   [DELETED] Item: HUE_LAMP_SZL
+2026-01-21 17:06:12,468 - INFO -   [DELETED] Item: HUE_MODE_KU
+2026-01-21 17:06:12,470 - INFO -   [DELETED] Item: HUE_LAMP_WZD
+2026-01-21 17:06:12,472 - INFO -   [DELETED] Item: Hue_Motion_Kueche
+2026-01-21 17:06:12,474 - INFO -   [DELETED] Item: HUE_MODE_SZ
+2026-01-21 17:06:12,476 - INFO -   [DELETED] Item: HUE_LAMP_FLD
+2026-01-21 17:06:12,478 - INFO -   [DELETED] Item: HUE_LAMP_SZD
+2026-01-21 17:06:12,479 - INFO -   [DELETED] Item: HUE_LAMP_WZD_CT
+2026-01-21 17:06:12,481 - INFO -   [DELETED] Item: OSRAM_KUECHE_STRIP
+2026-01-21 17:06:12,483 - INFO -   [DELETED] Item: HARMONY_APLTV
+2026-01-21 17:06:12,485 - INFO -   [DELETED] Item: HARMONY_HKAVR
+2026-01-21 17:06:12,487 - INFO -   [DELETED] Item: HUE_LAMP_WZW_CT
+2026-01-21 17:06:12,489 - INFO -   [DELETED] Item: SWITCH_APLTV
+2026-01-21 17:06:12,491 - INFO -   [DELETED] Item: SWITCH_ALARM_SYSTEM
+2026-01-21 17:06:12,493 - INFO -   [DELETED] Item: SWITCH_HKAVR
+2026-01-21 17:06:12,495 - INFO -   [DELETED] Item: HUE_LAMP_EZD
+2026-01-21 17:06:12,497 - INFO -   [DELETED] Item: SWITCH_LGTV
+2026-01-21 17:06:12,499 - INFO -   [DELETED] Item: HUE_LAMP_KUK
+2026-01-21 17:06:12,499 - INFO - Deleted 29 items, failed 0.
+2026-01-21 17:06:12,499 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:06:12,500 - INFO - 
+--- Extracting Items from 6 Rule Files ---
+2026-01-21 17:06:12,500 - INFO - [Gemini Mode] Using Gemini API to extract items from 6 rule files
+2026-01-21 17:06:28,175 - INFO - [Extraction Complete] Found 38 items
+2026-01-21 17:06:28,175 - INFO - 
+--- Creating 38 Items ---
+2026-01-21 17:06:28,197 - INFO - [API] Created new item: ac_mode
+2026-01-21 17:06:28,198 - INFO - [ITEM] Created: ac_mode (Number) - Successfully created item
+2026-01-21 17:06:28,203 - INFO - [API] Created new item: ac_temp
+2026-01-21 17:06:28,204 - INFO - [ITEM] Created: ac_temp (Number) - Successfully created item
+2026-01-21 17:06:28,208 - INFO - [API] Created new item: ac_fan
+2026-01-21 17:06:28,208 - INFO - [ITEM] Created: ac_fan (Number) - Successfully created item
+2026-01-21 17:06:28,213 - INFO - [API] Created new item: Arduino
+2026-01-21 17:06:28,214 - INFO - [ITEM] Created: Arduino (String) - Successfully created item
+2026-01-21 17:06:28,218 - INFO - [API] Created new item: ac_i_feel
+2026-01-21 17:06:28,219 - INFO - [ITEM] Created: ac_i_feel (Switch) - Successfully created item
+2026-01-21 17:06:28,223 - INFO - [API] Created new item: livingTemp01
+2026-01-21 17:06:28,224 - INFO - [ITEM] Created: livingTemp01 (Number) - Successfully created item
+2026-01-21 17:06:28,229 - INFO - [API] Created new item: livingHum01
+2026-01-21 17:06:28,229 - INFO - [ITEM] Created: livingHum01 (Number) - Successfully created item
+2026-01-21 17:06:28,233 - INFO - [API] Created new item: ac_state
+2026-01-21 17:06:28,233 - INFO - [ITEM] Created: ac_state (Number) - Successfully created item
+2026-01-21 17:06:28,237 - INFO - [API] Created new item: ac_power
+2026-01-21 17:06:28,237 - INFO - [ITEM] Created: ac_power (Switch) - Successfully created item
+2026-01-21 17:06:28,241 - INFO - [API] Created new item: livingroom_receiver
+2026-01-21 17:06:28,242 - INFO - [ITEM] Created: livingroom_receiver (String) - Successfully created item
+2026-01-21 17:06:28,256 - INFO - [API] Updated existing item: Arduino
+2026-01-21 17:06:28,256 - INFO - [ITEM] Updated: Arduino (String) - Successfully updated item
+2026-01-21 17:06:28,260 - INFO - [API] Created new item: livingroom_tv
+2026-01-21 17:06:28,260 - INFO - [ITEM] Created: livingroom_tv (String) - Successfully created item
+2026-01-21 17:06:28,264 - INFO - [API] Created new item: livingroom_mediacenter
+2026-01-21 17:06:28,264 - INFO - [ITEM] Created: livingroom_mediacenter (String) - Successfully created item
+2026-01-21 17:06:28,267 - INFO - [API] Created new item: livingroom_nuc_suspend
+2026-01-21 17:06:28,267 - INFO - [ITEM] Created: livingroom_nuc_suspend (Switch) - Successfully created item
+2026-01-21 17:06:28,271 - INFO - [API] Created new item: livingroom_nuc_wol
+2026-01-21 17:06:28,271 - INFO - [ITEM] Created: livingroom_nuc_wol (Switch) - Successfully created item
+2026-01-21 17:06:28,275 - INFO - [API] Created new item: night_light
+2026-01-21 17:06:28,275 - INFO - [ITEM] Created: night_light (Dimmer) - Successfully created item
+2026-01-21 17:06:28,278 - INFO - [API] Updated existing item: Arduino
+2026-01-21 17:06:28,279 - INFO - [ITEM] Updated: Arduino (Number) - Successfully updated item
+2026-01-21 17:06:28,282 - INFO - [API] Created new item: VoiceCommand
+2026-01-21 17:06:28,283 - INFO - [ITEM] Created: VoiceCommand (String) - Successfully created item
+2026-01-21 17:06:28,286 - INFO - [API] Updated existing item: ac_state
+2026-01-21 17:06:28,286 - INFO - [ITEM] Updated: ac_state (Number) - Successfully updated item
+2026-01-21 17:06:28,289 - INFO - [API] Updated existing item: ac_power
+2026-01-21 17:06:28,290 - INFO - [ITEM] Updated: ac_power (Switch) - Successfully updated item
+2026-01-21 17:06:28,293 - INFO - [API] Updated existing item: ac_i_feel
+2026-01-21 17:06:28,293 - INFO - [ITEM] Updated: ac_i_feel (Switch) - Successfully updated item
+2026-01-21 17:06:28,296 - INFO - [API] Updated existing item: ac_temp
+2026-01-21 17:06:28,297 - INFO - [ITEM] Updated: ac_temp (Number) - Successfully updated item
+2026-01-21 17:06:28,300 - INFO - [API] Created new item: kitchen_light
+2026-01-21 17:06:28,300 - INFO - [ITEM] Created: kitchen_light (Dimmer) - Successfully created item
+2026-01-21 17:06:28,305 - INFO - [API] Created new item: boiler_p
+2026-01-21 17:06:28,305 - INFO - [ITEM] Created: boiler_p (Switch) - Successfully created item
+2026-01-21 17:06:28,309 - INFO - [API] Created new item: bathroom_heater
+2026-01-21 17:06:28,309 - INFO - [ITEM] Created: bathroom_heater (Switch) - Successfully created item
+2026-01-21 17:06:28,313 - INFO - [API] Updated existing item: livingroom_mediacenter
+2026-01-21 17:06:28,313 - INFO - [ITEM] Updated: livingroom_mediacenter (String) - Successfully updated item
+2026-01-21 17:06:28,316 - INFO - [API] Created new item: rollershutter_livingroom
+2026-01-21 17:06:28,317 - INFO - [ITEM] Created: rollershutter_livingroom (Rollershutter) - Successfully created item
+2026-01-21 17:06:28,320 - INFO - [API] Created new item: leavingHome
+2026-01-21 17:06:28,321 - INFO - [ITEM] Created: leavingHome (Switch) - Successfully created item
+2026-01-21 17:06:28,325 - INFO - [API] Updated existing item: livingroom_mediacenter
+2026-01-21 17:06:28,325 - INFO - [ITEM] Updated: livingroom_mediacenter (Switch) - Successfully updated item
+2026-01-21 17:06:28,329 - INFO - [API] Updated existing item: rollershutter_livingroom
+2026-01-21 17:06:28,329 - INFO - [ITEM] Updated: rollershutter_livingroom (Rollershutter) - Successfully updated item
+2026-01-21 17:06:28,332 - INFO - [API] Updated existing item: kitchen_light
+2026-01-21 17:06:28,333 - INFO - [ITEM] Updated: kitchen_light (Dimmer) - Successfully updated item
+2026-01-21 17:06:28,336 - INFO - [API] Updated existing item: bathroom_heater
+2026-01-21 17:06:28,337 - INFO - [ITEM] Updated: bathroom_heater (Switch) - Successfully updated item
+2026-01-21 17:06:28,341 - INFO - [API] Created new item: bathroom_light
+2026-01-21 17:06:28,341 - INFO - [ITEM] Created: bathroom_light (Switch) - Successfully created item
+2026-01-21 17:06:28,345 - INFO - [API] Created new item: boiler_sw
+2026-01-21 17:06:28,346 - INFO - [ITEM] Created: boiler_sw (Switch) - Successfully created item
+2026-01-21 17:06:28,351 - INFO - [API] Updated existing item: boiler_p
+2026-01-21 17:06:28,352 - INFO - [ITEM] Updated: boiler_p (Number) - Successfully updated item
+2026-01-21 17:06:28,356 - INFO - [API] Created new item: boiler_h
+2026-01-21 17:06:28,357 - INFO - [ITEM] Created: boiler_h (Number) - Successfully created item
+2026-01-21 17:06:28,360 - INFO - [API] Created new item: boiler_m
+2026-01-21 17:06:28,361 - INFO - [ITEM] Created: boiler_m (Number) - Successfully created item
+2026-01-21 17:06:28,365 - INFO - [API] Created new item: boiler_d
+2026-01-21 17:06:28,366 - INFO - [ITEM] Created: boiler_d (Number) - Successfully created item
+2026-01-21 17:06:28,366 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:06:28,373 - INFO - No bindings found in rules dataset
+2026-01-21 17:06:28,374 - INFO - 
+--- Creating 14 Rules ---
+2026-01-21 17:06:28,378 - INFO -   [API] Created new rule: ac_AC_System_Start_1
+2026-01-21 17:06:28,378 - INFO - [RULE] Created: ac_AC_System_Start_1 (AC System Start) - Successfully created rule
+2026-01-21 17:06:28,382 - INFO -   [API] Created new rule: ac_AC_Poll_Temp_Humid_2
+2026-01-21 17:06:28,383 - INFO - [RULE] Created: ac_AC_Poll_Temp_Humid_2 (AC Poll Temp Humid) - Successfully created rule
+2026-01-21 17:06:28,385 - INFO -   [API] Created new rule: ac_AC_Arduino_message_3
+2026-01-21 17:06:28,386 - INFO - [RULE] Created: ac_AC_Arduino_message_3 (AC Arduino message) - Successfully created rule
+2026-01-21 17:06:28,389 - INFO -   [API] Created new rule: ac_AC_Air_Conditioner_update_4
+2026-01-21 17:06:28,389 - INFO - [RULE] Created: ac_AC_Air_Conditioner_update_4 (AC Air Conditioner update) - Successfully created rule
+2026-01-21 17:06:28,392 - INFO -   [API] Created new rule: mediacenter_Living_Room_Receiver_1
+2026-01-21 17:06:28,392 - INFO - [RULE] Created: mediacenter_Living_Room_Receiver_1 (Living Room Receiver) - Successfully created rule
+2026-01-21 17:06:28,395 - INFO -   [API] Created new rule: mediacenter_Living_Room_TV_2
+2026-01-21 17:06:28,395 - INFO - [RULE] Created: mediacenter_Living_Room_TV_2 (Living Room TV) - Successfully created rule
+2026-01-21 17:06:28,397 - INFO -   [API] Created new rule: mediacenter_Media_Center_Control_3
+2026-01-21 17:06:28,397 - INFO - [RULE] Created: mediacenter_Media_Center_Control_3 (Media Center Control) - Successfully created rule
+2026-01-21 17:06:28,400 - INFO -   [API] Created new rule: lights_Night_Light_1
+2026-01-21 17:06:28,400 - INFO - [RULE] Created: lights_Night_Light_1 (Night Light) - Successfully created rule
+2026-01-21 17:06:28,402 - INFO -   [API] Created new rule: lights_Night_Light_Hourly_2
+2026-01-21 17:06:28,403 - INFO - [RULE] Created: lights_Night_Light_Hourly_2 (Night Light Hourly) - Successfully created rule
+2026-01-21 17:06:28,405 - INFO -   [API] Created new rule: voice_Voice_control_1
+2026-01-21 17:06:28,406 - INFO - [RULE] Created: voice_Voice_control_1 (Voice control) - Successfully created rule
+2026-01-21 17:06:28,408 - INFO -   [API] Created new rule: powerOff_Power_Off_All_1
+2026-01-21 17:06:28,408 - INFO - [RULE] Created: powerOff_Power_Off_All_1 (Power Off All) - Successfully created rule
+2026-01-21 17:06:28,411 - INFO -   [API] Created new rule: bathroom_Boiler_System_Start_1
+2026-01-21 17:06:28,411 - INFO - [RULE] Created: bathroom_Boiler_System_Start_1 (Boiler System Start) - Successfully created rule
+2026-01-21 17:06:28,417 - INFO -   [API] Created new rule: bathroom_boiler_sw__boiler_p_2
+2026-01-21 17:06:28,417 - INFO - [RULE] Created: bathroom_boiler_sw__boiler_p_2 (boiler_sw > boiler_p) - Successfully created rule
+2026-01-21 17:06:28,420 - INFO -   [API] Created new rule: bathroom_Boiler_settings_update_3
+2026-01-21 17:06:28,420 - INFO - [RULE] Created: bathroom_Boiler_settings_update_3 (Boiler settings update) - Successfully created rule
+2026-01-21 17:06:28,420 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:06:28,420 - INFO - Execution completed at 2026-01-21 17:06:28.420960
+2026-01-21 17:06:28,421 - INFO - Total duration: 31.32 seconds
+2026-01-21 17:06:28,421 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:06:28,421 - INFO - Items Created: 26
+2026-01-21 17:06:28,421 - INFO - Items Updated: 12
+2026-01-21 17:06:28,421 - INFO - Rules Created: 14
+2026-01-21 17:06:28,421 - INFO - Rules Skipped: 0
+2026-01-21 17:06:28,421 - INFO - Bindings Installed: 0
+2026-01-21 17:06:28,421 - INFO - Bindings Failed: 0
+2026-01-21 17:06:28,421 - INFO - Bindings Not Installable: 0
+2026-01-21 17:06:28,421 - INFO - Errors: 1
+2026-01-21 17:06:28,422 - INFO - Success Rate: 98.08%
+2026-01-21 17:06:28,422 - INFO - 
+All logs saved to: shared_data/20260121_170557_gemini_openhab-config-master_22
+2026-01-21 17:06:28,422 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_170557_gemini_openhab-config-master_22/complete.txt

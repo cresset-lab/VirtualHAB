@@ -1,0 +1,100 @@
+SUMMARY
+App Name,my-openhab-config-master
+Experiment Mode,gemini
+Execution Folder,20260121_172652_gemini_my-openhab-config-master
+Total Expected,73
+Total Created,75
+Correctly Created,68
+Misconfigured,3
+Missing,2
+Extra,4
+Accuracy (%),93.15
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+light_basement_3,Dimmer,Kjellerlys 2.1 [%d %%]
+OutdoorTemperature,Number,Ute [%.1f °C]
+power_dryer,Number,Strøm tørketrommel	[%.1f W]
+light_hall_3,Dimmer,Left bulb2 [%d %%]
+push_message_text,String,Default message
+light_bathroom,Switch,Lys
+time_capsule_lan,Switch,Time capsule
+Weather_Temp_Min,Number,Dagens min [%.1f °C]
+ac_lastUpdate,DateTime,Last update [%1$ta %1$tR]
+remote_light_basement_window,Switch,
+LivingRoomTemperature,Number,Temp stue [%.1f °C]
+mode,Number,Modus:
+OutdoorTemperature_LastUpdate,DateTime,Last Update [%1$ta %1$tR]
+remote_light_living_room_corner,Switch,
+Mobile_Anette_Wlan,Switch,Anettes iPhone Wlan
+nas_lan,Switch,NAS
+anette_home,Switch,Anette @ Home
+light_basement_power,Switch,Av/På
+ac_current_temp,Number,Målt temperatur [%.1f °C]
+guest_home,Switch,Guests @ Home
+light_basement_2,Dimmer,Kjellerlys 1.2 [%d %%]
+ac_error,String,Error [%s]
+light_living_old,Switch,Gamlelyset
+kontor_panelovn,Switch,Panelovn kontor
+OutdoorHumidity,Number,Luftfuktighet ute [%.1f %%]
+light_hall_4,Dimmer,Right bulb2 [%d %%]
+light_living_room_corner,Switch,Stue hjørnet
+scene_light_hall,Number,Lys gang
+light_basement_window,Switch,Av/På
+dryer,Switch,Tørketrommel
+scene_light_livingroom,Number,Lys
+stein_home,Switch,Stein @ Home
+garage_door_1,Switch,Garasjedør LEAF [MAP(no.map):%s]
+bathroom_motion,Switch,Sensor [MAP(motion.map):%s]
+LivingRoomTemperature_LastUpdate,DateTime,Last Update [%1$ta %1$tR]
+light_living_room_window,Switch,Stue hvit vindu
+garage_door_2,Switch,Garasjedør MONDEO [MAP(no.map):%s]
+light_hall_2,Dimmer,Right bulb [%d %%]
+power_freezer,Number,Strøm fryser	[%.1f W]
+BasementTemperature_LastUpdate,DateTime,Last Update [%1$ta %1$tR]
+right_double_switch,Switch,Høyre knapp
+router_wlan,Switch,Router
+light_basement_1,Dimmer,Kjellerlys 1.1 [%d %%]
+Weather_Temp_Max,Number,Dagens max [%.1f °C]
+OfficeTemperature_LastUpdate,DateTime,Last Update [%1$ta %1$tR]
+BasementTemperature,Number,Kjeller [%.1f °C]
+gang_panelovn,Switch,Panelovn gang
+stein_email,String,STT e-mail
+scene_light_basement,Number,Lys kjellergang
+Mobile_Stein_Wlan,Switch,Steins iPhone Wlan
+sensor_1_motion,Switch,Stuesensor [MAP(motion.map):%s]
+tv_power,Switch,TV
+ac_power,Switch,Varmepumpe
+previous_mode,Number,
+OfficeTemperature,Number,Temp kontor [%.1f °C]
+remote_light_living_room_window,Switch,
+ac_night_temp,Number,Natttemp [%.1f°C]
+boss_lan,Switch,Boss server
+light_basement_dimmer,Dimmer,Tak kjellerstue [%d %%]
+message_received,Switch,Garasjedørmelding er mottatt
+ac_mode,Number,Convenient mode [%s]
+light_basement_4,Dimmer,Kjellerlys 2.2 [%d %%]
+remote_light_basement_power,Switch,
+ac_set_temp,Number,Temperatur [%.1f°C]
+motion_detector_basement,Switch,Bevegelse gang nede
+sensor_1_luminance,Number,Luminance    [%.0f Lux]
+light_hall_1,Dimmer,Left bulb [%d %%]
+Weather_Humidex,Number,Humidex [SCALE(humidex.scale):%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+ac_mode_previous,Number,String,Type mismatch
+light_bathroom_dimmer,Number,Dimmer,Type mismatch
+smoke_detector,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+sensor_1_update,DateTime,Last update [%1$ta %1$tR]
+sensor_1_lu,Number,[%.0f]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+night_group,Group,Created
+away_group,Group,Created
+BatteryLevel_10,Number,Created
+BatteryLevel_100,Number,Created

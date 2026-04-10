@@ -1,0 +1,78 @@
+import org.openhab.core.library.types.*
+import org.openhab.model.script.actions.*
+import org.openhab.core.persistence.*
+
+ 
+
+// Function3 bedeutet, dass die Funktion 3 Parameter erwartet
+def setHeaterOperatingModes(HeaterComfortZoneValue, HeaterOutbuildingsValue, HeaterManualZoneValue){
+
+    for(element1 in HeaterComfortZone?.members){
+      sendCommand(element1, HeaterComfortZoneValue)
+    }
+    
+        for(element1 in HeaterOutbuildings?.members){
+      sendCommand(element1, HeaterOutbuildingsValue)
+    }
+
+        for(element1 in HeaterManualZone?.members){
+      sendCommand(element1, HeaterManualZoneValue)
+    }
+}
+
+
+
+rule "Heating Switch Opeating Mode"
+when
+  Time cron "0 /5 * * * ?"
+then
+  var hour = now.getHourOfDay
+  var minute = now.getMinuteOfHour
+  var time = hour * 100 + minute
+
+  // 0 : Alle Heizungen aus
+  if (Heater_Mode.state == 0) {
+
+    sendCommand(Operating_Mode_Summer, ON)
+
+
+
+    for(element1 in HeaterOperatingModes.members){
+    sendCommand(element1, 4)
+    }
+
+    // 1 : Nur heizen bei Anwesenheit. Bei Abwesenheit absenken, Nachts komplett aus
+    // Unterscheide zwischen den verschiedenen Raumgruppen
+    } else if (Heater_Mode.state == 1) {
+
+      sendCommand(Operating_Mode_Summer, OFF)
+      // Check if it's night. Night is between 22:00 and 06:00 
+      if ((time >= 2200 && time <= 2400) || (time >= 0 && time <= 600)) {
+      
+
+        for(element1 in HeaterOperatingModes.members){
+    sendCommand(element1, 3)
+    }
+      } else {
+        // Check if someone is present
+        if (Heater_Presence.state == ON) {
+          setHeaterOperatingModes.apply(1,2,4)
+          } else {
+            setHeaterOperatingModes.apply(2,2,4)
+          }
+      }
+
+      // 2 : Nur heizen bei Anwesenheit. Bei Abwesenheit und Nachts absenken
+      } else if (Heater_Mode.state == 2) {
+        // Check if it's night. Night is between 22:00 and 06:00 
+        if ((time >= 2200 && time <= 2400) || (time >= 0 && time <= 600)) {
+          setHeaterOperatingModes.apply(2,3,4)
+        } else {
+          setHeaterOperatingModes.apply(1,2,4)
+        }
+        
+        // 3 : Immer heizen
+        } else if (Heater_Mode.state == 3) {
+          setHeaterOperatingModes.apply(1,1,3)      
+        }
+end

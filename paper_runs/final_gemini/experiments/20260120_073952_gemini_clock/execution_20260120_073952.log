@@ -1,0 +1,76 @@
+2026-01-20 07:39:52,809 - INFO - Execution started at 2026-01-20 07:39:52.809495
+2026-01-20 07:39:52,809 - INFO - Output directory: shared_data/20260120_073952_gemini_clock
+2026-01-20 07:39:52,809 - INFO - Output directory: shared_data/20260120_073952_gemini_clock
+2026-01-20 07:39:52,809 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:39:52,810 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:39:52,811 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:39:55,813 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:39:58,854 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:40:01,918 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:40:04,943 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:07,964 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:10,970 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:13,977 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:16,983 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:20,003 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:23,024 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:26,045 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:29,060 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:32,075 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:35,088 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:38,103 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:41,118 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:44,132 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:47,146 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:50,158 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:53,165 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-20 07:40:53,166 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-20 07:40:53,166 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-20 07:40:53,166 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-20 07:40:53,166 - INFO - 
+--- Deleting All Rules ---
+2026-01-20 07:40:53,201 - INFO - [API] Fetched all rules successfully.
+2026-01-20 07:40:53,202 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-20 07:40:53,208 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-20 07:40:53,216 - INFO -   [DELETED] Rule: tf_percentdimmerdecrease_2
+2026-01-20 07:40:53,222 - INFO -   [DELETED] Rule: tf_percentdimmer_1
+2026-01-20 07:40:53,222 - INFO - Deleted 2 rules, failed 1.
+2026-01-20 07:40:53,223 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-20 07:40:53,223 - INFO - 
+--- Deleting All Items ---
+2026-01-20 07:40:53,226 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:40:53,226 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-20 07:40:53,227 - INFO - No items to delete.
+2026-01-20 07:40:53,227 - INFO - 
+--- Cleanup Complete ---
+2026-01-20 07:41:00,685 - INFO - 
+--- Creating 1 Items ---
+2026-01-20 07:41:00,719 - INFO - [API] Created new item: TF_LCD
+2026-01-20 07:41:00,720 - INFO - [ITEM] Created: TF_LCD (DateTime) - Successfully created item
+2026-01-20 07:41:00,720 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-20 07:41:00,720 - INFO - No bindings found in rules dataset
+2026-01-20 07:41:00,721 - INFO - 
+--- Creating 1 Rules ---
+2026-01-20 07:41:00,727 - INFO -   [API] Created new rule: tf_Clock_1
+2026-01-20 07:41:00,728 - INFO - [RULE] Created: tf_Clock_1 (Clock) - Successfully created rule
+2026-01-20 07:41:00,728 - INFO - All operations complete - going into STAND BY ...
+2026-01-20 07:41:00,728 - INFO - Execution completed at 2026-01-20 07:41:00.728267
+2026-01-20 07:41:00,728 - INFO - Total duration: 67.92 seconds
+2026-01-20 07:41:00,728 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-20 07:41:00,728 - INFO - Items Created: 1
+2026-01-20 07:41:00,729 - INFO - Items Updated: 0
+2026-01-20 07:41:00,729 - INFO - Rules Created: 1
+2026-01-20 07:41:00,729 - INFO - Rules Skipped: 0
+2026-01-20 07:41:00,729 - INFO - Bindings Installed: 0
+2026-01-20 07:41:00,729 - INFO - Bindings Failed: 0
+2026-01-20 07:41:00,729 - INFO - Bindings Not Installable: 0
+2026-01-20 07:41:00,729 - INFO - Errors: 2
+2026-01-20 07:41:00,729 - INFO - Success Rate: 0.00%
+2026-01-20 07:41:00,729 - INFO - 
+All logs saved to: shared_data/20260120_073952_gemini_clock
+2026-01-20 07:41:00,729 - INFO - Created completion marker: shared_data/20260120_073952_gemini_clock/complete.txt

@@ -1,0 +1,110 @@
+rule "Alert if snow is falling"
+when
+    Item WittenWetter_Current_CurrentConditions changed
+then
+
+	if( WittenWetter_Current_CurrentConditions.state == 'Schneefall' || WittenWetter_Current_CurrentConditions.state == 'Leichter Schneefall' )
+	{
+        logInfo("INFO","Wetter: Es wurde Schneefall gemeldet...")
+		pushover("Wetterwarnung: Aktuell Schneefall in Witten.", 1)
+	}
+end
+
+rule "Push UWZ Alerts"
+when
+    Item uwz changed
+then
+    var String alertmessage = ""
+    alertmessage = uwz.state
+    if (alertmessage.length() > 1 && alertmessage != "Uninitialized" && alertmessage != "Keine"){
+        logInfo("INFO", "UWZ Unwetterwarnung erkannt")
+        UWZ_Message.postUpdate(alertmessage)
+        
+        if (UWZ_AlertActive.state == OFF){
+            sendCommand(UWZ_AlertActive,ON)
+            pushover("Wetterwarnung (UWZ): " + alertmessage, 1)
+        } else {
+            pushover("Wetterwarnung aktualisiert (UWZ): " + alertmessage, -1)
+        }
+    } else {
+        UWZ_Message.postUpdate("Uninitialized")
+
+        if (UWZ_AlertActive.state == ON){
+            sendCommand(UWZ_AlertActive,OFF)
+            pushover("Wetterwarnung aufgehoben (UWZ)", -1)       
+        }
+    }
+
+    //var uwzwarning = uwz.state
+	//if( uwz.state != '6-2' && uwz.state != '0-2' )
+	//{
+    //    logInfo("INFO","Wetter: Es wurde eine UWZ Meldung veroeffentlicht...")
+	//	pushover("Wetterwarnung (UWZ): Unwetterzentrale meldet '" + uwzwarning + "' fuer Witten.", 1)
+	//} else {
+	//	logInfo("INFO","Wetter: UWZ wechselt Status auf '" + uwz.state + "--" + uwzwarning + "'.")
+	//}
+end
+
+rule "WeatherAlert_RAWMessage_Changed"
+when
+    Item WeatherAlert_RAWMessage changed
+then
+    var String alertmessage = ""
+    alertmessage = WeatherAlert_RAWMessage.state
+    if (alertmessage.length() > 1 && alertmessage != "Uninitialized"){
+        logInfo("INFO", "WU Unwetterwarnung erkannt")
+        val umlaute = null
+        val replace = null
+        alertmessage = null
+
+        WeatherAlert_Message.postUpdate(alertmessage)
+        WeatherAlert.postUpdate(alertmessage)
+        
+        if (WeatherAlertActive.state == OFF){
+            sendCommand(WeatherAlertActive,ON)
+            //pushover("Wetterwarnung (WU): " + WeatherAlert_RAWMessage.state, 1)
+        } else {
+            //pushover("Wetterwarnung aktualisiert (WU): " + WeatherAlert_RAWMessage.state, -1)
+        }
+    } else {
+        WeatherAlert_Message.postUpdate("Uninitialized")
+        WeatherAlert.postUpdate("Uninitialized")
+
+        if (WeatherAlertActive.state == ON){
+            sendCommand(WeatherAlertActive,OFF)
+            //pushover("Wetterwarnung aufgehoben (WU)", -1)       
+        }
+    }
+
+    // Aktualisierungsdatum setzen   
+    postUpdate(WeatherAlert_LastUpdate, "0,100,100")
+    logInfo("INFO", "Updated WeatherAlert_LastUpdate: " + WeatherAlert_LastUpdate.state)
+end
+
+rule "DWD_Changed"
+when
+    Item dwd changed
+then
+    var String alertmessage = ""
+    alertmessage = dwd.state
+    postUpdate(DWD_Message, alertmessage)
+
+    if (alertmessage.length() > 1 && alertmessage != "Uninitialized"){
+        if (DWD_AlertActive.state == OFF){
+            sendCommand(DWD_AlertActive,ON)
+            pushover("Wetterwarnung (DWD): " + alertmessage, 1)
+        } else {
+            pushover("Wetterwarnung (DWD) aktualisiert: " + alertmessage, -1)
+        }
+    } else {
+        DWD_Message.postUpdate("Uninitialized")
+
+        if (DWD_AlertActive.state == ON){
+            sendCommand(DWD_AlertActive,OFF)
+            pushover("Wetterwarnung DWD aufgehoben.", -1)       
+        }
+    }
+    
+    // Aktualisierungsdatum setzen   
+    postUpdate(DWD_LastUpdate, "0,100,100")
+end

@@ -1,0 +1,117 @@
+2026-01-19 06:48:16,961 - INFO - Execution started at 2026-01-19 06:48:16.961239
+2026-01-19 06:48:16,961 - INFO - Output directory: shared_data/20260119_064816_regex_openhab-configs-master-3
+2026-01-19 06:48:16,961 - INFO - Output directory: shared_data/20260119_064816_regex_openhab-configs-master-3
+2026-01-19 06:48:16,961 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:48:16,961 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:48:16,963 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:48:19,966 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:48:23,021 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:48:26,074 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:48:29,149 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:48:29,152 - INFO - Fetched - 6 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:48:29,152 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:48:29,152 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:48:29,153 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:48:29,153 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:48:29,162 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:48:29,163 - INFO - [WARN] No filter specified. Deleting all 12 rules.
+2026-01-19 06:48:29,172 - INFO -   [DELETED] Rule: default_Sovrumslampan_pxx_vid_morgon_veckodagar_7
+2026-01-19 06:48:29,178 - INFO -   [DELETED] Rule: default_Utebelysning_pxx_vid_morgon_5
+2026-01-19 06:48:29,184 - INFO -   [DELETED] Rule: default_Utebelysning_av_vid_0200_frelrxxr_4
+2026-01-19 06:48:29,191 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:48:29,197 - INFO -   [DELETED] Rule: default_Motorvxxmare_veckodagar_10
+2026-01-19 06:48:29,201 - INFO -   [DELETED] Rule: default_Stxxng_av_motorvxxmaruttag_efter_2_timmar_frxxn_pxxslag_11
+2026-01-19 06:48:29,206 - INFO -   [DELETED] Rule: default_Utebelysning_pxx_vid_solnedgxxng_1
+2026-01-19 06:48:29,210 - INFO -   [DELETED] Rule: default_Sovrumslampan_axx_vid_morgon_helg_9
+2026-01-19 06:48:29,215 - INFO -   [DELETED] Rule: default_Utebelysning_av_vid_soluppgxxng_6
+2026-01-19 06:48:29,219 - INFO -   [DELETED] Rule: default_Sovrumslampan_pxx_vid_morgon_helg_8
+2026-01-19 06:48:29,223 - INFO -   [DELETED] Rule: default_Sovrummet_av_klockan_2300_2
+2026-01-19 06:48:29,228 - INFO -   [DELETED] Rule: default_Utebelysning_av_vid_0000_sxxntors_3
+2026-01-19 06:48:29,228 - INFO - Deleted 11 rules, failed 1.
+2026-01-19 06:48:29,228 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:48:29,228 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:48:29,233 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:48:29,234 - INFO - [WARN] No filter specified. Deleting all 6 items.
+2026-01-19 06:48:29,238 - INFO -   [DELETED] Item: GF_Nexa_Sovrummet
+2026-01-19 06:48:29,244 - INFO -   [DELETED] Item: Sunset_Event
+2026-01-19 06:48:29,249 - INFO -   [DELETED] Item: import
+2026-01-19 06:48:29,253 - INFO -   [DELETED] Item: GF_Nexa_Motorvarmare
+2026-01-19 06:48:29,264 - INFO -   [DELETED] Item: Sunrise_Event
+2026-01-19 06:48:29,272 - INFO -   [DELETED] Item: GF_Nexa_Utebelysning
+2026-01-19 06:48:29,272 - INFO - Deleted 6 items, failed 0.
+2026-01-19 06:48:29,274 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:48:29,280 - INFO - 
+--- Creating 7 Items ---
+2026-01-19 06:48:29,309 - INFO - [API] Created new item: GarageDoorSensor
+2026-01-19 06:48:29,312 - INFO - [ITEM] Created: GarageDoorSensor (Contact) - Successfully created item
+2026-01-19 06:48:29,320 - INFO - [API] Created new item: PatioWallLight
+2026-01-19 06:48:29,321 - INFO - [ITEM] Created: PatioWallLight (Switch) - Successfully created item
+2026-01-19 06:48:29,324 - INFO - [API] Created new item: Github_Pull_Configs
+2026-01-19 06:48:29,325 - INFO - [ITEM] Created: Github_Pull_Configs (Switch) - Successfully created item
+2026-01-19 06:48:29,328 - INFO - [API] Created new item: Sunset_Event
+2026-01-19 06:48:29,329 - INFO - [ITEM] Created: Sunset_Event (Switch) - Successfully created item
+2026-01-19 06:48:29,334 - INFO - [API] Created new item: MasterBathLights
+2026-01-19 06:48:29,336 - INFO - [ITEM] Created: MasterBathLights (Switch) - Successfully created item
+2026-01-19 06:48:29,342 - INFO - [API] Created new item: ArdenReadingLights
+2026-01-19 06:48:29,344 - INFO - [ITEM] Created: ArdenReadingLights (Switch) - Successfully created item
+2026-01-19 06:48:29,352 - INFO - [API] Created new item: IndiaReadingLights
+2026-01-19 06:48:29,353 - INFO - [ITEM] Created: IndiaReadingLights (Switch) - Successfully created item
+2026-01-19 06:48:29,353 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:48:29,355 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:48:29,355 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-19 06:48:29,355 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:48:29,368 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-19 06:48:29,371 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-19 06:48:29,371 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-19 06:48:29,374 - INFO - 
+--- Creating 12 Rules ---
+2026-01-19 06:48:29,379 - INFO -   [API] Created new rule: india_Reading_Lights__On_At_Sunset_1
+2026-01-19 06:48:29,380 - INFO - [RULE] Created: india_Reading_Lights__On_At_Sunset_1 (Reading Lights - On At Sunset) - Successfully created rule
+2026-01-19 06:48:29,384 - INFO -   [API] Created new rule: india_Reading_Lights__Off_at_1030pm_2
+2026-01-19 06:48:29,386 - INFO - [RULE] Created: india_Reading_Lights__Off_at_1030pm_2 (Reading Lights - Off at 10:30pm) - Successfully created rule
+2026-01-19 06:48:29,389 - INFO -   [API] Created new rule: garage-door_Garage_Door_Opens_1
+2026-01-19 06:48:29,390 - INFO - [RULE] Created: garage-door_Garage_Door_Opens_1 (Garage Door Opens) - Successfully created rule
+2026-01-19 06:48:29,394 - INFO -   [API] Created new rule: garage-door_Garage_Door_Closes_2
+2026-01-19 06:48:29,395 - INFO - [RULE] Created: garage-door_Garage_Door_Closes_2 (Garage Door Closes) - Successfully created rule
+2026-01-19 06:48:29,398 - INFO -   [API] Created new rule: bedtime_Bathroom_Lights__75_at_8_1
+2026-01-19 06:48:29,399 - INFO - [RULE] Created: bedtime_Bathroom_Lights__75_at_8_1 (Bathroom Lights - 75% at 8) - Successfully created rule
+2026-01-19 06:48:29,403 - INFO -   [API] Created new rule: bedtime_Bathroom_Lights__50_at_9_2
+2026-01-19 06:48:29,410 - INFO - [RULE] Created: bedtime_Bathroom_Lights__50_at_9_2 (Bathroom Lights - 50% at 9) - Successfully created rule
+2026-01-19 06:48:29,417 - INFO -   [API] Created new rule: bedtime_Bathroom_Lights__25_at_10_3
+2026-01-19 06:48:29,418 - INFO - [RULE] Created: bedtime_Bathroom_Lights__25_at_10_3 (Bathroom Lights - 25% at 10) - Successfully created rule
+2026-01-19 06:48:29,422 - INFO -   [API] Created new rule: virtual_Reset_Config_Switch_1
+2026-01-19 06:48:29,423 - INFO - [RULE] Created: virtual_Reset_Config_Switch_1 (Reset Config Switch) - Successfully created rule
+2026-01-19 06:48:29,426 - INFO -   [API] Created new rule: patio_Patio_Illumination__On_At_Sunset_1
+2026-01-19 06:48:29,427 - INFO - [RULE] Created: patio_Patio_Illumination__On_At_Sunset_1 (Patio Illumination - On At Sunset) - Successfully created rule
+2026-01-19 06:48:29,431 - INFO -   [API] Created new rule: patio_Patio_Illumination__Off_At_Midnight_2
+2026-01-19 06:48:29,431 - INFO - [RULE] Created: patio_Patio_Illumination__Off_At_Midnight_2 (Patio Illumination - Off At Midnight) - Successfully created rule
+2026-01-19 06:48:29,435 - INFO -   [API] Created new rule: arden_Reading_Lights__On_At_Sunset_1
+2026-01-19 06:48:29,436 - INFO - [RULE] Created: arden_Reading_Lights__On_At_Sunset_1 (Reading Lights - On At Sunset) - Successfully created rule
+2026-01-19 06:48:29,440 - INFO -   [API] Created new rule: arden_Reading_Lights__Off_at_1030pm_2
+2026-01-19 06:48:29,440 - INFO - [RULE] Created: arden_Reading_Lights__Off_at_1030pm_2 (Reading Lights - Off at 10:30pm) - Successfully created rule
+2026-01-19 06:48:29,441 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:48:29,441 - INFO - Execution completed at 2026-01-19 06:48:29.441287
+2026-01-19 06:48:29,441 - INFO - Total duration: 12.48 seconds
+2026-01-19 06:48:29,444 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:48:29,444 - INFO - Items Created: 7
+2026-01-19 06:48:29,444 - INFO - Items Updated: 0
+2026-01-19 06:48:29,444 - INFO - Rules Created: 12
+2026-01-19 06:48:29,444 - INFO - Rules Skipped: 0
+2026-01-19 06:48:29,444 - INFO - Bindings Installed: 1
+2026-01-19 06:48:29,444 - INFO - Bindings Failed: 0
+2026-01-19 06:48:29,445 - INFO - Bindings Not Installable: 0
+2026-01-19 06:48:29,445 - INFO - Errors: 1
+2026-01-19 06:48:29,445 - INFO - Success Rate: 95.00%
+2026-01-19 06:48:29,445 - INFO - 
+All logs saved to: shared_data/20260119_064816_regex_openhab-configs-master-3
+2026-01-19 06:48:29,447 - INFO - Created completion marker: shared_data/20260119_064816_regex_openhab-configs-master-3/complete.txt

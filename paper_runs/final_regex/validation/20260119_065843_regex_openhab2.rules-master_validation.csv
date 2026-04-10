@@ -1,0 +1,56 @@
+SUMMARY
+App Name,openhab2.rules-master
+Experiment Mode,regex
+Execution Folder,20260119_065843_regex_openhab2.rules-master
+Total Expected,18
+Total Created,33
+Correctly Created,8
+Misconfigured,10
+Missing,0
+Extra,15
+Accuracy (%),44.44
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+UWZ_Message,String,
+DWD_Message,String,
+Washingmachine_OpState,Number,Washingmachine State [%d]
+Washingmachine_PowerUsedCycle,Number,Consumed Power [%d]
+Washingmachine_PowerStart,Number,Start Power [%d]
+Washingmachine_PowerEnd,Number,End Power [%d]
+WeatherAlert,String,Unwetterwarnung [%s]
+WeatherAlert_Message,String,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+DWD_LastUpdate,DateTime,Switch,Type mismatch
+UWZ_AlertActive,Switch,Number,Type mismatch
+WeatherAlert_RAWMessage,String,Number,Type mismatch
+dwd,String,Number,Type mismatch
+WeatherAlert_LastUpdate,DateTime,Number,Type mismatch
+KU_RolladenActive,Switch,Rollershutter,Type mismatch
+WeatherAlertActive,Switch,Number,Type mismatch
+DWD_AlertActive,Switch,Number,Type mismatch
+uwz,String,Number,Type mismatch
+WZ_RolladenActive,Switch,Rollershutter,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+WittenWetter_Current_CurrentConditions,Number,Created
+Flur_Tuer_State,Contact,Created
+AstroSunData_Position_Azimuth,Number,Created
+AstroSunData_Position_Elevation,Number,Created
+WohnzimmerSideboard_Eingeschaltet,Switch,Created
+Bad_Waschmaschine_Energieverbrauch,Number,Created
+Wohnzimmer_RolladeK_Level,Dimmer,Created
+Diele_Dimmer_Level,Dimmer,Created
+Bad_Waschmaschine_Zustand,Switch,Created
+Flur_Briefkasten_Zustand,String,Created
+Bad_Waschmaschine_Power_Aktuell,Number,Created
+Wohnzimmer_RolladeR_Level,Dimmer,Created
+Wohnzimmer_RolladeL_Level,Dimmer,Created
+Kueche_Rollade_Level,Dimmer,Created
+Diele_Tuer_State,Contact,Created

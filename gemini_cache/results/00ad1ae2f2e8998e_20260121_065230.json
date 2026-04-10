@@ -1,0 +1,509 @@
+[
+  {
+    "name": "MS_Humid",
+    "type": "Number",
+    "label": "Multi-Sensor Humidity",
+    "category": "humidity",
+    "tags": [
+      "Measurement",
+      "Humidity"
+    ]
+  },
+  {
+    "name": "BatteryStatus",
+    "type": "Group",
+    "label": "Battery Status Group",
+    "category": "battery",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "TemperatureSensors",
+    "type": "Group",
+    "label": "Temperature Sensors Group",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "MotionSensors",
+    "type": "Group",
+    "label": "Motion Sensors Group",
+    "category": "motion",
+    "tags": [
+      "Status",
+      "Motion"
+    ]
+  },
+  {
+    "name": "ContactSensors",
+    "type": "Group",
+    "label": "Contact Sensors Group",
+    "category": "door",
+    "tags": [
+      "Status",
+      "Contact"
+    ]
+  },
+  {
+    "name": "Health",
+    "type": "String",
+    "label": "Overall Health Status",
+    "category": "health",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "HealthDetails",
+    "type": "String",
+    "label": "Health Details",
+    "category": "text",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "MS_Temp",
+    "type": "Number",
+    "label": "Multi-Sensor Temperature",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "MS_Motion",
+    "type": "Switch",
+    "label": "Multi-Sensor Motion",
+    "category": "motion",
+    "tags": [
+      "Status",
+      "Motion"
+    ]
+  },
+  {
+    "name": "DCH_Kontakt_Lueftungsdauer",
+    "type": "Number",
+    "label": "Ventilation Duration Wohnzimmer",
+    "category": "time",
+    "tags": [
+      "Measurement"
+    ]
+  },
+  {
+    "name": "MS_Motion_LastMovement",
+    "type": "DateTime",
+    "label": "Wohnzimmer Last Movement",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "WohnzimmerHealth",
+    "type": "String",
+    "label": "Wohnzimmer Health Summary",
+    "category": "health",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "WohnzimmerHealth1",
+    "type": "String",
+    "label": "Wohnzimmer Climate Health",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "WohnzimmerHealth2",
+    "type": "String",
+    "label": "Wohnzimmer Update Health",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "WohnzimmerHealth3",
+    "type": "String",
+    "label": "Wohnzimmer Ventilation Health",
+    "category": "fan",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_WT_Kontakt_LastOpen",
+    "type": "DateTime",
+    "label": "Schlafzimmer Last Open",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_WT_Temperatur",
+    "type": "Number",
+    "label": "Schlafzimmer Temperature",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "DCH_WT_Helligkeit",
+    "type": "Number",
+    "label": "Schlafzimmer Brightness",
+    "category": "light",
+    "tags": [
+      "Measurement",
+      "Light"
+    ]
+  },
+  {
+    "name": "DCH_WT_Kontakt_Lueftungsdauer",
+    "type": "Number",
+    "label": "Ventilation Duration Schlafzimmer",
+    "category": "time",
+    "tags": [
+      "Measurement"
+    ]
+  },
+  {
+    "name": "DCH_WT_Battery",
+    "type": "Number",
+    "label": "Schlafzimmer Battery",
+    "category": "battery",
+    "tags": [
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "SchlafzimmerHealth",
+    "type": "String",
+    "label": "Schlafzimmer Health Summary",
+    "category": "health",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "SchlafzimmerHealth1",
+    "type": "String",
+    "label": "Schlafzimmer Climate Health",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "SchlafzimmerHealth2",
+    "type": "String",
+    "label": "Schlafzimmer Update Health",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "SchlafzimmerHealth3",
+    "type": "String",
+    "label": "Schlafzimmer Ventilation Health",
+    "category": "fan",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_KID_Kontakt_LastOpen",
+    "type": "DateTime",
+    "label": "Kinderzimmer Last Open",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_KID_Temperatur",
+    "type": "Number",
+    "label": "Kinderzimmer Temperature",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "DCH_KID_Helligkeit",
+    "type": "Number",
+    "label": "Kinderzimmer Brightness",
+    "category": "light",
+    "tags": [
+      "Measurement",
+      "Light"
+    ]
+  },
+  {
+    "name": "DCH_KID_Kontakt_Lueftungsdauer",
+    "type": "Number",
+    "label": "Ventilation Duration Kinderzimmer",
+    "category": "time",
+    "tags": [
+      "Measurement"
+    ]
+  },
+  {
+    "name": "DCH_KID_Battery",
+    "type": "Number",
+    "label": "Kinderzimmer Battery",
+    "category": "battery",
+    "tags": [
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "KinderzimmerHealth",
+    "type": "String",
+    "label": "Kinderzimmer Health Summary",
+    "category": "health",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "KinderzimmerHealth1",
+    "type": "String",
+    "label": "Kinderzimmer Climate Health",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "KinderzimmerHealth2",
+    "type": "String",
+    "label": "Kinderzimmer Update Health",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "KinderzimmerHealth3",
+    "type": "String",
+    "label": "Kinderzimmer Ventilation Health",
+    "category": "fan",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Kontakt_LastOpen",
+    "type": "DateTime",
+    "label": "Arbeitszimmer Last Open",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Temperatur",
+    "type": "Number",
+    "label": "Arbeitszimmer Temperature",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Helligkeit",
+    "type": "Number",
+    "label": "Arbeitszimmer Brightness",
+    "category": "light",
+    "tags": [
+      "Measurement",
+      "Light"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Kontakt_Lueftungsdauer",
+    "type": "Number",
+    "label": "Ventilation Duration Arbeitszimmer",
+    "category": "time",
+    "tags": [
+      "Measurement"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Battery",
+    "type": "Number",
+    "label": "Arbeitszimmer Battery",
+    "category": "battery",
+    "tags": [
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "ArbeitszimmerHealth",
+    "type": "String",
+    "label": "Arbeitszimmer Health Summary",
+    "category": "health",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "ArbeitszimmerHealth1",
+    "type": "String",
+    "label": "Arbeitszimmer Climate Health",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "ArbeitszimmerHealth2",
+    "type": "String",
+    "label": "Arbeitszimmer Update Health",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "ArbeitszimmerHealth3",
+    "type": "String",
+    "label": "Arbeitszimmer Ventilation Health",
+    "category": "fan",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_BM_Motion_LastMovement",
+    "type": "DateTime",
+    "label": "Flur Last Movement",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_BM_Temperatur",
+    "type": "Number",
+    "label": "Flur Temperature",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "DCH_BM_Helligkeit",
+    "type": "Number",
+    "label": "Flur Brightness",
+    "category": "light",
+    "tags": [
+      "Measurement",
+      "Light"
+    ]
+  },
+  {
+    "name": "DCH_BM_Battery",
+    "type": "Number",
+    "label": "Flur Battery",
+    "category": "battery",
+    "tags": [
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "FlurHealth",
+    "type": "String",
+    "label": "Flur Health Summary",
+    "category": "health",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "FlurHealth1",
+    "type": "String",
+    "label": "Flur Climate Health",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "FlurHealth2",
+    "type": "String",
+    "label": "Flur Update Health",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "Eye_Motion_LastMovement",
+    "type": "DateTime",
+    "label": "Bad Last Movement",
+    "category": "time",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "EyeTemperature",
+    "type": "Number",
+    "label": "Bad Temperature",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "EyeLuminance",
+    "type": "Number",
+    "label": "Bad Luminance",
+    "category": "light",
+    "tags": [
+      "Measurement",
+      "Light"
+    ]
+  },
+  {
+    "name": "EyeBattery",
+    "type": "Number",
+    "label": "Bad Battery",
+    "category": "battery",
+    "tags": [
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "BadHealth",
+    "type": "String",
+    "label": "Bad Health Summary",
+    "category": "health",
+    "tags": [
+      "Status"
+    ]
+  }
+]

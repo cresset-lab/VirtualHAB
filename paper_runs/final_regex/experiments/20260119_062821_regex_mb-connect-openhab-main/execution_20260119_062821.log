@@ -1,0 +1,77 @@
+2026-01-19 06:28:21,481 - INFO - Execution started at 2026-01-19 06:28:21.481730
+2026-01-19 06:28:21,481 - INFO - Output directory: shared_data/20260119_062821_regex_mb-connect-openhab-main
+2026-01-19 06:28:21,482 - INFO - Output directory: shared_data/20260119_062821_regex_mb-connect-openhab-main
+2026-01-19 06:28:21,482 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:28:21,482 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:28:21,486 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:24,489 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:27,581 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:30,644 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:33,664 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:36,707 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:28:36,707 - INFO - Fetched - 6 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:28:36,707 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:28:36,707 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:28:36,707 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:28:36,708 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:28:36,717 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:28:36,717 - INFO - [WARN] No filter specified. Deleting all 8 rules.
+2026-01-19 06:28:36,723 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:28:36,728 - INFO -   [DELETED] Rule: light_Floor_Upstairs_Light_on_5
+2026-01-19 06:28:36,734 - INFO -   [DELETED] Rule: light_Init_Floor_Upstairs_Light_4
+2026-01-19 06:28:36,738 - INFO -   [DELETED] Rule: light_Floor_Upstairs_Light_off_6
+2026-01-19 06:28:36,743 - INFO -   [DELETED] Rule: light_Motion_Sensors_Floor_Upstairs_update_2
+2026-01-19 06:28:36,746 - INFO -   [DELETED] Rule: light_Motion_Sensors_Floor_Upstairs_present_off_3
+2026-01-19 06:28:36,749 - INFO -   [DELETED] Rule: light_lightfloorupstairs_goes_Offline__audio_notification_7
+2026-01-19 06:28:36,753 - INFO -   [DELETED] Rule: light_Motion_Sensors_Floor_Upstairs_present_on_1
+2026-01-19 06:28:36,753 - INFO - Deleted 7 rules, failed 1.
+2026-01-19 06:28:36,753 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:28:36,753 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:28:36,756 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:28:36,756 - INFO - [WARN] No filter specified. Deleting all 6 items.
+2026-01-19 06:28:36,759 - INFO -   [DELETED] Item: Light_Floor_Upstairs_ColorTemperature
+2026-01-19 06:28:36,761 - INFO -   [DELETED] Item: Sensor_Stairs_Upstairs_Presence
+2026-01-19 06:28:36,763 - INFO -   [DELETED] Item: Sensor_Working_Room_Door_Presence
+2026-01-19 06:28:36,765 - INFO -   [DELETED] Item: Light_Floor_Upstairs_Brightness
+2026-01-19 06:28:36,767 - INFO -   [DELETED] Item: Sensor_Floor_Upstairs_Presence
+2026-01-19 06:28:36,769 - INFO -   [DELETED] Item: Upper_Floor_Presence
+2026-01-19 06:28:36,769 - INFO - Deleted 6 items, failed 0.
+2026-01-19 06:28:36,769 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:28:36,769 - INFO - 
+--- No items found in rules dataset ---
+2026-01-19 06:28:36,770 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:28:36,770 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:28:36,770 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:28:36,770 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:28:36,770 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:28:36,770 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:28:36,771 - INFO - 
+--- Creating 1 Rules ---
+2026-01-19 06:28:36,780 - INFO -   [API] Created new rule: mb-connect_Call_mbconnect_python_script_with_data_arg_1
+2026-01-19 06:28:36,780 - INFO - [RULE] Created: mb-connect_Call_mbconnect_python_script_with_data_arg_1 (Call mb-connect python script with --data arg) - Successfully created rule
+2026-01-19 06:28:36,780 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:28:36,780 - INFO - Execution completed at 2026-01-19 06:28:36.780949
+2026-01-19 06:28:36,781 - INFO - Total duration: 15.30 seconds
+2026-01-19 06:28:36,781 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:28:36,781 - INFO - Items Created: 0
+2026-01-19 06:28:36,781 - INFO - Items Updated: 0
+2026-01-19 06:28:36,781 - INFO - Rules Created: 1
+2026-01-19 06:28:36,781 - INFO - Rules Skipped: 0
+2026-01-19 06:28:36,781 - INFO - Bindings Installed: 0
+2026-01-19 06:28:36,781 - INFO - Bindings Failed: 0
+2026-01-19 06:28:36,781 - INFO - Bindings Not Installable: 1
+2026-01-19 06:28:36,781 - INFO - Errors: 1
+2026-01-19 06:28:36,781 - INFO - Success Rate: 50.00%
+2026-01-19 06:28:36,781 - INFO - 
+All logs saved to: shared_data/20260119_062821_regex_mb-connect-openhab-main
+2026-01-19 06:28:36,782 - INFO - Created completion marker: shared_data/20260119_062821_regex_mb-connect-openhab-main/complete.txt

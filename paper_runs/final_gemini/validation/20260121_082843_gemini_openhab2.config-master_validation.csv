@@ -1,0 +1,26 @@
+SUMMARY
+App Name,openhab2.config-master
+Experiment Mode,gemini
+Execution Folder,20260121_082843_gemini_openhab2.config-master
+Total Expected,3
+Total Created,3
+Correctly Created,2
+Misconfigured,1
+Missing,0
+Extra,0
+Accuracy (%),66.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Wz_Light_Brightness,Dimmer,Brightness Stehlampe
+Wz_Light_Scene,Number,Scenes
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Wz_Light_Color,Color,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

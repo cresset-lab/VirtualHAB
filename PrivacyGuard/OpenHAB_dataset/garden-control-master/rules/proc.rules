@@ -1,0 +1,291 @@
+// Description: procedures for updating water level and filling for next irrigation
+// Author: Uwe Janssen
+// Created: 5.9.2019
+// -----------------------------------------------------------------------------
+// History of changes
+// Date       |  Change                                            | Author
+// -----------------------------------------------------------------------------
+// 05.09.2019 | Creation                                           | Janssen
+// 07.09.2019 | Bugfix                                             | Janssen
+// -----------------------------------------------------------------------------
+// import java.util.Map
+
+// -----------------------------------------------------------------------------
+// constants
+// -----------------------------------------------------------------------------
+val String LEVEL_EMPTY = "1"
+val String SCRIPT_DIR="/home/pi/scripts/"
+val MAX_FILL_BARREL_TIME = 180
+val Number RAIN_SENSOR_HTTP_PORT = 8062
+val Number MCU_8266_HTTP_PORT = 8071
+val Number SONOFF_HTTP_PORT = 8066
+val Number GRAFANA_PORT = 8030
+val String OPENHAB_PREFIX = ':8080/basicui/app?sitemap='
+val String GARDEN_CONTROL_SUFFIX = 'garden_control'
+val String OPEN_WEATHER_SUFFIX = 'open_weather'
+val String WAN_ADDRESS_FRITZ = 'xdbu92gos1irkzbd.myfritz.net'
+val Number SOIL_TRESH = 550
+
+// -----------------------------------------------------------------------------
+//  Functions and procedures section
+// -----------------------------------------------------------------------------
+
+
+// -----------------------------------------------------------------------------
+//  Function getEmailText
+// -----------------------------------------------------------------------------
+def getEmailText(){
+  if (wanAddress == NULL) {
+    wanAddress = WAN_ADDRESS_FRITZ
+  }
+  logInfo("getEmailText::","WAN ADDRESS = {} ",wanAddress.state)
+
+   var emailText=" IP = http://'+wanAddress.state.toString+':8080/basicui/app?sitemap=garden_control\n"+
+    "Weather Page = http://'+wanAddress.state.toString+':8080/basicui/app?sitemap=openweather\n"+
+    "Astro Page = http://'+wanAddress.state.toString+':8080/basicui/app?sitemap=astro\n"+
+    "Grafana = http://'+wanAddress.state.toString+':'+'8030' +'/d/5KXuWvZRk/overview?tab=advanced&orgId=1&from=now-6h&to=now&refresh=1h\n"
+    
+  return emailText
+}
+// -----------------------------------------------------------------------------
+//  Function shallIrrigate
+// -----------------------------------------------------------------------------
+
+def shallIrrigate(){
+  // if switch is = ON OR either not raining or coming rain less than defined amount
+  // logDebug("shallIrrigate:","LocalCurrentRainVolume = {}", LocalCurrentRainVolume.state)
+  // logDebug("shallIrrigate:","ForecastRainVolumesGroup = {}", ForecastRainVolumesGroup.state)
+  // logDebug("shallIrrigate::","IgnoreWeatherSwitch = {}", IgnoreWeatherSwitch.state)
+  
+  val isRaining = isRaining_out.state.toString
+  // logDebug("shallIrrigate::","isRaining_out is = {}", isRaining)
+  var float comingRainVal  = ForecastRainVolumesGroup.state
+
+  val Boolean switchStateSetToIgnore  = (IgnoreWeatherSwitch.state == ON)
+  val Boolean NoIrrigationWanted = (NoIrrigationPreset.state == ON)
+    
+  val Number RAIN_TRESHOLD = 3.0
+  val Boolean willNotRain = (comingRainVal < RAIN_TRESHOLD)  
+  val Boolean isNotRaining = (isRaining == "0")
+  
+  var rainAv = RainAverage.state
+  var int hum = 0
+  if (SoilHumTreshold.state == UNDEF || SoilHumTreshold.state == NULL ) {
+    SoilHumTreshold.state = SOIL_TRESH
+  }
+  if ( Hum_Solar1.state == UNDEF || Hum_Solar1.state == NULL) {
+    hum = SoilHumTreshold.state // prevent watering
+    logInfo("shallIrrigate::","Hum_Solar undefined, in order to prevent watering set humidity value to  treshold +1  ( {} )",hum)
+  } else {
+    hum = (Hum_Solar1.state as DecimalType).intValue
+  }
+  logInfo("shallIrrigate::","hum treshold global var = {} , Hum_Solar1 = {} ", SoilHumTreshold, Hum_Solar1)
+
+  
+  val Boolean didNotRain  = (rainAv  < RAIN_TRESHOLD)
+   logInfo("shallIrrigate::","before dryEnough = ...")
+  val Boolean dryEnough = (hum  < (SoilHumTreshold.state as DecimalType))
+   logInfo("shallIrrigate::","after dryEnough =  ...")
+  // logInfo("shallIrrigate::","hum =  {} ",hum)
+  // logInfo("shallIrrigate::","soil hum TRESHOLD = {} ",SoilHumTreshold)
+  logInfo("shallIrrigate::","Soil Humidity( = {} ) < {} = {}", hum, SoilHumTreshold.state, dryEnough)
+
+  val Boolean weatherSuitableForIrrigating  =  (isNotRaining && willNotRain && didNotRain && dryEnough)
+    
+  logInfo("shallIrrigate::","RainAverage( = {} ) < {} = {} ", RainAverage.state, RAIN_TRESHOLD, didNotRain)
+//  logInfo("shallIrrigate::","switchStateSetToIgnore = {} ",switchStateSetToIgnore)
+//  logInfo("shallIrrigate:","isNotRaining = {} ",isNotRaining)
+//  logInfo("shallIrrigate:","didNotRain = {} ",didNotRain)
+  logInfo("shallIrrigate:","weatherSuitableForIrrigating = {} ",weatherSuitableForIrrigating)
+ logInfo("shallIrrigate:","NoIrrigationWanted = {} ",NoIrrigationWanted)
+ 
+    
+  if (!NoIrrigationWanted && (switchStateSetToIgnore || weatherSuitableForIrrigating)) {
+    logInfo("shallIrrigate:","return true")
+    return true
+  }
+  else {
+    logInfo("shallIrrigate:","return false")
+    // turn off no irrigation preset until it is pressed again or next call of this function
+    NoIrrigationPreset.sendCommand(OFF)
+    return false 
+  }
+  
+}
+// -----------------------------------------------------------------------------
+//  Timer onFillTimer
+// -----------------------------------------------------------------------------
+
+def onFillTimer(){
+  FillTimerActive.postUpdate(OFF)
+        logDebug("", "onFillTimer expired")
+        water_on_off.sendCommand("0")
+        Fill_Switch.postUpdate(OFF)
+}
+
+// -----------------------------------------------------------------------------
+//  lambda readLevel>
+// -----------------------------------------------------------------------------
+
+def readLevel(SCRIPT_DIR, powerOff)
+{
+  logDebug("Read level", "readLevel invoked with par = {}",SCRIPT_DIR)
+  GardencontrolPowerSupply.sendCommand(ON) // activate PowerSupply for pump and valve
+  Thread::sleep(2000)
+  var level = executeCommandLine(SCRIPT_DIR+"Level.sh", 6000)
+  logDebug("", "readLevel() result = {}",level)
+  if (powerOff) {
+    GardencontrolPowerSupply.sendCommand(OFF) // deactivate PowerSupply for pump and valve
+  }
+  // return value to caller
+  level.toString
+}
+
+// -----------------------------------------------------------------------------
+//  END Functions & Procedures
+// -----------------------------------------------------------------------------
+
+// -----------------------------------------------------------------------------
+//  Trigger Update Water Level
+// -----------------------------------------------------------------------------
+
+rule "Update Water Level Switch"
+when 
+  Item UpdateLevelSwitch received command
+then 
+  //Thread::sleep(500) // give time to update variables
+  //logDebug("", "Update Water Level Switch: ENTRY, UpdateLevelSwitch = {} ", receivedCommand)
+  // just for test since we do not want to wait for some timer to occur
+  if (receivedCommand == ON) {
+    val willIrrigate = shallIrrigate.apply()
+    logInfo("", "Update Water Level Switch: willIrrigate = {} ",willIrrigate)
+    var level = readLevel.apply(SCRIPT_DIR,  true)
+    //Display_level_out.postUpdate(level) 
+    Level_out.postUpdate(level.toString)
+    StatusText.sendCommand("level = "+level)
+    StatusText.sendCommand("wanAddress = "+wanAddress.state.toString)
+    RainAverage.postUpdate(LocalCurrentRainVolume.averageSince(now.minusDays(1)).toString)
+
+    // logInfo("","TempAverage before update = {} ",TempAverage.state)
+    TempAverage.postUpdate(Temp_Solar1.averageSince(now.minusDays(1)).toString)
+
+    // logInfo("","TempAverage after update  = {} ",TempAverage.state)
+
+    // val float tmpAv = (TempAverage.state as DecimalType).floatValue
+    // logInfo("","TempAverage float value = {} ",tmpAv)
+    // val Boolean wasHot = (tmpAv > 24.0)
+    // logInfo("","TempAverage wasHot last day = {} ",wasHot)
+    val String levelMapFile = "waterLevel.map"
+
+     val levelString = level
+    //logInfo("", "BEFORE sendmail")
+    //sendMail("uwe@janssen-muenchen.de","Water Level = "+level.toString+" ( 0 = FULL, 1 = EMPTY )", getEmailText.apply())
+    //logInfo("", "AFTER sendmail")
+    sendMail("uwe@janssen-muenchen.de","Water Level = "+levelString, getEmailText.apply())
+    //logDebug("", "WanAddress =  {} ",wanAddress)
+  }
+  //logDebug("", "Update Water Level Switch: EXIT")
+end
+
+// -----------------------------------------------------------------------------
+//  Fill barrel for next irrigation
+// -----------------------------------------------------------------------------
+
+rule "Fill barrel FNI"
+  when Item Fill_Switch received command
+  then
+    logDebug("", "FILL barrel FNI: ENTRY received command = " + receivedCommand.toString)
+    var String level = LEVEL_EMPTY
+
+    if(receivedCommand==ON){
+      if (shallIrrigate.apply()){
+        FillTimerActive.postUpdate( ON )
+        while (level == LEVEL_EMPTY && FillTimerActive.state == ON) {
+        GardencontrolPowerSupply.sendCommand(ON) 
+        water_on_off.sendCommand("1")
+        Fill_Switch.postUpdate(OFF)
+        water_on_off.sendCommand("0")
+        }
+      }
+    }
+
+    GardencontrolPowerSupply.sendCommand(OFF) // deactivate PowerSupply for pump and valve
+
+end
+// -----------------------------------------------------------------------------
+//  Irrigation ON
+// -----------------------------------------------------------------------------
+
+rule "Irrigation ON"
+  when
+    //Time cron "0 0/5 * * * ? " // near future test 
+    Time cron "0 00 05 * 5-8 ? " or
+    Time cron "0 00 06 * 4-10 ? " or 
+    Time cron "0 00 18 * 4-10 ? " or
+    Time cron "0 00 19 * 4-8 ? "  
+  then
+    // Irrigate except forecast tells otherwise
+    logDebug("Irrigation ON"," ENTRY, isRaining = " + LocalCurrentRainVolume.state +", rainForeCast 24hrs  = "+ForecastRainVolumesGroup.state)
+    if (shallIrrigate.apply() == true ) {
+      GardencontrolPowerSupply.sendCommand(ON) // activate PowerSupply for pump and valve
+      // trigger fill barrel
+      logInfo("", "Irrigation ON: turn on fill_switch")
+      // tripping the fillswitch serves as a subroutine call here
+      Fill_Switch.sendCommand(ON)
+      Irr_Switch.postUpdate(ON)
+      irr_on_off.sendCommand("1")
+      Irrigating.sendCommand(ON)
+      logInfo("Irrigation ON"," irrigating set to " + Irrigating.state.toString)
+      sendMail("uwe@janssen-muenchen.de",
+      "Bewaesserung", 
+      "Bewaesserung findet statt.\n"+getEmailText.apply()+"Wasserstand: "+Level_out.state.toString)
+    } else {
+      Irr_Switch.postUpdate(OFF)
+      irr_on_off.sendCommand("0")
+      Irrigating.postUpdate(OFF)
+      logInfo("Irrigation ON: NO irrigating , either raining"," ("+LocalCurrentRainVolume.state+", or future rain = "+ForecastRainVolumesGroup.state)
+      sendMail("uwe@janssen-muenchen.de",
+      "Keine Bewaesserung",
+      //getEmailText.apply()+"KEINE Bewaesserung, es regnet oder Regen mit " + ForecastRainVolumesGroup.state + " ist angesagt.\nOder Bodenfeuchte (= "
+      //+ Hum_Solar1.state + ") >= " +SoilHumTreshold.state)
+      getEmailText.apply()+"KEINE Bewaesserung, es regnet oder Regen mit " + ForecastRainVolumesGroup.state + " ist angesagt.\nOder Bodenfeuchte zu hoch, (>750)")
+    }
+end
+
+
+// -----------------------------------------------------------------------------
+//  Irrigation OFF
+// -----------------------------------------------------------------------------
+
+rule "Irrigation OFF"
+  when
+    //Time cron "0 5/10 * * * ? " // near future test 
+    Time cron "0 00 07 * 4-10 ? " or
+    Time cron "0 00 19 * 4,9,10 ? " or
+    Time cron "0 00 20 * 4-8 ? " 
+  then   
+    logDebug("", "Irrigation OFF: ENTRY, Cron event is due, stop irrigation")
+    Irr_Switch.postUpdate(OFF)
+    GardencontrolPowerSupply.sendCommand(OFF) // deactivate PowerSupply for pump and valve
+    irr_on_off.sendCommand("0")
+    Irrigating.postUpdate(OFF)
+
+    var level = readLevel.apply(SCRIPT_DIR, true)
+    val String levelMapFile = "waterLevel.map"
+    val levelString = level
+    
+    sendMail("uwe@janssen-muenchen.de","Bewaesserung", "Bewaesserung: AUS \nWasserstand: "+levelString)
+    logDebug("", "Irrigation OFF: EXIT")
+end
+// -----------------------------------------------------------------------------
+//  WAN Address change
+// -----------------------------------------------------------------------------
+
+rule "WAN Address change"
+  when
+    Item wanAddress changed 
+  then 
+    logInfo("", "WAN Address change: "+getEmailText.apply())
+    sendMail("uwe@janssen-muenchen.de","WAN Address change", "New links available:\n"+getEmailText.apply())
+    logInfo("", "WAN Address change: EXIT")
+end

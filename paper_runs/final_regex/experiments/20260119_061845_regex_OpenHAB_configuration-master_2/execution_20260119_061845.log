@@ -1,0 +1,204 @@
+2026-01-19 06:18:45,143 - INFO - Execution started at 2026-01-19 06:18:45.143853
+2026-01-19 06:18:45,144 - INFO - Output directory: shared_data/20260119_061845_regex_OpenHAB_configuration-master_2
+2026-01-19 06:18:45,144 - INFO - Output directory: shared_data/20260119_061845_regex_OpenHAB_configuration-master_2
+2026-01-19 06:18:45,145 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:18:45,145 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:18:45,147 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:18:48,149 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:18:51,251 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:18:54,322 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:18:57,349 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:18:57,349 - INFO - Fetched - 4 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:18:57,349 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:18:57,349 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:18:57,349 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:18:57,349 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:18:57,361 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:18:57,361 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-19 06:18:57,366 - ERROR - [ERROR] DeleteRule in delete_all_rules for mysensordioder_Color_Bedroom_Dioder_update_2: Status code: 404
+2026-01-19 06:18:57,376 - ERROR - [ERROR] DeleteRule in delete_all_rules for mysensordioder_MySensorID6RGBState_updated_1: Status code: 404
+2026-01-19 06:18:57,382 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:18:57,383 - INFO - Deleted 0 rules, failed 3.
+2026-01-19 06:18:57,383 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:18:57,383 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:18:57,388 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:18:57,388 - INFO - [WARN] No filter specified. Deleting all 4 items.
+2026-01-19 06:18:57,393 - INFO -   [DELETED] Item: Color_Bedroom_Dioder
+2026-01-19 06:18:57,396 - INFO -   [DELETED] Item: MySensorID6DimmerCommand
+2026-01-19 06:18:57,399 - INFO -   [DELETED] Item: MySensorID6RGBState
+2026-01-19 06:18:57,404 - INFO -   [DELETED] Item: MySensorID6RGBCommand
+2026-01-19 06:18:57,404 - INFO - Deleted 4 items, failed 0.
+2026-01-19 06:18:57,404 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:18:57,415 - INFO - 
+--- Creating 46 Items ---
+2026-01-19 06:18:57,418 - ERROR - [ERROR] ItemCreation in create_item_from_builder for gOutletsAll: Failed to create/update {'type': 'Group', 'name': 'gOutletsAll', 'label': 'Virtual: gOutletsAll', 'category': None, 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,421 - ERROR - [ERROR] ItemCreation in create_item_from_builder for gButtons: Failed to create/update {'type': 'Group', 'name': 'gButtons', 'label': 'Virtual: gButtons', 'category': None, 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,423 - ERROR - [ERROR] ItemCreation in create_item_from_builder for TvBedroomTv: Failed to create/update {'type': 'Switch', 'name': 'TvBedroomTv', 'label': 'Virtual: TvBedroomTv', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,425 - ERROR - [ERROR] ItemCreation in create_item_from_builder for LightLivingMainDimmer: Failed to create/update {'type': 'Number', 'name': 'LightLivingMainDimmer', 'label': 'Virtual: LightLivingMainDimmer', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,442 - INFO - [API] Created new item: NightlightBedroomSaturation
+2026-01-19 06:18:57,442 - INFO - [ITEM] Created: NightlightBedroomSaturation (Number) - Successfully created item
+2026-01-19 06:18:57,446 - ERROR - [ERROR] ItemCreation in create_item_from_builder for vNightlightBedroomBrightness: Failed to create/update {'type': 'Dimmer', 'name': 'vNightlightBedroomBrightness', 'label': 'Virtual: vNightlightBedroomBrightness', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,450 - INFO - [API] Created new item: sNobodyhome
+2026-01-19 06:18:57,450 - INFO - [ITEM] Created: sNobodyhome (Number) - Successfully created item
+2026-01-19 06:18:57,454 - INFO - [API] Created new item: DuskEnd
+2026-01-19 06:18:57,454 - INFO - [ITEM] Created: DuskEnd (Number) - Successfully created item
+2026-01-19 06:18:57,459 - INFO - [API] Created new item: LightHallMainSwitch
+2026-01-19 06:18:57,460 - INFO - [ITEM] Created: LightHallMainSwitch (Number) - Successfully created item
+2026-01-19 06:18:57,463 - ERROR - [ERROR] ItemCreation in create_item_from_builder for iPhone1Raw: Failed to create/update {'type': 'String', 'name': 'iPhone1Raw', 'label': 'Virtual: iPhone1Raw', 'category': None, 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,465 - ERROR - [ERROR] ItemCreation in create_item_from_builder for gLightsAll: Failed to create/update {'type': 'Group', 'name': 'gLightsAll', 'label': 'Virtual: gLightsAll', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,468 - ERROR - [ERROR] ItemCreation in create_item_from_builder for HeaterStateAck: Failed to create/update {'type': 'Switch', 'name': 'HeaterStateAck', 'label': 'Virtual: HeaterStateAck', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,471 - ERROR - [ERROR] ItemCreation in create_item_from_builder for TempOut: Failed to create/update {'type': 'Number', 'name': 'TempOut', 'label': 'Virtual: TempOut', 'category': 'temperature', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:18:57,476 - INFO - [API] Created new item: HeaterTemp
+2026-01-19 06:18:57,478 - INFO - [ITEM] Created: HeaterTemp (Switch) - Successfully created item
+2026-01-19 06:18:57,486 - INFO - [API] Created new item: vNightlightBedroomKelvin
+2026-01-19 06:18:57,487 - INFO - [ITEM] Created: vNightlightBedroomKelvin (Number) - Successfully created item
+2026-01-19 06:18:57,492 - INFO - [API] Created new item: NightlightBedroomColor
+2026-01-19 06:18:57,493 - INFO - [ITEM] Created: NightlightBedroomColor (Number) - Successfully created item
+2026-01-19 06:18:57,503 - INFO - [API] Created new item: vNightlightBedroomSaturation
+2026-01-19 06:18:57,504 - INFO - [ITEM] Created: vNightlightBedroomSaturation (Number) - Successfully created item
+2026-01-19 06:18:57,510 - INFO - [API] Created new item: LightLivingMainLevel
+2026-01-19 06:18:57,511 - INFO - [ITEM] Created: LightLivingMainLevel (Switch) - Successfully created item
+2026-01-19 06:18:57,515 - INFO - [API] Created new item: LightBedroomMainDimmer
+2026-01-19 06:18:57,516 - INFO - [ITEM] Created: LightBedroomMainDimmer (Number) - Successfully created item
+2026-01-19 06:18:57,522 - INFO - [API] Created new item: HeaterState
+2026-01-19 06:18:57,523 - INFO - [ITEM] Created: HeaterState (Number) - Successfully created item
+2026-01-19 06:18:57,527 - INFO - [API] Created new item: selHeater
+2026-01-19 06:18:57,528 - INFO - [ITEM] Created: selHeater (Switch) - Successfully created item
+2026-01-19 06:18:57,532 - INFO - [API] Created new item: LightBedroomMainLevel
+2026-01-19 06:18:57,534 - INFO - [ITEM] Created: LightBedroomMainLevel (Switch) - Successfully created item
+2026-01-19 06:18:57,537 - INFO - [API] Created new item: sLightsLiving
+2026-01-19 06:18:57,538 - INFO - [ITEM] Created: sLightsLiving (Switch) - Successfully created item
+2026-01-19 06:18:57,542 - INFO - [API] Created new item: LightBedroomMain
+2026-01-19 06:18:57,542 - INFO - [ITEM] Created: LightBedroomMain (Number) - Successfully created item
+2026-01-19 06:18:57,546 - INFO - [API] Created new item: DawnStart
+2026-01-19 06:18:57,547 - INFO - [ITEM] Created: DawnStart (Number) - Successfully created item
+2026-01-19 06:18:57,550 - INFO - [API] Created new item: sLightsAll
+2026-01-19 06:18:57,551 - INFO - [ITEM] Created: sLightsAll (Number) - Successfully created item
+2026-01-19 06:18:57,557 - INFO - [API] Created new item: sLights
+2026-01-19 06:18:57,557 - INFO - [ITEM] Created: sLights (Switch) - Successfully created item
+2026-01-19 06:18:57,562 - INFO - [API] Created new item: YandexTraffic
+2026-01-19 06:18:57,562 - INFO - [ITEM] Created: YandexTraffic (Number) - Successfully created item
+2026-01-19 06:18:57,566 - INFO - [API] Created new item: item
+2026-01-19 06:18:57,567 - INFO - [ITEM] Created: item (Switch) - Successfully created item
+2026-01-19 06:18:57,570 - INFO - [API] Created new item: sLightsBedroom
+2026-01-19 06:18:57,573 - INFO - [ITEM] Created: sLightsBedroom (Switch) - Successfully created item
+2026-01-19 06:18:57,578 - INFO - [API] Created new item: LightHallMainDimmer
+2026-01-19 06:18:57,579 - INFO - [ITEM] Created: LightHallMainDimmer (Dimmer) - Successfully created item
+2026-01-19 06:18:57,583 - INFO - [API] Created new item: iPhone1Longitude
+2026-01-19 06:18:57,583 - INFO - [ITEM] Created: iPhone1Longitude (Switch) - Successfully created item
+2026-01-19 06:18:57,587 - INFO - [API] Created new item: iPhone1Latitude
+2026-01-19 06:18:57,588 - INFO - [ITEM] Created: iPhone1Latitude (Switch) - Successfully created item
+2026-01-19 06:18:57,591 - INFO - [API] Created new item: LightHallMainLevel
+2026-01-19 06:18:57,591 - INFO - [ITEM] Created: LightHallMainLevel (Switch) - Successfully created item
+2026-01-19 06:18:57,594 - INFO - [API] Created new item: TvBedroomSource
+2026-01-19 06:18:57,596 - INFO - [ITEM] Created: TvBedroomSource (Switch) - Successfully created item
+2026-01-19 06:18:57,602 - INFO - [API] Created new item: NightlightBedroomHue
+2026-01-19 06:18:57,603 - INFO - [ITEM] Created: NightlightBedroomHue (Number) - Successfully created item
+2026-01-19 06:18:57,611 - INFO - [API] Created new item: Illuminance
+2026-01-19 06:18:57,613 - INFO - [ITEM] Created: Illuminance (Number) - Successfully created item
+2026-01-19 06:18:57,618 - INFO - [API] Created new item: sLightsHall
+2026-01-19 06:18:57,619 - INFO - [ITEM] Created: sLightsHall (Switch) - Successfully created item
+2026-01-19 06:18:57,628 - INFO - [API] Created new item: iPhone1Accuracy
+2026-01-19 06:18:57,630 - INFO - [ITEM] Created: iPhone1Accuracy (Switch) - Successfully created item
+2026-01-19 06:18:57,636 - INFO - [API] Created new item: NightlightBedroomBrightness
+2026-01-19 06:18:57,640 - INFO - [ITEM] Created: NightlightBedroomBrightness (Number) - Successfully created item
+2026-01-19 06:18:57,646 - INFO - [API] Created new item: SensorHallMotion
+2026-01-19 06:18:57,648 - INFO - [ITEM] Created: SensorHallMotion (Switch) - Successfully created item
+2026-01-19 06:18:57,653 - INFO - [API] Created new item: TvBedroomHdmi
+2026-01-19 06:18:57,655 - INFO - [ITEM] Created: TvBedroomHdmi (Switch) - Successfully created item
+2026-01-19 06:18:57,661 - INFO - [API] Created new item: vNightlightBedroomHue
+2026-01-19 06:18:57,663 - INFO - [ITEM] Created: vNightlightBedroomHue (Number) - Successfully created item
+2026-01-19 06:18:57,667 - INFO - [API] Created new item: iPhone1Battery
+2026-01-19 06:18:57,669 - INFO - [ITEM] Created: iPhone1Battery (Number) - Successfully created item
+2026-01-19 06:18:57,674 - INFO - [API] Created new item: sLightsHallMainHold
+2026-01-19 06:18:57,675 - INFO - [ITEM] Created: sLightsHallMainHold (Switch) - Successfully created item
+2026-01-19 06:18:57,680 - INFO - [API] Created new item: NightlightBedroomKelvin
+2026-01-19 06:18:57,683 - INFO - [ITEM] Created: NightlightBedroomKelvin (Number) - Successfully created item
+2026-01-19 06:18:57,684 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:18:57,693 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:18:57,693 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:18:57,693 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:18:57,694 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:18:57,695 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:18:57,701 - INFO - 
+--- Creating 27 Rules ---
+2026-01-19 06:18:57,707 - INFO -   [API] Created new rule: nightlight___1
+2026-01-19 06:18:57,712 - INFO - [RULE] Created: nightlight___1 (Ночник Цвет) - Successfully created rule
+2026-01-19 06:18:57,718 - INFO -   [API] Created new rule: nightlight____2
+2026-01-19 06:18:57,723 - INFO - [RULE] Created: nightlight____2 (Ночник Белый Температура) - Successfully created rule
+2026-01-19 06:18:57,729 - INFO -   [API] Created new rule: nightlight___3
+2026-01-19 06:18:57,731 - INFO - [RULE] Created: nightlight___3 (Ночник Яркость) - Successfully created rule
+2026-01-19 06:18:57,735 - INFO -   [API] Created new rule: nightlight___4
+2026-01-19 06:18:57,735 - INFO - [RULE] Created: nightlight___4 (Ночник Насыщеность) - Successfully created rule
+2026-01-19 06:18:57,739 - INFO -   [API] Created new rule: nightlight___5
+2026-01-19 06:18:57,741 - INFO - [RULE] Created: nightlight___5 (Ночник Тон) - Successfully created rule
+2026-01-19 06:18:57,745 - INFO -   [API] Created new rule: dimmers____1
+2026-01-19 06:18:57,746 - INFO - [RULE] Created: dimmers____1 (Диммер в коридоре) - Successfully created rule
+2026-01-19 06:18:57,752 - INFO -   [API] Created new rule: dimmers______2
+2026-01-19 06:18:57,753 - INFO - [RULE] Created: dimmers______2 (Диммер из веба в зале) - Successfully created rule
+2026-01-19 06:18:57,759 - INFO -   [API] Created new rule: dimmers______3
+2026-01-19 06:18:57,760 - INFO - [RULE] Created: dimmers______3 (Диммер из веба в спальне) - Successfully created rule
+2026-01-19 06:18:57,765 - INFO -   [API] Created new rule: test_iPhone__1
+2026-01-19 06:18:57,766 - INFO - [RULE] Created: test_iPhone__1 (iPhone Влад) - Successfully created rule
+2026-01-19 06:18:57,770 - INFO -   [API] Created new rule: default_____1
+2026-01-19 06:18:57,779 - INFO - [RULE] Created: default_____1 (Погода и пробки утром) - Successfully created rule
+2026-01-19 06:18:57,787 - INFO -   [API] Created new rule: default_SamsungTV___2
+2026-01-19 06:18:57,788 - INFO - [RULE] Created: default_SamsungTV___2 (SamsungTV выбор источника) - Successfully created rule
+2026-01-19 06:18:57,801 - INFO -   [API] Created new rule: buttons_FindMyiPhone_state_1
+2026-01-19 06:18:57,802 - INFO - [RULE] Created: buttons_FindMyiPhone_state_1 (FindMyiPhone state) - Successfully created rule
+2026-01-19 06:18:57,813 - INFO -   [API] Created new rule: scenes_____1
+2026-01-19 06:18:57,816 - INFO - [RULE] Created: scenes_____1 (Сцены света в доме) - Successfully created rule
+2026-01-19 06:18:57,829 - INFO -   [API] Created new rule: scenes_____2
+2026-01-19 06:18:57,833 - INFO - [RULE] Created: scenes_____2 (Сцены света в зале) - Successfully created rule
+2026-01-19 06:18:57,840 - INFO -   [API] Created new rule: scenes_____3
+2026-01-19 06:18:57,848 - INFO - [RULE] Created: scenes_____3 (Сцены света в спальне) - Successfully created rule
+2026-01-19 06:18:57,853 - INFO -   [API] Created new rule: scenes_____4
+2026-01-19 06:18:57,855 - INFO - [RULE] Created: scenes_____4 (Сцены света в коридоре) - Successfully created rule
+2026-01-19 06:18:57,860 - INFO -   [API] Created new rule: scenes________5
+2026-01-19 06:18:57,861 - INFO - [RULE] Created: scenes________5 (Освещение в доме от света на улице) - Successfully created rule
+2026-01-19 06:18:57,866 - INFO -   [API] Created new rule: scenes____6
+2026-01-19 06:18:57,869 - INFO - [RULE] Created: scenes____6 (Никого нет дома) - Successfully created rule
+2026-01-19 06:18:57,873 - INFO -   [API] Created new rule: scenes______7
+2026-01-19 06:18:57,876 - INFO - [RULE] Created: scenes______7 (Никого нет дома через выключатель) - Successfully created rule
+2026-01-19 06:18:57,881 - INFO -   [API] Created new rule: lights_Dimmed_Light_1
+2026-01-19 06:18:57,881 - INFO - [RULE] Created: lights_Dimmed_Light_1 (Dimmed Light) - Successfully created rule
+2026-01-19 06:18:57,886 - INFO -   [API] Created new rule: lights_______2
+2026-01-19 06:18:57,887 - INFO - [RULE] Created: lights_______2 (Обновление уровня общего света в спальне) - Successfully created rule
+2026-01-19 06:18:57,892 - INFO -   [API] Created new rule: timer_____1
+2026-01-19 06:18:57,893 - INFO - [RULE] Created: timer_____1 (Тамймеры начиная с восхода) - Successfully created rule
+2026-01-19 06:18:57,897 - INFO -   [API] Created new rule: media_SamsungTV___1
+2026-01-19 06:18:57,897 - INFO - [RULE] Created: media_SamsungTV___1 (SamsungTV выбор источника) - Successfully created rule
+2026-01-19 06:18:57,901 - INFO -   [API] Created new rule: motion_hall_______1
+2026-01-19 06:18:57,902 - INFO - [RULE] Created: motion_hall_______1 (Свет в коридоре по датчику движения) - Successfully created rule
+2026-01-19 06:18:57,907 - INFO -   [API] Created new rule: heating___1
+2026-01-19 06:18:57,908 - INFO - [RULE] Created: heating___1 (Температура обогревателя) - Successfully created rule
+2026-01-19 06:18:57,911 - INFO -   [API] Created new rule: notification_____1
+2026-01-19 06:18:57,914 - INFO - [RULE] Created: notification_____1 (Погода и пробки утром) - Successfully created rule
+2026-01-19 06:18:57,919 - INFO -   [API] Created new rule: ack_mqtt_ack_state_heater102_1
+2026-01-19 06:18:57,920 - INFO - [RULE] Created: ack_mqtt_ack_state_heater102_1 (ack state heater102) - Successfully created rule
+2026-01-19 06:18:57,920 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:18:57,920 - INFO - Execution completed at 2026-01-19 06:18:57.920663
+2026-01-19 06:18:57,921 - INFO - Total duration: 12.78 seconds
+2026-01-19 06:18:57,921 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:18:57,921 - INFO - Items Created: 37
+2026-01-19 06:18:57,921 - INFO - Items Updated: 0
+2026-01-19 06:18:57,921 - INFO - Rules Created: 27
+2026-01-19 06:18:57,921 - INFO - Rules Skipped: 0
+2026-01-19 06:18:57,921 - INFO - Bindings Installed: 0
+2026-01-19 06:18:57,921 - INFO - Bindings Failed: 0
+2026-01-19 06:18:57,921 - INFO - Bindings Not Installable: 1
+2026-01-19 06:18:57,921 - INFO - Errors: 12
+2026-01-19 06:18:57,921 - INFO - Success Rate: 81.54%
+2026-01-19 06:18:57,921 - INFO - 
+All logs saved to: shared_data/20260119_061845_regex_OpenHAB_configuration-master_2
+2026-01-19 06:18:57,922 - INFO - Created completion marker: shared_data/20260119_061845_regex_OpenHAB_configuration-master_2/complete.txt

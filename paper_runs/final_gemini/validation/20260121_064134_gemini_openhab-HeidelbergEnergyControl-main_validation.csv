@@ -1,0 +1,40 @@
+SUMMARY
+App Name,openhab-HeidelbergEnergyControl-main
+Experiment Mode,gemini
+Execution Folder,20260121_064134_gemini_openhab-HeidelbergEnergyControl-main
+Total Expected,15
+Total Created,17
+Correctly Created,15
+Misconfigured,0
+Missing,0
+Extra,2
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+WBVorne_MaximumCurrent,Number,Maximale Ladeleistung
+WBGarage_FailsafeCurrent,Number:ElectricCurrent,Failsafe Strom [JS(by10.js):%f]
+WBVorne_ChargingState,Number,Lade Status: [MAP(wallbox.map):%s]
+WBGarage_SavedCurrent_Hold,Number,Maximale Ladeleistung
+WBGarage_MaximumCurrent,Number,Maximale Ladeleistung
+WBGarage_MaximumCurrent_UI,Number,Maximale Ladeleistung
+WBVorne_EnergySinceInstallationHigh,Number,Energie seit Installation HighByte
+WBGarage_EnergySinceInstallationLow,Number,Energie seit Installation LowByte
+WBVorne_SavedCurrent_Hold,Number,Maximale Ladeleistung
+WBVorne_EnergySinceInstallation,Number:Energy,Energie seit Installation [%d Wh]
+WBGarage_EnergySinceInstallationHigh,Number,Energie seit Installation HighByte
+WBVorne_MaximumCurrent_UI,Number,Maximale Ladeleistung
+WBGarage_ChargingState,Number,Lade Status: [MAP(wallbox.map):%s]
+WBGarage_EnergySinceInstallation,Number:Energy,Energie seit Installation [%d Wh]
+WBVorne_EnergySinceInstallationLow,Number,Energie seit Installation LowByte
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+WBVorne_FailsafeCurrent,Number,Created
+TeslaModel3_Geofence,String,Created

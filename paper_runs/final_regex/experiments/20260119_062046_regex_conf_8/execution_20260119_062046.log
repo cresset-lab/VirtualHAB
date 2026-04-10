@@ -1,0 +1,116 @@
+2026-01-19 06:20:46,499 - INFO - Execution started at 2026-01-19 06:20:46.499486
+2026-01-19 06:20:46,499 - INFO - Output directory: shared_data/20260119_062046_regex_conf_8
+2026-01-19 06:20:46,499 - INFO - Output directory: shared_data/20260119_062046_regex_conf_8
+2026-01-19 06:20:46,500 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:20:46,500 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:20:46,502 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:49,505 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:52,605 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:55,660 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:58,699 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:20:58,700 - INFO - Fetched - 2 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:20:58,700 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:20:58,700 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:20:58,701 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:20:58,701 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:20:58,712 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:20:58,713 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-19 06:20:58,724 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:20:58,731 - INFO -   [DELETED] Rule: tf_percentdimmerdecrease_2
+2026-01-19 06:20:58,740 - INFO -   [DELETED] Rule: tf_percentdimmer_1
+2026-01-19 06:20:58,740 - INFO - Deleted 2 rules, failed 1.
+2026-01-19 06:20:58,741 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:20:58,742 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:20:58,750 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:20:58,751 - INFO - [WARN] No filter specified. Deleting all 2 items.
+2026-01-19 06:20:58,756 - INFO -   [DELETED] Item: RULEDIMMER
+2026-01-19 06:20:58,760 - INFO -   [DELETED] Item: DIMMERPERCENT
+2026-01-19 06:20:58,760 - INFO - Deleted 2 items, failed 0.
+2026-01-19 06:20:58,760 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:20:58,769 - INFO - 
+--- Creating 17 Items ---
+2026-01-19 06:20:58,791 - INFO - [API] Created new item: Light_Deco
+2026-01-19 06:20:58,793 - INFO - [ITEM] Created: Light_Deco (Switch) - Successfully created item
+2026-01-19 06:20:58,798 - INFO - [API] Created new item: Router
+2026-01-19 06:20:58,799 - INFO - [ITEM] Created: Router (Switch) - Successfully created item
+2026-01-19 06:20:58,805 - INFO - [API] Created new item: switch_living_living
+2026-01-19 06:20:58,806 - INFO - [ITEM] Created: switch_living_living (Number) - Successfully created item
+2026-01-19 06:20:58,810 - INFO - [API] Created new item: awake
+2026-01-19 06:20:58,811 - INFO - [ITEM] Created: awake (Switch) - Successfully created item
+2026-01-19 06:20:58,815 - INFO - [API] Created new item: Floor_Lamp
+2026-01-19 06:20:58,816 - INFO - [ITEM] Created: Floor_Lamp (Switch) - Successfully created item
+2026-01-19 06:20:58,821 - INFO - [API] Created new item: SDB_Switch
+2026-01-19 06:20:58,821 - INFO - [ITEM] Created: SDB_Switch (Number) - Successfully created item
+2026-01-19 06:20:58,826 - INFO - [API] Created new item: switch_living_dining
+2026-01-19 06:20:58,829 - INFO - [ITEM] Created: switch_living_dining (Number) - Successfully created item
+2026-01-19 06:20:58,834 - INFO - [API] Created new item: OnlyWhenPresent
+2026-01-19 06:20:58,835 - INFO - [ITEM] Created: OnlyWhenPresent (Switch) - Successfully created item
+2026-01-19 06:20:58,840 - INFO - [API] Created new item: Ampli
+2026-01-19 06:20:58,841 - INFO - [ITEM] Created: Ampli (Switch) - Successfully created item
+2026-01-19 06:20:58,854 - INFO - [API] Created new item: daylight
+2026-01-19 06:20:58,858 - INFO - [ITEM] Created: daylight (Number) - Successfully created item
+2026-01-19 06:20:58,863 - INFO - [API] Created new item: heater
+2026-01-19 06:20:58,867 - INFO - [ITEM] Created: heater (Switch) - Successfully created item
+2026-01-19 06:20:58,877 - INFO - [API] Created new item: someone_in
+2026-01-19 06:20:58,878 - INFO - [ITEM] Created: someone_in (Switch) - Successfully created item
+2026-01-19 06:20:58,883 - INFO - [API] Created new item: TV_Cons
+2026-01-19 06:20:58,886 - INFO - [ITEM] Created: TV_Cons (Number) - Successfully created item
+2026-01-19 06:20:58,891 - INFO - [API] Created new item: Light_Living
+2026-01-19 06:20:58,894 - INFO - [ITEM] Created: Light_Living (Number) - Successfully created item
+2026-01-19 06:20:58,898 - INFO - [API] Created new item: Light_Dining
+2026-01-19 06:20:58,900 - INFO - [ITEM] Created: Light_Dining (Switch) - Successfully created item
+2026-01-19 06:20:58,906 - INFO - [API] Created new item: general
+2026-01-19 06:20:58,909 - INFO - [ITEM] Created: general (Number) - Successfully created item
+2026-01-19 06:20:58,915 - INFO - [API] Created new item: TV_Switch
+2026-01-19 06:20:58,916 - INFO - [ITEM] Created: TV_Switch (Switch) - Successfully created item
+2026-01-19 06:20:58,916 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:20:58,918 - INFO - No bindings found in rules dataset
+2026-01-19 06:20:58,920 - INFO - 
+--- Creating 11 Rules ---
+2026-01-19 06:20:58,926 - INFO -   [API] Created new rule: general_link_general_with_in_and_awake_1
+2026-01-19 06:20:58,926 - INFO - [RULE] Created: general_link_general_with_in_and_awake_1 (link general with in and awake) - Successfully created rule
+2026-01-19 06:20:58,931 - INFO -   [API] Created new rule: general_link_general_with_in_and_awake_OFF_2
+2026-01-19 06:20:58,932 - INFO - [RULE] Created: general_link_general_with_in_and_awake_OFF_2 (link general with in and awake OFF) - Successfully created rule
+2026-01-19 06:20:58,936 - INFO -   [API] Created new rule: heater_start_morning_open_heater_every_work_day_1
+2026-01-19 06:20:58,937 - INFO - [RULE] Created: heater_start_morning_open_heater_every_work_day_1 (open heater every work day) - Successfully created rule
+2026-01-19 06:20:58,940 - INFO -   [API] Created new rule: ampli_automatically_turn_on_and_off_ampli_1
+2026-01-19 06:20:58,940 - INFO - [RULE] Created: ampli_automatically_turn_on_and_off_ampli_1 (automatically turn on and off ampli) - Successfully created rule
+2026-01-19 06:20:58,947 - INFO -   [API] Created new rule: link_living_lamps_link_living_room_roof_lamp_and_floor_lamp__1
+2026-01-19 06:20:58,950 - INFO - [RULE] Created: link_living_lamps_link_living_room_roof_lamp_and_floor_lamp__1 (link living room roof lamp and floor lamp ) - Successfully created rule
+2026-01-19 06:20:58,954 - INFO -   [API] Created new rule: demo_automatically_turn_off_blanket_1
+2026-01-19 06:20:58,955 - INFO - [RULE] Created: demo_automatically_turn_off_blanket_1 (automatically turn off blanket) - Successfully created rule
+2026-01-19 06:20:58,959 - INFO -   [API] Created new rule: router_restart_restart_router_after_10_seconds_1
+2026-01-19 06:20:58,959 - INFO - [RULE] Created: router_restart_restart_router_after_10_seconds_1 (restart router after 10 seconds) - Successfully created rule
+2026-01-19 06:20:58,963 - INFO -   [API] Created new rule: switch_lights_living_control_light_living_1
+2026-01-19 06:20:58,966 - INFO - [RULE] Created: switch_lights_living_control_light_living_1 (control light living) - Successfully created rule
+2026-01-19 06:20:58,969 - INFO -   [API] Created new rule: switch_lights_living_control_light_dining_2
+2026-01-19 06:20:58,970 - INFO - [RULE] Created: switch_lights_living_control_light_dining_2 (control light dining) - Successfully created rule
+2026-01-19 06:20:58,974 - INFO -   [API] Created new rule: heater_stop_stop_heater_after_x_min_1
+2026-01-19 06:20:58,975 - INFO - [RULE] Created: heater_stop_stop_heater_after_x_min_1 (stop heater after x min) - Successfully created rule
+2026-01-19 06:20:58,980 - INFO -   [API] Created new rule: autoLight_auto_light_at_coming_home_or_sun_out_1
+2026-01-19 06:20:58,981 - INFO - [RULE] Created: autoLight_auto_light_at_coming_home_or_sun_out_1 (auto light at coming home or sun out) - Successfully created rule
+2026-01-19 06:20:58,981 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:20:58,981 - INFO - Execution completed at 2026-01-19 06:20:58.981821
+2026-01-19 06:20:58,982 - INFO - Total duration: 12.48 seconds
+2026-01-19 06:20:58,982 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:20:58,983 - INFO - Items Created: 17
+2026-01-19 06:20:58,983 - INFO - Items Updated: 0
+2026-01-19 06:20:58,983 - INFO - Rules Created: 11
+2026-01-19 06:20:58,983 - INFO - Rules Skipped: 0
+2026-01-19 06:20:58,983 - INFO - Bindings Installed: 0
+2026-01-19 06:20:58,983 - INFO - Bindings Failed: 0
+2026-01-19 06:20:58,983 - INFO - Bindings Not Installable: 0
+2026-01-19 06:20:58,983 - INFO - Errors: 1
+2026-01-19 06:20:58,983 - INFO - Success Rate: 96.43%
+2026-01-19 06:20:58,983 - INFO - 
+All logs saved to: shared_data/20260119_062046_regex_conf_8
+2026-01-19 06:20:58,984 - INFO - Created completion marker: shared_data/20260119_062046_regex_conf_8/complete.txt

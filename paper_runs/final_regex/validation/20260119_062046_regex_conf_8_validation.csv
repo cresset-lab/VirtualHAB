@@ -1,0 +1,40 @@
+SUMMARY
+App Name,conf_8
+Experiment Mode,regex
+Execution Folder,20260119_062046_regex_conf_8
+Total Expected,15
+Total Created,17
+Correctly Created,9
+Misconfigured,6
+Missing,0
+Extra,2
+Accuracy (%),60.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+heater,Switch,
+Floor_Lamp,Switch,Floor Lamp
+awake,Switch,
+Light_Deco,Switch,Deco
+someone_in,Switch,
+Router,Switch,
+Light_Dining,Switch,Dining
+Ampli,Switch,Ampli
+TV_Cons,Number,TV power [%.1f W]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+switch_living_dining,Switch,Number,Type mismatch
+switch_living_living,Switch,Number,Type mismatch
+SDB_Switch,Contact,Number,Type mismatch
+Light_Living,Switch,Number,Type mismatch
+OnlyWhenPresent,Group,Switch,Type mismatch
+general,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+daylight,Number,Created
+TV_Switch,Switch,Created

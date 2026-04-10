@@ -1,0 +1,42 @@
+import org.openhab.core.library.types.*
+import org.openhab.core.persistence.*
+import org.openhab.model.script.actions.*
+ 
+
+rule "Диммер в коридоре"
+        when
+		Item LightHallMainDimmer received command
+        then
+		if (LightHallMainDimmer.state > 0) {
+			postUpdate(LightHallMainSwitch, ON)
+		} else {
+			postUpdate(LightHallMainSwitch, OFF)
+		} 				
+		postUpdate(LightHallMainLevel, LightHallMainDimmer.state)
+	end
+
+rule "Диммер из веба в зале"
+        when
+                Item LightLivingMainDimmer received command
+        then
+                var Number percent = 0
+                percent = LightLivingMainDimmer.state as DecimalType
+                if(receivedCommand==INCREASE) percent = percent + 5
+                if(receivedCommand==DECREASE) percent = percent - 5
+                if(percent<0)   percent = 0
+                if(percent>100) percent = 100
+                postUpdate(LightLivingMainDimmer, percent)
+end
+
+rule "Диммер из веба в спальне"
+        when
+                Item LightBedroomMainDimmer received command
+        then
+                var Number percent = 0
+                percent = LightBedroomMainDimmer.state as DecimalType
+                if(receivedCommand==INCREASE) percent = percent + 5
+                if(receivedCommand==DECREASE) percent = percent - 5
+                if(percent<0)   percent = 0
+                if(percent>100) percent = 100
+                postUpdate(LightBedroomMainDimmer, percent)
+end

@@ -1,0 +1,36 @@
+Group	gReceiverDenonAVR	"Denon AV-Receiver" <receiver>  (Wohnzimmer)    ["Receiver"] {
+    widget="oh-label-card" [
+        item="denon_avr_power",
+        footer="Wohnzimmer",
+        icon="oh:receiver",
+        title="AV-Receiver",
+        action="group"
+    ],
+    listWidget="oh-label-item" [
+        subtitle="Wohnzimmer",
+        title="AV-Receiver",
+        item="denon_avr_power",
+        icon="oh:receiver",
+        action="toggle",
+        actionItem="denon_avr_power",
+        actionCommand="ON",
+        actionCommandAlt="OFF"
+    ],
+    cellWidget="oh-label-cell" [
+        item="denon_avr_power",
+        footer="='Input: '+items.denon_avr_input.state",
+        subtitle="Wohnzimmer",
+        icon="oh:receiver",
+        action="group",
+        title="AV-Receiver",
+        actionGroupPopupItem="gReceiverDenonAVR",
+        expandable=false,
+        color="green",
+        on="=items.denon_avr_power.state === 'ON'"
+    ]
+}
+Switch  denon_avr_power  "AVR Power"   <switch>     (gReceiverDenonAVR,SwitchesOffInAlertMode)  ["Switch", "Power"]  {channel="denonmarantz:avr:0006784cbb76:general#power"}
+Dimmer  denon_avr_volume  "Volume"   <soundvolume>  (gReceiverDenonAVR)  ["Control","SoundVolume"] {channel="denonmarantz:avr:0006784cbb76:mainZone#volume"}
+String  denon_avr_input "Input [%s]"    (gReceiverDenonAVR) ["Setpoint"]  {channel="denonmarantz:avr:0006784cbb76:mainZone#input" }
+Switch  denon_avr_mute  "Mute"   <mute> (gReceiverDenonAVR) ["Switch"]  {channel="denonmarantz:avr:0006784cbb76:mainZone#mute"}
+String  denon_avr_command  "Command [%s]"   (gReceiverDenonAVR) ["Control"]  {channel="denonmarantz:avr:0006784cbb76:general#command"}

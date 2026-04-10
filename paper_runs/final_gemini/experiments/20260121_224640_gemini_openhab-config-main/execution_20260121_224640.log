@@ -1,0 +1,879 @@
+2026-01-21 22:46:40,843 - INFO - Execution started at 2026-01-21 22:46:40.843115
+2026-01-21 22:46:40,843 - INFO - Output directory: shared_data/20260121_224640_gemini_openhab-config-main
+2026-01-21 22:46:40,843 - INFO - Output directory: shared_data/20260121_224640_gemini_openhab-config-main
+2026-01-21 22:46:40,843 - INFO - === Experiment Configuration ===
+2026-01-21 22:46:40,843 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 22:46:40,843 - INFO - USE_GEMINI: True
+2026-01-21 22:46:40,843 - INFO - ================================
+2026-01-21 22:46:40,843 - INFO - Waiting for OpenHAB to start...
+2026-01-21 22:46:40,844 - INFO - Waiting for OpenHAB to start...
+2026-01-21 22:46:40,845 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:46:43,859 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:46:46,862 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:46:49,946 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:46:52,957 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:46:56,020 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:46:56,023 - INFO - Fetched - 245 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 22:46:56,023 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 22:46:56,023 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 22:46:56,024 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 22:46:56,024 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 22:46:56,039 - INFO - [API] Fetched all rules successfully.
+2026-01-21 22:46:56,039 - INFO - [WARN] No filter specified. Deleting all 72 rules.
+2026-01-21 22:46:56,048 - INFO -   [DELETED] Rule: motion_toilet_Aanrecht_motion_trigger_9
+2026-01-21 22:46:56,052 - INFO -   [DELETED] Rule: dim_Motion_detected_voortuin_1
+2026-01-21 22:46:56,056 - INFO -   [DELETED] Rule: voicecommand_Voice_control_1
+2026-01-21 22:46:56,060 - INFO -   [DELETED] Rule: motion_toilet_woonkamer_color_motion_trigger_21
+2026-01-21 22:46:56,065 - INFO -   [DELETED] Rule: motion_toilet_Hal_achter_motion_uit_8
+2026-01-21 22:46:56,068 - INFO -   [DELETED] Rule: motion_toilet_Toilet_trigger_uit_3
+2026-01-21 22:46:56,071 - INFO -   [DELETED] Rule: motion_toilet_Toilet_trigger_uit_4
+2026-01-21 22:46:56,074 - INFO -   [DELETED] Rule: day_section_Calculate_time_of_day_state_1
+2026-01-21 22:46:56,077 - INFO -   [DELETED] Rule: motion_toilet_Keukentafel_motion_trigger_17
+2026-01-21 22:46:56,079 - INFO -   [DELETED] Rule: dimmer_Slaapkamer_Long_press_1
+2026-01-21 22:46:56,084 - INFO -   [DELETED] Rule: wakeup_WakeUpAlarmSwitchOff_3
+2026-01-21 22:46:56,087 - INFO -   [DELETED] Rule: night_mode_Night_mode_start_2
+2026-01-21 22:46:56,090 - INFO -   [DELETED] Rule: proxy_Light_control_received_command_1
+2026-01-21 22:46:56,094 - INFO -   [DELETED] Rule: scene_SCENE_Edit_Status_Reset_4
+2026-01-21 22:46:56,097 - INFO -   [DELETED] Rule: motion_toilet_werkkamer_motion_uit_6
+2026-01-21 22:46:56,100 - INFO -   [DELETED] Rule: motion_toilet_Hal_Achter_motion_trigger_7
+2026-01-21 22:46:56,104 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_living_6
+2026-01-21 22:46:56,107 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_trap_beneden_4
+2026-01-21 22:46:56,109 - INFO -   [DELETED] Rule: motion_toilet_Schuur_motion_trigger_11
+2026-01-21 22:46:56,111 - INFO -   [DELETED] Rule: motion_toilet_Aanrecht_motion_uit_10
+2026-01-21 22:46:56,114 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_overloop_1
+2026-01-21 22:46:56,116 - INFO -   [DELETED] Rule: front_garden_Zigbee_fix_3
+2026-01-21 22:46:56,120 - INFO -   [DELETED] Rule: xiaomi_dimmer_Overloop_Long_press_2
+2026-01-21 22:46:56,124 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_bedroom_3
+2026-01-21 22:46:56,129 - INFO -   [DELETED] Rule: motion_toilet_Hal_motion_trigger_15
+2026-01-21 22:46:56,133 - INFO -   [DELETED] Rule: bed_Bed_Hoofd_Job_3
+2026-01-21 22:46:56,137 - INFO -   [DELETED] Rule: motion_toilet_Werkkamer_motion_trigger_5
+2026-01-21 22:46:56,142 - INFO -   [DELETED] Rule: wakeup_WakeUpAlarmTriggeredOn_2
+2026-01-21 22:46:56,147 - INFO -   [DELETED] Rule: floodsensor_If_flood_sensor_opens_say_it_with_Kitchen_Echo_1
+2026-01-21 22:46:56,153 - INFO -   [DELETED] Rule: scene_SCENE_Selection_Change_3
+2026-01-21 22:46:56,157 - INFO -   [DELETED] Rule: motion_toilet_Hal_motion_uit_16
+2026-01-21 22:46:56,161 - INFO -   [DELETED] Rule: colorgroup_Set_RGBW_Value_of_Downstairs_1
+2026-01-21 22:46:56,165 - INFO -   [DELETED] Rule: bed_Bed_Voet_Marielle_2
+2026-01-21 22:46:56,167 - INFO -   [DELETED] Rule: astro_Turn_off_Patio_Light_at_1am_2
+2026-01-21 22:46:56,170 - INFO -   [DELETED] Rule: scene_SCENE_Configuration_2
+2026-01-21 22:46:56,173 - INFO -   [DELETED] Rule: motion_toilet_Tuinverlichting_motion_trigger_19
+2026-01-21 22:46:56,177 - INFO -   [DELETED] Rule: xiaomi_dimmer_Slaapkamer_Long_press_1
+2026-01-21 22:46:56,180 - INFO -   [DELETED] Rule: motion_toilet_woonkamer_zuilen_dimmer_motion_trigger_23
+2026-01-21 22:46:56,182 - INFO -   [DELETED] Rule: doorbell_Door_Bell_pressed_1
+2026-01-21 22:46:56,186 - INFO -   [DELETED] Rule: scene_SCENE_Edit_Mode_Activation_Change_5
+2026-01-21 22:46:56,189 - INFO -   [DELETED] Rule: front_garden_Evening_started_1
+2026-01-21 22:46:56,191 - INFO -   [DELETED] Rule: astro_Turn_on_Patio_Light_at_Sunset_1
+2026-01-21 22:46:56,195 - INFO -   [DELETED] Rule: frontdoor_If_front_door_opens_say_it_with_Kitchen_Echo_1
+2026-01-21 22:46:56,199 - INFO -   [DELETED] Rule: motion_toilet_Woonkamer_zuilen_dimmer_motion_uit_24
+2026-01-21 22:46:56,203 - INFO -   [DELETED] Rule: doorbell_Door_Bell_released_2
+2026-01-21 22:46:56,207 - INFO -   [DELETED] Rule: x10_Bedroom_Lamp_Control_1
+2026-01-21 22:46:56,210 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_bed_2
+2026-01-21 22:46:56,212 - INFO -   [DELETED] Rule: motion_toilet_Tuinverlichting_motion_uit_20
+2026-01-21 22:46:56,214 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_office_7
+2026-01-21 22:46:56,217 - INFO -   [DELETED] Rule: day_section_Morning_start_nightmode_off_2
+2026-01-21 22:46:56,220 - INFO -   [DELETED] Rule: dimmer_Overloop_Long_press_2
+2026-01-21 22:46:56,222 - INFO -   [DELETED] Rule: bed_Bed_Hoofd_Marielle_1
+2026-01-21 22:46:56,225 - INFO -   [DELETED] Rule: frontdoor_Low_Battery_Alert_for_Front_Door_2
+2026-01-21 22:46:56,227 - INFO -   [DELETED] Rule: night_mode_Night_mode_end_1
+2026-01-21 22:46:56,230 - INFO -   [DELETED] Rule: bed_Bed_Voet_Job_4
+2026-01-21 22:46:56,232 - INFO -   [DELETED] Rule: motion_toilet_Overloop_motion_uit_14
+2026-01-21 22:46:56,234 - INFO -   [DELETED] Rule: motion_toilet_Keukentafel_motion_uit_18
+2026-01-21 22:46:56,236 - INFO -   [DELETED] Rule: xiaomi_switches_Xiaomi_Switch_keuken_5
+2026-01-21 22:46:56,240 - INFO -   [DELETED] Rule: motion_toilet_Overloop_motion_trigger_13
+2026-01-21 22:46:56,243 - INFO -   [DELETED] Rule: motion_toilet_Schuur_motion_uit_12
+2026-01-21 22:46:56,245 - INFO -   [DELETED] Rule: motion_toilet_Woonkamer_color_motion_uit_22
+2026-01-21 22:46:56,249 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 22:46:56,252 - INFO -   [DELETED] Rule: security_If_security_system_is_armed_say_it_with_Kitchen_Echo_1
+2026-01-21 22:46:56,254 - INFO -   [DELETED] Rule: wakeup_WakeUpAlarmSwitchOn_1
+2026-01-21 22:46:56,256 - INFO -   [DELETED] Rule: dim_Brievenbus_changed_to_OPEN_2
+2026-01-21 22:46:56,259 - INFO -   [DELETED] Rule: motion_toilet_Toilet_trigger_2
+2026-01-21 22:46:56,262 - INFO -   [DELETED] Rule: front_garden_Morning_started_2
+2026-01-21 22:46:56,264 - INFO -   [DELETED] Rule: floodsensor_If_flood_sensor_is_tampered_with_say_it_with_Kitchen_Echo_2
+2026-01-21 22:46:56,266 - INFO -   [DELETED] Rule: motion_toilet_Countdown_timers_1
+2026-01-21 22:46:56,271 - INFO -   [DELETED] Rule: dim_Brievenbus_changed_to_CLOSED_3
+2026-01-21 22:46:56,274 - INFO -   [DELETED] Rule: dimmer_Office_Long_press_3
+2026-01-21 22:46:56,276 - INFO -   [DELETED] Rule: scene_System_Started_1
+2026-01-21 22:46:56,277 - INFO - Deleted 71 rules, failed 1.
+2026-01-21 22:46:56,277 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 22:46:56,277 - INFO - 
+--- Deleting All Items ---
+2026-01-21 22:46:56,292 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:46:56,293 - INFO - [WARN] No filter specified. Deleting all 245 items.
+2026-01-21 22:46:56,300 - INFO -   [DELETED] Item: Light_Frontdoor_1__Rules
+2026-01-21 22:46:56,309 - INFO -   [DELETED] Item: triggeringItem
+2026-01-21 22:46:56,312 - INFO -   [DELETED] Item: Deurbel_Duur
+2026-01-21 22:46:56,314 - INFO -   [DELETED] Item: Light_Front_Garden_Right__Proxy
+2026-01-21 22:46:56,317 - INFO -   [DELETED] Item: Enable_Motion_Kitchen_Table_Light__Scene_Motion
+2026-01-21 22:46:56,320 - INFO -   [DELETED] Item: WakeUpMusic
+2026-01-21 22:46:56,323 - INFO -   [DELETED] Item: KitchenEcho_Speak
+2026-01-21 22:46:56,325 - INFO -   [DELETED] Item: WakeUpHour
+2026-01-21 22:46:56,328 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light_color__Scene_Motion_Night
+2026-01-21 22:46:56,331 - INFO -   [DELETED] Item: Enable_Motion_Shed__Scene_Motion
+2026-01-21 22:46:56,333 - INFO -   [DELETED] Item: Motion_Status_Voortuin
+2026-01-21 22:46:56,336 - INFO -   [DELETED] Item: Switch_hold_Overloop
+2026-01-21 22:46:56,338 - INFO -   [DELETED] Item: Door_Office
+2026-01-21 22:46:56,340 - INFO -   [DELETED] Item: Illumination_Hal_Achter
+2026-01-21 22:46:56,342 - INFO -   [DELETED] Item: Bed_Marielle_Voet
+2026-01-21 22:46:56,344 - INFO -   [DELETED] Item: Light_Shed_Garden__Scene
+2026-01-21 22:46:56,347 - INFO -   [DELETED] Item: WakeUpAlarmSwitch
+2026-01-21 22:46:56,351 - INFO -   [DELETED] Item: Illumination_Toilet
+2026-01-21 22:46:56,357 - INFO -   [DELETED] Item: Motion_LastMotion_Office
+2026-01-21 22:46:56,363 - INFO -   [DELETED] Item: CNF_SCENE_EditingSceneNum
+2026-01-21 22:46:56,372 - INFO -   [DELETED] Item: Light_Living_Room_Towers__Button
+2026-01-21 22:46:56,377 - INFO -   [DELETED] Item: Light_Hal_Achter_Color__Motion
+2026-01-21 22:46:56,381 - INFO -   [DELETED] Item: Light_Schuur__Motion
+2026-01-21 22:46:56,386 - INFO -   [DELETED] Item: CNF_SCENE_Action
+2026-01-21 22:46:56,390 - INFO -   [DELETED] Item: Light_Front_Garden_Right__Scene
+2026-01-21 22:46:56,397 - INFO -   [DELETED] Item: Light_Kitchen
+2026-01-21 22:46:56,407 - INFO -   [DELETED] Item: Light_Living_Room_Towers__Motion
+2026-01-21 22:46:56,414 - INFO -   [DELETED] Item: Illumination_Motion_Shed__Scene_Motion
+2026-01-21 22:46:56,426 - INFO -   [DELETED] Item: Countdown
+2026-01-21 22:46:56,431 - INFO -   [DELETED] Item: Light_Kitchen__Scene_Motion_Night
+2026-01-21 22:46:56,434 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Scene_Motion_Night
+2026-01-21 22:46:56,439 - INFO -   [DELETED] Item: Door_Toilet
+2026-01-21 22:46:56,442 - INFO -   [DELETED] Item: Duration_Motion_Shed__Scene_Motion
+2026-01-21 22:46:56,444 - INFO -   [DELETED] Item: WakeUpMusicVolume
+2026-01-21 22:46:56,447 - INFO -   [DELETED] Item: Countdown_Living_Room_Towers__Scene_Motion
+2026-01-21 22:46:56,459 - INFO -   [DELETED] Item: LightControls
+2026-01-21 22:46:56,476 - INFO -   [DELETED] Item: Light_Garden__Motion
+2026-01-21 22:46:56,490 - INFO -   [DELETED] Item: Light_Shed_Garden__Setby
+2026-01-21 22:46:56,508 - INFO -   [DELETED] Item: Light_Frontdoor_1_color
+2026-01-21 22:46:56,523 - INFO -   [DELETED] Item: Countdown_Kitchen_Table_Light__Scene_Motion
+2026-01-21 22:46:56,535 - INFO -   [DELETED] Item: Enable_NightMotion_Werkkamer_Plafond__Scene_Motion
+2026-01-21 22:46:56,547 - INFO -   [DELETED] Item: Switch_hold_1
+2026-01-21 22:46:56,559 - INFO -   [DELETED] Item: Enable_NightMotion_Hal_Achter_Color__Scene_Motion
+2026-01-21 22:46:56,569 - INFO -   [DELETED] Item: Switch_hold_4
+2026-01-21 22:46:56,576 - INFO -   [DELETED] Item: Switch_hold_3
+2026-01-21 22:46:56,590 - INFO -   [DELETED] Item: Light_Hallway__Motion
+2026-01-21 22:46:56,602 - INFO -   [DELETED] Item: Light_Proxy_Switch
+2026-01-21 22:46:56,633 - INFO -   [DELETED] Item: Light_Toilet__Scene_Motion
+2026-01-21 22:46:56,655 - INFO -   [DELETED] Item: Light_Frontdoor_2
+2026-01-21 22:46:56,659 - INFO -   [DELETED] Item: Light_Garden_color__Rules
+2026-01-21 22:46:56,664 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light__Scene_Motion
+2026-01-21 22:46:56,670 - INFO -   [DELETED] Item: Countdown_Garden__Scene_Motion
+2026-01-21 22:46:56,677 - INFO -   [DELETED] Item: Illumination_Motion_Hallway__Scene_Motion
+2026-01-21 22:46:56,683 - INFO -   [DELETED] Item: Switch_Night_Mode
+2026-01-21 22:46:56,696 - INFO -   [DELETED] Item: Light_Garden__Rules
+2026-01-21 22:46:56,701 - INFO -   [DELETED] Item: Light_Overloop_Plafond_color__Scene_Motion_Night
+2026-01-21 22:46:56,707 - INFO -   [DELETED] Item: Enable_NightMotion_Kitchen_Table_Light__Scene_Motion
+2026-01-21 22:46:56,717 - INFO -   [DELETED] Item: Illumination_Motion_Kitchen__Scene_Motion
+2026-01-21 22:46:56,721 - INFO -   [DELETED] Item: Enable_Motion_Overloop_Plafond__Scene_Motion
+2026-01-21 22:46:56,724 - INFO -   [DELETED] Item: x10rf_Args
+2026-01-21 22:46:56,728 - INFO -   [DELETED] Item: Illumination_Keuken
+2026-01-21 22:46:56,732 - INFO -   [DELETED] Item: NauticDawnTime
+2026-01-21 22:46:56,735 - INFO -   [DELETED] Item: Deurbel_3
+2026-01-21 22:46:56,738 - INFO -   [DELETED] Item: Light_Overloop_Plafond__Button
+2026-01-21 22:46:56,741 - INFO -   [DELETED] Item: Deurbel_1
+2026-01-21 22:46:56,744 - INFO -   [DELETED] Item: Countdown_Kitchen__Scene_Motion
+2026-01-21 22:46:56,751 - INFO -   [DELETED] Item: Motion_LastMotion_Schuur
+2026-01-21 22:46:56,756 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Proxy
+2026-01-21 22:46:56,760 - INFO -   [DELETED] Item: KitechEcho_Speak
+2026-01-21 22:46:56,858 - INFO -   [DELETED] Item: WakeUpMusicFade
+2026-01-21 22:46:56,870 - INFO -   [DELETED] Item: Light_Overloop_Plafond_color_temp__Button
+2026-01-21 22:46:56,876 - INFO -   [DELETED] Item: Light_Living_Room__Button
+2026-01-21 22:46:56,884 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light__Motion
+2026-01-21 22:46:56,890 - INFO -   [DELETED] Item: Light_Hal_Achter__Motion
+2026-01-21 22:46:56,895 - INFO -   [DELETED] Item: Light_Hallway__Scene_Motion
+2026-01-21 22:46:56,902 - INFO -   [DELETED] Item: Light_Frontdoor_1
+2026-01-21 22:46:56,909 - INFO -   [DELETED] Item: Light_Front_Garden_Left__Rules
+2026-01-21 22:46:56,916 - INFO -   [DELETED] Item: Illumination_Trap_Boven
+2026-01-21 22:46:56,921 - INFO -   [DELETED] Item: Motion_LastMotion_Keuken
+2026-01-21 22:46:56,924 - INFO -   [DELETED] Item: Light_Hallway__Rules
+2026-01-21 22:46:56,928 - INFO -   [DELETED] Item: Light_Frontdoor_1_color__Proxy
+2026-01-21 22:46:56,931 - INFO -   [DELETED] Item: Duration_Motion_Living_Room__Scene_Motion
+2026-01-21 22:46:56,934 - INFO -   [DELETED] Item: Actual_Light_Switch
+2026-01-21 22:46:56,937 - INFO -   [DELETED] Item: Light_Frontdoor_2_color__Rules
+2026-01-21 22:46:56,940 - INFO -   [DELETED] Item: Duration_Motion_Toilet__Scene_Motion
+2026-01-21 22:46:56,942 - INFO -   [DELETED] Item: Light_Frontdoor_1__Proxy
+2026-01-21 22:46:56,944 - INFO -   [DELETED] Item: Countdown_Hallway__Scene_Motion
+2026-01-21 22:46:56,946 - INFO -   [DELETED] Item: BasementFloodSensor_BinarySensorFlood
+2026-01-21 22:46:56,949 - INFO -   [DELETED] Item: Light_Bedroom__Button
+2026-01-21 22:46:56,951 - INFO -   [DELETED] Item: Light_Shed_Garden__Rules
+2026-01-21 22:46:56,956 - INFO -   [DELETED] Item: Bedroom_Lamp
+2026-01-21 22:46:56,958 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Button
+2026-01-21 22:46:56,961 - INFO -   [DELETED] Item: Color_FF_Bed_Torch
+2026-01-21 22:46:56,964 - INFO -   [DELETED] Item: Deurbel_Flood_protection
+2026-01-21 22:46:56,968 - INFO -   [DELETED] Item: Deurbel_Count
+2026-01-21 22:46:56,972 - INFO -   [DELETED] Item: vBed_Time
+2026-01-21 22:46:56,978 - INFO -   [DELETED] Item: Enable_Motion_Werkkamer_Plafond__Scene_Motion
+2026-01-21 22:46:56,990 - INFO -   [DELETED] Item: Light_Garden__Scene
+2026-01-21 22:46:56,997 - INFO -   [DELETED] Item: WakeUpFadeTime
+2026-01-21 22:46:57,007 - INFO -   [DELETED] Item: VoiceCommand
+2026-01-21 22:46:57,017 - INFO -   [DELETED] Item: Switch_hold_Bed
+2026-01-21 22:46:57,026 - INFO -   [DELETED] Item: Light_Garden_2__Motion
+2026-01-21 22:46:57,033 - INFO -   [DELETED] Item: Illumination_Office
+2026-01-21 22:46:57,036 - INFO -   [DELETED] Item: Enable_NightMotion_Overloop_Plafond__Scene_Motion
+2026-01-21 22:46:57,040 - INFO -   [DELETED] Item: Light_Frontdoor_2_color__Scene
+2026-01-21 22:46:57,044 - INFO -   [DELETED] Item: Illumination_Hal
+2026-01-21 22:46:57,048 - INFO -   [DELETED] Item: Light_Living_Room
+2026-01-21 22:46:57,051 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond_color__Scene_Motion_Night
+2026-01-21 22:46:57,054 - INFO -   [DELETED] Item: Door_Front
+2026-01-21 22:46:57,057 - INFO -   [DELETED] Item: Light_Frontdoor_1__Scene
+2026-01-21 22:46:57,060 - INFO -   [DELETED] Item: Enable_NightMotion_Living_Room__Scene_Motion
+2026-01-21 22:46:57,064 - INFO -   [DELETED] Item: Motion_LastMotion_Toilet
+2026-01-21 22:46:57,071 - INFO -   [DELETED] Item: Light_Overloop_Plafond
+2026-01-21 22:46:57,080 - INFO -   [DELETED] Item: WakeUpMinute
+2026-01-21 22:46:57,099 - INFO -   [DELETED] Item: Light_Bedroom
+2026-01-21 22:46:57,179 - INFO -   [DELETED] Item: Color_FF_Bed_Sue
+2026-01-21 22:46:57,261 - INFO -   [DELETED] Item: zwave_device_6167783f_node8_battery_level
+2026-01-21 22:46:57,270 - INFO -   [DELETED] Item: Switch_hold_Bedroom
+2026-01-21 22:46:57,275 - INFO -   [DELETED] Item: Light_Frontdoor_2__Rules
+2026-01-21 22:46:57,281 - INFO -   [DELETED] Item: Countdown_Shed__Scene_Motion
+2026-01-21 22:46:57,288 - INFO -   [DELETED] Item: Bed_Marielle_Hoofd
+2026-01-21 22:46:57,297 - INFO -   [DELETED] Item: Illumination_Schuur
+2026-01-21 22:46:57,302 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond_color__Motion
+2026-01-21 22:46:57,306 - INFO -   [DELETED] Item: Light_Kitchen__Motion
+2026-01-21 22:46:57,308 - INFO -   [DELETED] Item: Light_Kitchen__Button
+2026-01-21 22:46:57,313 - INFO -   [DELETED] Item: Light_Living_Room_Color__Scene_Motion
+2026-01-21 22:46:57,321 - INFO -   [DELETED] Item: Countdown_Overloop_Plafond__Scene_Motion
+2026-01-21 22:46:57,328 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__UI
+2026-01-21 22:46:57,334 - INFO -   [DELETED] Item: Switch_hold_Office
+2026-01-21 22:46:57,341 - INFO -   [DELETED] Item: Duration_Motion_Living_Room_Towers__Scene_Motion
+2026-01-21 22:46:57,345 - INFO -   [DELETED] Item: Illumination_Motion_Living_Room__Scene_Motion
+2026-01-21 22:46:57,351 - INFO -   [DELETED] Item: Door_Achter
+2026-01-21 22:46:57,358 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light__Scene_Motion_Night
+2026-01-21 22:46:57,364 - INFO -   [DELETED] Item: Light_Frontdoor_2_color__Proxy
+2026-01-21 22:46:57,366 - INFO -   [DELETED] Item: Deurbel_Count_3mins
+2026-01-21 22:46:57,371 - INFO -   [DELETED] Item: CNF_SCENE_Result
+2026-01-21 22:46:57,374 - INFO -   [DELETED] Item: null_Living_Room_Towers_Color
+2026-01-21 22:46:57,379 - INFO -   [DELETED] Item: Door_Tussen
+2026-01-21 22:46:57,385 - INFO -   [DELETED] Item: Motion_LastMotion_Huiskamer
+2026-01-21 22:46:57,388 - INFO -   [DELETED] Item: Light_Front_Garden_Left__Scene
+2026-01-21 22:46:57,390 - INFO -   [DELETED] Item: CNF_SCENE_ResultReset
+2026-01-21 22:46:57,392 - INFO -   [DELETED] Item: Light_Living_Room_Towers
+2026-01-21 22:46:57,397 - INFO -   [DELETED] Item: Illumination_Motion_Kitchen_Table_Light__Scene_Motion
+2026-01-21 22:46:57,399 - INFO -   [DELETED] Item: WakeUpAlarmTriggered
+2026-01-21 22:46:57,401 - INFO -   [DELETED] Item: Duration_Motion_Overloop_Plafond__Scene_Motion
+2026-01-21 22:46:57,404 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light
+2026-01-21 22:46:57,410 - INFO -   [DELETED] Item: Sonos_Volume
+2026-01-21 22:46:57,422 - INFO -   [DELETED] Item: Countdown_Werkkamer_Plafond__Scene_Motion
+2026-01-21 22:46:57,426 - INFO -   [DELETED] Item: Bed_Job_Voet
+2026-01-21 22:46:57,429 - INFO -   [DELETED] Item: zwave_device_6167783f_node8_sensor_door
+2026-01-21 22:46:57,432 - INFO -   [DELETED] Item: Light_Overloop_Plafond_color__Motion
+2026-01-21 22:46:57,435 - INFO -   [DELETED] Item: Illumination_Aanrecht
+2026-01-21 22:46:57,440 - INFO -   [DELETED] Item: Motion_LastMotion_Hal_Achter
+2026-01-21 22:46:57,449 - INFO -   [DELETED] Item: Enable_NightMotion_Kitchen__Scene_Motion
+2026-01-21 22:46:57,472 - INFO -   [DELETED] Item: Motion_LastMotion_Aanrecht
+2026-01-21 22:46:57,480 - INFO -   [DELETED] Item: Light_Proxy_Color
+2026-01-21 22:46:57,484 - INFO -   [DELETED] Item: Enable_NightMotion_Hallway__Scene_Motion
+2026-01-21 22:46:57,488 - INFO -   [DELETED] Item: Light_Living_Room_Color__Motion
+2026-01-21 22:46:57,491 - INFO -   [DELETED] Item: Light_Living_Room_Color__Scene_Motion_Night
+2026-01-21 22:46:57,493 - INFO -   [DELETED] Item: vTimeOfDay
+2026-01-21 22:46:57,496 - INFO -   [DELETED] Item: NauticDuskTime
+2026-01-21 22:46:57,499 - INFO -   [DELETED] Item: Light_Hallway
+2026-01-21 22:46:57,502 - INFO -   [DELETED] Item: Light_Kitchen__Scene_Motion
+2026-01-21 22:46:57,504 - INFO -   [DELETED] Item: Light_Hal_Achter_Color__Scene_Motion
+2026-01-21 22:46:57,506 - INFO -   [DELETED] Item: Illumination_Motion_Werkkamer_Plafond__Scene_Motion
+2026-01-21 22:46:57,508 - INFO -   [DELETED] Item: Enable_Motion_Living_Room_Towers__Scene_Motion
+2026-01-21 22:46:57,511 - INFO -   [DELETED] Item: BedRoomColorGroup
+2026-01-21 22:46:57,514 - INFO -   [DELETED] Item: Light_Proxy_Dimmer
+2026-01-21 22:46:57,518 - INFO -   [DELETED] Item: Light_Frontdoor_1_color__Scene
+2026-01-21 22:46:57,520 - INFO -   [DELETED] Item: zwave_device_6167783f_node5_alarm_tamper2
+2026-01-21 22:46:57,524 - INFO -   [DELETED] Item: Light_Frontdoor_1__Motion
+2026-01-21 22:46:57,527 - INFO -   [DELETED] Item: SecurityArmed
+2026-01-21 22:46:57,530 - INFO -   [DELETED] Item: Countdown_Hal_Achter_Color__Scene_Motion
+2026-01-21 22:46:57,534 - INFO -   [DELETED] Item: Light_Toilet__Scene_Motion_Night
+2026-01-21 22:46:57,538 - INFO -   [DELETED] Item: Light_Bedroom__Proxy
+2026-01-21 22:46:57,541 - INFO -   [DELETED] Item: Light_Bedroom_Color
+2026-01-21 22:46:57,545 - INFO -   [DELETED] Item: Light_Front_Garden_Left__Proxy
+2026-01-21 22:46:57,549 - INFO -   [DELETED] Item: Light_Hal_Achter_Color__Scene_Motion_Night
+2026-01-21 22:46:57,553 - INFO -   [DELETED] Item: Light_Frontdoor_2__Proxy
+2026-01-21 22:46:57,557 - INFO -   [DELETED] Item: vEvening_Time
+2026-01-21 22:46:57,564 - INFO -   [DELETED] Item: Actual_Light_Color
+2026-01-21 22:46:57,575 - INFO -   [DELETED] Item: Countdown_Living_Room__Scene_Motion
+2026-01-21 22:46:57,589 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Rules
+2026-01-21 22:46:57,603 - INFO -   [DELETED] Item: vSunrise_Time
+2026-01-21 22:46:57,628 - INFO -   [DELETED] Item: CNF_SCENE_EditMode
+2026-01-21 22:46:57,658 - INFO -   [DELETED] Item: Enable_Motion_Hal_Achter__Scene_Motion
+2026-01-21 22:46:57,694 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light__Button
+2026-01-21 22:46:57,709 - INFO -   [DELETED] Item: PatioLight_Dimmer
+2026-01-21 22:46:57,725 - INFO -   [DELETED] Item: Light_Living_Room__Scene_Motion_Night
+2026-01-21 22:46:57,738 - INFO -   [DELETED] Item: CNF_SCENE_Ignore_ROOM1
+2026-01-21 22:46:57,751 - INFO -   [DELETED] Item: Illumination_Motion_Overloop_Plafond__Scene_Motion
+2026-01-21 22:46:57,758 - INFO -   [DELETED] Item: Light_Garden_color__Scene
+2026-01-21 22:46:57,766 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light_color__Scene_Motion
+2026-01-21 22:46:57,774 - INFO -   [DELETED] Item: Illumination_Motion_Toilet__Scene_Motion
+2026-01-21 22:46:57,779 - INFO -   [DELETED] Item: Light_Hal_Achter__Scene_Motion
+2026-01-21 22:46:57,785 - INFO -   [DELETED] Item: Light_Overloop_Plafond__Motion
+2026-01-21 22:46:57,790 - INFO -   [DELETED] Item: x10rf
+2026-01-21 22:46:57,798 - INFO -   [DELETED] Item: Light_Front_Garden_Right__Rules
+2026-01-21 22:46:57,802 - INFO -   [DELETED] Item: Brievenbus
+2026-01-21 22:46:57,805 - INFO -   [DELETED] Item: Enable_Motion_Toilet__Scene_Motion
+2026-01-21 22:46:57,809 - INFO -   [DELETED] Item: Illumination_Motion_Living_Room_Towers__Scene_Motion
+2026-01-21 22:46:57,812 - INFO -   [DELETED] Item: Deurbel_Enable
+2026-01-21 22:46:57,817 - INFO -   [DELETED] Item: Light_Hallway__Scene_Motion_Night
+2026-01-21 22:46:57,821 - INFO -   [DELETED] Item: Door_Achter_Binnen
+2026-01-21 22:46:57,825 - INFO -   [DELETED] Item: Light_Toilet__Motion
+2026-01-21 22:46:57,831 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light_color__Motion
+2026-01-21 22:46:57,834 - INFO -   [DELETED] Item: Enable_Motion_Living_Room__Scene_Motion
+2026-01-21 22:46:57,837 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond_color__Scene_Motion
+2026-01-21 22:46:57,839 - INFO -   [DELETED] Item: Motion_LastMotion_Hal
+2026-01-21 22:46:57,842 - INFO -   [DELETED] Item: Countdown_Toilet__Scene_Motion
+2026-01-21 22:46:57,845 - INFO -   [DELETED] Item: Light_Living_Room__Motion
+2026-01-21 22:46:57,849 - INFO -   [DELETED] Item: Light_Frontdoor_2_color
+2026-01-21 22:46:57,851 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Motion
+2026-01-21 22:46:57,853 - INFO -   [DELETED] Item: Motion_LastMotion_Trap_Boven
+2026-01-21 22:46:57,855 - INFO -   [DELETED] Item: Light_Frontdoor_2__Scene
+2026-01-21 22:46:57,857 - INFO -   [DELETED] Item: vMorning_Time
+2026-01-21 22:46:57,859 - INFO -   [DELETED] Item: vNight_Time
+2026-01-21 22:46:57,861 - INFO -   [DELETED] Item: Debug
+2026-01-21 22:46:57,866 - INFO -   [DELETED] Item: Light_Garden_2__Rules
+2026-01-21 22:46:57,869 - INFO -   [DELETED] Item: Duration_Motion_Werkkamer_Plafond__Scene_Motion
+2026-01-21 22:46:57,872 - INFO -   [DELETED] Item: Illumination_Huiskamer
+2026-01-21 22:46:57,874 - INFO -   [DELETED] Item: Enable_Motion_Hallway__Scene_Motion
+2026-01-21 22:46:57,877 - INFO -   [DELETED] Item: Bed_Job_Hoofd
+2026-01-21 22:46:57,880 - INFO -   [DELETED] Item: Duration_Motion_Kitchen__Scene_Motion
+2026-01-21 22:46:57,883 - INFO -   [DELETED] Item: Door_Bedroom
+2026-01-21 22:46:57,885 - INFO -   [DELETED] Item: Duration_Motion_Hallway__Scene_Motion
+2026-01-21 22:46:57,888 - INFO -   [DELETED] Item: CNF_SCENE_Scene1
+2026-01-21 22:46:57,891 - INFO -   [DELETED] Item: Light_Frontdoor_1_color__Rules
+2026-01-21 22:46:57,894 - INFO -   [DELETED] Item: Enable_Motion_Kitchen__Scene_Motion
+2026-01-21 22:46:57,898 - INFO -   [DELETED] Item: Light_Overloop_Plafond__Scene_Motion_Night
+2026-01-21 22:46:57,901 - INFO -   [DELETED] Item: Enable_NightMotion_Living_Room_Towers__Scene_Motion
+2026-01-21 22:46:57,906 - INFO -   [DELETED] Item: Color_FF_Bed_Paul
+2026-01-21 22:46:57,916 - INFO -   [DELETED] Item: Motion_LastMotion_Trap_Beneden
+2026-01-21 22:46:57,922 - INFO -   [DELETED] Item: Duration_Motion_Kitchen_Table_Light__Scene_Motion
+2026-01-21 22:46:57,925 - INFO -   [DELETED] Item: NauticNight
+2026-01-21 22:46:57,930 - INFO -   [DELETED] Item: Sonos_Controller
+2026-01-21 22:46:57,933 - INFO -   [DELETED] Item: Light_Hal_Achter__Scene_Motion_Night
+2026-01-21 22:46:57,935 - INFO -   [DELETED] Item: vSunset_Time
+2026-01-21 22:46:57,936 - INFO -   [DELETED] Item: Actual_Light_Dimmer
+2026-01-21 22:46:57,938 - INFO -   [DELETED] Item: CNF_SCENE_Ignore_ROOM2
+2026-01-21 22:46:57,940 - INFO -   [DELETED] Item: CNF_SCENE_Ignore_ROOM3
+2026-01-21 22:46:57,941 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Scene_Motion
+2026-01-21 22:46:57,943 - INFO -   [DELETED] Item: Light_Garden_2_color__Rules
+2026-01-21 22:46:57,946 - INFO -   [DELETED] Item: FF_Bed
+2026-01-21 22:46:57,949 - INFO -   [DELETED] Item: Duration_Motion_Hal_Achter__Scene_Motion
+2026-01-21 22:46:57,950 - INFO - Deleted 245 items, failed 0.
+2026-01-21 22:46:57,950 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 22:46:57,951 - INFO - 
+--- Extracting Items from 16 Rule Files ---
+2026-01-21 22:46:57,951 - INFO - [Gemini Mode] Using Gemini API to extract items from 16 rule files
+2026-01-21 22:46:58,049 - INFO - [Extraction Complete] Found 182 items
+2026-01-21 22:46:58,049 - INFO - 
+--- Creating 182 Items ---
+2026-01-21 22:46:58,073 - INFO - [API] Created new item: Dimmer_Duration
+2026-01-21 22:46:58,074 - INFO - [ITEM] Created: Dimmer_Duration (Number) - Successfully created item
+2026-01-21 22:46:58,078 - INFO - [API] Created new item: Dimmer_Maria
+2026-01-21 22:46:58,079 - INFO - [ITEM] Created: Dimmer_Maria (Switch) - Successfully created item
+2026-01-21 22:46:58,082 - INFO - [API] Created new item: tradfriMariaHelligkeit
+2026-01-21 22:46:58,083 - INFO - [ITEM] Created: tradfriMariaHelligkeit (Dimmer) - Successfully created item
+2026-01-21 22:46:58,086 - INFO - [API] Created new item: Dimmer_Sofa
+2026-01-21 22:46:58,086 - INFO - [ITEM] Created: Dimmer_Sofa (Switch) - Successfully created item
+2026-01-21 22:46:58,089 - INFO - [API] Created new item: tradfriSofaleuchteHelligkeit
+2026-01-21 22:46:58,089 - INFO - [ITEM] Created: tradfriSofaleuchteHelligkeit (Dimmer) - Successfully created item
+2026-01-21 22:46:58,092 - INFO - [API] Created new item: Dimmer_Schlafzimmer
+2026-01-21 22:46:58,093 - INFO - [ITEM] Created: Dimmer_Schlafzimmer (Switch) - Successfully created item
+2026-01-21 22:46:58,095 - INFO - [API] Created new item: tradfriSchlafzimmerHelligkeit
+2026-01-21 22:46:58,095 - INFO - [ITEM] Created: tradfriSchlafzimmerHelligkeit (Dimmer) - Successfully created item
+2026-01-21 22:46:58,098 - INFO - [API] Created new item: Flood_Kitchen_Alert
+2026-01-21 22:46:58,098 - INFO - [ITEM] Created: Flood_Kitchen_Alert (Switch) - Successfully created item
+2026-01-21 22:46:58,100 - INFO - [API] Created new item: Flood_Kitchen_LastAlert
+2026-01-21 22:46:58,102 - INFO - [ITEM] Created: Flood_Kitchen_LastAlert (DateTime) - Successfully created item
+2026-01-21 22:46:58,105 - INFO - [API] Created new item: DCH_WT_Kontakt
+2026-01-21 22:46:58,105 - INFO - [ITEM] Created: DCH_WT_Kontakt (Contact) - Successfully created item
+2026-01-21 22:46:58,107 - INFO - [API] Created new item: SchlafenStatus
+2026-01-21 22:46:58,108 - INFO - [ITEM] Created: SchlafenStatus (String) - Successfully created item
+2026-01-21 22:46:58,110 - INFO - [API] Created new item: SchlafenStatusType
+2026-01-21 22:46:58,110 - INFO - [ITEM] Created: SchlafenStatusType (String) - Successfully created item
+2026-01-21 22:46:58,112 - INFO - [API] Created new item: MAN_AlarmMode
+2026-01-21 22:46:58,113 - INFO - [ITEM] Created: MAN_AlarmMode (Switch) - Successfully created item
+2026-01-21 22:46:58,115 - INFO - [API] Created new item: DCH_WT_Kontakt_LastOpen
+2026-01-21 22:46:58,115 - INFO - [ITEM] Created: DCH_WT_Kontakt_LastOpen (DateTime) - Successfully created item
+2026-01-21 22:46:58,117 - INFO - [API] Created new item: DCH_WT_Kontakt_Lueftungsdauer
+2026-01-21 22:46:58,117 - INFO - [ITEM] Created: DCH_WT_Kontakt_Lueftungsdauer (Number) - Successfully created item
+2026-01-21 22:46:58,119 - INFO - [API] Created new item: DCH_WT_Kontakt_LueftungenProWoche
+2026-01-21 22:46:58,119 - INFO - [ITEM] Created: DCH_WT_Kontakt_LueftungenProWoche (Number) - Successfully created item
+2026-01-21 22:46:58,123 - INFO - [API] Created new item: DCH_Kontakt
+2026-01-21 22:46:58,124 - INFO - [ITEM] Created: DCH_Kontakt (Contact) - Successfully created item
+2026-01-21 22:46:58,127 - INFO - [API] Created new item: WohnenStatus
+2026-01-21 22:46:58,127 - INFO - [ITEM] Created: WohnenStatus (String) - Successfully created item
+2026-01-21 22:46:58,130 - INFO - [API] Created new item: WohnenStatusType
+2026-01-21 22:46:58,131 - INFO - [ITEM] Created: WohnenStatusType (String) - Successfully created item
+2026-01-21 22:46:58,133 - INFO - [API] Created new item: DCH_Kontakt_LastOpen
+2026-01-21 22:46:58,134 - INFO - [ITEM] Created: DCH_Kontakt_LastOpen (DateTime) - Successfully created item
+2026-01-21 22:46:58,137 - INFO - [API] Created new item: DCH_Kontakt_Lueftungsdauer
+2026-01-21 22:46:58,138 - INFO - [ITEM] Created: DCH_Kontakt_Lueftungsdauer (Number) - Successfully created item
+2026-01-21 22:46:58,140 - INFO - [API] Created new item: DCH_Kontakt_LueftungenProWoche
+2026-01-21 22:46:58,141 - INFO - [ITEM] Created: DCH_Kontakt_LueftungenProWoche (Number) - Successfully created item
+2026-01-21 22:46:58,145 - INFO - [API] Created new item: DCH_KID_Kontakt
+2026-01-21 22:46:58,145 - INFO - [ITEM] Created: DCH_KID_Kontakt (Contact) - Successfully created item
+2026-01-21 22:46:58,147 - INFO - [API] Created new item: MariaStatus
+2026-01-21 22:46:58,147 - INFO - [ITEM] Created: MariaStatus (String) - Successfully created item
+2026-01-21 22:46:58,150 - INFO - [API] Created new item: MariaStatusType
+2026-01-21 22:46:58,150 - INFO - [ITEM] Created: MariaStatusType (String) - Successfully created item
+2026-01-21 22:46:58,152 - INFO - [API] Created new item: DCH_KID_Kontakt_LastOpen
+2026-01-21 22:46:58,153 - INFO - [ITEM] Created: DCH_KID_Kontakt_LastOpen (DateTime) - Successfully created item
+2026-01-21 22:46:58,155 - INFO - [API] Created new item: DCH_KID_Kontakt_Lueftungsdauer
+2026-01-21 22:46:58,155 - INFO - [ITEM] Created: DCH_KID_Kontakt_Lueftungsdauer (Number) - Successfully created item
+2026-01-21 22:46:58,157 - INFO - [API] Created new item: DCH_KID_Kontakt_LueftungenProWoche
+2026-01-21 22:46:58,157 - INFO - [ITEM] Created: DCH_KID_Kontakt_LueftungenProWoche (Number) - Successfully created item
+2026-01-21 22:46:58,160 - INFO - [API] Created new item: DCH_WORK_Kontakt
+2026-01-21 22:46:58,160 - INFO - [ITEM] Created: DCH_WORK_Kontakt (Contact) - Successfully created item
+2026-01-21 22:46:58,162 - INFO - [API] Created new item: TimStatus
+2026-01-21 22:46:58,162 - INFO - [ITEM] Created: TimStatus (String) - Successfully created item
+2026-01-21 22:46:58,164 - INFO - [API] Created new item: TimStatusType
+2026-01-21 22:46:58,165 - INFO - [ITEM] Created: TimStatusType (String) - Successfully created item
+2026-01-21 22:46:58,167 - INFO - [API] Created new item: DCH_WORK_Kontakt_LastOpen
+2026-01-21 22:46:58,167 - INFO - [ITEM] Created: DCH_WORK_Kontakt_LastOpen (DateTime) - Successfully created item
+2026-01-21 22:46:58,169 - INFO - [API] Created new item: DCH_WORK_Kontakt_Lueftungsdauer
+2026-01-21 22:46:58,169 - INFO - [ITEM] Created: DCH_WORK_Kontakt_Lueftungsdauer (Number) - Successfully created item
+2026-01-21 22:46:58,171 - INFO - [API] Created new item: DCH_WORK_Kontakt_LueftungenProWoche
+2026-01-21 22:46:58,172 - INFO - [ITEM] Created: DCH_WORK_Kontakt_LueftungenProWoche (Number) - Successfully created item
+2026-01-21 22:46:58,173 - INFO - [API] Created new item: WP_WohnzimmerColorOff
+2026-01-21 22:46:58,174 - INFO - [ITEM] Created: WP_WohnzimmerColorOff (Number) - Successfully created item
+2026-01-21 22:46:58,176 - INFO - [API] Created new item: OpenWindowsOverall
+2026-01-21 22:46:58,176 - INFO - [ITEM] Created: OpenWindowsOverall (String) - Successfully created item
+2026-01-21 22:46:58,179 - INFO - [API] Created new item: EyeMotion
+2026-01-21 22:46:58,179 - INFO - [ITEM] Created: EyeMotion (Switch) - Successfully created item
+2026-01-21 22:46:58,181 - INFO - [API] Created new item: Eye_Motion_LastMovement
+2026-01-21 22:46:58,182 - INFO - [ITEM] Created: Eye_Motion_LastMovement (DateTime) - Successfully created item
+2026-01-21 22:46:58,185 - INFO - [API] Created new item: LastMovementOverall
+2026-01-21 22:46:58,186 - INFO - [ITEM] Created: LastMovementOverall (String) - Successfully created item
+2026-01-21 22:46:58,188 - INFO - [API] Created new item: BadStatusType
+2026-01-21 22:46:58,189 - INFO - [ITEM] Created: BadStatusType (String) - Successfully created item
+2026-01-21 22:46:58,192 - INFO - [API] Created new item: BadStatus
+2026-01-21 22:46:58,192 - INFO - [ITEM] Created: BadStatus (String) - Successfully created item
+2026-01-21 22:46:58,195 - INFO - [API] Created new item: EyeLuminance
+2026-01-21 22:46:58,196 - INFO - [ITEM] Created: EyeLuminance (Number) - Successfully created item
+2026-01-21 22:46:58,199 - INFO - [API] Created new item: OperationMode
+2026-01-21 22:46:58,199 - INFO - [ITEM] Created: OperationMode (Switch) - Successfully created item
+2026-01-21 22:46:58,203 - INFO - [API] Updated existing item: MAN_AlarmMode
+2026-01-21 22:46:58,203 - INFO - [ITEM] Updated: MAN_AlarmMode (Switch) - Successfully updated item
+2026-01-21 22:46:58,208 - INFO - [API] Created new item: SwitchesOffInAlertMode
+2026-01-21 22:46:58,208 - INFO - [ITEM] Created: SwitchesOffInAlertMode (Group) - Successfully created item
+2026-01-21 22:46:58,220 - INFO - [API] Created new item: WP_Wohnzimmer
+2026-01-21 22:46:58,221 - INFO - [ITEM] Created: WP_Wohnzimmer (Switch) - Successfully created item
+2026-01-21 22:46:58,225 - INFO - [API] Created new item: NAS
+2026-01-21 22:46:58,225 - INFO - [ITEM] Created: NAS (Switch) - Successfully created item
+2026-01-21 22:46:58,229 - INFO - [API] Created new item: NAS1
+2026-01-21 22:46:58,230 - INFO - [ITEM] Created: NAS1 (Switch) - Successfully created item
+2026-01-21 22:46:58,234 - INFO - [API] Created new item: DCH_BM_Motion
+2026-01-21 22:46:58,235 - INFO - [ITEM] Created: DCH_BM_Motion (Switch) - Successfully created item
+2026-01-21 22:46:58,238 - INFO - [API] Created new item: DCH_BM_Motion_LastMovement
+2026-01-21 22:46:58,239 - INFO - [ITEM] Created: DCH_BM_Motion_LastMovement (String) - Successfully created item
+2026-01-21 22:46:58,243 - INFO - [API] Updated existing item: LastMovementOverall
+2026-01-21 22:46:58,244 - INFO - [ITEM] Updated: LastMovementOverall (String) - Successfully updated item
+2026-01-21 22:46:58,249 - INFO - [API] Created new item: MS_Humid
+2026-01-21 22:46:58,250 - INFO - [ITEM] Created: MS_Humid (Number) - Successfully created item
+2026-01-21 22:46:58,272 - INFO - [API] Created new item: MS_Motion
+2026-01-21 22:46:58,272 - INFO - [ITEM] Created: MS_Motion (Switch) - Successfully created item
+2026-01-21 22:46:58,277 - INFO - [API] Created new item: MS_Motion_LastMovement
+2026-01-21 22:46:58,278 - INFO - [ITEM] Created: MS_Motion_LastMovement (String) - Successfully created item
+2026-01-21 22:46:58,283 - INFO - [API] Created new item: AquariumState
+2026-01-21 22:46:58,284 - INFO - [ITEM] Created: AquariumState (String) - Successfully created item
+2026-01-21 22:46:58,288 - INFO - [API] Created new item: Personen
+2026-01-21 22:46:58,288 - INFO - [ITEM] Created: Personen (Contact) - Successfully created item
+2026-01-21 22:46:58,292 - INFO - [API] Created new item: PresenceDetection
+2026-01-21 22:46:58,293 - INFO - [ITEM] Created: PresenceDetection (Switch) - Successfully created item
+2026-01-21 22:46:58,295 - INFO - [API] Updated existing item: OperationMode
+2026-01-21 22:46:58,295 - INFO - [ITEM] Updated: OperationMode (Number) - Successfully updated item
+2026-01-21 22:46:58,297 - INFO - [API] Created new item: iPhone_Joerg
+2026-01-21 22:46:58,298 - INFO - [ITEM] Created: iPhone_Joerg (Switch) - Successfully created item
+2026-01-21 22:46:58,300 - INFO - [API] Created new item: iPhone_Julia
+2026-01-21 22:46:58,300 - INFO - [ITEM] Created: iPhone_Julia (Switch) - Successfully created item
+2026-01-21 22:46:58,302 - INFO - [API] Updated existing item: MAN_AlarmMode
+2026-01-21 22:46:58,303 - INFO - [ITEM] Updated: MAN_AlarmMode (Switch) - Successfully updated item
+2026-01-21 22:46:58,305 - INFO - [API] Created new item: ContactSensors
+2026-01-21 22:46:58,305 - INFO - [ITEM] Created: ContactSensors (Group) - Successfully created item
+2026-01-21 22:46:58,307 - INFO - [API] Created new item: NightMode
+2026-01-21 22:46:58,308 - INFO - [ITEM] Created: NightMode (Switch) - Successfully created item
+2026-01-21 22:46:58,310 - INFO - [API] Updated existing item: MAN_AlarmMode
+2026-01-21 22:46:58,310 - INFO - [ITEM] Updated: MAN_AlarmMode (Switch) - Successfully updated item
+2026-01-21 22:46:58,312 - INFO - [API] Updated existing item: NightMode
+2026-01-21 22:46:58,313 - INFO - [ITEM] Updated: NightMode (Switch) - Successfully updated item
+2026-01-21 22:46:58,314 - INFO - [API] Created new item: BatteryStatus
+2026-01-21 22:46:58,315 - INFO - [ITEM] Created: BatteryStatus (Group) - Successfully created item
+2026-01-21 22:46:58,317 - INFO - [API] Created new item: DCH_WT_Kontakt_LueftungenWoechentlich
+2026-01-21 22:46:58,317 - INFO - [ITEM] Created: DCH_WT_Kontakt_LueftungenWoechentlich (Number) - Successfully created item
+2026-01-21 22:46:58,319 - INFO - [API] Updated existing item: DCH_WT_Kontakt_LueftungenProWoche
+2026-01-21 22:46:58,319 - INFO - [ITEM] Updated: DCH_WT_Kontakt_LueftungenProWoche (Number) - Successfully updated item
+2026-01-21 22:46:58,321 - INFO - [API] Created new item: DCH_Kontakt_LueftungenWoechentlich
+2026-01-21 22:46:58,322 - INFO - [ITEM] Created: DCH_Kontakt_LueftungenWoechentlich (Number) - Successfully created item
+2026-01-21 22:46:58,324 - INFO - [API] Updated existing item: DCH_Kontakt_LueftungenProWoche
+2026-01-21 22:46:58,324 - INFO - [ITEM] Updated: DCH_Kontakt_LueftungenProWoche (Number) - Successfully updated item
+2026-01-21 22:46:58,326 - INFO - [API] Created new item: DCH_KID_Kontakt_LueftungenWoechentlich
+2026-01-21 22:46:58,327 - INFO - [ITEM] Created: DCH_KID_Kontakt_LueftungenWoechentlich (Number) - Successfully created item
+2026-01-21 22:46:58,329 - INFO - [API] Updated existing item: DCH_KID_Kontakt_LueftungenProWoche
+2026-01-21 22:46:58,329 - INFO - [ITEM] Updated: DCH_KID_Kontakt_LueftungenProWoche (Number) - Successfully updated item
+2026-01-21 22:46:58,331 - INFO - [API] Created new item: DCH_WORK_Kontakt_LueftungenWoechentlich
+2026-01-21 22:46:58,331 - INFO - [ITEM] Created: DCH_WORK_Kontakt_LueftungenWoechentlich (Number) - Successfully created item
+2026-01-21 22:46:58,333 - INFO - [API] Updated existing item: DCH_WORK_Kontakt_LueftungenProWoche
+2026-01-21 22:46:58,334 - INFO - [ITEM] Updated: DCH_WORK_Kontakt_LueftungenProWoche (Number) - Successfully updated item
+2026-01-21 22:46:58,336 - INFO - [API] Updated existing item: NightMode
+2026-01-21 22:46:58,336 - INFO - [ITEM] Updated: NightMode (Switch) - Successfully updated item
+2026-01-21 22:46:58,338 - INFO - [API] Updated existing item: OperationMode
+2026-01-21 22:46:58,338 - INFO - [ITEM] Updated: OperationMode (Number) - Successfully updated item
+2026-01-21 22:46:58,340 - INFO - [API] Updated existing item: MAN_AlarmMode
+2026-01-21 22:46:58,340 - INFO - [ITEM] Updated: MAN_AlarmMode (Switch) - Successfully updated item
+2026-01-21 22:46:58,342 - INFO - [API] Created new item: RGB_SelectedColor
+2026-01-21 22:46:58,343 - INFO - [ITEM] Created: RGB_SelectedColor (Color) - Successfully created item
+2026-01-21 22:46:58,345 - INFO - [API] Created new item: LEDManualMode
+2026-01-21 22:46:58,345 - INFO - [ITEM] Created: LEDManualMode (Switch) - Successfully created item
+2026-01-21 22:46:58,347 - INFO - [API] Created new item: MS_Lumin
+2026-01-21 22:46:58,347 - INFO - [ITEM] Created: MS_Lumin (Number) - Successfully created item
+2026-01-21 22:46:58,349 - INFO - [API] Updated existing item: MAN_AlarmMode
+2026-01-21 22:46:58,349 - INFO - [ITEM] Updated: MAN_AlarmMode (Switch) - Successfully updated item
+2026-01-21 22:46:58,351 - INFO - [API] Updated existing item: NightMode
+2026-01-21 22:46:58,352 - INFO - [ITEM] Updated: NightMode (Switch) - Successfully updated item
+2026-01-21 22:46:58,353 - INFO - [API] Created new item: wzRGBW_ManualTrigger
+2026-01-21 22:46:58,354 - INFO - [ITEM] Created: wzRGBW_ManualTrigger (Switch) - Successfully created item
+2026-01-21 22:46:58,356 - INFO - [API] Created new item: wzRGBWState
+2026-01-21 22:46:58,357 - INFO - [ITEM] Created: wzRGBWState (String) - Successfully created item
+2026-01-21 22:46:58,359 - INFO - [API] Created new item: HueKuechenschrankColor
+2026-01-21 22:46:58,359 - INFO - [ITEM] Created: HueKuechenschrankColor (Color) - Successfully created item
+2026-01-21 22:46:58,361 - INFO - [API] Created new item: wzRGBW_All
+2026-01-21 22:46:58,361 - INFO - [ITEM] Created: wzRGBW_All (Dimmer) - Successfully created item
+2026-01-21 22:46:58,363 - INFO - [API] Created new item: wzRGBW_R
+2026-01-21 22:46:58,364 - INFO - [ITEM] Created: wzRGBW_R (Dimmer) - Successfully created item
+2026-01-21 22:46:58,369 - INFO - [API] Created new item: wzRGBW_G
+2026-01-21 22:46:58,369 - INFO - [ITEM] Created: wzRGBW_G (Dimmer) - Successfully created item
+2026-01-21 22:46:58,372 - INFO - [API] Created new item: wzRGBW_B
+2026-01-21 22:46:58,372 - INFO - [ITEM] Created: wzRGBW_B (Dimmer) - Successfully created item
+2026-01-21 22:46:58,375 - INFO - [API] Created new item: RM3
+2026-01-21 22:46:58,375 - INFO - [ITEM] Created: RM3 (String) - Successfully created item
+2026-01-21 22:46:58,379 - INFO - [API] Created new item: LG_TV_VolDummy
+2026-01-21 22:46:58,380 - INFO - [ITEM] Created: LG_TV_VolDummy (Number) - Successfully created item
+2026-01-21 22:46:58,383 - INFO - [API] Created new item: LG_TV_Volume
+2026-01-21 22:46:58,389 - INFO - [ITEM] Created: LG_TV_Volume (Dimmer) - Successfully created item
+2026-01-21 22:46:58,392 - INFO - [API] Created new item: LG_TV_ChannelDummy
+2026-01-21 22:46:58,392 - INFO - [ITEM] Created: LG_TV_ChannelDummy (Number) - Successfully created item
+2026-01-21 22:46:58,394 - INFO - [API] Created new item: PlayPS4_Dummy
+2026-01-21 22:46:58,395 - INFO - [ITEM] Created: PlayPS4_Dummy (Switch) - Successfully created item
+2026-01-21 22:46:58,396 - INFO - [API] Created new item: WP_Universal
+2026-01-21 22:46:58,397 - INFO - [ITEM] Created: WP_Universal (Switch) - Successfully created item
+2026-01-21 22:46:58,398 - INFO - [API] Created new item: LG_TV_Power
+2026-01-21 22:46:58,399 - INFO - [ITEM] Created: LG_TV_Power (Switch) - Successfully created item
+2026-01-21 22:46:58,401 - INFO - [API] Created new item: denon_avr_power
+2026-01-21 22:46:58,401 - INFO - [ITEM] Created: denon_avr_power (Switch) - Successfully created item
+2026-01-21 22:46:58,403 - INFO - [API] Created new item: denon_avr_command
+2026-01-21 22:46:58,404 - INFO - [ITEM] Created: denon_avr_command (String) - Successfully created item
+2026-01-21 22:46:58,406 - INFO - [API] Updated existing item: MS_Humid
+2026-01-21 22:46:58,406 - INFO - [ITEM] Updated: MS_Humid (Number) - Successfully updated item
+2026-01-21 22:46:58,408 - INFO - [API] Updated existing item: BatteryStatus
+2026-01-21 22:46:58,408 - INFO - [ITEM] Updated: BatteryStatus (Group) - Successfully updated item
+2026-01-21 22:46:58,410 - INFO - [API] Created new item: TemperatureSensors
+2026-01-21 22:46:58,411 - INFO - [ITEM] Created: TemperatureSensors (Group) - Successfully created item
+2026-01-21 22:46:58,412 - INFO - [API] Created new item: MotionSensors
+2026-01-21 22:46:58,413 - INFO - [ITEM] Created: MotionSensors (Group) - Successfully created item
+2026-01-21 22:46:58,415 - INFO - [API] Updated existing item: ContactSensors
+2026-01-21 22:46:58,415 - INFO - [ITEM] Updated: ContactSensors (Group) - Successfully updated item
+2026-01-21 22:46:58,416 - INFO - [API] Created new item: Health
+2026-01-21 22:46:58,417 - INFO - [ITEM] Created: Health (String) - Successfully created item
+2026-01-21 22:46:58,419 - INFO - [API] Created new item: HealthDetails
+2026-01-21 22:46:58,419 - INFO - [ITEM] Created: HealthDetails (String) - Successfully created item
+2026-01-21 22:46:58,421 - INFO - [API] Created new item: MS_Temp
+2026-01-21 22:46:58,422 - INFO - [ITEM] Created: MS_Temp (Number) - Successfully created item
+2026-01-21 22:46:58,424 - INFO - [API] Updated existing item: MS_Motion
+2026-01-21 22:46:58,424 - INFO - [ITEM] Updated: MS_Motion (Switch) - Successfully updated item
+2026-01-21 22:46:58,426 - INFO - [API] Updated existing item: DCH_Kontakt_Lueftungsdauer
+2026-01-21 22:46:58,427 - INFO - [ITEM] Updated: DCH_Kontakt_Lueftungsdauer (Number) - Successfully updated item
+2026-01-21 22:46:58,428 - INFO - [API] Updated existing item: MS_Motion_LastMovement
+2026-01-21 22:46:58,429 - INFO - [ITEM] Updated: MS_Motion_LastMovement (DateTime) - Successfully updated item
+2026-01-21 22:46:58,430 - INFO - [API] Created new item: WohnzimmerHealth
+2026-01-21 22:46:58,431 - INFO - [ITEM] Created: WohnzimmerHealth (String) - Successfully created item
+2026-01-21 22:46:58,433 - INFO - [API] Created new item: WohnzimmerHealth1
+2026-01-21 22:46:58,433 - INFO - [ITEM] Created: WohnzimmerHealth1 (String) - Successfully created item
+2026-01-21 22:46:58,435 - INFO - [API] Created new item: WohnzimmerHealth2
+2026-01-21 22:46:58,436 - INFO - [ITEM] Created: WohnzimmerHealth2 (String) - Successfully created item
+2026-01-21 22:46:58,439 - INFO - [API] Created new item: WohnzimmerHealth3
+2026-01-21 22:46:58,439 - INFO - [ITEM] Created: WohnzimmerHealth3 (String) - Successfully created item
+2026-01-21 22:46:58,443 - INFO - [API] Updated existing item: DCH_WT_Kontakt_LastOpen
+2026-01-21 22:46:58,443 - INFO - [ITEM] Updated: DCH_WT_Kontakt_LastOpen (DateTime) - Successfully updated item
+2026-01-21 22:46:58,446 - INFO - [API] Created new item: DCH_WT_Temperatur
+2026-01-21 22:46:58,447 - INFO - [ITEM] Created: DCH_WT_Temperatur (Number) - Successfully created item
+2026-01-21 22:46:58,451 - INFO - [API] Created new item: DCH_WT_Helligkeit
+2026-01-21 22:46:58,451 - INFO - [ITEM] Created: DCH_WT_Helligkeit (Number) - Successfully created item
+2026-01-21 22:46:58,454 - INFO - [API] Updated existing item: DCH_WT_Kontakt_Lueftungsdauer
+2026-01-21 22:46:58,455 - INFO - [ITEM] Updated: DCH_WT_Kontakt_Lueftungsdauer (Number) - Successfully updated item
+2026-01-21 22:46:58,457 - INFO - [API] Created new item: DCH_WT_Battery
+2026-01-21 22:46:58,458 - INFO - [ITEM] Created: DCH_WT_Battery (Number) - Successfully created item
+2026-01-21 22:46:58,460 - INFO - [API] Created new item: SchlafzimmerHealth
+2026-01-21 22:46:58,461 - INFO - [ITEM] Created: SchlafzimmerHealth (String) - Successfully created item
+2026-01-21 22:46:58,463 - INFO - [API] Created new item: SchlafzimmerHealth1
+2026-01-21 22:46:58,464 - INFO - [ITEM] Created: SchlafzimmerHealth1 (String) - Successfully created item
+2026-01-21 22:46:58,467 - INFO - [API] Created new item: SchlafzimmerHealth2
+2026-01-21 22:46:58,468 - INFO - [ITEM] Created: SchlafzimmerHealth2 (String) - Successfully created item
+2026-01-21 22:46:58,472 - INFO - [API] Created new item: SchlafzimmerHealth3
+2026-01-21 22:46:58,473 - INFO - [ITEM] Created: SchlafzimmerHealth3 (String) - Successfully created item
+2026-01-21 22:46:58,478 - INFO - [API] Updated existing item: DCH_KID_Kontakt_LastOpen
+2026-01-21 22:46:58,479 - INFO - [ITEM] Updated: DCH_KID_Kontakt_LastOpen (DateTime) - Successfully updated item
+2026-01-21 22:46:58,482 - INFO - [API] Created new item: DCH_KID_Temperatur
+2026-01-21 22:46:58,482 - INFO - [ITEM] Created: DCH_KID_Temperatur (Number) - Successfully created item
+2026-01-21 22:46:58,486 - INFO - [API] Created new item: DCH_KID_Helligkeit
+2026-01-21 22:46:58,486 - INFO - [ITEM] Created: DCH_KID_Helligkeit (Number) - Successfully created item
+2026-01-21 22:46:58,490 - INFO - [API] Updated existing item: DCH_KID_Kontakt_Lueftungsdauer
+2026-01-21 22:46:58,490 - INFO - [ITEM] Updated: DCH_KID_Kontakt_Lueftungsdauer (Number) - Successfully updated item
+2026-01-21 22:46:58,494 - INFO - [API] Created new item: DCH_KID_Battery
+2026-01-21 22:46:58,494 - INFO - [ITEM] Created: DCH_KID_Battery (Number) - Successfully created item
+2026-01-21 22:46:58,499 - INFO - [API] Created new item: KinderzimmerHealth
+2026-01-21 22:46:58,499 - INFO - [ITEM] Created: KinderzimmerHealth (String) - Successfully created item
+2026-01-21 22:46:58,501 - INFO - [API] Created new item: KinderzimmerHealth1
+2026-01-21 22:46:58,502 - INFO - [ITEM] Created: KinderzimmerHealth1 (String) - Successfully created item
+2026-01-21 22:46:58,504 - INFO - [API] Created new item: KinderzimmerHealth2
+2026-01-21 22:46:58,504 - INFO - [ITEM] Created: KinderzimmerHealth2 (String) - Successfully created item
+2026-01-21 22:46:58,506 - INFO - [API] Created new item: KinderzimmerHealth3
+2026-01-21 22:46:58,507 - INFO - [ITEM] Created: KinderzimmerHealth3 (String) - Successfully created item
+2026-01-21 22:46:58,509 - INFO - [API] Updated existing item: DCH_WORK_Kontakt_LastOpen
+2026-01-21 22:46:58,509 - INFO - [ITEM] Updated: DCH_WORK_Kontakt_LastOpen (DateTime) - Successfully updated item
+2026-01-21 22:46:58,511 - INFO - [API] Created new item: DCH_WORK_Temperatur
+2026-01-21 22:46:58,511 - INFO - [ITEM] Created: DCH_WORK_Temperatur (Number) - Successfully created item
+2026-01-21 22:46:58,513 - INFO - [API] Created new item: DCH_WORK_Helligkeit
+2026-01-21 22:46:58,513 - INFO - [ITEM] Created: DCH_WORK_Helligkeit (Number) - Successfully created item
+2026-01-21 22:46:58,515 - INFO - [API] Updated existing item: DCH_WORK_Kontakt_Lueftungsdauer
+2026-01-21 22:46:58,516 - INFO - [ITEM] Updated: DCH_WORK_Kontakt_Lueftungsdauer (Number) - Successfully updated item
+2026-01-21 22:46:58,518 - INFO - [API] Created new item: DCH_WORK_Battery
+2026-01-21 22:46:58,519 - INFO - [ITEM] Created: DCH_WORK_Battery (Number) - Successfully created item
+2026-01-21 22:46:58,520 - INFO - [API] Created new item: ArbeitszimmerHealth
+2026-01-21 22:46:58,521 - INFO - [ITEM] Created: ArbeitszimmerHealth (String) - Successfully created item
+2026-01-21 22:46:58,523 - INFO - [API] Created new item: ArbeitszimmerHealth1
+2026-01-21 22:46:58,524 - INFO - [ITEM] Created: ArbeitszimmerHealth1 (String) - Successfully created item
+2026-01-21 22:46:58,526 - INFO - [API] Created new item: ArbeitszimmerHealth2
+2026-01-21 22:46:58,526 - INFO - [ITEM] Created: ArbeitszimmerHealth2 (String) - Successfully created item
+2026-01-21 22:46:58,528 - INFO - [API] Created new item: ArbeitszimmerHealth3
+2026-01-21 22:46:58,529 - INFO - [ITEM] Created: ArbeitszimmerHealth3 (String) - Successfully created item
+2026-01-21 22:46:58,531 - INFO - [API] Updated existing item: DCH_BM_Motion_LastMovement
+2026-01-21 22:46:58,531 - INFO - [ITEM] Updated: DCH_BM_Motion_LastMovement (DateTime) - Successfully updated item
+2026-01-21 22:46:58,533 - INFO - [API] Created new item: DCH_BM_Temperatur
+2026-01-21 22:46:58,534 - INFO - [ITEM] Created: DCH_BM_Temperatur (Number) - Successfully created item
+2026-01-21 22:46:58,535 - INFO - [API] Created new item: DCH_BM_Helligkeit
+2026-01-21 22:46:58,536 - INFO - [ITEM] Created: DCH_BM_Helligkeit (Number) - Successfully created item
+2026-01-21 22:46:58,538 - INFO - [API] Created new item: DCH_BM_Battery
+2026-01-21 22:46:58,539 - INFO - [ITEM] Created: DCH_BM_Battery (Number) - Successfully created item
+2026-01-21 22:46:58,542 - INFO - [API] Created new item: FlurHealth
+2026-01-21 22:46:58,542 - INFO - [ITEM] Created: FlurHealth (String) - Successfully created item
+2026-01-21 22:46:58,545 - INFO - [API] Created new item: FlurHealth1
+2026-01-21 22:46:58,546 - INFO - [ITEM] Created: FlurHealth1 (String) - Successfully created item
+2026-01-21 22:46:58,549 - INFO - [API] Created new item: FlurHealth2
+2026-01-21 22:46:58,549 - INFO - [ITEM] Created: FlurHealth2 (String) - Successfully created item
+2026-01-21 22:46:58,552 - INFO - [API] Updated existing item: Eye_Motion_LastMovement
+2026-01-21 22:46:58,552 - INFO - [ITEM] Updated: Eye_Motion_LastMovement (DateTime) - Successfully updated item
+2026-01-21 22:46:58,555 - INFO - [API] Created new item: EyeTemperature
+2026-01-21 22:46:58,556 - INFO - [ITEM] Created: EyeTemperature (Number) - Successfully created item
+2026-01-21 22:46:58,572 - INFO - [API] Updated existing item: EyeLuminance
+2026-01-21 22:46:58,575 - INFO - [ITEM] Updated: EyeLuminance (Number) - Successfully updated item
+2026-01-21 22:46:58,591 - INFO - [API] Created new item: EyeBattery
+2026-01-21 22:46:58,594 - INFO - [ITEM] Created: EyeBattery (Number) - Successfully created item
+2026-01-21 22:46:58,604 - INFO - [API] Created new item: BadHealth
+2026-01-21 22:46:58,607 - INFO - [ITEM] Created: BadHealth (String) - Successfully created item
+2026-01-21 22:46:58,622 - INFO - [API] Created new item: FischeFuettern
+2026-01-21 22:46:58,625 - INFO - [ITEM] Created: FischeFuettern (Switch) - Successfully created item
+2026-01-21 22:46:58,670 - INFO - [API] Created new item: Wall_Plug
+2026-01-21 22:46:58,679 - INFO - [ITEM] Created: Wall_Plug (Switch) - Successfully created item
+2026-01-21 22:46:58,691 - INFO - [API] Created new item: TV_Power_Echo
+2026-01-21 22:46:58,693 - INFO - [ITEM] Created: TV_Power_Echo (Switch) - Successfully created item
+2026-01-21 22:46:58,702 - INFO - [API] Updated existing item: WP_Universal
+2026-01-21 22:46:58,704 - INFO - [ITEM] Updated: WP_Universal (Switch) - Successfully updated item
+2026-01-21 22:46:58,713 - INFO - [API] Updated existing item: LG_TV_Power
+2026-01-21 22:46:58,714 - INFO - [ITEM] Updated: LG_TV_Power (Switch) - Successfully updated item
+2026-01-21 22:46:58,722 - INFO - [API] Created new item: MiRobot_Vacuum_Echo
+2026-01-21 22:46:58,724 - INFO - [ITEM] Created: MiRobot_Vacuum_Echo (Switch) - Successfully created item
+2026-01-21 22:46:58,733 - INFO - [API] Created new item: actionControl
+2026-01-21 22:46:58,734 - INFO - [ITEM] Created: actionControl (String) - Successfully created item
+2026-01-21 22:46:58,741 - INFO - [API] Created new item: MiRobot_Vacuum_Spot_Echo
+2026-01-21 22:46:58,744 - INFO - [ITEM] Created: MiRobot_Vacuum_Spot_Echo (Switch) - Successfully created item
+2026-01-21 22:46:58,754 - INFO - [API] Created new item: All_Echo
+2026-01-21 22:46:58,757 - INFO - [ITEM] Created: All_Echo (Switch) - Successfully created item
+2026-01-21 22:46:58,768 - INFO - [API] Updated existing item: NAS
+2026-01-21 22:46:58,771 - INFO - [ITEM] Updated: NAS (Switch) - Successfully updated item
+2026-01-21 22:46:58,780 - INFO - [API] Created new item: HP_Command_DimScreen
+2026-01-21 22:46:58,783 - INFO - [ITEM] Created: HP_Command_DimScreen (Switch) - Successfully created item
+2026-01-21 22:46:58,793 - INFO - [API] Created new item: HP_Command
+2026-01-21 22:46:58,795 - INFO - [ITEM] Created: HP_Command (String) - Successfully created item
+2026-01-21 22:46:58,801 - INFO - [API] Created new item: HP_Command_UpdateItems
+2026-01-21 22:46:58,803 - INFO - [ITEM] Created: HP_Command_UpdateItems (Switch) - Successfully created item
+2026-01-21 22:46:58,812 - INFO - [API] Created new item: HP_Command_BlinkFlash
+2026-01-21 22:46:58,817 - INFO - [ITEM] Created: HP_Command_BlinkFlash (Switch) - Successfully created item
+2026-01-21 22:46:58,824 - INFO - [API] Created new item: HP_Command_DisplayLight
+2026-01-21 22:46:58,825 - INFO - [ITEM] Created: HP_Command_DisplayLight (Dimmer) - Successfully created item
+2026-01-21 22:46:58,839 - INFO - [API] Updated existing item: DCH_BM_Motion
+2026-01-21 22:46:58,840 - INFO - [ITEM] Updated: DCH_BM_Motion (Switch) - Successfully updated item
+2026-01-21 22:46:58,847 - INFO - [API] Created new item: AstroIsNight
+2026-01-21 22:46:58,849 - INFO - [ITEM] Created: AstroIsNight (Switch) - Successfully created item
+2026-01-21 22:46:58,857 - INFO - [API] Created new item: HueZoneKorridorSwitch
+2026-01-21 22:46:58,859 - INFO - [ITEM] Created: HueZoneKorridorSwitch (Switch) - Successfully created item
+2026-01-21 22:46:58,867 - INFO - [API] Created new item: FlurStatus
+2026-01-21 22:46:58,870 - INFO - [ITEM] Created: FlurStatus (String) - Successfully created item
+2026-01-21 22:46:58,879 - INFO - [API] Created new item: FlurStatusType
+2026-01-21 22:46:58,880 - INFO - [ITEM] Created: FlurStatusType (String) - Successfully created item
+2026-01-21 22:46:58,886 - INFO - [API] Updated existing item: LG_TV_Power
+2026-01-21 22:46:58,887 - INFO - [ITEM] Updated: LG_TV_Power (Switch) - Successfully updated item
+2026-01-21 22:46:58,897 - INFO - [API] Created new item: HueZoneTVSwitch
+2026-01-21 22:46:58,901 - INFO - [ITEM] Created: HueZoneTVSwitch (Switch) - Successfully created item
+2026-01-21 22:46:58,914 - INFO - [API] Created new item: HueZoneTVBrightness
+2026-01-21 22:46:58,919 - INFO - [ITEM] Created: HueZoneTVBrightness (Dimmer) - Successfully created item
+2026-01-21 22:46:58,927 - INFO - [API] Created new item: Aussensteckdose
+2026-01-21 22:46:58,928 - INFO - [ITEM] Created: Aussensteckdose (Switch) - Successfully created item
+2026-01-21 22:46:58,942 - INFO - [API] Created new item: WallPlug_AutoOff
+2026-01-21 22:46:58,943 - INFO - [ITEM] Created: WallPlug_AutoOff (Switch) - Successfully created item
+2026-01-21 22:46:58,955 - INFO - [API] Updated existing item: LG_TV_Power
+2026-01-21 22:46:58,959 - INFO - [ITEM] Updated: LG_TV_Power (Switch) - Successfully updated item
+2026-01-21 22:46:58,968 - INFO - [API] Created new item: WP_Universal_AutoOff_State
+2026-01-21 22:46:58,970 - INFO - [ITEM] Created: WP_Universal_AutoOff_State (String) - Successfully created item
+2026-01-21 22:46:58,977 - INFO - [API] Updated existing item: WP_Universal
+2026-01-21 22:46:58,980 - INFO - [ITEM] Updated: WP_Universal (Switch) - Successfully updated item
+2026-01-21 22:46:58,988 - INFO - [API] Created new item: WP_Universal_Power
+2026-01-21 22:46:58,990 - INFO - [ITEM] Created: WP_Universal_Power (Number) - Successfully created item
+2026-01-21 22:46:58,996 - INFO - [API] Updated existing item: AstroIsNight
+2026-01-21 22:46:58,997 - INFO - [ITEM] Updated: AstroIsNight (Switch) - Successfully updated item
+2026-01-21 22:46:58,998 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 22:46:59,009 - INFO - Found 4 unique binding(s) referenced in rules
+2026-01-21 22:46:59,010 - INFO -   - network: Network thing channels (in 1 file(s))
+2026-01-21 22:46:59,010 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 22:46:59,011 - INFO -   - zwave: Z-Wave thing channels (in 1 file(s))
+2026-01-21 22:46:59,011 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 22:46:59,011 - INFO - 
+--- Installing Bindings ---
+2026-01-21 22:46:59,045 - INFO - [API] Successfully installed addon: binding-network
+2026-01-21 22:46:59,048 - INFO - [BINDING] Installed: network - Network thing channels
+2026-01-21 22:46:59,048 - INFO -   [BINDING] Success: Binding 'network' installed
+2026-01-21 22:46:59,057 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 22:46:59,060 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 22:46:59,060 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 22:46:59,069 - INFO - [API] Successfully installed addon: binding-zwave
+2026-01-21 22:46:59,071 - INFO - [BINDING] Installed: zwave - Z-Wave thing channels
+2026-01-21 22:46:59,071 - INFO -   [BINDING] Success: Binding 'zwave' installed
+2026-01-21 22:46:59,078 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 22:46:59,080 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 22:46:59,080 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 22:46:59,093 - INFO - 
+--- Creating 58 Rules ---
+2026-01-21 22:46:59,107 - INFO -   [API] Created new rule: dimmer_AutoDimmer_Maria_Lampe_1
+2026-01-21 22:46:59,109 - INFO - [RULE] Created: dimmer_AutoDimmer_Maria_Lampe_1 (Auto-Dimmer Maria Lampe) - Successfully created rule
+2026-01-21 22:46:59,116 - INFO -   [API] Created new rule: dimmer_AutoDimmer_Sofa_Lampe_2
+2026-01-21 22:46:59,117 - INFO - [RULE] Created: dimmer_AutoDimmer_Sofa_Lampe_2 (Auto-Dimmer Sofa Lampe) - Successfully created rule
+2026-01-21 22:46:59,125 - INFO -   [API] Created new rule: dimmer_AutoDimmer_Schlafzimmer_Lampe_3
+2026-01-21 22:46:59,127 - INFO - [RULE] Created: dimmer_AutoDimmer_Schlafzimmer_Lampe_3 (Auto-Dimmer Schlafzimmer Lampe) - Successfully created rule
+2026-01-21 22:46:59,136 - INFO -   [API] Created new rule: flood-sensor_Flood_Sensor_Kitchen_Alarm_1
+2026-01-21 22:46:59,141 - INFO - [RULE] Created: flood-sensor_Flood_Sensor_Kitchen_Alarm_1 (Flood Sensor Kitchen Alarm) - Successfully created rule
+2026-01-21 22:46:59,150 - INFO -   [API] Created new rule: window_sensor_Lftungsdauer_Schlafzimmer_1
+2026-01-21 22:46:59,152 - INFO - [RULE] Created: window_sensor_Lftungsdauer_Schlafzimmer_1 (Lüftungsdauer Schlafzimmer) - Successfully created rule
+2026-01-21 22:46:59,160 - INFO -   [API] Created new rule: window_sensor_Lftungsdauer_Terrassentuer_2
+2026-01-21 22:46:59,162 - INFO - [RULE] Created: window_sensor_Lftungsdauer_Terrassentuer_2 (Lüftungsdauer Terrassentuer) - Successfully created rule
+2026-01-21 22:46:59,172 - INFO -   [API] Created new rule: window_sensor_Lftungsdauer_Kinderzimmerfenster_3
+2026-01-21 22:46:59,174 - INFO - [RULE] Created: window_sensor_Lftungsdauer_Kinderzimmerfenster_3 (Lüftungsdauer Kinderzimmerfenster) - Successfully created rule
+2026-01-21 22:46:59,183 - INFO -   [API] Created new rule: window_sensor_Lftungsdauer_Arbeitszimmerfenster_4
+2026-01-21 22:46:59,185 - INFO - [RULE] Created: window_sensor_Lftungsdauer_Arbeitszimmerfenster_4 (Lüftungsdauer Arbeitszimmerfenster) - Successfully created rule
+2026-01-21 22:46:59,194 - INFO -   [API] Created new rule: window_sensor_Einbruchsalarm_Terrassentuer_5
+2026-01-21 22:46:59,196 - INFO - [RULE] Created: window_sensor_Einbruchsalarm_Terrassentuer_5 (Einbruchsalarm Terrassentuer) - Successfully created rule
+2026-01-21 22:46:59,209 - INFO -   [API] Created new rule: window_sensor_Einbruchsalarm_Schlafzimmerfenster_6
+2026-01-21 22:46:59,213 - INFO - [RULE] Created: window_sensor_Einbruchsalarm_Schlafzimmerfenster_6 (Einbruchsalarm Schlafzimmerfenster) - Successfully created rule
+2026-01-21 22:46:59,221 - INFO -   [API] Created new rule: window_sensor_Einbruchsalarm_Kinderzimmerfenster_7
+2026-01-21 22:46:59,223 - INFO - [RULE] Created: window_sensor_Einbruchsalarm_Kinderzimmerfenster_7 (Einbruchsalarm Kinderzimmerfenster) - Successfully created rule
+2026-01-21 22:46:59,228 - INFO -   [API] Created new rule: window_sensor_Einbruchsalarm_Arbeitszimmerfenster_8
+2026-01-21 22:46:59,229 - INFO - [RULE] Created: window_sensor_Einbruchsalarm_Arbeitszimmerfenster_8 (Einbruchsalarm Arbeitszimmerfenster) - Successfully created rule
+2026-01-21 22:46:59,232 - INFO -   [API] Created new rule: window_sensor_Tueren_offen_insgesamt_9
+2026-01-21 22:46:59,232 - INFO - [RULE] Created: window_sensor_Tueren_offen_insgesamt_9 (Tueren offen insgesamt) - Successfully created rule
+2026-01-21 22:46:59,235 - INFO -   [API] Created new rule: eye_Eye_Bewegung_1
+2026-01-21 22:46:59,235 - INFO - [RULE] Created: eye_Eye_Bewegung_1 (Eye Bewegung) - Successfully created rule
+2026-01-21 22:46:59,237 - INFO -   [API] Created new rule: eye_Eye_Keine_Bewegung_2
+2026-01-21 22:46:59,238 - INFO - [RULE] Created: eye_Eye_Keine_Bewegung_2 (Eye Keine Bewegung) - Successfully created rule
+2026-01-21 22:46:59,240 - INFO -   [API] Created new rule: eye_Eye_Helligkeit_3
+2026-01-21 22:46:59,241 - INFO - [RULE] Created: eye_Eye_Helligkeit_3 (Eye Helligkeit) - Successfully created rule
+2026-01-21 22:46:59,244 - INFO -   [API] Created new rule: generelle_regeln_Szenen_Auswahl_1
+2026-01-21 22:46:59,245 - INFO - [RULE] Created: generelle_regeln_Szenen_Auswahl_1 (Szenen Auswahl) - Successfully created rule
+2026-01-21 22:46:59,253 - INFO -   [API] Created new rule: generelle_regeln_Alarm_eingeschaltet_2
+2026-01-21 22:46:59,254 - INFO - [RULE] Created: generelle_regeln_Alarm_eingeschaltet_2 (Alarm eingeschaltet) - Successfully created rule
+2026-01-21 22:46:59,260 - INFO -   [API] Created new rule: generelle_regeln_Alarm_ausgeschaltet_3
+2026-01-21 22:46:59,261 - INFO - [RULE] Created: generelle_regeln_Alarm_ausgeschaltet_3 (Alarm ausgeschaltet) - Successfully created rule
+2026-01-21 22:46:59,268 - INFO -   [API] Created new rule: generelle_regeln_NAS_DS718_eingeschaltet_4
+2026-01-21 22:46:59,269 - INFO - [RULE] Created: generelle_regeln_NAS_DS718_eingeschaltet_4 (NAS DS718+ eingeschaltet) - Successfully created rule
+2026-01-21 22:46:59,274 - INFO -   [API] Created new rule: generelle_regeln_NAS_DS212_eingeschaltet_5
+2026-01-21 22:46:59,275 - INFO - [RULE] Created: generelle_regeln_NAS_DS212_eingeschaltet_5 (NAS DS212+ eingeschaltet) - Successfully created rule
+2026-01-21 22:46:59,283 - INFO -   [API] Created new rule: generelle_regeln_Bewegungsmelder_Flur_und_Flur_dunkel_6
+2026-01-21 22:46:59,285 - INFO - [RULE] Created: generelle_regeln_Bewegungsmelder_Flur_und_Flur_dunkel_6 (Bewegungsmelder Flur und Flur dunkel) - Successfully created rule
+2026-01-21 22:46:59,294 - INFO -   [API] Created new rule: generelle_regeln_Hohe_Luftfeuchtigkeit_7
+2026-01-21 22:46:59,295 - INFO - [RULE] Created: generelle_regeln_Hohe_Luftfeuchtigkeit_7 (Hohe Luftfeuchtigkeit) - Successfully created rule
+2026-01-21 22:46:59,302 - INFO -   [API] Created new rule: generelle_regeln_Alarm_bei_Bewegung_8
+2026-01-21 22:46:59,302 - INFO - [RULE] Created: generelle_regeln_Alarm_bei_Bewegung_8 (Alarm bei Bewegung) - Successfully created rule
+2026-01-21 22:46:59,305 - INFO -   [API] Created new rule: generelle_regeln_Aquarium_offline_9
+2026-01-21 22:46:59,306 - INFO - [RULE] Created: generelle_regeln_Aquarium_offline_9 (Aquarium offline) - Successfully created rule
+2026-01-21 22:46:59,314 - INFO -   [API] Created new rule: generelle_regeln_Aquarium_online_10
+2026-01-21 22:46:59,315 - INFO - [RULE] Created: generelle_regeln_Aquarium_online_10 (Aquarium online) - Successfully created rule
+2026-01-21 22:46:59,328 - INFO -   [API] Created new rule: generelle_regeln_Letzte_Bewegung_overall_11
+2026-01-21 22:46:59,329 - INFO - [RULE] Created: generelle_regeln_Letzte_Bewegung_overall_11 (Letzte Bewegung overall) - Successfully created rule
+2026-01-21 22:46:59,335 - INFO -   [API] Created new rule: presence_Presence_NEW_1
+2026-01-21 22:46:59,336 - INFO - [RULE] Created: presence_Presence_NEW_1 (Presence NEW) - Successfully created rule
+2026-01-21 22:46:59,345 - INFO -   [API] Created new rule: presence_Presence_2
+2026-01-21 22:46:59,346 - INFO - [RULE] Created: presence_Presence_2 (Presence) - Successfully created rule
+2026-01-21 22:46:59,351 - INFO -   [API] Created new rule: dashbutton_Dash_button_pressed_1
+2026-01-21 22:46:59,352 - INFO - [RULE] Created: dashbutton_Dash_button_pressed_1 (Dash button pressed) - Successfully created rule
+2026-01-21 22:46:59,355 - INFO -   [API] Created new rule: scheduled_Schedule_Initialize_Weekly_Sonntag_00_Uhr_1
+2026-01-21 22:46:59,356 - INFO - [RULE] Created: scheduled_Schedule_Initialize_Weekly_Sonntag_00_Uhr_1 (Schedule: Initialize Weekly: Sonntag 00 Uhr) - Successfully created rule
+2026-01-21 22:46:59,359 - INFO -   [API] Created new rule: scheduled_Schedule_Alarm_OFF_6AM_MoSo_2
+2026-01-21 22:46:59,359 - INFO - [RULE] Created: scheduled_Schedule_Alarm_OFF_6AM_MoSo_2 (Schedule: Alarm OFF 6AM Mo.-So) - Successfully created rule
+2026-01-21 22:46:59,362 - INFO -   [API] Created new rule: scheduled_Schedule_Alarm_OFF_7AM_SaSo_3
+2026-01-21 22:46:59,363 - INFO - [RULE] Created: scheduled_Schedule_Alarm_OFF_7AM_SaSo_3 (Schedule: Alarm OFF 7AM Sa.-So.) - Successfully created rule
+2026-01-21 22:46:59,368 - INFO -   [API] Created new rule: scheduled_Schedule_Alarm_ON_1AM_MoSo_4
+2026-01-21 22:46:59,368 - INFO - [RULE] Created: scheduled_Schedule_Alarm_ON_1AM_MoSo_4 (Schedule: Alarm ON 1AM Mo.-So.) - Successfully created rule
+2026-01-21 22:46:59,373 - INFO -   [API] Created new rule: rgbw_Licht_presets_1
+2026-01-21 22:46:59,373 - INFO - [RULE] Created: rgbw_Licht_presets_1 (Licht presets) - Successfully created rule
+2026-01-21 22:46:59,378 - INFO -   [API] Created new rule: rgbw_Licht_an_bei_Dunkelheit_2
+2026-01-21 22:46:59,378 - INFO - [RULE] Created: rgbw_Licht_an_bei_Dunkelheit_2 (Licht an bei Dunkelheit) - Successfully created rule
+2026-01-21 22:46:59,382 - INFO -   [API] Created new rule: rooms-health_Overall_Health_1
+2026-01-21 22:46:59,382 - INFO - [RULE] Created: rooms-health_Overall_Health_1 (Overall Health) - Successfully created rule
+2026-01-21 22:46:59,385 - INFO -   [API] Created new rule: rooms-health_Health_Wohnzimmer_2
+2026-01-21 22:46:59,386 - INFO - [RULE] Created: rooms-health_Health_Wohnzimmer_2 (Health: Wohnzimmer) - Successfully created rule
+2026-01-21 22:46:59,391 - INFO -   [API] Created new rule: rooms-health_Health_Schlafzimmer_3
+2026-01-21 22:46:59,391 - INFO - [RULE] Created: rooms-health_Health_Schlafzimmer_3 (Health: Schlafzimmer) - Successfully created rule
+2026-01-21 22:46:59,395 - INFO -   [API] Created new rule: rooms-health_Health_Kinderzimmer_4
+2026-01-21 22:46:59,395 - INFO - [RULE] Created: rooms-health_Health_Kinderzimmer_4 (Health: Kinderzimmer) - Successfully created rule
+2026-01-21 22:46:59,398 - INFO -   [API] Created new rule: rooms-health_Health_Kinderzimmer_2__Arbeitszimmer_5
+2026-01-21 22:46:59,399 - INFO - [RULE] Created: rooms-health_Health_Kinderzimmer_2__Arbeitszimmer_5 (Health: Kinderzimmer 2 / Arbeitszimmer) - Successfully created rule
+2026-01-21 22:46:59,401 - INFO -   [API] Created new rule: rooms-health_Health_Flur_6
+2026-01-21 22:46:59,401 - INFO - [RULE] Created: rooms-health_Health_Flur_6 (Health: Flur) - Successfully created rule
+2026-01-21 22:46:59,403 - INFO -   [API] Created new rule: rooms-health_Health_Bad_7
+2026-01-21 22:46:59,404 - INFO - [RULE] Created: rooms-health_Health_Bad_7 (Health: Bad) - Successfully created rule
+2026-01-21 22:46:59,406 - INFO -   [API] Created new rule: alexa_Fische_fuettern_1
+2026-01-21 22:46:59,406 - INFO - [RULE] Created: alexa_Fische_fuettern_1 (Fische fuettern) - Successfully created rule
+2026-01-21 22:46:59,408 - INFO -   [API] Created new rule: alexa_TV_Power_Echo_2
+2026-01-21 22:46:59,408 - INFO - [RULE] Created: alexa_TV_Power_Echo_2 (TV Power Echo) - Successfully created rule
+2026-01-21 22:46:59,411 - INFO -   [API] Created new rule: alexa_Robot_Vacuum_Echo_3
+2026-01-21 22:46:59,411 - INFO - [RULE] Created: alexa_Robot_Vacuum_Echo_3 (Robot Vacuum Echo) - Successfully created rule
+2026-01-21 22:46:59,413 - INFO -   [API] Created new rule: alexa_Robot_Vacuum_Echo_Spot_4
+2026-01-21 22:46:59,413 - INFO - [RULE] Created: alexa_Robot_Vacuum_Echo_Spot_4 (Robot Vacuum Echo Spot) - Successfully created rule
+2026-01-21 22:46:59,416 - INFO -   [API] Created new rule: alexa_Switch_all_5
+2026-01-21 22:46:59,416 - INFO - [RULE] Created: alexa_Switch_all_5 (Switch all) - Successfully created rule
+2026-01-21 22:46:59,419 - INFO -   [API] Created new rule: habpanel_Habpanel_Dim_Screen_1
+2026-01-21 22:46:59,420 - INFO - [RULE] Created: habpanel_Habpanel_Dim_Screen_1 (Habpanel: Dim Screen) - Successfully created rule
+2026-01-21 22:46:59,422 - INFO -   [API] Created new rule: habpanel_Habpanel_Update_Items_2
+2026-01-21 22:46:59,422 - INFO - [RULE] Created: habpanel_Habpanel_Update_Items_2 (Habpanel: Update Items) - Successfully created rule
+2026-01-21 22:46:59,424 - INFO -   [API] Created new rule: habpanel_Habpanel_Blink_Flash_3
+2026-01-21 22:46:59,424 - INFO - [RULE] Created: habpanel_Habpanel_Blink_Flash_3 (Habpanel: Blink Flash) - Successfully created rule
+2026-01-21 22:46:59,426 - INFO -   [API] Created new rule: habpanel_Habpanel_Display_Helligkeit_4
+2026-01-21 22:46:59,426 - INFO - [RULE] Created: habpanel_Habpanel_Display_Helligkeit_4 (Habpanel: Display Helligkeit) - Successfully created rule
+2026-01-21 22:46:59,428 - INFO -   [API] Created new rule: hue_Hue_Flur_Nachtlicht_1
+2026-01-21 22:46:59,428 - INFO - [RULE] Created: hue_Hue_Flur_Nachtlicht_1 (Hue: Flur Nachtlicht) - Successfully created rule
+2026-01-21 22:46:59,430 - INFO -   [API] Created new rule: hue_Hue_Fernseherlicht_2
+2026-01-21 22:46:59,431 - INFO - [RULE] Created: hue_Hue_Fernseherlicht_2 (Hue: Fernseherlicht) - Successfully created rule
+2026-01-21 22:46:59,433 - INFO -   [API] Created new rule: wallplug_Kaffemaschine_auto_off_1
+2026-01-21 22:46:59,433 - INFO - [RULE] Created: wallplug_Kaffemaschine_auto_off_1 (Kaffemaschine auto off) - Successfully created rule
+2026-01-21 22:46:59,435 - INFO -   [API] Created new rule: wallplug_Hifi_Autooff_2
+2026-01-21 22:46:59,435 - INFO - [RULE] Created: wallplug_Hifi_Autooff_2 (Hifi Auto-off) - Successfully created rule
+2026-01-21 22:46:59,437 - INFO -   [API] Created new rule: astro_Astro_Nacht_beginnt_1
+2026-01-21 22:46:59,438 - INFO - [RULE] Created: astro_Astro_Nacht_beginnt_1 (Astro: Nacht beginnt) - Successfully created rule
+2026-01-21 22:46:59,440 - INFO -   [API] Created new rule: astro_Astro_Tag_beginnt_2
+2026-01-21 22:46:59,440 - INFO - [RULE] Created: astro_Astro_Tag_beginnt_2 (Astro: Tag beginnt) - Successfully created rule
+2026-01-21 22:46:59,440 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 22:46:59,440 - INFO - Execution completed at 2026-01-21 22:46:59.440497
+2026-01-21 22:46:59,440 - INFO - Total duration: 18.60 seconds
+2026-01-21 22:46:59,440 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 22:46:59,440 - INFO - Items Created: 144
+2026-01-21 22:46:59,441 - INFO - Items Updated: 38
+2026-01-21 22:46:59,441 - INFO - Rules Created: 58
+2026-01-21 22:46:59,441 - INFO - Rules Skipped: 0
+2026-01-21 22:46:59,441 - INFO - Bindings Installed: 4
+2026-01-21 22:46:59,441 - INFO - Bindings Failed: 0
+2026-01-21 22:46:59,441 - INFO - Bindings Not Installable: 0
+2026-01-21 22:46:59,441 - INFO - Errors: 1
+2026-01-21 22:46:59,441 - INFO - Success Rate: 99.59%
+2026-01-21 22:46:59,441 - INFO - 
+All logs saved to: shared_data/20260121_224640_gemini_openhab-config-main
+2026-01-21 22:46:59,441 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_224640_gemini_openhab-config-main/complete.txt

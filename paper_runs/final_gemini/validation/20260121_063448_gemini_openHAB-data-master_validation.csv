@@ -1,0 +1,35 @@
+SUMMARY
+App Name,openHAB-data-master
+Experiment Mode,gemini
+Execution Folder,20260121_063448_gemini_openHAB-data-master
+Total Expected,9
+Total Created,12
+Correctly Created,9
+Misconfigured,0
+Missing,0
+Extra,3
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+licht_bz_duschlampe_helligkeit,Dimmer,
+steckdose_bz_wama_watt,Number,
+nacht_event,Switch,
+wama_status,Number,Waschmaschine Status [MAP(wama_status.map):%d]
+steckdose_iz_mondlampe_anaus,Switch,
+licht_wz_sofalampe_helligkeit,Dimmer,
+licht_bz_spiegellampe_helligkeit,Dimmer,
+kodi_control,Player,Wiedergabe
+licht_wz_stehlampe_helligkeit,Dimmer,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+wetter_temperatur,Number,Created
+koid_control,Player,Created
+wetter_luftfeuchtigkeit,Number,Created

@@ -1,0 +1,69 @@
+ 
+ 
+def groupSwitch2(a, b, state){
+ 	a.sendCommand(state) 	
+ 	createTimer(now.plusSeconds(1))
+ 	b.sendCommand(state)
+}
+
+ 
+
+rule BueroAlleOn
+	when Item BueroAlle received command ON
+then
+	groupSwitch2.apply(BRIGDE_2_1_BUERO_FENSTERBANK,BRIGDE_2_2_BUERO_DECKE, "ON")
+	BUERO_SCHRANK.sendCommand(ON)
+
+end
+
+rule BueroAlleOff
+	when Item BueroAlle received command OFF
+then
+	groupSwitch2.apply(BRIGDE_2_1_BUERO_FENSTERBANK,BRIGDE_2_2_BUERO_DECKE, "OFF")
+	BUERO_SCHRANK.sendCommand(OFF)
+end
+
+ 
+rule SchalfzimmerAlleOn
+	when Item SchlafzimmerAlle received command ON
+then
+	groupSwitch2.apply(BRIGDE_2_3_SZ_MICHAEL,BRIGDE_2_4_SZ_SERENA, "ON")
+
+end
+
+ 
+rule SchalfzimmerAlleOff
+when
+Item SchlafzimmerAlle received command OFF
+then
+	groupSwitch2.apply(BRIGDE_2_3_SZ_MICHAEL,BRIGDE_2_4_SZ_SERENA, "OFF")
+end
+
+ 
+rule SchlafzimmerDimmedTo50At645
+when
+	Time cron "0 45 6 * * ?"
+then
+	//	sendCommand(BRIGDE_2_1_BUERO_FENSTERBANK, 10)
+		
+		groupSwitch2.apply(BRIGDE_2_3_SZ_MICHAEL,BRIGDE_2_4_SZ_SERENA, "10")
+end
+
+rule SchlafzimmerDimmedTo90At700
+when
+	Time cron "0 0 7 * * ?"
+then
+//		sendCommand(BRIGDE_2_1_BUERO_FENSTERBANK, 90)
+			groupSwitch2.apply(BRIGDE_2_3_SZ_MICHAEL,BRIGDE_2_4_SZ_SERENA, "90")
+end
+ 
+ 
+rule SchlafzimmerOffAt730
+when
+	Time cron "0 20 7 * * ?"
+then
+	//	sendCommand(BRIGDE_2_1_BUERO_FENSTERBANK, OFF)
+			groupSwitch2.apply(BRIGDE_2_3_SZ_MICHAEL,BRIGDE_2_4_SZ_SERENA, "OFF")
+end
+
+

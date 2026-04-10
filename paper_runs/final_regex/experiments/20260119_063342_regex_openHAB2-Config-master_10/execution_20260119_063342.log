@@ -1,0 +1,233 @@
+2026-01-19 06:33:42,808 - INFO - Execution started at 2026-01-19 06:33:42.808034
+2026-01-19 06:33:42,808 - INFO - Output directory: shared_data/20260119_063342_regex_openHAB2-Config-master_10
+2026-01-19 06:33:42,808 - INFO - Output directory: shared_data/20260119_063342_regex_openHAB2-Config-master_10
+2026-01-19 06:33:42,808 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:33:42,809 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:33:42,820 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:45,824 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:48,912 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:51,976 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:54,991 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:58,101 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:33:58,102 - INFO - Fetched - 12 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:33:58,102 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:33:58,102 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:33:58,102 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:33:58,102 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:33:58,112 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:33:58,112 - INFO - [WARN] No filter specified. Deleting all 13 rules.
+2026-01-19 06:33:58,122 - INFO -   [DELETED] Rule: wama_status_Waschmaschinenstatus_1
+2026-01-19 06:33:58,129 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:33:58,134 - INFO -   [DELETED] Rule: nacht_Sonnenaufgang__Nachtende_1
+2026-01-19 06:33:58,138 - INFO -   [DELETED] Rule: twitter_WaMa_Aktiv_3
+2026-01-19 06:33:58,143 - INFO -   [DELETED] Rule: nacht_Sonnenuntergang__Nachtbeginn_2
+2026-01-19 06:33:58,147 - INFO -   [DELETED] Rule: ingasmondlicht_Ingas_Mond_nach_30_Minuten_ausmachen_1
+2026-01-19 06:33:58,150 - INFO -   [DELETED] Rule: kodi_Licht_fast_aus_wenn_Kodi_luft_2
+2026-01-19 06:33:58,153 - INFO -   [DELETED] Rule: twitter_Guten_Morgen_Tweet_1
+2026-01-19 06:33:58,155 - INFO -   [DELETED] Rule: badezimmer_nachtlicht_Nachts_im_Badezimmer_Licht_dimmen_1
+2026-01-19 06:33:58,157 - INFO -   [DELETED] Rule: twitter_WaMa_Standby_2
+2026-01-19 06:33:58,159 - INFO -   [DELETED] Rule: badezimmer_nachtlicht_Morgens_das_Licht_im_Badezimmer_wieder_hell_2
+2026-01-19 06:33:58,163 - INFO -   [DELETED] Rule: twitter_WaMa_fertig_4
+2026-01-19 06:33:58,166 - INFO -   [DELETED] Rule: kodi_Etwas_Licht_wenn_Kodi_pausiert_1
+2026-01-19 06:33:58,166 - INFO - Deleted 12 rules, failed 1.
+2026-01-19 06:33:58,166 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:33:58,166 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:33:58,171 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:33:58,171 - INFO - [WARN] No filter specified. Deleting all 12 items.
+2026-01-19 06:33:58,174 - INFO -   [DELETED] Item: steckdose_iz_mondlampe_anaus
+2026-01-19 06:33:58,176 - INFO -   [DELETED] Item: licht_bz_spiegellampe_helligkeit
+2026-01-19 06:33:58,178 - INFO -   [DELETED] Item: wama_status
+2026-01-19 06:33:58,180 - INFO -   [DELETED] Item: kodi_control
+2026-01-19 06:33:58,183 - INFO -   [DELETED] Item: licht_wz_stehlampe_helligkeit
+2026-01-19 06:33:58,186 - INFO -   [DELETED] Item: koid_control
+2026-01-19 06:33:58,189 - INFO -   [DELETED] Item: nacht_event
+2026-01-19 06:33:58,194 - INFO -   [DELETED] Item: licht_bz_duschlampe_helligkeit
+2026-01-19 06:33:58,196 - INFO -   [DELETED] Item: wetter_luftfeuchtigkeit
+2026-01-19 06:33:58,198 - INFO -   [DELETED] Item: licht_wz_sofalampe_helligkeit
+2026-01-19 06:33:58,205 - INFO -   [DELETED] Item: wetter_temperatur
+2026-01-19 06:33:58,208 - INFO -   [DELETED] Item: steckdose_bz_wama_watt
+2026-01-19 06:33:58,208 - INFO - Deleted 12 items, failed 0.
+2026-01-19 06:33:58,208 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:33:58,211 - INFO - 
+--- Creating 48 Items ---
+2026-01-19 06:33:58,219 - INFO - [API] Created new item: SpeedtestRerun
+2026-01-19 06:33:58,220 - INFO - [ITEM] Created: SpeedtestRerun (Switch) - Successfully created item
+2026-01-19 06:33:58,223 - INFO - [API] Created new item: tag
+2026-01-19 06:33:58,223 - INFO - [ITEM] Created: tag (Switch) - Successfully created item
+2026-01-19 06:33:58,231 - INFO - [API] Created new item: Wetterstation_Temperature_Min_Today
+2026-01-19 06:33:58,231 - INFO - [ITEM] Created: Wetterstation_Temperature_Min_Today (Number) - Successfully created item
+2026-01-19 06:33:58,235 - INFO - [API] Created new item: Wettermast_Temperature_Min_Today
+2026-01-19 06:33:58,235 - INFO - [ITEM] Created: Wettermast_Temperature_Min_Today (Number) - Successfully created item
+2026-01-19 06:33:58,237 - INFO - [API] Created new item: Messdose1_Power_Avg_7D
+2026-01-19 06:33:58,238 - INFO - [ITEM] Created: Messdose1_Power_Avg_7D (Number) - Successfully created item
+2026-01-19 06:33:58,240 - INFO - [API] Created new item: Wettermast_Temperature_Min_Week
+2026-01-19 06:33:58,240 - INFO - [ITEM] Created: Wettermast_Temperature_Min_Week (Number) - Successfully created item
+2026-01-19 06:33:58,242 - INFO - [API] Created new item: Messdose1_Power_Avg_24h
+2026-01-19 06:33:58,243 - INFO - [ITEM] Created: Messdose1_Power_Avg_24h (Number) - Successfully created item
+2026-01-19 06:33:58,245 - INFO - [API] Created new item: KuecheSued_Level
+2026-01-19 06:33:58,245 - INFO - [ITEM] Created: KuecheSued_Level (Dimmer) - Successfully created item
+2026-01-19 06:33:58,247 - INFO - [API] Created new item: Messdose1_Power
+2026-01-19 06:33:58,247 - INFO - [ITEM] Created: Messdose1_Power (Number) - Successfully created item
+2026-01-19 06:33:58,249 - INFO - [API] Created new item: Wettermast_Temperature_Avg_24h
+2026-01-19 06:33:58,250 - INFO - [ITEM] Created: Wettermast_Temperature_Avg_24h (Number) - Successfully created item
+2026-01-19 06:33:58,252 - INFO - [API] Created new item: Sonne
+2026-01-19 06:33:58,252 - INFO - [ITEM] Created: Sonne (Number) - Successfully created item
+2026-01-19 06:33:58,254 - INFO - [API] Created new item: Wetterstation_Temperature_Max_Yesterday
+2026-01-19 06:33:58,255 - INFO - [ITEM] Created: Wetterstation_Temperature_Max_Yesterday (Number) - Successfully created item
+2026-01-19 06:33:58,256 - INFO - [API] Created new item: fboxRinging_Out
+2026-01-19 06:33:58,257 - INFO - [ITEM] Created: fboxRinging_Out (Switch) - Successfully created item
+2026-01-19 06:33:58,259 - INFO - [API] Created new item: Wetterstation_Temperature
+2026-01-19 06:33:58,259 - INFO - [ITEM] Created: Wetterstation_Temperature (Number) - Successfully created item
+2026-01-19 06:33:58,261 - INFO - [API] Created new item: Wetterstation_Temperature_Max_Today
+2026-01-19 06:33:58,261 - INFO - [ITEM] Created: Wetterstation_Temperature_Max_Today (Number) - Successfully created item
+2026-01-19 06:33:58,263 - INFO - [API] Created new item: SpeedtestSummary
+2026-01-19 06:33:58,264 - INFO - [ITEM] Created: SpeedtestSummary (String) - Successfully created item
+2026-01-19 06:33:58,265 - INFO - [API] Created new item: Ringing
+2026-01-19 06:33:58,266 - INFO - [ITEM] Created: Ringing (Switch) - Successfully created item
+2026-01-19 06:33:58,268 - INFO - [API] Created new item: WohnzimmerLinks_Level
+2026-01-19 06:33:58,268 - INFO - [ITEM] Created: WohnzimmerLinks_Level (Dimmer) - Successfully created item
+2026-01-19 06:33:58,270 - INFO - [API] Created new item: Tuergriff_State
+2026-01-19 06:33:58,270 - INFO - [ITEM] Created: Tuergriff_State (String) - Successfully created item
+2026-01-19 06:33:58,273 - INFO - [API] Created new item: Wetterstation_Temperature_Avg_7D
+2026-01-19 06:33:58,273 - INFO - [ITEM] Created: Wetterstation_Temperature_Avg_7D (Number) - Successfully created item
+2026-01-19 06:33:58,275 - INFO - [API] Created new item: SpeedtestResultPing
+2026-01-19 06:33:58,276 - INFO - [ITEM] Created: SpeedtestResultPing (Switch) - Successfully created item
+2026-01-19 06:33:58,279 - INFO - [API] Created new item: Wettermast_Temperature_Avg_7D
+2026-01-19 06:33:58,279 - INFO - [ITEM] Created: Wettermast_Temperature_Avg_7D (Number) - Successfully created item
+2026-01-19 06:33:58,282 - INFO - [API] Created new item: Schaltdose3_State
+2026-01-19 06:33:58,282 - INFO - [ITEM] Created: Schaltdose3_State (Switch) - Successfully created item
+2026-01-19 06:33:58,285 - INFO - [API] Created new item: down
+2026-01-19 06:33:58,285 - INFO - [ITEM] Created: down (Switch) - Successfully created item
+2026-01-19 06:33:58,287 - INFO - [API] Created new item: Schaltdose1_State
+2026-01-19 06:33:58,287 - INFO - [ITEM] Created: Schaltdose1_State (Switch) - Successfully created item
+2026-01-19 06:33:58,290 - INFO - [API] Created new item: Wettermast_Temperature_Min_Yesterday
+2026-01-19 06:33:58,290 - INFO - [ITEM] Created: Wettermast_Temperature_Min_Yesterday (Number) - Successfully created item
+2026-01-19 06:33:58,292 - INFO - [API] Created new item: Wettermast_Temperature_Max_Today
+2026-01-19 06:33:58,293 - INFO - [ITEM] Created: Wettermast_Temperature_Max_Today (Number) - Successfully created item
+2026-01-19 06:33:58,295 - INFO - [API] Created new item: wochentag
+2026-01-19 06:33:58,295 - INFO - [ITEM] Created: wochentag (Switch) - Successfully created item
+2026-01-19 06:33:58,297 - INFO - [API] Created new item: praesenz
+2026-01-19 06:33:58,297 - INFO - [ITEM] Created: praesenz (Switch) - Successfully created item
+2026-01-19 06:33:58,299 - INFO - [API] Created new item: WohnzimmerErker_Level
+2026-01-19 06:33:58,300 - INFO - [ITEM] Created: WohnzimmerErker_Level (Dimmer) - Successfully created item
+2026-01-19 06:33:58,302 - INFO - [API] Created new item: SpeedtestResultDate
+2026-01-19 06:33:58,302 - INFO - [ITEM] Created: SpeedtestResultDate (String) - Successfully created item
+2026-01-19 06:33:58,304 - INFO - [API] Created new item: fboxRinging
+2026-01-19 06:33:58,304 - INFO - [ITEM] Created: fboxRinging (Switch) - Successfully created item
+2026-01-19 06:33:58,306 - INFO - [API] Created new item: fboxIncomingCall
+2026-01-19 06:33:58,306 - INFO - [ITEM] Created: fboxIncomingCall (Switch) - Successfully created item
+2026-01-19 06:33:58,309 - INFO - [API] Created new item: SpeedtestResultDown
+2026-01-19 06:33:58,309 - INFO - [ITEM] Created: SpeedtestResultDown (Rollershutter) - Successfully created item
+2026-01-19 06:33:58,311 - INFO - [API] Created new item: Wetterstation_Temperature_Max_Week
+2026-01-19 06:33:58,311 - INFO - [ITEM] Created: Wetterstation_Temperature_Max_Week (Number) - Successfully created item
+2026-01-19 06:33:58,313 - INFO - [API] Created new item: Hochgefahren
+2026-01-19 06:33:58,313 - INFO - [ITEM] Created: Hochgefahren (Switch) - Successfully created item
+2026-01-19 06:33:58,316 - INFO - [API] Created new item: Wetterstation_Temperature_Min_Week
+2026-01-19 06:33:58,316 - INFO - [ITEM] Created: Wetterstation_Temperature_Min_Week (Number) - Successfully created item
+2026-01-19 06:33:58,318 - INFO - [API] Created new item: KuecheOst_Level
+2026-01-19 06:33:58,318 - INFO - [ITEM] Created: KuecheOst_Level (Dimmer) - Successfully created item
+2026-01-19 06:33:58,320 - INFO - [API] Created new item: Wettermast_Temperature_Max_Yesterday
+2026-01-19 06:33:58,320 - INFO - [ITEM] Created: Wettermast_Temperature_Max_Yesterday (Number) - Successfully created item
+2026-01-19 06:33:58,322 - INFO - [API] Created new item: SpeedtestRunning
+2026-01-19 06:33:58,323 - INFO - [ITEM] Created: SpeedtestRunning (String) - Successfully created item
+2026-01-19 06:33:58,325 - INFO - [API] Created new item: Markiese_Level
+2026-01-19 06:33:58,325 - INFO - [ITEM] Created: Markiese_Level (Dimmer) - Successfully created item
+2026-01-19 06:33:58,327 - INFO - [API] Created new item: Wettermast_Temperature_Max_Week
+2026-01-19 06:33:58,328 - INFO - [ITEM] Created: Wettermast_Temperature_Max_Week (Number) - Successfully created item
+2026-01-19 06:33:58,330 - INFO - [API] Created new item: TuerOffen
+2026-01-19 06:33:58,330 - INFO - [ITEM] Created: TuerOffen (Switch) - Successfully created item
+2026-01-19 06:33:58,332 - INFO - [API] Created new item: SpeedtestResultUp
+2026-01-19 06:33:58,332 - INFO - [ITEM] Created: SpeedtestResultUp (Rollershutter) - Successfully created item
+2026-01-19 06:33:58,340 - INFO - [API] Created new item: WohnzimmerRechts_Level
+2026-01-19 06:33:58,341 - INFO - [ITEM] Created: WohnzimmerRechts_Level (Number) - Successfully created item
+2026-01-19 06:33:58,347 - INFO - [API] Created new item: Wetterstation_Temperature_Min_Yesterday
+2026-01-19 06:33:58,348 - INFO - [ITEM] Created: Wetterstation_Temperature_Min_Yesterday (Number) - Successfully created item
+2026-01-19 06:33:58,350 - INFO - [API] Created new item: Wettermast_Temperature
+2026-01-19 06:33:58,350 - INFO - [ITEM] Created: Wettermast_Temperature (Number) - Successfully created item
+2026-01-19 06:33:58,353 - INFO - [API] Created new item: Wetterstation_Temperature_Avg_24h
+2026-01-19 06:33:58,353 - INFO - [ITEM] Created: Wetterstation_Temperature_Avg_24h (Number) - Successfully created item
+2026-01-19 06:33:58,353 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:33:58,354 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-19 06:33:58,354 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:33:58,354 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-19 06:33:58,354 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:33:58,354 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:33:58,354 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:33:58,364 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-19 06:33:58,364 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-19 06:33:58,365 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-19 06:33:58,366 - INFO - 
+--- Creating 23 Rules ---
+2026-01-19 06:33:58,369 - INFO - [API] Rule with pr#U00e4senz_FakeTV_1 already exists. Ignoring rule creation.
+2026-01-19 06:33:58,369 - INFO - To update rule, delete existing rule first
+2026-01-19 06:33:58,370 - INFO - [RULE] Skipped: pr#U00e4senz_FakeTV_1 (FakeTV) - Rule already exists
+2026-01-19 06:33:58,373 - INFO -   [API] Created new rule: Rollos_Rollos_runter_1
+2026-01-19 06:33:58,374 - INFO - [RULE] Created: Rollos_Rollos_runter_1 (Rollos runter) - Successfully created rule
+2026-01-19 06:33:58,376 - INFO -   [API] Created new rule: Rollos_Rollos_hoch_2
+2026-01-19 06:33:58,376 - INFO - [RULE] Created: Rollos_Rollos_hoch_2 (Rollos hoch) - Successfully created rule
+2026-01-19 06:33:58,379 - INFO -   [API] Created new rule: Rollos_Wohnzimmertr_hoch_3
+2026-01-19 06:33:58,380 - INFO - [RULE] Created: Rollos_Wohnzimmertr_hoch_3 (Wohnzimmertür hoch) - Successfully created rule
+2026-01-19 06:33:58,383 - INFO -   [API] Created new rule: Rollos_Wohnzimmertr_runter_4
+2026-01-19 06:33:58,383 - INFO - [RULE] Created: Rollos_Wohnzimmertr_runter_4 (Wohnzimmertür runter) - Successfully created rule
+2026-01-19 06:33:58,385 - INFO -   [API] Created new rule: Rollos_Grifflftung_5
+2026-01-19 06:33:58,385 - INFO - [RULE] Created: Rollos_Grifflftung_5 (Grifflüftung) - Successfully created rule
+2026-01-19 06:33:58,388 - INFO -   [API] Created new rule: Rollos_Griffffnung_6
+2026-01-19 06:33:58,388 - INFO - [RULE] Created: Rollos_Griffffnung_6 (Grifföffnung) - Successfully created rule
+2026-01-19 06:33:58,391 - INFO -   [API] Created new rule: Rollos_Terassentr_schlieen_7
+2026-01-19 06:33:58,391 - INFO - [RULE] Created: Rollos_Terassentr_schlieen_7 (Terassentür schließen) - Successfully created rule
+2026-01-19 06:33:58,394 - INFO -   [API] Created new rule: homematic_Tag_1
+2026-01-19 06:33:58,394 - INFO - [RULE] Created: homematic_Tag_1 (Tag) - Successfully created rule
+2026-01-19 06:33:58,396 - INFO -   [API] Created new rule: homematic_Wochenendbestimmung_2
+2026-01-19 06:33:58,396 - INFO - [RULE] Created: homematic_Wochenendbestimmung_2 (Wochenendbestimmung) - Successfully created rule
+2026-01-19 06:33:58,399 - INFO -   [API] Created new rule: homematic_Licht_an_3
+2026-01-19 06:33:58,399 - INFO - [RULE] Created: homematic_Licht_an_3 (Licht an) - Successfully created rule
+2026-01-19 06:33:58,402 - INFO -   [API] Created new rule: homematic_Licht_aus_4
+2026-01-19 06:33:58,402 - INFO - [RULE] Created: homematic_Licht_aus_4 (Licht aus) - Successfully created rule
+2026-01-19 06:33:58,404 - INFO -   [API] Created new rule: Statistik_Temperatuen_gestern_drinnen_und_drauen_1
+2026-01-19 06:33:58,404 - INFO - [RULE] Created: Statistik_Temperatuen_gestern_drinnen_und_drauen_1 (Temperatuen gestern drinnen und draußen) - Successfully created rule
+2026-01-19 06:33:58,406 - INFO -   [API] Created new rule: Statistik_Temperaturen_heute_draussen_2
+2026-01-19 06:33:58,407 - INFO - [RULE] Created: Statistik_Temperaturen_heute_draussen_2 (Temperaturen heute draussen) - Successfully created rule
+2026-01-19 06:33:58,409 - INFO -   [API] Created new rule: Statistik_Temperaturen_heute_drinnen_3
+2026-01-19 06:33:58,409 - INFO - [RULE] Created: Statistik_Temperaturen_heute_drinnen_3 (Temperaturen heute drinnen) - Successfully created rule
+2026-01-19 06:33:58,412 - INFO -   [API] Created new rule: Statistik_Temperaturen_Wochenextrema_drinnen_4
+2026-01-19 06:33:58,412 - INFO - [RULE] Created: Statistik_Temperaturen_Wochenextrema_drinnen_4 (Temperaturen Wochenextrema drinnen) - Successfully created rule
+2026-01-19 06:33:58,414 - INFO -   [API] Created new rule: Statistik_Temperaturen_Wochenextrema_drauen_5
+2026-01-19 06:33:58,414 - INFO - [RULE] Created: Statistik_Temperaturen_Wochenextrema_drauen_5 (Temperaturen Wochenextrema draußen) - Successfully created rule
+2026-01-19 06:33:58,418 - INFO -   [API] Created new rule: Statistik_Durchschnittstemperatur_6
+2026-01-19 06:33:58,418 - INFO - [RULE] Created: Statistik_Durchschnittstemperatur_6 (Durchschnittstemperatur) - Successfully created rule
+2026-01-19 06:33:58,420 - INFO -   [API] Created new rule: Statistik_Stromverbrauch_7
+2026-01-19 06:33:58,421 - INFO - [RULE] Created: Statistik_Stromverbrauch_7 (Stromverbrauch) - Successfully created rule
+2026-01-19 06:33:58,423 - INFO -   [API] Created new rule: fritzbox_Klingeln_1
+2026-01-19 06:33:58,424 - INFO - [RULE] Created: fritzbox_Klingeln_1 (Klingeln) - Successfully created rule
+2026-01-19 06:33:58,426 - INFO -   [API] Created new rule: fritzbox_Fernseher_antelefonieren_2
+2026-01-19 06:33:58,426 - INFO - [RULE] Created: fritzbox_Fernseher_antelefonieren_2 (Fernseher antelefonieren) - Successfully created rule
+2026-01-19 06:33:58,429 - INFO -   [API] Created new rule: astro_Tag_ein_1
+2026-01-19 06:33:58,429 - INFO - [RULE] Created: astro_Tag_ein_1 (Tag ein) - Successfully created rule
+2026-01-19 06:33:58,431 - INFO -   [API] Created new rule: astro_Tag_aus_2
+2026-01-19 06:33:58,431 - INFO - [RULE] Created: astro_Tag_aus_2 (Tag aus) - Successfully created rule
+2026-01-19 06:33:58,431 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:33:58,431 - INFO - Execution completed at 2026-01-19 06:33:58.431821
+2026-01-19 06:33:58,431 - INFO - Total duration: 15.62 seconds
+2026-01-19 06:33:58,432 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:33:58,432 - INFO - Items Created: 48
+2026-01-19 06:33:58,432 - INFO - Items Updated: 0
+2026-01-19 06:33:58,432 - INFO - Rules Created: 22
+2026-01-19 06:33:58,432 - INFO - Rules Skipped: 1
+2026-01-19 06:33:58,432 - INFO - Bindings Installed: 1
+2026-01-19 06:33:58,432 - INFO - Bindings Failed: 0
+2026-01-19 06:33:58,432 - INFO - Bindings Not Installable: 1
+2026-01-19 06:33:58,432 - INFO - Errors: 1
+2026-01-19 06:33:58,432 - INFO - Success Rate: 98.63%
+2026-01-19 06:33:58,432 - INFO - 
+All logs saved to: shared_data/20260119_063342_regex_openHAB2-Config-master_10
+2026-01-19 06:33:58,433 - INFO - Created completion marker: shared_data/20260119_063342_regex_openHAB2-Config-master_10/complete.txt

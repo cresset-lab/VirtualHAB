@@ -1,0 +1,50 @@
+SUMMARY
+App Name,smarthome-openhab-config-master
+Experiment Mode,gemini
+Execution Folder,20260121_172006_gemini_smarthome-openhab-config-master
+Total Expected,24
+Total Created,27
+Correctly Created,22
+Misconfigured,2
+Missing,0
+Extra,3
+Accuracy (%),91.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+windowRearBlind,Switch,
+rainCounter,Number:Length,Regenmenge
+OUTDOOR_ILLUMINATION,Number,Lichtintensität außen
+windLock,Switch,Wind Sperre
+balkonyRaffstoreRightControl,Rollershutter,Balkon Raffstore rechts Binding [%d %%]
+Elevation,Number,Elevation [%.2f]
+kitchenRaffstoreControl,Rollershutter,Küche Raffstore Binding [%d %%]
+windowFrontRight,Switch,
+broadlinkData,String,Broadlink IR Daten
+windowRear,Switch,
+distanceFromHome,Number,
+bedroomRaffstoreControl,Rollershutter,Schlafzimmer Raffstore Binding [%d %%]
+OUTDOOR_TEMPERATURE,Number:Temperature,Temperatur außen
+Azimuth,Number,Azimuth [%.2f]
+automaticBlinds,Switch,
+OUTDOOR_RAINING,Switch,Regen
+windThresholdOverrun,Switch,Wind Limit
+balkonyRaffstoreLeftControl,Rollershutter,Balkon Raffstore links Binding [%d %%]
+locationTorbensIPhone,Location,Torbens iPhoneLocation
+homeLocation,Location,
+windowFrontLeft,Switch,
+rainCounterDay,Number:Length,Regenmenge (Tag)
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+tuergriffBalkon,String,Switch,Type mismatch
+livingRoomRolloControl,Rollershutter,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+lowBat,Group,Created
+rollStatus,Group,Created
+rollProxy,Group,Created

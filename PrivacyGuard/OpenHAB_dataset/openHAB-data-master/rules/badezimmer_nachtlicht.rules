@@ -1,0 +1,19 @@
+rule "Nachts im Badezimmer Licht dimmen"
+when
+    Time cron "0 0 23 * * ?"
+then
+    if (licht_bz_duschlampe_helligkeit == OFF) {
+        sendCommand(licht_bz_duschlampe_helligkeit, 25)
+        sendCommand(licht_bz_spiegellampe_helligkeit, 25)
+        }
+end
+
+rule "Morgens das Licht im Badezimmer wieder hell"
+when
+    Time cron "0 30 6 * * ?"
+then
+    sendCommand(licht_bz_duschlampe_helligkeit, 100)
+    sendCommand(licht_bz_spiegellampe_helligkeit, 100)
+
+
+end

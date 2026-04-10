@@ -1,0 +1,15 @@
+/* Fibaro RGBW Dimmer */
+Group	gwzRGBW	"LED Leiste Küche"  <colorlight>    (Wohnzimmer)    ["LightStripe"]
+Switch  wzRGBW_Switch	"LED Beleuchtung"		<switch> 	(SwitchesOffInAlertMode, gwzRGBW)	["Switch","Power"]  { channel="zwave:device:162ba72dc55:node8:switch_dimmer"}
+Dimmer 	wzRGBW_All 	"Helligkeit [%d %%]"	<switch> 	(gwzRGBW)	["Control", "Light"] { channel="zwave:device:162ba72dc55:node8:switch_dimmer"}
+Color	zwRGBW_Color	"Farbe" 		<switch> 	(gwzRGBW)	["Control", "ColorTemperature"] { channel="zwave:device:162ba72dc55:node8:color_color"}
+Dimmer	wzRGBW_R 	"Rot [%d %%]" 		<switch> 	(gwzRGBW)	{ channel="zwave:device:162ba72dc55:node8:switch_dimmer4"}
+Dimmer 	wzRGBW_G 	"Grün [%d %%]" 		<switch> 	(gwzRGBW)	{ channel="zwave:device:162ba72dc55:node8:switch_dimmer3"}
+Dimmer 	wzRGBW_B 	"Blau [%d %%]" 		<switch> 	(gwzRGBW)	{ channel="zwave:device:162ba72dc55:node8:switch_dimmer2"}
+Dimmer 	wzRGBW_W 	"Weiss [%d %%]" 		<switch> 	(gwzRGBW)	{ channel="zwave:device:162ba72dc55:node8:switch_dimmer5"}
+Number RGB_SelectedColor	"LED Band"	
+Number wzRGBW_Programs "RGBW Programs" { channel="zwave:device:162ba72dc55:node8:scene_number_param72"}
+Number wzRGBW_Power     "Stromverbrauch [%.1f W]"   	<energy> 	(gwzRGBW, Charting)	["Measurement","Power"]  { channel="zwave:device:162ba72dc55:node8:sensor_power"}
+Number wzRGBW_Energy    "Gesamtverbrauch [%.2f KWh]"   	<energy> 	(gwzRGBW)	["Measurement","Energy"]    { channel="zwave:device:162ba72dc55:node8:meter_kwh"}
+String  wzRGBWState "Status [%s]"
+Switch  wzRGBW_ManualTrigger    "Trigger manually"

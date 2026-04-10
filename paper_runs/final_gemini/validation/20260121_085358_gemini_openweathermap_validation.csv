@@ -1,0 +1,29 @@
+SUMMARY
+App Name,openweathermap
+Experiment Mode,gemini
+Execution Folder,20260121_085358_gemini_openweathermap
+Total Expected,6
+Total Created,6
+Correctly Created,6
+Misconfigured,0
+Missing,0
+Extra,0
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+homef12Cloudiness,Number:Dimensionless,Cloudiness in 12h [%d %unit%]
+homef12Humidity,Number:Dimensionless,Humidity in 12h [%d %unit%]
+homef12SnowVolume,Number:Length,Snow volume in 12h [%.1f %unit%]
+homef12Condition,String,Condition in 12h [%s]
+homef12Temperature,Number:Temperature,Temperature in 12h [%.1f %unit%]
+homef12RainVolume,Number:Length,Rain volume in 12h [%.1f %unit%]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

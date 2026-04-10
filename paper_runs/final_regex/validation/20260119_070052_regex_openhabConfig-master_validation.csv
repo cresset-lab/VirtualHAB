@@ -1,0 +1,117 @@
+SUMMARY
+App Name,openhabConfig-master
+Experiment Mode,regex
+Execution Folder,20260119_070052_regex_openhabConfig-master
+Total Expected,60
+Total Created,94
+Correctly Created,46
+Misconfigured,14
+Missing,0
+Extra,34
+Accuracy (%),76.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+CubeDnevRotationAngle,Number:Angle,Kot vrtenja [%d °]
+Vacuum_Zone,String,Cona [%s]
+ControlAudio,Player,Upravljanje
+ZalKuhinjaDesDo,Switch,Kuhinja desno dol
+Trigger,Switch,
+MinutesStartSetter,Number,Minute
+HoursStopSetter,Number,Ura
+DoorVhodStatus,Contact,Status [MAP(si.map):DOOR-%s]
+PrevRadioStation,Switch,Prejšnja postaja
+PlugLiDn2Switch2,Switch,Vklopljena TV luč
+PlugHeatPower,Number,Trenutna moč
+TempLopaMessage,String,
+HoursStopSetter2,Number,Ura
+HoursStartSetter,Number,Ura
+LogOgrevanje,Switch,Ogrevanje logika
+BlindsGroundFlorUp,Switch,Žaluzije pritličje gor
+StateKuhinjaDes,Number,Stanje žaluzije kuhinnja desno [%.1f]
+PlugLiDn1Switch1,Switch,Vklopljena stropna luč
+PlugHeatSwitch,Switch,Vklopljen bojler
+AllCompleteDo,Switch,Vse žaluzije dol
+SmokeCumnataAlarm,Switch,Alarm
+SwitchTempCumnataMessage,Switch,
+DoorDvigStatus,Contact,Status [MAP(si.map):DOOR-%s]
+AlarmBlinkLightRaised,Switch,Proženje utrišajoče lučke za alarm
+TempKuhinja,Number,Temperatura  [%.2f °C]
+PlugLiSt2Switch2,Switch,Vklopljena
+ZalDnevnaDesDo,Switch,Dnevna desno dol
+FhsHeater,Switch,Talno gretje
+NextRadioStation,Switch,Naslednja postaja
+AlarmLightRaised,Switch,Proženje lučke za alarm
+AwayOn,Switch,Vklop ko nismo doma
+GroundFlorPeek,Switch,Premik žaluzij pritličje
+MinutesStopSetter2,Number,Minute
+DoorNagibStatus,Contact,Status [MAP(si.map):DOOR-%s]
+ManOgrevanje,Switch,Ogrevanje ročno
+ZalKuhinjaDesUp,Switch,Kuhinja desno gor
+PlugHifiSwitch,Switch,Vklopljen radio
+MinutesStartSetter2,Number,Minute
+GatewayBrightness,Dimmer,Svetlost luči
+TempCumnataMessage,String,
+RadioStationURL,Number,Naslov radio toka :)
+TempCumnata,Number,Temperatura  [%.2f °C]
+TempLopa1,Number,Temperatura  [%.2f °C]
+StateDnevnaDes,Number,Stanje žaluzij dnevna desno [%.1f]
+HoursStartSetter2,Number,Ura
+MinutesStopSetter,Number,Minute
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Vacuum_Control,String,Switch,Type mismatch
+Away,Switch,Number,Type mismatch
+PlayURIAudio,String,Switch,Type mismatch
+IdlingAudio,Switch,Number,Type mismatch
+OutSolarRad,String,Number,Type mismatch
+OutPercipInten,String,Number,Type mismatch
+VolumeAudio,Dimmer,Number,Type mismatch
+IdlingVideo,Switch,Number,Type mismatch
+SwitchTempLopaMessage,Switch,Number,Type mismatch
+GatewayColor,Color,Switch,Type mismatch
+LowElectricity,Switch,Number,Type mismatch
+Override,Switch,Number,Type mismatch
+RadioStation,String,Switch,Type mismatch
+Heating,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+TempLopa,Number,Created
+previousState,Number,Created
+PlugDnevSwitch,Number,Created
+Man,Switch,Created
+ClickSwitchBlinds,Number,Created
+in,Switch,Created
+PhonePing,Number,Created
+minutesStartItem,Number,Created
+Sesalec_Control,Switch,Created
+MessagesSwitches,Number,Created
+tempItem,Number,Created
+valve,Number,Created
+item,Number,Created
+logValve,Number,Created
+set,Switch,Created
+switchItem,Switch,Created
+Log,Switch,Created
+manItem,Switch,Created
+Sesalec_NastaviMocSesanja,Number,Created
+Door,Contact,Created
+calcCons,Switch,Created
+difItem,Number,Created
+logInfo,Switch,Created
+setItem,Number,Created
+Mot,Number,Created
+Fhs,Switch,Created
+loopItem,Number,Created
+fhsItem,Switch,Created
+Set,Switch,Created
+as,Switch,Created
+Sesalec_Actions_ExecuteCommand,Number,Created
+logItem,Switch,Created
+manValve,Number,Created
+hoursStartItem,Number,Created

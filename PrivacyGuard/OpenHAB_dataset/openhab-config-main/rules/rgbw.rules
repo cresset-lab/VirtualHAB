@@ -1,0 +1,79 @@
+
+rule "Licht presets"
+when
+	Item RGB_SelectedColor received update 
+then
+	// Neu - Egal was gedrueckt wird, immer auf Manuell schalten
+	LEDManualMode.postUpdate ( ON )
+ 
+end
+
+rule "Licht an bei Dunkelheit"
+when
+	Item MS_Lumin changed
+	or
+	Item MAN_AlarmMode changed
+	or 
+	Item NightMode changed
+	or
+	Item wzRGBW_ManualTrigger changed to ON
+then
+	var Number luminValue = 0
+	var Number light
+	var Number threshold = 20
+		
+	// Wie hell soll es werden im Verhältnis zur Helligkeit im Raum?
+	var Number lightnessMulti = 3
+	
+	// Minimaler Helligkeitswert der LED Beleuchtung bei dunklem Raum (Lum=0)
+	var Number minLightness = 20
+	
+	luminValue = MS_Lumin.state as DecimalType
+	// LED Band - Anpassen an Helligkeit wenn Alarm=OFF und LED Manuelle Steuerung=OFF und (neu) Nachtmodus=OFF
+	if (MAN_AlarmMode.state == OFF && LEDManualMode.state == OFF && NightMode.state == OFF) { // neu Mai 2016: NightMode.state == OFF
+		wzRGBWState.postUpdate("1) Checking Lights")
+		if (luminValue < threshold) {
+			wzRGBWState.postUpdate("2a) Light Value (" + MS_Lumin.state.toString + ") below "+threshold+"lux")
+
+			if (luminValue==0) {
+				light = minLightness
+			} else {
+				light = minLightness + (luminValue * lightnessMulti)
+			}
+			if (light > 100) {
+				light = 100
+			}
+			//sendCommand(wzRGBW_All,light) // neu 6.11.16 -> mod. weiss
+
+			var DecimalType hueINT = 0.55
+			var PercentType saturationINT = 0.1
+			var PercentType brightnessINT = light
+			var hsb =hueINT+saturationINT+brightnessINT
+			sendCommand(HueKuechenschrankColor, hsb)
+
+			wzRGBWState.postUpdate("3) Setting Light to 53,10,"+ light)
+
+			//sendCommand(wzRGBW_R, light)
+			//sendCommand(wzRGBW_G, light)
+			//sendCommand(wzRGBW_B, light)
+
+			// Nov 2017: LED Küche -> no LED atm DEZ/2020
+			//sendCommand (RM3, "LED_KITCHEN_ON")
+			//sendCommand (RM3, "LED_KITCHEN_MINUS")
+			//sendCommand (RM3, "LED_KITCHEN_MINUS")
+
+		} else {
+			wzRGBWState.postUpdate("2b) Light Value (" + MS_Lumin.state.toString + ") above "+threshold+"lux - switch off")
+			var HSBType hsb = HSBType.fromRGB(0, 0, 0)
+			sendCommand(HueKuechenschrankColor, hsb)
+
+			//sendCommand(wzRGBW_All, 0)
+			//sendCommand (RM3, "LED_KITCHEN_OFF")
+			
+		}
+	}
+ 
+	wzRGBW_ManualTrigger.postUpdate(OFF)
+end
+
+ 

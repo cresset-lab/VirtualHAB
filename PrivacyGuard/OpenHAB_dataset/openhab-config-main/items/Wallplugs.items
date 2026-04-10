@@ -1,0 +1,185 @@
+Switch  WallPlug_AutoOff    "Automatisch Abschaltung Steckdosen"    (Wohnzimmer)    ["Switch"]
+
+Group   gWallplug1  "Steckdose: Kaffeemaschine"    <poweroutlet>   (Wohnzimmer)  ["PowerOutlet"] {
+    widget="oh-label-card" [
+        item="Wall_Plug",
+        footer="Wohnzimmer",
+        icon="oh:poweroutlet",
+        title="Kaffeemaschine",
+        label="=items.Wall_Plug.state",
+        action="group",
+        actionGroupPopupItem="gWallplug1"
+    ],
+    listWidget="oh-list-item" [
+        title="Kaffeemaschine",
+        item="Wall_Plug",
+        iconUseState=false,
+        iconColor="=items.Wall_Plug.state === 'ON' ? 'green' : 'gray' ",
+        icon="oh:poweroutlet",
+        badge="=items.Wall_Plug.state",
+        badgeColor="=items.Wall_Plug.state === 'ON' ? 'green' : 'gray'",
+        action="toggle",
+        actionItem="Wall_Plug",
+        actionCommand="ON",
+        actionCommandAlt="OFF"
+    ],
+    cellWidget="oh-label-cell" [
+        item="Wall_Plug",
+        subtitle="Wohnzimmer",
+        icon="oh:poweroutlet",
+        action="toggle",
+        actionItem="Wall_Plug",
+        actionCommand="ON",
+        actionCommandAlt="OFF",
+        label="=items.Wall_Plug.state",
+        title="Kaffeemaschine",
+        expandable=false,
+        color="green",
+        footer="=\"Verbrauch: \"+items.Wall_Plug_Power.state+\" W\"",
+        on="=items.Wall_Plug.state === 'ON'"
+    ]
+}
+Group   gWallplug2  "Steckdose: IP Kamera"    <poweroutlet>   (Wohnzimmer)  ["PowerOutlet"] {
+    widget="oh-label-card" [
+        item="WP_Wohnzimmer",
+        footer="Wohnzimmer",
+        icon="oh:poweroutlet",
+        title="IP Kamera",
+        label="=items.WP_Wohnzimmer.state",
+        action="group",
+        actionGroupPopupItem="gWallplug2"
+    ],
+    listWidget="oh-list-item" [
+        title="IP Kamera",
+        item="WP_Wohnzimmer",
+        iconUseState=false,
+        iconColor="=items.WP_Wohnzimmer.state === 'ON' ? 'green' : 'gray' ",
+        icon="oh:poweroutlet",
+        badge="=items.WP_Wohnzimmer.state",
+        badgeColor="=items.WP_Wohnzimmer.state === 'ON' ? 'green' : 'gray'",
+        action="toggle",
+        actionItem="WP_Wohnzimmer",
+        actionCommand="ON",
+        actionCommandAlt="OFF"
+    ],
+    cellWidget="oh-label-cell" [
+        item="WP_Wohnzimmer",
+        subtitle="Wohnzimmer",
+        icon="oh:poweroutlet",
+        label="=items.WP_Wohnzimmer.state",
+        action="toggle",
+        actionItem="WP_Wohnzimmer",
+        actionCommand="ON",
+        actionCommandAlt="OFF",
+        title="IP Kamera",
+        expandable=false,
+        color="green",
+        footer="=\"Verbrauch: \"+items.WP_Wohnzimmer_Power.state+\" W\"",
+        on="=items.WP_Wohnzimmer.state === 'ON'"
+    ]
+}
+Group   gWallplug3  "Steckdose: Hifi"    <poweroutlet>   (Wohnzimmer)  ["PowerOutlet"] {
+    widget="oh-label-card" [
+        item="WP_Universal",
+        footer="Wohnzimmer",
+        icon="oh:poweroutlet",
+        title="Hifi",
+        label="=items.WP_Universal.state",
+        action="group",
+        actionGroupPopupItem="gWallplug3"
+    ],
+    listWidget="oh-list-item" [
+        title="Hifi",
+        item="WP_Universal",
+        iconUseState=false,
+        iconColor="=items.WP_Universal.state === 'ON' ? 'green' : 'gray' ",
+        icon="oh:poweroutlet",
+        badge="=items.WP_Universal.state",
+        badgeColor="=items.WP_Universal.state === 'ON' ? 'green' : 'gray'",
+        action="toggle",
+        actionItem="WP_Universal",
+        actionCommand="ON",
+        actionCommandAlt="OFF"
+    ],
+    cellWidget="oh-label-cell" [
+        item="WP_Universal",
+        subtitle="Wohnzimmer",
+        icon="oh:poweroutlet",
+        label="=items.WP_Universal.state",
+        action="toggle",
+        actionItem="WP_Universal",
+        actionCommand="ON",
+        actionCommandAlt="OFF",
+        title="Hifi",
+        expandable=false,
+        color="green",
+        footer="=\"Verbrauch: \"+items.WP_Universal_Power.state+\" W\"",
+        on="=items.WP_Universal.state === 'ON'"
+    ]
+}
+Group   gWallplug4  "Steckdose: Brunnen"    <poweroutlet>   (gTerrace)  ["PowerOutlet"] {
+    widget="oh-label-card" [
+        item="WP_Outdoor",
+        footer="Terrasse",
+        icon="oh:poweroutlet",
+        title="Brunnen",
+        label="=items.WP_Outdoor.state",
+        action="group",
+        actionGroupPopupItem="gWallplug4"
+    ],
+    listWidget="oh-list-item" [
+        title="Brunnen",
+        item="WP_Outdoor",
+        iconUseState=false,
+        iconColor="=items.WP_Outdoor.state === 'ON' ? 'green' : 'gray' ",
+        icon="oh:poweroutlet",
+        badge="=items.WP_Outdoor.state",
+        badgeColor="=items.WP_Outdoor.state === 'ON' ? 'green' : 'gray'",
+        action="toggle",
+        actionItem="WP_Outdoor",
+        actionCommand="ON",
+        actionCommandAlt="OFF"
+    ],
+    cellWidget="oh-label-cell" [
+        item="WP_Outdoor",
+        subtitle="Terrasse",
+        icon="oh:poweroutlet",
+        label="=items.WP_Outdoor.state",
+        action="toggle",
+        actionItem="WP_Outdoor",
+        actionCommand="ON",
+        actionCommandAlt="OFF",
+        title="Brunnen",
+        expandable=false,
+        color="green",
+        footer="=\"Verbrauch: \"+items.WP_Outdoor_Power.state+\" W\"",
+        on="=items.WP_Outdoor.state === 'ON'"
+    ]
+}
+
+
+Switch Wall_Plug           "Kaffeemaschine"	(gWallplug1,WallPlugs)	["Switch", "Power"]  { channel="zwave:device:162ba72dc55:node24:switch_binary" }
+Number Wall_Plug_Power     "Aktueller Verbrauch [%.1f W]"	(gWallplug1,Charting)	["Measurement","Power"]  { channel="zwave:device:162ba72dc55:node24:sensor_power"}
+Number Wall_Plug_Energy    "Verbrauch (gesamt) [%.2f KWh]"  (gWallplug1)	["Measurement","Energy"] { channel="zwave:device:162ba72dc55:node24:meter_kwh" }
+Number WP_BadColor 	"LED Modus ON"  (gWallplug1)    { channel="zwave:device:162ba72dc55:node24:config_decimal_param61" }
+Number WP_BadColorOff 	"LED Modus OFF" (gWallplug1)  { channel="zwave:device:162ba72dc55:node24:config_decimal_param62" }
+
+Switch WP_Wohnzimmer "IP Kamera" (gWallplug2,WallPlugs) ["Switch", "Power"] { channel="zwave:device:162ba72dc55:node29:switch_binary" }
+Number WP_Wohnzimmer_Power	"Aktueller Verbrauch [%.1f W]"	<energy>    (gWallplug2, Charting)  ["Measurement","Power"]  { channel="zwave:device:162ba72dc55:node29:sensor_power" }
+Number WP_Wohnzimmer_Energy    "Verbrauch (gesamt) [%.2f KWh]"  <energy> (gWallplug2)	["Measurement","Energy"]    { channel="zwave:device:162ba72dc55:node29:meter_kwh" }
+Number WP_WohnzimmerColor 	"LED Modus ON" (gWallplug2) { channel="zwave:device:162ba72dc55:node29:config_decimal_param61" }
+Number WP_WohnzimmerColorOff 	"LED Modus OFF" (gWallplug2)  { channel="zwave:device:162ba72dc55:node29:config_decimal_param62" }
+
+Switch WP_Outdoor "Brunnen" (gWallplug4, SwitchesOffInAlertMode, WallPlugs) ["Switch", "Power", "Switchable"]   { channel="zwave:device:162ba72dc55:node26:switch_binary" }
+Number WP_Outdoor_Power	"Aktueller Verbrauch [%.1f W]"	<energy>    (gWallplug4, Charting)  ["Measurement","Power"] { channel="zwave:device:162ba72dc55:node26:sensor_power" }
+Number WP_Outdoor_Energy    "Verbrauch (gesamt) [%.2f KWh]" <energy>    (gWallplug4)	["Measurement","Energy"]    { channel="zwave:device:162ba72dc55:node26:meter_kwh" }
+Number WP_OutdoorColor 	"LED Modus ON" (gWallplug4)   { channel="zwave:device:162ba72dc55:node26:config_decimal_param41" }
+Number WP_OutdoorColorOff 	"LED Modus OFF" (gWallplug4)  { channel="zwave:device:162ba72dc55:node26:config_decimal_param42" }
+
+Switch WP_Universal           "Hifi"	(gWallplug3, SwitchesOffInAlertMode, WallPlugs)	["Switch", "Power"] { channel="zwave:device:162ba72dc55:node27:switch_binary" }
+Number WP_Universal_Power     "Aktueller Verbrauch [%.1f W]" <energy>   (gWallplug3, Charting) ["Measurement","Power"] { channel="zwave:device:162ba72dc55:node27:sensor_power" }
+Number WP_Universal_Energy    "Verbrauch (gesamt) [%.2f KWh]" <energy>  (gWallplug3)	["Measurement","Energy"]    { channel="zwave:device:162ba72dc55:node27:meter_kwh" }
+Number WP_UniversalColor 	"LED Modus ON" (gWallplug3)   { channel="zwave:device:162ba72dc55:node27:config_decimal_param41" }
+Number WP_UniversalColorOff 	"LED Modus OFF" (gWallplug3)    { channel="zwave:device:162ba72dc55:node27:config_decimal_param42" } 
+
+String WP_Universal_AutoOff_State "Hifi Auto-Off Status [%s]"

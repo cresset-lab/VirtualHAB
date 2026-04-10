@@ -1,0 +1,73 @@
+2026-01-19 06:32:53,893 - INFO - Execution started at 2026-01-19 06:32:53.893234
+2026-01-19 06:32:53,893 - INFO - Output directory: shared_data/20260119_063253_regex_openHAB-Config-master-30
+2026-01-19 06:32:53,893 - INFO - Output directory: shared_data/20260119_063253_regex_openHAB-Config-master-30
+2026-01-19 06:32:53,893 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:32:53,893 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:32:53,896 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:32:56,903 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:32:59,978 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:03,039 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:06,059 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:33:09,084 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:33:09,086 - INFO - Fetched - 7 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:33:09,087 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:33:09,087 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:33:09,087 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:33:09,087 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:33:09,096 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:33:09,096 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:33:09,101 - INFO -   [DELETED] Rule: logging_PowerLogging_1
+2026-01-19 06:33:09,105 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:33:09,105 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:33:09,105 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:33:09,105 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:33:09,108 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:33:09,108 - INFO - [WARN] No filter specified. Deleting all 7 items.
+2026-01-19 06:33:09,111 - INFO -   [DELETED] Item: balanced_power
+2026-01-19 06:33:09,116 - INFO -   [DELETED] Item: power_l1
+2026-01-19 06:33:09,118 - INFO -   [DELETED] Item: pwm_out
+2026-01-19 06:33:09,120 - INFO -   [DELETED] Item: power_l2
+2026-01-19 06:33:09,122 - INFO -   [DELETED] Item: heating_pwm
+2026-01-19 06:33:09,124 - INFO -   [DELETED] Item: power_l3
+2026-01-19 06:33:09,126 - INFO -   [DELETED] Item: power_grid
+2026-01-19 06:33:09,126 - INFO - Deleted 7 items, failed 0.
+2026-01-19 06:33:09,126 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:33:09,127 - INFO - 
+--- Creating 3 Items ---
+2026-01-19 06:33:09,134 - INFO - [API] Created new item: esp_dht22_t
+2026-01-19 06:33:09,135 - INFO - [ITEM] Created: esp_dht22_t (Switch) - Successfully created item
+2026-01-19 06:33:09,137 - INFO - [API] Created new item: esp_dht22
+2026-01-19 06:33:09,137 - INFO - [ITEM] Created: esp_dht22 (Number) - Successfully created item
+2026-01-19 06:33:09,139 - INFO - [API] Created new item: esp_dht22_h
+2026-01-19 06:33:09,140 - INFO - [ITEM] Created: esp_dht22_h (Switch) - Successfully created item
+2026-01-19 06:33:09,140 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:33:09,140 - INFO - No bindings found in rules dataset
+2026-01-19 06:33:09,140 - INFO - 
+--- Creating 1 Rules ---
+2026-01-19 06:33:09,144 - INFO -   [API] Created new rule: default_Convert_Temp_CtoF_1
+2026-01-19 06:33:09,144 - INFO - [RULE] Created: default_Convert_Temp_CtoF_1 (Convert_Temp_CtoF) - Successfully created rule
+2026-01-19 06:33:09,144 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:33:09,145 - INFO - Execution completed at 2026-01-19 06:33:09.145000
+2026-01-19 06:33:09,145 - INFO - Total duration: 15.25 seconds
+2026-01-19 06:33:09,145 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:33:09,145 - INFO - Items Created: 3
+2026-01-19 06:33:09,145 - INFO - Items Updated: 0
+2026-01-19 06:33:09,145 - INFO - Rules Created: 1
+2026-01-19 06:33:09,145 - INFO - Rules Skipped: 0
+2026-01-19 06:33:09,145 - INFO - Bindings Installed: 0
+2026-01-19 06:33:09,145 - INFO - Bindings Failed: 0
+2026-01-19 06:33:09,145 - INFO - Bindings Not Installable: 0
+2026-01-19 06:33:09,145 - INFO - Errors: 1
+2026-01-19 06:33:09,145 - INFO - Success Rate: 75.00%
+2026-01-19 06:33:09,145 - INFO - 
+All logs saved to: shared_data/20260119_063253_regex_openHAB-Config-master-30
+2026-01-19 06:33:09,146 - INFO - Created completion marker: shared_data/20260119_063253_regex_openHAB-Config-master-30/complete.txt

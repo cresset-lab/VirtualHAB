@@ -1,0 +1,42 @@
+
+val String filename = "astro.rules"
+
+rule "OpenHAB system started - astro"
+when
+    System started
+then
+    createTimer(now.plusSeconds(180))
+    logInfo(filename, "--> astro init")
+        if (now.isAfter((Sunset_Time.state as DateTimeType)) ||
+            now.isBefore((Sunrise_Time.state as DateTimeType))
+        ) {
+            Night_State.postUpdate(ON)
+        } else {
+            Night_State.postUpdate(OFF)
+        }
+end
+
+rule "Update Night_State"
+when
+    Item Sun_Elevation changed
+then
+    if (Sun_Elevation.state > 0) {
+        if (Night_State.state != OFF) Night_State.postUpdate(OFF)
+    } else {
+        if (Night_State.state != ON) Night_State.postUpdate(ON)
+    }
+end
+
+rule "Calculate time of day state"
+when
+    System started or
+    Channel 'astro:sun:home:rise#event' triggered START or
+    Channel 'astro:sun:home:set#event' triggered START or
+    Channel 'astro:sun:minus90:set#event' triggered START or
+    Time cron "0 0 6,23,0 * * ? *"
+then
+
+    Time_Of_Day.postUpdate("OPEN")
+end
+
+// vim: syntax=Xtend

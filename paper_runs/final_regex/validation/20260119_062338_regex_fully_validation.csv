@@ -1,0 +1,383 @@
+SUMMARY
+App Name,fully
+Experiment Mode,regex
+Execution Folder,20260119_062338_regex_fully
+Total Expected,324
+Total Created,360
+Correctly Created,275
+Misconfigured,49
+Missing,0
+Extra,36
+Accuracy (%),84.88
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Aussentemp_Grenzwert_Sonnenschutz,Number:Temperature,Schwellwert Sonnenschutz aussen [%.1f °C]
+EG_Bianca_Decke,Dimmer,Bianca Deckenlicht [%d %%]
+Garage_Vordertuer_Kontakt,Contact,Vordertür Garage [MAP(contacts.map):%s]
+EG_Wohnen_alt_Kontakt,Contact,Gartentür alt [MAP(contacts.map):%s]
+OG_Markus_Decke,Dimmer,Markus Deckenlicht [%d %%]
+Bad_Nachlauf,Switch,
+Garten_Auge2_Bewegung,Switch,Auge Südseite [MAP(motion.map):%s]
+OG_Bad_durchsichtig,Switch,Bad Fenster [MAP(opaque.map):%s]
+Garage_Timer,Switch,
+EG_Bianca_Auge,Switch,Bewegung Bianca [MAP(motion.map):%s]
+EG_Essen_FBH_links,Switch,FBH Essen Türseite
+Lux_Grenzwert_Sonnenschutz_morgens_hoch,Number,Schwellwert max morgens [%d lux]
+Fensteroeffnung_ueberpruefen,Switch,Fensteröffnung Check [MAP(yesno.map):%s]
+AirQuality,Number,Air Quality Index [SCALE(airquality_outer.scale):%s]
+OG_Lutz_Thermo_Ist,Number:Temperature,Temperatur [%.1f °C]
+Garten_Auge2_Temp_roh,Number:Temperature,Terrasse lang roh [%.1f °C]
+D_Dachboden_Treppe_Kontakt,Contact,Dachtreppe [MAP(contacts.map):%s]
+Diele_Nachlauf,Switch,
+EG_WC_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+Nachtschaltung,Switch,Nachtschaltung [MAP(yesno.map):%s]
+FeiertagICAL,String,Feiertage NRW [%s]
+TV_alive,Switch,Fernseher WakeOnLAN
+Kaffeeansage,Switch,Kaffeeansage [%s]
+HomBot_Start,Switch,Luigi starten
+Echo_Wohnen_TTS_Volume,Dimmer,Text to Speech Volume
+HomBot_Clean,Switch,Luigi Putzen
+EG_Essen_Fenster_Kontakt,Contact,Fenster Essen [MAP(contacts.map):%s]
+Aussentemp_Hysterese_Sonnenschutz,Number:Temperature,Hysterese Sonne aussen [%.1f °C]
+Garten_Auge_Temp_roh,Number:Temperature,Auge Hausecke roh [%.1f °C]
+Lutz_daheim,Switch,Lutz daheim ? [MAP(presence.map):%s]
+Garten_Drainagepumpe,Switch,Drainagepumpe
+morgen_Temp_min,Number,morgen min. [%.1f °C]
+Waschkeller_Ventilator_Nachlauf,Switch,
+Korrektur_Ist_Temp_Kueche,Number:Temperature,Korrektur Küche [%.1f °C]
+Korrektur_Ist_Temp_Bianca,Number:Temperature,Korrektur Bianca [%.1f °C]
+Innentemp_Grenzwert_Sonnenschutz,Number:Temperature,Schwellwert Sonnenschutz innen [%.1f °C]
+Garage_Auge_Lux,Number,Garage Auge [%.1f %%]
+Ist_Temp_WC,Number:Temperature,Temperatur WC [%.1f °C]
+Terrasse_Bewegung_Timer,Switch,
+K_Sauna_Ventilator,Switch,Sauna Ventilator
+Ferienschaltung,Switch,Ferienschaltung [MAP(vacation.map):%s]
+Soll_Temp_Bad,Number:Temperature,Badezimmer [%.1f °C]
+Soll_Temp_Diele,Number:Temperature,Diele [%.1f °C]
+Korrektur_Ist_Temp_Wohnen,Number:Temperature,Korrektur Wohnzimmer [%.1f °C]
+aktuell_Bewoelkung,Number,aktuelle Bewölkung [%d %%]
+Soll_Temp_Kueche,Number:Temperature,Küche [%.1f °C]
+Markus_owntracks_Arbeit_BI,Switch,Markus bei TSystems BI Detmolder
+EG_Kueche_Auge_Lux,Number,Küche Helligkeit [%.0f lux]
+Garten_Strahler_Mauer,Switch,Strahler Gartenmauer rechts
+EG_Diele_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+K_Heizung_Pumpe_MK1,Switch,Heizungspumpe Erdgeschoss
+bianca_telegram_chatid,Number,Telegram chatID für Benachrichtigungen Bianca
+Testschalter,Switch,Testschalter
+Landroid_Status,String,Landroid Status [%s]
+Korrektur_Ist_Temp_ELW,Number:Temperature,Korrektur ELW [%.1f °C]
+Garten_Kueche_Aussen,Switch,Küche Aussenstrahler
+Landroid_Command_Proxy,String,
+EG_Bianca_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+EG_Kueche_Auge,Switch,Küche Auge [MAP(motion.map):%s]
+Garten_Bewegung_Timer,Switch,
+Lux_Durchschnitt_morgens,Number,ø Ostseite aussen [%.0f lux]
+OG_Tim_Thermo_Soll,Number:Temperature,Solltemperatur [%.1f °C]
+Waschkeller_Lueftungsbedarf,Switch,Lüftungsbedarf Waschkeller [MAP(yesno.map):%s]
+D_Lueftung_Ventil_Bianca,Switch,Lüftung Bianca [MAP(valve.map):%s]
+Kellertreppe_Nachlauf,Switch,
+Ist_Temp_Lutz,Number:Temperature,Temperatur Lutz [%.1f °C]
+K_ELW_Thermo_Ist,Number:Temperature,Temperatur [%.1f °C]
+FBH_morgens_vorwaermen_Einstellung,Number,FBH morgens vorwärmen [MAP(yesno.map):%s]
+Korrektur_Ist_Temp_Diele,Number:Temperature,Korrektur Diele [%.1f °C]
+Waschmaschine_ausgeraeumt,Switch,Waschmaschine ausgeräumt [MAP(yesno.map):%s]
+SchulferienName,String,Schulferien [%s]
+K_Waschkeller_Feuchtigkeit,Number,Luftfeuchte Waschkeller [%.0f %%]
+K_ELW_Kuehlschrank,Switch,Keller Kühlschrank
+K_Waschkeller_Thermo_Soll,Number:Temperature,Solltemperatur [%.1f °C]
+gesaugt,Switch,heute schon gesaugt [MAP(yesno.map):%s]
+EG_Wohnen_li2_Kontakt,Contact,Ecktür links [MAP(contacts.map):%s]
+Fensteroeffnung_maxDauer,Number,
+Soll_Temp_Wohnen,Number:Temperature,Wohnzimmer [%.1f °C]
+Regenmenge,Number,aktuelle Regenmenge [%.2f mm/h]
+Sonneneinstrahlung,Number:Intensity,Sonneneinstrahlung [%.1f W/m²]
+markus_telegram_chatid,Number,Telegram chatID für Benachrichtigungen Markus
+EG_WC_FBH,Switch,FBH WC
+OG_Lutz_Decke,Dimmer,Lutz Deckenlicht [%d %%]
+EG_Wohnen_Decke1_RGBW,Color,Wohnen längs Farbe
+Korrektur_Ist_Temp_Essen,Number:Temperature,Korrektur Esszimmer [%.1f °C]
+EG_Diele_FBH,Switch,FBH Diele
+morgen_Temp_max,Number,morgen max. [%.1f °C]
+Ist_Temp_Kueche,Number:Temperature,Temperatur Küche [%.1f °C]
+Markus_owntracks_daheim,Switch,Markus daheim (owntracks)
+K_Heizung_Pumpe_BK,Switch,Heizungspumpe oben und Keller
+Ist_Temp_Tim,Number:Temperature,Temperatur Tim [%.1f °C]
+Garten_Auge_Lux,Number,Helligkeit Garten Ost/Hausecke [%.0f lux]
+Bianca_owntracks_Elsener,Switch,Bianca an Elsener Str.
+OG_Markus_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+Schwellwert_min_Temperatur_Waschkeller,Number,Schwellwert min Temp [%.1f °C]
+K_Waschkeller_Ventilator,Switch,Waschkeller Ventilator
+Soll_Temp_Essen,Number:Temperature,Esszimmer [%.1f °C]	
+HomBot_Home,Switch,Luigi Heimfahren
+OG_Bad_Bodenstrip_Animation,Number,Badbodenlicht Animationsprogramm
+K_Buero_Thermo_Soll,Number:Temperature,Solltemperatur [%.1f °C]
+K_Flur_unten,Switch,Kellerflur Licht
+Temp_min,Number,heute min. [%.1f °C]
+Ist_Temp_Diele,Number:Temperature,Temperatur Diele [%.1f °C]
+Rasenmaeher,Switch,Rasenmäher
+EG_Treppe_RGBW,Color,Treppenlicht
+EG_Essen_FBH_rechts,Switch,FBH Essen Gartenseite
+Garten_Terrasse_lang,Switch,Terrasse Süden lange Seite
+Klingel_Nachlauf,Switch,
+Garten_Auge_Feuchte,Number,Feuchtigkeit Garten Hausecke [%d %%]
+K_Waschkeller_Waschmaschine_Power,Number:Power,Leistg. Waschmaschine [%.1f W]
+Hysterese_Rollaeden,Number,Schalttoleranz Rolläden [%d]
+Lutz_owntracks_Schule,Switch,Lutz in der Schule
+K_ELW_Innentuer_Kontakt,Contact,Innentür ELW [MAP(contacts.map):%s]
+OG_Bad_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+Ist_Temp_Bad,Number:Temperature,Temperatur Bad [%.1f °C]
+Stosslueftung_Dauer,Number,Dauer Stosslüftung [%.0f %%]
+EG_Kueche_Tuer_Kontakt,Contact,Tür Küche [MAP(contacts.map):%s]
+K_Waschkeller_Temp,Number:Temperature,Temperatur Waschen [%.1f °C]
+Ist_Temp_Bianca,Number:Temperature,Temperatur Bianca [%.1f °C]
+Lux_Grenzwert_Sonnenschutz_mittags_hoch,Number,Schwellwert max mittags [%d lux]
+Schulferien,Switch,Schulferien [MAP(school.map):%s]
+EG_Kueche_FBH,Switch,FBH Küche
+Treppe_Nachlauf,Switch,
+EG_Wohnen_Spots_Ecken,Dimmer,Deckenspots Ecken
+Tageslicht,Switch,Tageslicht [MAP(daylight.map):%s]
+Feiertag,Switch,Feiertag
+Stummschaltung_Lueftung,Number,Stummschaltung Lüftungsanlage [%.0f %%]
+EG_Bianca_FBH,Switch,FBH Bianca
+Korrektur_Ist_Temp_ELW_WC,Number:Temperature,Korrektur ELW-WC [%.1f °C]
+Garten_Baeume_RGBW,Color,Baumlichter
+Bianca_owntracks_daheim,Switch,Bianca daheim (owntracks)
+EG_Wohnen_TV,Rollershutter,Fernseher Klappe [%d %%]
+K_ELW_Thermo_Modus,String,Modus
+aktuell_Temp,Number,offizielle Temperatur [%.1f °C]
+EG_Wohnen_Mitte_re_Kontakt,Contact,Mitteltür r [MAP(contacts.map):%s]
+Ist_Temp_Markus,Number:Temperature,Temperatur Markus [%.1f °C]
+OG_Tim_Thermo_Ist,Number:Temperature,Temperatur [%.1f °C]
+EG_Wohnen_Decke1_W,Dimmer,Wohnen längs Weiß [%.0f %%]
+EG_Wohnen_Jalousie_links,Rollershutter,Raffstore links [%d %%]
+Rollaedenstatus,Number,Rolladenstatus [MAP(scene.map):%s]
+Landroid_Display,String,Landroid Display [%s]
+K_WC_Thermo_Modus,String,Modus
+EG_Wohnen_Jalousie_rechts,Rollershutter,Raffstore rechts [%d %%]
+Kueche_Haengeschrank_Nachlauf,Switch,
+EG_Diele_Auge,Switch,Diele Auge [MAP(motion.map):%s]
+EG_Wohnen_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+OG_Lutz_Auge,Switch,Lutz Auge [MAP(motion.map):%s]
+Dreambox,Switch,Dreambox [%s]
+EWT_Zuheizung,Number,EWT heizt unterhalb [%.1f °C]
+EG_WC_Auge,Switch,Bewegung WC [MAP(motion.map):%s]
+K_ELW_Thermo_Soll,Number:Temperature,Solltemperatur [%.1f °C]
+Korrektur_Ist_Temp_Markus,Number:Temperature,Korrektur Markus [%.1f °C]
+WC_Decke_Nachlauf,Switch,
+HomBot_State,String,Luigi Status [%s]
+OG_Bad_Auge_Lux,Number,Bad Helligkeit [%d lux]
+OG_Bad_Auge,Switch,Bad Auge [MAP(motion.map):%s]
+Garage_Gartentuer_Kontakt,Contact,Gartentür Garage [MAP(contacts.map):%s]
+EG_Kabuff_Auge,Switch,Kabuff Auge [MAP(motion.map):%s]
+EG_Diele_Auge_Lux,Number,Helligkeit Diele [%.0f lux]
+heute_Regenmenge,Number,erwartete Regenmenge [%.2f mm/h]
+Lux_Grenzwert_Sonnenschutz_morgens_niedrig,Number,Schwellwert min morgens [%d lux]
+Korrektur_Ist_Temp_WC,Number:Temperature,Korrektur WC [%.1f °C]
+EG_Diele_Eingangstuer_Kontakt,Contact,Eingang [MAP(contacts.map):%s]
+EG_Wohnen_Decke_RGBW,Color,Wohnen Deckenlicht
+K_WC_Thermo_Soll,Number:Temperature,Solltemperatur [%.1f °C]
+Keller_Nachlauf,Switch,
+Tim_owntracks_daheim,Switch,Tim daheim (owntracks)
+Tim_daheim,Switch,Tim daheim ? [MAP(presence.map):%s]
+EG_WC_Auge_Lux,Number,Helligkeit WC Auge [%.0f lux]
+D_Lueftung_EWT_Pumpe,Switch,Erdwärmetauscher Pumpe
+mobil_Zwischenstecker20,Switch,Zwischenstecker mit USB 20
+EWT_Kuehlung,Number,EWT kühlt oberhalb [%.1f °C]
+Ist_Temp_Essen,Number:Temperature,Temperatur Esszimmer [%.1f °C]
+EG_Wohnen_li1_Kontakt,Contact,Flügeltür links [MAP(contacts.map):%s]
+Lueftung_Modus,Number,Modus [MAP(ventilation.map):%s]
+OG_Tim_Auge,Switch,Tim Auge [MAP(motion.map):%s]
+Waschkeller_Nachlauf,Switch,
+K_Treppe,Switch,Kellertreppe Licht
+Garten_Auge_Temp,Number:Temperature,Auge Hausecke [%.1f °C]
+Regen,Switch,Regen [MAP(wet.map):%s]
+Soll_Temp_Bianca,Number:Temperature,Bianca [%.1f °C]
+Tim_owntracks_Uni,Switch,Tim in der Uni (owntracks)
+EG_Essen_Decke,Dimmer,Esszimmer Esstisch
+Bianca_owntracks_Talle,Switch,Bianca an der Talle
+EG_Wohnen_FBH,Switch,FBH Wohnen (3 Kreise)
+D_Dachboden_Licht,Switch,Dachboden Licht
+Stummschaltung_Lueftung_Bianca,Number,Stummschaltung Lüftungventil Bianca [%.0f %%]
+maxSonnenscheinRad,Number:Intensity,max. Einstrahlung zu dieser Uhrzeit [%.1f W/m²]
+Garten_Auge2_Lux,Number,Helligkeit Terrasse Südseite [%d lux]
+OG_Lutz_Thermo_Soll,Number:Temperature,Solltemperatur [%.1f °C]
+K_Waschkeller_Thermo_Modus,String,Modus
+Lux_Durchschnitt_mittags,Number,ø Südseite aussen [%.0f lux]
+Garten_Baeume_Animation,Number,Baumlichter Animationsprogramm
+OG_Markus_Thermo_Modus,String,Modus [%s]
+OG_Bad_Bodenstrip_RGBW,Color,Bad Bodenlicht
+EG_Bianca_Tuer_Kontakt,Contact,Tür Bianca [MAP(contacts.map):%s]
+EG_Wohnen_Decke2_W,Dimmer,Wohnen quer Weiß [%.0f %%]
+Ist_Temp_ELW_WC,Number:Temperature,Temperatur ELW-WC [%.1f °C]
+AirQualityIndex,Number,AQI
+Soll_Temp_WC,Number:Temperature,WC [%.1f °C]
+daheim_Timer,Switch,
+Korrektur_Ist_Temp_Lutz,Number:Temperature,Korrektur Lutz [%.1f °C]
+Lutz_owntracks_daheim,Switch,Lutz daheim (owntracks)
+K_ELW_Aussentuer_Kontakt,Contact,Aussentür ELW [MAP(contacts.map):%s]
+OG_Bad_FBH,Switch,FBH Bad
+Klingelton,Number,Klingelton
+EG_Wohnen_re1_Kontakt,Contact,Flügeltür re [MAP(contacts.map):%s]
+HomBot_Pause,Switch,Luigi Pause
+Ist_Temp_ELW,Number:Temperature,Temperatur ELW [%.1f °C]
+OG_Markus_Auge,Switch,Bewegung Markus [MAP(motion.map):%s]
+EG_Treppe_W,Dimmer,Treppenlicht Warmweiß [%.0f %%]
+EG_Wohnen_Iris1_Farbe,Color,Kugelleuchte Glastür
+Lueftung_TempIncoming,Number,Temp incoming [%.1f °C]
+Garten_Landroid_Garage,Rollershutter,Landroid Garagentor [%d %%]
+EG_Wohnen_Iris3_Farbe,Color,Kugelleuchte Kamin
+Korrektur_Ist_Temp_Bad,Number:Temperature,Korrektur Bad [%.1f °C]
+EG_Kueche_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+Garage_Kellertreppe,Switch,Garagentreppe Licht
+arbeitsfreierTag,Switch,Arbeitsfreier Tag
+OG_Tim_Thermo_Modus,String,Modus [%s]
+Anwesenheitsmodus,Number,Anwesenheitsmodus
+OG_Tim_Decke,Dimmer,Tims Deckenlicht [%d %%]
+EG_Kuechenlichter_Insel,Dimmer,Insellicht [%.0f %%]
+K_WC_Thermo_Ist,Number:Temperature,Temperatur [%.1f °C]
+OG_Lutz_Thermo_Modus,String,Modus [%s]
+Garage_Auge,Switch,Garage Auge [MAP(motion.map):%s]
+EG_Wohnen_Decke_W,Dimmer,Wohnen Weiß [%.0f %%]
+EG_Bianca_Rolladen,Rollershutter,Rolladen Bianca [%d %%]
+Sauna_Ventilator_Nachlauf,Switch,
+Kabuff_Nachlauf,Switch,
+Schwellwert_max_Luftfeuchte_Waschkeller,Number,Schwellwert max rh Ventilator [%d %%]
+EG_WC_Rolladen,Rollershutter,Rolladen WC [%d %%]
+EG_Wohnen_Spots_Mitten,Dimmer,Deckenspots Mitten
+Schwellwert_min_Luftfeuchte_Waschkeller,Number,Schwellwert min rh Ventilator [%d %%]
+K_Waschkeller_Auge,Switch,Bewegung Waschkeller [MAP(motion.map):%s]
+Landroid_Command,String,Landroid [%s]
+FerienICAL,String,Ferien NRW [%s]
+Bianca_Nachlauf,Switch,
+Kueche_Strip_Nachlauf,Switch,
+Markus_daheim,Switch,Markus daheim ? [MAP(presence.map):%s]
+Lux_Grenzwert_Sonnenschutz_mittags_niedrig,Number,Schwellwert min mittags [%d lux]
+EG_Wohnen_Mitte_li_Kontakt,Contact,Mitteltür l [MAP(contacts.map):%s]
+Temp_max,Number,heute max. [%.1f °C]
+Kuehlbedarf_Kellerkuehlschrank,Number,Kühlbedarf Kellerkühlschrank ELW [%d]
+OG_Tim_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+K_Buero_Thermo_Modus,String,Modus
+Korrektur_Ist_Temp_Tim,Number:Temperature,Korrektur Tim [%.1f °C]
+maxAuge2SonnenkorrekturTemp,Number:Temperature,max. delta Temp Auge2 Sonne-Schatten zu dieser Uhrzeit [%.1f °C]
+EG_Wohnen_Auge_Lux,Number,Wohnen Helligkeit [%.0f lux]
+Garten_Terrasse_kurz,Switch,Terrasse Osten kurze Seite
+Landroid_Request,String,Landroid last requested action [%s]
+EG_Kuechenlichter_Haengeschrank,Dimmer,Hängeschrank [%.0f %%]
+Garten_Auge_Bewegung,Switch,Auge Hausecke [MAP(motion.map):%s]
+Szene,Number,aktuelle Szene
+Durchsagen_Lautstaerke,Dimmer,Durchsagen-Lautstärke [%d]
+Garten_Auge2_Temp,Number:Temperature,Terrasse lang Auge [%.1f °C]
+OG_Markus_Thermo_Soll,Number:Temperature,Solltemperatur [%.1f °C]
+EG_Diele_Klingel,Switch,Klingel
+Waschmaschine_Ausraeumen_pruefen,Switch,
+HomBot,Group,"Luigi, der HomBot"
+Ist_Temp_Wohnen,Number:Temperature,Temperatur Wohnzimmer [%.1f °C]
+mobil_Zwischenstecker7,Switch,Zwischenstecker 7
+EG_Essen_Rolladen,Rollershutter,Esszimmer Rolladen [%d %%]
+maxAugeSonnenkorrekturTemp,Number:Temperature,max. delta-T Temp Auge Sonne-Schatten zu dieser Uhrzeit [%.1f °C]
+EG_Wohnen_Rolladen,Rollershutter,Wohnzimmer Wohnen Rolladen [%d %%]
+EG_Wohnen_Decke2_RGBW,Color,Wohnen quer Farbe
+EG_Wohnen_re2_Kontakt,Contact,Ecktür re [MAP(contacts.map):%s]
+Wettervorhersage_Zeitpunkt,DateTime,Zeitpunkt der Vorhersage [%1$ta %1$tR]
+TV_Provider,Number,Provider/App
+daheim,Switch,jemand daheim [MAP(presence.map):%s]
+EG_Wohnen_Jalousie_Mitte,Rollershutter,Raffstore Mitte [%d %%]
+OG_Lutz_Auge_Temp,Number:Temperature,Roh-Temperatur [%.1f °C]
+Innentemp_Hysterese_Sonnenschutz,Number:Temperature,Hysterese Sonne innen [%.1f °C]
+EG_Wohnen_Decke_Krone,Dimmer,Wohnen Krone
+Bianca_daheim,Switch,Bianca daheim ? [MAP(presence.map):%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+TV_Power,Switch,Number,Type mismatch
+Sonnenschutzschaltung,Number,Rollershutter,Type mismatch
+Durchsagen,Switch,Number,Type mismatch
+Auge2_Korrektur,Number:Temperature,Switch,Type mismatch
+EG_Kueche_Rolladen_Tuer,Rollershutter,Contact,Type mismatch
+daheim_Gruppe,Number:SUM,Group,Type mismatch
+Echo_Wohnen_TTS,String,Switch,Type mismatch
+Temp_minMax,String,Number,Type mismatch
+TV_Power_bestaetigt,Switch,Number,Type mismatch
+EG_Kueche_Rolladen_Fenster,Rollershutter,Contact,Type mismatch
+Rolladenautomatik,Switch,Rollershutter,Type mismatch
+Sonnenschutz_Bianca,Switch,Rollershutter,Type mismatch
+Rollaeden_setzen,Number,Switch,Type mismatch
+Szenenschalter_Garage,Number,Switch,Type mismatch
+Guten_Morgen_Ansage,Switch,Number,Type mismatch
+EG_Kabuff_Decke,Switch,Dimmer,Type mismatch
+Szenenschalter_Treppe,Number,Switch,Type mismatch
+Szenenschalter_Bad_Tuer,Number,Contact,Type mismatch
+Telegram_ReplyID,String,Switch,Type mismatch
+Landroid_IP,Switch,Number,Type mismatch
+Luftguete,Number,Switch,Type mismatch
+Waschmaschine_Benachrichtigung,Switch,Number,Type mismatch
+EG_Treppe_RGBW_hell,Dimmer,Switch,Type mismatch
+Garage_Strahler_Tuer,Switch,Contact,Type mismatch
+Auge_Korrektur,Number:Temperature,Switch,Type mismatch
+VoiceCommand,String,Switch,Type mismatch
+K_Waschkeller_Decke,Switch,Dimmer,Type mismatch
+Szenenschalter_WC_Tuer,Number,Contact,Type mismatch
+EG_Kuechenlichter_Deckenstrip,Dimmer,Number,Type mismatch
+Szenenschalter_Saeule,Number,Switch,Type mismatch
+Telegram_lastMessageText,String,Number,Type mismatch
+EG_WC_Decke,Dimmer,Number,Type mismatch
+Szenenschalter_Empore,Number,Switch,Type mismatch
+AVR_Power,Switch,Number,Type mismatch
+morgen_Temp_minMax,String,Number,Type mismatch
+EG_Diele_Decke,Dimmer,Number,Type mismatch
+HomBot_Job,Number,Switch,Type mismatch
+CoronaRegiert,Switch,Number,Type mismatch
+Garage_Aussenlampe,Dimmer,Switch,Type mismatch
+aktuell_common,String,Switch,Type mismatch
+Kuechentuer_Bewegung_Timer,Switch,Contact,Type mismatch
+Landroid_Batterie,String,Number,Type mismatch
+EG_Kueche_Decke,Switch,Dimmer,Type mismatch
+Rasenmaeher_aktiviert,Switch,Number,Type mismatch
+Sonnenschutz,Number,Rollershutter,Type mismatch
+Waschkeller_Lueftung,Switch,Number,Type mismatch
+Bianca_Tuer_oeffnen,Switch,Contact,Type mismatch
+Waschmaschine_Status,Number,String,Type mismatch
+OG_Bad_Decke,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+triggeringItem,Number,Created
+g,Switch,Created
+HomBot_Charge,Switch,Created
+Regensensor,Switch,Created
+BewegungsmelderInnen,Switch,Created
+Hombot_Pause,Switch,Created
+USV_Batterie_Laufzeit,Number,Created
+Lutz_daheim_Gruppe,Group,Created
+Aussentemperatur_Korrekturfaktor,Number,Created
+hs,Number,Created
+SollTempTherm,Switch,Created
+shutter,Switch,Created
+Hombot_Job,Switch,Created
+Aussen_Helligkeit,Dimmer,Created
+Smartphones,Switch,Created
+i,Number,Created
+s,Number,Created
+Markus_daheim_Gruppe,Group,Created
+heisst,Switch,Created
+USV_Status,String,Created
+r,Switch,Created
+door2,Number,Created
+Szenenschalter_Bianca,Switch,Created
+door1,Number,Created
+Szenenschalter_Kueche,Switch,Created
+door,Number,Created
+Garten_Auge_Feuche,Switch,Created
+httpout,Number,Created
+Tim_daheim_Gruppe,Group,Created
+SollTempBoden,Switch,Created
+KorrekturTemp,Switch,Created
+TempInnen,Switch,Created
+blinds,Rollershutter,Created
+SteuerTemp,Switch,Created
+Bianca_daheim_Gruppe,Group,Created
+TempTerrasseRohwerte,Number,Created

@@ -1,0 +1,21 @@
+import org.openhab.core.library.types.*
+import org.openhab.model.script.actions.*
+
+rule "Reload vars workaround"
+when System started
+then
+  executeCommandLine("touch /etc/openhab/configurations/persistence/mongodb.persist")
+  postUpdate("ThermostatUpstairsHeatSetpointWhenOn", "64")
+  postUpdate("ThermostatUpstairsHeatSetpointWhenOff", "56")
+  postUpdate("ThermostatUpstairsCoolSetpointWhenOn", "71")
+  postUpdate("ThermostatUpstairsCoolSetpointWhenOff", "80")
+  postUpdate("ThermostatOfficeHeatSetpointWhenOn", "64")
+  postUpdate("ThermostatOfficeHeatSetpointWhenOff", "56")
+  postUpdate("ThermostatUpstairsSetpoint", "64")
+  postUpdate("ThermostatOfficeSetpoint", "56")
+
+  if (ManualOverride.state == Undefined || ManualOverride.state == Uninitialized) {
+      sendCommand(ManualOverride, OFF)
+  }
+
+end

@@ -1,0 +1,427 @@
+[
+  {
+    "name": "WZ_Heizung_Fault",
+    "type": "String",
+    "label": "Wohnzimmer Heizung Fehler",
+    "category": "error",
+    "tags": [
+      "Fault",
+      "Status"
+    ]
+  },
+  {
+    "name": "KU_Heizung_Fault",
+    "type": "String",
+    "label": "K\u00fcche Heizung Fehler",
+    "category": "error",
+    "tags": [
+      "Fault",
+      "Status"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_Fault",
+    "type": "String",
+    "label": "Schlafzimmer Heizung Fehler",
+    "category": "error",
+    "tags": [
+      "Fault",
+      "Status"
+    ]
+  },
+  {
+    "name": "BD_Heizung_Fault",
+    "type": "String",
+    "label": "Bad Heizung Fehler",
+    "category": "error",
+    "tags": [
+      "Fault",
+      "Status"
+    ]
+  },
+  {
+    "name": "WZ_Fenster_State",
+    "type": "Contact",
+    "label": "Wohnzimmer Fenster Status",
+    "category": "window",
+    "tags": [
+      "Window",
+      "Sensor"
+    ]
+  },
+  {
+    "name": "KU_Fenster_State",
+    "type": "Contact",
+    "label": "K\u00fcche Fenster Status",
+    "category": "window",
+    "tags": [
+      "Window",
+      "Sensor"
+    ]
+  },
+  {
+    "name": "SZ_Fenster_State",
+    "type": "Contact",
+    "label": "Schlafzimmer Fenster Status",
+    "category": "window",
+    "tags": [
+      "Window",
+      "Sensor"
+    ]
+  },
+  {
+    "name": "BD_Fenster_State",
+    "type": "Contact",
+    "label": "Bad Fenster Status",
+    "category": "window",
+    "tags": [
+      "Window",
+      "Sensor"
+    ]
+  },
+  {
+    "name": "WZ_Heizung_WindowMode",
+    "type": "Switch",
+    "label": "Wohnzimmer Heizung Fenstermodus",
+    "category": "window",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "KU_Heizung_WindowMode",
+    "type": "Switch",
+    "label": "K\u00fcche Heizung Fenstermodus",
+    "category": "window",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_WindowMode",
+    "type": "Switch",
+    "label": "Schlafzimmer Heizung Fenstermodus",
+    "category": "window",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "BD_Heizung_WindowMode",
+    "type": "Switch",
+    "label": "Bad Heizung Fenstermodus",
+    "category": "window",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "WZ_Heizung_SetTemp",
+    "type": "Number:Temperature",
+    "label": "Wohnzimmer Heizung Soll-Temperatur",
+    "category": "temperature",
+    "tags": [
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "KU_Heizung_SetTemp",
+    "type": "Number:Temperature",
+    "label": "K\u00fcche Heizung Soll-Temperatur",
+    "category": "temperature",
+    "tags": [
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_SetTemp",
+    "type": "Number:Temperature",
+    "label": "Schlafzimmer Heizung Soll-Temperatur",
+    "category": "temperature",
+    "tags": [
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "BD_Heizung_SetTemp",
+    "type": "Number:Temperature",
+    "label": "Bad Heizung Soll-Temperatur",
+    "category": "temperature",
+    "tags": [
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "Whg_Heating_Mode",
+    "type": "String",
+    "label": "Wohnung Heizungsmodus",
+    "category": "heating",
+    "tags": [
+      "Settings"
+    ]
+  },
+  {
+    "name": "Heating_TargetTemps",
+    "type": "Group",
+    "label": "Heizung Zieltemperaturen",
+    "category": "temperature",
+    "tags": [
+      "Group"
+    ]
+  },
+  {
+    "name": "Heating_ValveSettings",
+    "type": "Group",
+    "label": "Heizung Ventilstellungen",
+    "category": "heating",
+    "tags": [
+      "Group"
+    ]
+  },
+  {
+    "name": "Heating_OpModes",
+    "type": "Group",
+    "label": "Heizung Betriebsmodi",
+    "category": "heating",
+    "tags": [
+      "Group"
+    ]
+  },
+  {
+    "name": "Heating_WindowModes",
+    "type": "Group",
+    "label": "Heizung Fenstermodi",
+    "category": "window",
+    "tags": [
+      "Group"
+    ]
+  },
+  {
+    "name": "WZ_Heizung_Summary",
+    "type": "String",
+    "label": "Wohnzimmer Heizung Zusammenfassung",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "KU_Heizung_Summary",
+    "type": "String",
+    "label": "K\u00fcche Heizung Zusammenfassung",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_Summary",
+    "type": "String",
+    "label": "Schlafzimmer Heizung Zusammenfassung",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "BD_Heizung_Summary",
+    "type": "String",
+    "label": "Bad Heizung Zusammenfassung",
+    "category": "temperature",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "WZ_Heizung_Mode",
+    "type": "String",
+    "label": "Wohnzimmer Heizung Modus",
+    "category": "heating",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "KU_Heizung_Mode",
+    "type": "String",
+    "label": "K\u00fcche Heizung Modus",
+    "category": "heating",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_Mode",
+    "type": "String",
+    "label": "Schlafzimmer Heizung Modus",
+    "category": "heating",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "BD_Heizung_Mode",
+    "type": "String",
+    "label": "Bad Heizung Modus",
+    "category": "heating",
+    "tags": [
+      "Status"
+    ]
+  },
+  {
+    "name": "WZ_Heizung_ActTemp",
+    "type": "Number:Temperature",
+    "label": "Wohnzimmer Heizung Ist-Temperatur",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "KU_Heizung_ActTemp",
+    "type": "Number:Temperature",
+    "label": "K\u00fcche Heizung Ist-Temperatur",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_ActTemp",
+    "type": "Number:Temperature",
+    "label": "Schlafzimmer Heizung Ist-Temperatur",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "BD_Heizung_ActTemp",
+    "type": "Number:Temperature",
+    "label": "Bad Heizung Ist-Temperatur",
+    "category": "temperature",
+    "tags": [
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "WZ_Heizung_Valve",
+    "type": "Number",
+    "label": "Wohnzimmer Heizung Ventilstellung",
+    "category": "heating",
+    "tags": [
+      "Measurement"
+    ]
+  },
+  {
+    "name": "KU_Heizung_Valve",
+    "type": "Number",
+    "label": "K\u00fcche Heizung Ventilstellung",
+    "category": "heating",
+    "tags": [
+      "Measurement"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_Valve",
+    "type": "Number",
+    "label": "Schlafzimmer Heizung Ventilstellung",
+    "category": "heating",
+    "tags": [
+      "Measurement"
+    ]
+  },
+  {
+    "name": "BD_Heizung_Valve",
+    "type": "Number",
+    "label": "Bad Heizung Ventilstellung",
+    "category": "heating",
+    "tags": [
+      "Measurement"
+    ]
+  },
+  {
+    "name": "WZ_Heizung_Preset",
+    "type": "Number",
+    "label": "Wohnzimmer Heizung Schnellauswahl",
+    "category": "heating",
+    "tags": [
+      "Control"
+    ]
+  },
+  {
+    "name": "KU_Heizung_Preset",
+    "type": "Number",
+    "label": "K\u00fcche Heizung Schnellauswahl",
+    "category": "heating",
+    "tags": [
+      "Control"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_Preset",
+    "type": "Number",
+    "label": "Schlafzimmer Heizung Schnellauswahl",
+    "category": "heating",
+    "tags": [
+      "Control"
+    ]
+  },
+  {
+    "name": "BD_Heizung_Preset",
+    "type": "Number",
+    "label": "Bad Heizung Schnellauswahl",
+    "category": "heating",
+    "tags": [
+      "Control"
+    ]
+  },
+  {
+    "name": "WZ_Heizung_Manu",
+    "type": "Number:Temperature",
+    "label": "Wohnzimmer Heizung Manuell",
+    "category": "temperature",
+    "tags": [
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "KU_Heizung_Manu",
+    "type": "Number:Temperature",
+    "label": "K\u00fcche Heizung Manuell",
+    "category": "temperature",
+    "tags": [
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "SZ_Heizung_Manu",
+    "type": "Number:Temperature",
+    "label": "Schlafzimmer Heizung Manuell",
+    "category": "temperature",
+    "tags": [
+      "Setpoint",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "BD_Heizung_Manu",
+    "type": "Number:Temperature",
+    "label": "Bad Heizung Manuell",
+    "category": "temperature",
+    "tags": [
+      "Setpoint",
+      "Temperature"
+    ]
+  }
+]

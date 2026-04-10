@@ -1,0 +1,228 @@
+SUMMARY
+App Name,openhab-config-master_3
+Experiment Mode,gemini
+Execution Folder,20260121_170907_gemini_openhab-config-master_3
+Total Expected,173
+Total Created,204
+Correctly Created,169
+Misconfigured,3
+Missing,1
+Extra,32
+Accuracy (%),97.69
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SZ_Orakel_ColorRGBWString,String,Orakel Farbe RGBW hex [0x%s]
+SpeedtestResultUp,Number,Uplink [%.2f Mbit/s]
+WZ_Heizung_WindowMode,Switch,WZ_Heizung Fensterabsenkung
+BD_Heizung_Manu,Number,BD_Heizung Manu-Mode [%.1f °C]
+Fernbedienung_Taste2,Switch,Fernbedienung_Taste2
+Heating_OpModes,Group,Raumtemperaturen Mode [%.1f °C]
+WZ_Taster_2Short,Switch,Wohnzimmer Taster 2Kurz
+WZ_Origami,Switch,Origami
+SpeedtestSummary,String,Speedtest [%s]
+Fernbedienung_Taste3,Switch,Fernbedienung_Taste3
+Whg_Light_Preset,String,Wohnung Beleuchtung Schnellauswahl [%s]
+KU_Sonos_CurrentTitle,String,Title [%s]
+Keychain_Taste1,Switch,Schlüsselanhänger Taste extern unscharf
+Night_State,Switch,Nacht
+WZ_Taster_1Short,Switch,Wohnzimmer Taster 1Kurz
+BD_Deckenlicht_TimerDuration,Number,Bad Deckenlicht Restzeit [%d min]
+KU_Edison_Dimmer_Level,Dimmer,Edison [%d %%]
+KU_Taster_Schrank_1Long,Switch,Küchenschrank Taster 1Lang
+SZ_Heizung_Summary,String,SZ_Heizung Übersicht [%s]
+Wohnungstuer_State,Contact,Wohnungstür [MAP(window.map):%s]
+KU_Sonos_Volume,Dimmer,Volume
+WZ_Expedit,Switch,Expedit
+WZ_Origami_Power,Number,Origami Leistung [%.0f W]
+SZ_Sonos_CurrenttrackURI,String,track URI [%s]
+KU_Heizung_WindowMode,Switch,KU_Heizung Fensterabsenkung
+BD_Heizung_PresetTemp,Number,BD_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+BD_Waschmaschine_OpState,Number,Betriebszustand Waschmaschine [%d]
+N100_Hoflicht_Irene,Switch,Hoflicht Irene (Sonoff Milchhaus) Hilfs-Switch
+BD_Deckenlicht,Switch,Bad Deckenlicht
+KU_Heizung_Fault,String,KU_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+BD_Tuer_State,Contact,Bad Tür [MAP(window.map):%s]
+SZ_Orakel_ColorHSB,Color,Orakel Farbe HSB
+WZ_Goldfruchtpalme,Switch,Goldfruchtpalme
+SZ_Heizung_Fault,String,SZ_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+WZ_Lacks_LEDs,Switch,Lacksleuchter LEDs
+BD_Sonos_Coordinator,String,Coordinator [%s]
+KU_Sonos_State,String,State [%s]
+WZ_Lacks_LEDs_Power,Number,Lacksleuchter LEDs Leistung [%.0f W]
+Whg_Heating_Mode,String,Wohnung Heizmodus [%s]
+Kodi_Summary,String,Summary [%s]
+Wohnungstuer_TimerActive,Switch,Wohnungstür Timer Active
+Sunrise_Time,DateTime,Sonnenaufgang [%1$tH:%1$tM Uhr]
+WZ_zMote_sendcode,String,Send IR Code
+Kueche_Deckenlicht_Power,Number,Küche Deckenlicht Leistung [%.0f W]
+KU_Heizung_Summary,String,KU_Heizung Übersicht [%s]
+WZ_Sonos_Repeat,String,Repeat [%s]
+BK_Balkonmagic_Power,Number,Balkonmagic Leistung [%.0f W]
+Sun_Elevation,Number,Sonnenhöhe [%.1f °]
+WZ_Wandtherm_Manu,Number,WZ_Wandtherm Manu-Mode [%.1f °C]
+WZ_zMote_sendkey,String,Send Button
+SpeedtestResultPing,Number,Ping [%.3f ms]
+KU_Taster_Tokyo_1Short,Switch,Flur Taster Tokyo 1Kurz
+SZ_Heizung_PresetTemp,Number,SZ_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+WZ_Heizung_Manu,Number,WZ_Heizung Manu-Mode [%.1f °C]
+SZ_Heizung_Manu,Number,SZ_Heizung Manu-Mode [%.1f °C]
+KU_Senseo_Brew,String,SenseoWifi Brew
+WZ_Lacks_Lampe_Power,Number,Lacksleuchter Lampe Leistung [%.0f W]
+Fernbedienung_Taste4,Switch,Fernbedienung_Taste4
+KU_Sonos_LocalCoordinator,Switch,Local Coordinator
+KU_Taster_Fuse_2Short,Switch,Sicherungskasten Taster 2Kurz
+KU_Spuelmaschine_Power,Number,Spülmaschine Leistung [%.1f W]
+WZ_Lacks_Lampe,Switch,Lacksleuchter Lampe
+BD_Sonos_CurrentAVtransportURI,String,AV transport URI [%s]
+WZ_Heizung_PresetTemp,Number,WZ_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+SZ_Fenster_State,Contact,Schlafzimmer Fenster [MAP(window.map):%s]
+KU_Taster_Fuse_1Long,Switch,Sicherungskasten Taster 1Lang
+KU_Heizung_PresetTemp,Number,KU_Heizung Soll-Temperatur Zeitprogramm [%.1f °C]
+KU_Taster_Tokyo_2Long,Switch,Flur Taster Tokyo 2Lang
+KU_Sonos_CurrentArtist,String,Artist [%s]
+Kodi_PlayPause,Switch,Play/Pause
+BD_Heizung_Fault,String,BD_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+BK_Balkonmagic,Switch,Balkonmagic
+Alexa_KU_Senseo_Brew1Cup,Switch,Espresso
+KU_Taster_Schrank_2Short,Switch,Küchenschrank Taster 2Kurz
+KU_Senseo_BrewedSize,Number,SenseoWifi BrewedSize [%d]
+WZ_Goldfruchtpalme_Power,Number,Goldfruchtpalme Leistung [%.0f W]
+SpeedtestResultDown,Number,Downlink [%.2f Mbit/s]
+Flur_Deckenlicht_Power,Number,Flur Deckenlicht Leistung [%.0f W]
+Kueche_Deckenlicht,Switch,Küche Deckenlicht
+KU_Taster_Schrank_1Short,Switch,Küchenschrank Taster 1Kurz
+BD_Deckenlicht_TimerEnd,DateTime,Bad Deckenlicht Timer [%1$tH:%1$tM Uhr]
+WZ_Sonos_Coordinator,String,Coordinator [%s]
+N100_Hoflicht_Irene_Relay,Switch,Hoflicht Irene (Sonoff Milchhaus) Relay
+Presence_PC,Switch,Zustand PC
+WZ_SoundSystem_OpState,String,Betriebszustand Soundsystem [%s]
+Kodi_NotificationText,String,Notification [%s]
+Sonos_Summary,String,Sonos [%s]
+KU_KuehlschrankTemp_Summary,String,Kühlschrank Temperaturen [%s]
+SZ_Sonos_Coordinator,String,Coordinator [%s]
+BD_Heizung_Summary,String,BD_Heizung Übersicht [%s]
+Fernbedienung_Taste7,Switch,Fernbedienung_Taste7
+KU_Taster_Schrank_2Long,Switch,Küchenschrank Taster 2Lang
+Rule_WhgDoor_Notification,Switch,Wohnungstür Benachr.
+KU_Arbeit,Switch,Arbeitsbeleuchtung
+SZ_Deckenlicht,Switch,Schlafzimmer Deckenlicht
+SpeedtestRunning,String,Speedtest running ... [%s]
+SpeedtestRerun,Switch,Manuell starten
+Fernbedienung_Taste6,Switch,Fernbedienung_Taste6
+KU_Taster_Tokyo_1Long,Switch,Flur Taster Tokyo 1Lang
+N100_Hoflicht_Irene_Status,Switch,Hoflicht Irene (Sonoff Milchhaus) Status
+SZ_Orakel_CWDimmer,Dimmer,Orakel Cold White
+BD_Deckenlicht_Power,Number,Bad Deckenlicht Leistung [%.0f W]
+SZ_Orakel,Switch,Orakel
+N100_Hoflicht_Pferdestall,Switch,Hoflicht Pferdestall
+WZ_SoundSystem_PowerHigh,Switch,Logitech System Active/Standby
+BD_Heizung_WindowMode,Switch,BD_Heizung Fensterabsenkung
+Keychain_Taste2,Switch,Schlüsselanhänger Taste intern scharf
+KU_Heizung_Preset,Number,KU_Heizung Soll-Temperatur Schnellauswahl
+N100_Aquarium,Switch,Aquarium Beleuchtung
+KU_KuehlschrankTemp_Gefrier,Number,Kühlschrank Temperatur Gefrierbereich [%.1f °C]
+N100_Hoflicht_Vorbau,Switch,Hoflicht Vorbau
+Kodi_System_State,Switch,Kodi State
+BD_Deckenlicht_TimerActive,Switch,Bad Deckenlicht Timer Active
+KU_Taster_Tokyo_2Short,Switch,Flur Taster Tokyo 2Kurz
+WZ_Expedit_Power,Number,Expedit Leistung [%.1f W]
+SZ_Sonos_Volume,Dimmer,Volume
+KU_Taster_Fuse_2Long,Switch,Sicherungskasten Taster 2Lang
+WZ_BirkePC_Command,String,BirkePC Command
+SZ_Sonos_Repeat,String,Repeat [%s]
+KU_Sonos_CurrenttrackURI,String,track URI [%s]
+Whg_Wartung_Trigger,Switch,Wartungsroutinen auslösen
+Wohnungstuer_TimerDuration,Number,Wohnungstür Timer Restzeit [%d min]
+KU_Sonos_Control,Player,Control
+WZ_Heizung_Fault,String,WZ_Heizung Fehlerwert [MAP(HM-CC-RT-DN.map):%s]
+BD_Sonos_Volume,Dimmer,Volume
+WZ_Sonos_CurrentAVtransportURI,String,AV transport URI [%s]
+KU_Sonos_Repeat,String,Repeat [%s]
+BD_Sonos_Repeat,String,Repeat [%s]
+Sonoff_Action,String,Sonoff Action
+KU_Fenster_State,Contact,Küche Fenster [MAP(window.map):%s]
+Alexa_KU_Senseo_Brew2Cup,Switch,Kaffee
+KU_Sonos_CurrentAVtransportURI,String,AV transport URI [%s]
+N100_Hoflicht_Scheune,Switch,Hoflicht Scheune
+Kodi_Player_State,String,Player State [%s]
+Sunset_Time,DateTime,Sonnenuntergang [%1$tH:%1$tM Uhr]
+Homematic_Reload_Datapoints,Switch,Reload Datapoints
+Rule_BD_Door_Light,Switch,Automatisches Bad Licht
+Flur_Deckenlicht,Switch,Flur Deckenlicht
+SZ_Heizung_Preset,Number,SZ_Heizung Soll-Temperatur Schnellauswahl
+SZ_Deckenlicht_Power,Number,Schlafzimmer Deckenlicht Leistung [%.0f W]
+Presence_Th_Phone,Switch,Anwesenheit ThOP3
+KU_Sonos_Coordinator,String,Coordinator [%s]
+BD_Waschmaschine_Power,Number,Waschmaschine Leistung [%.0f W]
+Fernbedienung_Taste8,Switch,Fernbedienung_Taste8
+KU_KuehlschrankTemp_Kuehl,Number,Kühlschrank Temperatur Kühlbereich [%.1f °C]
+Kodi_NotificationId,Number,Trigger Notification
+Fernbedienung_Taste5,Switch,Fernbedienung_Taste5
+WZ_Sonos_CurrenttrackURI,String,track URI [%s]
+KU_Arbeit_Power,Number,Arbeitsbeleuchtung Leistung [%.0f W]
+BD_Fenster_State,Contact,Bad Fenster [MAP(window.map):%s]
+Time_Of_Day,String,Current Time of Day [%s]
+KU_Spuelmaschine_OpState,Number,Betriebszustand Spülmaschine [%d]
+BD_Sonos_CurrenttrackURI,String,track URI [%s]
+Wohnungstuer_TimerEnd,DateTime,Wohnungstür Timer [%1$tH:%1$tM Uhr]
+BD_Heizung_Preset,Number,BD_Heizung Soll-Temperatur Schnellauswahl
+KU_Heizung_Manu,Number,KU_Heizung Manu-Mode [%.1f °C]
+WZ_Heizung_Summary,String,WZ_Heizung Übersicht [%s]
+Whg_Heating_UpdateHeater,Switch,Sende Soll-Temperaturen an Heizkörper
+WZ_Heizung_Preset,Number,WZ_Heizung Soll-Temperatur Schnellauswahl
+KU_Taster_Fuse_1Short,Switch,Sicherungskasten Taster 1Kurz
+Kodi_Title,String,Episode/Movie Title [%s]
+KU_Edison_Dimmer_Power,Number,Edison Dimmer Leistung [%.0f W]
+WZ_Sonos_Volume,Dimmer,Volume
+SZ_Sonos_CurrentAVtransportURI,String,AV transport URI [%s]
+Fernbedienung_Taste1,Switch,Fernbedienung_Taste1
+Keychain_Taste3,Switch,Schlüsselanhänger Taste unscharf
+Keychain_Taste4,Switch,Schlüsselanhänger Taste Licht
+SZ_Heizung_WindowMode,Switch,SZ_Heizung Fensterabsenkung
+Kodi_Title_Show,String,Show Title [%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+SpeedtestResultDate,DateTime,String,Type mismatch
+N100_Hoflicht_Vorbau_Button,String,Switch,Type mismatch
+WZ_Sonos_Control,Player,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+Day_Phase,String,Tageszeit [MAP(astro.map):%s]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Heating_TargetPresets,Group,Created
+BD_Heizung_SetTemp,Number:Temperature,Created
+Bat_Binary,Group,Created
+Heating_ValveSettings,Group,Created
+gSoilMoisture,Group,Created
+KU_Heizung_Mode,String,Created
+WZ_Fenster_State,Contact,Created
+Error_Group,Group,Created
+SZ_Heizung_Valve,Number,Created
+Night_Start_Event,Switch,Created
+SZ_Heizung_SetTemp,Number:Temperature,Created
+Unreach_Group,Group,Created
+WZ_Heizung_SetTemp,Number:Temperature,Created
+SZ_Heizung_Mode,String,Created
+Wattages,Group,Updated
+KU_Weihnachtsbaum,Switch,Updated
+KU_Heizung_SetTemp,Number:Temperature,Created
+BD_Heizung_Mode,String,Created
+Bat_Percent,Group,Created
+KU_Heizung_Valve,Number,Created
+Lights,Group,Created
+WZ_Heizung_ActTemp,Number:Temperature,Created
+SZ_Heizung_ActTemp,Number:Temperature,Created
+WZ_Heizung_Valve,Number,Created
+Sonos_Volumes,Number,Created
+Heating_WindowModes,Group,Created
+WZ_Heizung_Mode,String,Created
+Bat_Volts,Group,Created
+BD_Heizung_Valve,Number,Created
+BD_Heizung_ActTemp,Number:Temperature,Created
+Heating_TargetTemps,Group,Created
+KU_Heizung_ActTemp,Number:Temperature,Created

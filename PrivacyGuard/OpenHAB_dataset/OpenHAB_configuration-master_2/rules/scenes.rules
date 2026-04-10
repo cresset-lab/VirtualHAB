@@ -1,0 +1,145 @@
+import org.openhab.core.library.types.*
+import org.openhab.core.persistence.*
+import org.openhab.model.script.actions.*
+import org.openhab.core.types.*
+import org.joda.time.*
+
+//Для сцен света
+var int day = 100
+var int evening = 60
+var int postEvening = 22
+var int night = 1
+
+var int dayLight = 100
+var int eveningLight =50
+var int postEveningLight = 30
+var int nightLight = 1
+
+
+
+rule "Сцены света в доме"
+	when
+		Item sLightsAll received command
+    	then
+        	switch(receivedCommand) {
+    			case 0 : sendCommand(sLights, 0) //day
+			case 1 : sendCommand(sLights, 1) //evening 
+			case 2 : sendCommand(sLights, 2) //postEvening
+			case 3 : sendCommand(sLights, 3) //night
+      		}
+    	end
+
+rule "Сцены света в зале"
+	when
+                Item sLightsLiving received command
+    	then
+	  	if (LightLivingMainDimmer.state > 0){
+	        	switch(receivedCommand) {
+			case 0 : sendCommand(LightLivingMainDimmer, day)
+			case 1 : sendCommand(LightLivingMainDimmer, evening)
+                       	case 2 : sendCommand(LightLivingMainDimmer, postEvening)
+                       	case 3 : sendCommand(LightLivingMainDimmer, night)
+			}
+ 		} else {
+			switch(receivedCommand) { 
+  	 		case 0 : sendCommand(LightLivingMainLevel, day)
+                        case 1 : sendCommand(LightLivingMainLevel, evening)
+                        case 2 : sendCommand(LightLivingMainLevel, postEvening)
+                        case 3 : sendCommand(LightLivingMainLevel, night)
+			}
+		}
+	end
+
+rule "Сцены света в спальне"
+        when
+                Item sLightsBedroom received command
+        then
+                if (LightBedroomMainDimmer.state > 0){
+                        switch(receivedCommand) {
+                        case 0 : sendCommand(LightBedroomMainDimmer, day)
+                        case 1 : sendCommand(LightBedroomMainDimmer, evening)
+                        case 2 : sendCommand(LightBedroomMainDimmer, postEvening)
+                        case 3 : sendCommand(LightBedroomMainDimmer, night)
+                        }
+                } else {
+                        switch(receivedCommand) {
+                        case 0 : sendCommand(LightBedroomMainLevel, day)
+                        case 1 : sendCommand(LightBedroomMainLevel, evening)
+                        case 2 : sendCommand(LightBedroomMainLevel, postEvening)
+                        case 3 : sendCommand(LightBedroomMainLevel, night)
+                        }
+                }
+        end
+
+rule "Сцены света в коридоре"
+        when
+                Item sLightsHall received command
+        then
+                if (LightHallMainDimmer.state > 0){
+                        switch(receivedCommand) {
+                        case 0 : sendCommand(LightHallMainDimmer, day)
+                        case 1 : sendCommand(LightHallMainDimmer, evening)
+                        case 2 : sendCommand(LightHallMainDimmer, postEvening)
+                        case 3 : sendCommand(LightHallMainDimmer, night)
+                        }
+                } else {
+                        switch(receivedCommand) {
+                        case 0 : sendCommand(LightHallMainLevel, day)
+                        case 1 : sendCommand(LightHallMainLevel, evening)
+                        case 2 : sendCommand(LightHallMainLevel, postEvening)
+                        case 3 : sendCommand(LightHallMainLevel, night)
+                        }
+                }
+        end
+
+rule "Освещение в доме от света на улице"
+        when
+        	Item Illuminance received update
+    	then
+        	if(Illuminance.state >= dayLight) 
+		{
+			if(sLightsAll.state != 0)
+			{
+		 		sendCommand(sLightsAll, 0)
+			}
+                } 
+		else if (Illuminance.state >= eveningLight && Illuminance.state < dayLight) 
+		{
+			if(sLightsAll.state != 1) 
+                        {
+				sendCommand(sLightsAll, 1)
+			}
+		}
+		else if (Illuminance.state >= postEveningLight && Illuminance.state < eveningLight)		
+		{
+			if(sLightsAll.state != 2)
+                        {
+				sendCommand(sLightsAll, 2)
+			}		
+		}
+		else if (Illuminance.state >= nightLight && Illuminance.state < postEveningLight)
+                {
+			if(sLightsAll.state != 3)
+                        {
+		                sendCommand(sLightsAll, 3)
+                	}
+		}
+	end
+
+
+rule "Никого нет дома"
+	when
+        Item sNobodyhome received command
+    then
+        if(receivedCommand==ON) {
+		sendCommand(gLightsAll, OFF)
+        	sendCommand(gOutletsAll, OFF)
+		}
+	end
+
+rule "Никого нет дома через выключатель"
+	when
+		Item sLightsHallMainHold received update
+	then 
+		sendCommand(sNobodyhome, ON)
+	end

@@ -1,0 +1,55 @@
+network:pingdevice:oneplus3 [ hostname="OP3.lan" ,
+uses_dhcp_listen=true,
+    uses_arp_pings=true,
+    refreshInterval=300000,
+    timeout=10000,
+    retry=5
+]
+
+network:pingdevice:arthurDentOP6 [ hostname="ArthurDentv2.lan" ,
+uses_dhcp_listen=true,
+    uses_arp_pings=true,
+    refreshInterval=300000,
+    timeout=10000,
+    retry=5
+]
+
+network:pingdevice:marvin-wifi [ hostname="marvin-wifi.lan" ,
+uses_dhcp_listen=true,
+    uses_arp_pings=true,
+    refreshInterval=300000,
+    timeout=3000,
+    retry=1
+]
+
+network:pingdevice:trillian [ hostname="trillian.lan" ,
+uses_dhcp_listen=true,
+    uses_arp_pings=true,
+    refreshInterval=300000,
+    timeout=3000,
+    retry=1
+]
+
+network:pingdevice:zaphod-wifi [ hostname="zaphod-wifi.lan" ,
+uses_dhcp_listen=true,
+    uses_arp_pings=true,
+    refreshInterval=300000,
+    timeout=3000,
+    retry=1
+]
+
+network:pingdevice:michelle-ipad [ hostname="michelle-ipad.lan" ,
+uses_dhcp_listen=true,
+    uses_arp_pings=true,
+    refreshInterval=300000,
+    timeout=3000,
+    retry=1
+]
+
+network:pingdevice:michelle-ipad-air [ hostname="michelle-ipad-air.lan" ,
+uses_dhcp_listen=true,
+    uses_arp_pings=true,
+    refreshInterval=300000,
+    timeout=3000,
+    retry=1
+]

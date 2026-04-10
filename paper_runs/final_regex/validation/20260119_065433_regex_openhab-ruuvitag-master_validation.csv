@@ -1,0 +1,32 @@
+SUMMARY
+App Name,openhab-ruuvitag-master
+Experiment Mode,regex
+Execution Folder,20260119_065433_regex_openhab-ruuvitag-master
+Total Expected,9
+Total Created,9
+Correctly Created,3
+Misconfigured,6
+Missing,0
+Extra,0
+Accuracy (%),33.33
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ruuvi1BatteryIcon,Number,Battery State [%d %%]
+ruuvi1Battery,Number,Battery Voltage [%.2f V]
+ruuvi1Humidity,Number,Humidity [%.2f %%]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+ruuvi1LastUpdate,DateTime,String,Type mismatch
+ruuvi1RssiIcon,Number,Switch,Type mismatch
+ruuvi1Temperature,Number,Switch,Type mismatch
+ruuvi1Pressure,Number,Switch,Type mismatch
+ruuvi1Rssi,Number,Switch,Type mismatch
+ruuvi1Measurements,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

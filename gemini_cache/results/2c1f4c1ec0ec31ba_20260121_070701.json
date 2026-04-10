@@ -1,0 +1,60 @@
+[
+  {
+    "name": "SpeedtestRerun",
+    "type": "Switch",
+    "label": "Speedtest Rerun",
+    "category": "action",
+    "tags": []
+  },
+  {
+    "name": "SpeedtestRunning",
+    "type": "String",
+    "label": "Speedtest Running",
+    "category": "state",
+    "tags": []
+  },
+  {
+    "name": "SpeedtestSummary",
+    "type": "String",
+    "label": "Speedtest Summary",
+    "category": "state",
+    "tags": []
+  },
+  {
+    "name": "SpeedtestResultDate",
+    "type": "DateTime",
+    "label": "Speedtest Result Date",
+    "category": "calendar",
+    "tags": []
+  },
+  {
+    "name": "SpeedtestResultPing",
+    "type": "Number:Speed",
+    "label": "Speedtest Result Ping",
+    "category": "speedometer",
+    "tags": [
+      "Speed",
+      "Mean"
+    ]
+  },
+  {
+    "name": "SpeedtestResultDown",
+    "type": "Number:Speed",
+    "label": "Speedtest Result Down",
+    "category": "speedometer",
+    "tags": [
+      "Speed",
+      "Download"
+    ]
+  },
+  {
+    "name": "SpeedtestResultUp",
+    "type": "Number:Speed",
+    "label": "Speedtest Result Up",
+    "category": "speedometer",
+    "tags": [
+      "Speed",
+      "Upload"
+    ]
+  }
+]

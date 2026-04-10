@@ -1,0 +1,40 @@
+ 
+
+val logName = "Time Of Day"
+
+rule "Calculate time of day state" 
+when
+  System started or // run at system start in case the time changed when OH was offline
+  Channel 'astro:sun:home:rise#event'    triggered START or
+  Channel 'astro:sun:home:set#event'     triggered START or
+  Channel 'astro:sun:minus90:set#event'  triggered START or
+  Channel 'astro:sun:minus120:set#event' triggered START or
+  Channel 'astro:sun:minus150:set#event' triggered START or
+  Time cron "0 1 0 * * ? *" or // one minute after midnight so give Astro time to calculate the new day's times
+  Time cron "0 0 6 * * ? *" or
+  Time cron "0 0 23 * * ? *"
+then
+
+
+  val morning_start = now
+  vMorning_Time.postUpdate(morning_start) 
+
+  val night_start = start_of_day.plusDays(1).minusHours(1)
+  vNight_Time.postUpdate(night_start)
+
+  val bed_start = start_of_day
+  vBed_Time.postUpdate(bed_start)
+
+  // Convert the Astro Items to Joda DateTime
+  val day_start = vSunrise_Time.state
+  val evening_start = vSunset_Time.state
+  val afternoon_start = vEvening_Time.state
+
+  // Calculate the current time of day
+  var curr = "UNKNOWN"
+   
+
+  // Publish the current state
+  logInfo(logName, "Calculated time of day is " + curr)
+  FF_Virtual_TimeOfDay.sendCommand(curr)
+end

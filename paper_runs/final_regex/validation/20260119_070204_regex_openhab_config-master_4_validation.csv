@@ -1,0 +1,53 @@
+SUMMARY
+App Name,openhab_config-master_4
+Experiment Mode,regex
+Execution Folder,20260119_070204_regex_openhab_config-master_4
+Total Expected,28
+Total Created,30
+Correctly Created,18
+Misconfigured,10
+Missing,0
+Extra,2
+Accuracy (%),64.29
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+meter_Gas_perMinuteUsage,String,
+Door,Contact,
+GasHeater,Switch,
+meter_Gas_perYesterdayHistory,Number,
+presence_M,Switch,
+Settings_EnableGasHeater,Switch,
+TemperatureWidget,String,
+meter_Gas_counter,Number,
+BedroomTemperatureSetpoint,Number,
+DoorLastOpen,DateTime,
+meter_Gas_perYesterday,Number,
+presence_I,Switch,
+meter_Gas_perHour,Number,
+meter_Gas_perDayUsageWidget,String,
+meter_Gas_perHourUsage,String,
+Light_Bedroom_lamp,Switch,
+BedroomTemperature,Number,
+meter_Gas_perDay,Number,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+netStateProxy_Door,Switch,Contact,Type mismatch
+CurrentDate,String,Switch,Type mismatch
+meter_Gas_perDayUsage,String,Number,Type mismatch
+VoiceCommand,String,Number,Type mismatch
+meter_Gas_perMinute,Number,Switch,Type mismatch
+meter_Gas,Number,Switch,Type mismatch
+meter_Gas_perYesterdayUsage,String,Number,Type mismatch
+meter_Gas_perBeforeYesterdayUsage,String,Switch,Type mismatch
+DoorLastClosed,DateTime,Contact,Type mismatch
+meter_Gas_perBeforeYesterday,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gNetStateProxyI,Group,Created
+gNetStateProxyM,Group,Created

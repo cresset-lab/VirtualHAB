@@ -1,0 +1,80 @@
+2026-01-21 06:33:57,410 - INFO - Execution started at 2026-01-21 06:33:57.410349
+2026-01-21 06:33:57,410 - INFO - Output directory: shared_data/20260121_063357_gemini_openHAB-Config-master-30
+2026-01-21 06:33:57,410 - INFO - Output directory: shared_data/20260121_063357_gemini_openHAB-Config-master-30
+2026-01-21 06:33:57,410 - INFO - === Experiment Configuration ===
+2026-01-21 06:33:57,411 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:33:57,411 - INFO - USE_GEMINI: True
+2026-01-21 06:33:57,411 - INFO - ================================
+2026-01-21 06:33:57,411 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:33:57,411 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:33:57,414 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:34:00,416 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:34:03,457 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:34:06,536 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:34:09,559 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:34:09,560 - INFO - Fetched - 7 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:34:09,560 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:34:09,560 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:34:09,560 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:34:09,560 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:34:09,567 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:34:09,567 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-21 06:34:09,574 - INFO -   [DELETED] Rule: logging_PowerLogging_1
+2026-01-21 06:34:09,580 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:34:09,580 - INFO - Deleted 1 rules, failed 1.
+2026-01-21 06:34:09,580 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:34:09,580 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:34:09,584 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:34:09,584 - INFO - [WARN] No filter specified. Deleting all 7 items.
+2026-01-21 06:34:09,589 - INFO -   [DELETED] Item: balanced_power
+2026-01-21 06:34:09,593 - INFO -   [DELETED] Item: power_l1
+2026-01-21 06:34:09,599 - INFO -   [DELETED] Item: pwm_out
+2026-01-21 06:34:09,602 - INFO -   [DELETED] Item: power_l2
+2026-01-21 06:34:09,604 - INFO -   [DELETED] Item: heating_pwm
+2026-01-21 06:34:09,606 - INFO -   [DELETED] Item: power_l3
+2026-01-21 06:34:09,608 - INFO -   [DELETED] Item: power_grid
+2026-01-21 06:34:09,609 - INFO - Deleted 7 items, failed 0.
+2026-01-21 06:34:09,609 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:34:09,609 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 06:34:09,609 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 06:34:38,234 - INFO - [Extraction Complete] Found 3 items
+2026-01-21 06:34:38,234 - INFO - 
+--- Creating 3 Items ---
+2026-01-21 06:34:38,269 - INFO - [API] Created new item: esp_dht22
+2026-01-21 06:34:38,270 - INFO - [ITEM] Created: esp_dht22 (String) - Successfully created item
+2026-01-21 06:34:38,278 - INFO - [API] Created new item: esp_dht22_t
+2026-01-21 06:34:38,279 - INFO - [ITEM] Created: esp_dht22_t (Number) - Successfully created item
+2026-01-21 06:34:38,286 - INFO - [API] Created new item: esp_dht22_h
+2026-01-21 06:34:38,286 - INFO - [ITEM] Created: esp_dht22_h (Number) - Successfully created item
+2026-01-21 06:34:38,287 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:34:38,287 - INFO - No bindings found in rules dataset
+2026-01-21 06:34:38,288 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 06:34:38,298 - INFO -   [API] Created new rule: default_Convert_Temp_CtoF_1
+2026-01-21 06:34:38,299 - INFO - [RULE] Created: default_Convert_Temp_CtoF_1 (Convert_Temp_CtoF) - Successfully created rule
+2026-01-21 06:34:38,299 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:34:38,299 - INFO - Execution completed at 2026-01-21 06:34:38.299932
+2026-01-21 06:34:38,300 - INFO - Total duration: 40.89 seconds
+2026-01-21 06:34:38,300 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:34:38,300 - INFO - Items Created: 3
+2026-01-21 06:34:38,300 - INFO - Items Updated: 0
+2026-01-21 06:34:38,300 - INFO - Rules Created: 1
+2026-01-21 06:34:38,301 - INFO - Rules Skipped: 0
+2026-01-21 06:34:38,301 - INFO - Bindings Installed: 0
+2026-01-21 06:34:38,301 - INFO - Bindings Failed: 0
+2026-01-21 06:34:38,301 - INFO - Bindings Not Installable: 0
+2026-01-21 06:34:38,301 - INFO - Errors: 1
+2026-01-21 06:34:38,301 - INFO - Success Rate: 75.00%
+2026-01-21 06:34:38,301 - INFO - 
+All logs saved to: shared_data/20260121_063357_gemini_openHAB-Config-master-30
+2026-01-21 06:34:38,301 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_063357_gemini_openHAB-Config-master-30/complete.txt

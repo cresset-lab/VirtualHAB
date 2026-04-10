@@ -1,0 +1,66 @@
+SUMMARY
+App Name,openhab-conf-master-2
+Experiment Mode,gemini
+Execution Folder,20260121_064340_gemini_openhab-conf-master-2
+Total Expected,30
+Total Created,42
+Correctly Created,29
+Misconfigured,0
+Missing,1
+Extra,13
+Accuracy (%),96.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Vacuum_Switch,Switch,Vacuum
+Entrance_Motion_1,Switch,
+Entrance_MotionTimer_1,Number,
+Bedroom_Entrance_Motion_2,Switch,
+Bravia_Input_HDMI1,Switch,Playstation in Living Room
+Bedroom_Entrance_Motion_1,Switch,
+MM_Bedroom_Plug_Switch,Switch,
+Hallway_Exit_Door,Contact,Exit Door [MAP(door.map):%s]
+MM_Bedroom_Plug_Short_Switch_Proxy,Switch,
+Nursery_Random_Story,Switch,A Bedtime Story
+Bravia_Input_Switch,String,Input [%s]
+Bravia_Power,Switch,TV
+Hallway_Lights_Switch_Proxy,Switch,
+Nursery_Speaker,Player,
+MM_Bedroom_Plug_Long_Switch_Proxy,Switch,
+Hallway_MotionTimer_1,Number,
+Bravia_Input_HDMI2,Switch,Chromecast in Living Room
+Hallway_Motion_1,Switch,
+Bravia_Power_WOL,Switch,TV Power WOL
+Hallway_Motion,Switch,Motion [%s]
+Nursery_Speaker_Status,String,
+vTimeOfDay,String,Current Time of Day [%s]
+Nursery_Speaker_URL,String,
+XiaVac_action_Command,String,Vacuum Command
+XiaVac_status_State,String,Status [%s]
+Bravia_Input_HDMI3,Switch,HDMI 3
+MM_Bedroom_Plug_Active,Switch,
+Vacuum_Zone_Cleaning,String,Zone
+Bravia_Input_HDMI4,Switch,Fire stick in Living Room
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+XiaVac_action_Control,String,State
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Hallway_Lights_Switch,Switch,Created
+Vacuum_Guest_Bathroom_Zone_Switch,Switch,Created
+Vacuum_Hallway_Zone_Switch,Switch,Created
+Vacuum_Bathroom_Zone_Switch,Switch,Created
+Vacuum_Living_Room_Zone_Switch,Switch,Created
+Bedroom_Entrance_Lights_Dimmer,Dimmer,Created
+Vacuum_Guest_Bedroom_Zone_Switch,Switch,Created
+Hallway_Lights_Dimmer,Dimmer,Created
+Hallway_Luminance,Number,Created
+Bedroom_Entrance_Lights_Switch,Switch,Created
+Vacuum_Children_Bedroom_Zone_Switch,Switch,Created
+Vacuum_Kitchen_Zone_Switch,Switch,Created
+Vacuum_Bedroom_Zone_Switch,Switch,Created

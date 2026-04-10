@@ -1,0 +1,9 @@
+Switch Time_Day_S "Day" <switch>
+Switch Time_Night_S "Night" <switch>
+String Time_TimeOfDay "Time of Day [%s]" <clock>
+DateTime Time_Sunrise "Sunrise [%1$tH:%1$tM]" <clock> { channel="astro:sun:home:rise#start" }
+DateTime Time_Sunset "Sunset [%1$tH:%1$tM]"  <clock> { channel="astro:sun:home:set#end" }
+DateTime Time_SunriseLampsOff "Lamps Off [%1$tH:%1$tM]" <clock> 
+DateTime Time_SunsetLampsOn "Lamps On [%1$tH:%1$tM]" <clock>
+
+ 

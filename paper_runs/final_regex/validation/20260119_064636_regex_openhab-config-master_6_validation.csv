@@ -1,0 +1,28 @@
+SUMMARY
+App Name,openhab-config-master_6
+Experiment Mode,regex
+Execution Folder,20260119_064636_regex_openhab-config-master_6
+Total Expected,3
+Total Created,5
+Correctly Created,1
+Misconfigured,2
+Missing,0
+Extra,2
+Accuracy (%),33.33
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Solar_Daily_Energy,Number,Solar daily energy [%s kWh]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Door,Switch,Contact,Type mismatch
+Solar_Daily_Income,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Sonos_Kitchen_PlayUri,Switch,Created
+Sonos_Kitchen_TTS,Number,Created

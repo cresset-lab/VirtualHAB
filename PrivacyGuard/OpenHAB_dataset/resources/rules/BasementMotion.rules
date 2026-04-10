@@ -1,0 +1,50 @@
+var aName = "Basement Motion"
+
+rule "Basement Motion ON"
+when
+    Item BasementScreenMotionSensor received update ON or
+    Item ArtAreaMotionSensor received update ON or
+	Item BasementStairsMotionSensor received update ON
+then
+	val aNightTime = (now.getHourOfDay < 7) && (now.getHourOfDay >= 0)
+	logWarn("Bigboxer23", aName + " ON " + MiddleOverhead.state + " " + BasementMotionTimer.state + " " + aNightTime + " Override state " + BasementMotionOverride.state)
+    if (MiddleOverhead.state == 0 && !aNightTime && BasementMotionOverride.state != ON)
+    {
+        logWarn("Bigboxer23", aName + " timer is inactive, triggering lights")
+		Basement.sendCommand(100)
+    }
+    BasementMotionTimer.sendCommand(OFF)
+end
+
+rule "Basement Motion OFF"
+when
+    Item BasementScreenMotionSensor received update OFF or
+    Item ArtAreaMotionSensor received update OFF or
+    Item BasementStairsMotionSensor received update OFF
+then
+	logWarn("Bigboxer23", aName + " sensor Off, maybe timer cancel ")
+	logWarn("Bigboxer23", aName + " " + BasementScreenMotionSensor.state + " " + ArtAreaMotionSensor.state + " " + BasementStairsMotionSensor.state)
+	logWarn("Bigboxer23", aName + " " + (BasementScreenMotionSensor.state === OFF) + " " + (ArtAreaMotionSensor.state === OFF) + " " + (BasementStairsMotionSensor.state === OFF))
+	if (BasementScreenMotionSensor.state === OFF && ArtAreaMotionSensor.state === OFF && BasementStairsMotionSensor.state === OFF && BasementMotionOverride.state != ON)
+	{
+		logWarn("Bigboxer23", aName + " setting Timer")
+        BasementMotionTimer.sendCommand(ON)
+    }
+end
+
+rule "Basement Motion Timer OFF"
+when
+    Item BasementMotionTimer received update OFF
+then
+	if (BasementScreenMotionSensor.state === OFF && ArtAreaMotionSensor.state === OFF && BasementStairsMotionSensor.state === OFF && BasementMotionOverride.state != ON)
+	{
+	    logWarn("Bigboxer23", aName + " Timer Off, Sensor Off, shutting off lights")
+	    Basement.sendCommand(0)
+	    UtilityOverhead.sendCommand(0)
+    } else
+    {
+        logWarn("Bigboxer23", aName + " is ON, not shutting off lights " + BasementScreenMotionSensor.state + " " + ArtAreaMotionSensor.state)
+        logWarn("Bigboxer23", aName + " " + BasementScreenMotionSensor.state + " " + ArtAreaMotionSensor.state + " " + BasementStairsMotionSensor.state)
+        logWarn("Bigboxer23", aName + " " + (BasementScreenMotionSensor.state === OFF) + " " + (ArtAreaMotionSensor.state === OFF) + " " + (BasementStairsMotionSensor.state === OFF))
+    }
+end

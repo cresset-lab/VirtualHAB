@@ -1,0 +1,30 @@
+SUMMARY
+App Name,oh2_power-master
+Experiment Mode,regex
+Execution Folder,20260119_063228_regex_oh2_power-master
+Total Expected,6
+Total Created,7
+Correctly Created,5
+Misconfigured,1
+Missing,0
+Extra,1
+Accuracy (%),83.33
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+power_l1,Number,Active Power L1 [%.0f W]
+heating_pwm,Number,PWM Heating [%.2f]
+power_l2,Number,Active Power L2 [%.0f W]
+balanced_power,Number,Balanced Power [%.0f W]
+power_l3,Number,Active Power L3 [%.0f W]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+pwm_out,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+power_grid,Number,Created

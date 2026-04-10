@@ -1,0 +1,667 @@
+[
+  {
+    "name": "telegramAction",
+    "type": "String",
+    "label": "Telegram Action",
+    "category": "communication",
+    "tags": []
+  },
+  {
+    "name": "waitTimer",
+    "type": "String",
+    "label": "Wait Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "RegenTimer",
+    "type": "String",
+    "label": "Regen Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "LandroidTorTimer",
+    "type": "String",
+    "label": "Landroid Tor Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "LandroidTorTimer2",
+    "type": "String",
+    "label": "Landroid Tor Timer 2",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "waitTimerLichtkurz",
+    "type": "String",
+    "label": "Wait Timer Licht Kurz",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "waitTimerLichtlang",
+    "type": "String",
+    "label": "Wait Timer Licht Lang",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "TimerPumpe",
+    "type": "String",
+    "label": "Timer Pumpe",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "hsbValue",
+    "type": "Color",
+    "label": "HSB Value",
+    "category": "color",
+    "tags": []
+  },
+  {
+    "name": "redValue",
+    "type": "String",
+    "label": "Red Value",
+    "category": "color",
+    "tags": []
+  },
+  {
+    "name": "blueValue",
+    "type": "String",
+    "label": "Blue Value",
+    "category": "color",
+    "tags": []
+  },
+  {
+    "name": "greenValue",
+    "type": "String",
+    "label": "Green Value",
+    "category": "color",
+    "tags": []
+  },
+  {
+    "name": "RegenAnsagen",
+    "type": "Number",
+    "label": "Regen Ansagen",
+    "category": "state",
+    "tags": []
+  },
+  {
+    "name": "maxRegenAnsagen",
+    "type": "Number",
+    "label": "Max Regen Ansagen",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Regen_Hysterese",
+    "type": "Number",
+    "label": "Regen Hysterese",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Schwellwert_Terrassenlicht",
+    "type": "Number",
+    "label": "Schwellwert Terrassenlicht",
+    "category": "threshold",
+    "tags": []
+  },
+  {
+    "name": "Terrassenbeleuchtung_Nachlauf",
+    "type": "Number",
+    "label": "Terrassenbeleuchtung Nachlauf",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Garage_geschlossen",
+    "type": "Number",
+    "label": "Garage geschlossen",
+    "category": "state",
+    "tags": []
+  },
+  {
+    "name": "Garage_offen",
+    "type": "Number",
+    "label": "Garage offen",
+    "category": "state",
+    "tags": []
+  },
+  {
+    "name": "Garagenoeffnungszeit",
+    "type": "Number",
+    "label": "Garagenoeffnungszeit",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Landroid_Tor_Nachlauf",
+    "type": "Number",
+    "label": "Landroid Tor Nachlauf",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Landroid_Karenzzeit",
+    "type": "Number",
+    "label": "Landroid Karenzzeit",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Aussen_Durchschnitt_Nachlauf",
+    "type": "Number",
+    "label": "Aussen Durchschnitt Nachlauf",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Drainagepumpe_alter_Zustand",
+    "type": "Switch",
+    "label": "Drainagepumpe alter Zustand",
+    "category": "state",
+    "tags": []
+  },
+  {
+    "name": "Schwellwert_Drainagepumpe",
+    "type": "Number",
+    "label": "Schwellwert Drainagepumpe",
+    "category": "threshold",
+    "tags": []
+  },
+  {
+    "name": "Divisor",
+    "type": "Number",
+    "label": "Divisor",
+    "category": "calculation",
+    "tags": []
+  },
+  {
+    "name": "Regen_max_Menge",
+    "type": "Number",
+    "label": "Regen Max Menge",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Drainagepumpe_Intervall",
+    "type": "Number",
+    "label": "Drainagepumpe Intervall",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Drainagepumpe_Grund_Intervall",
+    "type": "Number",
+    "label": "Drainagepumpe Grund Intervall",
+    "category": "setting",
+    "tags": []
+  },
+  {
+    "name": "Garten_Auge_Temp_roh",
+    "type": "Number",
+    "label": "Garten Auge Temp roh",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "measurement"
+    ]
+  },
+  {
+    "name": "Garten_Auge2_Temp_roh",
+    "type": "Number",
+    "label": "Garten Auge 2 Temp roh",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "measurement"
+    ]
+  },
+  {
+    "name": "aktuell_Temp",
+    "type": "Number",
+    "label": "Aktuell Temp",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "measurement"
+    ]
+  },
+  {
+    "name": "Sonneneinstrahlung",
+    "type": "Number",
+    "label": "Sonneneinstrahlung",
+    "category": "solar",
+    "tags": [
+      "solar_radiation",
+      "measurement"
+    ]
+  },
+  {
+    "name": "maxAugeSonnenkorrekturTemp",
+    "type": "Number",
+    "label": "Max Auge Sonnenkorrektur Temp",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "correction"
+    ]
+  },
+  {
+    "name": "maxAuge2SonnenkorrekturTemp",
+    "type": "Number",
+    "label": "Max Auge 2 Sonnenkorrektur Temp",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "correction"
+    ]
+  },
+  {
+    "name": "maxSonnenscheinRad",
+    "type": "Number",
+    "label": "Max Sonnenschein Rad",
+    "category": "solar",
+    "tags": [
+      "solar_radiation",
+      "maximum"
+    ]
+  },
+  {
+    "name": "Tageslicht",
+    "type": "Switch",
+    "label": "Tageslicht",
+    "category": "light",
+    "tags": [
+      "daylight"
+    ]
+  },
+  {
+    "name": "Regen",
+    "type": "Switch",
+    "label": "Regen",
+    "category": "weather",
+    "tags": [
+      "rain"
+    ]
+  },
+  {
+    "name": "Nachtschaltung",
+    "type": "Switch",
+    "label": "Nachtschaltung",
+    "category": "mode",
+    "tags": [
+      "nightmode"
+    ]
+  },
+  {
+    "name": "markus_telegram_chatid",
+    "type": "String",
+    "label": "Markus Telegram Chat ID",
+    "category": "communication",
+    "tags": []
+  },
+  {
+    "name": "Regensensor",
+    "type": "Contact",
+    "label": "Regensensor",
+    "category": "weather",
+    "tags": [
+      "rain",
+      "sensor"
+    ]
+  },
+  {
+    "name": "Garten_Auge_Lux",
+    "type": "Number",
+    "label": "Garten Auge Lux",
+    "category": "light",
+    "tags": [
+      "illuminance",
+      "sensor"
+    ]
+  },
+  {
+    "name": "Garten_Auge2_Lux",
+    "type": "Number",
+    "label": "Garten Auge 2 Lux",
+    "category": "light",
+    "tags": [
+      "illuminance",
+      "sensor"
+    ]
+  },
+  {
+    "name": "Lux_Durchschnitt_morgens",
+    "type": "Number",
+    "label": "Lux Durchschnitt Morgens",
+    "category": "light",
+    "tags": [
+      "illuminance",
+      "average"
+    ]
+  },
+  {
+    "name": "Lux_Durchschnitt_mittags",
+    "type": "Number",
+    "label": "Lux Durchschnitt Mittags",
+    "category": "light",
+    "tags": [
+      "illuminance",
+      "average"
+    ]
+  },
+  {
+    "name": "Garten_Auge_Bewegung",
+    "type": "Contact",
+    "label": "Garten Auge Bewegung",
+    "category": "motion",
+    "tags": [
+      "motion",
+      "sensor"
+    ]
+  },
+  {
+    "name": "Garten_Terrasse_kurz",
+    "type": "Switch",
+    "label": "Garten Terrasse Kurz",
+    "category": "light",
+    "tags": [
+      "lighting"
+    ]
+  },
+  {
+    "name": "Garten_Bewegung_Timer",
+    "type": "Switch",
+    "label": "Garten Bewegung Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "Garage_Strahler_Tuer",
+    "type": "Switch",
+    "label": "Garage Strahler Tuer",
+    "category": "light",
+    "tags": [
+      "lighting"
+    ]
+  },
+  {
+    "name": "Garten_Auge2_Bewegung",
+    "type": "Contact",
+    "label": "Garten Auge 2 Bewegung",
+    "category": "motion",
+    "tags": [
+      "motion",
+      "sensor"
+    ]
+  },
+  {
+    "name": "Garten_Terrasse_lang",
+    "type": "Switch",
+    "label": "Garten Terrasse Lang",
+    "category": "light",
+    "tags": [
+      "lighting"
+    ]
+  },
+  {
+    "name": "Terrasse_Bewegung_Timer",
+    "type": "Switch",
+    "label": "Terrasse Bewegung Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "aktuell_common",
+    "type": "String",
+    "label": "Aktuell Common",
+    "category": "weather",
+    "tags": []
+  },
+  {
+    "name": "Wettervorhersage_Zeitpunkt",
+    "type": "DateTime",
+    "label": "Wettervorhersage Zeitpunkt",
+    "category": "time",
+    "tags": []
+  },
+  {
+    "name": "Garten_Drainagepumpe",
+    "type": "Switch",
+    "label": "Garten Drainagepumpe",
+    "category": "switch",
+    "tags": [
+      "pump"
+    ]
+  },
+  {
+    "name": "Regenmenge",
+    "type": "Number",
+    "label": "Regenmenge",
+    "category": "weather",
+    "tags": [
+      "rain",
+      "measurement"
+    ]
+  },
+  {
+    "name": "heute_Regenmenge",
+    "type": "Number",
+    "label": "Heute Regenmenge",
+    "category": "weather",
+    "tags": [
+      "rain",
+      "measurement"
+    ]
+  },
+  {
+    "name": "Landroid_IP",
+    "type": "Switch",
+    "label": "Landroid IP",
+    "category": "network",
+    "tags": [
+      "ip_address"
+    ]
+  },
+  {
+    "name": "Landroid_Command",
+    "type": "String",
+    "label": "Landroid Command",
+    "category": "remote",
+    "tags": [
+      "command"
+    ]
+  },
+  {
+    "name": "Landroid_Status",
+    "type": "String",
+    "label": "Landroid Status",
+    "category": "robotic_mower",
+    "tags": [
+      "status"
+    ]
+  },
+  {
+    "name": "Landroid_Display",
+    "type": "String",
+    "label": "Landroid Display",
+    "category": "robotic_mower",
+    "tags": [
+      "display"
+    ]
+  },
+  {
+    "name": "Landroid_Batterie",
+    "type": "Number",
+    "label": "Landroid Batterie",
+    "category": "robotic_mower",
+    "tags": [
+      "battery",
+      "level"
+    ]
+  },
+  {
+    "name": "Landroid_Request",
+    "type": "String",
+    "label": "Landroid Request",
+    "category": "robotic_mower",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "name": "Rasenmaeher_aktiviert",
+    "type": "Switch",
+    "label": "Rasenm\u00e4her aktiviert",
+    "category": "robotic_mower",
+    "tags": [
+      "enabled"
+    ]
+  },
+  {
+    "name": "Landroid_Command_Proxy",
+    "type": "String",
+    "label": "Landroid Command Proxy",
+    "category": "remote",
+    "tags": [
+      "command"
+    ]
+  },
+  {
+    "name": "Rasenmaeher",
+    "type": "Switch",
+    "label": "Rasenm\u00e4her",
+    "category": "robotic_mower",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "Garten_Landroid_Garage",
+    "type": "Rollershutter",
+    "label": "Garten Landroid Garage",
+    "category": "garage",
+    "tags": [
+      "door"
+    ]
+  },
+  {
+    "name": "EG_Kueche_Tuer_Kontakt",
+    "type": "Contact",
+    "label": "EG K\u00fcche T\u00fcr Kontakt",
+    "category": "door",
+    "tags": [
+      "contact",
+      "sensor"
+    ]
+  },
+  {
+    "name": "Garage_Gartentuer_Kontakt",
+    "type": "Contact",
+    "label": "Garage Gartent\u00fcr Kontakt",
+    "category": "door",
+    "tags": [
+      "contact",
+      "sensor"
+    ]
+  },
+  {
+    "name": "Garten_Kueche_Aussen",
+    "type": "Switch",
+    "label": "Garten K\u00fcche Aussen",
+    "category": "light",
+    "tags": [
+      "lighting"
+    ]
+  },
+  {
+    "name": "Kuechentuer_Bewegung_Timer",
+    "type": "Switch",
+    "label": "K\u00fcchent\u00fcr Bewegung Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "LuxAussen",
+    "type": "Number",
+    "label": "Lux Aussen",
+    "category": "light",
+    "tags": [
+      "illuminance",
+      "sensor"
+    ]
+  },
+  {
+    "name": "TempTerrasseRohwerte",
+    "type": "Number",
+    "label": "Temp Terrasse Rohwerte",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "measurement"
+    ]
+  },
+  {
+    "name": "aktuell_Bewoelkung",
+    "type": "Number",
+    "label": "Aktuell Bew\u00f6lkung",
+    "category": "weather",
+    "tags": [
+      "cloudiness",
+      "measurement"
+    ]
+  },
+  {
+    "name": "Korrektur_direkte_Sonne",
+    "type": "Number",
+    "label": "Korrektur direkte Sonne",
+    "category": "calculation",
+    "tags": []
+  },
+  {
+    "name": "Auge_Korrektur",
+    "type": "Number",
+    "label": "Auge Korrektur",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "correction"
+    ]
+  },
+  {
+    "name": "Auge2_Korrektur",
+    "type": "Number",
+    "label": "Auge 2 Korrektur",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "correction"
+    ]
+  },
+  {
+    "name": "Garten_Auge_Temp",
+    "type": "Number",
+    "label": "Garten Auge Temp",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "measurement"
+    ]
+  },
+  {
+    "name": "Garten_Auge2_Temp",
+    "type": "Number",
+    "label": "Garten Auge 2 Temp",
+    "category": "temperature",
+    "tags": [
+      "temperature",
+      "measurement"
+    ]
+  }
+]

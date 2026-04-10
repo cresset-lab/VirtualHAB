@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <Title>Table</Title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+    <link rel="stylesheet" type="text/css" href="../css/visualizationStyle.css">
+
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.0/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+
+    <!-- https://github.com/evanplaice/jquery-csv  -->
+    <script type="text/javascript" src="../javascript/jquery.csv.min.js"></script>
+    <script type="text/javascript" src="../javascript/date.js"></script>
+    <script type="text/javascript" src="../javascript/openHAB.js"></script>
+
+    <script type="application/javascript">
+        var baseURL = "../../../";
+        var serviceId = "jdbc";  //rrd4j";
+        var openHABItemNames = [];
+        
+        var groupParameter = GetParameter("Group");
+        var itemParameter  = GetParameter("Item");
+        
+        if (groupParameter != null) {
+            openHABItemNames = GetGroupItemNames(GetParameter("Group"));
+        }
+        if (itemParameter != null) {
+            openHABItemNames.push(itemParameter);
+        }
+           
+        var numberOfDays = 2; // for min max
+
+        Array.prototype.sum = Array.prototype.sum || function (){
+            return this.reduce(function(p,c){return p+c},0);
+        };
+        Array.prototype.avg = Array.prototype.avg || function () {
+            return this.sum()/this.length; 
+        };
+
+        var d = new Date();
+        var todayDay = d.getDay();
+        var gMax = (todayDay + 1) * 2;
+        var gMin = 0;
+
+        var nameReplace = {};
+        nameReplace['DCH_Kontakt_LueftungenProWoche'] = 'Wohnen';
+        nameReplace['DCH_WT_Kontakt_LueftungenProWoche'] = 'Schlafen';
+        nameReplace['DCH_WORK_Kontakt_LueftungenProWoche'] = 'Tim';
+        nameReplace['DCH_KID_Kontakt_LueftungenProWoche'] = 'Maria';
+
+        function addItemToChart(itemName, numberOfDays, serviceId) {
+            var openHABItem = GetOpenHABItem(itemName);
+            var openHABHistoryData = GetOpenHABHistory(itemName, numberOfDays, serviceId);
+
+            
+            // get only values
+            //var historyValues = openHABHistoryData.map(function(value,index) { return value[1]; }).filter(function(value) { return value > 0; });
+            //document.writeln(historyValues.join(", "));
+            //gMin = Math.min.apply(Math, historyValues);
+            //gMax = Math.max.apply(Math, historyValues);
+            //var avg = historyValues.avg();
+            
+            var entry = [];
+            entry[0] = nameReplace[itemName];
+            entry[1] = Math.round(GetOpenHABItemState(itemName));
+            //document.writeln(itemName + "::" + entry.join(":"));
+            return entry;
+        }
+
+        function drawGauge() {
+            var data = new google.visualization.DataTable();
+            data.addColumn({
+                type: 'string',
+                id: 'Label'
+            });
+            data.addColumn({
+                type: 'number',
+                id: 'Value'
+            });
+            openHABItemNames.forEach(function(itemName) {
+                 data.addRow ( addItemToChart(itemName, numberOfDays, serviceId ));
+             });
+             //document.writeln(openHABItemNames.length());
+
+            var options = {
+                width: 400, height: 250,
+                greenFrom: gMax * 0.8, greenTo: gMax,
+                redFrom: gMin, redTo: gMax * 0.7,
+                yellowFrom: gMax * 0.7, yellowTo: gMax * 0.8,
+                max: gMax, min: gMin, 
+                minorTicks: 5
+            };
+            var gauge = new google.visualization.Gauge(document.getElementById('gauge_div'));
+    
+            gauge.draw(data, options);
+
+
+            // setInterval(function() {
+            //     //var kw_value = addItemToChart(openHABItemNames[0], numberOfDays, serviceId );
+            //     //document.writeln("Current: "+data.getValue(0, 1) + "- set to new: "+ kw_value[1]);
+                
+            //     if (data.getValue(0, 1) != Math.round(GetOpenHABItemState(openHABItemNames[0]))) {
+          
+            //         data.setValue(0, 1, Math.round(GetOpenHABItemState(openHABItemNames[0])));
+
+            //             gauge.draw(data, options);
+            //  //      google.charts.load('current', {'packages':['gauge']});
+            // //google.charts.setOnLoadCallback(drawGauge);
+
+            //     }
+            // }, 4000);
+          }
+
+        //on document ready ...
+        $(document).ready(function() {
+            google.charts.load('current', {'packages':['gauge']});
+            google.charts.setOnLoadCallback(drawGauge);
+
+            // load google charts ...
+            //google.charts.load("current", {
+            //    packages: ["gauge"]
+            //});
+            // set callback ...
+            //google.charts.setOnLoadCallback(drawGauge);
+
+        });
+
+    </script>
+</head>
+
+<body>
+    <center>
+        <div id="gauge_div"></div>
+    </center>
+</body>
+
+</html>

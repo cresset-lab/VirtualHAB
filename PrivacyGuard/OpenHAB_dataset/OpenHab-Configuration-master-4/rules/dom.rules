@@ -1,0 +1,314 @@
+ 
+
+var Timer timer
+var Integer inTimer = 0
+var Integer tmp=0
+var Double tmpf
+var double humb=0
+var Integer newRain = 0
+var double lightons
+var Integer newPranie = 0
+var Integer dym = 0
+var Integer newLodowka = 0
+
+
+rule Lightning
+when 
+	Item Lightning changed
+then
+	
+	if (Lightning.state == 1)
+	{
+		pushover("Uderzył piorun! Odległość: " + LightningDistance.state+"km")
+	}
+end
+
+
+rule FanControlH //wlacz lub wylacz wentylator gdy wilgotnosc jest wieksza niz 45%
+when
+	Item Humidity_GF_Toilet changed
+then
+	if ((FanSwitch.state == OFF || FanSwitch.state == Uninitialized || FanSwitch.state == Undefined) && Humidity_GF_Toilet.state > 70 && (now.getHourOfDay < 22  || now.getHourOfDay > 7) ) {
+		sendCommand(FanSwitch, ON)
+	} else if (FanSwitch.state == ON && Humidity_GF_Toilet.state < 75 && Light_GF_Toilet.state < 20 && inTimer == 0) {
+		sendCommand(FanSwitch, OFF)
+	}	
+end
+ 
+rule TempBChange
+when
+	Item Temperature_GF_Balcony changed or
+	Item Temperature_GF_Kitchen changed or
+	Item Humidity_GF_Balcony changed or
+	Item Pressure changed
+then
+	var tmpb = Temperature_GF_Balcony.state+32
+	var tmpk = Temperature_GF_Kitchen.state  * 180/100 +32
+	var tmph = Humidity_GF_Balcony.state 
+	tmpf = Pressure.state * 0.0295301
+	executeCommandLine("curl -s weatherstation.wunderground.com/weatherstation/updateweatherstation.php?ID=IMAZOWIE80&PASSWORD=Verr9eLb8Y&dateutc=now&action=updateraw&tempf="+tmpb+"&baromin="+tmpf+"&indoortempf="+tmpk+"&humidity="+tmph)
+end
+ 
+rule Light_GF_BalconyChange
+when
+	Item Light_GF_Balcony changed
+then
+	executeCommandLine("curl -s www.dweet.io/dweet/for/6B5D6E27-E700-4394-AF60-06734E5A8982?lightb="+Light_GF_Balcony.state)
+end
+
+
+
+rule VoltKChange
+when
+	Item Voltage_GF_Kitchen changed
+then
+	executeCommandLine("curl -s www.dweet.io/dweet/for/6B5D6E27-E700-4394-AF60-06734E5A8982?voltagek="+Voltage_GF_Kitchen.state)
+end
+
+rule LightTChanged
+when
+	Item Light_GF_Toilet changed
+then
+	if (Light_GF_Toilet.state > 20 && (Light_GF_ToiletS.state == OFF || Light_GF_ToiletS.state == Uninitialized || Light_GF_ToiletS.state == Undefined))
+	{
+		lightons = now().getMillis() / 1000
+		sendCommand(Light_GF_ToiletS, ON)
+		inTimer = 1
+		timer = createTimer(now.plusSeconds(5))
+		if (Light_GF_Toilet.state > 20) {
+				sendCommand(FanSwitch,ON)
+			}
+		inTimer = 0
+	} else if (Light_GF_Toilet.state < 20 && Light_GF_ToiletS.state == ON)
+	{
+                       sendCommand(Light_GF_ToiletS, OFF)
+			inTimer = 1
+			timer = createTimer(now.plusSeconds(60))
+			if (Light_GF_Toilet.state < 20  ) {
+				sendCommand(Light_GF_ToiletS, OFF)
+				sendCommand(FanSwitch,OFF)
+			} 
+			inTimer = 0
+	} 
+end
+
+
+rule LightTChangeOFF
+when
+	Item Light_GF_ToiletS changed to OFF
+then
+	executeCommandLine("curl -s www.dweet.io/dweet/for/6B5D6E27-E700-4394-AF60-06734E5A8982?lightt=OFF")
+end
+
+rule SceneKomp
+when
+	Item Scene_General received command 1 //Komputer
+then
+	sendCommand(RGBLight, "32,67,100")
+	executeCommandLine("tdtool -n HiFi")
+	executeCommandLine("tdtool -n Komputer")
+	sendCommand(Light_GF_Living_TableSL,"O")
+end	
+
+rule SceneLozko
+when
+	Item Scene_General received command 2 //Łóżko
+then
+	executeCommandLine("tdtool -f salon")
+	executeCommandLine("tdtool -f HiFi")
+	executeCommandLine("tdtool -f Komputer")
+	sendCommand(RGBLight, "32,67,100")
+//	sendCommand(Light_GF_Living_TableSL,"O")
+//	sendCommand(Light_GF_Bedroom_CeilingSL, "ON")
+end	
+
+
+rule SceneNoc
+when
+	Item Scene_General received command 3 //Noc
+then
+	sendCommand(Lights, "OFF")
+	sendCommand(RGBLight1, "1,94,8")
+	sendCommand(RGBLight3, "1,94,8")
+end	
+
+rule SceneOff
+when
+	Item Scene_General received command 6 //Off
+then
+	sendCommand(Lights, "OFF")
+    executeCommandLine("tdtool -f Kaloryfer")
+    executeCommandLine("tdtool -f ")
+
+end	
+
+
+rule ScenePrasowanie
+when
+	Item Scene_General received command 5 //Prasowanie
+then
+	sendCommand(Light_GF_Living_TableSL,"ON")
+	sendCommand(Light_LivingroomC, "ON")
+    executeCommandLine("tdtool -n Zelazko")
+    
+end	
+
+rule SceneFull
+when
+	Item Scene_General received command 4 //FullLights
+then
+	sendCommand(Light_GF_Living_TableSL,"ON")
+	sendCommand(Light_LivingroomC, "ON")
+end	
+ 
+rule ChoinkaOff
+ when
+    Time cron "0 0 23 1/1 * ? *"
+ then
+    executeCommandLine("tdtool -f Kaloryfer")
+ end
+
+rule ChoinkaOn
+ when
+    Time cron "0 0 7 1/1 * ? *"
+ then
+    executeCommandLine("tdtool -n Kaloryfer")
+ end
+  
+rule RGBWakeUp
+when
+	Item TestSwitch changed
+then
+	callScript("sunrise")
+end	
+ 
+rule MagdaPresenceOn
+when 
+	Item PresenceMagda_PhoneMqttHome changed from OFF to ON
+then
+	pushover("Magda jest w domu")
+end
+
+rule MagdaPresenceOff
+when 
+	Item PresenceMagda_PhoneMqttHome changed from ON to OFF
+then
+	pushover("Magda wyszła z domu")
+end
+
+
+rule Alarm
+when
+	Item RuchKorytarz changed from OFF to ON
+then
+	if (PresenceMagda_PhoneMqttHome.state == OFF && PresenceCayco_PhoneMqttHome.state == OFF)
+	{
+			pushover("Alarm! Obcy w domu")
+	}
+end
+
+rule DetectionOnOff
+when
+	Item PresenceCayco_PhoneMqttHome changed or
+	Item PresenceMagda_PhoneMqttHome changed
+then
+	if (PresenceMagda_PhoneMqttHome.state == ON || PresenceCayco_PhoneMqttHome.state == ON)
+	{
+		executeCommandLine("/usr/bin/curl -s http://127.0.0.1:8082/0/detection/pause")
+	} else if (PresenceMagda_PhoneMqttHome.state == OFF && PresenceCayco_PhoneMqttHome.state == OFF)
+	{
+		executeCommandLine("/usr/bin/curl -s http://127.0.0.1:8082/0/detection/start")
+	}
+end
+
+rule DeszczPada
+when 
+	Item Rain changed
+then
+	if(!Rain.state && Rain.state > 35 && newRain == 0)
+	{
+		// pushover("Pada deszcz!")	
+		newRain = 1 //rain's started
+	}
+	if (!Rain.state && Rain.state < 35 && newRain == 1)
+	{
+		newRain = 0 //rain has finished
+		// pushover("Juz nie pada deszcz!")
+	}
+end	
+rule PralkaDebug
+when
+	Item Noise_GF_Bath changed
+then
+	println("Zmiana hałasu: "+Noise_GF_Bath.state)
+end
+
+rule PralkaOn
+when
+	Item Noise_GF_Bath changed
+then
+	//println("Noise was: "+ Pranie.historicState(now.minusMinutes(2))+", Pranie: "+Pranie+"<<<")
+	if (Light_GF_Bath.state > 20 && Noise_GF_Bath.changedSince(now.minusMinutes(1)) && Noise_GF_Bath.state == 1 && (Pranie.state == OFF || Pranie.state == Undefined || Pranie.state == Uninitialized))
+	{
+		sendCommand(Pranie,ON)
+	}
+	if (Noise_GF_Bath.state == 1 && Pranie.historicState(now.minusMinutes(2)).state == ON && Pranie.state == ON && newPranie == 0) //X czasu temu byl juz halas
+	{
+			println("Wykryto poczatek prania."+Noise_GF_Bath.state)
+			pushover("Wykryto poczatek prania.")
+			newPranie = 1
+	}
+	Noise_GF_Bath.persist
+	Pranie.persist
+end
+
+ 
+rule PralkaOnOff
+when
+	Time cron "0 * * * * ?" 
+then
+	if (!Noise_GF_Bath.changedSince(now.minusMinutes(5)) && Noise_GF_Bath.state == 0 && Pranie.state == ON && newPranie == 1)
+			{
+				sendCommand(Pranie,OFF)
+				Pranie.persist
+				if (newPranie == 1)
+				{
+					println("Pranie zakończone")
+					pushover("Pranie zakończone!")
+				}
+				newPranie=0
+			}
+end
+
+rule LodowkaOn
+when
+	Item Window_GF_Fridge changed
+then
+	//println("Noise was: "+ Pranie.historicState(now.minusMinutes(2))+", Pranie: "+Pranie+"<<<")
+	if (Window_GF_Fridge.state == 1 && (Lodowka.state == CLOSED || Lodowka.state == Undefined || Lodowka.state == Uninitialized))
+	{
+		sendCommand(Lodowka,OPEN)
+	} else
+	{
+		sendCommand(Lodowka,CLOSED)
+	}
+
+	Window_GF_Fridge.persist
+	Lodowka.persist
+end
+ 
+rule GasOn
+when 
+	Item Gas_GF_Kitchen changed
+then
+	if (Gas_GF_Kitchen.state && Gas_GF_Kitchen.state > 0 && dym == 0)
+	{
+		// pushover("Dym w kuchni!!!")
+		dym = 1
+	} else
+	{
+		// pushover("Już nie ma dymu w kuchni")
+		dym = 0
+	}
+end
+ 

@@ -1,0 +1,47 @@
+rule "Smart Deane Room Rule"
+when
+	Item SmartDeaneBedroom received command
+then
+	logWarn("Bigboxer23", "Smart Deane: " + receivedCommand + " " + now.getHourOfDay)
+	if (receivedCommand == OFF || receivedCommand == 0)
+	{
+		DeaneRoomOverhead.sendCommand(receivedCommand);
+		if (now.getHourOfDay >= 7 && now.getHourOfDay < 18)
+		{
+			DeaneFan.sendCommand(receivedCommand);
+			DeanesAccent.sendCommand(receivedCommand);
+			DeaneLamp.sendCommand(receivedCommand);
+		} else
+		{
+			Hallway.sendCommand(receivedCommand);
+			Upstairs.sendCommand(receivedCommand);
+			EntryWay.sendCommand(receivedCommand);
+			LaundryRoom.sendCommand(receivedCommand)
+			DeanesAccent.sendCommand("3,6,1")
+			DeaneLamp.sendCommand("6,2,8")
+		}
+	} else
+	{
+		if (now.getHourOfDay >= 18 || now.getHourOfDay <= 6)
+		{
+			logWarn("Bigboxer23", "Smart Deane Accent")
+			DeanesAccent.sendCommand("7,3,7")
+			DeaneLamp.sendCommand("7,3,8")
+		}
+		if (now.getHourOfDay >= 7 && now.getHourOfDay < 18)
+		{
+			DeaneRoomOverhead.sendCommand(receivedCommand);
+			DeaneFan.sendCommand(OFF);
+		} else
+		{
+			DeaneFan.sendCommand(ON);
+			if (receivedCommand == ON)
+			{
+				DeaneLamp.sendCommand(25);
+			} else
+			{
+				DeaneLamp.sendCommand(receivedCommand);
+			}
+		}
+	}
+end

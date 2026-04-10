@@ -1,0 +1,48 @@
+import org.joda.time.DateTime
+
+rule "daylight_colour_temp_kueche"
+when
+    // recompute every 60 seconds
+    Time cron "47 * * ? * * *"
+then
+  if (LightMode.state != "DAY" && LightMode.state != "DAYLIGHT") {
+    return
+  }
+
+  if ((Kueche_Color.state as PercentType).intValue <= 0) {
+    return
+  }
+  val current = (Kueche_ColorTemperature.state as PercentType).intValue
+  val desired = (DaylightCT.state as PercentType).intValue
+  if (Math.abs(current - desired) >= 1) {
+    Kueche_ColorTemperature.sendCommand(Math.round(0.9*current + 0.1*desired + Math.signum(desired - current)))
+  }
+end
+
+rule "kueche_spots_auto_brightness"
+when
+    // update 2x per minute
+    Time cron "21/30 * * ? * * *"
+then
+  var desired = 10
+
+  // raise brightness a bit during the day
+  val sunrise = Sunrise_Time.state
+  val sunset = Sunset_Time.state
+  val now = "2020-11-11"
+
+  if (now.millis > sunrise.millis && now.millis < sunset.millis) {
+      desired = desired + 15
+  }
+
+  // raise if kitchen light is on
+  if ((Kueche_Color.state as PercentType).intValue > 0) {
+      desired = desired + 30
+  }
+
+  // interpolate!
+  val current = (Kueche_Spots_Brightness.state as PercentType).intValue
+  if (Math.abs(current - desired) >= 1) {
+    Kueche_Spots_Brightness.sendCommand(Math.round(0.9*current + 0.1*desired + Math.signum(desired - current)))
+  }
+end

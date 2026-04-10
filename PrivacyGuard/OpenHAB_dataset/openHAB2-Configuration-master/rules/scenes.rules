@@ -1,0 +1,106 @@
+import org.joda.time.*
+
+rule "House Scenes"
+when 
+  Item H_Scene received command
+then
+  if (H_Scene.state == "Coming Home") {
+    H_Scene.sendCommand("On")
+    createTimer(now.plusMinutes(15)) 
+    H_Scene.sendCommand("Cozy")
+  } else if (H_Scene.state == "Good Night") {
+	R_LR_Scene.sendCommand("Off")
+    R_GR_Scene.sendCommand("Off")
+    R_HW_Scene.sendCommand("Off")
+    C_BR_Bed_S.sendCommand(ON)
+	S_BR_Ceiling_S.sendCommand(OFF)
+  } else {
+    R_LR_Scene.sendCommand(H_Scene.state)
+    R_GR_Scene.sendCommand(H_Scene.state)
+    R_HW_Scene.sendCommand(H_Scene.state)
+    R_BR_Scene.sendCommand(H_Scene.state)
+  } 
+end
+
+
+
+rule "Livingroom Scenes"
+when
+  Item R_LR_Scene received command
+then
+  if (R_LR_Scene.state == "Off") {
+    R_LR_S.sendCommand(OFF)
+  } else if (R_LR_Scene.state == "On") {
+    R_LR_S.sendCommand(ON)
+    R_LR_D.sendCommand(100)
+    R_LR_T.sendCommand(60)
+  } else if (R_LR_Scene.state == "Cozy") {
+    C_LR_Books_D.sendCommand(25)
+    C_LR_Couch_D.sendCommand(26)
+    C_LR_DiningTable_D.sendCommand(26)
+  } else if (R_LR_Scene.state == "TV") {
+    C_LR_Books_S.sendCommand(OFF)
+    C_LR_Couch_S.sendCommand(ON)
+    C_LR_Couch_D.sendCommand(60)
+    C_LR_DiningTable_S.sendCommand(OFF)
+  } else if (R_LR_Scene.state == "Eating") {
+    C_LR_Books_S.sendCommand(OFF)
+    C_LR_Couch_S.sendCommand(OFF)
+    C_LR_DiningTable_S.sendCommand(ON)
+	C_LR_DiningTable_D.sendCommand(85)
+  }
+end
+
+
+
+rule "Hallway Scenes"
+when 
+  Item R_HW_Scene received command
+then 
+  if (R_HW_Scene.state == "Off") {
+    R_HW_S.sendCommand(OFF)
+  } else if (R_HW_Scene.state == "On") {
+    R_HW_S.sendCommand(ON)
+    R_HW_D.sendCommand(100)
+    R_HW_T.sendCommand(60)
+  } else if (R_HW_Scene.state == "Cozy") {
+    R_HW_Ceiling_S.sendCommand(OFF)
+    R_HW_Shelf_S.sendCommand(ON)
+  }
+end
+
+
+
+rule "Guestroom Scenes"
+when 
+  Item R_GR_Scene received command
+then 
+  if (R_GR_Scene.state == "Off") {
+    R_GR_S.sendCommand(OFF)
+  } else if (R_HW_Scene.state == "On") {
+    R_GR_S.sendCommand(ON)
+    R_GR_D.sendCommand(100)
+    R_GR_T.sendCommand(60)
+  } else if (R_HW_Scene.state == "Cozy") {
+    R_GR_Ceiling_S.sendCommand(OFF)
+    R_GR_Shelf_S.sendCommand(ON)
+  }
+end
+
+
+
+rule "Bedroom Scenes"
+when 
+  Item R_BR_Scene received command
+then
+  if (R_BR_Scene.state == "Off") {
+    R_BR_S.sendCommand(OFF)
+  } else if (R_HW_Scene.state == "On") {
+    R_BR_S.sendCommand(ON)
+    R_BR_D.sendCommand(100)
+    R_BR_T.sendCommand(60)
+  } else if (R_HW_Scene.state == "Cozy") {
+    R_BR_Ceiling_S.sendCommand(OFF)
+    R_BR_Bed_S.sendCommand(ON)
+  } 
+end

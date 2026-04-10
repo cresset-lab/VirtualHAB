@@ -1,0 +1,15 @@
+val logName = "astro"
+
+rule "Calculate time of day state" 
+when
+  System started or
+  Channel 'astro:sun:home:rise#event'    triggered START or
+  Channel 'astro:sun:home:set#event'     triggered START or
+  Channel 'astro:sun:minus90:set#event'  triggered START or
+  Time cron "0 1 0 * * ? *" or
+  Time cron "0 0 6 * * ? *" or
+  Time cron "0 0 22 * * ? *"
+then
+
+  vTimeOfDay.sendCommand("HELLO")
+end

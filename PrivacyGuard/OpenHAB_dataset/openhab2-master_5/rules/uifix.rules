@@ -1,0 +1,112 @@
+ 
+rule "UIFIX Weather Temp"
+when
+	Item Weather_Temperature received update
+then
+	Weather_Temperature_Str.postUpdate(Weather_Temperature.state)
+end 
+
+rule "UIFIX Weather Temp Max"
+when
+	Item Weather_Temperature_Max received update
+then
+	Weather_Temperature_Max_Str.postUpdate(Weather_Temperature_Max.state)
+end 
+
+rule "UIFIX Weather Temp Min"
+when
+	Item Weather_Temperature_Min received update
+then
+	Weather_Temperature_Min_Str.postUpdate(Weather_Temperature_Min.state)
+end 
+
+rule "UIFIX Weather Wind speed"
+when
+	Item Weather_Wind_Speed received update
+then
+	Weather_Wind_Speed_Str.postUpdate(Weather_Wind_Speed.state)
+end 
+
+rule "UIFIX Weather Humidity"
+when
+	Item Weather_Humidity received update
+then
+	Weather_Humidity_Str.postUpdate(Weather_Humidity.state)
+end 
+
+rule "UIFIX Weather Pressure"
+when
+	Item Weather_Pressure received update
+then
+	Weather_Pressure_Str.postUpdate(Weather_Pressure.state)
+end 
+
+rule "UIFIX Weather Clouds"
+when
+	Item Weather_Clouds received update
+then
+	Weather_Clouds_Str.postUpdate(Weather_Clouds.state)
+end 
+
+rule "UIFIX Street Temp"
+when
+	Item Weather_StreetTemperature received update
+then
+	Weather_StreetTemperature_Str.postUpdate(Weather_StreetTemperature.state)
+end 
+
+rule "UIFIX Street Humidity"
+when
+	Item Weather_StreetHumidity received update
+then
+	Weather_StreetHumidity_Str.postUpdate(Weather_StreetHumidity.state)
+end 
+
+rule "UIFIX Indoor Temp"
+when
+	Item Inside_Temperature received update
+then
+	Inside_Temperature_Str.postUpdate(Inside_Temperature.state)
+end 
+
+rule "UIFIX Indoor Humidity"
+when
+	Item Inside_Humidity received update
+then
+	Inside_Humidity_Str.postUpdate(Inside_Humidity.state)
+end 
+
+rule "UIFIX CV Temp"
+when
+	Item CV_Temperature received update
+then
+	CV_Temperature_Str.postUpdate(CV_Temperature.state)
+end 
+
+rule "UIFIX Sunrise"
+when
+	Item Sunrise_Time received update
+then
+	Sunrise_Time_Str.postUpdate(Sunrise_Time.state)
+end 
+
+rule "UIFIX Sunset"
+when
+	Item Sunset_Time received update
+then
+	Sunset_Time_Str.postUpdate(Sunset_Time.state)
+end  
+
+rule "UIFIX Server CPU"
+when
+	Item Server_CPUCombined received update
+then
+	Server_CPUCombined_Str.postUpdate(Server_CPUCombined.state)
+end 
+
+rule "UIFIX Server RAM"
+when
+	Item Server_RamUsed received update
+then
+	Server_RamUsed_Str.postUpdate(Server_RamUsed.state)
+end 

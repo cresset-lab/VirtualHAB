@@ -1,0 +1,41 @@
+SUMMARY
+App Name,openhab-configurations-master-2
+Experiment Mode,gemini
+Execution Folder,20260121_080006_gemini_openhab-configurations-master-2
+Total Expected,11
+Total Created,18
+Correctly Created,11
+Misconfigured,0
+Missing,0
+Extra,7
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+MvStatus,String,Status [%s]
+Sunset_Event_Offset,Switch,
+GarageOutlet,Switch,Uttag garage
+MvTimerStart,Number,Starta vid angiven tidpunkt imorgon
+Bortabelysning,Switch,Bortabelysning
+CarOutlet,Switch,Kupévärmare
+MvTimerNow,Number,Starta nu och kör
+MvTimerDelay,Number,Starta om
+MvWeekDaysDynamic,Number,Avresetid vardagsmorgon
+Sunrise_Event_Offset,Switch,
+Ute_Temp,Number,Ute Temperatur [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gLesserLightOn,Group,Created
+gNightLights,Group,Created
+gBelysning,Group,Created
+Sunset_Time,DateTime,Created
+gBortabelysning,Group,Created
+gMoreLightOn,Group,Created
+Sunrise_Time,DateTime,Created

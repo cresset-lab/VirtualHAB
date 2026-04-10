@@ -1,0 +1,519 @@
+2026-01-19 07:04:05,305 - INFO - Execution started at 2026-01-19 07:04:05.305676
+2026-01-19 07:04:05,306 - INFO - Output directory: shared_data/20260119_070405_regex_resources
+2026-01-19 07:04:05,306 - INFO - Output directory: shared_data/20260119_070405_regex_resources
+2026-01-19 07:04:05,306 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:04:05,307 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:04:05,313 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:04:08,330 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:04:11,336 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:04:14,421 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:04:17,440 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:04:20,611 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:04:20,611 - INFO - Fetched - 6 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:04:20,612 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:04:20,612 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:04:20,613 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:04:20,614 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:04:20,636 - INFO - [API] Fetched all rules successfully.
+2026-01-19 07:04:20,636 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 07:04:20,734 - INFO -   [DELETED] Rule: weather_Weather_forecast_for_tomorrow_1
+2026-01-19 07:04:20,744 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 07:04:20,744 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 07:04:20,744 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:04:20,744 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:04:20,748 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:04:20,748 - INFO - [WARN] No filter specified. Deleting all 6 items.
+2026-01-19 07:04:20,752 - INFO -   [DELETED] Item: homef12Cloudiness
+2026-01-19 07:04:20,755 - INFO -   [DELETED] Item: homef12Condition
+2026-01-19 07:04:20,758 - INFO -   [DELETED] Item: homef12Humidity
+2026-01-19 07:04:20,761 - INFO -   [DELETED] Item: homef12SnowVolume
+2026-01-19 07:04:20,763 - INFO -   [DELETED] Item: homef12Temperature
+2026-01-19 07:04:20,765 - INFO -   [DELETED] Item: homef12RainVolume
+2026-01-19 07:04:20,765 - INFO - Deleted 6 items, failed 0.
+2026-01-19 07:04:20,766 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:04:20,783 - INFO - 
+--- Creating 145 Items ---
+2026-01-19 07:04:20,792 - INFO - [API] Created new item: ArtArea
+2026-01-19 07:04:20,793 - INFO - [ITEM] Created: ArtArea (Switch) - Successfully created item
+2026-01-19 07:04:20,796 - INFO - [API] Created new item: BasementBathroomShower
+2026-01-19 07:04:20,796 - INFO - [ITEM] Created: BasementBathroomShower (Number) - Successfully created item
+2026-01-19 07:04:20,798 - INFO - [API] Created new item: HeatingSetpoint
+2026-01-19 07:04:20,798 - INFO - [ITEM] Created: HeatingSetpoint (Switch) - Successfully created item
+2026-01-19 07:04:20,801 - INFO - [API] Created new item: PoopClosetMotionTimer
+2026-01-19 07:04:20,805 - INFO - [ITEM] Created: PoopClosetMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:20,807 - INFO - [API] Created new item: LivingRoomFront
+2026-01-19 07:04:20,809 - INFO - [ITEM] Created: LivingRoomFront (Switch) - Successfully created item
+2026-01-19 07:04:20,811 - INFO - [API] Created new item: BasementMotionTimer
+2026-01-19 07:04:20,823 - INFO - [ITEM] Created: BasementMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:20,826 - INFO - [API] Created new item: SmartBasement
+2026-01-19 07:04:20,829 - INFO - [ITEM] Created: SmartBasement (Switch) - Successfully created item
+2026-01-19 07:04:20,831 - INFO - [API] Created new item: BasementBathroomLights
+2026-01-19 07:04:20,832 - INFO - [ITEM] Created: BasementBathroomLights (Number) - Successfully created item
+2026-01-19 07:04:20,834 - INFO - [API] Created new item: KitchenOverhead
+2026-01-19 07:04:20,834 - INFO - [ITEM] Created: KitchenOverhead (Switch) - Successfully created item
+2026-01-19 07:04:20,837 - INFO - [API] Created new item: EntryWay
+2026-01-19 07:04:20,837 - INFO - [ITEM] Created: EntryWay (Switch) - Successfully created item
+2026-01-19 07:04:20,840 - INFO - [API] Created new item: BasementBathroomAccent
+2026-01-19 07:04:20,840 - INFO - [ITEM] Created: BasementBathroomAccent (Switch) - Successfully created item
+2026-01-19 07:04:20,843 - INFO - [API] Created new item: MotionOverrides
+2026-01-19 07:04:20,843 - INFO - [ITEM] Created: MotionOverrides (Switch) - Successfully created item
+2026-01-19 07:04:20,846 - INFO - [API] Created new item: LaundryRoomMotionSensor
+2026-01-19 07:04:20,847 - INFO - [ITEM] Created: LaundryRoomMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,849 - INFO - [API] Created new item: MasterBathTub
+2026-01-19 07:04:20,850 - INFO - [ITEM] Created: MasterBathTub (Switch) - Successfully created item
+2026-01-19 07:04:20,852 - INFO - [API] Created new item: PoopClosetMotionSensor
+2026-01-19 07:04:20,853 - INFO - [ITEM] Created: PoopClosetMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,856 - INFO - [API] Created new item: BasementStairs
+2026-01-19 07:04:20,856 - INFO - [ITEM] Created: BasementStairs (Switch) - Successfully created item
+2026-01-19 07:04:20,861 - INFO - [API] Created new item: MasterBathroomMotionSensor
+2026-01-19 07:04:20,863 - INFO - [ITEM] Created: MasterBathroomMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,867 - INFO - [API] Created new item: MudRoomLight
+2026-01-19 07:04:20,867 - INFO - [ITEM] Created: MudRoomLight (Number) - Successfully created item
+2026-01-19 07:04:20,871 - INFO - [API] Created new item: UpstairsBathroomFan
+2026-01-19 07:04:20,872 - INFO - [ITEM] Created: UpstairsBathroomFan (Switch) - Successfully created item
+2026-01-19 07:04:20,875 - INFO - [API] Created new item: UpstairsBathroomTub
+2026-01-19 07:04:20,876 - INFO - [ITEM] Created: UpstairsBathroomTub (Switch) - Successfully created item
+2026-01-19 07:04:20,880 - INFO - [API] Created new item: SmartBasementBathroom
+2026-01-19 07:04:20,880 - INFO - [ITEM] Created: SmartBasementBathroom (Switch) - Successfully created item
+2026-01-19 07:04:20,883 - INFO - [API] Created new item: Hallway
+2026-01-19 07:04:20,884 - INFO - [ITEM] Created: Hallway (Switch) - Successfully created item
+2026-01-19 07:04:20,887 - INFO - [API] Created new item: MiddleOverhead
+2026-01-19 07:04:20,887 - INFO - [ITEM] Created: MiddleOverhead (Number) - Successfully created item
+2026-01-19 07:04:20,889 - INFO - [API] Created new item: Evening
+2026-01-19 07:04:20,890 - INFO - [ITEM] Created: Evening (Switch) - Successfully created item
+2026-01-19 07:04:20,892 - INFO - [API] Created new item: MorningOn
+2026-01-19 07:04:20,892 - INFO - [ITEM] Created: MorningOn (Switch) - Successfully created item
+2026-01-19 07:04:20,895 - INFO - [API] Created new item: MainAccent
+2026-01-19 07:04:20,895 - INFO - [ITEM] Created: MainAccent (Switch) - Successfully created item
+2026-01-19 07:04:20,897 - INFO - [API] Created new item: SmartLivingRoom
+2026-01-19 07:04:20,898 - INFO - [ITEM] Created: SmartLivingRoom (Switch) - Successfully created item
+2026-01-19 07:04:20,900 - INFO - [API] Created new item: MasterClosetMotionSensor
+2026-01-19 07:04:20,901 - INFO - [ITEM] Created: MasterClosetMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,904 - INFO - [API] Created new item: DiningRoomMotionTimer
+2026-01-19 07:04:20,905 - INFO - [ITEM] Created: DiningRoomMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:20,907 - INFO - [API] Created new item: Bedtime
+2026-01-19 07:04:20,908 - INFO - [ITEM] Created: Bedtime (Switch) - Successfully created item
+2026-01-19 07:04:20,910 - INFO - [API] Created new item: NataliesAccent
+2026-01-19 07:04:20,910 - INFO - [ITEM] Created: NataliesAccent (Switch) - Successfully created item
+2026-01-19 07:04:20,913 - INFO - [API] Created new item: SmartUpstairsCommon
+2026-01-19 07:04:20,913 - INFO - [ITEM] Created: SmartUpstairsCommon (Switch) - Successfully created item
+2026-01-19 07:04:20,915 - INFO - [API] Created new item: Chandelier
+2026-01-19 07:04:20,916 - INFO - [ITEM] Created: Chandelier (Switch) - Successfully created item
+2026-01-19 07:04:20,918 - INFO - [API] Created new item: NatatalieLamp
+2026-01-19 07:04:20,918 - INFO - [ITEM] Created: NatatalieLamp (Switch) - Successfully created item
+2026-01-19 07:04:20,920 - INFO - [API] Created new item: NatalieRoomLight
+2026-01-19 07:04:20,920 - INFO - [ITEM] Created: NatalieRoomLight (Number) - Successfully created item
+2026-01-19 07:04:20,923 - INFO - [API] Created new item: BasementBathroomMotionSensor
+2026-01-19 07:04:20,923 - INFO - [ITEM] Created: BasementBathroomMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,925 - INFO - [API] Created new item: GuestBathroomOverhead
+2026-01-19 07:04:20,925 - INFO - [ITEM] Created: GuestBathroomOverhead (Switch) - Successfully created item
+2026-01-19 07:04:20,927 - INFO - [API] Created new item: VacationMode
+2026-01-19 07:04:20,928 - INFO - [ITEM] Created: VacationMode (Switch) - Successfully created item
+2026-01-19 07:04:20,930 - INFO - [API] Created new item: GarageLights
+2026-01-19 07:04:20,930 - INFO - [ITEM] Created: GarageLights (Switch) - Successfully created item
+2026-01-19 07:04:20,932 - INFO - [API] Created new item: MasterBathroomShowerMotionSensor
+2026-01-19 07:04:20,932 - INFO - [ITEM] Created: MasterBathroomShowerMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,934 - INFO - [API] Created new item: BasementScreenMotionSensor
+2026-01-19 07:04:20,935 - INFO - [ITEM] Created: BasementScreenMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,937 - INFO - [API] Created new item: DiningRoomMotionOverride
+2026-01-19 07:04:20,937 - INFO - [ITEM] Created: DiningRoomMotionOverride (Switch) - Successfully created item
+2026-01-19 07:04:20,939 - INFO - [API] Created new item: EveningOnOn
+2026-01-19 07:04:20,939 - INFO - [ITEM] Created: EveningOnOn (Switch) - Successfully created item
+2026-01-19 07:04:20,941 - INFO - [API] Created new item: MasterClosetMotionTimer
+2026-01-19 07:04:20,942 - INFO - [ITEM] Created: MasterClosetMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:20,944 - INFO - [API] Created new item: ArtAreaMotionSensor
+2026-01-19 07:04:20,944 - INFO - [ITEM] Created: ArtAreaMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,946 - INFO - [API] Created new item: ScreenAccent
+2026-01-19 07:04:20,946 - INFO - [ITEM] Created: ScreenAccent (Switch) - Successfully created item
+2026-01-19 07:04:20,948 - INFO - [API] Created new item: GarageCenterLightGe
+2026-01-19 07:04:20,948 - INFO - [ITEM] Created: GarageCenterLightGe (Switch) - Successfully created item
+2026-01-19 07:04:20,950 - INFO - [API] Created new item: SmartKitchen
+2026-01-19 07:04:20,950 - INFO - [ITEM] Created: SmartKitchen (Switch) - Successfully created item
+2026-01-19 07:04:20,952 - INFO - [API] Created new item: SmartGreatRoom
+2026-01-19 07:04:20,953 - INFO - [ITEM] Created: SmartGreatRoom (Switch) - Successfully created item
+2026-01-19 07:04:20,955 - INFO - [API] Created new item: MasterBedroomFan
+2026-01-19 07:04:20,955 - INFO - [ITEM] Created: MasterBedroomFan (Switch) - Successfully created item
+2026-01-19 07:04:20,957 - INFO - [API] Created new item: Authorize
+2026-01-19 07:04:20,957 - INFO - [ITEM] Created: Authorize (Switch) - Successfully created item
+2026-01-19 07:04:20,959 - INFO - [API] Created new item: Basement
+2026-01-19 07:04:20,960 - INFO - [ITEM] Created: Basement (Switch) - Successfully created item
+2026-01-19 07:04:20,962 - INFO - [API] Created new item: DeaneRoomOverhead
+2026-01-19 07:04:20,963 - INFO - [ITEM] Created: DeaneRoomOverhead (Switch) - Successfully created item
+2026-01-19 07:04:20,965 - INFO - [API] Created new item: UpstairsBathroomLight
+2026-01-19 07:04:20,965 - INFO - [ITEM] Created: UpstairsBathroomLight (Number) - Successfully created item
+2026-01-19 07:04:20,967 - INFO - [API] Created new item: UpstairsBathroomMotionSensor
+2026-01-19 07:04:20,968 - INFO - [ITEM] Created: UpstairsBathroomMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:20,970 - INFO - [API] Created new item: LivingRoomBack
+2026-01-19 07:04:20,971 - INFO - [ITEM] Created: LivingRoomBack (Number) - Successfully created item
+2026-01-19 07:04:20,973 - INFO - [API] Created new item: OverheadAccent
+2026-01-19 07:04:20,973 - INFO - [ITEM] Created: OverheadAccent (Switch) - Successfully created item
+2026-01-19 07:04:20,975 - INFO - [API] Created new item: LitterRobot
+2026-01-19 07:04:20,975 - INFO - [ITEM] Created: LitterRobot (Switch) - Successfully created item
+2026-01-19 07:04:20,977 - INFO - [API] Created new item: SmartPlayroom
+2026-01-19 07:04:20,978 - INFO - [ITEM] Created: SmartPlayroom (Switch) - Successfully created item
+2026-01-19 07:04:20,980 - INFO - [API] Created new item: SmartMasterBedroom
+2026-01-19 07:04:20,980 - INFO - [ITEM] Created: SmartMasterBedroom (Switch) - Successfully created item
+2026-01-19 07:04:20,982 - INFO - [API] Created new item: SmartUtility
+2026-01-19 07:04:20,982 - INFO - [ITEM] Created: SmartUtility (Switch) - Successfully created item
+2026-01-19 07:04:20,984 - INFO - [API] Created new item: SmartDeaneBedroom
+2026-01-19 07:04:20,985 - INFO - [ITEM] Created: SmartDeaneBedroom (Switch) - Successfully created item
+2026-01-19 07:04:20,987 - INFO - [API] Created new item: LivingRoomCornerLamp
+2026-01-19 07:04:20,987 - INFO - [ITEM] Created: LivingRoomCornerLamp (Switch) - Successfully created item
+2026-01-19 07:04:20,989 - INFO - [API] Created new item: Morning
+2026-01-19 07:04:20,989 - INFO - [ITEM] Created: Morning (Switch) - Successfully created item
+2026-01-19 07:04:20,991 - INFO - [API] Created new item: SmartFrontPorch
+2026-01-19 07:04:20,991 - INFO - [ITEM] Created: SmartFrontPorch (Switch) - Successfully created item
+2026-01-19 07:04:20,993 - INFO - [API] Created new item: SmartGarage
+2026-01-19 07:04:20,993 - INFO - [ITEM] Created: SmartGarage (Switch) - Successfully created item
+2026-01-19 07:04:20,995 - INFO - [API] Created new item: CoolingSetpoint
+2026-01-19 07:04:20,996 - INFO - [ITEM] Created: CoolingSetpoint (Switch) - Successfully created item
+2026-01-19 07:04:20,998 - INFO - [API] Created new item: IsNight
+2026-01-19 07:04:20,998 - INFO - [ITEM] Created: IsNight (Switch) - Successfully created item
+2026-01-19 07:04:21,000 - INFO - [API] Created new item: BasementBathroomFan
+2026-01-19 07:04:21,000 - INFO - [ITEM] Created: BasementBathroomFan (Switch) - Successfully created item
+2026-01-19 07:04:21,002 - INFO - [API] Created new item: EveningOffOff
+2026-01-19 07:04:21,002 - INFO - [ITEM] Created: EveningOffOff (Switch) - Successfully created item
+2026-01-19 07:04:21,004 - INFO - [API] Created new item: MasterBathMain
+2026-01-19 07:04:21,004 - INFO - [ITEM] Created: MasterBathMain (Switch) - Successfully created item
+2026-01-19 07:04:21,006 - INFO - [API] Created new item: DeaneFan
+2026-01-19 07:04:21,006 - INFO - [ITEM] Created: DeaneFan (Switch) - Successfully created item
+2026-01-19 07:04:21,008 - INFO - [API] Created new item: BasementMotionOverride
+2026-01-19 07:04:21,008 - INFO - [ITEM] Created: BasementMotionOverride (Switch) - Successfully created item
+2026-01-19 07:04:21,010 - INFO - [API] Created new item: MorningOff
+2026-01-19 07:04:21,010 - INFO - [ITEM] Created: MorningOff (Switch) - Successfully created item
+2026-01-19 07:04:21,012 - INFO - [API] Created new item: PlayroomLight
+2026-01-19 07:04:21,013 - INFO - [ITEM] Created: PlayroomLight (Number) - Successfully created item
+2026-01-19 07:04:21,014 - INFO - [API] Created new item: GuestBathroomMotionTimer
+2026-01-19 07:04:21,015 - INFO - [ITEM] Created: GuestBathroomMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:21,017 - INFO - [API] Created new item: Sink
+2026-01-19 07:04:21,017 - INFO - [ITEM] Created: Sink (Switch) - Successfully created item
+2026-01-19 07:04:21,019 - INFO - [API] Created new item: SmartGuestBathroom
+2026-01-19 07:04:21,019 - INFO - [ITEM] Created: SmartGuestBathroom (Switch) - Successfully created item
+2026-01-19 07:04:21,021 - INFO - [API] Created new item: PlayroomLamp
+2026-01-19 07:04:21,021 - INFO - [ITEM] Created: PlayroomLamp (Switch) - Successfully created item
+2026-01-19 07:04:21,023 - INFO - [API] Created new item: vSunset_Time
+2026-01-19 07:04:21,024 - INFO - [ITEM] Created: vSunset_Time (DateTime) - Successfully created item
+2026-01-19 07:04:21,025 - INFO - [API] Created new item: MudRoomMotionTimer
+2026-01-19 07:04:21,026 - INFO - [ITEM] Created: MudRoomMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:21,027 - INFO - [API] Created new item: DiningRoomMotionSensor
+2026-01-19 07:04:21,028 - INFO - [ITEM] Created: DiningRoomMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:21,030 - INFO - [API] Created new item: PlayroomMotionTimer
+2026-01-19 07:04:21,030 - INFO - [ITEM] Created: PlayroomMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:21,032 - INFO - [API] Created new item: BackOverhead
+2026-01-19 07:04:21,032 - INFO - [ITEM] Created: BackOverhead (Switch) - Successfully created item
+2026-01-19 07:04:21,034 - INFO - [API] Created new item: StairsAccent
+2026-01-19 07:04:21,034 - INFO - [ITEM] Created: StairsAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,036 - INFO - [API] Created new item: SmartSunRoom
+2026-01-19 07:04:21,037 - INFO - [ITEM] Created: SmartSunRoom (Switch) - Successfully created item
+2026-01-19 07:04:21,038 - INFO - [API] Created new item: NatalieDot
+2026-01-19 07:04:21,039 - INFO - [ITEM] Created: NatalieDot (Player) - Successfully created item
+2026-01-19 07:04:21,041 - INFO - [API] Created new item: BasementStairsMotionSensor
+2026-01-19 07:04:21,041 - INFO - [ITEM] Created: BasementStairsMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:21,043 - INFO - [API] Created new item: MudRoomMotionSensor
+2026-01-19 07:04:21,043 - INFO - [ITEM] Created: MudRoomMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:21,045 - INFO - [API] Created new item: MasterCloset
+2026-01-19 07:04:21,045 - INFO - [ITEM] Created: MasterCloset (Number) - Successfully created item
+2026-01-19 07:04:21,047 - INFO - [API] Created new item: NatalieRoomWindow
+2026-01-19 07:04:21,047 - INFO - [ITEM] Created: NatalieRoomWindow (Switch) - Successfully created item
+2026-01-19 07:04:21,049 - INFO - [API] Created new item: BarLamp
+2026-01-19 07:04:21,049 - INFO - [ITEM] Created: BarLamp (Switch) - Successfully created item
+2026-01-19 07:04:21,051 - INFO - [API] Created new item: UpstairsBathroomMotionTimer
+2026-01-19 07:04:21,051 - INFO - [ITEM] Created: UpstairsBathroomMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:21,053 - INFO - [API] Created new item: BackBarAccent
+2026-01-19 07:04:21,053 - INFO - [ITEM] Created: BackBarAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,055 - INFO - [API] Created new item: UtilityOverhead
+2026-01-19 07:04:21,055 - INFO - [ITEM] Created: UtilityOverhead (Switch) - Successfully created item
+2026-01-19 07:04:21,057 - INFO - [API] Created new item: Overhead
+2026-01-19 07:04:21,057 - INFO - [ITEM] Created: Overhead (Switch) - Successfully created item
+2026-01-19 07:04:21,059 - INFO - [API] Created new item: PoopClosetFanTimer
+2026-01-19 07:04:21,060 - INFO - [ITEM] Created: PoopClosetFanTimer (Switch) - Successfully created item
+2026-01-19 07:04:21,061 - INFO - [API] Created new item: Upstairs
+2026-01-19 07:04:21,062 - INFO - [ITEM] Created: Upstairs (Switch) - Successfully created item
+2026-01-19 07:04:21,063 - INFO - [API] Created new item: SmartMasterBathroom
+2026-01-19 07:04:21,064 - INFO - [ITEM] Created: SmartMasterBathroom (Switch) - Successfully created item
+2026-01-19 07:04:21,065 - INFO - [API] Created new item: PoopCloset
+2026-01-19 07:04:21,066 - INFO - [ITEM] Created: PoopCloset (Switch) - Successfully created item
+2026-01-19 07:04:21,068 - INFO - [API] Created new item: LivingRoomAccent
+2026-01-19 07:04:21,068 - INFO - [ITEM] Created: LivingRoomAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,070 - INFO - [API] Created new item: GuestFan
+2026-01-19 07:04:21,071 - INFO - [ITEM] Created: GuestFan (Switch) - Successfully created item
+2026-01-19 07:04:21,073 - INFO - [API] Created new item: SmartNatalieBedroom
+2026-01-19 07:04:21,073 - INFO - [ITEM] Created: SmartNatalieBedroom (Switch) - Successfully created item
+2026-01-19 07:04:21,075 - INFO - [API] Created new item: EntryWayAccent
+2026-01-19 07:04:21,075 - INFO - [ITEM] Created: EntryWayAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,077 - INFO - [API] Created new item: PoopClosetFan
+2026-01-19 07:04:21,077 - INFO - [ITEM] Created: PoopClosetFan (Switch) - Successfully created item
+2026-01-19 07:04:21,079 - INFO - [API] Created new item: IsLateNight
+2026-01-19 07:04:21,079 - INFO - [ITEM] Created: IsLateNight (Switch) - Successfully created item
+2026-01-19 07:04:21,080 - INFO - [API] Created new item: BackBar
+2026-01-19 07:04:21,081 - INFO - [ITEM] Created: BackBar (Switch) - Successfully created item
+2026-01-19 07:04:21,082 - INFO - [API] Created new item: SmartDiningRoom
+2026-01-19 07:04:21,083 - INFO - [ITEM] Created: SmartDiningRoom (Switch) - Successfully created item
+2026-01-19 07:04:21,084 - INFO - [API] Created new item: MasterBedroomOverhead
+2026-01-19 07:04:21,085 - INFO - [ITEM] Created: MasterBedroomOverhead (Switch) - Successfully created item
+2026-01-19 07:04:21,086 - INFO - [API] Created new item: DeaneLamp
+2026-01-19 07:04:21,087 - INFO - [ITEM] Created: DeaneLamp (Switch) - Successfully created item
+2026-01-19 07:04:21,088 - INFO - [API] Created new item: SmartMudRoom
+2026-01-19 07:04:21,089 - INFO - [ITEM] Created: SmartMudRoom (Switch) - Successfully created item
+2026-01-19 07:04:21,090 - INFO - [API] Created new item: ScreenOverhead
+2026-01-19 07:04:21,091 - INFO - [ITEM] Created: ScreenOverhead (Switch) - Successfully created item
+2026-01-19 07:04:21,092 - INFO - [API] Created new item: SunRoomCeilingFan
+2026-01-19 07:04:21,093 - INFO - [ITEM] Created: SunRoomCeilingFan (Switch) - Successfully created item
+2026-01-19 07:04:21,094 - INFO - [API] Created new item: GarageCenterLightHue
+2026-01-19 07:04:21,095 - INFO - [ITEM] Created: GarageCenterLightHue (Switch) - Successfully created item
+2026-01-19 07:04:21,097 - INFO - [API] Created new item: LaundryRoom
+2026-01-19 07:04:21,097 - INFO - [ITEM] Created: LaundryRoom (Number) - Successfully created item
+2026-01-19 07:04:21,100 - INFO - [API] Created new item: BarAccent
+2026-01-19 07:04:21,100 - INFO - [ITEM] Created: BarAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,102 - INFO - [API] Created new item: NorthAccent
+2026-01-19 07:04:21,102 - INFO - [ITEM] Created: NorthAccent (Number) - Successfully created item
+2026-01-19 07:04:21,104 - INFO - [API] Created new item: DeanesAccent
+2026-01-19 07:04:21,105 - INFO - [ITEM] Created: DeanesAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,106 - INFO - [API] Created new item: MudStorageRoom
+2026-01-19 07:04:21,107 - INFO - [ITEM] Created: MudStorageRoom (Switch) - Successfully created item
+2026-01-19 07:04:21,108 - INFO - [API] Created new item: NatalieFan
+2026-01-19 07:04:21,109 - INFO - [ITEM] Created: NatalieFan (Switch) - Successfully created item
+2026-01-19 07:04:21,111 - INFO - [API] Created new item: MaureensOverheadAccent
+2026-01-19 07:04:21,111 - INFO - [ITEM] Created: MaureensOverheadAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,113 - INFO - [API] Created new item: FrontPorchLights
+2026-01-19 07:04:21,113 - INFO - [ITEM] Created: FrontPorchLights (Switch) - Successfully created item
+2026-01-19 07:04:21,114 - INFO - [API] Created new item: MasterBathroomMotionFanTimer
+2026-01-19 07:04:21,115 - INFO - [ITEM] Created: MasterBathroomMotionFanTimer (Switch) - Successfully created item
+2026-01-19 07:04:21,116 - INFO - [API] Created new item: WinterMorningOn
+2026-01-19 07:04:21,117 - INFO - [ITEM] Created: WinterMorningOn (Switch) - Successfully created item
+2026-01-19 07:04:21,118 - INFO - [API] Created new item: MasterBathroomMotionTimer
+2026-01-19 07:04:21,119 - INFO - [ITEM] Created: MasterBathroomMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:21,120 - INFO - [API] Created new item: MasterBathroom
+2026-01-19 07:04:21,121 - INFO - [ITEM] Created: MasterBathroom (Switch) - Successfully created item
+2026-01-19 07:04:21,123 - INFO - [API] Created new item: GuestBathroomAccent
+2026-01-19 07:04:21,123 - INFO - [ITEM] Created: GuestBathroomAccent (Number) - Successfully created item
+2026-01-19 07:04:21,125 - INFO - [API] Created new item: FloodSensor
+2026-01-19 07:04:21,125 - INFO - [ITEM] Created: FloodSensor (Switch) - Successfully created item
+2026-01-19 07:04:21,127 - INFO - [API] Created new item: ChristmasLights
+2026-01-19 07:04:21,127 - INFO - [ITEM] Created: ChristmasLights (Switch) - Successfully created item
+2026-01-19 07:04:21,129 - INFO - [API] Created new item: BasementBathroomMotionTimer
+2026-01-19 07:04:21,129 - INFO - [ITEM] Created: BasementBathroomMotionTimer (Switch) - Successfully created item
+2026-01-19 07:04:21,131 - INFO - [API] Created new item: MasterBathFan
+2026-01-19 07:04:21,132 - INFO - [ITEM] Created: MasterBathFan (Switch) - Successfully created item
+2026-01-19 07:04:21,133 - INFO - [API] Created new item: GuestBathroomMotionSensor
+2026-01-19 07:04:21,134 - INFO - [ITEM] Created: GuestBathroomMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:21,135 - INFO - [API] Created new item: ArtAccent
+2026-01-19 07:04:21,136 - INFO - [ITEM] Created: ArtAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,137 - INFO - [API] Created new item: MattsBedside
+2026-01-19 07:04:21,137 - INFO - [ITEM] Created: MattsBedside (Number) - Successfully created item
+2026-01-19 07:04:21,139 - INFO - [API] Created new item: SouthAccent
+2026-01-19 07:04:21,140 - INFO - [ITEM] Created: SouthAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,141 - INFO - [API] Created new item: NatalieReadingLamp
+2026-01-19 07:04:21,141 - INFO - [ITEM] Created: NatalieReadingLamp (Switch) - Successfully created item
+2026-01-19 07:04:21,143 - INFO - [API] Created new item: vSunrise_Time
+2026-01-19 07:04:21,143 - INFO - [ITEM] Created: vSunrise_Time (DateTime) - Successfully created item
+2026-01-19 07:04:21,145 - INFO - [API] Created new item: MaureensBedside
+2026-01-19 07:04:21,145 - INFO - [ITEM] Created: MaureensBedside (Switch) - Successfully created item
+2026-01-19 07:04:21,147 - INFO - [API] Created new item: UnderCabinets
+2026-01-19 07:04:21,147 - INFO - [ITEM] Created: UnderCabinets (Switch) - Successfully created item
+2026-01-19 07:04:21,149 - INFO - [API] Created new item: MasterBathShower
+2026-01-19 07:04:21,149 - INFO - [ITEM] Created: MasterBathShower (Switch) - Successfully created item
+2026-01-19 07:04:21,151 - INFO - [API] Created new item: GarageLightsWrapper
+2026-01-19 07:04:21,151 - INFO - [ITEM] Created: GarageLightsWrapper (Switch) - Successfully created item
+2026-01-19 07:04:21,153 - INFO - [API] Created new item: GuestBathroom
+2026-01-19 07:04:21,153 - INFO - [ITEM] Created: GuestBathroom (Switch) - Successfully created item
+2026-01-19 07:04:21,155 - INFO - [API] Created new item: MattsOverheadAccent
+2026-01-19 07:04:21,155 - INFO - [ITEM] Created: MattsOverheadAccent (Switch) - Successfully created item
+2026-01-19 07:04:21,157 - INFO - [API] Created new item: SmartUpstairsBathroom
+2026-01-19 07:04:21,157 - INFO - [ITEM] Created: SmartUpstairsBathroom (Switch) - Successfully created item
+2026-01-19 07:04:21,159 - INFO - [API] Created new item: PlayroomMotionSensor
+2026-01-19 07:04:21,159 - INFO - [ITEM] Created: PlayroomMotionSensor (Switch) - Successfully created item
+2026-01-19 07:04:21,160 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:04:21,163 - INFO - Found 4 unique binding(s) referenced in rules
+2026-01-19 07:04:21,163 - INFO -   - exec: Exec actions (executeCommandLine) (in 4 file(s))
+2026-01-19 07:04:21,163 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-19 07:04:21,163 - INFO -   - astro: Astro thing channels (in 2 file(s))
+2026-01-19 07:04:21,163 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-19 07:04:21,163 - INFO - 
+--- Installing Bindings ---
+2026-01-19 07:04:21,163 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 07:04:21,164 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 07:04:21,172 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-19 07:04:21,172 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-19 07:04:21,172 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-19 07:04:21,175 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-19 07:04:21,175 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-19 07:04:21,175 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-19 07:04:21,178 - INFO - [API] Successfully installed addon: binding-http
+2026-01-19 07:04:21,178 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-19 07:04:21,178 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-19 07:04:21,184 - INFO - 
+--- Creating 74 Rules ---
+2026-01-19 07:04:21,195 - INFO -   [API] Created new rule: SmartDiningRoom_Smart_Dining_Room_1
+2026-01-19 07:04:21,196 - INFO - [RULE] Created: SmartDiningRoom_Smart_Dining_Room_1 (Smart Dining Room) - Successfully created rule
+2026-01-19 07:04:21,203 - INFO -   [API] Created new rule: HomeOffice_Home_Office_On_1
+2026-01-19 07:04:21,203 - INFO - [RULE] Created: HomeOffice_Home_Office_On_1 (Home Office On) - Successfully created rule
+2026-01-19 07:04:21,209 - INFO -   [API] Created new rule: HomeOffice_Home_Office_Off_2
+2026-01-19 07:04:21,210 - INFO - [RULE] Created: HomeOffice_Home_Office_Off_2 (Home Office Off) - Successfully created rule
+2026-01-19 07:04:21,218 - INFO -   [API] Created new rule: HomeOffice_Home_Office_Cool_Down_66_3
+2026-01-19 07:04:21,219 - INFO - [RULE] Created: HomeOffice_Home_Office_Cool_Down_66_3 (Home Office Cool Down 66) - Successfully created rule
+2026-01-19 07:04:21,226 - INFO -   [API] Created new rule: HomeOffice_Home_Office_Cool_Down_45_4
+2026-01-19 07:04:21,226 - INFO - [RULE] Created: HomeOffice_Home_Office_Cool_Down_45_4 (Home Office Cool Down 45) - Successfully created rule
+2026-01-19 07:04:21,231 - INFO -   [API] Created new rule: SmartFrontPorch_Smart_Front_Porch_1
+2026-01-19 07:04:21,231 - INFO - [RULE] Created: SmartFrontPorch_Smart_Front_Porch_1 (Smart Front Porch) - Successfully created rule
+2026-01-19 07:04:21,235 - INFO -   [API] Created new rule: LitterRobot_LitterRobot_Cron_1
+2026-01-19 07:04:21,236 - INFO - [RULE] Created: LitterRobot_LitterRobot_Cron_1 (LitterRobot Cron) - Successfully created rule
+2026-01-19 07:04:21,239 - INFO -   [API] Created new rule: SmartBasementBathroom_Smart_Basement_Bathroom_1
+2026-01-19 07:04:21,239 - INFO - [RULE] Created: SmartBasementBathroom_Smart_Basement_Bathroom_1 (Smart Basement Bathroom) - Successfully created rule
+2026-01-19 07:04:21,242 - INFO -   [API] Created new rule: BasementMotion_Basement_Motion_ON_1
+2026-01-19 07:04:21,242 - INFO - [RULE] Created: BasementMotion_Basement_Motion_ON_1 (Basement Motion ON) - Successfully created rule
+2026-01-19 07:04:21,245 - INFO -   [API] Created new rule: BasementMotion_Basement_Motion_OFF_2
+2026-01-19 07:04:21,245 - INFO - [RULE] Created: BasementMotion_Basement_Motion_OFF_2 (Basement Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,248 - INFO -   [API] Created new rule: BasementMotion_Basement_Motion_Timer_OFF_3
+2026-01-19 07:04:21,249 - INFO - [RULE] Created: BasementMotion_Basement_Motion_Timer_OFF_3 (Basement Motion Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,251 - INFO -   [API] Created new rule: Morning_Morning_On_Rule_1
+2026-01-19 07:04:21,251 - INFO - [RULE] Created: Morning_Morning_On_Rule_1 (Morning On Rule) - Successfully created rule
+2026-01-19 07:04:21,253 - INFO -   [API] Created new rule: Morning_Morning_Fans_Off_Rule_2
+2026-01-19 07:04:21,254 - INFO - [RULE] Created: Morning_Morning_Fans_Off_Rule_2 (Morning Fans Off Rule) - Successfully created rule
+2026-01-19 07:04:21,257 - INFO -   [API] Created new rule: Morning_Morning_Off_3
+2026-01-19 07:04:21,258 - INFO - [RULE] Created: Morning_Morning_Off_3 (Morning Off) - Successfully created rule
+2026-01-19 07:04:21,261 - INFO -   [API] Created new rule: SmartMasterBathroom_Smart_Smart_Master_Bathroom_Rule_1
+2026-01-19 07:04:21,262 - INFO - [RULE] Created: SmartMasterBathroom_Smart_Smart_Master_Bathroom_Rule_1 (Smart Smart Master Bathroom Rule) - Successfully created rule
+2026-01-19 07:04:21,267 - INFO -   [API] Created new rule: GarageLightsWrapper_Garage_Lights_Wrapper_1
+2026-01-19 07:04:21,267 - INFO - [RULE] Created: GarageLightsWrapper_Garage_Lights_Wrapper_1 (Garage Lights Wrapper) - Successfully created rule
+2026-01-19 07:04:21,272 - INFO -   [API] Created new rule: SmartUtility_Smart_Utility_1
+2026-01-19 07:04:21,272 - INFO - [RULE] Created: SmartUtility_Smart_Utility_1 (Smart Utility) - Successfully created rule
+2026-01-19 07:04:21,276 - INFO -   [API] Created new rule: SmartSunRoom_Smart_Sun_Room_1
+2026-01-19 07:04:21,276 - INFO - [RULE] Created: SmartSunRoom_Smart_Sun_Room_1 (Smart Sun Room) - Successfully created rule
+2026-01-19 07:04:21,279 - INFO -   [API] Created new rule: SmartMargaretBedroom_Smart_Playroom_Rule_1
+2026-01-19 07:04:21,280 - INFO - [RULE] Created: SmartMargaretBedroom_Smart_Playroom_Rule_1 (Smart Playroom Rule) - Successfully created rule
+2026-01-19 07:04:21,282 - INFO -   [API] Created new rule: SmartGreatRoom_Smart_Great_Room_1
+2026-01-19 07:04:21,282 - INFO - [RULE] Created: SmartGreatRoom_Smart_Great_Room_1 (Smart Great Room) - Successfully created rule
+2026-01-19 07:04:21,285 - INFO -   [API] Created new rule: Climate_Morning_Heating_Rule_1
+2026-01-19 07:04:21,285 - INFO - [RULE] Created: Climate_Morning_Heating_Rule_1 (Morning Heating Rule) - Successfully created rule
+2026-01-19 07:04:21,288 - INFO -   [API] Created new rule: SmartGuestBathroom_Smart_Guest_Bathroom_1
+2026-01-19 07:04:21,288 - INFO - [RULE] Created: SmartGuestBathroom_Smart_Guest_Bathroom_1 (Smart Guest Bathroom) - Successfully created rule
+2026-01-19 07:04:21,291 - INFO -   [API] Created new rule: PoopClosetMotion_Poop_Closet_Motion_ON_1
+2026-01-19 07:04:21,291 - INFO - [RULE] Created: PoopClosetMotion_Poop_Closet_Motion_ON_1 (Poop Closet Motion ON) - Successfully created rule
+2026-01-19 07:04:21,293 - INFO -   [API] Created new rule: PoopClosetMotion_Poop_Closet_Motion_OFF_2
+2026-01-19 07:04:21,294 - INFO - [RULE] Created: PoopClosetMotion_Poop_Closet_Motion_OFF_2 (Poop Closet Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,297 - INFO -   [API] Created new rule: PoopClosetMotion_Poop_Closet_Motion_Timer_OFF_3
+2026-01-19 07:04:21,297 - INFO - [RULE] Created: PoopClosetMotion_Poop_Closet_Motion_Timer_OFF_3 (Poop Closet Motion Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,299 - INFO -   [API] Created new rule: PoopClosetMotion_Poop_Closet_Fan_Timer_OFF_4
+2026-01-19 07:04:21,299 - INFO - [RULE] Created: PoopClosetMotion_Poop_Closet_Fan_Timer_OFF_4 (Poop Closet Fan Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,302 - INFO -   [API] Created new rule: SmartKitchen_Smart_Kitchen_1
+2026-01-19 07:04:21,303 - INFO - [RULE] Created: SmartKitchen_Smart_Kitchen_1 (Smart Kitchen) - Successfully created rule
+2026-01-19 07:04:21,306 - INFO -   [API] Created new rule: DiningRoomMotion_Dining_Motion_ON_1
+2026-01-19 07:04:21,306 - INFO - [RULE] Created: DiningRoomMotion_Dining_Motion_ON_1 (Dining Motion ON) - Successfully created rule
+2026-01-19 07:04:21,308 - INFO -   [API] Created new rule: DiningRoomMotion_Dining_Motion_CLOSED_2
+2026-01-19 07:04:21,308 - INFO - [RULE] Created: DiningRoomMotion_Dining_Motion_CLOSED_2 (Dining Motion CLOSED) - Successfully created rule
+2026-01-19 07:04:21,311 - INFO -   [API] Created new rule: DiningRoomMotion_Dining_Motion_OFF_3
+2026-01-19 07:04:21,311 - INFO - [RULE] Created: DiningRoomMotion_Dining_Motion_OFF_3 (Dining Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,313 - INFO -   [API] Created new rule: FloodSensorAlert_Flood_Detected_1
+2026-01-19 07:04:21,314 - INFO - [RULE] Created: FloodSensorAlert_Flood_Detected_1 (Flood Detected) - Successfully created rule
+2026-01-19 07:04:21,316 - INFO -   [API] Created new rule: BasementBathroomMotion_Basement_Bathroom_Motion_ON_1
+2026-01-19 07:04:21,317 - INFO - [RULE] Created: BasementBathroomMotion_Basement_Bathroom_Motion_ON_1 (Basement Bathroom Motion ON) - Successfully created rule
+2026-01-19 07:04:21,320 - INFO -   [API] Created new rule: BasementBathroomMotion_Basement_Bathroom_Motion_OFF_2
+2026-01-19 07:04:21,320 - INFO - [RULE] Created: BasementBathroomMotion_Basement_Bathroom_Motion_OFF_2 (Basement Bathroom Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,323 - INFO -   [API] Created new rule: BasementBathroomMotion_Basement_Bathroom_Motion_Timer_OFF_3
+2026-01-19 07:04:21,323 - INFO - [RULE] Created: BasementBathroomMotion_Basement_Bathroom_Motion_Timer_OFF_3 (Basement Bathroom Motion Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,326 - INFO -   [API] Created new rule: MasterBathroomMotion_Master_Bathroom_Motion_ON_1
+2026-01-19 07:04:21,326 - INFO - [RULE] Created: MasterBathroomMotion_Master_Bathroom_Motion_ON_1 (Master Bathroom Motion ON) - Successfully created rule
+2026-01-19 07:04:21,328 - INFO -   [API] Created new rule: MasterBathroomMotion_Master_Bathroom_Motion_ON_II_2
+2026-01-19 07:04:21,328 - INFO - [RULE] Created: MasterBathroomMotion_Master_Bathroom_Motion_ON_II_2 (Master Bathroom Motion ON II) - Successfully created rule
+2026-01-19 07:04:21,331 - INFO -   [API] Created new rule: MasterBathroomMotion_Master_Bathroom_Motion_OFF_3
+2026-01-19 07:04:21,331 - INFO - [RULE] Created: MasterBathroomMotion_Master_Bathroom_Motion_OFF_3 (Master Bathroom Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,333 - INFO -   [API] Created new rule: MasterBathroomMotion_Master_Bathroom_Timer_OFF_4
+2026-01-19 07:04:21,333 - INFO - [RULE] Created: MasterBathroomMotion_Master_Bathroom_Timer_OFF_4 (Master Bathroom Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,335 - INFO -   [API] Created new rule: MasterBathroomMotion_Master_Bathroom_Fan_Timer_OFF_5
+2026-01-19 07:04:21,336 - INFO - [RULE] Created: MasterBathroomMotion_Master_Bathroom_Fan_Timer_OFF_5 (Master Bathroom Fan Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,338 - INFO -   [API] Created new rule: Evening_Evening_On_1
+2026-01-19 07:04:21,339 - INFO - [RULE] Created: Evening_Evening_On_1 (Evening On) - Successfully created rule
+2026-01-19 07:04:21,341 - INFO -   [API] Created new rule: Evening_Evening_Off_First_Call_2
+2026-01-19 07:04:21,341 - INFO - [RULE] Created: Evening_Evening_Off_First_Call_2 (Evening Off First Call) - Successfully created rule
+2026-01-19 07:04:21,343 - INFO -   [API] Created new rule: Evening_Evening_Off_Second_Call_3
+2026-01-19 07:04:21,343 - INFO - [RULE] Created: Evening_Evening_Off_Second_Call_3 (Evening Off Second Call) - Successfully created rule
+2026-01-19 07:04:21,345 - INFO -   [API] Created new rule: Startup_Startup_rule_1
+2026-01-19 07:04:21,346 - INFO - [RULE] Created: Startup_Startup_rule_1 (Startup rule) - Successfully created rule
+2026-01-19 07:04:21,348 - INFO -   [API] Created new rule: MasterClosetMotion_Master_Closet_Motion_ON_1
+2026-01-19 07:04:21,348 - INFO - [RULE] Created: MasterClosetMotion_Master_Closet_Motion_ON_1 (Master Closet Motion ON) - Successfully created rule
+2026-01-19 07:04:21,350 - INFO -   [API] Created new rule: MasterClosetMotion_Master_Closet_Motion_OFF_2
+2026-01-19 07:04:21,351 - INFO - [RULE] Created: MasterClosetMotion_Master_Closet_Motion_OFF_2 (Master Closet Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,355 - INFO -   [API] Created new rule: MasterClosetMotion_Basement_Motion_Timer_OFF_3
+2026-01-19 07:04:21,355 - INFO - [RULE] Created: MasterClosetMotion_Basement_Motion_Timer_OFF_3 (Basement Motion Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,358 - INFO -   [API] Created new rule: Bedtime_Deane_Bedtime_On_1
+2026-01-19 07:04:21,359 - INFO - [RULE] Created: Bedtime_Deane_Bedtime_On_1 (Deane Bedtime On) - Successfully created rule
+2026-01-19 07:04:21,370 - INFO -   [API] Created new rule: Bedtime_Nat_Bedtime_On_2
+2026-01-19 07:04:21,371 - INFO - [RULE] Created: Bedtime_Nat_Bedtime_On_2 (Nat Bedtime On) - Successfully created rule
+2026-01-19 07:04:21,374 - INFO -   [API] Created new rule: Bedtime_Bedtime_Off_3
+2026-01-19 07:04:21,380 - INFO - [RULE] Created: Bedtime_Bedtime_Off_3 (Bedtime Off) - Successfully created rule
+2026-01-19 07:04:21,383 - INFO -   [API] Created new rule: Bedtime_Nat_Reading_Light_Off_4
+2026-01-19 07:04:21,384 - INFO - [RULE] Created: Bedtime_Nat_Reading_Light_Off_4 (Nat Reading Light Off) - Successfully created rule
+2026-01-19 07:04:21,386 - INFO -   [API] Created new rule: Bedtime_Alexa_Off_5
+2026-01-19 07:04:21,386 - INFO - [RULE] Created: Bedtime_Alexa_Off_5 (Alexa Off) - Successfully created rule
+2026-01-19 07:04:21,388 - INFO -   [API] Created new rule: SmartMasterBedroom_Smart_Master_Bedroom_Rule_1
+2026-01-19 07:04:21,389 - INFO - [RULE] Created: SmartMasterBedroom_Smart_Master_Bedroom_Rule_1 (Smart Master Bedroom Rule) - Successfully created rule
+2026-01-19 07:04:21,391 - INFO -   [API] Created new rule: SmartLivingRoomRules_Smart_Living_Room_Rule_1
+2026-01-19 07:04:21,391 - INFO - [RULE] Created: SmartLivingRoomRules_Smart_Living_Room_Rule_1 (Smart Living Room Rule) - Successfully created rule
+2026-01-19 07:04:21,393 - INFO -   [API] Created new rule: authorize_Authorize_1
+2026-01-19 07:04:21,394 - INFO - [RULE] Created: authorize_Authorize_1 (Authorize) - Successfully created rule
+2026-01-19 07:04:21,396 - INFO -   [API] Created new rule: SmartUpstairsCommon_Smart_Upstairs_Common_1
+2026-01-19 07:04:21,396 - INFO - [RULE] Created: SmartUpstairsCommon_Smart_Upstairs_Common_1 (Smart Upstairs Common) - Successfully created rule
+2026-01-19 07:04:21,398 - INFO -   [API] Created new rule: UpstairsBathroomMotion_Upstairs_Bathroom_Motion_ON_1
+2026-01-19 07:04:21,399 - INFO - [RULE] Created: UpstairsBathroomMotion_Upstairs_Bathroom_Motion_ON_1 (Upstairs Bathroom Motion ON) - Successfully created rule
+2026-01-19 07:04:21,402 - INFO -   [API] Created new rule: UpstairsBathroomMotion_Upstairs_Bathroom_Motion_OFF_2
+2026-01-19 07:04:21,402 - INFO - [RULE] Created: UpstairsBathroomMotion_Upstairs_Bathroom_Motion_OFF_2 (Upstairs Bathroom Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,405 - INFO -   [API] Created new rule: UpstairsBathroomMotion_Upstairs_Bathroom_Timer_OFF_3
+2026-01-19 07:04:21,405 - INFO - [RULE] Created: UpstairsBathroomMotion_Upstairs_Bathroom_Timer_OFF_3 (Upstairs Bathroom Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,408 - INFO -   [API] Created new rule: SmartUpstairsBathroom_Smart_Upstairs_Bathroom_1
+2026-01-19 07:04:21,408 - INFO - [RULE] Created: SmartUpstairsBathroom_Smart_Upstairs_Bathroom_1 (Smart Upstairs Bathroom) - Successfully created rule
+2026-01-19 07:04:21,410 - INFO -   [API] Created new rule: GuestBathroomMotion_Guest_Bathroom_Motion_ON_1
+2026-01-19 07:04:21,410 - INFO - [RULE] Created: GuestBathroomMotion_Guest_Bathroom_Motion_ON_1 (Guest Bathroom Motion ON) - Successfully created rule
+2026-01-19 07:04:21,413 - INFO -   [API] Created new rule: GuestBathroomMotion_Guest_Bathroom_Motion_OFF_2
+2026-01-19 07:04:21,413 - INFO - [RULE] Created: GuestBathroomMotion_Guest_Bathroom_Motion_OFF_2 (Guest Bathroom Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,416 - INFO -   [API] Created new rule: GuestBathroomMotion_Guest_Bathroom_Motion_Timer_OFF_3
+2026-01-19 07:04:21,416 - INFO - [RULE] Created: GuestBathroomMotion_Guest_Bathroom_Motion_Timer_OFF_3 (Guest Bathroom Motion Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,418 - INFO -   [API] Created new rule: SmartBasement_Smart_Basement_1
+2026-01-19 07:04:21,418 - INFO - [RULE] Created: SmartBasement_Smart_Basement_1 (Smart Basement) - Successfully created rule
+2026-01-19 07:04:21,421 - INFO -   [API] Created new rule: SmartNatalieBedroom_Smart_Natalie_Room_Rule_1
+2026-01-19 07:04:21,422 - INFO - [RULE] Created: SmartNatalieBedroom_Smart_Natalie_Room_Rule_1 (Smart Natalie Room Rule) - Successfully created rule
+2026-01-19 07:04:21,424 - INFO -   [API] Created new rule: PlayroomMotion_Playroom_Motion_ON_1
+2026-01-19 07:04:21,424 - INFO - [RULE] Created: PlayroomMotion_Playroom_Motion_ON_1 (Playroom Motion ON) - Successfully created rule
+2026-01-19 07:04:21,427 - INFO -   [API] Created new rule: PlayroomMotion_Playroom_Motion_OFF_2
+2026-01-19 07:04:21,427 - INFO - [RULE] Created: PlayroomMotion_Playroom_Motion_OFF_2 (Playroom Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,429 - INFO -   [API] Created new rule: PlayroomMotion_Playroom_Motion_Timer_OFF_3
+2026-01-19 07:04:21,429 - INFO - [RULE] Created: PlayroomMotion_Playroom_Motion_Timer_OFF_3 (Playroom Motion Timer OFF) - Successfully created rule
+2026-01-19 07:04:21,432 - INFO -   [API] Created new rule: MudRoomMotion_Mud_Motion_ON_1
+2026-01-19 07:04:21,432 - INFO - [RULE] Created: MudRoomMotion_Mud_Motion_ON_1 (Mud Motion ON) - Successfully created rule
+2026-01-19 07:04:21,434 - INFO -   [API] Created new rule: MudRoomMotion_Mud_Motion_OFF_2
+2026-01-19 07:04:21,435 - INFO - [RULE] Created: MudRoomMotion_Mud_Motion_OFF_2 (Mud Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,437 - INFO -   [API] Created new rule: MudRoomMotion_Mud_Motion_OFF_3
+2026-01-19 07:04:21,437 - INFO - [RULE] Created: MudRoomMotion_Mud_Motion_OFF_3 (Mud Motion OFF) - Successfully created rule
+2026-01-19 07:04:21,439 - INFO -   [API] Created new rule: EveningLate_Evening_Late_1
+2026-01-19 07:04:21,439 - INFO - [RULE] Created: EveningLate_Evening_Late_1 (Evening Late) - Successfully created rule
+2026-01-19 07:04:21,441 - INFO -   [API] Created new rule: SmartMudRoom_Smart_MudRoom_1
+2026-01-19 07:04:21,442 - INFO - [RULE] Created: SmartMudRoom_Smart_MudRoom_1 (Smart MudRoom) - Successfully created rule
+2026-01-19 07:04:21,444 - INFO -   [API] Created new rule: SmartDeaneBedroomRules_Smart_Deane_Room_Rule_1
+2026-01-19 07:04:21,444 - INFO - [RULE] Created: SmartDeaneBedroomRules_Smart_Deane_Room_Rule_1 (Smart Deane Room Rule) - Successfully created rule
+2026-01-19 07:04:21,446 - INFO -   [API] Created new rule: SmartGarage_Smart_Garage_1
+2026-01-19 07:04:21,446 - INFO - [RULE] Created: SmartGarage_Smart_Garage_1 (Smart Garage) - Successfully created rule
+2026-01-19 07:04:21,446 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:04:21,446 - INFO - Execution completed at 2026-01-19 07:04:21.446913
+2026-01-19 07:04:21,447 - INFO - Total duration: 16.14 seconds
+2026-01-19 07:04:21,447 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:04:21,447 - INFO - Items Created: 145
+2026-01-19 07:04:21,447 - INFO - Items Updated: 0
+2026-01-19 07:04:21,447 - INFO - Rules Created: 74
+2026-01-19 07:04:21,447 - INFO - Rules Skipped: 0
+2026-01-19 07:04:21,447 - INFO - Bindings Installed: 3
+2026-01-19 07:04:21,447 - INFO - Bindings Failed: 0
+2026-01-19 07:04:21,447 - INFO - Bindings Not Installable: 1
+2026-01-19 07:04:21,447 - INFO - Errors: 1
+2026-01-19 07:04:21,447 - INFO - Success Rate: 99.55%
+2026-01-19 07:04:21,447 - INFO - 
+All logs saved to: shared_data/20260119_070405_regex_resources
+2026-01-19 07:04:21,448 - INFO - Created completion marker: shared_data/20260119_070405_regex_resources/complete.txt

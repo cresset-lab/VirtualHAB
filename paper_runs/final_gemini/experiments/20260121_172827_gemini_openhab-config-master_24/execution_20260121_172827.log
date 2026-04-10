@@ -1,0 +1,139 @@
+2026-01-21 17:28:27,838 - INFO - Execution started at 2026-01-21 17:28:27.838408
+2026-01-21 17:28:27,838 - INFO - Output directory: shared_data/20260121_172827_gemini_openhab-config-master_24
+2026-01-21 17:28:27,838 - INFO - Output directory: shared_data/20260121_172827_gemini_openhab-config-master_24
+2026-01-21 17:28:27,839 - INFO - === Experiment Configuration ===
+2026-01-21 17:28:27,839 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:28:27,839 - INFO - USE_GEMINI: True
+2026-01-21 17:28:27,840 - INFO - ================================
+2026-01-21 17:28:27,840 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:28:27,840 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:28:27,844 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:28:30,847 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:28:33,852 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:28:36,922 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:28:39,941 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:28:42,970 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:28:42,970 - INFO - Fetched - 21 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:28:42,971 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:28:42,971 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:28:42,971 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:28:42,971 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:28:42,978 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:28:42,978 - INFO - [WARN] No filter specified. Deleting all 18 rules.
+2026-01-21 17:28:42,981 - INFO -   [DELETED] Rule: heizung-raeume_System_started__Heizung_1
+2026-01-21 17:28:42,985 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:28:42,988 - INFO -   [DELETED] Rule: heizung_fenstersensor_Offenes_Fenster_deaktiviert_Heizung_1
+2026-01-21 17:28:42,991 - INFO -   [DELETED] Rule: heizung-modus_Wochenendtrip_Ende_Montag_1300_Uhr_4
+2026-01-21 17:28:42,994 - INFO -   [DELETED] Rule: heizung-modus_1700_Uhr_anheizen_Feierabend_8
+2026-01-21 17:28:42,997 - INFO -   [DELETED] Rule: heizung-modus_Heizmodus_umschalten_und_Stellglieder_setzen_2
+2026-01-21 17:28:43,000 - INFO -   [DELETED] Rule: heizung-modus_645_Uhr_Wochentag_Bad_14
+2026-01-21 17:28:43,002 - INFO -   [DELETED] Rule: heizung-modus_Party_Modus_Ende_200_Uhr_3
+2026-01-21 17:28:43,004 - INFO -   [DELETED] Rule: heizung-modus_Ferien_anheizen_1130_Uhr_5
+2026-01-21 17:28:43,007 - INFO -   [DELETED] Rule: heizung-modus_1830_Uhr_anheizen_Donnerstag_12
+2026-01-21 17:28:43,011 - INFO -   [DELETED] Rule: heizung-modus_1700_Uhr_anheizen_Montag_9
+2026-01-21 17:28:43,014 - INFO -   [DELETED] Rule: heizung-modus_2300_Uhr_6
+2026-01-21 17:28:43,017 - INFO -   [DELETED] Rule: heizung-modus_530_Uhr_Wochentag_Bad_13
+2026-01-21 17:28:43,019 - INFO -   [DELETED] Rule: heizung-modus_System_started_1
+2026-01-21 17:28:43,022 - INFO -   [DELETED] Rule: heizung-modus_1000_Uhr_Wochenende_7
+2026-01-21 17:28:43,025 - INFO -   [DELETED] Rule: heizung-modus_Dienstag_anheizen_1000_Uhr_10
+2026-01-21 17:28:43,027 - INFO -   [DELETED] Rule: heizung_fenstersensor_Fenster_wird_geschlossen__Heizung_aktiviert_2
+2026-01-21 17:28:43,030 - INFO -   [DELETED] Rule: heizung-modus_1200_Uhr_anheizen_Mittwoch_11
+2026-01-21 17:28:43,030 - INFO - Deleted 17 rules, failed 1.
+2026-01-21 17:28:43,030 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:28:43,030 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:28:43,034 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:28:43,037 - INFO - [WARN] No filter specified. Deleting all 21 items.
+2026-01-21 17:28:43,040 - INFO -   [DELETED] Item: BD_Heizung_PresetTemp
+2026-01-21 17:28:43,043 - INFO -   [DELETED] Item: Heating_TargetPresets
+2026-01-21 17:28:43,045 - INFO -   [DELETED] Item: WZ_Heizung_Manu
+2026-01-21 17:28:43,048 - INFO -   [DELETED] Item: BR_Heizung_PresetTemp
+2026-01-21 17:28:43,050 - INFO -   [DELETED] Item: WZ_Heizung_Fault
+2026-01-21 17:28:43,052 - INFO -   [DELETED] Item: Whg_Heating_UpdateHeater
+2026-01-21 17:28:43,054 - INFO -   [DELETED] Item: BR_Heizung_Manu
+2026-01-21 17:28:43,056 - INFO -   [DELETED] Item: KU_Heizung_PresetTemp
+2026-01-21 17:28:43,058 - INFO -   [DELETED] Item: WZ_Heizung_PresetTemp
+2026-01-21 17:28:43,060 - INFO -   [DELETED] Item: BR_Heizung_Fault
+2026-01-21 17:28:43,062 - INFO -   [DELETED] Item: BD_Fenster_State
+2026-01-21 17:28:43,063 - INFO -   [DELETED] Item: FG_Heizung_Fault
+2026-01-21 17:28:43,067 - INFO -   [DELETED] Item: BR_Heizung_Preset
+2026-01-21 17:28:43,069 - INFO -   [DELETED] Item: SZ_Heizung_PresetTemp
+2026-01-21 17:28:43,071 - INFO -   [DELETED] Item: FK_Heizung_PresetTemp
+2026-01-21 17:28:43,073 - INFO -   [DELETED] Item: BD_Heizung_Manu
+2026-01-21 17:28:43,075 - INFO -   [DELETED] Item: BD_Heizung_Fault
+2026-01-21 17:28:43,077 - INFO -   [DELETED] Item: SLZ_Heizung_Fault
+2026-01-21 17:28:43,079 - INFO -   [DELETED] Item: SLZ_Heizung_Manu
+2026-01-21 17:28:43,080 - INFO -   [DELETED] Item: Whg_Heating_Mode
+2026-01-21 17:28:43,082 - INFO -   [DELETED] Item: FG_Heizung_Manu
+2026-01-21 17:28:43,082 - INFO - Deleted 21 items, failed 0.
+2026-01-21 17:28:43,082 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:28:43,083 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 17:28:43,083 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 17:28:45,442 - INFO - [Extraction Complete] Found 11 items
+2026-01-21 17:28:45,443 - INFO - 
+--- Creating 11 Items ---
+2026-01-21 17:28:45,457 - INFO - [API] Created new item: Arduino
+2026-01-21 17:28:45,458 - INFO - [ITEM] Created: Arduino (String) - Successfully created item
+2026-01-21 17:28:45,464 - INFO - [API] Created new item: MySensors_BEDROOM_Last_Update
+2026-01-21 17:28:45,465 - INFO - [ITEM] Created: MySensors_BEDROOM_Last_Update (String) - Successfully created item
+2026-01-21 17:28:45,468 - INFO - [API] Created new item: MySensors_KITCHEN_Last_Update
+2026-01-21 17:28:45,469 - INFO - [ITEM] Created: MySensors_KITCHEN_Last_Update (String) - Successfully created item
+2026-01-21 17:28:45,473 - INFO - [API] Created new item: MySensors_CHILDRENROOM_Last_Update
+2026-01-21 17:28:45,473 - INFO - [ITEM] Created: MySensors_CHILDRENROOM_Last_Update (String) - Successfully created item
+2026-01-21 17:28:45,476 - INFO - [API] Created new item: MySensors_LIVINGROOM_Last_Update
+2026-01-21 17:28:45,476 - INFO - [ITEM] Created: MySensors_LIVINGROOM_Last_Update (String) - Successfully created item
+2026-01-21 17:28:45,479 - INFO - [API] Created new item: Light_loznice_led
+2026-01-21 17:28:45,480 - INFO - [ITEM] Created: Light_loznice_led (Switch) - Successfully created item
+2026-01-21 17:28:45,482 - INFO - [API] Created new item: Light_obyvak_led
+2026-01-21 17:28:45,483 - INFO - [ITEM] Created: Light_obyvak_led (Dimmer) - Successfully created item
+2026-01-21 17:28:45,485 - INFO - [API] Created new item: Dimmer_detsky_lamp
+2026-01-21 17:28:45,486 - INFO - [ITEM] Created: Dimmer_detsky_lamp (Dimmer) - Successfully created item
+2026-01-21 17:28:45,489 - INFO - [API] Created new item: Light_detsky_stul
+2026-01-21 17:28:45,489 - INFO - [ITEM] Created: Light_detsky_stul (Switch) - Successfully created item
+2026-01-21 17:28:45,492 - INFO - [API] Created new item: Light_detsky_led
+2026-01-21 17:28:45,492 - INFO - [ITEM] Created: Light_detsky_led (Switch) - Successfully created item
+2026-01-21 17:28:45,494 - INFO - [API] Created new item: Color_rgb_code
+2026-01-21 17:28:45,494 - INFO - [ITEM] Created: Color_rgb_code (Number) - Successfully created item
+2026-01-21 17:28:45,494 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:28:45,495 - INFO - No bindings found in rules dataset
+2026-01-21 17:28:45,495 - INFO - 
+--- Creating 7 Rules ---
+2026-01-21 17:28:45,499 - INFO -   [API] Created new rule: arduino_Arduino_sends_to_Openhab_1
+2026-01-21 17:28:45,500 - INFO - [RULE] Created: arduino_Arduino_sends_to_Openhab_1 (Arduino sends to Openhab) - Successfully created rule
+2026-01-21 17:28:45,502 - INFO -   [API] Created new rule: arduino_Light_loznice_led_Switch_Rule_2
+2026-01-21 17:28:45,503 - INFO - [RULE] Created: arduino_Light_loznice_led_Switch_Rule_2 (Light_loznice_led Switch Rule) - Successfully created rule
+2026-01-21 17:28:45,505 - INFO -   [API] Created new rule: arduino_Light_obyvak_led_Dimmer_Rule_3
+2026-01-21 17:28:45,506 - INFO - [RULE] Created: arduino_Light_obyvak_led_Dimmer_Rule_3 (Light_obyvak_led Dimmer Rule) - Successfully created rule
+2026-01-21 17:28:45,508 - INFO -   [API] Created new rule: arduino_Dimmer_detsky_lamp_Dimmer_Rule_4
+2026-01-21 17:28:45,508 - INFO - [RULE] Created: arduino_Dimmer_detsky_lamp_Dimmer_Rule_4 (Dimmer_detsky_lamp Dimmer Rule) - Successfully created rule
+2026-01-21 17:28:45,511 - INFO -   [API] Created new rule: arduino_Light_detsky_stul_Switch_Rule_5
+2026-01-21 17:28:45,511 - INFO - [RULE] Created: arduino_Light_detsky_stul_Switch_Rule_5 (Light_detsky_stul Switch Rule) - Successfully created rule
+2026-01-21 17:28:45,514 - INFO -   [API] Created new rule: arduino_Light_detsky_led_Switch_Rule_6
+2026-01-21 17:28:45,514 - INFO - [RULE] Created: arduino_Light_detsky_led_Switch_Rule_6 (Light_detsky_led Switch Rule) - Successfully created rule
+2026-01-21 17:28:45,517 - INFO -   [API] Created new rule: arduino_TEST_Color_Rule_7
+2026-01-21 17:28:45,517 - INFO - [RULE] Created: arduino_TEST_Color_Rule_7 (TEST Color Rule) - Successfully created rule
+2026-01-21 17:28:45,517 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:28:45,517 - INFO - Execution completed at 2026-01-21 17:28:45.517850
+2026-01-21 17:28:45,517 - INFO - Total duration: 17.68 seconds
+2026-01-21 17:28:45,518 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:28:45,518 - INFO - Items Created: 11
+2026-01-21 17:28:45,518 - INFO - Items Updated: 0
+2026-01-21 17:28:45,518 - INFO - Rules Created: 7
+2026-01-21 17:28:45,518 - INFO - Rules Skipped: 0
+2026-01-21 17:28:45,518 - INFO - Bindings Installed: 0
+2026-01-21 17:28:45,518 - INFO - Bindings Failed: 0
+2026-01-21 17:28:45,518 - INFO - Bindings Not Installable: 0
+2026-01-21 17:28:45,518 - INFO - Errors: 1
+2026-01-21 17:28:45,518 - INFO - Success Rate: 94.44%
+2026-01-21 17:28:45,518 - INFO - 
+All logs saved to: shared_data/20260121_172827_gemini_openhab-config-master_24
+2026-01-21 17:28:45,519 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_172827_gemini_openhab-config-master_24/complete.txt

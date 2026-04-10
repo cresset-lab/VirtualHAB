@@ -1,0 +1,165 @@
+2026-01-19 07:02:04,790 - INFO - Execution started at 2026-01-19 07:02:04.790703
+2026-01-19 07:02:04,790 - INFO - Output directory: shared_data/20260119_070204_regex_openhab_config-master_4
+2026-01-19 07:02:04,791 - INFO - Output directory: shared_data/20260119_070204_regex_openhab_config-master_4
+2026-01-19 07:02:04,791 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:02:04,791 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:02:04,794 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:02:07,798 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:02:10,875 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:02:13,981 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:02:17,011 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:02:17,011 - INFO - Fetched - 6 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:02:17,011 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:02:17,011 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:02:17,011 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:02:17,011 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:02:17,025 - INFO - [API] Fetched all rules successfully.
+2026-01-19 07:02:17,025 - INFO - [WARN] No filter specified. Deleting all 8 rules.
+2026-01-19 07:02:17,031 - INFO -   [DELETED] Rule: nightlight_Light_OFF_at_DAY_3
+2026-01-19 07:02:17,039 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 07:02:17,043 - INFO -   [DELETED] Rule: nightlight_Light_OFF_at_BED_unless_motion_detected_2
+2026-01-19 07:02:17,046 - INFO -   [DELETED] Rule: front_motion_Motion_detect_front_ON_if_not_DAY_1
+2026-01-19 07:02:17,049 - INFO -   [DELETED] Rule: front_motion_Motion_detect_front_OFF_during_DAY_or_BED_2
+2026-01-19 07:02:17,052 - INFO -   [DELETED] Rule: timeofday_Calculate_time_of_day_state_1
+2026-01-19 07:02:17,054 - INFO -   [DELETED] Rule: wemos_Set_Light_RGB_Color_value_1
+2026-01-19 07:02:17,057 - INFO -   [DELETED] Rule: nightlight_Light_ON_at_dark_1
+2026-01-19 07:02:17,057 - INFO - Deleted 7 rules, failed 1.
+2026-01-19 07:02:17,057 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:02:17,057 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:02:17,060 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:02:17,060 - INFO - [WARN] No filter specified. Deleting all 6 items.
+2026-01-19 07:02:17,063 - INFO -   [DELETED] Item: vTimeOfDay
+2026-01-19 07:02:17,065 - INFO -   [DELETED] Item: vBed_Time
+2026-01-19 07:02:17,067 - INFO -   [DELETED] Item: vEvening_Time
+2026-01-19 07:02:17,069 - INFO -   [DELETED] Item: WemosLightColorRGBString
+2026-01-19 07:02:17,071 - INFO -   [DELETED] Item: vSunset_Time
+2026-01-19 07:02:17,074 - INFO -   [DELETED] Item: WemosLightRGBColor
+2026-01-19 07:02:17,074 - INFO - Deleted 6 items, failed 0.
+2026-01-19 07:02:17,074 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:02:17,077 - INFO - 
+--- Creating 30 Items ---
+2026-01-19 07:02:17,087 - INFO - [API] Created new item: gNetStateProxyI
+2026-01-19 07:02:17,087 - INFO - [ITEM] Created: gNetStateProxyI (Group) - Successfully created item
+2026-01-19 07:02:17,090 - INFO - [API] Created new item: gNetStateProxyM
+2026-01-19 07:02:17,091 - INFO - [ITEM] Created: gNetStateProxyM (Group) - Successfully created item
+2026-01-19 07:02:17,093 - INFO - [API] Created new item: GasHeater
+2026-01-19 07:02:17,093 - INFO - [ITEM] Created: GasHeater (Switch) - Successfully created item
+2026-01-19 07:02:17,096 - INFO - [API] Created new item: meter_Gas_perDayUsage
+2026-01-19 07:02:17,096 - INFO - [ITEM] Created: meter_Gas_perDayUsage (Number) - Successfully created item
+2026-01-19 07:02:17,099 - INFO - [API] Created new item: TemperatureWidget
+2026-01-19 07:02:17,100 - INFO - [ITEM] Created: TemperatureWidget (String) - Successfully created item
+2026-01-19 07:02:17,107 - INFO - [API] Created new item: DoorLastOpen
+2026-01-19 07:02:17,108 - INFO - [ITEM] Created: DoorLastOpen (DateTime) - Successfully created item
+2026-01-19 07:02:17,119 - INFO - [API] Created new item: VoiceCommand
+2026-01-19 07:02:17,120 - INFO - [ITEM] Created: VoiceCommand (Number) - Successfully created item
+2026-01-19 07:02:17,125 - INFO - [API] Created new item: Settings_EnableGasHeater
+2026-01-19 07:02:17,126 - INFO - [ITEM] Created: Settings_EnableGasHeater (Switch) - Successfully created item
+2026-01-19 07:02:17,134 - INFO - [API] Created new item: meter_Gas_counter
+2026-01-19 07:02:17,135 - INFO - [ITEM] Created: meter_Gas_counter (Number) - Successfully created item
+2026-01-19 07:02:17,142 - INFO - [API] Created new item: meter_Gas_perBeforeYesterdayUsage
+2026-01-19 07:02:17,143 - INFO - [ITEM] Created: meter_Gas_perBeforeYesterdayUsage (Switch) - Successfully created item
+2026-01-19 07:02:17,155 - INFO - [API] Created new item: meter_Gas_perYesterday
+2026-01-19 07:02:17,156 - INFO - [ITEM] Created: meter_Gas_perYesterday (Number) - Successfully created item
+2026-01-19 07:02:17,165 - INFO - [API] Created new item: netStateProxy_Door
+2026-01-19 07:02:17,166 - INFO - [ITEM] Created: netStateProxy_Door (Contact) - Successfully created item
+2026-01-19 07:02:17,175 - INFO - [API] Created new item: meter_Gas_perMinute
+2026-01-19 07:02:17,176 - INFO - [ITEM] Created: meter_Gas_perMinute (Switch) - Successfully created item
+2026-01-19 07:02:17,184 - INFO - [API] Created new item: presence_I
+2026-01-19 07:02:17,185 - INFO - [ITEM] Created: presence_I (Switch) - Successfully created item
+2026-01-19 07:02:17,194 - INFO - [API] Created new item: DoorLastClosed
+2026-01-19 07:02:17,195 - INFO - [ITEM] Created: DoorLastClosed (Contact) - Successfully created item
+2026-01-19 07:02:17,202 - INFO - [API] Created new item: CurrentDate
+2026-01-19 07:02:17,202 - INFO - [ITEM] Created: CurrentDate (Switch) - Successfully created item
+2026-01-19 07:02:17,212 - INFO - [API] Created new item: Light_Bedroom_lamp
+2026-01-19 07:02:17,215 - INFO - [ITEM] Created: Light_Bedroom_lamp (Switch) - Successfully created item
+2026-01-19 07:02:17,221 - INFO - [API] Created new item: meter_Gas
+2026-01-19 07:02:17,222 - INFO - [ITEM] Created: meter_Gas (Switch) - Successfully created item
+2026-01-19 07:02:17,226 - INFO - [API] Created new item: meter_Gas_perBeforeYesterday
+2026-01-19 07:02:17,226 - INFO - [ITEM] Created: meter_Gas_perBeforeYesterday (Switch) - Successfully created item
+2026-01-19 07:02:17,230 - INFO - [API] Created new item: meter_Gas_perYesterdayHistory
+2026-01-19 07:02:17,231 - INFO - [ITEM] Created: meter_Gas_perYesterdayHistory (Number) - Successfully created item
+2026-01-19 07:02:17,234 - INFO - [API] Created new item: meter_Gas_perDayUsageWidget
+2026-01-19 07:02:17,235 - INFO - [ITEM] Created: meter_Gas_perDayUsageWidget (String) - Successfully created item
+2026-01-19 07:02:17,238 - INFO - [API] Created new item: meter_Gas_perYesterdayUsage
+2026-01-19 07:02:17,238 - INFO - [ITEM] Created: meter_Gas_perYesterdayUsage (Number) - Successfully created item
+2026-01-19 07:02:17,241 - INFO - [API] Created new item: BedroomTemperature
+2026-01-19 07:02:17,241 - INFO - [ITEM] Created: BedroomTemperature (Number) - Successfully created item
+2026-01-19 07:02:17,245 - INFO - [API] Created new item: Door
+2026-01-19 07:02:17,245 - INFO - [ITEM] Created: Door (Contact) - Successfully created item
+2026-01-19 07:02:17,248 - INFO - [API] Created new item: presence_M
+2026-01-19 07:02:17,249 - INFO - [ITEM] Created: presence_M (Switch) - Successfully created item
+2026-01-19 07:02:17,252 - INFO - [API] Created new item: BedroomTemperatureSetpoint
+2026-01-19 07:02:17,252 - INFO - [ITEM] Created: BedroomTemperatureSetpoint (Number) - Successfully created item
+2026-01-19 07:02:17,255 - INFO - [API] Created new item: meter_Gas_perDay
+2026-01-19 07:02:17,256 - INFO - [ITEM] Created: meter_Gas_perDay (Number) - Successfully created item
+2026-01-19 07:02:17,259 - INFO - [API] Created new item: meter_Gas_perMinuteUsage
+2026-01-19 07:02:17,259 - INFO - [ITEM] Created: meter_Gas_perMinuteUsage (String) - Successfully created item
+2026-01-19 07:02:17,261 - INFO - [API] Created new item: meter_Gas_perHourUsage
+2026-01-19 07:02:17,262 - INFO - [ITEM] Created: meter_Gas_perHourUsage (String) - Successfully created item
+2026-01-19 07:02:17,265 - INFO - [API] Created new item: meter_Gas_perHour
+2026-01-19 07:02:17,265 - INFO - [ITEM] Created: meter_Gas_perHour (Number) - Successfully created item
+2026-01-19 07:02:17,266 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:02:17,266 - INFO - No bindings found in rules dataset
+2026-01-19 07:02:17,268 - INFO - 
+--- Creating 18 Rules ---
+2026-01-19 07:02:17,273 - INFO -   [API] Created new rule: climate_Gas_heater_settings_change_1
+2026-01-19 07:02:17,274 - INFO - [RULE] Created: climate_Gas_heater_settings_change_1 (Gas heater settings change) - Successfully created rule
+2026-01-19 07:02:17,277 - INFO -   [API] Created new rule: climate_Initialize_heating_states_2
+2026-01-19 07:02:17,278 - INFO - [RULE] Created: climate_Initialize_heating_states_2 (Initialize heating states) - Successfully created rule
+2026-01-19 07:02:17,281 - INFO -   [API] Created new rule: climate_Gas_heater_3
+2026-01-19 07:02:17,281 - INFO - [RULE] Created: climate_Gas_heater_3 (Gas heater) - Successfully created rule
+2026-01-19 07:02:17,283 - INFO -   [API] Created new rule: climate_Temperature_changed_4
+2026-01-19 07:02:17,284 - INFO - [RULE] Created: climate_Temperature_changed_4 (Temperature changed) - Successfully created rule
+2026-01-19 07:02:17,287 - INFO -   [API] Created new rule: lights_Voice_control_1
+2026-01-19 07:02:17,287 - INFO - [RULE] Created: lights_Voice_control_1 (Voice control) - Successfully created rule
+2026-01-19 07:02:17,291 - INFO -   [API] Created new rule: home_IPresence_1
+2026-01-19 07:02:17,292 - INFO - [RULE] Created: home_IPresence_1 (IPresence) - Successfully created rule
+2026-01-19 07:02:17,295 - INFO -   [API] Created new rule: home_MPresence_2
+2026-01-19 07:02:17,295 - INFO - [RULE] Created: home_MPresence_2 (MPresence) - Successfully created rule
+2026-01-19 07:02:17,298 - INFO -   [API] Created new rule: home_Good_Morning_3
+2026-01-19 07:02:17,298 - INFO - [RULE] Created: home_Good_Morning_3 (Good Morning) - Successfully created rule
+2026-01-19 07:02:17,301 - INFO -   [API] Created new rule: home_New_year_4
+2026-01-19 07:02:17,301 - INFO - [RULE] Created: home_New_year_4 (New year) - Successfully created rule
+2026-01-19 07:02:17,303 - INFO -   [API] Created new rule: home_Good_Night_5
+2026-01-19 07:02:17,304 - INFO - [RULE] Created: home_Good_Night_5 (Good Night) - Successfully created rule
+2026-01-19 07:02:17,307 - INFO -   [API] Created new rule: home_Date_update_6
+2026-01-19 07:02:17,307 - INFO - [RULE] Created: home_Date_update_6 (Date update) - Successfully created rule
+2026-01-19 07:02:17,310 - INFO -   [API] Created new rule: meter_Gas_sensor_update_1
+2026-01-19 07:02:17,311 - INFO - [RULE] Created: meter_Gas_sensor_update_1 (Gas sensor update) - Successfully created rule
+2026-01-19 07:02:17,314 - INFO -   [API] Created new rule: meter_Gas_per_minute_2
+2026-01-19 07:02:17,316 - INFO - [RULE] Created: meter_Gas_per_minute_2 (Gas per minute) - Successfully created rule
+2026-01-19 07:02:17,323 - INFO -   [API] Created new rule: meter_Gas_per_hour_3
+2026-01-19 07:02:17,324 - INFO - [RULE] Created: meter_Gas_per_hour_3 (Gas per hour) - Successfully created rule
+2026-01-19 07:02:17,329 - INFO -   [API] Created new rule: meter_Day_change_4
+2026-01-19 07:02:17,330 - INFO - [RULE] Created: meter_Day_change_4 (Day change) - Successfully created rule
+2026-01-19 07:02:17,335 - INFO -   [API] Created new rule: meter_Gas_history_5
+2026-01-19 07:02:17,335 - INFO - [RULE] Created: meter_Gas_history_5 (Gas history) - Successfully created rule
+2026-01-19 07:02:17,340 - INFO -   [API] Created new rule: door_Door_open_1
+2026-01-19 07:02:17,341 - INFO - [RULE] Created: door_Door_open_1 (Door open) - Successfully created rule
+2026-01-19 07:02:17,347 - INFO -   [API] Created new rule: door_Door_closed_2
+2026-01-19 07:02:17,348 - INFO - [RULE] Created: door_Door_closed_2 (Door closed) - Successfully created rule
+2026-01-19 07:02:17,348 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:02:17,348 - INFO - Execution completed at 2026-01-19 07:02:17.348480
+2026-01-19 07:02:17,348 - INFO - Total duration: 12.56 seconds
+2026-01-19 07:02:17,349 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:02:17,349 - INFO - Items Created: 30
+2026-01-19 07:02:17,349 - INFO - Items Updated: 0
+2026-01-19 07:02:17,349 - INFO - Rules Created: 18
+2026-01-19 07:02:17,349 - INFO - Rules Skipped: 0
+2026-01-19 07:02:17,349 - INFO - Bindings Installed: 0
+2026-01-19 07:02:17,350 - INFO - Bindings Failed: 0
+2026-01-19 07:02:17,350 - INFO - Bindings Not Installable: 0
+2026-01-19 07:02:17,350 - INFO - Errors: 1
+2026-01-19 07:02:17,350 - INFO - Success Rate: 97.92%
+2026-01-19 07:02:17,350 - INFO - 
+All logs saved to: shared_data/20260119_070204_regex_openhab_config-master_4
+2026-01-19 07:02:17,350 - INFO - Created completion marker: shared_data/20260119_070204_regex_openhab_config-master_4/complete.txt

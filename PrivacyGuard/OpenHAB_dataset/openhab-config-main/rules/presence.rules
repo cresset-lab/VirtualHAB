@@ -1,0 +1,74 @@
+
+
+var Timer presenceDetection
+var String logTopic = "Presence new"
+
+rule "Presence NEW" 
+when
+	Item Personen changed
+then
+	if (presenceDetection !== null) {
+		presenceDetection.cancel
+		presenceDetection = null
+	}
+	// Neu wenn PResence detection aktiv und Operation Mode = STANDARD
+	if (PresenceDetection.state == ON && OperationMode.state == 1) {
+        logInfo(logTopic, "Detection = ON, OperationMode = 1")
+        if (Personen.state == "CLOSED") {
+            logInfo(logTopic, "Alle Personen abwesend")
+        }
+    }
+
+end
+
+
+rule "Presence" 
+when
+	Item Personen changed
+then
+	if (presenceDetection !== null) {
+		presenceDetection.cancel
+		presenceDetection = null
+	}
+	// Neu wenn PResence detection aktiv und Operation Mode = STANDARD
+	if (PresenceDetection.state == ON && OperationMode.state == 1) {
+		if (iPhone_Joerg.state == OFF && iPhone_Julia.state == OFF) {
+			// wenn beide Telefone nicht da sind, Alarm Mode AN 
+			logInfo("Presence", "All phones away -> checking again in 5 min")
+			// wenn nach 1 min noch immer beide Telefone nicht da sind:
+			presenceDetection = createTimer(now.plusSeconds(300))
+			if (iPhone_Joerg.state == OFF && iPhone_Julia.state == OFF) {
+					logInfo("Presence", "5 min without presence -> Switching Alert Mode ON")
+					if (MAN_AlarmMode.state != ON) {
+						sendCommand(MAN_AlarmMode, ON)
+					}
+					// Fenster offen??
+
+					for(sensor in ContactSensors.allMembers){
+					if(sensor.state == OFF){
+						sendBroadcastNotification("Presence alert: Niemand zuhause, Fenster jedoch noch offen!")
+					}
+				}
+				}
+		}
+		else {
+			//old: -> noOfTimesWithNoPresence = 0
+
+			//logInfo("NightMode", NightMode.state)
+			//logInfo("OperationMode", OperationMode.state)
+			// Anwesenheitsschaltung im Operation Mode STANDARD und AT HOME, ausser im Nachmodus::
+			// Wenn einer von beiden oder beide Telefone daheim > Alarm Mode AUS 
+			if (NightMode.state == OFF && OperationMode.state == 1) { // alt: OperationMode < 3
+				if (MAN_AlarmMode.state != OFF) {
+					sendCommand(MAN_AlarmMode, OFF)
+				}
+				
+				// Nicht mehr hier seit 3.9.16:
+					// Kamera aus
+					//if (WP_Wohnzimmer.state != OFF) {
+					//	sendCommand(WP_Wohnzimmer, OFF)
+					//}
+			}
+		}
+	}
+end

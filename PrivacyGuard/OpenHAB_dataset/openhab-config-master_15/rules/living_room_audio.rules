@@ -1,0 +1,238 @@
+// Imports
+import org.eclipse.xtext.xbase.lib.Functions // Needed for use of lambda
+import java.util.concurrent.locks.ReentrantLock // Needed to block rules from triggering them self
+
+// Constants
+var  LOGGER_NAME = "living_room_audio"
+var  IR_MAPFILE = "broadlink.map"
+
+var     CONTROL_OFF = 0
+var     CONTROL_MUTE = 1
+var     CONTROL_SOURCE_SQUEEZE = 2
+var     CONTROL_SOURCE_CHROMECAST = 3
+var     CONTROL_VOLDN = 4
+var     CONTROL_VOLUP = 5
+var     CONTROL_PREV = 6
+var     CONTROL_PAUSE = 7
+var     CONTROL_PLAY = 8
+var     CONTROL_NEXT = 9
+var     CONTROL_VOL_30 = 10
+var     CONTROL_VOL_60 = 11
+
+// Globals
+var    g_livingRoomAudioLockReceiverUpdates  = null
+
+// Lambdas
+def logStateChange(loggerName,
+    itemChanged){
+    var LOGGER = loggerName //+ ".stateChange"
+    logDebug(LOGGER, "State of item '{}' changed to '{}'",
+        itemChanged.name,
+        itemChanged.state.toString())
+    true
+}
+
+
+def logReceivedCommand(loggerName,
+    itemCommanded,
+    command){
+    var LOGGER = loggerName + ".logReceivedCommand"
+    logDebug(LOGGER, "Item '{}' received command '{}'",
+        itemCommanded.name,
+        command)
+    true
+}
+
+def postIrCommandToItem(loggerName,
+    irMapfile,
+    irCommand,
+    IrBlasterItem){
+    var LOGGER = loggerName + ".postIrCommandToItem"
+    logDebug(LOGGER, "Transforming IR command '{}' using map file '{}'", irCommand, irMapfile)
+    val cmd = irCommand
+    logDebug(LOGGER, "Transformed command: {}", cmd)
+    logDebug(LOGGER, "Posting command '{}' to item '{}'",irCommand, IrBlasterItem.name)
+    IrBlasterItem.sendCommand(irCommand)
+    true
+}
+
+rule "Living room audio, receiver control visibility, wallplug"
+when
+    Item Network_GF_LivingRoomAudio_Wallplug changed
+then
+    // There is a BUG here:
+    //  Upon restarting OH this event is not fired until the wallplug changes state
+    //  thus LivingRoomAudio_receiver_visibility is not set properly and the living
+    //  room audio sitemap display state is wrong
+    var itemChanged = Network_GF_LivingRoomAudio_Wallplug
+    logStateChange.apply(LOGGER_NAME, itemChanged)
+    if( itemChanged.state == OnOffType::ON && Network_GF_LivingRoom_IrBlaster.state == OnOffType::ON) {
+        LivingRoomAudio_receiver_visibility.postUpdate(OnOffType::ON)
+    } else {
+        LivingRoomAudio_receiver_visibility.postUpdate(OnOffType::OFF)
+    }
+end
+
+rule "Living room audio, receiver control visibility, ir blaster"
+when
+    Item Network_GF_LivingRoom_IrBlaster changed
+then
+    val GenericItem itemChanged = Network_GF_LivingRoom_IrBlaster
+    logStateChange.apply(LOGGER_NAME, itemChanged)
+    if( itemChanged.state == OnOffType::ON && Network_GF_LivingRoomAudio_Wallplug.state == OnOffType::ON) {
+        LivingRoomAudio_receiver_visibility.postUpdate(OnOffType::ON)
+    } else {
+        LivingRoomAudio_receiver_visibility.postUpdate(OnOffType::OFF)
+    }
+end
+
+rule "Living room audio, receiver control command"
+when
+    Item LivingRoomAudio_receiver_control received command
+then
+    val GenericItem itemCommanded = LivingRoomAudio_receiver_control
+    logReceivedCommand.apply(LOGGER_NAME, itemCommanded, receivedCommand )
+
+    logInfo(LOGGER_NAME, "Receiver ctl off")
+
+            g_livingRoomAudioLockReceiverUpdates.lock()
+            logDebug(LOGGER_NAME, "got lock")
+                // 0 vol squeeze
+                Squeeze_GF_LivingRoom_Volume.sendCommand(0)
+                // 0 vol CC
+                Chromecast_GF_LivingRoom_volume.sendCommand(0)
+                // IR: power off receiver
+                postIrCommandToItem.apply(LOGGER_NAME, IR_MAPFILE, "PIONEER_RECEIVER_POWER", IR_GF_LivingRoom_Broadlink_RM2_command)
+                // update LivingRoomAudio_receiver_status
+
+                // keep track of receiver volume
+                LivingRoomAudio_receiver_volume.sendCommand(0)
+                g_livingRoomAudioLockReceiverUpdates.unlock()
+                logDebug(LOGGER_NAME, "lock released")
+
+                g_livingRoomAudioLockReceiverUpdates.lock()
+            logDebug(LOGGER_NAME, "got lock")
+                // 0 vol squeeze
+                Squeeze_GF_LivingRoom_Volume.sendCommand(0)
+                // 0 vol CC
+                Chromecast_GF_LivingRoom_volume.sendCommand(0)
+                // Wallplug: Toggle power receiver
+                Wallplug_GF_LivingRoomAudio_wallplug.sendCommand(OnOffType::OFF)
+                LivingRoomAudio_receiver_volume.sendCommand(0)
+                Thread::sleep(3000)
+                Wallplug_GF_LivingRoomAudio_wallplug.sendCommand(OnOffType::ON)
+                Thread::sleep(3000)
+                // IR: A1 receiver
+                postIrCommandToItem.apply(LOGGER_NAME, IR_MAPFILE, "PIONEER_RECEIVER_AUDIO1", IR_GF_LivingRoom_Broadlink_RM2_command)
+                // default vol squeeze
+                Squeeze_GF_LivingRoom_Volume.sendCommand(30)
+                // IR: ramp receiver vol to default for squeeze, consider burst
+                // keep track of receiver volume
+                for (var i = 0 ; i < 20 ; i++) {
+                    postIrCommandToItem.apply(LOGGER_NAME, IR_MAPFILE, "PIONEER_RECEIVER_VOL_UP", IR_GF_LivingRoom_Broadlink_RM2_command)
+                    LivingRoomAudio_receiver_volume.sendCommand(LivingRoomAudio_receiver_volume.state + 1)
+                    Thread::sleep(300)
+                }
+                // update LivingRoomAudio_receiver_status
+                g_livingRoomAudioLockReceiverUpdates.unlock()
+                logDebug(LOGGER_NAME, "lock released")
+
+                logInfo(LOGGER_NAME, "Receiver ctl chromecast")
+
+            g_livingRoomAudioLockReceiverUpdates.lock()
+            logDebug(LOGGER_NAME, "got lock")
+                // 0 vol squeeze
+                Squeeze_GF_LivingRoom_Volume.sendCommand(0)
+                // 0 vol CC
+                Chromecast_GF_LivingRoom_volume.sendCommand(0)
+                // Wallplug: Toggle power receiver
+                Wallplug_GF_LivingRoomAudio_wallplug.sendCommand(OnOffType::OFF)
+                LivingRoomAudio_receiver_volume.sendCommand(0)
+                Thread::sleep(3000)
+                Wallplug_GF_LivingRoomAudio_wallplug.sendCommand(OnOffType::ON)
+                Thread::sleep(3000)
+                // IR: A1 receiver
+                postIrCommandToItem.apply(LOGGER_NAME, IR_MAPFILE, "PIONEER_RECEIVER_AUDIO2", IR_GF_LivingRoom_Broadlink_RM2_command)
+                // default vol chromecast
+                Chromecast_GF_LivingRoom_volume.sendCommand(90)
+                // IR: ramp receiver vol to default for squeeze, consider burst
+                // keep track of receiver volume
+                for (var i = 0 ; i < 5 ; i++) {
+                    postIrCommandToItem.apply(LOGGER_NAME, IR_MAPFILE, "PIONEER_RECEIVER_VOL_UP", IR_GF_LivingRoom_Broadlink_RM2_command)
+                    LivingRoomAudio_receiver_volume.sendCommand(LivingRoomAudio_receiver_volume.state + 1)
+                    Thread::sleep(300)
+                }
+                // update LivingRoomAudio_receiver_status
+                g_livingRoomAudioLockReceiverUpdates.unlock()
+                logDebug(LOGGER_NAME, "lock released")
+
+
+end
+
+rule "Living room audio, squeeze control command"
+when
+    Item LivingRoomAudio_squeeze_control received command
+then
+    var itemCommanded = LivingRoomAudio_squeeze_control
+    logReceivedCommand.apply(LOGGER_NAME, itemCommanded, receivedCommand )
+
+    logInfo(LOGGER_NAME, "squeeze vol mute. Current state: {}", Squeeze_GF_LivingRoom_Mute.state)
+
+            if(Squeeze_GF_LivingRoom_Mute.state == NULL || Squeeze_GF_LivingRoom_Mute.state == OnOffType::OFF) {
+                logInfo(LOGGER_NAME, "squeeze vol mute. New state: ON")
+                Squeeze_GF_LivingRoom_Mute.sendCommand(OnOffType::ON)
+            } else {
+                logInfo(LOGGER_NAME, "squeeze vol mute. New state: OFF")
+                Squeeze_GF_LivingRoom_Mute.sendCommand(OnOffType::OFF)
+            }
+
+
+            logInfo(LOGGER_NAME, "squeeze vol dn")
+             VolumeItem = Squeeze_GF_LivingRoom_Volume
+             currentValue =VolumeItem.state
+            logInfo(LOGGER_NAME, "squeeze vol dn: Current vol: {}", currentValue)
+             newValue = -1 + currentValue
+            logInfo(LOGGER_NAME, "squeeze vol dn: New vol: {}", newValue)
+            Squeeze_GF_LivingRoom_Mute.sendCommand(OnOffType::OFF)
+            VolumeItem.sendCommand(newValue)
+
+
+            logInfo(LOGGER_NAME, "squeeze vol 60")
+             VolumeItem = Squeeze_GF_LivingRoom_Volume
+             currentValue = VolumeItem.state 
+            logInfo(LOGGER_NAME, "squeeze vol 60: Current vol: {}", currentValue)
+             newValue = 60
+            logInfo(LOGGER_NAME, "squeeze vol 60: New vol: {}", newValue)
+            Squeeze_GF_LivingRoom_Mute.sendCommand(OnOffType::OFF)
+            VolumeItem.sendCommand(newValue)
+
+ 
+end
+
+rule "Living room audio, chromecast control command"
+when
+    Item LivingRoomAudio_chromecast_control received command
+then
+    var itemCommanded = LivingRoomAudio_chromecast_control
+    logReceivedCommand.apply(LOGGER_NAME, itemCommanded, receivedCommand.toString())
+
+
+     logInfo(LOGGER_NAME, "chromecast vol mute")
+            var  VolumeItem = Chromecast_GF_LivingRoom_volume
+            var currentValue = VolumeItem.state
+            logInfo(LOGGER_NAME, "chromecast vol dn: Current vol: {}", currentValue)
+            var newValue = 0
+            logInfo(LOGGER_NAME, "chromecast vol dn: New vol: {}", newValue)
+            VolumeItem.sendCommand(newValue)
+
+
+            logInfo(LOGGER_NAME, "chromecast vol dn")
+             VolumeItem = Chromecast_GF_LivingRoom_volume
+             currentValue = VolumeItem.state
+            logInfo(LOGGER_NAME, "chromecast vol dn: Current vol: {}", currentValue)
+             newValue = -1 + currentValue
+            logInfo(LOGGER_NAME, "chromecast vol dn: New vol: {}", newValue)
+            VolumeItem.sendCommand(newValue)
+
+     
+end

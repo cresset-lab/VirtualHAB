@@ -1,0 +1,53 @@
+SUMMARY
+App Name,openhab_config-master_4
+Experiment Mode,gemini
+Execution Folder,20260121_084949_gemini_openhab_config-master_4
+Total Expected,28
+Total Created,30
+Correctly Created,27
+Misconfigured,1
+Missing,0
+Extra,2
+Accuracy (%),96.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+meter_Gas_perHourUsage,String,
+TemperatureWidget,String,
+meter_Gas,Number,
+DoorLastClosed,DateTime,
+Settings_EnableGasHeater,Switch,
+CurrentDate,String,
+DoorLastOpen,DateTime,
+meter_Gas_perDayUsageWidget,String,
+presence_I,Switch,
+meter_Gas_counter,Number,
+meter_Gas_perHour,Number,
+meter_Gas_perDay,Number,
+meter_Gas_perYesterdayUsage,String,
+VoiceCommand,String,
+GasHeater,Switch,
+BedroomTemperatureSetpoint,Number,
+meter_Gas_perDayUsage,String,
+presence_M,Switch,
+meter_Gas_perBeforeYesterday,Number,
+meter_Gas_perBeforeYesterdayUsage,String,
+meter_Gas_perYesterdayHistory,Number,
+BedroomTemperature,Number,
+netStateProxy_Door,Switch,
+meter_Gas_perMinute,Number,
+meter_Gas_perMinuteUsage,String,
+meter_Gas_perYesterday,Number,
+Light_Bedroom_lamp,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Door,Contact,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gNetStateProxyI,Switch,Created
+gNetStateProxyM,Switch,Created

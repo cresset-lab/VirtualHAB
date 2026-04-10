@@ -1,0 +1,61 @@
+SUMMARY
+App Name,openhab-config-master_7
+Experiment Mode,gemini
+Execution Folder,20260121_171019_gemini_openhab-config-master_7
+Total Expected,36
+Total Created,38
+Correctly Created,36
+Misconfigured,0
+Missing,0
+Extra,2
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ExecTest,Switch,
+PS4PowerMacro,Switch,PS4 Power Macro
+AV_DirecTV_IR_Power,Switch,DirecTV Power
+PS4StateMacro,Switch,PS4 State Macro
+AV_Batcomputer_IP_WoL,Switch,Wake Batcomputer
+DirecTVPowerMacro,Switch,DirecTV Power Macro
+ExecTest2,Switch,
+AV_Denon3300_IP_AudioMusic,Switch,Denon audio(Music)
+WiiPowerMacro,Switch,Wii Power Macro
+OTATVPowerMacro,Switch,OTA TV Power Macro
+AV_Denon3300_IP_AudioGame,Switch,Denon audio(Game)
+AV_Denon3300_IP_MainInputDVD,Switch,Denon Main input(Batcomputer)
+BatcomputerStateMacro,Switch,Batcomputer State Macro
+AV_Denon3300_IP_MainInputTV,Switch,Denon Main input(TV Audio)
+AV_TV_IP_Power,Switch,TV Power
+AV_Denon3300_IP_MainInputGame,Switch,Denon Main input(PS4)
+AV_Denon3300_IP_Power,Switch,Denon Unit Power
+DirecTVStateMacro,Switch,DirecTV State Macro
+BatcomputerPowerMacro,Switch,Batcomputer Power Macro
+AV_Denon3300_IP_MainInputAUX2,Switch,Denon Main input(WiiU)
+AV_Bluray_IR_Power,Switch,Blu-ray Power
+AV_TV_IP_InputTV,Switch,TV input(TV)
+HTPCPowerMacro,Switch,HTPC Power Macro
+AV_Denon3300_IP_AudioDirect,Switch,Denon audio(Direct)
+BlurayPowerMacro,Switch,Bluray Power Macro
+HTPCStateMacro,Switch,HTPC State Macro
+AV_Denon3300_IP_MainInputMediaPlayer,Switch,Denon Main input(HELPeR)
+AV_Denon3300_IP_AudioMovie,Switch,Denon audio(Movie)
+AV_Denon3300_IP_MainPower,Switch,Denon Main Power
+AV_TV_IP_InputHDMI4,Switch,TV input(HDMI4)
+WiiStateMacro,Switch,Wii State Macro
+OTATVStateMacro,Switch,OTA TV State Macro
+BlurayStateMacro,Switch,Bluray State Macro
+AV_HELPeR_IP_WoL,Switch,Wake HTPC
+AV_Denon3300_IP_MainInputCBLSAT,Switch,Denon Main input(DirecTV)
+AV_Denon3300_IP_MainInputBluray,Switch,Denon Main input(Blu-ray)
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+WiiUPowerMacro,Switch,Created
+AllPowerOffMacro,Switch,Created

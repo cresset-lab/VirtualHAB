@@ -1,0 +1,66 @@
+SUMMARY
+App Name,openhab-config-master_5
+Experiment Mode,regex
+Execution Folder,20260119_064610_regex_openhab-config-master_5
+Total Expected,38
+Total Created,43
+Correctly Created,14
+Misconfigured,24
+Missing,0
+Extra,5
+Accuracy (%),36.84
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+pc_oven,Switch,Backofen
+outgoingAlarmMessage,String,
+wr_alarm,Switch,Alarm
+pc_entry_light,Switch,Licht Eingang
+wr_heater,Switch,Gastherme
+Tablets,Switch,
+fs_subwoofer,Switch,Subwoofer
+doorButton,Switch,Doorbutton [%s]
+memberCount,Number,Space Members Present
+WindowBlindShutdownEvent,Switch,
+wr_exit_white,Switch,Exit: White
+Sunset_Time,DateTime,Sunset Time [%1$tH:%1$tM]
+wr_exit_red,Switch,Exit: Red
+doorBell,Switch,Doorbell [%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+th_hackcenter_wleft,Number,Switch,Type mismatch
+pizzaAlarm,String,Switch,Type mismatch
+fs_beamer,Switch,Number,Type mismatch
+cleanupAlarm,Switch,Number,Type mismatch
+loungeOnkyoPower,Switch,Number,Type mismatch
+doorFrame,Contact,Number,Type mismatch
+pc_storage_light,Switch,Number,Type mismatch
+Boot,Group,Switch,Type mismatch
+memberNames,String,Number,Type mismatch
+th_lounge_wleft,Number,Switch,Type mismatch
+alarmMessage,String,Switch,Type mismatch
+Door,Switch,Contact,Type mismatch
+cleanupAlarmEnable,Switch,Number,Type mismatch
+th_hackcenter_wright,Number,Switch,Type mismatch
+th_lounge_wmid,Number,Switch,Type mismatch
+loungeOnkyoVolume,Dimmer,Switch,Type mismatch
+Schild,Switch,Number,Type mismatch
+th_lounge_wright,Number,Switch,Type mismatch
+lastCleanupAlarm,DateTime,Number,Type mismatch
+th_workshop_w,Number,Switch,Type mismatch
+th_hackcenter_chimney,Number,Switch,Type mismatch
+backdoorLock,Contact,Number,Type mismatch
+pc_kitchen_light,Switch,Number,Type mismatch
+doorLock,Contact,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Shutdown,Switch,Created
+windowBlind,Switch,Created
+window,Switch,Created
+ShutdownHackcenter,Switch,Created
+groupMember,Switch,Created

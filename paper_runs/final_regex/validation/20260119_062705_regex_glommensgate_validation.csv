@@ -1,0 +1,46 @@
+SUMMARY
+App Name,glommensgate
+Experiment Mode,regex
+Execution Folder,20260119_062705_regex_glommensgate
+Total Expected,23
+Total Created,11
+Correctly Created,7
+Misconfigured,4
+Missing,12
+Extra,0
+Accuracy (%),30.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+motion_detector,Switch,Bevegelse
+push_message_text,String,Default message
+power_panelovn,Number,Strøm panelovn [%.1f W]
+guest_home,Switch,Guests @ Home
+LivingRoomTemperature,Number,Temp stue [%.1f °C]
+right_double_switch,Switch,Høyre knapp
+garage_door_2,Contact,Garasjedør MONDEO [MAP(no.map):%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+stue_vifteovn_2,Switch,Number,Type mismatch
+left_double_switch,Switch,Number,Type mismatch
+boss_lan,Switch,Number,Type mismatch
+stue_vifteovn,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+message_received,Switch,Garasjedørmelding er mottatt
+stein_home,Switch,Stein @ Home
+garage_door_1,Contact,Garasjedør LEAF [MAP(no.map):%s]
+light,Group,
+nas_lan,Switch,NAS
+Mobile_Stein_Wlan,Switch,Steins iPhone Wlan
+kontor_panelovn,Switch,Panelovn kontor
+router_wlan,Switch,Router
+anette_home,Switch,Anette @ Home
+OutdoorTemperature,Number,Temp ute [%.1f °C]
+stue_panelovn,Switch,Panelovn
+Mobile_Anette_Wlan,Switch,Anettes iPhone Wlan
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

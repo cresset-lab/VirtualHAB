@@ -1,0 +1,70 @@
+SUMMARY
+App Name,openHAB2-Config-master_10
+Experiment Mode,gemini
+Execution Folder,20260121_170057_gemini_openHAB2-Config-master_10
+Total Expected,44
+Total Created,47
+Correctly Created,43
+Misconfigured,1
+Missing,0
+Extra,3
+Accuracy (%),97.73
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Markiese_Level,Rollershutter,Markiese
+WohnzimmerRechts_Level,Rollershutter,Wohnzimmer Rechts
+Messdose1_Power_Avg_24h,Number,
+Wettermast_Temperature,Number,Wettermast Temperatur
+SpeedtestResultUp,Number,Uplink [%.2f Mbit/s]
+Schaltdose3_State,Switch,Fake TV
+SpeedtestResultPing,Number,Ping [%.3f ms]
+SpeedtestRunning,String,Speedtest running ... [%s]
+SpeedtestRerun,Switch,Manuell starten
+Wettermast_Temperature_Min_Today,Number,
+TuerOffen,Switch,
+SpeedtestSummary,String,Speedtest [%s]
+Tuergriff_State,String,Türgriff Zustand
+Wetterstation_Temperature_Max_Yesterday,Number,
+Wettermast_Temperature_Min_Yesterday,Number,
+KuecheSued_Level,Rollershutter,Küche Süd
+Messdose1_Power,Number,Messdose 1 Leistung
+tag,Switch,
+KuecheOst_Level,Rollershutter,Küche Ost
+Wetterstation_Temperature_Avg_7D,Number,
+Wetterstation_Temperature_Max_Week,Number,
+Wetterstation_Temperature_Min_Week,Number,
+Hochgefahren,Switch,
+Wetterstation_Temperature_Max_Today,Number,
+Wetterstation_Temperature_Min_Yesterday,Number,
+WohnzimmerLinks_Level,Rollershutter,Wohnzimmer Links
+Schaltdose1_State,Switch,Kugeln draußen
+WohnzimmerErker_Level,Rollershutter,Wohnzimmer Erker
+fboxRinging,Switch,Phone ringing [%s]
+Wettermast_Temperature_Max_Today,Number,
+Wetterstation_Temperature,Number,Wetterstation Temperatur
+SpeedtestResultDown,Number,Downlink [%.2f Mbit/s]
+Wetterstation_Temperature_Avg_24h,Number,
+Wettermast_Temperature_Min_Week,Number,
+Wettermast_Temperature_Avg_7D,Number,
+Wettermast_Temperature_Avg_24h,Number,
+Wettermast_Temperature_Max_Week,Number,
+Wettermast_Temperature_Max_Yesterday,Number,
+Messdose1_Power_Avg_7D,Number,
+wochentag,Switch,
+fboxRinging_Out,Switch,Phone ringing [%s]
+SpeedtestResultDate,DateTime,"Zuletzt ausgeführt [%1$td.%1$tm.%1$tY, %1$tH:%1$tM Uhr]"
+Wetterstation_Temperature_Min_Today,Number,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+fboxIncomingCall,Call,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+praesenz,Switch,Created
+Ringing,Switch,Created
+Sonne,Number,Created

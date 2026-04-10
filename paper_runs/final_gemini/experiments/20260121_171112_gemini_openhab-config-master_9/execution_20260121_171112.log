@@ -1,0 +1,136 @@
+2026-01-21 17:11:12,465 - INFO - Execution started at 2026-01-21 17:11:12.465916
+2026-01-21 17:11:12,466 - INFO - Output directory: shared_data/20260121_171112_gemini_openhab-config-master_9
+2026-01-21 17:11:12,466 - INFO - Output directory: shared_data/20260121_171112_gemini_openhab-config-master_9
+2026-01-21 17:11:12,466 - INFO - === Experiment Configuration ===
+2026-01-21 17:11:12,466 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:11:12,466 - INFO - USE_GEMINI: True
+2026-01-21 17:11:12,466 - INFO - ================================
+2026-01-21 17:11:12,466 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:11:12,467 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:11:12,468 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:11:15,472 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:11:18,501 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:11:21,551 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:11:24,625 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:11:24,625 - INFO - Fetched - 20 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:11:24,626 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:11:24,626 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:11:24,626 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:11:24,627 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:11:24,639 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:11:24,642 - INFO - [WARN] No filter specified. Deleting all 21 rules.
+2026-01-21 17:11:24,650 - INFO -   [DELETED] Rule: light-timers_Gone_to_Work_4
+2026-01-21 17:11:24,656 - INFO -   [DELETED] Rule: remotes_remoteButtonAOff_2
+2026-01-21 17:11:24,666 - INFO -   [DELETED] Rule: espresso_Espresso_Gone_to_Work_3
+2026-01-21 17:11:24,671 - INFO -   [DELETED] Rule: remotes_remoteButtonBOn_3
+2026-01-21 17:11:24,677 - INFO -   [DELETED] Rule: kitchen_kitchenBrighter_1
+2026-01-21 17:11:24,683 - INFO -   [DELETED] Rule: light-timers_Morning_Lights_3
+2026-01-21 17:11:24,690 - INFO -   [DELETED] Rule: dooralert_Door_Alert_1
+2026-01-21 17:11:24,697 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:11:24,700 - INFO -   [DELETED] Rule: remotes_remoteButtonAOn_1
+2026-01-21 17:11:24,703 - INFO -   [DELETED] Rule: leak_Leak_Happened_1
+2026-01-21 17:11:24,728 - INFO -   [DELETED] Rule: espresso_Weekday_Morning_Espresso_1
+2026-01-21 17:11:24,732 - INFO -   [DELETED] Rule: startup_Startup_Notice_1
+2026-01-21 17:11:24,736 - INFO -   [DELETED] Rule: light-timers_Evening_Lights_1
+2026-01-21 17:11:24,739 - INFO -   [DELETED] Rule: espresso_Espresso_Evening_4
+2026-01-21 17:11:24,743 - INFO -   [DELETED] Rule: remotes_remoteButtonCOn_5
+2026-01-21 17:11:24,748 - INFO -   [DELETED] Rule: remotes_remoteButtonBOff_4
+2026-01-21 17:11:24,754 - INFO -   [DELETED] Rule: remotes_remoteButtonCOff_6
+2026-01-21 17:11:24,760 - INFO -   [DELETED] Rule: hueRandom_Random_Kitchen_Lights_1
+2026-01-21 17:11:24,763 - INFO -   [DELETED] Rule: bathroom-fan_Bathroom_Fan_Timer_1
+2026-01-21 17:11:24,766 - INFO -   [DELETED] Rule: espresso_Weekend_Espresso_2
+2026-01-21 17:11:24,768 - INFO -   [DELETED] Rule: light-timers_Bedtime_2
+2026-01-21 17:11:24,768 - INFO - Deleted 20 rules, failed 1.
+2026-01-21 17:11:24,768 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:11:24,768 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:11:24,772 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:11:24,772 - INFO - [WARN] No filter specified. Deleting all 20 items.
+2026-01-21 17:11:24,776 - INFO -   [DELETED] Item: espresso
+2026-01-21 17:11:24,778 - INFO -   [DELETED] Item: bedsideRight
+2026-01-21 17:11:24,782 - INFO -   [DELETED] Item: gHueKitchenCT
+2026-01-21 17:11:24,785 - INFO -   [DELETED] Item: Sunset_Event
+2026-01-21 17:11:24,787 - INFO -   [DELETED] Item: diningCeiling
+2026-01-21 17:11:24,791 - INFO -   [DELETED] Item: kitchenMiddle_Color
+2026-01-21 17:11:24,797 - INFO -   [DELETED] Item: gHueKitchen
+2026-01-21 17:11:24,800 - INFO -   [DELETED] Item: gLights
+2026-01-21 17:11:24,802 - INFO -   [DELETED] Item: livingRoomLamp
+2026-01-21 17:11:24,804 - INFO -   [DELETED] Item: vacationMode
+2026-01-21 17:11:24,806 - INFO -   [DELETED] Item: miniRemoteButtonA
+2026-01-21 17:11:24,808 - INFO -   [DELETED] Item: leakSensor
+2026-01-21 17:11:24,810 - INFO -   [DELETED] Item: miniRemoteButtonC
+2026-01-21 17:11:24,812 - INFO -   [DELETED] Item: miniRemoteButtonB
+2026-01-21 17:11:24,815 - INFO -   [DELETED] Item: entryCeiling
+2026-01-21 17:11:24,818 - INFO -   [DELETED] Item: kitchenCeiling
+2026-01-21 17:11:24,820 - INFO -   [DELETED] Item: entryDoorSensor
+2026-01-21 17:11:24,823 - INFO -   [DELETED] Item: kitchenRandom
+2026-01-21 17:11:24,827 - INFO -   [DELETED] Item: gHueKitchenColor
+2026-01-21 17:11:24,829 - INFO -   [DELETED] Item: bathroomFan
+2026-01-21 17:11:24,830 - INFO - Deleted 20 items, failed 0.
+2026-01-21 17:11:24,830 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:11:24,831 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 17:11:24,831 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 17:11:24,840 - INFO - [Extraction Complete] Found 5 items
+2026-01-21 17:11:24,840 - INFO - 
+--- Creating 5 Items ---
+2026-01-21 17:11:24,847 - INFO - [API] Created new item: Sunset_Event
+2026-01-21 17:11:24,847 - INFO - [ITEM] Created: Sunset_Event (Switch) - Successfully created item
+2026-01-21 17:11:24,850 - INFO - [API] Created new item: GF_Nexa_Utebelysning
+2026-01-21 17:11:24,851 - INFO - [ITEM] Created: GF_Nexa_Utebelysning (Switch) - Successfully created item
+2026-01-21 17:11:24,853 - INFO - [API] Created new item: GF_Nexa_Sovrummet
+2026-01-21 17:11:24,855 - INFO - [ITEM] Created: GF_Nexa_Sovrummet (Switch) - Successfully created item
+2026-01-21 17:11:24,857 - INFO - [API] Created new item: Sunrise_Event
+2026-01-21 17:11:24,858 - INFO - [ITEM] Created: Sunrise_Event (Switch) - Successfully created item
+2026-01-21 17:11:24,861 - INFO - [API] Created new item: GF_Nexa_Motorvarmare
+2026-01-21 17:11:24,862 - INFO - [ITEM] Created: GF_Nexa_Motorvarmare (Switch) - Successfully created item
+2026-01-21 17:11:24,862 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:11:24,862 - INFO - No bindings found in rules dataset
+2026-01-21 17:11:24,863 - INFO - 
+--- Creating 11 Rules ---
+2026-01-21 17:11:24,867 - INFO -   [API] Created new rule: default_Utebelysning_pxx_vid_solnedgxxng_1
+2026-01-21 17:11:24,868 - INFO - [RULE] Created: default_Utebelysning_pxx_vid_solnedgxxng_1 (Utebelysning pxx vid solnedgxxng) - Successfully created rule
+2026-01-21 17:11:24,871 - INFO -   [API] Created new rule: default_Sovrummet_av_klockan_2300_2
+2026-01-21 17:11:24,872 - INFO - [RULE] Created: default_Sovrummet_av_klockan_2300_2 (Sovrummet av klockan 23:00) - Successfully created rule
+2026-01-21 17:11:24,876 - INFO -   [API] Created new rule: default_Utebelysning_av_vid_0000_sxxntors_3
+2026-01-21 17:11:24,877 - INFO - [RULE] Created: default_Utebelysning_av_vid_0000_sxxntors_3 (Utebelysning av vid 00:00 sxxn-tors) - Successfully created rule
+2026-01-21 17:11:24,880 - INFO -   [API] Created new rule: default_Utebelysning_av_vid_0200_frelrxxr_4
+2026-01-21 17:11:24,880 - INFO - [RULE] Created: default_Utebelysning_av_vid_0200_frelrxxr_4 (Utebelysning av vid 02:00 fre-lrxxr) - Successfully created rule
+2026-01-21 17:11:24,883 - INFO -   [API] Created new rule: default_Utebelysning_pxx_vid_morgon_5
+2026-01-21 17:11:24,883 - INFO - [RULE] Created: default_Utebelysning_pxx_vid_morgon_5 (Utebelysning pxx vid morgon) - Successfully created rule
+2026-01-21 17:11:24,887 - INFO -   [API] Created new rule: default_Utebelysning_av_vid_soluppgxxng_6
+2026-01-21 17:11:24,887 - INFO - [RULE] Created: default_Utebelysning_av_vid_soluppgxxng_6 (Utebelysning av vid soluppgxxng) - Successfully created rule
+2026-01-21 17:11:24,890 - INFO -   [API] Created new rule: default_Sovrumslampan_pxx_vid_morgon_veckodagar_7
+2026-01-21 17:11:24,890 - INFO - [RULE] Created: default_Sovrumslampan_pxx_vid_morgon_veckodagar_7 (Sovrumslampan pxx vid morgon veckodagar) - Successfully created rule
+2026-01-21 17:11:24,893 - INFO -   [API] Created new rule: default_Sovrumslampan_pxx_vid_morgon_helg_8
+2026-01-21 17:11:24,893 - INFO - [RULE] Created: default_Sovrumslampan_pxx_vid_morgon_helg_8 (Sovrumslampan pxx vid morgon helg) - Successfully created rule
+2026-01-21 17:11:24,896 - INFO -   [API] Created new rule: default_Sovrumslampan_axx_vid_morgon_helg_9
+2026-01-21 17:11:24,896 - INFO - [RULE] Created: default_Sovrumslampan_axx_vid_morgon_helg_9 (Sovrumslampan axx vid morgon helg) - Successfully created rule
+2026-01-21 17:11:24,899 - INFO -   [API] Created new rule: default_Motorvxxmare_veckodagar_10
+2026-01-21 17:11:24,899 - INFO - [RULE] Created: default_Motorvxxmare_veckodagar_10 (Motorvxxmare veckodagar) - Successfully created rule
+2026-01-21 17:11:24,902 - INFO -   [API] Created new rule: default_Stxxng_av_motorvxxmaruttag_efter_2_timmar_frxxn_pxxslag_11
+2026-01-21 17:11:24,902 - INFO - [RULE] Created: default_Stxxng_av_motorvxxmaruttag_efter_2_timmar_frxxn_pxxslag_11 (Stxxng av motorvxxmaruttag efter 2 timmar frxxn pxxslag) - Successfully created rule
+2026-01-21 17:11:24,903 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:11:24,903 - INFO - Execution completed at 2026-01-21 17:11:24.903116
+2026-01-21 17:11:24,903 - INFO - Total duration: 12.44 seconds
+2026-01-21 17:11:24,903 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:11:24,903 - INFO - Items Created: 5
+2026-01-21 17:11:24,903 - INFO - Items Updated: 0
+2026-01-21 17:11:24,903 - INFO - Rules Created: 11
+2026-01-21 17:11:24,903 - INFO - Rules Skipped: 0
+2026-01-21 17:11:24,904 - INFO - Bindings Installed: 0
+2026-01-21 17:11:24,904 - INFO - Bindings Failed: 0
+2026-01-21 17:11:24,904 - INFO - Bindings Not Installable: 0
+2026-01-21 17:11:24,904 - INFO - Errors: 1
+2026-01-21 17:11:24,904 - INFO - Success Rate: 93.75%
+2026-01-21 17:11:24,904 - INFO - 
+All logs saved to: shared_data/20260121_171112_gemini_openhab-config-master_9
+2026-01-21 17:11:24,904 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_171112_gemini_openhab-config-master_9/complete.txt

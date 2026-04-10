@@ -1,0 +1,96 @@
+2026-01-21 08:16:30,193 - INFO - Execution started at 2026-01-21 08:16:30.192888
+2026-01-21 08:16:30,194 - INFO - Output directory: shared_data/20260121_081630_gemini_openhab2-config-master_2
+2026-01-21 08:16:30,194 - INFO - Output directory: shared_data/20260121_081630_gemini_openhab2-config-master_2
+2026-01-21 08:16:30,194 - INFO - === Experiment Configuration ===
+2026-01-21 08:16:30,195 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:16:30,195 - INFO - USE_GEMINI: True
+2026-01-21 08:16:30,195 - INFO - ================================
+2026-01-21 08:16:30,195 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:16:30,195 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:16:30,198 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:16:33,201 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:16:36,213 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:16:39,332 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:16:42,369 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:16:45,386 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:16:48,392 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:16:51,415 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:16:54,439 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:16:57,451 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:00,464 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:03,484 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:06,498 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:09,512 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:12,529 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:15,547 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:18,569 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:21,582 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:24,595 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:27,611 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:30,617 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 08:17:30,617 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:17:30,617 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:17:30,618 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:17:30,618 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:17:30,649 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:17:30,649 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 08:17:30,657 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:17:30,657 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 08:17:30,657 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:17:30,657 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:17:30,660 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:17:30,661 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 08:17:30,661 - INFO - No items to delete.
+2026-01-21 08:17:30,661 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:17:30,661 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 08:17:30,661 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 08:18:00,125 - INFO - [Extraction Complete] Found 8 items
+2026-01-21 08:18:00,126 - INFO - 
+--- Creating 8 Items ---
+2026-01-21 08:18:00,202 - INFO - [API] Created new item: Zone1Power
+2026-01-21 08:18:00,203 - INFO - [ITEM] Created: Zone1Power (Switch) - Successfully created item
+2026-01-21 08:18:00,209 - INFO - [API] Created new item: Zone1InputSource
+2026-01-21 08:18:00,209 - INFO - [ITEM] Created: Zone1InputSource (String) - Successfully created item
+2026-01-21 08:18:00,213 - INFO - [API] Created new item: Zone1Volume
+2026-01-21 08:18:00,214 - INFO - [ITEM] Created: Zone1Volume (Dimmer) - Successfully created item
+2026-01-21 08:18:00,221 - INFO - [API] Created new item: Zone1Mute
+2026-01-21 08:18:00,222 - INFO - [ITEM] Created: Zone1Mute (Switch) - Successfully created item
+2026-01-21 08:18:00,226 - INFO - [API] Created new item: Zone2Power
+2026-01-21 08:18:00,227 - INFO - [ITEM] Created: Zone2Power (Switch) - Successfully created item
+2026-01-21 08:18:00,230 - INFO - [API] Created new item: Zone2InputSource
+2026-01-21 08:18:00,230 - INFO - [ITEM] Created: Zone2InputSource (String) - Successfully created item
+2026-01-21 08:18:00,233 - INFO - [API] Created new item: Zone2Volume
+2026-01-21 08:18:00,234 - INFO - [ITEM] Created: Zone2Volume (Dimmer) - Successfully created item
+2026-01-21 08:18:00,237 - INFO - [API] Created new item: Zone2Mute
+2026-01-21 08:18:00,237 - INFO - [ITEM] Created: Zone2Mute (Switch) - Successfully created item
+2026-01-21 08:18:00,238 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:18:00,239 - INFO - No bindings found in rules dataset
+2026-01-21 08:18:00,240 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 08:18:00,244 - INFO -   [API] Created new rule: dashbutton_Audiobutton_pressed_1
+2026-01-21 08:18:00,245 - INFO - [RULE] Created: dashbutton_Audiobutton_pressed_1 (Audiobutton pressed) - Successfully created rule
+2026-01-21 08:18:00,245 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:18:00,245 - INFO - Execution completed at 2026-01-21 08:18:00.245484
+2026-01-21 08:18:00,245 - INFO - Total duration: 90.05 seconds
+2026-01-21 08:18:00,246 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:18:00,246 - INFO - Items Created: 8
+2026-01-21 08:18:00,246 - INFO - Items Updated: 0
+2026-01-21 08:18:00,246 - INFO - Rules Created: 1
+2026-01-21 08:18:00,246 - INFO - Rules Skipped: 0
+2026-01-21 08:18:00,246 - INFO - Bindings Installed: 0
+2026-01-21 08:18:00,246 - INFO - Bindings Failed: 0
+2026-01-21 08:18:00,246 - INFO - Bindings Not Installable: 0
+2026-01-21 08:18:00,246 - INFO - Errors: 2
+2026-01-21 08:18:00,246 - INFO - Success Rate: 77.78%
+2026-01-21 08:18:00,246 - INFO - 
+All logs saved to: shared_data/20260121_081630_gemini_openhab2-config-master_2
+2026-01-21 08:18:00,246 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_081630_gemini_openhab2-config-master_2/complete.txt

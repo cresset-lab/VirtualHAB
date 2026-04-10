@@ -1,0 +1,1756 @@
+2026-01-21 16:55:45,614 - INFO - Execution started at 2026-01-21 16:55:45.614010
+2026-01-21 16:55:45,614 - INFO - Output directory: shared_data/20260121_165545_gemini_fully
+2026-01-21 16:55:45,614 - INFO - Output directory: shared_data/20260121_165545_gemini_fully
+2026-01-21 16:55:45,614 - INFO - === Experiment Configuration ===
+2026-01-21 16:55:45,614 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 16:55:45,615 - INFO - USE_GEMINI: True
+2026-01-21 16:55:45,615 - INFO - ================================
+2026-01-21 16:55:45,615 - INFO - Waiting for OpenHAB to start...
+2026-01-21 16:55:45,615 - INFO - Waiting for OpenHAB to start...
+2026-01-21 16:55:45,621 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:55:48,626 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:55:51,628 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:55:54,676 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:55:57,691 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 16:56:00,731 - INFO - [API] Fetched all items successfully.
+2026-01-21 16:56:00,731 - INFO - Fetched - 7 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 16:56:00,732 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 16:56:00,732 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 16:56:00,732 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 16:56:00,732 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 16:56:00,740 - INFO - [API] Fetched all rules successfully.
+2026-01-21 16:56:00,740 - INFO - [WARN] No filter specified. Deleting all 8 rules.
+2026-01-21 16:56:00,744 - INFO -   [DELETED] Rule: tf_Goodbye_2
+2026-01-21 16:56:00,749 - INFO -   [DELETED] Rule: tf_Weatherstation_LCD_update_temperature_4
+2026-01-21 16:56:00,753 - INFO -   [DELETED] Rule: tf_Weatherstation_LCD_Backlight_3
+2026-01-21 16:56:00,757 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 16:56:00,761 - INFO -   [DELETED] Rule: tf_Weatherstation_LCD_update_airpressure_6
+2026-01-21 16:56:00,765 - INFO -   [DELETED] Rule: tf_Weatherstation_LCD_update_humidity_5
+2026-01-21 16:56:00,767 - INFO -   [DELETED] Rule: tf_Weatherstation_LCD_init_from_Backlight_1
+2026-01-21 16:56:00,770 - INFO -   [DELETED] Rule: tf_Weatherstation_LCD_update_ambientLight_7
+2026-01-21 16:56:00,770 - INFO - Deleted 7 rules, failed 1.
+2026-01-21 16:56:00,771 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 16:56:00,771 - INFO - 
+--- Deleting All Items ---
+2026-01-21 16:56:00,774 - INFO - [API] Fetched all items successfully.
+2026-01-21 16:56:00,775 - INFO - [WARN] No filter specified. Deleting all 7 items.
+2026-01-21 16:56:00,778 - INFO -   [DELETED] Item: TF_LCD
+2026-01-21 16:56:00,781 - INFO -   [DELETED] Item: TF_Barometer
+2026-01-21 16:56:00,783 - INFO -   [DELETED] Item: TF_LCDBacklight
+2026-01-21 16:56:00,786 - INFO -   [DELETED] Item: TF_AmbientLight
+2026-01-21 16:56:00,789 - INFO -   [DELETED] Item: TF_Barometer_Temperature
+2026-01-21 16:56:00,791 - INFO -   [DELETED] Item: TF_Humdity
+2026-01-21 16:56:00,793 - INFO -   [DELETED] Item: TF_Button0
+2026-01-21 16:56:00,794 - INFO - Deleted 7 items, failed 0.
+2026-01-21 16:56:00,794 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 16:56:00,795 - INFO - 
+--- Extracting Items from 20 Rule Files ---
+2026-01-21 16:56:00,795 - INFO - [Gemini Mode] Using Gemini API to extract items from 20 rule files
+2026-01-21 16:56:16,706 - INFO - [Extraction Complete] Found 633 items
+2026-01-21 16:56:16,706 - INFO - 
+--- Creating 633 Items ---
+2026-01-21 16:56:16,729 - INFO - [API] Created new item: Garage_Auge
+2026-01-21 16:56:16,730 - INFO - [ITEM] Created: Garage_Auge (Switch) - Successfully created item
+2026-01-21 16:56:16,735 - INFO - [API] Created new item: EG_Diele_Eingangstuer_Kontakt
+2026-01-21 16:56:16,735 - INFO - [ITEM] Created: EG_Diele_Eingangstuer_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,739 - INFO - [API] Created new item: Szenenschalter_Garage
+2026-01-21 16:56:16,740 - INFO - [ITEM] Created: Szenenschalter_Garage (Dimmer) - Successfully created item
+2026-01-21 16:56:16,744 - INFO - [API] Created new item: Tageslicht
+2026-01-21 16:56:16,745 - INFO - [ITEM] Created: Tageslicht (Switch) - Successfully created item
+2026-01-21 16:56:16,749 - INFO - [API] Created new item: Garage_Aussenlampe
+2026-01-21 16:56:16,749 - INFO - [ITEM] Created: Garage_Aussenlampe (Dimmer) - Successfully created item
+2026-01-21 16:56:16,753 - INFO - [API] Created new item: Garage_Timer
+2026-01-21 16:56:16,753 - INFO - [ITEM] Created: Garage_Timer (Switch) - Successfully created item
+2026-01-21 16:56:16,757 - INFO - [API] Created new item: Garage_Auge_Lux
+2026-01-21 16:56:16,757 - INFO - [ITEM] Created: Garage_Auge_Lux (Number) - Successfully created item
+2026-01-21 16:56:16,761 - INFO - [API] Created new item: Garage_Gartentuer_Kontakt
+2026-01-21 16:56:16,761 - INFO - [ITEM] Created: Garage_Gartentuer_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,767 - INFO - [API] Created new item: Garage_Vordertuer_Kontakt
+2026-01-21 16:56:16,767 - INFO - [ITEM] Created: Garage_Vordertuer_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,772 - INFO - [API] Created new item: Garage_Kellertreppe
+2026-01-21 16:56:16,772 - INFO - [ITEM] Created: Garage_Kellertreppe (Switch) - Successfully created item
+2026-01-21 16:56:16,776 - INFO - [API] Created new item: Kellertreppe_Nachlauf
+2026-01-21 16:56:16,777 - INFO - [ITEM] Created: Kellertreppe_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:16,781 - INFO - [API] Created new item: Szene
+2026-01-21 16:56:16,781 - INFO - [ITEM] Created: Szene (Switch) - Successfully created item
+2026-01-21 16:56:16,785 - INFO - [API] Created new item: Temp_min
+2026-01-21 16:56:16,785 - INFO - [ITEM] Created: Temp_min (Number) - Successfully created item
+2026-01-21 16:56:16,788 - INFO - [API] Created new item: Lux_Grenzwert_Sonnenschutz_morgens_niedrig
+2026-01-21 16:56:16,789 - INFO - [ITEM] Created: Lux_Grenzwert_Sonnenschutz_morgens_niedrig (Number) - Successfully created item
+2026-01-21 16:56:16,792 - INFO - [API] Created new item: Lux_Grenzwert_Sonnenschutz_morgens_hoch
+2026-01-21 16:56:16,792 - INFO - [ITEM] Created: Lux_Grenzwert_Sonnenschutz_morgens_hoch (Number) - Successfully created item
+2026-01-21 16:56:16,796 - INFO - [API] Created new item: Lux_Grenzwert_Sonnenschutz_mittags_niedrig
+2026-01-21 16:56:16,796 - INFO - [ITEM] Created: Lux_Grenzwert_Sonnenschutz_mittags_niedrig (Number) - Successfully created item
+2026-01-21 16:56:16,800 - INFO - [API] Created new item: Lux_Grenzwert_Sonnenschutz_mittags_hoch
+2026-01-21 16:56:16,800 - INFO - [ITEM] Created: Lux_Grenzwert_Sonnenschutz_mittags_hoch (Number) - Successfully created item
+2026-01-21 16:56:16,804 - INFO - [API] Created new item: Aussentemp_Grenzwert_Sonnenschutz
+2026-01-21 16:56:16,804 - INFO - [ITEM] Created: Aussentemp_Grenzwert_Sonnenschutz (Number) - Successfully created item
+2026-01-21 16:56:16,808 - INFO - [API] Created new item: Innentemp_Grenzwert_Sonnenschutz
+2026-01-21 16:56:16,809 - INFO - [ITEM] Created: Innentemp_Grenzwert_Sonnenschutz (Number) - Successfully created item
+2026-01-21 16:56:16,812 - INFO - [API] Created new item: Aussentemp_Hysterese_Sonnenschutz
+2026-01-21 16:56:16,812 - INFO - [ITEM] Created: Aussentemp_Hysterese_Sonnenschutz (Number) - Successfully created item
+2026-01-21 16:56:16,815 - INFO - [API] Created new item: Innentemp_Hysterese_Sonnenschutz
+2026-01-21 16:56:16,816 - INFO - [ITEM] Created: Innentemp_Hysterese_Sonnenschutz (Number) - Successfully created item
+2026-01-21 16:56:16,819 - INFO - [API] Created new item: Hysterese_Rollaeden
+2026-01-21 16:56:16,819 - INFO - [ITEM] Created: Hysterese_Rollaeden (Number) - Successfully created item
+2026-01-21 16:56:16,822 - INFO - [API] Created new item: Nachtschaltung
+2026-01-21 16:56:16,823 - INFO - [ITEM] Created: Nachtschaltung (Switch) - Successfully created item
+2026-01-21 16:56:16,826 - INFO - [API] Created new item: Sonnenschutzschaltung
+2026-01-21 16:56:16,826 - INFO - [ITEM] Created: Sonnenschutzschaltung (Switch) - Successfully created item
+2026-01-21 16:56:16,830 - INFO - [API] Created new item: LuxAussen
+2026-01-21 16:56:16,830 - INFO - [ITEM] Created: LuxAussen (Number) - Successfully created item
+2026-01-21 16:56:16,834 - INFO - [API] Created new item: AussenTueren
+2026-01-21 16:56:16,835 - INFO - [ITEM] Created: AussenTueren (Contact) - Successfully created item
+2026-01-21 16:56:16,838 - INFO - [API] Created new item: WohnraumTueren
+2026-01-21 16:56:16,838 - INFO - [ITEM] Created: WohnraumTueren (Contact) - Successfully created item
+2026-01-21 16:56:16,841 - INFO - [API] Created new item: Garten_Auge_Lux
+2026-01-21 16:56:16,842 - INFO - [ITEM] Created: Garten_Auge_Lux (Number) - Successfully created item
+2026-01-21 16:56:16,845 - INFO - [API] Created new item: Soll_Temp_Wohnen
+2026-01-21 16:56:16,845 - INFO - [ITEM] Created: Soll_Temp_Wohnen (Number) - Successfully created item
+2026-01-21 16:56:16,861 - INFO - [API] Updated existing item: Szene
+2026-01-21 16:56:16,861 - INFO - [ITEM] Updated: Szene (Number) - Successfully updated item
+2026-01-21 16:56:16,864 - INFO - [API] Created new item: Sonnenschutz
+2026-01-21 16:56:16,865 - INFO - [ITEM] Created: Sonnenschutz (Number) - Successfully created item
+2026-01-21 16:56:16,868 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:16,868 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:16,871 - INFO - [API] Created new item: Lux_Durchschnitt_morgens
+2026-01-21 16:56:16,872 - INFO - [ITEM] Created: Lux_Durchschnitt_morgens (Number) - Successfully created item
+2026-01-21 16:56:16,875 - INFO - [API] Created new item: Lux_Durchschnitt_mittags
+2026-01-21 16:56:16,875 - INFO - [ITEM] Created: Lux_Durchschnitt_mittags (Number) - Successfully created item
+2026-01-21 16:56:16,878 - INFO - [API] Created new item: aktuell_Bewoelkung
+2026-01-21 16:56:16,878 - INFO - [ITEM] Created: aktuell_Bewoelkung (Number) - Successfully created item
+2026-01-21 16:56:16,881 - INFO - [API] Created new item: TempTerrasseRohwerte
+2026-01-21 16:56:16,881 - INFO - [ITEM] Created: TempTerrasseRohwerte (Number) - Successfully created item
+2026-01-21 16:56:16,884 - INFO - [API] Created new item: Temp_max
+2026-01-21 16:56:16,884 - INFO - [ITEM] Created: Temp_max (Number) - Successfully created item
+2026-01-21 16:56:16,887 - INFO - [API] Created new item: EG_Kueche_Rolladen_Tuer
+2026-01-21 16:56:16,887 - INFO - [ITEM] Created: EG_Kueche_Rolladen_Tuer (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,890 - INFO - [API] Created new item: EG_Kueche_Tuer_Kontakt
+2026-01-21 16:56:16,890 - INFO - [ITEM] Created: EG_Kueche_Tuer_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,893 - INFO - [API] Created new item: EG_Kueche_Rolladen_Fenster
+2026-01-21 16:56:16,893 - INFO - [ITEM] Created: EG_Kueche_Rolladen_Fenster (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,896 - INFO - [API] Created new item: EG_Kueche_Fenster_Kontakt
+2026-01-21 16:56:16,897 - INFO - [ITEM] Created: EG_Kueche_Fenster_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,900 - INFO - [API] Created new item: EG_Essen_Rolladen
+2026-01-21 16:56:16,900 - INFO - [ITEM] Created: EG_Essen_Rolladen (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,903 - INFO - [API] Created new item: EG_Essen_Fenster_Kontakt
+2026-01-21 16:56:16,903 - INFO - [ITEM] Created: EG_Essen_Fenster_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,906 - INFO - [API] Created new item: EG_Wohnen_Jalousie_links
+2026-01-21 16:56:16,907 - INFO - [ITEM] Created: EG_Wohnen_Jalousie_links (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,909 - INFO - [API] Created new item: EG_Wohnen_li1_Kontakt
+2026-01-21 16:56:16,910 - INFO - [ITEM] Created: EG_Wohnen_li1_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,913 - INFO - [API] Created new item: EG_Wohnen_li2_Kontakt
+2026-01-21 16:56:16,913 - INFO - [ITEM] Created: EG_Wohnen_li2_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,916 - INFO - [API] Created new item: EG_Wohnen_Jalousie_Mitte
+2026-01-21 16:56:16,916 - INFO - [ITEM] Created: EG_Wohnen_Jalousie_Mitte (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,919 - INFO - [API] Created new item: EG_Wohnen_Mitte_li_Kontakt
+2026-01-21 16:56:16,919 - INFO - [ITEM] Created: EG_Wohnen_Mitte_li_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,922 - INFO - [API] Created new item: EG_Wohnen_Mitte_re_Kontakt
+2026-01-21 16:56:16,923 - INFO - [ITEM] Created: EG_Wohnen_Mitte_re_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,926 - INFO - [API] Created new item: EG_Wohnen_Jalousie_links_Lamellen
+2026-01-21 16:56:16,926 - INFO - [ITEM] Created: EG_Wohnen_Jalousie_links_Lamellen (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,929 - INFO - [API] Created new item: EG_Wohnen_Jalousie_Mitte_Lamellen
+2026-01-21 16:56:16,930 - INFO - [ITEM] Created: EG_Wohnen_Jalousie_Mitte_Lamellen (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,933 - INFO - [API] Created new item: EG_Wohnen_Jalousie_rechts
+2026-01-21 16:56:16,933 - INFO - [ITEM] Created: EG_Wohnen_Jalousie_rechts (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,936 - INFO - [API] Created new item: EG_Wohnen_re1_Kontakt
+2026-01-21 16:56:16,936 - INFO - [ITEM] Created: EG_Wohnen_re1_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,939 - INFO - [API] Created new item: EG_Wohnen_re2_Kontakt
+2026-01-21 16:56:16,940 - INFO - [ITEM] Created: EG_Wohnen_re2_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,943 - INFO - [API] Created new item: EG_Wohnen_Jalousie_rechts_Lamellen
+2026-01-21 16:56:16,943 - INFO - [ITEM] Created: EG_Wohnen_Jalousie_rechts_Lamellen (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,946 - INFO - [API] Created new item: Sonnenschutz_Bianca
+2026-01-21 16:56:16,946 - INFO - [ITEM] Created: Sonnenschutz_Bianca (Switch) - Successfully created item
+2026-01-21 16:56:16,949 - INFO - [API] Created new item: EG_Bianca_Rolladen
+2026-01-21 16:56:16,949 - INFO - [ITEM] Created: EG_Bianca_Rolladen (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,952 - INFO - [API] Created new item: EG_Bianca_Tuer_Kontakt
+2026-01-21 16:56:16,952 - INFO - [ITEM] Created: EG_Bianca_Tuer_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,955 - INFO - [API] Created new item: EG_Wohnen_Rolladen
+2026-01-21 16:56:16,956 - INFO - [ITEM] Created: EG_Wohnen_Rolladen (Rollershutter) - Successfully created item
+2026-01-21 16:56:16,958 - INFO - [API] Created new item: EG_Wohnen_alt_Kontakt
+2026-01-21 16:56:16,959 - INFO - [ITEM] Created: EG_Wohnen_alt_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:16,962 - INFO - [API] Created new item: Aus
+2026-01-21 16:56:16,963 - INFO - [ITEM] Created: Aus (String) - Successfully created item
+2026-01-21 16:56:16,967 - INFO - [API] Created new item: Lux_Rueckwaertsfenster
+2026-01-21 16:56:16,967 - INFO - [ITEM] Created: Lux_Rueckwaertsfenster (Number) - Successfully created item
+2026-01-21 16:56:16,970 - INFO - [API] Created new item: TVcheckInterval
+2026-01-21 16:56:16,971 - INFO - [ITEM] Created: TVcheckInterval (Number) - Successfully created item
+2026-01-21 16:56:16,974 - INFO - [API] Created new item: hsbValue
+2026-01-21 16:56:16,975 - INFO - [ITEM] Created: hsbValue (Color) - Successfully created item
+2026-01-21 16:56:16,978 - INFO - [API] Created new item: redValue
+2026-01-21 16:56:16,978 - INFO - [ITEM] Created: redValue (Number) - Successfully created item
+2026-01-21 16:56:16,981 - INFO - [API] Created new item: blueValue
+2026-01-21 16:56:16,982 - INFO - [ITEM] Created: blueValue (Number) - Successfully created item
+2026-01-21 16:56:16,985 - INFO - [API] Created new item: greenValue
+2026-01-21 16:56:16,985 - INFO - [ITEM] Created: greenValue (Number) - Successfully created item
+2026-01-21 16:56:16,988 - INFO - [API] Created new item: TV_Klappe_offen
+2026-01-21 16:56:16,988 - INFO - [ITEM] Created: TV_Klappe_offen (Switch) - Successfully created item
+2026-01-21 16:56:16,991 - INFO - [API] Created new item: Rotwert_Wohnen
+2026-01-21 16:56:16,991 - INFO - [ITEM] Created: Rotwert_Wohnen (Number) - Successfully created item
+2026-01-21 16:56:16,995 - INFO - [API] Created new item: Gruenwert_Wohnen
+2026-01-21 16:56:16,995 - INFO - [ITEM] Created: Gruenwert_Wohnen (Number) - Successfully created item
+2026-01-21 16:56:16,998 - INFO - [API] Created new item: Blauwert_Wohnen
+2026-01-21 16:56:16,998 - INFO - [ITEM] Created: Blauwert_Wohnen (Number) - Successfully created item
+2026-01-21 16:56:17,000 - INFO - [API] Created new item: Weisswert_Wohnen
+2026-01-21 16:56:17,001 - INFO - [ITEM] Created: Weisswert_Wohnen (Number) - Successfully created item
+2026-01-21 16:56:17,004 - INFO - [API] Created new item: neue_Szene
+2026-01-21 16:56:17,004 - INFO - [ITEM] Created: neue_Szene (Number) - Successfully created item
+2026-01-21 16:56:17,007 - INFO - [API] Updated existing item: Hysterese_Rollaeden
+2026-01-21 16:56:17,007 - INFO - [ITEM] Updated: Hysterese_Rollaeden (Number) - Successfully updated item
+2026-01-21 16:56:17,010 - INFO - [API] Created new item: TV_Power
+2026-01-21 16:56:17,011 - INFO - [ITEM] Created: TV_Power (Switch) - Successfully created item
+2026-01-21 16:56:17,014 - INFO - [API] Created new item: TV_Power_bestaetigt
+2026-01-21 16:56:17,014 - INFO - [ITEM] Created: TV_Power_bestaetigt (Switch) - Successfully created item
+2026-01-21 16:56:17,017 - INFO - [API] Created new item: Szenenschalter_Saeule
+2026-01-21 16:56:17,020 - INFO - [ITEM] Created: Szenenschalter_Saeule (Number) - Successfully created item
+2026-01-21 16:56:17,023 - INFO - [API] Updated existing item: Szene
+2026-01-21 16:56:17,023 - INFO - [ITEM] Updated: Szene (Number) - Successfully updated item
+2026-01-21 16:56:17,025 - INFO - [API] Created new item: Rollaeden_setzen
+2026-01-21 16:56:17,026 - INFO - [ITEM] Created: Rollaeden_setzen (Number) - Successfully created item
+2026-01-21 16:56:17,029 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:17,029 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:17,034 - INFO - [API] Created new item: EG_Wohnen_TV
+2026-01-21 16:56:17,034 - INFO - [ITEM] Created: EG_Wohnen_TV (Dimmer) - Successfully created item
+2026-01-21 16:56:17,038 - INFO - [API] Created new item: EG_Wohnen_Spots_Mitten
+2026-01-21 16:56:17,039 - INFO - [ITEM] Created: EG_Wohnen_Spots_Mitten (Dimmer) - Successfully created item
+2026-01-21 16:56:17,042 - INFO - [API] Created new item: EG_Wohnen_Spots_Ecken
+2026-01-21 16:56:17,042 - INFO - [ITEM] Created: EG_Wohnen_Spots_Ecken (Dimmer) - Successfully created item
+2026-01-21 16:56:17,045 - INFO - [API] Created new item: EG_Wohnen_Decke_Krone
+2026-01-21 16:56:17,046 - INFO - [ITEM] Created: EG_Wohnen_Decke_Krone (Dimmer) - Successfully created item
+2026-01-21 16:56:17,049 - INFO - [API] Created new item: EG_Wohnen_Decke1_W
+2026-01-21 16:56:17,050 - INFO - [ITEM] Created: EG_Wohnen_Decke1_W (Dimmer) - Successfully created item
+2026-01-21 16:56:17,054 - INFO - [API] Created new item: EG_Wohnen_Decke2_W
+2026-01-21 16:56:17,055 - INFO - [ITEM] Created: EG_Wohnen_Decke2_W (Dimmer) - Successfully created item
+2026-01-21 16:56:17,060 - INFO - [API] Created new item: Szenenschalter_Bianca
+2026-01-21 16:56:17,060 - INFO - [ITEM] Created: Szenenschalter_Bianca (Number) - Successfully created item
+2026-01-21 16:56:17,064 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:17,064 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:17,068 - INFO - [API] Created new item: Dreambox
+2026-01-21 16:56:17,068 - INFO - [ITEM] Created: Dreambox (Switch) - Successfully created item
+2026-01-21 16:56:17,071 - INFO - [API] Created new item: AVR_Power
+2026-01-21 16:56:17,072 - INFO - [ITEM] Created: AVR_Power (Switch) - Successfully created item
+2026-01-21 16:56:17,076 - INFO - [API] Updated existing item: WohnraumTueren
+2026-01-21 16:56:17,077 - INFO - [ITEM] Updated: WohnraumTueren (Group) - Successfully updated item
+2026-01-21 16:56:17,080 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_Mitte
+2026-01-21 16:56:17,080 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_Mitte (Rollershutter) - Successfully updated item
+2026-01-21 16:56:17,083 - INFO - [API] Updated existing item: EG_Essen_Fenster_Kontakt
+2026-01-21 16:56:17,083 - INFO - [ITEM] Updated: EG_Essen_Fenster_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,086 - INFO - [API] Updated existing item: EG_Essen_Rolladen
+2026-01-21 16:56:17,086 - INFO - [ITEM] Updated: EG_Essen_Rolladen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:17,089 - INFO - [API] Updated existing item: EG_Wohnen_li1_Kontakt
+2026-01-21 16:56:17,089 - INFO - [ITEM] Updated: EG_Wohnen_li1_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,092 - INFO - [API] Updated existing item: EG_Wohnen_li2_Kontakt
+2026-01-21 16:56:17,093 - INFO - [ITEM] Updated: EG_Wohnen_li2_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,095 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_links
+2026-01-21 16:56:17,096 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_links (Rollershutter) - Successfully updated item
+2026-01-21 16:56:17,098 - INFO - [API] Updated existing item: EG_Wohnen_Mitte_li_Kontakt
+2026-01-21 16:56:17,099 - INFO - [ITEM] Updated: EG_Wohnen_Mitte_li_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,101 - INFO - [API] Updated existing item: EG_Wohnen_Mitte_re_Kontakt
+2026-01-21 16:56:17,102 - INFO - [ITEM] Updated: EG_Wohnen_Mitte_re_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,104 - INFO - [API] Updated existing item: EG_Wohnen_re1_Kontakt
+2026-01-21 16:56:17,104 - INFO - [ITEM] Updated: EG_Wohnen_re1_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,107 - INFO - [API] Updated existing item: EG_Wohnen_re2_Kontakt
+2026-01-21 16:56:17,108 - INFO - [ITEM] Updated: EG_Wohnen_re2_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,111 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_rechts
+2026-01-21 16:56:17,111 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_rechts (Rollershutter) - Successfully updated item
+2026-01-21 16:56:17,113 - INFO - [API] Updated existing item: EG_Wohnen_alt_Kontakt
+2026-01-21 16:56:17,114 - INFO - [ITEM] Updated: EG_Wohnen_alt_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,116 - INFO - [API] Updated existing item: EG_Wohnen_Rolladen
+2026-01-21 16:56:17,117 - INFO - [ITEM] Updated: EG_Wohnen_Rolladen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:17,119 - INFO - [API] Created new item: Hombot_Pause
+2026-01-21 16:56:17,120 - INFO - [ITEM] Created: Hombot_Pause (Switch) - Successfully created item
+2026-01-21 16:56:17,122 - INFO - [API] Created new item: Hombot_Job
+2026-01-21 16:56:17,123 - INFO - [ITEM] Created: Hombot_Job (Number) - Successfully created item
+2026-01-21 16:56:17,125 - INFO - [API] Created new item: morgens
+2026-01-21 16:56:17,126 - INFO - [ITEM] Created: morgens (Number) - Successfully created item
+2026-01-21 16:56:17,129 - INFO - [API] Created new item: tags
+2026-01-21 16:56:17,129 - INFO - [ITEM] Created: tags (Number) - Successfully created item
+2026-01-21 16:56:17,132 - INFO - [API] Created new item: abends
+2026-01-21 16:56:17,132 - INFO - [ITEM] Created: abends (Number) - Successfully created item
+2026-01-21 16:56:17,135 - INFO - [API] Created new item: nachts
+2026-01-21 16:56:17,135 - INFO - [ITEM] Created: nachts (Number) - Successfully created item
+2026-01-21 16:56:17,138 - INFO - [API] Updated existing item: Aus
+2026-01-21 16:56:17,138 - INFO - [ITEM] Updated: Aus (Number) - Successfully updated item
+2026-01-21 16:56:17,141 - INFO - [API] Created new item: Programm_Aus
+2026-01-21 16:56:17,141 - INFO - [ITEM] Created: Programm_Aus (Number) - Successfully created item
+2026-01-21 16:56:17,144 - INFO - [API] Created new item: Programm_Kamin
+2026-01-21 16:56:17,144 - INFO - [ITEM] Created: Programm_Kamin (Number) - Successfully created item
+2026-01-21 16:56:17,148 - INFO - [API] Created new item: Programm_Sturm
+2026-01-21 16:56:17,148 - INFO - [ITEM] Created: Programm_Sturm (Number) - Successfully created item
+2026-01-21 16:56:17,151 - INFO - [API] Created new item: Programm_Regenbogen
+2026-01-21 16:56:17,152 - INFO - [ITEM] Created: Programm_Regenbogen (Number) - Successfully created item
+2026-01-21 16:56:17,154 - INFO - [API] Created new item: Programm_Aurora
+2026-01-21 16:56:17,155 - INFO - [ITEM] Created: Programm_Aurora (Number) - Successfully created item
+2026-01-21 16:56:17,157 - INFO - [API] Created new item: Programm_Polizei
+2026-01-21 16:56:17,158 - INFO - [ITEM] Created: Programm_Polizei (Number) - Successfully created item
+2026-01-21 16:56:17,160 - ERROR - [ERROR] ItemCreation in create_item_from_builder for LichtTimer: Failed to create/update {'type': 'Timer', 'name': 'LichtTimer', 'label': 'LichtTimer', 'category': None, 'tags': [], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 16:56:17,163 - INFO - [API] Created new item: Licht_Nachlauf
+2026-01-21 16:56:17,163 - INFO - [ITEM] Created: Licht_Nachlauf (Number) - Successfully created item
+2026-01-21 16:56:17,166 - INFO - [API] Created new item: Nacht_Nachlauf
+2026-01-21 16:56:17,166 - INFO - [ITEM] Created: Nacht_Nachlauf (Number) - Successfully created item
+2026-01-21 16:56:17,169 - INFO - [API] Created new item: TV_Helligkeitsschwellwert
+2026-01-21 16:56:17,169 - INFO - [ITEM] Created: TV_Helligkeitsschwellwert (Number) - Successfully created item
+2026-01-21 16:56:17,172 - ERROR - [ERROR] ItemCreation in create_item_from_builder for hsb: Failed to create/update {'type': 'HSBType', 'name': 'hsb', 'label': 'hsb', 'category': None, 'tags': [], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 16:56:17,173 - ERROR - [ERROR] ItemCreation in create_item_from_builder for hsb2: Failed to create/update {'type': 'HSBType', 'name': 'hsb2', 'label': 'hsb2', 'category': None, 'tags': [], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 16:56:17,175 - ERROR - [ERROR] ItemCreation in create_item_from_builder for hsb3: Failed to create/update {'type': 'HSBType', 'name': 'hsb3', 'label': 'hsb3', 'category': None, 'tags': [], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 16:56:17,178 - INFO - [API] Created new item: Licht_aus
+2026-01-21 16:56:17,178 - INFO - [ITEM] Created: Licht_aus (String) - Successfully created item
+2026-01-21 16:56:17,181 - INFO - [API] Created new item: Treppe_morgens
+2026-01-21 16:56:17,182 - INFO - [ITEM] Created: Treppe_morgens (String) - Successfully created item
+2026-01-21 16:56:17,185 - INFO - [API] Created new item: Wohnen_morgens
+2026-01-21 16:56:17,186 - INFO - [ITEM] Created: Wohnen_morgens (String) - Successfully created item
+2026-01-21 16:56:17,189 - INFO - [API] Created new item: Treppe_tags
+2026-01-21 16:56:17,189 - INFO - [ITEM] Created: Treppe_tags (String) - Successfully created item
+2026-01-21 16:56:17,192 - INFO - [API] Created new item: Wohnen_tags
+2026-01-21 16:56:17,192 - INFO - [ITEM] Created: Wohnen_tags (String) - Successfully created item
+2026-01-21 16:56:17,195 - INFO - [API] Created new item: Treppe_TV
+2026-01-21 16:56:17,195 - INFO - [ITEM] Created: Treppe_TV (String) - Successfully created item
+2026-01-21 16:56:17,198 - INFO - [API] Created new item: Wohnen_TV
+2026-01-21 16:56:17,198 - INFO - [ITEM] Created: Wohnen_TV (String) - Successfully created item
+2026-01-21 16:56:17,201 - INFO - [API] Created new item: Deckenwert_TV
+2026-01-21 16:56:17,204 - INFO - [ITEM] Created: Deckenwert_TV (Number) - Successfully created item
+2026-01-21 16:56:17,207 - INFO - [API] Created new item: Treppe_Kino
+2026-01-21 16:56:17,208 - INFO - [ITEM] Created: Treppe_Kino (String) - Successfully created item
+2026-01-21 16:56:17,210 - INFO - [API] Created new item: Wohnen_Kino
+2026-01-21 16:56:17,211 - INFO - [ITEM] Created: Wohnen_Kino (String) - Successfully created item
+2026-01-21 16:56:17,213 - INFO - [API] Created new item: Treppe_abends
+2026-01-21 16:56:17,214 - INFO - [ITEM] Created: Treppe_abends (String) - Successfully created item
+2026-01-21 16:56:17,217 - INFO - [API] Created new item: Weisswert_Wohnen_abends
+2026-01-21 16:56:17,217 - INFO - [ITEM] Created: Weisswert_Wohnen_abends (Number) - Successfully created item
+2026-01-21 16:56:17,220 - INFO - [API] Created new item: Wohnen_abends
+2026-01-21 16:56:17,220 - INFO - [ITEM] Created: Wohnen_abends (String) - Successfully created item
+2026-01-21 16:56:17,223 - INFO - [API] Created new item: Deckenwert_abends
+2026-01-21 16:56:17,223 - INFO - [ITEM] Created: Deckenwert_abends (Number) - Successfully created item
+2026-01-21 16:56:17,225 - INFO - [API] Created new item: Treppe_nachts
+2026-01-21 16:56:17,226 - INFO - [ITEM] Created: Treppe_nachts (String) - Successfully created item
+2026-01-21 16:56:17,228 - INFO - [API] Created new item: Wohnen_nachts
+2026-01-21 16:56:17,228 - INFO - [ITEM] Created: Wohnen_nachts (String) - Successfully created item
+2026-01-21 16:56:17,231 - INFO - [API] Updated existing item: Szene
+2026-01-21 16:56:17,232 - INFO - [ITEM] Updated: Szene (Number) - Successfully updated item
+2026-01-21 16:56:17,235 - INFO - [API] Created new item: EG_Treppe_RGBW
+2026-01-21 16:56:17,235 - INFO - [ITEM] Created: EG_Treppe_RGBW (Color) - Successfully created item
+2026-01-21 16:56:17,238 - INFO - [API] Updated existing item: EG_Wohnen_Decke_Krone
+2026-01-21 16:56:17,238 - INFO - [ITEM] Updated: EG_Wohnen_Decke_Krone (Switch) - Successfully updated item
+2026-01-21 16:56:17,241 - INFO - [API] Created new item: EG_Bianca_Decke
+2026-01-21 16:56:17,241 - INFO - [ITEM] Created: EG_Bianca_Decke (Switch) - Successfully created item
+2026-01-21 16:56:17,243 - INFO - [API] Created new item: EG_Wohnen_Decke_RGBW
+2026-01-21 16:56:17,244 - INFO - [ITEM] Created: EG_Wohnen_Decke_RGBW (Color) - Successfully created item
+2026-01-21 16:56:17,246 - INFO - [API] Created new item: Garten_Terrasse_kurz
+2026-01-21 16:56:17,246 - INFO - [ITEM] Created: Garten_Terrasse_kurz (Switch) - Successfully created item
+2026-01-21 16:56:17,249 - INFO - [API] Created new item: Garten_Terrasse_lang
+2026-01-21 16:56:17,249 - INFO - [ITEM] Created: Garten_Terrasse_lang (Switch) - Successfully created item
+2026-01-21 16:56:17,252 - INFO - [API] Updated existing item: Garage_Kellertreppe
+2026-01-21 16:56:17,252 - INFO - [ITEM] Updated: Garage_Kellertreppe (Switch) - Successfully updated item
+2026-01-21 16:56:17,255 - INFO - [API] Created new item: mobil_Zwischenstecker20
+2026-01-21 16:56:17,256 - INFO - [ITEM] Created: mobil_Zwischenstecker20 (Switch) - Successfully created item
+2026-01-21 16:56:17,258 - INFO - [API] Created new item: EG_Kueche_Decke
+2026-01-21 16:56:17,259 - INFO - [ITEM] Created: EG_Kueche_Decke (Switch) - Successfully created item
+2026-01-21 16:56:17,262 - INFO - [API] Created new item: EG_Kuechenlichter_Insel
+2026-01-21 16:56:17,262 - INFO - [ITEM] Created: EG_Kuechenlichter_Insel (Number) - Successfully created item
+2026-01-21 16:56:17,265 - INFO - [API] Updated existing item: EG_Wohnen_TV
+2026-01-21 16:56:17,265 - INFO - [ITEM] Updated: EG_Wohnen_TV (Dimmer) - Successfully updated item
+2026-01-21 16:56:17,268 - INFO - [API] Created new item: EG_Wohnen_Iris1_Farbe
+2026-01-21 16:56:17,269 - INFO - [ITEM] Created: EG_Wohnen_Iris1_Farbe (Color) - Successfully created item
+2026-01-21 16:56:17,271 - INFO - [API] Created new item: EG_Wohnen_Iris3_Farbe
+2026-01-21 16:56:17,272 - INFO - [ITEM] Created: EG_Wohnen_Iris3_Farbe (Color) - Successfully created item
+2026-01-21 16:56:17,275 - INFO - [API] Created new item: Garten_Strahler_Tuer
+2026-01-21 16:56:17,276 - INFO - [ITEM] Created: Garten_Strahler_Tuer (Switch) - Successfully created item
+2026-01-21 16:56:17,280 - INFO - [API] Updated existing item: AVR_Power
+2026-01-21 16:56:17,280 - INFO - [ITEM] Updated: AVR_Power (Switch) - Successfully updated item
+2026-01-21 16:56:17,284 - INFO - [API] Created new item: EG_Wohnen_Decke_W
+2026-01-21 16:56:17,284 - INFO - [ITEM] Created: EG_Wohnen_Decke_W (Number) - Successfully created item
+2026-01-21 16:56:17,287 - INFO - [API] Created new item: EG_Wohnen_Decke2_RGBW
+2026-01-21 16:56:17,287 - INFO - [ITEM] Created: EG_Wohnen_Decke2_RGBW (Color) - Successfully created item
+2026-01-21 16:56:17,290 - INFO - [API] Updated existing item: EG_Wohnen_Decke2_W
+2026-01-21 16:56:17,291 - INFO - [ITEM] Updated: EG_Wohnen_Decke2_W (Number) - Successfully updated item
+2026-01-21 16:56:17,294 - INFO - [API] Updated existing item: EG_Wohnen_Spots_Mitten
+2026-01-21 16:56:17,294 - INFO - [ITEM] Updated: EG_Wohnen_Spots_Mitten (Number) - Successfully updated item
+2026-01-21 16:56:17,297 - INFO - [API] Updated existing item: EG_Wohnen_Spots_Ecken
+2026-01-21 16:56:17,297 - INFO - [ITEM] Updated: EG_Wohnen_Spots_Ecken (Number) - Successfully updated item
+2026-01-21 16:56:17,300 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:17,301 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:17,304 - INFO - [API] Created new item: EG_Wohnen_Auge_Lux
+2026-01-21 16:56:17,304 - INFO - [ITEM] Created: EG_Wohnen_Auge_Lux (Number) - Successfully created item
+2026-01-21 16:56:17,307 - INFO - [API] Created new item: EG_Essen_Decke
+2026-01-21 16:56:17,308 - INFO - [ITEM] Created: EG_Essen_Decke (Number) - Successfully created item
+2026-01-21 16:56:17,311 - INFO - [API] Created new item: EG_Kuechenlichter_Deckenstrip
+2026-01-21 16:56:17,311 - INFO - [ITEM] Created: EG_Kuechenlichter_Deckenstrip (Number) - Successfully created item
+2026-01-21 16:56:17,314 - INFO - [API] Created new item: EG_Kuechenlichter_Haengeschrank
+2026-01-21 16:56:17,314 - INFO - [ITEM] Created: EG_Kuechenlichter_Haengeschrank (Number) - Successfully created item
+2026-01-21 16:56:17,317 - INFO - [API] Created new item: Garten_Baeume_Animation
+2026-01-21 16:56:17,318 - INFO - [ITEM] Created: Garten_Baeume_Animation (Number) - Successfully created item
+2026-01-21 16:56:17,322 - INFO - [API] Updated existing item: Dreambox
+2026-01-21 16:56:17,322 - INFO - [ITEM] Updated: Dreambox (Switch) - Successfully updated item
+2026-01-21 16:56:17,325 - INFO - [API] Created new item: OG_Bad_Decke
+2026-01-21 16:56:17,326 - INFO - [ITEM] Created: OG_Bad_Decke (Switch) - Successfully created item
+2026-01-21 16:56:17,329 - INFO - [API] Created new item: EG_WC_Decke
+2026-01-21 16:56:17,329 - INFO - [ITEM] Created: EG_WC_Decke (Switch) - Successfully created item
+2026-01-21 16:56:17,331 - INFO - [API] Created new item: EG_Diele_Decke
+2026-01-21 16:56:17,332 - INFO - [ITEM] Created: EG_Diele_Decke (Number) - Successfully created item
+2026-01-21 16:56:17,335 - INFO - [API] Created new item: EG_Kabuff_Decke
+2026-01-21 16:56:17,335 - INFO - [ITEM] Created: EG_Kabuff_Decke (Switch) - Successfully created item
+2026-01-21 16:56:17,338 - INFO - [API] Updated existing item: Garage_Aussenlampe
+2026-01-21 16:56:17,338 - INFO - [ITEM] Updated: Garage_Aussenlampe (Switch) - Successfully updated item
+2026-01-21 16:56:17,341 - INFO - [API] Created new item: Garten_Baeume_RGBW
+2026-01-21 16:56:17,341 - INFO - [ITEM] Created: Garten_Baeume_RGBW (Color) - Successfully created item
+2026-01-21 16:56:17,344 - INFO - [API] Created new item: K_Flur_unten
+2026-01-21 16:56:17,344 - INFO - [ITEM] Created: K_Flur_unten (Switch) - Successfully created item
+2026-01-21 16:56:17,346 - INFO - [API] Created new item: K_Treppe
+2026-01-21 16:56:17,347 - INFO - [ITEM] Created: K_Treppe (Switch) - Successfully created item
+2026-01-21 16:56:17,349 - INFO - [API] Created new item: K_Waschkeller_Decke
+2026-01-21 16:56:17,350 - INFO - [ITEM] Created: K_Waschkeller_Decke (Switch) - Successfully created item
+2026-01-21 16:56:17,352 - INFO - [API] Created new item: D_Dachboden_Licht
+2026-01-21 16:56:17,352 - INFO - [ITEM] Created: D_Dachboden_Licht (Switch) - Successfully created item
+2026-01-21 16:56:17,355 - INFO - [API] Created new item: EG_Wohnen_Decke1_RGBW
+2026-01-21 16:56:17,355 - INFO - [ITEM] Created: EG_Wohnen_Decke1_RGBW (Color) - Successfully created item
+2026-01-21 16:56:17,357 - INFO - [API] Created new item: Anwesenheitsmodus
+2026-01-21 16:56:17,358 - INFO - [ITEM] Created: Anwesenheitsmodus (Number) - Successfully created item
+2026-01-21 16:56:17,360 - INFO - [API] Created new item: Szenen
+2026-01-21 16:56:17,361 - INFO - [ITEM] Created: Szenen (Group) - Successfully created item
+2026-01-21 16:56:17,363 - ERROR - [ERROR] ItemCreation in create_item_from_builder for triggeringItem: Failed to create/update {'type': 'Item', 'name': 'triggeringItem', 'label': 'triggeringItem', 'category': None, 'tags': [], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 16:56:17,365 - INFO - [API] Created new item: Rollaedenstatus
+2026-01-21 16:56:17,366 - INFO - [ITEM] Created: Rollaedenstatus (Number) - Successfully created item
+2026-01-21 16:56:17,369 - INFO - [API] Updated existing item: Rollaeden_setzen
+2026-01-21 16:56:17,369 - INFO - [ITEM] Updated: Rollaeden_setzen (Number) - Successfully updated item
+2026-01-21 16:56:17,372 - INFO - [API] Created new item: TV_Provider
+2026-01-21 16:56:17,372 - INFO - [ITEM] Created: TV_Provider (Number) - Successfully created item
+2026-01-21 16:56:17,375 - INFO - [API] Created new item: Durchsagen
+2026-01-21 16:56:17,375 - INFO - [ITEM] Created: Durchsagen (Switch) - Successfully created item
+2026-01-21 16:56:17,379 - INFO - [API] Created new item: Echo_Wohnen_TTS_Volume
+2026-01-21 16:56:17,379 - INFO - [ITEM] Created: Echo_Wohnen_TTS_Volume (Number) - Successfully created item
+2026-01-21 16:56:17,382 - INFO - [API] Created new item: Echo_Wohnen_TTS
+2026-01-21 16:56:17,383 - INFO - [ITEM] Created: Echo_Wohnen_TTS (String) - Successfully created item
+2026-01-21 16:56:17,386 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:17,386 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:17,389 - INFO - [API] Updated existing item: TV_Power
+2026-01-21 16:56:17,389 - INFO - [ITEM] Updated: TV_Power (Switch) - Successfully updated item
+2026-01-21 16:56:17,392 - INFO - [API] Created new item: TV_alive
+2026-01-21 16:56:17,392 - INFO - [ITEM] Created: TV_alive (Switch) - Successfully created item
+2026-01-21 16:56:17,395 - INFO - [API] Created new item: EG_WC_Auge
+2026-01-21 16:56:17,395 - INFO - [ITEM] Created: EG_WC_Auge (Switch) - Successfully created item
+2026-01-21 16:56:17,398 - INFO - [API] Updated existing item: EG_WC_Decke
+2026-01-21 16:56:17,398 - INFO - [ITEM] Updated: EG_WC_Decke (Dimmer) - Successfully updated item
+2026-01-21 16:56:17,401 - INFO - [API] Created new item: WC_Decke_Nachlauf
+2026-01-21 16:56:17,402 - INFO - [ITEM] Created: WC_Decke_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:17,405 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:17,405 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:17,408 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:17,408 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:17,411 - INFO - [API] Created new item: EG_WC_Auge_Lux
+2026-01-21 16:56:17,412 - INFO - [ITEM] Created: EG_WC_Auge_Lux (Number) - Successfully created item
+2026-01-21 16:56:17,415 - INFO - [API] Created new item: Szenenschalter_WC_Tuer
+2026-01-21 16:56:17,415 - INFO - [ITEM] Created: Szenenschalter_WC_Tuer (Number) - Successfully created item
+2026-01-21 16:56:17,418 - INFO - [API] Created new item: Stosslueftung_Dauer
+2026-01-21 16:56:17,419 - INFO - [ITEM] Created: Stosslueftung_Dauer (Number) - Successfully created item
+2026-01-21 16:56:17,422 - INFO - [API] Created new item: Lueftung_Modus
+2026-01-21 16:56:17,422 - INFO - [ITEM] Created: Lueftung_Modus (Number) - Successfully created item
+2026-01-21 16:56:17,425 - INFO - [API] Created new item: Testschalter
+2026-01-21 16:56:17,425 - INFO - [ITEM] Created: Testschalter (Switch) - Successfully created item
+2026-01-21 16:56:17,428 - INFO - [API] Created new item: Schwellwert_min_Luftfeuchte_Waschkeller
+2026-01-21 16:56:17,428 - INFO - [ITEM] Created: Schwellwert_min_Luftfeuchte_Waschkeller (Number) - Successfully created item
+2026-01-21 16:56:17,431 - INFO - [API] Created new item: Schwellwert_min_Luftfeuchte_Waschkeller_Sommer_statisch
+2026-01-21 16:56:17,431 - INFO - [ITEM] Created: Schwellwert_min_Luftfeuchte_Waschkeller_Sommer_statisch (Number) - Successfully created item
+2026-01-21 16:56:17,433 - INFO - [API] Created new item: Schwellwert_min_Luftfeuchte_Waschkeller_Winter_statisch
+2026-01-21 16:56:17,434 - INFO - [ITEM] Created: Schwellwert_min_Luftfeuchte_Waschkeller_Winter_statisch (Number) - Successfully created item
+2026-01-21 16:56:17,436 - INFO - [API] Created new item: Schwellwert_max_Luftfeuchte_Waschkeller
+2026-01-21 16:56:17,436 - INFO - [ITEM] Created: Schwellwert_max_Luftfeuchte_Waschkeller (Number) - Successfully created item
+2026-01-21 16:56:17,439 - INFO - [API] Created new item: Schwellwert_max_Luftfeuchte_Waschkeller_statisch
+2026-01-21 16:56:17,440 - INFO - [ITEM] Created: Schwellwert_max_Luftfeuchte_Waschkeller_statisch (Number) - Successfully created item
+2026-01-21 16:56:17,442 - INFO - [API] Created new item: Schwellwert_min_Temperatur_Waschkeller
+2026-01-21 16:56:17,442 - INFO - [ITEM] Created: Schwellwert_min_Temperatur_Waschkeller (Number) - Successfully created item
+2026-01-21 16:56:17,445 - INFO - [API] Created new item: Schwellwert_min_Temperatur_Waschkeller_statisch
+2026-01-21 16:56:17,445 - INFO - [ITEM] Created: Schwellwert_min_Temperatur_Waschkeller_statisch (Number) - Successfully created item
+2026-01-21 16:56:17,448 - INFO - [API] Created new item: Temp_Kuehlbedarf
+2026-01-21 16:56:17,448 - INFO - [ITEM] Created: Temp_Kuehlbedarf (Number) - Successfully created item
+2026-01-21 16:56:17,452 - INFO - [API] Created new item: Waschmaschine_Status
+2026-01-21 16:56:17,452 - INFO - [ITEM] Created: Waschmaschine_Status (Number) - Successfully created item
+2026-01-21 16:56:17,455 - INFO - [API] Created new item: Waschmaschine_Modus_OFF
+2026-01-21 16:56:17,455 - INFO - [ITEM] Created: Waschmaschine_Modus_OFF (Number) - Successfully created item
+2026-01-21 16:56:17,458 - INFO - [API] Created new item: Waschmaschine_Modus_STANDBY
+2026-01-21 16:56:17,458 - INFO - [ITEM] Created: Waschmaschine_Modus_STANDBY (Number) - Successfully created item
+2026-01-21 16:56:17,460 - INFO - [API] Created new item: Waschmaschine_Modus_ACTIVE
+2026-01-21 16:56:17,461 - INFO - [ITEM] Created: Waschmaschine_Modus_ACTIVE (Number) - Successfully created item
+2026-01-21 16:56:17,463 - INFO - [API] Created new item: Waschmaschine_Modus_FINISHED
+2026-01-21 16:56:17,463 - INFO - [ITEM] Created: Waschmaschine_Modus_FINISHED (Number) - Successfully created item
+2026-01-21 16:56:17,466 - INFO - [API] Created new item: EG_Kabuff_Auge
+2026-01-21 16:56:17,466 - INFO - [ITEM] Created: EG_Kabuff_Auge (Switch) - Successfully created item
+2026-01-21 16:56:17,468 - INFO - [API] Updated existing item: EG_Kabuff_Decke
+2026-01-21 16:56:17,469 - INFO - [ITEM] Updated: EG_Kabuff_Decke (Switch) - Successfully updated item
+2026-01-21 16:56:17,472 - INFO - [API] Updated existing item: K_Treppe
+2026-01-21 16:56:17,472 - INFO - [ITEM] Updated: K_Treppe (Switch) - Successfully updated item
+2026-01-21 16:56:17,475 - INFO - [API] Updated existing item: K_Flur_unten
+2026-01-21 16:56:17,475 - INFO - [ITEM] Updated: K_Flur_unten (Switch) - Successfully updated item
+2026-01-21 16:56:17,478 - INFO - [API] Created new item: Kabuff_Nachlauf
+2026-01-21 16:56:17,478 - INFO - [ITEM] Created: Kabuff_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:17,480 - INFO - [API] Created new item: Keller_Nachlauf
+2026-01-21 16:56:17,480 - INFO - [ITEM] Created: Keller_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:17,483 - INFO - [API] Created new item: Waschkeller_Nachlauf
+2026-01-21 16:56:17,483 - INFO - [ITEM] Created: Waschkeller_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:17,486 - INFO - [API] Created new item: K_ELW_Innentuer_Kontakt
+2026-01-21 16:56:17,486 - INFO - [ITEM] Created: K_ELW_Innentuer_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:17,489 - INFO - [API] Updated existing item: K_Waschkeller_Decke
+2026-01-21 16:56:17,489 - INFO - [ITEM] Updated: K_Waschkeller_Decke (Switch) - Successfully updated item
+2026-01-21 16:56:17,491 - INFO - [API] Created new item: K_Waschkeller_Auge
+2026-01-21 16:56:17,492 - INFO - [ITEM] Created: K_Waschkeller_Auge (Switch) - Successfully created item
+2026-01-21 16:56:17,494 - INFO - [API] Created new item: morgen_Temp_max
+2026-01-21 16:56:17,495 - INFO - [ITEM] Created: morgen_Temp_max (Number) - Successfully created item
+2026-01-21 16:56:17,497 - INFO - [API] Created new item: Kuehlbedarf_Kellerkuehlschrank
+2026-01-21 16:56:17,498 - INFO - [ITEM] Created: Kuehlbedarf_Kellerkuehlschrank (Number) - Successfully created item
+2026-01-21 16:56:17,501 - INFO - [API] Updated existing item: Temp_max
+2026-01-21 16:56:17,501 - INFO - [ITEM] Updated: Temp_max (Number) - Successfully updated item
+2026-01-21 16:56:17,504 - INFO - [API] Created new item: K_ELW_Kuehlschrank
+2026-01-21 16:56:17,504 - INFO - [ITEM] Created: K_ELW_Kuehlschrank (Switch) - Successfully created item
+2026-01-21 16:56:17,507 - INFO - [API] Created new item: K_ELW_Aussentuer_Kontakt
+2026-01-21 16:56:17,507 - INFO - [ITEM] Created: K_ELW_Aussentuer_Kontakt (Contact) - Successfully created item
+2026-01-21 16:56:17,511 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:17,511 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:17,514 - INFO - [API] Updated existing item: Garage_Kellertreppe
+2026-01-21 16:56:17,515 - INFO - [ITEM] Updated: Garage_Kellertreppe (Switch) - Successfully updated item
+2026-01-21 16:56:17,518 - INFO - [API] Created new item: K_Waschkeller_Ventilator
+2026-01-21 16:56:17,518 - INFO - [ITEM] Created: K_Waschkeller_Ventilator (Switch) - Successfully created item
+2026-01-21 16:56:17,521 - INFO - [API] Created new item: Waschkeller_Ventilator_Nachlauf
+2026-01-21 16:56:17,521 - INFO - [ITEM] Created: Waschkeller_Ventilator_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:17,524 - INFO - [API] Created new item: K_Sauna_Ventilator
+2026-01-21 16:56:17,524 - INFO - [ITEM] Created: K_Sauna_Ventilator (Switch) - Successfully created item
+2026-01-21 16:56:17,527 - INFO - [API] Created new item: Sauna_Ventilator_Nachlauf
+2026-01-21 16:56:17,527 - INFO - [ITEM] Created: Sauna_Ventilator_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:17,530 - INFO - [API] Created new item: Waschkeller_Lueftungsbedarf
+2026-01-21 16:56:17,531 - INFO - [ITEM] Created: Waschkeller_Lueftungsbedarf (Switch) - Successfully created item
+2026-01-21 16:56:17,534 - INFO - [API] Created new item: K_Waschkeller_Feuchtigkeit
+2026-01-21 16:56:17,534 - INFO - [ITEM] Created: K_Waschkeller_Feuchtigkeit (Number) - Successfully created item
+2026-01-21 16:56:17,538 - INFO - [API] Created new item: K_Waschkeller_Waschmaschine_Power
+2026-01-21 16:56:17,538 - INFO - [ITEM] Created: K_Waschkeller_Waschmaschine_Power (Number) - Successfully created item
+2026-01-21 16:56:17,541 - INFO - [API] Created new item: Waschmaschine_ausgeraeumt
+2026-01-21 16:56:17,541 - INFO - [ITEM] Created: Waschmaschine_ausgeraeumt (Switch) - Successfully created item
+2026-01-21 16:56:17,544 - INFO - [API] Created new item: Waschmaschine_Ausraeumen_pruefen
+2026-01-21 16:56:17,544 - INFO - [ITEM] Created: Waschmaschine_Ausraeumen_pruefen (Switch) - Successfully created item
+2026-01-21 16:56:17,546 - INFO - [API] Created new item: Waschmaschine_Benachrichtigung
+2026-01-21 16:56:17,547 - INFO - [ITEM] Created: Waschmaschine_Benachrichtigung (Switch) - Successfully created item
+2026-01-21 16:56:17,549 - INFO - [API] Created new item: markus_telegram_chatid
+2026-01-21 16:56:17,550 - INFO - [ITEM] Created: markus_telegram_chatid (Number) - Successfully created item
+2026-01-21 16:56:17,552 - INFO - [API] Created new item: Telegram_ReplyID
+2026-01-21 16:56:17,552 - INFO - [ITEM] Created: Telegram_ReplyID (String) - Successfully created item
+2026-01-21 16:56:17,554 - INFO - [API] Created new item: Telegram_lastMessageText
+2026-01-21 16:56:17,555 - INFO - [ITEM] Created: Telegram_lastMessageText (String) - Successfully created item
+2026-01-21 16:56:17,557 - INFO - [API] Created new item: Markus_daheim_Gruppe
+2026-01-21 16:56:17,558 - INFO - [ITEM] Created: Markus_daheim_Gruppe (Group) - Successfully created item
+2026-01-21 16:56:17,560 - INFO - [API] Created new item: Markus_daheim
+2026-01-21 16:56:17,561 - INFO - [ITEM] Created: Markus_daheim (Switch) - Successfully created item
+2026-01-21 16:56:17,564 - INFO - [API] Created new item: daheim
+2026-01-21 16:56:17,564 - INFO - [ITEM] Created: daheim (Switch) - Successfully created item
+2026-01-21 16:56:17,567 - INFO - [API] Created new item: Bianca_daheim_Gruppe
+2026-01-21 16:56:17,568 - INFO - [ITEM] Created: Bianca_daheim_Gruppe (Group) - Successfully created item
+2026-01-21 16:56:17,570 - INFO - [API] Created new item: Bianca_daheim
+2026-01-21 16:56:17,571 - INFO - [ITEM] Created: Bianca_daheim (Switch) - Successfully created item
+2026-01-21 16:56:17,573 - INFO - [API] Created new item: Tim_daheim_Gruppe
+2026-01-21 16:56:17,574 - INFO - [ITEM] Created: Tim_daheim_Gruppe (Group) - Successfully created item
+2026-01-21 16:56:17,576 - INFO - [API] Created new item: Tim_daheim
+2026-01-21 16:56:17,577 - INFO - [ITEM] Created: Tim_daheim (Switch) - Successfully created item
+2026-01-21 16:56:17,579 - INFO - [API] Created new item: Lutz_daheim_Gruppe
+2026-01-21 16:56:17,580 - INFO - [ITEM] Created: Lutz_daheim_Gruppe (Group) - Successfully created item
+2026-01-21 16:56:17,582 - INFO - [API] Created new item: Lutz_daheim
+2026-01-21 16:56:17,583 - INFO - [ITEM] Created: Lutz_daheim (Switch) - Successfully created item
+2026-01-21 16:56:17,585 - INFO - [API] Created new item: daheim_Gruppe
+2026-01-21 16:56:17,586 - INFO - [ITEM] Created: daheim_Gruppe (Group) - Successfully created item
+2026-01-21 16:56:17,588 - INFO - [API] Created new item: daheim_Timer
+2026-01-21 16:56:17,589 - INFO - [ITEM] Created: daheim_Timer (Switch) - Successfully created item
+2026-01-21 16:56:17,591 - INFO - [API] Created new item: Smartphones
+2026-01-21 16:56:17,592 - INFO - [ITEM] Created: Smartphones (Group) - Successfully created item
+2026-01-21 16:56:17,595 - INFO - [API] Created new item: BewegungsmelderInnen
+2026-01-21 16:56:17,595 - INFO - [ITEM] Created: BewegungsmelderInnen (Group) - Successfully created item
+2026-01-21 16:56:17,597 - INFO - [API] Updated existing item: EG_Bianca_Tuer_Kontakt
+2026-01-21 16:56:17,598 - INFO - [ITEM] Updated: EG_Bianca_Tuer_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:17,600 - INFO - [API] Created new item: Bianca_Tuer_oeffnen
+2026-01-21 16:56:17,601 - INFO - [ITEM] Created: Bianca_Tuer_oeffnen (Switch) - Successfully created item
+2026-01-21 16:56:17,603 - INFO - [API] Updated existing item: EG_Bianca_Rolladen
+2026-01-21 16:56:17,603 - INFO - [ITEM] Updated: EG_Bianca_Rolladen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:17,610 - INFO - [API] Updated existing item: Hysterese_Rollaeden
+2026-01-21 16:56:17,610 - INFO - [ITEM] Updated: Hysterese_Rollaeden (Number) - Successfully updated item
+2026-01-21 16:56:17,613 - INFO - [API] Created new item: Soll_Temp_Bianca
+2026-01-21 16:56:17,613 - INFO - [ITEM] Created: Soll_Temp_Bianca (Number) - Successfully created item
+2026-01-21 16:56:17,615 - INFO - [API] Created new item: EG_Bianca_Auge
+2026-01-21 16:56:17,616 - INFO - [ITEM] Created: EG_Bianca_Auge (Switch) - Successfully created item
+2026-01-21 16:56:17,618 - INFO - [API] Created new item: mobil_Zwischenstecker7
+2026-01-21 16:56:17,618 - INFO - [ITEM] Created: mobil_Zwischenstecker7 (Switch) - Successfully created item
+2026-01-21 16:56:17,621 - INFO - [API] Created new item: Bianca_Nachlauf
+2026-01-21 16:56:17,621 - INFO - [ITEM] Created: Bianca_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:17,624 - INFO - [API] Created new item: USV_Status
+2026-01-21 16:56:17,624 - INFO - [ITEM] Created: USV_Status (Switch) - Successfully created item
+2026-01-21 16:56:17,626 - INFO - [API] Updated existing item: markus_telegram_chatid
+2026-01-21 16:56:17,627 - INFO - [ITEM] Updated: markus_telegram_chatid (String) - Successfully updated item
+2026-01-21 16:56:17,629 - INFO - [API] Created new item: USV_Batterie_Laufzeit
+2026-01-21 16:56:17,629 - INFO - [ITEM] Created: USV_Batterie_Laufzeit (Number) - Successfully created item
+2026-01-21 16:56:17,641 - INFO - [API] Created new item: Fensteroeffnung_ueberpruefen
+2026-01-21 16:56:17,641 - INFO - [ITEM] Created: Fensteroeffnung_ueberpruefen (Switch) - Successfully created item
+2026-01-21 16:56:17,645 - INFO - [API] Created new item: Fenster
+2026-01-21 16:56:17,646 - INFO - [ITEM] Created: Fenster (Group) - Successfully created item
+2026-01-21 16:56:17,649 - INFO - [API] Created new item: Fensteroeffnung_maxDauer
+2026-01-21 16:56:17,650 - INFO - [ITEM] Created: Fensteroeffnung_maxDauer (Number) - Successfully created item
+2026-01-21 16:56:17,653 - INFO - [API] Created new item: Stummschaltung_Lueftung
+2026-01-21 16:56:17,654 - INFO - [ITEM] Created: Stummschaltung_Lueftung (Number) - Successfully created item
+2026-01-21 16:56:17,658 - INFO - [API] Created new item: Stummschaltung_Lueftung_Bianca
+2026-01-21 16:56:17,659 - INFO - [ITEM] Created: Stummschaltung_Lueftung_Bianca (Number) - Successfully created item
+2026-01-21 16:56:17,664 - INFO - [API] Updated existing item: Stosslueftung_Dauer
+2026-01-21 16:56:17,664 - INFO - [ITEM] Updated: Stosslueftung_Dauer (Number) - Successfully updated item
+2026-01-21 16:56:17,669 - INFO - [API] Updated existing item: Temp_min
+2026-01-21 16:56:17,670 - INFO - [ITEM] Updated: Temp_min (Number) - Successfully updated item
+2026-01-21 16:56:17,674 - INFO - [API] Created new item: EWT_Heizung_statisch
+2026-01-21 16:56:17,675 - INFO - [ITEM] Created: EWT_Heizung_statisch (Number) - Successfully created item
+2026-01-21 16:56:17,688 - INFO - [API] Created new item: EWT_Kuehlung_statisch
+2026-01-21 16:56:17,689 - INFO - [ITEM] Created: EWT_Kuehlung_statisch (Number) - Successfully created item
+2026-01-21 16:56:17,695 - INFO - [API] Created new item: EWT_Zuheizung
+2026-01-21 16:56:17,696 - INFO - [ITEM] Created: EWT_Zuheizung (Number) - Successfully created item
+2026-01-21 16:56:17,705 - INFO - [API] Created new item: EWT_Kuehlung
+2026-01-21 16:56:17,706 - INFO - [ITEM] Created: EWT_Kuehlung (Number) - Successfully created item
+2026-01-21 16:56:17,718 - INFO - [API] Updated existing item: Temp_max
+2026-01-21 16:56:17,719 - INFO - [ITEM] Updated: Temp_max (Number) - Successfully updated item
+2026-01-21 16:56:17,725 - INFO - [API] Created new item: morgen_Temp_min
+2026-01-21 16:56:17,726 - INFO - [ITEM] Created: morgen_Temp_min (Number) - Successfully created item
+2026-01-21 16:56:17,731 - INFO - [API] Created new item: aktuell_Temp
+2026-01-21 16:56:17,732 - INFO - [ITEM] Created: aktuell_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,736 - INFO - [API] Updated existing item: morgen_Temp_max
+2026-01-21 16:56:17,737 - INFO - [ITEM] Updated: morgen_Temp_max (Number) - Successfully updated item
+2026-01-21 16:56:17,742 - INFO - [API] Created new item: Temp_minMax
+2026-01-21 16:56:17,742 - INFO - [ITEM] Created: Temp_minMax (Number) - Successfully created item
+2026-01-21 16:56:17,746 - INFO - [API] Created new item: morgen_Temp_minMax
+2026-01-21 16:56:17,747 - INFO - [ITEM] Created: morgen_Temp_minMax (Number) - Successfully created item
+2026-01-21 16:56:17,767 - INFO - [API] Created new item: D_Lueftung_EWT_Pumpe
+2026-01-21 16:56:17,767 - INFO - [ITEM] Created: D_Lueftung_EWT_Pumpe (Switch) - Successfully created item
+2026-01-21 16:56:17,771 - ERROR - [ERROR] ItemCreation in create_item_from_builder for EG_Bianca_Auge: Failed to create/update {'type': 'Open বন্ধ', 'name': 'EG_Bianca_Auge', 'label': 'EG Bianca Auge', 'category': 'window', 'tags': ['OpenState'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 16:56:17,775 - INFO - [API] Created new item: Lueftung_TempIncoming
+2026-01-21 16:56:17,776 - INFO - [ITEM] Created: Lueftung_TempIncoming (Number) - Successfully created item
+2026-01-21 16:56:17,779 - INFO - [API] Created new item: D_Lueftung_Ventil_Bianca
+2026-01-21 16:56:17,780 - INFO - [ITEM] Created: D_Lueftung_Ventil_Bianca (Switch) - Successfully created item
+2026-01-21 16:56:17,783 - ERROR - [ERROR] ItemCreation in create_item_from_builder for OG_Markus_Auge: Failed to create/update {'type': 'Open বন্ধ', 'name': 'OG_Markus_Auge', 'label': 'OG Markus Auge', 'category': 'window', 'tags': ['OpenState'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 16:56:17,786 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:17,787 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:17,789 - INFO - [API] Updated existing item: Lueftung_Modus
+2026-01-21 16:56:17,790 - INFO - [ITEM] Updated: Lueftung_Modus (Number) - Successfully updated item
+2026-01-21 16:56:17,793 - INFO - [API] Created new item: AirQualityIndex
+2026-01-21 16:56:17,793 - INFO - [ITEM] Created: AirQualityIndex (Number) - Successfully created item
+2026-01-21 16:56:17,796 - INFO - [API] Created new item: AirQuality
+2026-01-21 16:56:17,797 - INFO - [ITEM] Created: AirQuality (Number) - Successfully created item
+2026-01-21 16:56:17,801 - INFO - [API] Updated existing item: K_Waschkeller_Feuchtigkeit
+2026-01-21 16:56:17,801 - INFO - [ITEM] Updated: K_Waschkeller_Feuchtigkeit (Number) - Successfully updated item
+2026-01-21 16:56:17,804 - INFO - [API] Created new item: Garten_Auge_Feuche
+2026-01-21 16:56:17,804 - INFO - [ITEM] Created: Garten_Auge_Feuche (Number) - Successfully created item
+2026-01-21 16:56:17,807 - INFO - [API] Created new item: K_Waschkeller_Temp
+2026-01-21 16:56:17,807 - INFO - [ITEM] Created: K_Waschkeller_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,810 - INFO - [API] Created new item: Garten_Auge2_Temp
+2026-01-21 16:56:17,810 - INFO - [ITEM] Created: Garten_Auge2_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,813 - INFO - [API] Created new item: Waschkeller_Lueftung
+2026-01-21 16:56:17,813 - INFO - [ITEM] Created: Waschkeller_Lueftung (Switch) - Successfully created item
+2026-01-21 16:56:17,816 - INFO - [API] Updated existing item: Waschkeller_Lueftungsbedarf
+2026-01-21 16:56:17,816 - INFO - [ITEM] Updated: Waschkeller_Lueftungsbedarf (Switch) - Successfully updated item
+2026-01-21 16:56:17,819 - INFO - [API] Updated existing item: Schwellwert_max_Luftfeuchte_Waschkeller
+2026-01-21 16:56:17,819 - INFO - [ITEM] Updated: Schwellwert_max_Luftfeuchte_Waschkeller (Number) - Successfully updated item
+2026-01-21 16:56:17,822 - INFO - [API] Updated existing item: Schwellwert_min_Luftfeuchte_Waschkeller
+2026-01-21 16:56:17,823 - INFO - [ITEM] Updated: Schwellwert_min_Luftfeuchte_Waschkeller (Number) - Successfully updated item
+2026-01-21 16:56:17,825 - INFO - [API] Updated existing item: Schwellwert_min_Temperatur_Waschkeller
+2026-01-21 16:56:17,826 - INFO - [ITEM] Updated: Schwellwert_min_Temperatur_Waschkeller (Number) - Successfully updated item
+2026-01-21 16:56:17,828 - INFO - [API] Created new item: Luftguete
+2026-01-21 16:56:17,828 - INFO - [ITEM] Created: Luftguete (String) - Successfully created item
+2026-01-21 16:56:17,831 - INFO - [API] Updated existing item: Fensteroeffnung_ueberpruefen
+2026-01-21 16:56:17,831 - INFO - [ITEM] Updated: Fensteroeffnung_ueberpruefen (Switch) - Successfully updated item
+2026-01-21 16:56:17,834 - INFO - [API] Updated existing item: Fenster
+2026-01-21 16:56:17,835 - INFO - [ITEM] Updated: Fenster (Group) - Successfully updated item
+2026-01-21 16:56:17,837 - INFO - [API] Updated existing item: markus_telegram_chatid
+2026-01-21 16:56:17,838 - INFO - [ITEM] Updated: markus_telegram_chatid (String) - Successfully updated item
+2026-01-21 16:56:17,840 - INFO - [API] Created new item: Korrektur_Ist_Temp_Diele
+2026-01-21 16:56:17,841 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Diele (Number) - Successfully created item
+2026-01-21 16:56:17,843 - INFO - [API] Created new item: Korrektur_Ist_Temp_WC
+2026-01-21 16:56:17,844 - INFO - [ITEM] Created: Korrektur_Ist_Temp_WC (Number) - Successfully created item
+2026-01-21 16:56:17,846 - INFO - [API] Created new item: Korrektur_Ist_Temp_Kueche
+2026-01-21 16:56:17,847 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Kueche (Number) - Successfully created item
+2026-01-21 16:56:17,849 - INFO - [API] Created new item: Korrektur_Ist_Temp_Bianca
+2026-01-21 16:56:17,850 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Bianca (Number) - Successfully created item
+2026-01-21 16:56:17,852 - INFO - [API] Created new item: Korrektur_Ist_Temp_Wohnen
+2026-01-21 16:56:17,852 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Wohnen (Number) - Successfully created item
+2026-01-21 16:56:17,855 - INFO - [API] Created new item: Korrektur_Ist_Temp_Essen
+2026-01-21 16:56:17,855 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Essen (Number) - Successfully created item
+2026-01-21 16:56:17,858 - INFO - [API] Created new item: Korrektur_Ist_Temp_Bad
+2026-01-21 16:56:17,858 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Bad (Number) - Successfully created item
+2026-01-21 16:56:17,860 - INFO - [API] Created new item: Korrektur_Ist_Temp_Markus
+2026-01-21 16:56:17,861 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Markus (Number) - Successfully created item
+2026-01-21 16:56:17,863 - INFO - [API] Created new item: Korrektur_Ist_Temp_Tim
+2026-01-21 16:56:17,864 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Tim (Number) - Successfully created item
+2026-01-21 16:56:17,866 - INFO - [API] Created new item: Korrektur_Ist_Temp_Lutz
+2026-01-21 16:56:17,867 - INFO - [ITEM] Created: Korrektur_Ist_Temp_Lutz (Number) - Successfully created item
+2026-01-21 16:56:17,870 - INFO - [API] Created new item: Korrektur_Ist_Temp_ELW
+2026-01-21 16:56:17,870 - INFO - [ITEM] Created: Korrektur_Ist_Temp_ELW (Number) - Successfully created item
+2026-01-21 16:56:17,873 - INFO - [API] Created new item: Korrektur_Ist_Temp_ELW_WC
+2026-01-21 16:56:17,873 - INFO - [ITEM] Created: Korrektur_Ist_Temp_ELW_WC (Number) - Successfully created item
+2026-01-21 16:56:17,876 - INFO - [API] Created new item: K_Buero_Thermo_Modus
+2026-01-21 16:56:17,876 - INFO - [ITEM] Created: K_Buero_Thermo_Modus (String) - Successfully created item
+2026-01-21 16:56:17,879 - INFO - [API] Created new item: K_ELW_Thermo_Modus
+2026-01-21 16:56:17,879 - INFO - [ITEM] Created: K_ELW_Thermo_Modus (String) - Successfully created item
+2026-01-21 16:56:17,882 - INFO - [API] Created new item: K_WC_Thermo_Modus
+2026-01-21 16:56:17,883 - INFO - [ITEM] Created: K_WC_Thermo_Modus (String) - Successfully created item
+2026-01-21 16:56:17,885 - INFO - [API] Created new item: K_Waschkeller_Thermo_Modus
+2026-01-21 16:56:17,886 - INFO - [ITEM] Created: K_Waschkeller_Thermo_Modus (String) - Successfully created item
+2026-01-21 16:56:17,888 - INFO - [API] Created new item: OG_Markus_Thermo_Modus
+2026-01-21 16:56:17,889 - INFO - [ITEM] Created: OG_Markus_Thermo_Modus (String) - Successfully created item
+2026-01-21 16:56:17,892 - INFO - [API] Created new item: OG_Tim_Thermo_Modus
+2026-01-21 16:56:17,892 - INFO - [ITEM] Created: OG_Tim_Thermo_Modus (String) - Successfully created item
+2026-01-21 16:56:17,896 - INFO - [API] Created new item: OG_Lutz_Thermo_Modus
+2026-01-21 16:56:17,896 - INFO - [ITEM] Created: OG_Lutz_Thermo_Modus (String) - Successfully created item
+2026-01-21 16:56:17,899 - INFO - [API] Created new item: SteuerTemp
+2026-01-21 16:56:17,899 - INFO - [ITEM] Created: SteuerTemp (Number) - Successfully created item
+2026-01-21 16:56:17,902 - INFO - [API] Created new item: SollTempBoden
+2026-01-21 16:56:17,903 - INFO - [ITEM] Created: SollTempBoden (Number) - Successfully created item
+2026-01-21 16:56:17,906 - INFO - [API] Created new item: SollTempTherm
+2026-01-21 16:56:17,906 - INFO - [ITEM] Created: SollTempTherm (Number) - Successfully created item
+2026-01-21 16:56:17,909 - INFO - [API] Created new item: KorrekturTemp
+2026-01-21 16:56:17,909 - INFO - [ITEM] Created: KorrekturTemp (Number) - Successfully created item
+2026-01-21 16:56:17,912 - INFO - [API] Created new item: TempInnen
+2026-01-21 16:56:17,912 - INFO - [ITEM] Created: TempInnen (Number) - Successfully created item
+2026-01-21 16:56:17,915 - INFO - [API] Updated existing item: Anwesenheitsmodus
+2026-01-21 16:56:17,915 - INFO - [ITEM] Updated: Anwesenheitsmodus (Number) - Successfully updated item
+2026-01-21 16:56:17,917 - INFO - [API] Created new item: EG_Diele_Auge_Temp
+2026-01-21 16:56:17,918 - INFO - [ITEM] Created: EG_Diele_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,920 - INFO - [API] Created new item: EG_WC_Auge_Temp
+2026-01-21 16:56:17,921 - INFO - [ITEM] Created: EG_WC_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,923 - INFO - [API] Created new item: EG_Kueche_Auge_Temp
+2026-01-21 16:56:17,923 - INFO - [ITEM] Created: EG_Kueche_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,925 - INFO - [API] Created new item: EG_Wohnen_Auge_Temp
+2026-01-21 16:56:17,926 - INFO - [ITEM] Created: EG_Wohnen_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,928 - INFO - [API] Created new item: EG_Bianca_Auge_Temp
+2026-01-21 16:56:17,928 - INFO - [ITEM] Created: EG_Bianca_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,931 - INFO - [API] Created new item: OG_Bad_Auge_Temp
+2026-01-21 16:56:17,931 - INFO - [ITEM] Created: OG_Bad_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,934 - INFO - [API] Created new item: OG_Markus_Auge_Temp
+2026-01-21 16:56:17,934 - INFO - [ITEM] Created: OG_Markus_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,937 - INFO - [API] Created new item: OG_Tim_Auge_Temp
+2026-01-21 16:56:17,937 - INFO - [ITEM] Created: OG_Tim_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,940 - INFO - [API] Created new item: OG_Lutz_Auge_Temp
+2026-01-21 16:56:17,940 - INFO - [ITEM] Created: OG_Lutz_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:17,943 - INFO - [API] Created new item: K_ELW_Thermo_Ist
+2026-01-21 16:56:17,943 - INFO - [ITEM] Created: K_ELW_Thermo_Ist (Number) - Successfully created item
+2026-01-21 16:56:17,946 - INFO - [API] Created new item: K_WC_Thermo_Ist
+2026-01-21 16:56:17,947 - INFO - [ITEM] Created: K_WC_Thermo_Ist (Number) - Successfully created item
+2026-01-21 16:56:17,951 - INFO - [API] Created new item: Soll_Temp_Diele
+2026-01-21 16:56:17,952 - INFO - [ITEM] Created: Soll_Temp_Diele (Number) - Successfully created item
+2026-01-21 16:56:17,955 - INFO - [API] Created new item: Soll_Temp_WC
+2026-01-21 16:56:17,955 - INFO - [ITEM] Created: Soll_Temp_WC (Number) - Successfully created item
+2026-01-21 16:56:17,958 - INFO - [API] Created new item: Soll_Temp_Kueche
+2026-01-21 16:56:17,959 - INFO - [ITEM] Created: Soll_Temp_Kueche (Number) - Successfully created item
+2026-01-21 16:56:17,962 - INFO - [API] Created new item: Soll_Temp_Essen
+2026-01-21 16:56:17,963 - INFO - [ITEM] Created: Soll_Temp_Essen (Number) - Successfully created item
+2026-01-21 16:56:17,966 - INFO - [API] Updated existing item: Soll_Temp_Wohnen
+2026-01-21 16:56:17,967 - INFO - [ITEM] Updated: Soll_Temp_Wohnen (Number) - Successfully updated item
+2026-01-21 16:56:17,970 - INFO - [API] Updated existing item: Soll_Temp_Bianca
+2026-01-21 16:56:17,971 - INFO - [ITEM] Updated: Soll_Temp_Bianca (Number) - Successfully updated item
+2026-01-21 16:56:17,973 - INFO - [API] Created new item: Soll_Temp_Bad
+2026-01-21 16:56:17,974 - INFO - [ITEM] Created: Soll_Temp_Bad (Number) - Successfully created item
+2026-01-21 16:56:17,977 - INFO - [API] Created new item: OG_Markus_Thermo_Soll
+2026-01-21 16:56:17,977 - INFO - [ITEM] Created: OG_Markus_Thermo_Soll (Number) - Successfully created item
+2026-01-21 16:56:17,981 - INFO - [API] Created new item: OG_Tim_Thermo_Soll
+2026-01-21 16:56:17,981 - INFO - [ITEM] Created: OG_Tim_Thermo_Soll (Number) - Successfully created item
+2026-01-21 16:56:17,985 - INFO - [API] Created new item: OG_Lutz_Thermo_Soll
+2026-01-21 16:56:17,985 - INFO - [ITEM] Created: OG_Lutz_Thermo_Soll (Number) - Successfully created item
+2026-01-21 16:56:17,988 - INFO - [API] Created new item: K_ELW_Thermo_Soll
+2026-01-21 16:56:17,988 - INFO - [ITEM] Created: K_ELW_Thermo_Soll (Number) - Successfully created item
+2026-01-21 16:56:17,991 - INFO - [API] Created new item: K_WC_Thermo_Soll
+2026-01-21 16:56:17,992 - INFO - [ITEM] Created: K_WC_Thermo_Soll (Number) - Successfully created item
+2026-01-21 16:56:17,994 - INFO - [API] Created new item: Ist_Temp_Diele
+2026-01-21 16:56:17,995 - INFO - [ITEM] Created: Ist_Temp_Diele (Number) - Successfully created item
+2026-01-21 16:56:17,998 - INFO - [API] Created new item: Ist_Temp_WC
+2026-01-21 16:56:17,998 - INFO - [ITEM] Created: Ist_Temp_WC (Number) - Successfully created item
+2026-01-21 16:56:18,002 - INFO - [API] Created new item: Ist_Temp_Kueche
+2026-01-21 16:56:18,002 - INFO - [ITEM] Created: Ist_Temp_Kueche (Number) - Successfully created item
+2026-01-21 16:56:18,005 - INFO - [API] Created new item: Ist_Temp_Essen
+2026-01-21 16:56:18,006 - INFO - [ITEM] Created: Ist_Temp_Essen (Number) - Successfully created item
+2026-01-21 16:56:18,010 - INFO - [API] Created new item: Ist_Temp_Wohnen
+2026-01-21 16:56:18,010 - INFO - [ITEM] Created: Ist_Temp_Wohnen (Number) - Successfully created item
+2026-01-21 16:56:18,014 - INFO - [API] Created new item: Ist_Temp_Bianca
+2026-01-21 16:56:18,014 - INFO - [ITEM] Created: Ist_Temp_Bianca (Number) - Successfully created item
+2026-01-21 16:56:18,017 - INFO - [API] Created new item: Ist_Temp_Bad
+2026-01-21 16:56:18,018 - INFO - [ITEM] Created: Ist_Temp_Bad (Number) - Successfully created item
+2026-01-21 16:56:18,021 - INFO - [API] Created new item: Ist_Temp_Markus
+2026-01-21 16:56:18,021 - INFO - [ITEM] Created: Ist_Temp_Markus (Number) - Successfully created item
+2026-01-21 16:56:18,024 - INFO - [API] Created new item: Ist_Temp_Tim
+2026-01-21 16:56:18,025 - INFO - [ITEM] Created: Ist_Temp_Tim (Number) - Successfully created item
+2026-01-21 16:56:18,028 - INFO - [API] Created new item: Ist_Temp_Lutz
+2026-01-21 16:56:18,029 - INFO - [ITEM] Created: Ist_Temp_Lutz (Number) - Successfully created item
+2026-01-21 16:56:18,032 - INFO - [API] Created new item: Ist_Temp_ELW
+2026-01-21 16:56:18,033 - INFO - [ITEM] Created: Ist_Temp_ELW (Number) - Successfully created item
+2026-01-21 16:56:18,036 - INFO - [API] Created new item: Ist_Temp_ELW_WC
+2026-01-21 16:56:18,037 - INFO - [ITEM] Created: Ist_Temp_ELW_WC (Number) - Successfully created item
+2026-01-21 16:56:18,040 - INFO - [API] Created new item: K_Heizung_Pumpe_BK
+2026-01-21 16:56:18,041 - INFO - [ITEM] Created: K_Heizung_Pumpe_BK (Switch) - Successfully created item
+2026-01-21 16:56:18,043 - INFO - [API] Created new item: K_Heizung_Pumpe_MK1
+2026-01-21 16:56:18,043 - INFO - [ITEM] Created: K_Heizung_Pumpe_MK1 (Switch) - Successfully created item
+2026-01-21 16:56:18,046 - INFO - [API] Updated existing item: aktuell_Temp
+2026-01-21 16:56:18,046 - INFO - [ITEM] Updated: aktuell_Temp (Number) - Successfully updated item
+2026-01-21 16:56:18,050 - INFO - [API] Created new item: EG_Diele_FBH
+2026-01-21 16:56:18,050 - INFO - [ITEM] Created: EG_Diele_FBH (Switch) - Successfully created item
+2026-01-21 16:56:18,053 - INFO - [API] Created new item: EG_WC_FBH
+2026-01-21 16:56:18,053 - INFO - [ITEM] Created: EG_WC_FBH (Switch) - Successfully created item
+2026-01-21 16:56:18,056 - INFO - [API] Created new item: EG_Kueche_FBH
+2026-01-21 16:56:18,056 - INFO - [ITEM] Created: EG_Kueche_FBH (Switch) - Successfully created item
+2026-01-21 16:56:18,059 - INFO - [API] Created new item: EG_Essen_FBH_links
+2026-01-21 16:56:18,059 - INFO - [ITEM] Created: EG_Essen_FBH_links (Switch) - Successfully created item
+2026-01-21 16:56:18,062 - INFO - [API] Created new item: EG_Essen_FBH_rechts
+2026-01-21 16:56:18,062 - INFO - [ITEM] Created: EG_Essen_FBH_rechts (Switch) - Successfully created item
+2026-01-21 16:56:18,065 - INFO - [API] Created new item: EG_Bianca_FBH
+2026-01-21 16:56:18,065 - INFO - [ITEM] Created: EG_Bianca_FBH (Switch) - Successfully created item
+2026-01-21 16:56:18,068 - INFO - [API] Created new item: EG_Wohnen_FBH
+2026-01-21 16:56:18,068 - INFO - [ITEM] Created: EG_Wohnen_FBH (Switch) - Successfully created item
+2026-01-21 16:56:18,071 - INFO - [API] Created new item: OG_Bad_FBH
+2026-01-21 16:56:18,071 - INFO - [ITEM] Created: OG_Bad_FBH (Switch) - Successfully created item
+2026-01-21 16:56:18,074 - INFO - [API] Created new item: Ferienschaltung
+2026-01-21 16:56:18,074 - INFO - [ITEM] Created: Ferienschaltung (Switch) - Successfully created item
+2026-01-21 16:56:18,079 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:18,080 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,083 - INFO - [API] Created new item: arbeitsfreierTag
+2026-01-21 16:56:18,083 - INFO - [ITEM] Created: arbeitsfreierTag (Switch) - Successfully created item
+2026-01-21 16:56:18,086 - INFO - [API] Created new item: CoronaRegiert
+2026-01-21 16:56:18,087 - INFO - [ITEM] Created: CoronaRegiert (Switch) - Successfully created item
+2026-01-21 16:56:18,090 - INFO - [API] Created new item: FBH_morgens_vorwaermen_Einstellung
+2026-01-21 16:56:18,090 - INFO - [ITEM] Created: FBH_morgens_vorwaermen_Einstellung (Number) - Successfully created item
+2026-01-21 16:56:18,093 - INFO - [API] Created new item: Markus_owntracks_daheim
+2026-01-21 16:56:18,094 - INFO - [ITEM] Created: Markus_owntracks_daheim (Switch) - Successfully created item
+2026-01-21 16:56:18,097 - INFO - [API] Created new item: Bianca_owntracks_daheim
+2026-01-21 16:56:18,097 - INFO - [ITEM] Created: Bianca_owntracks_daheim (Switch) - Successfully created item
+2026-01-21 16:56:18,100 - INFO - [API] Created new item: Lutz_owntracks_Schule
+2026-01-21 16:56:18,100 - INFO - [ITEM] Created: Lutz_owntracks_Schule (Switch) - Successfully created item
+2026-01-21 16:56:18,103 - INFO - [API] Created new item: Lutz_owntracks_daheim
+2026-01-21 16:56:18,103 - INFO - [ITEM] Created: Lutz_owntracks_daheim (Switch) - Successfully created item
+2026-01-21 16:56:18,105 - INFO - [API] Created new item: Tim_owntracks_daheim
+2026-01-21 16:56:18,107 - INFO - [ITEM] Created: Tim_owntracks_daheim (Switch) - Successfully created item
+2026-01-21 16:56:18,113 - INFO - [API] Created new item: Tim_owntracks_Uni
+2026-01-21 16:56:18,114 - INFO - [ITEM] Created: Tim_owntracks_Uni (Switch) - Successfully created item
+2026-01-21 16:56:18,118 - INFO - [API] Created new item: Markus_owntracks_Arbeit_BI
+2026-01-21 16:56:18,118 - INFO - [ITEM] Created: Markus_owntracks_Arbeit_BI (Switch) - Successfully created item
+2026-01-21 16:56:18,122 - INFO - [API] Created new item: Bianca_owntracks_Elsener
+2026-01-21 16:56:18,122 - INFO - [ITEM] Created: Bianca_owntracks_Elsener (Switch) - Successfully created item
+2026-01-21 16:56:18,125 - INFO - [API] Created new item: Bianca_owntracks_Talle
+2026-01-21 16:56:18,126 - INFO - [ITEM] Created: Bianca_owntracks_Talle (Switch) - Successfully created item
+2026-01-21 16:56:18,129 - INFO - [API] Created new item: D_Dachboden_Treppe_Kontakt
+2026-01-21 16:56:18,130 - INFO - [ITEM] Created: D_Dachboden_Treppe_Kontakt (Switch) - Successfully created item
+2026-01-21 16:56:18,133 - INFO - [API] Updated existing item: D_Dachboden_Licht
+2026-01-21 16:56:18,133 - INFO - [ITEM] Updated: D_Dachboden_Licht (Switch) - Successfully updated item
+2026-01-21 16:56:18,136 - INFO - [API] Created new item: Insel_Leuchtstaerke
+2026-01-21 16:56:18,137 - INFO - [ITEM] Created: Insel_Leuchtstaerke (Number) - Successfully created item
+2026-01-21 16:56:18,140 - INFO - [API] Created new item: neue_Kuechen_Leuchtstaerke
+2026-01-21 16:56:18,140 - INFO - [ITEM] Created: neue_Kuechen_Leuchtstaerke (Number) - Successfully created item
+2026-01-21 16:56:18,143 - INFO - [API] Created new item: Kueche_Nachlauf
+2026-01-21 16:56:18,143 - INFO - [ITEM] Created: Kueche_Nachlauf (Number) - Successfully created item
+2026-01-21 16:56:18,147 - INFO - [API] Updated existing item: EG_Kueche_Tuer_Kontakt
+2026-01-21 16:56:18,147 - INFO - [ITEM] Updated: EG_Kueche_Tuer_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,150 - INFO - [API] Updated existing item: EG_Kueche_Rolladen_Fenster
+2026-01-21 16:56:18,151 - INFO - [ITEM] Updated: EG_Kueche_Rolladen_Fenster (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,154 - INFO - [API] Updated existing item: EG_Kueche_Rolladen_Tuer
+2026-01-21 16:56:18,154 - INFO - [ITEM] Updated: EG_Kueche_Rolladen_Tuer (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,157 - INFO - [API] Updated existing item: Hysterese_Rollaeden
+2026-01-21 16:56:18,158 - INFO - [ITEM] Updated: Hysterese_Rollaeden (Number) - Successfully updated item
+2026-01-21 16:56:18,160 - INFO - [API] Created new item: EG_Kueche_Auge
+2026-01-21 16:56:18,161 - INFO - [ITEM] Created: EG_Kueche_Auge (Switch) - Successfully created item
+2026-01-21 16:56:18,163 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:18,164 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,167 - INFO - [API] Updated existing item: Szene
+2026-01-21 16:56:18,167 - INFO - [ITEM] Updated: Szene (Number) - Successfully updated item
+2026-01-21 16:56:18,171 - INFO - [API] Updated existing item: EG_Kuechenlichter_Haengeschrank
+2026-01-21 16:56:18,171 - INFO - [ITEM] Updated: EG_Kuechenlichter_Haengeschrank (Dimmer) - Successfully updated item
+2026-01-21 16:56:18,174 - INFO - [API] Created new item: Kueche_Haengeschrank_Nachlauf
+2026-01-21 16:56:18,175 - INFO - [ITEM] Created: Kueche_Haengeschrank_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:18,177 - INFO - [API] Created new item: Szenenschalter_Kueche
+2026-01-21 16:56:18,178 - INFO - [ITEM] Created: Szenenschalter_Kueche (Number) - Successfully created item
+2026-01-21 16:56:18,181 - INFO - [API] Updated existing item: EG_Kuechenlichter_Insel
+2026-01-21 16:56:18,182 - INFO - [ITEM] Updated: EG_Kuechenlichter_Insel (Dimmer) - Successfully updated item
+2026-01-21 16:56:18,185 - INFO - [API] Updated existing item: EG_Kueche_Decke
+2026-01-21 16:56:18,185 - INFO - [ITEM] Updated: EG_Kueche_Decke (Switch) - Successfully updated item
+2026-01-21 16:56:18,188 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:18,189 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:18,191 - INFO - [API] Updated existing item: EG_Kuechenlichter_Deckenstrip
+2026-01-21 16:56:18,192 - INFO - [ITEM] Updated: EG_Kuechenlichter_Deckenstrip (Dimmer) - Successfully updated item
+2026-01-21 16:56:18,194 - INFO - [API] Created new item: Kueche_Strip_Nachlauf
+2026-01-21 16:56:18,195 - INFO - [ITEM] Created: Kueche_Strip_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:18,198 - INFO - [API] Created new item: EG_Kueche_Auge_Lux
+2026-01-21 16:56:18,198 - INFO - [ITEM] Created: EG_Kueche_Auge_Lux (Number) - Successfully created item
+2026-01-21 16:56:18,203 - INFO - [API] Created new item: EG_Diele_Auge
+2026-01-21 16:56:18,204 - INFO - [ITEM] Created: EG_Diele_Auge (Switch) - Successfully created item
+2026-01-21 16:56:18,207 - INFO - [API] Updated existing item: EG_Diele_Eingangstuer_Kontakt
+2026-01-21 16:56:18,207 - INFO - [ITEM] Updated: EG_Diele_Eingangstuer_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,210 - INFO - [API] Updated existing item: EG_Diele_Decke
+2026-01-21 16:56:18,210 - INFO - [ITEM] Updated: EG_Diele_Decke (Dimmer) - Successfully updated item
+2026-01-21 16:56:18,212 - INFO - [API] Created new item: Diele_Nachlauf
+2026-01-21 16:56:18,213 - INFO - [ITEM] Created: Diele_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:18,215 - INFO - [API] Created new item: EG_Diele_Auge_Lux
+2026-01-21 16:56:18,215 - INFO - [ITEM] Created: EG_Diele_Auge_Lux (Number) - Successfully created item
+2026-01-21 16:56:18,217 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:18,218 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,220 - INFO - [API] Created new item: EG_Diele_Klingel
+2026-01-21 16:56:18,221 - INFO - [ITEM] Created: EG_Diele_Klingel (Switch) - Successfully created item
+2026-01-21 16:56:18,223 - INFO - [API] Created new item: Klingelton
+2026-01-21 16:56:18,223 - INFO - [ITEM] Created: Klingelton (Number) - Successfully created item
+2026-01-21 16:56:18,226 - INFO - [API] Created new item: Blinklicht
+2026-01-21 16:56:18,226 - INFO - [ITEM] Created: Blinklicht (Switch) - Successfully created item
+2026-01-21 16:56:18,228 - INFO - [API] Updated existing item: markus_telegram_chatid
+2026-01-21 16:56:18,228 - INFO - [ITEM] Updated: markus_telegram_chatid (String) - Successfully updated item
+2026-01-21 16:56:18,231 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:18,231 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:18,234 - INFO - [API] Created new item: Diele_Leuchtstaerke_nachts
+2026-01-21 16:56:18,234 - INFO - [ITEM] Created: Diele_Leuchtstaerke_nachts (Number) - Successfully created item
+2026-01-21 16:56:18,236 - INFO - [API] Created new item: Lautstaerke_Klingel
+2026-01-21 16:56:18,237 - INFO - [ITEM] Created: Lautstaerke_Klingel (Number) - Successfully created item
+2026-01-21 16:56:18,239 - INFO - [API] Created new item: Klingellicht_Reset
+2026-01-21 16:56:18,239 - INFO - [ITEM] Created: Klingellicht_Reset (Number) - Successfully created item
+2026-01-21 16:56:18,242 - INFO - [API] Created new item: Klingel_Nachlauf
+2026-01-21 16:56:18,242 - INFO - [ITEM] Created: Klingel_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:18,245 - INFO - [API] Updated existing item: EG_Treppe_RGBW
+2026-01-21 16:56:18,245 - INFO - [ITEM] Updated: EG_Treppe_RGBW (Color) - Successfully updated item
+2026-01-21 16:56:18,248 - INFO - [API] Created new item: EG_Treppe_W
+2026-01-21 16:56:18,248 - INFO - [ITEM] Created: EG_Treppe_W (Dimmer) - Successfully created item
+2026-01-21 16:56:18,250 - INFO - [API] Created new item: Szenenschalter_Empore
+2026-01-21 16:56:18,251 - INFO - [ITEM] Created: Szenenschalter_Empore (String) - Successfully created item
+2026-01-21 16:56:18,253 - INFO - [API] Created new item: Szenenschalter_Treppe
+2026-01-21 16:56:18,253 - INFO - [ITEM] Created: Szenenschalter_Treppe (String) - Successfully created item
+2026-01-21 16:56:18,255 - INFO - [API] Created new item: Treppe_Nachlauf
+2026-01-21 16:56:18,256 - INFO - [ITEM] Created: Treppe_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:18,258 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:18,258 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,261 - INFO - [API] Created new item: telegramAction
+2026-01-21 16:56:18,261 - INFO - [ITEM] Created: telegramAction (String) - Successfully created item
+2026-01-21 16:56:18,263 - INFO - [API] Created new item: waitTimer
+2026-01-21 16:56:18,264 - INFO - [ITEM] Created: waitTimer (String) - Successfully created item
+2026-01-21 16:56:18,266 - INFO - [API] Created new item: RegenTimer
+2026-01-21 16:56:18,266 - INFO - [ITEM] Created: RegenTimer (String) - Successfully created item
+2026-01-21 16:56:18,268 - INFO - [API] Created new item: LandroidTorTimer
+2026-01-21 16:56:18,269 - INFO - [ITEM] Created: LandroidTorTimer (String) - Successfully created item
+2026-01-21 16:56:18,271 - INFO - [API] Created new item: LandroidTorTimer2
+2026-01-21 16:56:18,272 - INFO - [ITEM] Created: LandroidTorTimer2 (String) - Successfully created item
+2026-01-21 16:56:18,274 - INFO - [API] Created new item: waitTimerLichtkurz
+2026-01-21 16:56:18,274 - INFO - [ITEM] Created: waitTimerLichtkurz (String) - Successfully created item
+2026-01-21 16:56:18,276 - INFO - [API] Created new item: waitTimerLichtlang
+2026-01-21 16:56:18,277 - INFO - [ITEM] Created: waitTimerLichtlang (String) - Successfully created item
+2026-01-21 16:56:18,279 - INFO - [API] Created new item: TimerPumpe
+2026-01-21 16:56:18,279 - INFO - [ITEM] Created: TimerPumpe (String) - Successfully created item
+2026-01-21 16:56:18,282 - INFO - [API] Updated existing item: hsbValue
+2026-01-21 16:56:18,282 - INFO - [ITEM] Updated: hsbValue (Color) - Successfully updated item
+2026-01-21 16:56:18,284 - INFO - [API] Updated existing item: redValue
+2026-01-21 16:56:18,284 - INFO - [ITEM] Updated: redValue (String) - Successfully updated item
+2026-01-21 16:56:18,287 - INFO - [API] Updated existing item: blueValue
+2026-01-21 16:56:18,287 - INFO - [ITEM] Updated: blueValue (String) - Successfully updated item
+2026-01-21 16:56:18,289 - INFO - [API] Updated existing item: greenValue
+2026-01-21 16:56:18,290 - INFO - [ITEM] Updated: greenValue (String) - Successfully updated item
+2026-01-21 16:56:18,292 - INFO - [API] Created new item: RegenAnsagen
+2026-01-21 16:56:18,292 - INFO - [ITEM] Created: RegenAnsagen (Number) - Successfully created item
+2026-01-21 16:56:18,294 - INFO - [API] Created new item: maxRegenAnsagen
+2026-01-21 16:56:18,295 - INFO - [ITEM] Created: maxRegenAnsagen (Number) - Successfully created item
+2026-01-21 16:56:18,297 - INFO - [API] Created new item: Regen_Hysterese
+2026-01-21 16:56:18,297 - INFO - [ITEM] Created: Regen_Hysterese (Number) - Successfully created item
+2026-01-21 16:56:18,299 - INFO - [API] Created new item: Schwellwert_Terrassenlicht
+2026-01-21 16:56:18,300 - INFO - [ITEM] Created: Schwellwert_Terrassenlicht (Number) - Successfully created item
+2026-01-21 16:56:18,302 - INFO - [API] Created new item: Terrassenbeleuchtung_Nachlauf
+2026-01-21 16:56:18,302 - INFO - [ITEM] Created: Terrassenbeleuchtung_Nachlauf (Number) - Successfully created item
+2026-01-21 16:56:18,304 - INFO - [API] Created new item: Garage_geschlossen
+2026-01-21 16:56:18,305 - INFO - [ITEM] Created: Garage_geschlossen (Number) - Successfully created item
+2026-01-21 16:56:18,307 - INFO - [API] Created new item: Garage_offen
+2026-01-21 16:56:18,307 - INFO - [ITEM] Created: Garage_offen (Number) - Successfully created item
+2026-01-21 16:56:18,310 - INFO - [API] Created new item: Garagenoeffnungszeit
+2026-01-21 16:56:18,310 - INFO - [ITEM] Created: Garagenoeffnungszeit (Number) - Successfully created item
+2026-01-21 16:56:18,312 - INFO - [API] Created new item: Landroid_Tor_Nachlauf
+2026-01-21 16:56:18,312 - INFO - [ITEM] Created: Landroid_Tor_Nachlauf (Number) - Successfully created item
+2026-01-21 16:56:18,315 - INFO - [API] Created new item: Landroid_Karenzzeit
+2026-01-21 16:56:18,315 - INFO - [ITEM] Created: Landroid_Karenzzeit (Number) - Successfully created item
+2026-01-21 16:56:18,317 - INFO - [API] Created new item: Aussen_Durchschnitt_Nachlauf
+2026-01-21 16:56:18,318 - INFO - [ITEM] Created: Aussen_Durchschnitt_Nachlauf (Number) - Successfully created item
+2026-01-21 16:56:18,320 - INFO - [API] Created new item: Drainagepumpe_alter_Zustand
+2026-01-21 16:56:18,320 - INFO - [ITEM] Created: Drainagepumpe_alter_Zustand (Switch) - Successfully created item
+2026-01-21 16:56:18,323 - INFO - [API] Created new item: Schwellwert_Drainagepumpe
+2026-01-21 16:56:18,323 - INFO - [ITEM] Created: Schwellwert_Drainagepumpe (Number) - Successfully created item
+2026-01-21 16:56:18,326 - INFO - [API] Created new item: Divisor
+2026-01-21 16:56:18,326 - INFO - [ITEM] Created: Divisor (Number) - Successfully created item
+2026-01-21 16:56:18,329 - INFO - [API] Created new item: Regen_max_Menge
+2026-01-21 16:56:18,329 - INFO - [ITEM] Created: Regen_max_Menge (Number) - Successfully created item
+2026-01-21 16:56:18,331 - INFO - [API] Created new item: Drainagepumpe_Intervall
+2026-01-21 16:56:18,332 - INFO - [ITEM] Created: Drainagepumpe_Intervall (Number) - Successfully created item
+2026-01-21 16:56:18,334 - INFO - [API] Created new item: Drainagepumpe_Grund_Intervall
+2026-01-21 16:56:18,335 - INFO - [ITEM] Created: Drainagepumpe_Grund_Intervall (Number) - Successfully created item
+2026-01-21 16:56:18,337 - INFO - [API] Created new item: Garten_Auge_Temp_roh
+2026-01-21 16:56:18,337 - INFO - [ITEM] Created: Garten_Auge_Temp_roh (Number) - Successfully created item
+2026-01-21 16:56:18,340 - INFO - [API] Created new item: Garten_Auge2_Temp_roh
+2026-01-21 16:56:18,340 - INFO - [ITEM] Created: Garten_Auge2_Temp_roh (Number) - Successfully created item
+2026-01-21 16:56:18,342 - INFO - [API] Updated existing item: aktuell_Temp
+2026-01-21 16:56:18,342 - INFO - [ITEM] Updated: aktuell_Temp (Number) - Successfully updated item
+2026-01-21 16:56:18,345 - INFO - [API] Created new item: Sonneneinstrahlung
+2026-01-21 16:56:18,345 - INFO - [ITEM] Created: Sonneneinstrahlung (Number) - Successfully created item
+2026-01-21 16:56:18,347 - INFO - [API] Created new item: maxAugeSonnenkorrekturTemp
+2026-01-21 16:56:18,347 - INFO - [ITEM] Created: maxAugeSonnenkorrekturTemp (Number) - Successfully created item
+2026-01-21 16:56:18,350 - INFO - [API] Created new item: maxAuge2SonnenkorrekturTemp
+2026-01-21 16:56:18,350 - INFO - [ITEM] Created: maxAuge2SonnenkorrekturTemp (Number) - Successfully created item
+2026-01-21 16:56:18,352 - INFO - [API] Created new item: maxSonnenscheinRad
+2026-01-21 16:56:18,352 - INFO - [ITEM] Created: maxSonnenscheinRad (Number) - Successfully created item
+2026-01-21 16:56:18,355 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:18,355 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:18,359 - INFO - [API] Created new item: Regen
+2026-01-21 16:56:18,360 - INFO - [ITEM] Created: Regen (Switch) - Successfully created item
+2026-01-21 16:56:18,363 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:18,363 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,366 - INFO - [API] Updated existing item: markus_telegram_chatid
+2026-01-21 16:56:18,367 - INFO - [ITEM] Updated: markus_telegram_chatid (String) - Successfully updated item
+2026-01-21 16:56:18,369 - INFO - [API] Created new item: Regensensor
+2026-01-21 16:56:18,370 - INFO - [ITEM] Created: Regensensor (Contact) - Successfully created item
+2026-01-21 16:56:18,372 - INFO - [API] Updated existing item: Garten_Auge_Lux
+2026-01-21 16:56:18,373 - INFO - [ITEM] Updated: Garten_Auge_Lux (Number) - Successfully updated item
+2026-01-21 16:56:18,375 - INFO - [API] Created new item: Garten_Auge2_Lux
+2026-01-21 16:56:18,375 - INFO - [ITEM] Created: Garten_Auge2_Lux (Number) - Successfully created item
+2026-01-21 16:56:18,377 - INFO - [API] Updated existing item: Lux_Durchschnitt_morgens
+2026-01-21 16:56:18,378 - INFO - [ITEM] Updated: Lux_Durchschnitt_morgens (Number) - Successfully updated item
+2026-01-21 16:56:18,380 - INFO - [API] Updated existing item: Lux_Durchschnitt_mittags
+2026-01-21 16:56:18,380 - INFO - [ITEM] Updated: Lux_Durchschnitt_mittags (Number) - Successfully updated item
+2026-01-21 16:56:18,382 - INFO - [API] Created new item: Garten_Auge_Bewegung
+2026-01-21 16:56:18,383 - INFO - [ITEM] Created: Garten_Auge_Bewegung (Contact) - Successfully created item
+2026-01-21 16:56:18,385 - INFO - [API] Updated existing item: Garten_Terrasse_kurz
+2026-01-21 16:56:18,386 - INFO - [ITEM] Updated: Garten_Terrasse_kurz (Switch) - Successfully updated item
+2026-01-21 16:56:18,388 - INFO - [API] Created new item: Garten_Bewegung_Timer
+2026-01-21 16:56:18,388 - INFO - [ITEM] Created: Garten_Bewegung_Timer (Switch) - Successfully created item
+2026-01-21 16:56:18,391 - INFO - [API] Created new item: Garage_Strahler_Tuer
+2026-01-21 16:56:18,391 - INFO - [ITEM] Created: Garage_Strahler_Tuer (Switch) - Successfully created item
+2026-01-21 16:56:18,394 - INFO - [API] Created new item: Garten_Auge2_Bewegung
+2026-01-21 16:56:18,394 - INFO - [ITEM] Created: Garten_Auge2_Bewegung (Contact) - Successfully created item
+2026-01-21 16:56:18,397 - INFO - [API] Updated existing item: Garten_Terrasse_lang
+2026-01-21 16:56:18,398 - INFO - [ITEM] Updated: Garten_Terrasse_lang (Switch) - Successfully updated item
+2026-01-21 16:56:18,400 - INFO - [API] Created new item: Terrasse_Bewegung_Timer
+2026-01-21 16:56:18,401 - INFO - [ITEM] Created: Terrasse_Bewegung_Timer (Switch) - Successfully created item
+2026-01-21 16:56:18,403 - INFO - [API] Created new item: aktuell_common
+2026-01-21 16:56:18,404 - INFO - [ITEM] Created: aktuell_common (String) - Successfully created item
+2026-01-21 16:56:18,407 - INFO - [API] Created new item: Wettervorhersage_Zeitpunkt
+2026-01-21 16:56:18,407 - INFO - [ITEM] Created: Wettervorhersage_Zeitpunkt (DateTime) - Successfully created item
+2026-01-21 16:56:18,409 - INFO - [API] Created new item: Garten_Drainagepumpe
+2026-01-21 16:56:18,410 - INFO - [ITEM] Created: Garten_Drainagepumpe (Switch) - Successfully created item
+2026-01-21 16:56:18,413 - INFO - [API] Created new item: Regenmenge
+2026-01-21 16:56:18,413 - INFO - [ITEM] Created: Regenmenge (Number) - Successfully created item
+2026-01-21 16:56:18,416 - INFO - [API] Created new item: heute_Regenmenge
+2026-01-21 16:56:18,417 - INFO - [ITEM] Created: heute_Regenmenge (Number) - Successfully created item
+2026-01-21 16:56:18,420 - INFO - [API] Created new item: Landroid_IP
+2026-01-21 16:56:18,421 - INFO - [ITEM] Created: Landroid_IP (Switch) - Successfully created item
+2026-01-21 16:56:18,424 - INFO - [API] Created new item: Landroid_Command
+2026-01-21 16:56:18,425 - INFO - [ITEM] Created: Landroid_Command (String) - Successfully created item
+2026-01-21 16:56:18,427 - INFO - [API] Created new item: Landroid_Status
+2026-01-21 16:56:18,428 - INFO - [ITEM] Created: Landroid_Status (String) - Successfully created item
+2026-01-21 16:56:18,430 - INFO - [API] Created new item: Landroid_Display
+2026-01-21 16:56:18,431 - INFO - [ITEM] Created: Landroid_Display (String) - Successfully created item
+2026-01-21 16:56:18,433 - INFO - [API] Created new item: Landroid_Batterie
+2026-01-21 16:56:18,434 - INFO - [ITEM] Created: Landroid_Batterie (Number) - Successfully created item
+2026-01-21 16:56:18,436 - INFO - [API] Created new item: Landroid_Request
+2026-01-21 16:56:18,437 - INFO - [ITEM] Created: Landroid_Request (String) - Successfully created item
+2026-01-21 16:56:18,439 - INFO - [API] Created new item: Rasenmaeher_aktiviert
+2026-01-21 16:56:18,440 - INFO - [ITEM] Created: Rasenmaeher_aktiviert (Switch) - Successfully created item
+2026-01-21 16:56:18,443 - INFO - [API] Created new item: Landroid_Command_Proxy
+2026-01-21 16:56:18,443 - INFO - [ITEM] Created: Landroid_Command_Proxy (String) - Successfully created item
+2026-01-21 16:56:18,445 - INFO - [API] Created new item: Rasenmaeher
+2026-01-21 16:56:18,446 - INFO - [ITEM] Created: Rasenmaeher (Switch) - Successfully created item
+2026-01-21 16:56:18,448 - INFO - [API] Created new item: Garten_Landroid_Garage
+2026-01-21 16:56:18,449 - INFO - [ITEM] Created: Garten_Landroid_Garage (Rollershutter) - Successfully created item
+2026-01-21 16:56:18,452 - INFO - [API] Updated existing item: EG_Kueche_Tuer_Kontakt
+2026-01-21 16:56:18,452 - INFO - [ITEM] Updated: EG_Kueche_Tuer_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,455 - INFO - [API] Updated existing item: Garage_Gartentuer_Kontakt
+2026-01-21 16:56:18,455 - INFO - [ITEM] Updated: Garage_Gartentuer_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,457 - INFO - [API] Created new item: Garten_Kueche_Aussen
+2026-01-21 16:56:18,457 - INFO - [ITEM] Created: Garten_Kueche_Aussen (Switch) - Successfully created item
+2026-01-21 16:56:18,460 - INFO - [API] Created new item: Kuechentuer_Bewegung_Timer
+2026-01-21 16:56:18,460 - INFO - [ITEM] Created: Kuechentuer_Bewegung_Timer (Switch) - Successfully created item
+2026-01-21 16:56:18,463 - INFO - [API] Updated existing item: LuxAussen
+2026-01-21 16:56:18,463 - INFO - [ITEM] Updated: LuxAussen (Number) - Successfully updated item
+2026-01-21 16:56:18,466 - INFO - [API] Updated existing item: TempTerrasseRohwerte
+2026-01-21 16:56:18,466 - INFO - [ITEM] Updated: TempTerrasseRohwerte (Number) - Successfully updated item
+2026-01-21 16:56:18,469 - INFO - [API] Updated existing item: aktuell_Bewoelkung
+2026-01-21 16:56:18,469 - INFO - [ITEM] Updated: aktuell_Bewoelkung (Number) - Successfully updated item
+2026-01-21 16:56:18,471 - INFO - [API] Created new item: Korrektur_direkte_Sonne
+2026-01-21 16:56:18,472 - INFO - [ITEM] Created: Korrektur_direkte_Sonne (Number) - Successfully created item
+2026-01-21 16:56:18,474 - INFO - [API] Created new item: Auge_Korrektur
+2026-01-21 16:56:18,475 - INFO - [ITEM] Created: Auge_Korrektur (Number) - Successfully created item
+2026-01-21 16:56:18,477 - INFO - [API] Created new item: Auge2_Korrektur
+2026-01-21 16:56:18,477 - INFO - [ITEM] Created: Auge2_Korrektur (Number) - Successfully created item
+2026-01-21 16:56:18,480 - INFO - [API] Created new item: Garten_Auge_Temp
+2026-01-21 16:56:18,480 - INFO - [ITEM] Created: Garten_Auge_Temp (Number) - Successfully created item
+2026-01-21 16:56:18,482 - INFO - [API] Updated existing item: Garten_Auge2_Temp
+2026-01-21 16:56:18,483 - INFO - [ITEM] Updated: Garten_Auge2_Temp (Number) - Successfully updated item
+2026-01-21 16:56:18,486 - INFO - [API] Created new item: Bad_Leuchtstaerke_nachts
+2026-01-21 16:56:18,486 - INFO - [ITEM] Created: Bad_Leuchtstaerke_nachts (Number) - Successfully created item
+2026-01-21 16:56:18,488 - INFO - [API] Created new item: Bad_Leuchtstaerke_tags
+2026-01-21 16:56:18,489 - INFO - [ITEM] Created: Bad_Leuchtstaerke_tags (Number) - Successfully created item
+2026-01-21 16:56:18,491 - INFO - [API] Updated existing item: Licht_Nachlauf
+2026-01-21 16:56:18,491 - INFO - [ITEM] Updated: Licht_Nachlauf (Number) - Successfully updated item
+2026-01-21 16:56:18,494 - INFO - [API] Updated existing item: Programm_Aus
+2026-01-21 16:56:18,494 - INFO - [ITEM] Updated: Programm_Aus (Number) - Successfully updated item
+2026-01-21 16:56:18,497 - INFO - [API] Updated existing item: Programm_Kamin
+2026-01-21 16:56:18,497 - INFO - [ITEM] Updated: Programm_Kamin (Number) - Successfully updated item
+2026-01-21 16:56:18,500 - INFO - [API] Updated existing item: Programm_Sturm
+2026-01-21 16:56:18,500 - INFO - [ITEM] Updated: Programm_Sturm (Number) - Successfully updated item
+2026-01-21 16:56:18,503 - INFO - [API] Updated existing item: Programm_Regenbogen
+2026-01-21 16:56:18,503 - INFO - [ITEM] Updated: Programm_Regenbogen (Number) - Successfully updated item
+2026-01-21 16:56:18,505 - INFO - [API] Updated existing item: Programm_Aurora
+2026-01-21 16:56:18,506 - INFO - [ITEM] Updated: Programm_Aurora (Number) - Successfully updated item
+2026-01-21 16:56:18,508 - INFO - [API] Updated existing item: Programm_Polizei
+2026-01-21 16:56:18,509 - INFO - [ITEM] Updated: Programm_Polizei (Number) - Successfully updated item
+2026-01-21 16:56:18,511 - INFO - [API] Created new item: Stimmungslicht_nachts
+2026-01-21 16:56:18,511 - INFO - [ITEM] Created: Stimmungslicht_nachts (String) - Successfully created item
+2026-01-21 16:56:18,514 - INFO - [API] Updated existing item: Licht_aus
+2026-01-21 16:56:18,514 - INFO - [ITEM] Updated: Licht_aus (String) - Successfully updated item
+2026-01-21 16:56:18,516 - INFO - [API] Created new item: OG_Bad_Auge
+2026-01-21 16:56:18,517 - INFO - [ITEM] Created: OG_Bad_Auge (Switch) - Successfully created item
+2026-01-21 16:56:18,519 - INFO - [API] Created new item: Bad_Nachlauf
+2026-01-21 16:56:18,519 - INFO - [ITEM] Created: Bad_Nachlauf (Switch) - Successfully created item
+2026-01-21 16:56:18,521 - INFO - [API] Created new item: OG_Bad_durchsichtig
+2026-01-21 16:56:18,522 - INFO - [ITEM] Created: OG_Bad_durchsichtig (Switch) - Successfully created item
+2026-01-21 16:56:18,524 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:18,524 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,526 - INFO - [API] Created new item: OG_Bad_Bodenstrip_RGBW
+2026-01-21 16:56:18,527 - INFO - [ITEM] Created: OG_Bad_Bodenstrip_RGBW (Color) - Successfully created item
+2026-01-21 16:56:18,529 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:18,530 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:18,532 - INFO - [API] Created new item: OG_Bad_Bodenstrip_Animation
+2026-01-21 16:56:18,532 - INFO - [ITEM] Created: OG_Bad_Bodenstrip_Animation (String) - Successfully created item
+2026-01-21 16:56:18,534 - INFO - [API] Updated existing item: OG_Bad_Decke
+2026-01-21 16:56:18,535 - INFO - [ITEM] Updated: OG_Bad_Decke (Switch) - Successfully updated item
+2026-01-21 16:56:18,544 - INFO - [API] Created new item: OG_Bad_Auge_Lux
+2026-01-21 16:56:18,545 - INFO - [ITEM] Created: OG_Bad_Auge_Lux (Number) - Successfully created item
+2026-01-21 16:56:18,548 - INFO - [API] Created new item: Szenenschalter_Bad_Tuer
+2026-01-21 16:56:18,549 - INFO - [ITEM] Created: Szenenschalter_Bad_Tuer (Number) - Successfully created item
+2026-01-21 16:56:18,551 - INFO - [API] Updated existing item: Stosslueftung_Dauer
+2026-01-21 16:56:18,552 - INFO - [ITEM] Updated: Stosslueftung_Dauer (Number) - Successfully updated item
+2026-01-21 16:56:18,554 - INFO - [API] Updated existing item: Lueftung_Modus
+2026-01-21 16:56:18,555 - INFO - [ITEM] Updated: Lueftung_Modus (Number) - Successfully updated item
+2026-01-21 16:56:18,558 - INFO - [API] Created new item: Ausschlafen_Karenzzeit_statisch
+2026-01-21 16:56:18,558 - INFO - [ITEM] Created: Ausschlafen_Karenzzeit_statisch (Number) - Successfully created item
+2026-01-21 16:56:18,561 - INFO - [API] Created new item: lowBatteryThreshold
+2026-01-21 16:56:18,561 - INFO - [ITEM] Created: lowBatteryThreshold (Number) - Successfully created item
+2026-01-21 16:56:18,563 - INFO - [API] Created new item: geschlossen
+2026-01-21 16:56:18,563 - INFO - [ITEM] Created: geschlossen (Number) - Successfully created item
+2026-01-21 16:56:18,565 - INFO - [API] Created new item: Rolladen_lichtundurchlaessig
+2026-01-21 16:56:18,566 - INFO - [ITEM] Created: Rolladen_lichtundurchlaessig (Number) - Successfully created item
+2026-01-21 16:56:18,568 - INFO - [API] Created new item: Rolladen_offen
+2026-01-21 16:56:18,568 - INFO - [ITEM] Created: Rolladen_offen (Number) - Successfully created item
+2026-01-21 16:56:18,570 - INFO - [API] Created new item: Lamellen_offen
+2026-01-21 16:56:18,571 - INFO - [ITEM] Created: Lamellen_offen (Number) - Successfully created item
+2026-01-21 16:56:18,573 - INFO - [API] Created new item: GutenMorgenAnsage
+2026-01-21 16:56:18,573 - INFO - [ITEM] Created: GutenMorgenAnsage (String) - Successfully created item
+2026-01-21 16:56:18,575 - INFO - [API] Created new item: normaleGutenMorgenAnsage
+2026-01-21 16:56:18,576 - INFO - [ITEM] Created: normaleGutenMorgenAnsage (String) - Successfully created item
+2026-01-21 16:56:18,578 - INFO - [API] Created new item: ZimmerAufraeumenAnsage
+2026-01-21 16:56:18,579 - INFO - [ITEM] Created: ZimmerAufraeumenAnsage (String) - Successfully created item
+2026-01-21 16:56:18,581 - INFO - [API] Created new item: BiancaGutenMorgenAnsage
+2026-01-21 16:56:18,581 - INFO - [ITEM] Created: BiancaGutenMorgenAnsage (String) - Successfully created item
+2026-01-21 16:56:18,584 - INFO - [API] Created new item: MarkusGutenMorgenAnsage
+2026-01-21 16:56:18,584 - INFO - [ITEM] Created: MarkusGutenMorgenAnsage (String) - Successfully created item
+2026-01-21 16:56:18,586 - INFO - [API] Created new item: ElternGutenMorgenAnsage
+2026-01-21 16:56:18,587 - INFO - [ITEM] Created: ElternGutenMorgenAnsage (String) - Successfully created item
+2026-01-21 16:56:18,589 - INFO - [API] Created new item: Ansage_Anfang_wochentags_statisch
+2026-01-21 16:56:18,589 - INFO - [ITEM] Created: Ansage_Anfang_wochentags_statisch (Number) - Successfully created item
+2026-01-21 16:56:18,591 - INFO - [API] Created new item: Ansage_Ende_wochentags_statisch
+2026-01-21 16:56:18,592 - INFO - [ITEM] Created: Ansage_Ende_wochentags_statisch (Number) - Successfully created item
+2026-01-21 16:56:18,594 - INFO - [API] Created new item: Ansage_Anfang_Wochenende_statisch
+2026-01-21 16:56:18,595 - INFO - [ITEM] Created: Ansage_Anfang_Wochenende_statisch (Number) - Successfully created item
+2026-01-21 16:56:18,597 - INFO - [API] Created new item: Ansage_Ende_Wochenende_statisch
+2026-01-21 16:56:18,597 - INFO - [ITEM] Created: Ansage_Ende_Wochenende_statisch (Number) - Successfully created item
+2026-01-21 16:56:18,600 - INFO - [API] Created new item: Bewegung_Rueckschau
+2026-01-21 16:56:18,600 - INFO - [ITEM] Created: Bewegung_Rueckschau (Number) - Successfully created item
+2026-01-21 16:56:18,603 - INFO - [API] Created new item: Ansage_Anfang_wochentags
+2026-01-21 16:56:18,603 - INFO - [ITEM] Created: Ansage_Anfang_wochentags (Number) - Successfully created item
+2026-01-21 16:56:18,605 - INFO - [API] Created new item: Ansage_Ende_wochentags
+2026-01-21 16:56:18,606 - INFO - [ITEM] Created: Ansage_Ende_wochentags (Number) - Successfully created item
+2026-01-21 16:56:18,608 - INFO - [API] Created new item: Ansage_Anfang_Wochenende
+2026-01-21 16:56:18,608 - INFO - [ITEM] Created: Ansage_Anfang_Wochenende (Number) - Successfully created item
+2026-01-21 16:56:18,610 - INFO - [API] Created new item: Ansage_Ende_Wochenende
+2026-01-21 16:56:18,611 - INFO - [ITEM] Created: Ansage_Ende_Wochenende (Number) - Successfully created item
+2026-01-21 16:56:18,613 - ERROR - [ERROR] ItemCreation in create_item_from_builder for RestschaltungTimer: Failed to create/update {'type': 'Timer', 'name': 'RestschaltungTimer', 'label': 'Restschaltung Timer', 'category': 'timer', 'tags': [], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 16:56:18,615 - INFO - [API] Created new item: maxKaffeeAnsagen
+2026-01-21 16:56:18,615 - INFO - [ITEM] Created: maxKaffeeAnsagen (Number) - Successfully created item
+2026-01-21 16:56:18,618 - INFO - [API] Created new item: KaffeeAnsagen
+2026-01-21 16:56:18,618 - INFO - [ITEM] Created: KaffeeAnsagen (Number) - Successfully created item
+2026-01-21 16:56:18,620 - INFO - [API] Created new item: Kaffeeansage
+2026-01-21 16:56:18,621 - INFO - [ITEM] Created: Kaffeeansage (Switch) - Successfully created item
+2026-01-21 16:56:18,623 - INFO - [API] Created new item: Guten_Morgen_Ansage
+2026-01-21 16:56:18,623 - INFO - [ITEM] Created: Guten_Morgen_Ansage (Switch) - Successfully created item
+2026-01-21 16:56:18,626 - INFO - [API] Updated existing item: arbeitsfreierTag
+2026-01-21 16:56:18,626 - INFO - [ITEM] Updated: arbeitsfreierTag (Switch) - Successfully updated item
+2026-01-21 16:56:18,629 - INFO - [API] Updated existing item: Tageslicht
+2026-01-21 16:56:18,629 - INFO - [ITEM] Updated: Tageslicht (Switch) - Successfully updated item
+2026-01-21 16:56:18,631 - INFO - [API] Updated existing item: Anwesenheitsmodus
+2026-01-21 16:56:18,632 - INFO - [ITEM] Updated: Anwesenheitsmodus (Number) - Successfully updated item
+2026-01-21 16:56:18,634 - INFO - [API] Updated existing item: Ferienschaltung
+2026-01-21 16:56:18,634 - INFO - [ITEM] Updated: Ferienschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,636 - INFO - [API] Updated existing item: Nachtschaltung
+2026-01-21 16:56:18,637 - INFO - [ITEM] Updated: Nachtschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,639 - INFO - [API] Updated existing item: Szene
+2026-01-21 16:56:18,640 - INFO - [ITEM] Updated: Szene (Dimmer) - Successfully updated item
+2026-01-21 16:56:18,642 - INFO - [API] Created new item: Rolladenautomatik
+2026-01-21 16:56:18,642 - INFO - [ITEM] Created: Rolladenautomatik (Switch) - Successfully created item
+2026-01-21 16:56:18,644 - INFO - [API] Updated existing item: Rollaedenstatus
+2026-01-21 16:56:18,645 - INFO - [ITEM] Updated: Rollaedenstatus (Dimmer) - Successfully updated item
+2026-01-21 16:56:18,647 - INFO - [API] Updated existing item: Rollaeden_setzen
+2026-01-21 16:56:18,647 - INFO - [ITEM] Updated: Rollaeden_setzen (Dimmer) - Successfully updated item
+2026-01-21 16:56:18,650 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_links
+2026-01-21 16:56:18,650 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_links (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,652 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_Mitte
+2026-01-21 16:56:18,653 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_Mitte (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,655 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_rechts
+2026-01-21 16:56:18,655 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_rechts (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,657 - INFO - [API] Updated existing item: EG_Kueche_Rolladen_Tuer
+2026-01-21 16:56:18,657 - INFO - [ITEM] Updated: EG_Kueche_Rolladen_Tuer (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,660 - INFO - [API] Updated existing item: EG_Kueche_Rolladen_Fenster
+2026-01-21 16:56:18,660 - INFO - [ITEM] Updated: EG_Kueche_Rolladen_Fenster (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,662 - INFO - [API] Updated existing item: EG_Essen_Rolladen
+2026-01-21 16:56:18,662 - INFO - [ITEM] Updated: EG_Essen_Rolladen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,664 - INFO - [API] Created new item: EG_WC_Rolladen
+2026-01-21 16:56:18,665 - INFO - [ITEM] Created: EG_WC_Rolladen (Rollershutter) - Successfully created item
+2026-01-21 16:56:18,667 - INFO - [API] Updated existing item: EG_Bianca_Rolladen
+2026-01-21 16:56:18,667 - INFO - [ITEM] Updated: EG_Bianca_Rolladen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,670 - INFO - [API] Updated existing item: EG_Wohnen_Rolladen
+2026-01-21 16:56:18,670 - INFO - [ITEM] Updated: EG_Wohnen_Rolladen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,672 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_links_Lamellen
+2026-01-21 16:56:18,673 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_links_Lamellen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,675 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_Mitte_Lamellen
+2026-01-21 16:56:18,675 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_Mitte_Lamellen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,678 - INFO - [API] Updated existing item: EG_Wohnen_Jalousie_rechts_Lamellen
+2026-01-21 16:56:18,678 - INFO - [ITEM] Updated: EG_Wohnen_Jalousie_rechts_Lamellen (Rollershutter) - Successfully updated item
+2026-01-21 16:56:18,680 - INFO - [API] Updated existing item: EG_Wohnen_li1_Kontakt
+2026-01-21 16:56:18,681 - INFO - [ITEM] Updated: EG_Wohnen_li1_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,683 - INFO - [API] Updated existing item: EG_Wohnen_li2_Kontakt
+2026-01-21 16:56:18,683 - INFO - [ITEM] Updated: EG_Wohnen_li2_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,685 - INFO - [API] Updated existing item: EG_Wohnen_Mitte_li_Kontakt
+2026-01-21 16:56:18,685 - INFO - [ITEM] Updated: EG_Wohnen_Mitte_li_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,687 - INFO - [API] Updated existing item: EG_Wohnen_Mitte_re_Kontakt
+2026-01-21 16:56:18,688 - INFO - [ITEM] Updated: EG_Wohnen_Mitte_re_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,690 - INFO - [API] Updated existing item: EG_Wohnen_re1_Kontakt
+2026-01-21 16:56:18,690 - INFO - [ITEM] Updated: EG_Wohnen_re1_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,692 - INFO - [API] Updated existing item: EG_Wohnen_re2_Kontakt
+2026-01-21 16:56:18,693 - INFO - [ITEM] Updated: EG_Wohnen_re2_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,695 - INFO - [API] Updated existing item: EG_Kueche_Tuer_Kontakt
+2026-01-21 16:56:18,695 - INFO - [ITEM] Updated: EG_Kueche_Tuer_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,697 - INFO - [API] Updated existing item: EG_Bianca_Tuer_Kontakt
+2026-01-21 16:56:18,697 - INFO - [ITEM] Updated: EG_Bianca_Tuer_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,699 - INFO - [API] Updated existing item: EG_Wohnen_alt_Kontakt
+2026-01-21 16:56:18,699 - INFO - [ITEM] Updated: EG_Wohnen_alt_Kontakt (Contact) - Successfully updated item
+2026-01-21 16:56:18,701 - INFO - [API] Created new item: gesaugt
+2026-01-21 16:56:18,702 - INFO - [ITEM] Created: gesaugt (Switch) - Successfully created item
+2026-01-21 16:56:18,704 - INFO - [API] Created new item: FeiertagICAL
+2026-01-21 16:56:18,704 - INFO - [ITEM] Created: FeiertagICAL (String) - Successfully created item
+2026-01-21 16:56:18,706 - INFO - [API] Created new item: FerienICAL
+2026-01-21 16:56:18,706 - INFO - [ITEM] Created: FerienICAL (String) - Successfully created item
+2026-01-21 16:56:18,708 - INFO - [API] Created new item: Schulferien
+2026-01-21 16:56:18,708 - INFO - [ITEM] Created: Schulferien (Switch) - Successfully created item
+2026-01-21 16:56:18,710 - INFO - [API] Created new item: SchulferienName
+2026-01-21 16:56:18,710 - INFO - [ITEM] Created: SchulferienName (String) - Successfully created item
+2026-01-21 16:56:18,712 - INFO - [API] Created new item: Feiertag
+2026-01-21 16:56:18,712 - INFO - [ITEM] Created: Feiertag (Switch) - Successfully created item
+2026-01-21 16:56:18,714 - INFO - [API] Created new item: VoiceCommand
+2026-01-21 16:56:18,715 - INFO - [ITEM] Created: VoiceCommand (String) - Successfully created item
+2026-01-21 16:56:18,717 - INFO - [API] Updated existing item: Garage_Aussenlampe
+2026-01-21 16:56:18,718 - INFO - [ITEM] Updated: Garage_Aussenlampe (Switch) - Successfully updated item
+2026-01-21 16:56:18,720 - INFO - [API] Created new item: OG_Tim_Decke
+2026-01-21 16:56:18,720 - INFO - [ITEM] Created: OG_Tim_Decke (Switch) - Successfully created item
+2026-01-21 16:56:18,722 - INFO - [API] Updated existing item: EG_Bianca_Decke
+2026-01-21 16:56:18,723 - INFO - [ITEM] Updated: EG_Bianca_Decke (Switch) - Successfully updated item
+2026-01-21 16:56:18,725 - INFO - [API] Created new item: HomBot_State
+2026-01-21 16:56:18,725 - INFO - [ITEM] Created: HomBot_State (String) - Successfully created item
+2026-01-21 16:56:18,727 - INFO - [API] Updated existing item: markus_telegram_chatid
+2026-01-21 16:56:18,728 - INFO - [ITEM] Updated: markus_telegram_chatid (String) - Successfully updated item
+2026-01-21 16:56:18,729 - INFO - [API] Created new item: HomBot_Clean
+2026-01-21 16:56:18,730 - INFO - [ITEM] Created: HomBot_Clean (Switch) - Successfully created item
+2026-01-21 16:56:18,732 - INFO - [API] Created new item: HomBot_Start
+2026-01-21 16:56:18,732 - INFO - [ITEM] Created: HomBot_Start (Switch) - Successfully created item
+2026-01-21 16:56:18,734 - INFO - [API] Created new item: HomBot_Job
+2026-01-21 16:56:18,734 - INFO - [ITEM] Created: HomBot_Job (Number) - Successfully created item
+2026-01-21 16:56:18,736 - INFO - [API] Created new item: HomBot_Pause
+2026-01-21 16:56:18,737 - INFO - [ITEM] Created: HomBot_Pause (Switch) - Successfully created item
+2026-01-21 16:56:18,738 - INFO - [API] Created new item: HomBot_Home
+2026-01-21 16:56:18,739 - INFO - [ITEM] Created: HomBot_Home (Switch) - Successfully created item
+2026-01-21 16:56:18,741 - INFO - [API] Created new item: HomBot_Charge
+2026-01-21 16:56:18,741 - INFO - [ITEM] Created: HomBot_Charge (Switch) - Successfully created item
+2026-01-21 16:56:18,743 - INFO - [API] Updated existing item: EG_Bianca_Auge
+2026-01-21 16:56:18,744 - INFO - [ITEM] Updated: EG_Bianca_Auge (Switch) - Successfully updated item
+2026-01-21 16:56:18,746 - INFO - [API] Created new item: OG_Markus_Auge
+2026-01-21 16:56:18,746 - INFO - [ITEM] Created: OG_Markus_Auge (Switch) - Successfully created item
+2026-01-21 16:56:18,748 - INFO - [API] Created new item: OG_Tim_Auge
+2026-01-21 16:56:18,749 - INFO - [ITEM] Created: OG_Tim_Auge (Switch) - Successfully created item
+2026-01-21 16:56:18,751 - INFO - [API] Created new item: OG_Lutz_Auge
+2026-01-21 16:56:18,751 - INFO - [ITEM] Created: OG_Lutz_Auge (Switch) - Successfully created item
+2026-01-21 16:56:18,754 - INFO - [API] Updated existing item: EG_Kueche_Auge
+2026-01-21 16:56:18,754 - INFO - [ITEM] Updated: EG_Kueche_Auge (Switch) - Successfully updated item
+2026-01-21 16:56:18,756 - INFO - [API] Created new item: OG_Lutz_Decke
+2026-01-21 16:56:18,757 - INFO - [ITEM] Created: OG_Lutz_Decke (Switch) - Successfully created item
+2026-01-21 16:56:18,759 - INFO - [API] Created new item: OG_Markus_Decke
+2026-01-21 16:56:18,759 - INFO - [ITEM] Created: OG_Markus_Decke (Switch) - Successfully created item
+2026-01-21 16:56:18,762 - INFO - [API] Updated existing item: OG_Bad_Decke
+2026-01-21 16:56:18,762 - INFO - [ITEM] Updated: OG_Bad_Decke (Switch) - Successfully updated item
+2026-01-21 16:56:18,764 - INFO - [API] Updated existing item: EG_Essen_Decke
+2026-01-21 16:56:18,765 - INFO - [ITEM] Updated: EG_Essen_Decke (Switch) - Successfully updated item
+2026-01-21 16:56:18,767 - INFO - [API] Updated existing item: Dreambox
+2026-01-21 16:56:18,768 - INFO - [ITEM] Updated: Dreambox (Player) - Successfully updated item
+2026-01-21 16:56:18,770 - INFO - [API] Updated existing item: markus_telegram_chatid
+2026-01-21 16:56:18,771 - INFO - [ITEM] Updated: markus_telegram_chatid (Number) - Successfully updated item
+2026-01-21 16:56:18,773 - INFO - [API] Created new item: bianca_telegram_chatid
+2026-01-21 16:56:18,774 - INFO - [ITEM] Created: bianca_telegram_chatid (Number) - Successfully created item
+2026-01-21 16:56:18,777 - INFO - [API] Updated existing item: Garten_Drainagepumpe
+2026-01-21 16:56:18,777 - INFO - [ITEM] Updated: Garten_Drainagepumpe (Switch) - Successfully updated item
+2026-01-21 16:56:18,780 - INFO - [API] Updated existing item: K_Waschkeller_Ventilator
+2026-01-21 16:56:18,781 - INFO - [ITEM] Updated: K_Waschkeller_Ventilator (Switch) - Successfully updated item
+2026-01-21 16:56:18,783 - INFO - [API] Updated existing item: K_Sauna_Ventilator
+2026-01-21 16:56:18,784 - INFO - [ITEM] Updated: K_Sauna_Ventilator (Switch) - Successfully updated item
+2026-01-21 16:56:18,786 - INFO - [API] Updated existing item: daheim
+2026-01-21 16:56:18,787 - INFO - [ITEM] Updated: daheim (Switch) - Successfully updated item
+2026-01-21 16:56:18,789 - INFO - [API] Updated existing item: Anwesenheitsmodus
+2026-01-21 16:56:18,790 - INFO - [ITEM] Updated: Anwesenheitsmodus (Number) - Successfully updated item
+2026-01-21 16:56:18,792 - INFO - [API] Updated existing item: Ferienschaltung
+2026-01-21 16:56:18,792 - INFO - [ITEM] Updated: Ferienschaltung (Switch) - Successfully updated item
+2026-01-21 16:56:18,794 - INFO - [API] Updated existing item: Fensteroeffnung_ueberpruefen
+2026-01-21 16:56:18,795 - INFO - [ITEM] Updated: Fensteroeffnung_ueberpruefen (Switch) - Successfully updated item
+2026-01-21 16:56:18,797 - INFO - [API] Updated existing item: Fensteroeffnung_maxDauer
+2026-01-21 16:56:18,798 - INFO - [ITEM] Updated: Fensteroeffnung_maxDauer (Number) - Successfully updated item
+2026-01-21 16:56:18,800 - INFO - [API] Updated existing item: Szene
+2026-01-21 16:56:18,800 - INFO - [ITEM] Updated: Szene (Number) - Successfully updated item
+2026-01-21 16:56:18,802 - INFO - [API] Created new item: Durchsagen_Lautstaerke
+2026-01-21 16:56:18,803 - INFO - [ITEM] Created: Durchsagen_Lautstaerke (Dimmer) - Successfully created item
+2026-01-21 16:56:18,805 - INFO - [API] Updated existing item: Bianca_Tuer_oeffnen
+2026-01-21 16:56:18,806 - INFO - [ITEM] Updated: Bianca_Tuer_oeffnen (Switch) - Successfully updated item
+2026-01-21 16:56:18,806 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 16:56:18,813 - INFO - Found 4 unique binding(s) referenced in rules
+2026-01-21 16:56:18,813 - INFO -   - telegram: Telegram actions (in 8 file(s))
+2026-01-21 16:56:18,813 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 4 file(s))
+2026-01-21 16:56:18,813 - INFO -   - exec: Exec actions (executeCommandLine) (in 2 file(s))
+2026-01-21 16:56:18,813 - INFO -   - astro: Astro thing channels (in 2 file(s))
+2026-01-21 16:56:18,813 - INFO - 
+--- Installing Bindings ---
+2026-01-21 16:56:18,820 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-21 16:56:18,820 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-21 16:56:18,820 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-21 16:56:18,822 - INFO - [API] Successfully installed addon: binding-http
+2026-01-21 16:56:18,823 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-21 16:56:18,823 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-21 16:56:18,823 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 16:56:18,823 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 16:56:18,825 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 16:56:18,825 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 16:56:18,825 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 16:56:18,833 - INFO - 
+--- Creating 201 Rules ---
+2026-01-21 16:56:18,837 - INFO -   [API] Created new rule: Garage_Aussenlicht_an_1
+2026-01-21 16:56:18,838 - INFO - [RULE] Created: Garage_Aussenlicht_an_1 (Aussenlicht an) - Successfully created rule
+2026-01-21 16:56:18,840 - INFO -   [API] Created new rule: Garage_Aussenlicht_AusTimer_2
+2026-01-21 16:56:18,840 - INFO - [RULE] Created: Garage_Aussenlicht_AusTimer_2 (Aussenlicht Aus-Timer) - Successfully created rule
+2026-01-21 16:56:18,842 - INFO -   [API] Created new rule: Garage_Aussenlicht_wieder_aus_3
+2026-01-21 16:56:18,842 - INFO - [RULE] Created: Garage_Aussenlicht_wieder_aus_3 (Aussenlicht wieder aus) - Successfully created rule
+2026-01-21 16:56:18,844 - INFO -   [API] Created new rule: Garage_Aussenhelligkeit_setzen_Garage_4
+2026-01-21 16:56:18,844 - INFO - [RULE] Created: Garage_Aussenhelligkeit_setzen_Garage_4 (Aussenhelligkeit setzen Garage) - Successfully created rule
+2026-01-21 16:56:18,847 - INFO -   [API] Created new rule: Garage_Garageninnenlicht_an_5
+2026-01-21 16:56:18,847 - INFO - [RULE] Created: Garage_Garageninnenlicht_an_5 (Garageninnenlicht an) - Successfully created rule
+2026-01-21 16:56:18,849 - INFO -   [API] Created new rule: Garage_Garageninnenlicht_aus_6
+2026-01-21 16:56:18,850 - INFO - [RULE] Created: Garage_Garageninnenlicht_aus_6 (Garageninnenlicht aus) - Successfully created rule
+2026-01-21 16:56:18,851 - INFO -   [API] Created new rule: Garage_Garagenlicht_wieder_aus_7
+2026-01-21 16:56:18,851 - INFO - [RULE] Created: Garage_Garagenlicht_wieder_aus_7 (Garagenlicht wieder aus) - Successfully created rule
+2026-01-21 16:56:18,853 - INFO -   [API] Created new rule: Garage_Garagenschalter_einfach_8
+2026-01-21 16:56:18,853 - INFO - [RULE] Created: Garage_Garagenschalter_einfach_8 (Garagenschalter einfach) - Successfully created rule
+2026-01-21 16:56:18,855 - INFO -   [API] Created new rule: Garage_Garagenschalter_doppelt_9
+2026-01-21 16:56:18,855 - INFO - [RULE] Created: Garage_Garagenschalter_doppelt_9 (Garagenschalter doppelt) - Successfully created rule
+2026-01-21 16:56:18,857 - INFO -   [API] Created new rule: Garage_Garagenschalter_dreifach_10
+2026-01-21 16:56:18,857 - INFO - [RULE] Created: Garage_Garagenschalter_dreifach_10 (Garagenschalter dreifach) - Successfully created rule
+2026-01-21 16:56:18,859 - INFO -   [API] Created new rule: Garage_Auto_Frostschutz_11
+2026-01-21 16:56:18,859 - INFO - [RULE] Created: Garage_Auto_Frostschutz_11 (Auto Frostschutz) - Successfully created rule
+2026-01-21 16:56:18,861 - INFO -   [API] Created new rule: Sonnenschutz_Sonnenschutz_Init_virtual_Items_1
+2026-01-21 16:56:18,861 - INFO - [RULE] Created: Sonnenschutz_Sonnenschutz_Init_virtual_Items_1 (Sonnenschutz Init virtual Items) - Successfully created rule
+2026-01-21 16:56:18,863 - INFO -   [API] Created new rule: Sonnenschutz_Sonnenschutzcheck_2
+2026-01-21 16:56:18,864 - INFO - [RULE] Created: Sonnenschutz_Sonnenschutzcheck_2 (Sonnenschutzcheck) - Successfully created rule
+2026-01-21 16:56:18,865 - INFO -   [API] Created new rule: Sonnenschutz_Sonnenschutz_implementieren_3
+2026-01-21 16:56:18,866 - INFO - [RULE] Created: Sonnenschutz_Sonnenschutz_implementieren_3 (Sonnenschutz implementieren) - Successfully created rule
+2026-01-21 16:56:18,867 - INFO -   [API] Created new rule: Wohnen-Essen_Init_virtual_Items_1
+2026-01-21 16:56:18,868 - INFO - [RULE] Created: Wohnen-Essen_Init_virtual_Items_1 (Init virtual Items) - Successfully created rule
+2026-01-21 16:56:18,870 - INFO -   [API] Created new rule: Wohnen-Essen_wurde_TV_wirklich_ausgeschaltet_2
+2026-01-21 16:56:18,870 - INFO - [RULE] Created: Wohnen-Essen_wurde_TV_wirklich_ausgeschaltet_2 (wurde TV wirklich ausgeschaltet) - Successfully created rule
+2026-01-21 16:56:18,872 - INFO -   [API] Created new rule: Wohnen-Essen_TV_Szene_anaus_3
+2026-01-21 16:56:18,872 - INFO - [RULE] Created: Wohnen-Essen_TV_Szene_anaus_3 (TV Szene an/aus) - Successfully created rule
+2026-01-21 16:56:18,875 - INFO -   [API] Created new rule: Wohnen-Essen_Saeule_doppelt_4
+2026-01-21 16:56:18,876 - INFO - [RULE] Created: Wohnen-Essen_Saeule_doppelt_4 (Saeule doppelt) - Successfully created rule
+2026-01-21 16:56:18,877 - INFO -   [API] Created new rule: Wohnen-Essen_Saeule_dreifach_5
+2026-01-21 16:56:18,878 - INFO - [RULE] Created: Wohnen-Essen_Saeule_dreifach_5 (Saeule dreifach) - Successfully created rule
+2026-01-21 16:56:18,879 - INFO -   [API] Created new rule: Wohnen-Essen_Bianca_dreifach_6
+2026-01-21 16:56:18,879 - INFO - [RULE] Created: Wohnen-Essen_Bianca_dreifach_6 (Bianca dreifach) - Successfully created rule
+2026-01-21 16:56:18,881 - INFO -   [API] Created new rule: Wohnen-Essen_TV_an__aus_7
+2026-01-21 16:56:18,881 - INFO - [RULE] Created: Wohnen-Essen_TV_an__aus_7 (TV an - aus) - Successfully created rule
+2026-01-21 16:56:18,883 - INFO -   [API] Created new rule: Wohnen-Essen_JalousienRaffstore_oeffnen_bei_Tueroeffnung_8
+2026-01-21 16:56:18,883 - INFO - [RULE] Created: Wohnen-Essen_JalousienRaffstore_oeffnen_bei_Tueroeffnung_8 (Jalousien/Raffstore oeffnen bei Tueroeffnung) - Successfully created rule
+2026-01-21 16:56:18,885 - INFO -   [API] Created new rule: Wohnen-Essen_Rolladen_Esszimmer_oeffnen_bei_Fensteroeffnung_9
+2026-01-21 16:56:18,885 - INFO - [RULE] Created: Wohnen-Essen_Rolladen_Esszimmer_oeffnen_bei_Fensteroeffnung_9 (Rolladen Esszimmer oeffnen bei Fensteroeffnung) - Successfully created rule
+2026-01-21 16:56:18,887 - INFO -   [API] Created new rule: Wohnen-Essen_Raffstore_links_oeffnen_bei_Tueroeffnung_10
+2026-01-21 16:56:18,888 - INFO - [RULE] Created: Wohnen-Essen_Raffstore_links_oeffnen_bei_Tueroeffnung_10 (Raffstore links oeffnen bei Tueroeffnung) - Successfully created rule
+2026-01-21 16:56:18,890 - INFO -   [API] Created new rule: Wohnen-Essen_Raffstore_Mitte_oeffnen_bei_Tueroeffnung_11
+2026-01-21 16:56:18,890 - INFO - [RULE] Created: Wohnen-Essen_Raffstore_Mitte_oeffnen_bei_Tueroeffnung_11 (Raffstore Mitte oeffnen bei Tueroeffnung) - Successfully created rule
+2026-01-21 16:56:18,892 - INFO -   [API] Created new rule: Wohnen-Essen_Raffstore_rechts_oeffnen_bei_Tueroeffnung_12
+2026-01-21 16:56:18,892 - INFO - [RULE] Created: Wohnen-Essen_Raffstore_rechts_oeffnen_bei_Tueroeffnung_12 (Raffstore rechts oeffnen bei Tueroeffnung) - Successfully created rule
+2026-01-21 16:56:18,894 - INFO -   [API] Created new rule: Wohnen-Essen_Rollaeden_Wohnen_oeffnen_bei_Tueroeffnung_13
+2026-01-21 16:56:18,894 - INFO - [RULE] Created: Wohnen-Essen_Rollaeden_Wohnen_oeffnen_bei_Tueroeffnung_13 (Rollaeden Wohnen oeffnen bei Tueroeffnung) - Successfully created rule
+2026-01-21 16:56:18,896 - INFO -   [API] Created new rule: Wohnen-Essen_Hombot_Pause_14
+2026-01-21 16:56:18,897 - INFO - [RULE] Created: Wohnen-Essen_Hombot_Pause_14 (Hombot Pause) - Successfully created rule
+2026-01-21 16:56:18,898 - INFO -   [API] Created new rule: Szenen_Szene1_morgens_1
+2026-01-21 16:56:18,899 - INFO - [RULE] Created: Szenen_Szene1_morgens_1 (Szene1 morgens) - Successfully created rule
+2026-01-21 16:56:18,901 - INFO -   [API] Created new rule: Szenen_Szene2_tags_2
+2026-01-21 16:56:18,901 - INFO - [RULE] Created: Szenen_Szene2_tags_2 (Szene2 tags) - Successfully created rule
+2026-01-21 16:56:18,903 - INFO -   [API] Created new rule: Szenen_Szene_100_TV_3
+2026-01-21 16:56:18,903 - INFO - [RULE] Created: Szenen_Szene_100_TV_3 (Szene 100 TV) - Successfully created rule
+2026-01-21 16:56:18,905 - INFO -   [API] Created new rule: Szenen_Szene_3_abends_4
+2026-01-21 16:56:18,905 - INFO - [RULE] Created: Szenen_Szene_3_abends_4 (Szene 3 abends) - Successfully created rule
+2026-01-21 16:56:18,907 - INFO -   [API] Created new rule: Szenen_Szene_4_Nacht_5
+2026-01-21 16:56:18,907 - INFO - [RULE] Created: Szenen_Szene_4_Nacht_5 (Szene 4 Nacht) - Successfully created rule
+2026-01-21 16:56:18,909 - INFO -   [API] Created new rule: Szenen_Szene_0_Aus_6
+2026-01-21 16:56:18,909 - INFO - [RULE] Created: Szenen_Szene_0_Aus_6 (Szene 0 Aus) - Successfully created rule
+2026-01-21 16:56:18,911 - INFO -   [API] Created new rule: Szenen_AlexaSzenen_An_7
+2026-01-21 16:56:18,911 - INFO - [RULE] Created: Szenen_AlexaSzenen_An_7 (Alexa-Szenen An) - Successfully created rule
+2026-01-21 16:56:18,913 - INFO -   [API] Created new rule: Szenen_AlexaSzenen_Aus_8
+2026-01-21 16:56:18,913 - INFO - [RULE] Created: Szenen_AlexaSzenen_Aus_8 (Alexa-Szenen Aus) - Successfully created rule
+2026-01-21 16:56:18,915 - INFO -   [API] Created new rule: WC_WC_Licht_an_1
+2026-01-21 16:56:18,916 - INFO - [RULE] Created: WC_WC_Licht_an_1 (WC Licht an) - Successfully created rule
+2026-01-21 16:56:18,917 - INFO -   [API] Created new rule: WC_WC_Licht_Nachlauf_2
+2026-01-21 16:56:18,918 - INFO - [RULE] Created: WC_WC_Licht_Nachlauf_2 (WC Licht Nachlauf) - Successfully created rule
+2026-01-21 16:56:18,919 - INFO -   [API] Created new rule: WC_WC_Licht_aus_3
+2026-01-21 16:56:18,920 - INFO - [RULE] Created: WC_WC_Licht_aus_3 (WC Licht aus) - Successfully created rule
+2026-01-21 16:56:18,922 - INFO -   [API] Created new rule: WC_WC_Helligkeit_setzen_4
+2026-01-21 16:56:18,922 - INFO - [RULE] Created: WC_WC_Helligkeit_setzen_4 (WC Helligkeit setzen) - Successfully created rule
+2026-01-21 16:56:18,924 - INFO -   [API] Created new rule: WC_Schalter_dreifach_gedrueckt_5
+2026-01-21 16:56:18,924 - INFO - [RULE] Created: WC_Schalter_dreifach_gedrueckt_5 (Schalter dreifach gedrueckt) - Successfully created rule
+2026-01-21 16:56:18,926 - INFO -   [API] Created new rule: Test_debug_ICAL_1
+2026-01-21 16:56:18,927 - INFO - [RULE] Created: Test_debug_ICAL_1 (debug ICAL) - Successfully created rule
+2026-01-21 16:56:18,929 - INFO -   [API] Created new rule: Keller_Keller_Initialisierung_1
+2026-01-21 16:56:18,929 - INFO - [RULE] Created: Keller_Keller_Initialisierung_1 (Keller Initialisierung) - Successfully created rule
+2026-01-21 16:56:18,931 - INFO -   [API] Created new rule: Keller_Kellerabgangsraum_betreten_2
+2026-01-21 16:56:18,931 - INFO - [RULE] Created: Keller_Kellerabgangsraum_betreten_2 (Kellerabgangsraum betreten) - Successfully created rule
+2026-01-21 16:56:18,933 - INFO -   [API] Created new rule: Keller_Kellerabgangsraum_verlassen_3
+2026-01-21 16:56:18,933 - INFO - [RULE] Created: Keller_Kellerabgangsraum_verlassen_3 (Kellerabgangsraum verlassen) - Successfully created rule
+2026-01-21 16:56:18,935 - INFO -   [API] Created new rule: Keller_Kellerflur_betreten_4
+2026-01-21 16:56:18,936 - INFO - [RULE] Created: Keller_Kellerflur_betreten_4 (Kellerflur betreten) - Successfully created rule
+2026-01-21 16:56:18,938 - INFO -   [API] Created new rule: Keller_Kellertreppe_innen_manuell_angestellt_5
+2026-01-21 16:56:18,938 - INFO - [RULE] Created: Keller_Kellertreppe_innen_manuell_angestellt_5 (Kellertreppe (innen) manuell angestellt) - Successfully created rule
+2026-01-21 16:56:18,940 - INFO -   [API] Created new rule: Keller_Waschkeller_Decke_manuell_angestellt_6
+2026-01-21 16:56:18,940 - INFO - [RULE] Created: Keller_Waschkeller_Decke_manuell_angestellt_6 (Waschkeller Decke manuell angestellt) - Successfully created rule
+2026-01-21 16:56:18,942 - INFO -   [API] Created new rule: Keller_Waschkeller_betreten_7
+2026-01-21 16:56:18,942 - INFO - [RULE] Created: Keller_Waschkeller_betreten_7 (Waschkeller betreten) - Successfully created rule
+2026-01-21 16:56:18,944 - INFO -   [API] Created new rule: Keller_Waschkeller_verlassen_8
+2026-01-21 16:56:18,944 - INFO - [RULE] Created: Keller_Waschkeller_verlassen_8 (Waschkeller verlassen) - Successfully created rule
+2026-01-21 16:56:18,946 - INFO -   [API] Created new rule: Keller_Kabuff_ausschalten_9
+2026-01-21 16:56:18,947 - INFO - [RULE] Created: Keller_Kabuff_ausschalten_9 (Kabuff ausschalten) - Successfully created rule
+2026-01-21 16:56:18,949 - INFO -   [API] Created new rule: Keller_Keller_ausschalten_10
+2026-01-21 16:56:18,949 - INFO - [RULE] Created: Keller_Keller_ausschalten_10 (Keller ausschalten) - Successfully created rule
+2026-01-21 16:56:18,951 - INFO -   [API] Created new rule: Keller_Waschkeller_ausschalten_11
+2026-01-21 16:56:18,951 - INFO - [RULE] Created: Keller_Waschkeller_ausschalten_11 (Waschkeller ausschalten) - Successfully created rule
+2026-01-21 16:56:18,953 - INFO -   [API] Created new rule: Keller_Kellerkuehlschrank_aktivieren_12
+2026-01-21 16:56:18,953 - INFO - [RULE] Created: Keller_Kellerkuehlschrank_aktivieren_12 (Kellerkuehlschrank aktivieren) - Successfully created rule
+2026-01-21 16:56:18,955 - INFO -   [API] Created new rule: Keller_ELW_Aussentuer_geoeffnet_13
+2026-01-21 16:56:18,955 - INFO - [RULE] Created: Keller_ELW_Aussentuer_geoeffnet_13 (ELW Aussentuer geoeffnet) - Successfully created rule
+2026-01-21 16:56:18,957 - INFO -   [API] Created new rule: Keller_ELW_Aussentuer_geschlossen_14
+2026-01-21 16:56:18,957 - INFO - [RULE] Created: Keller_ELW_Aussentuer_geschlossen_14 (ELW Aussentuer geschlossen) - Successfully created rule
+2026-01-21 16:56:18,959 - INFO -   [API] Created new rule: Keller_Waschkeller_Ventilator_15
+2026-01-21 16:56:18,959 - INFO - [RULE] Created: Keller_Waschkeller_Ventilator_15 (Waschkeller Ventilator) - Successfully created rule
+2026-01-21 16:56:18,961 - INFO -   [API] Created new rule: Keller_Waschkeller_Ventilator_wieder_aus_16
+2026-01-21 16:56:18,961 - INFO - [RULE] Created: Keller_Waschkeller_Ventilator_wieder_aus_16 (Waschkeller Ventilator wieder aus) - Successfully created rule
+2026-01-21 16:56:18,963 - INFO -   [API] Created new rule: Keller_Sauna_Ventilator_17
+2026-01-21 16:56:18,963 - INFO - [RULE] Created: Keller_Sauna_Ventilator_17 (Sauna Ventilator) - Successfully created rule
+2026-01-21 16:56:18,965 - INFO -   [API] Created new rule: Keller_Sauna_Ventilator_wieder_aus_18
+2026-01-21 16:56:18,965 - INFO - [RULE] Created: Keller_Sauna_Ventilator_wieder_aus_18 (Sauna Ventilator wieder aus) - Successfully created rule
+2026-01-21 16:56:18,967 - INFO -   [API] Created new rule: Keller_Ventilator_fuer_Luftfeuchtigkeit_19
+2026-01-21 16:56:18,967 - INFO - [RULE] Created: Keller_Ventilator_fuer_Luftfeuchtigkeit_19 (Ventilator fuer Luftfeuchtigkeit) - Successfully created rule
+2026-01-21 16:56:18,969 - INFO -   [API] Created new rule: Keller_Waschmaschine_verbrauchsbasierte_State_Machine_20
+2026-01-21 16:56:18,969 - INFO - [RULE] Created: Keller_Waschmaschine_verbrauchsbasierte_State_Machine_20 (Waschmaschine verbrauchsbasierte State Machine) - Successfully created rule
+2026-01-21 16:56:18,971 - INFO -   [API] Created new rule: Keller_Waschmaschine_angestellt_21
+2026-01-21 16:56:18,971 - INFO - [RULE] Created: Keller_Waschmaschine_angestellt_21 (Waschmaschine angestellt) - Successfully created rule
+2026-01-21 16:56:18,973 - INFO -   [API] Created new rule: Keller_Waschmaschine_fertig_22
+2026-01-21 16:56:18,973 - INFO - [RULE] Created: Keller_Waschmaschine_fertig_22 (Waschmaschine fertig) - Successfully created rule
+2026-01-21 16:56:18,975 - INFO -   [API] Created new rule: Keller_Waschmaschine_ausgeraeumt__23
+2026-01-21 16:56:18,975 - INFO - [RULE] Created: Keller_Waschmaschine_ausgeraeumt__23 (Waschmaschine ausgeraeumt ?) - Successfully created rule
+2026-01-21 16:56:18,977 - INFO -   [API] Created new rule: Keller_Telegram_Antwort_Waschmaschine_ausgeraeumt_24
+2026-01-21 16:56:18,977 - INFO - [RULE] Created: Keller_Telegram_Antwort_Waschmaschine_ausgeraeumt_24 (Telegram Antwort Waschmaschine ausgeraeumt) - Successfully created rule
+2026-01-21 16:56:18,979 - INFO -   [API] Created new rule: Praesenz_Update_Markus_daheim_1
+2026-01-21 16:56:18,979 - INFO - [RULE] Created: Praesenz_Update_Markus_daheim_1 (Update Markus_daheim) - Successfully created rule
+2026-01-21 16:56:18,980 - INFO -   [API] Created new rule: Praesenz_Update_Bianca_daheim_2
+2026-01-21 16:56:18,981 - INFO - [RULE] Created: Praesenz_Update_Bianca_daheim_2 (Update Bianca_daheim) - Successfully created rule
+2026-01-21 16:56:18,982 - INFO -   [API] Created new rule: Praesenz_Update_Tim_daheim_3
+2026-01-21 16:56:18,983 - INFO - [RULE] Created: Praesenz_Update_Tim_daheim_3 (Update Tim_daheim) - Successfully created rule
+2026-01-21 16:56:18,984 - INFO -   [API] Created new rule: Praesenz_Update_Lutz_daheim_4
+2026-01-21 16:56:18,985 - INFO - [RULE] Created: Praesenz_Update_Lutz_daheim_4 (Update Lutz_daheim) - Successfully created rule
+2026-01-21 16:56:18,987 - INFO -   [API] Created new rule: Praesenz_daheim_Gruppe_upgedated_mind_ein_Sensor_upgedated_5
+2026-01-21 16:56:18,987 - INFO - [RULE] Created: Praesenz_daheim_Gruppe_upgedated_mind_ein_Sensor_upgedated_5 (daheim_Gruppe upgedated, mind. ein Sensor upgedated.) - Successfully created rule
+2026-01-21 16:56:18,989 - INFO -   [API] Created new rule: Praesenz_daheim_Timer_expired_6
+2026-01-21 16:56:18,989 - INFO - [RULE] Created: Praesenz_daheim_Timer_expired_6 (daheim Timer expired) - Successfully created rule
+2026-01-21 16:56:18,991 - INFO -   [API] Created new rule: Praesenz_Handys_auf_Praesenz_checken_7
+2026-01-21 16:56:18,991 - INFO - [RULE] Created: Praesenz_Handys_auf_Praesenz_checken_7 (Handys auf Praesenz checken) - Successfully created rule
+2026-01-21 16:56:18,993 - INFO -   [API] Created new rule: Praesenz_Coming_home_8
+2026-01-21 16:56:18,993 - INFO - [RULE] Created: Praesenz_Coming_home_8 (Coming home) - Successfully created rule
+2026-01-21 16:56:18,995 - INFO -   [API] Created new rule: Bianca_Rolladen_Bianca_oeffnen_bei_Tueroeffnung_1
+2026-01-21 16:56:18,995 - INFO - [RULE] Created: Bianca_Rolladen_Bianca_oeffnen_bei_Tueroeffnung_1 (Rolladen Bianca oeffnen bei Tueroeffnung) - Successfully created rule
+2026-01-21 16:56:18,997 - INFO -   [API] Created new rule: Bianca_Heizung_Bianca_abstellen_bei_Tueroeffnung_2
+2026-01-21 16:56:18,997 - INFO - [RULE] Created: Bianca_Heizung_Bianca_abstellen_bei_Tueroeffnung_2 (Heizung Bianca abstellen bei Tueroeffnung) - Successfully created rule
+2026-01-21 16:56:18,999 - INFO -   [API] Created new rule: Bianca_Heizung_Bianca_wieder_aktivieren_bei_Tueroeffnung_3
+2026-01-21 16:56:18,999 - INFO - [RULE] Created: Bianca_Heizung_Bianca_wieder_aktivieren_bei_Tueroeffnung_3 (Heizung Bianca wieder aktivieren bei Tueroeffnung) - Successfully created rule
+2026-01-21 16:56:19,001 - INFO -   [API] Created new rule: Bianca_Bianca_is_in_da_house_4
+2026-01-21 16:56:19,001 - INFO - [RULE] Created: Bianca_Bianca_is_in_da_house_4 (Bianca is in da house) - Successfully created rule
+2026-01-21 16:56:19,003 - INFO -   [API] Created new rule: Bianca_Bianca_Nachlauf_5
+2026-01-21 16:56:19,003 - INFO - [RULE] Created: Bianca_Bianca_Nachlauf_5 (Bianca Nachlauf) - Successfully created rule
+2026-01-21 16:56:19,006 - INFO -   [API] Created new rule: Bianca_Bianca_is_out_da_house_6
+2026-01-21 16:56:19,006 - INFO - [RULE] Created: Bianca_Bianca_is_out_da_house_6 (Bianca is out da house) - Successfully created rule
+2026-01-21 16:56:19,007 - INFO -   [API] Created new rule: Energie_USV_Statusaenderung_1
+2026-01-21 16:56:19,008 - INFO - [RULE] Created: Energie_USV_Statusaenderung_1 (USV Statusaenderung) - Successfully created rule
+2026-01-21 16:56:19,009 - INFO -   [API] Created new rule: Energie_USV_Alarm_Zustandswechsel_2
+2026-01-21 16:56:19,010 - INFO - [RULE] Created: Energie_USV_Alarm_Zustandswechsel_2 (USV Alarm Zustandswechsel) - Successfully created rule
+2026-01-21 16:56:19,011 - INFO -   [API] Created new rule: Energie_USV_Alarm_Restlaufzeit_3
+2026-01-21 16:56:19,011 - INFO - [RULE] Created: Energie_USV_Alarm_Restlaufzeit_3 (USV Alarm Restlaufzeit) - Successfully created rule
+2026-01-21 16:56:19,013 - INFO -   [API] Created new rule: Energie_Fenster_offen__4
+2026-01-21 16:56:19,013 - INFO - [RULE] Created: Energie_Fenster_offen__4 (Fenster offen ?) - Successfully created rule
+2026-01-21 16:56:19,015 - INFO -   [API] Created new rule: Lueftung_Lueftung_Init_virtual_Items_1
+2026-01-21 16:56:19,015 - INFO - [RULE] Created: Lueftung_Lueftung_Init_virtual_Items_1 (Lueftung Init virtual Items) - Successfully created rule
+2026-01-21 16:56:19,016 - INFO -   [API] Created new rule: Lueftung_Lueftung_Init_EWT_2
+2026-01-21 16:56:19,017 - INFO - [RULE] Created: Lueftung_Lueftung_Init_EWT_2 (Lueftung Init EWT) - Successfully created rule
+2026-01-21 16:56:19,019 - INFO -   [API] Created new rule: Lueftung_Erdwaermetauscherpumpe_Check_3
+2026-01-21 16:56:19,019 - INFO - [RULE] Created: Lueftung_Erdwaermetauscherpumpe_Check_3 (Erdwaermetauscherpumpe Check) - Successfully created rule
+2026-01-21 16:56:19,021 - INFO -   [API] Created new rule: Lueftung_Lueftung_Bianca_temporaer_abstellen_4
+2026-01-21 16:56:19,022 - INFO - [RULE] Created: Lueftung_Lueftung_Bianca_temporaer_abstellen_4 (Lueftung Bianca temporaer abstellen) - Successfully created rule
+2026-01-21 16:56:19,023 - INFO -   [API] Created new rule: Lueftung_Lueftung_Bianca_wieder_anstellen_5
+2026-01-21 16:56:19,024 - INFO - [RULE] Created: Lueftung_Lueftung_Bianca_wieder_anstellen_5 (Lueftung Bianca wieder anstellen) - Successfully created rule
+2026-01-21 16:56:19,025 - INFO -   [API] Created new rule: Lueftung_Lueftung_temporaer_drosseln_6
+2026-01-21 16:56:19,026 - INFO - [RULE] Created: Lueftung_Lueftung_temporaer_drosseln_6 (Lueftung temporaer drosseln) - Successfully created rule
+2026-01-21 16:56:19,027 - INFO -   [API] Created new rule: Lueftung_Lueftung_temporaer_abstellen_um_Geruchsbelaestigung_durch_Kamine_vorzubeugen_7
+2026-01-21 16:56:19,027 - INFO - [RULE] Created: Lueftung_Lueftung_temporaer_abstellen_um_Geruchsbelaestigung_durch_Kamine_vorzubeugen_7 (Lueftung temporaer abstellen um Geruchsbelaestigung durch Kamine vorzubeugen) - Successfully created rule
+2026-01-21 16:56:19,029 - INFO -   [API] Created new rule: Lueftung_Lueftung_wieder_hochfahren_8
+2026-01-21 16:56:19,030 - INFO - [RULE] Created: Lueftung_Lueftung_wieder_hochfahren_8 (Lueftung wieder hochfahren) - Successfully created rule
+2026-01-21 16:56:19,031 - INFO -   [API] Created new rule: Lueftung_Get_AirQualityIndex_9
+2026-01-21 16:56:19,031 - INFO - [RULE] Created: Lueftung_Get_AirQualityIndex_9 (Get AirQualityIndex) - Successfully created rule
+2026-01-21 16:56:19,033 - INFO -   [API] Created new rule: Lueftung_Lueftung_Waschkeller_10
+2026-01-21 16:56:19,033 - INFO - [RULE] Created: Lueftung_Lueftung_Waschkeller_10 (Lueftung Waschkeller) - Successfully created rule
+2026-01-21 16:56:19,035 - INFO -   [API] Created new rule: Lueftung_Feuchtigkeitscheck_Reset_11
+2026-01-21 16:56:19,035 - INFO - [RULE] Created: Lueftung_Feuchtigkeitscheck_Reset_11 (Feuchtigkeitscheck Reset) - Successfully created rule
+2026-01-21 16:56:19,037 - INFO -   [API] Created new rule: Lueftung_LuftgueteSensorStick_auslesen_12
+2026-01-21 16:56:19,037 - INFO - [RULE] Created: Lueftung_LuftgueteSensorStick_auslesen_12 (Luftguete-Sensor-Stick auslesen) - Successfully created rule
+2026-01-21 16:56:19,039 - INFO -   [API] Created new rule: Lueftung_Fenster_offen__13
+2026-01-21 16:56:19,039 - INFO - [RULE] Created: Lueftung_Fenster_offen__13 (Fenster offen ?) - Successfully created rule
+2026-01-21 16:56:19,040 - INFO -   [API] Created new rule: Heizung_Heizung_Init_virtual_Items_1
+2026-01-21 16:56:19,041 - INFO - [RULE] Created: Heizung_Heizung_Init_virtual_Items_1 (Heizung Init virtual Items) - Successfully created rule
+2026-01-21 16:56:19,043 - INFO -   [API] Created new rule: Heizung_Temperaturkorrekturen_2
+2026-01-21 16:56:19,043 - INFO - [RULE] Created: Heizung_Temperaturkorrekturen_2 (Temperaturkorrekturen) - Successfully created rule
+2026-01-21 16:56:19,045 - INFO -   [API] Created new rule: Heizung_Waermecheck_3
+2026-01-21 16:56:19,046 - INFO - [RULE] Created: Heizung_Waermecheck_3 (Waermecheck) - Successfully created rule
+2026-01-21 16:56:19,048 - INFO -   [API] Created new rule: Heizung_Pumpenzustandswechsel_Radiatoren_4
+2026-01-21 16:56:19,048 - INFO - [RULE] Created: Heizung_Pumpenzustandswechsel_Radiatoren_4 (Pumpenzustandswechsel Radiatoren) - Successfully created rule
+2026-01-21 16:56:19,050 - INFO -   [API] Created new rule: Heizung_Pumpenzustandswechsel_FBH_5
+2026-01-21 16:56:19,050 - INFO - [RULE] Created: Heizung_Pumpenzustandswechsel_FBH_5 (Pumpenzustandswechsel FBH) - Successfully created rule
+2026-01-21 16:56:19,052 - INFO -   [API] Created new rule: Heizung_Heizungstagschaltung_gesetzt_6
+2026-01-21 16:56:19,052 - INFO - [RULE] Created: Heizung_Heizungstagschaltung_gesetzt_6 (Heizungstagschaltung gesetzt) - Successfully created rule
+2026-01-21 16:56:19,054 - INFO -   [API] Created new rule: Heizung_Heizungsnachtschaltung_gesetzt_7
+2026-01-21 16:56:19,054 - INFO - [RULE] Created: Heizung_Heizungsnachtschaltung_gesetzt_7 (Heizungsnachtschaltung gesetzt) - Successfully created rule
+2026-01-21 16:56:19,056 - INFO -   [API] Created new rule: Heizung_Heizungsurlaubsschaltung_aktiviert_8
+2026-01-21 16:56:19,057 - INFO - [RULE] Created: Heizung_Heizungsurlaubsschaltung_aktiviert_8 (Heizungsurlaubsschaltung aktiviert) - Successfully created rule
+2026-01-21 16:56:19,059 - INFO -   [API] Created new rule: Heizung_Heizungsurlaubsschaltung_beendet_9
+2026-01-21 16:56:19,059 - INFO - [RULE] Created: Heizung_Heizungsurlaubsschaltung_beendet_9 (Heizungsurlaubsschaltung beendet) - Successfully created rule
+2026-01-21 16:56:19,061 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_FBH_morgens_vorwaermen_10
+2026-01-21 16:56:19,061 - INFO - [RULE] Created: Heizung_Heizungsautomatik_FBH_morgens_vorwaermen_10 (Heizungsautomatik FBH morgens vorwaermen) - Successfully created rule
+2026-01-21 16:56:19,063 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_morgens_an_wochentags_11
+2026-01-21 16:56:19,063 - INFO - [RULE] Created: Heizung_Heizungsautomatik_morgens_an_wochentags_11 (Heizungsautomatik morgens an wochentags) - Successfully created rule
+2026-01-21 16:56:19,065 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_morgens_an_wochenends_und_Ferien_12
+2026-01-21 16:56:19,065 - INFO - [RULE] Created: Heizung_Heizungsautomatik_morgens_an_wochenends_und_Ferien_12 (Heizungsautomatik morgens an wochenends und Ferien) - Successfully created rule
+2026-01-21 16:56:19,067 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_morgens_aus_oder_an_arbeitsfreien_Tagen_und_in_den_Ferien_anlassen_13
+2026-01-21 16:56:19,067 - INFO - [RULE] Created: Heizung_Heizungsautomatik_morgens_aus_oder_an_arbeitsfreien_Tagen_und_in_den_Ferien_anlassen_13 (Heizungsautomatik morgens aus oder an arbeitsfreien Tagen und in den Ferien anlassen) - Successfully created rule
+2026-01-21 16:56:19,068 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_nachmittags_an_14
+2026-01-21 16:56:19,069 - INFO - [RULE] Created: Heizung_Heizungsautomatik_nachmittags_an_14 (Heizungsautomatik nachmittags an) - Successfully created rule
+2026-01-21 16:56:19,071 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_morgens_an_Buero_ELW_und_Bianca_Homeoffice_15
+2026-01-21 16:56:19,071 - INFO - [RULE] Created: Heizung_Heizungsautomatik_morgens_an_Buero_ELW_und_Bianca_Homeoffice_15 (Heizungsautomatik morgens an Buero ELW und Bianca (Homeoffice)) - Successfully created rule
+2026-01-21 16:56:19,073 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_nachmittags_aus_Buero_ELW_16
+2026-01-21 16:56:19,073 - INFO - [RULE] Created: Heizung_Heizungsautomatik_nachmittags_aus_Buero_ELW_16 (Heizungsautomatik nachmittags aus Buero ELW) - Successfully created rule
+2026-01-21 16:56:19,075 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_nachmittags_an_Lutz_17
+2026-01-21 16:56:19,075 - INFO - [RULE] Created: Heizung_Heizungsautomatik_nachmittags_an_Lutz_17 (Heizungsautomatik nachmittags an Lutz) - Successfully created rule
+2026-01-21 16:56:19,077 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_nachmittags_an_Tim_18
+2026-01-21 16:56:19,077 - INFO - [RULE] Created: Heizung_Heizungsautomatik_nachmittags_an_Tim_18 (Heizungsautomatik nachmittags an Tim) - Successfully created rule
+2026-01-21 16:56:19,079 - INFO -   [API] Created new rule: Heizung_Heizungsautomatik_nachmittags_an_Markus_19
+2026-01-21 16:56:19,079 - INFO - [RULE] Created: Heizung_Heizungsautomatik_nachmittags_an_Markus_19 (Heizungsautomatik nachmittags an Markus) - Successfully created rule
+2026-01-21 16:56:19,081 - INFO -   [API] Created new rule: Heizung_Heizungsnachtschaltung_an_1_20
+2026-01-21 16:56:19,081 - INFO - [RULE] Created: Heizung_Heizungsnachtschaltung_an_1_20 (Heizungsnachtschaltung an 1) - Successfully created rule
+2026-01-21 16:56:19,083 - INFO -   [API] Created new rule: Heizung_Heizungsnachtschaltung_an_2_21
+2026-01-21 16:56:19,083 - INFO - [RULE] Created: Heizung_Heizungsnachtschaltung_an_2_21 (Heizungsnachtschaltung an 2) - Successfully created rule
+2026-01-21 16:56:19,085 - INFO -   [API] Created new rule: Heizung_Biancas_Heizung_einzeln_an_22
+2026-01-21 16:56:19,085 - INFO - [RULE] Created: Heizung_Biancas_Heizung_einzeln_an_22 (Biancas Heizung einzeln an) - Successfully created rule
+2026-01-21 16:56:19,086 - INFO -   [API] Created new rule: Heizung_Biancas_Heizung_aus_23
+2026-01-21 16:56:19,087 - INFO - [RULE] Created: Heizung_Biancas_Heizung_aus_23 (Biancas Heizung aus) - Successfully created rule
+2026-01-21 16:56:19,088 - INFO -   [API] Created new rule: Dachboden_Dachboden_Licht_an_1
+2026-01-21 16:56:19,089 - INFO - [RULE] Created: Dachboden_Dachboden_Licht_an_1 (Dachboden Licht an) - Successfully created rule
+2026-01-21 16:56:19,090 - INFO -   [API] Created new rule: Dachboden_Dachboden_Licht_aus_2
+2026-01-21 16:56:19,090 - INFO - [RULE] Created: Dachboden_Dachboden_Licht_aus_2 (Dachboden Licht aus) - Successfully created rule
+2026-01-21 16:56:19,092 - INFO -   [API] Created new rule: Kueche_Rolladenoeffnung_Kueche_1
+2026-01-21 16:56:19,092 - INFO - [RULE] Created: Kueche_Rolladenoeffnung_Kueche_1 (Rolladenoeffnung Kueche) - Successfully created rule
+2026-01-21 16:56:19,094 - INFO -   [API] Created new rule: Kueche_Haengeschrank_einschalten_2
+2026-01-21 16:56:19,094 - INFO - [RULE] Created: Kueche_Haengeschrank_einschalten_2 (Haengeschrank einschalten) - Successfully created rule
+2026-01-21 16:56:19,096 - INFO -   [API] Created new rule: Kueche_Insel_einschalten_3
+2026-01-21 16:56:19,096 - INFO - [RULE] Created: Kueche_Insel_einschalten_3 (Insel einschalten) - Successfully created rule
+2026-01-21 16:56:19,098 - INFO -   [API] Created new rule: Kueche_Kueche_Deckenstrip_einschalten_4
+2026-01-21 16:56:19,098 - INFO - [RULE] Created: Kueche_Kueche_Deckenstrip_einschalten_4 (Kueche Deckenstrip einschalten) - Successfully created rule
+2026-01-21 16:56:19,100 - INFO -   [API] Created new rule: Kueche_Kueche_Deckenstrip_und_Haengeschrank_Nachlauf_5
+2026-01-21 16:56:19,100 - INFO - [RULE] Created: Kueche_Kueche_Deckenstrip_und_Haengeschrank_Nachlauf_5 (Kueche Deckenstrip und Haengeschrank Nachlauf) - Successfully created rule
+2026-01-21 16:56:19,102 - INFO -   [API] Created new rule: Kueche_Kueche_Deckenstrip_ausschalten_6
+2026-01-21 16:56:19,102 - INFO - [RULE] Created: Kueche_Kueche_Deckenstrip_ausschalten_6 (Kueche Deckenstrip ausschalten) - Successfully created rule
+2026-01-21 16:56:19,104 - INFO -   [API] Created new rule: Kueche_Kueche_Haengeschrank_ausschalten_7
+2026-01-21 16:56:19,104 - INFO - [RULE] Created: Kueche_Kueche_Haengeschrank_ausschalten_7 (Kueche Haengeschrank ausschalten) - Successfully created rule
+2026-01-21 16:56:19,106 - INFO -   [API] Created new rule: Kueche_Kuechen_Helligkeit_setzen_8
+2026-01-21 16:56:19,106 - INFO - [RULE] Created: Kueche_Kuechen_Helligkeit_setzen_8 (Kuechen Helligkeit setzen) - Successfully created rule
+2026-01-21 16:56:19,108 - INFO -   [API] Created new rule: Diele_Diele_Init_virtual_Items_1
+2026-01-21 16:56:19,108 - INFO - [RULE] Created: Diele_Diele_Init_virtual_Items_1 (Diele Init virtual Items) - Successfully created rule
+2026-01-21 16:56:19,110 - INFO -   [API] Created new rule: Diele_Dielenlicht_an_2
+2026-01-21 16:56:19,110 - INFO - [RULE] Created: Diele_Dielenlicht_an_2 (Dielenlicht an) - Successfully created rule
+2026-01-21 16:56:19,111 - INFO -   [API] Created new rule: Diele_Dielenlicht_Nachlauf_3
+2026-01-21 16:56:19,112 - INFO - [RULE] Created: Diele_Dielenlicht_Nachlauf_3 (Dielenlicht Nachlauf) - Successfully created rule
+2026-01-21 16:56:19,113 - INFO -   [API] Created new rule: Diele_Dielenlicht_aus_4
+2026-01-21 16:56:19,114 - INFO - [RULE] Created: Diele_Dielenlicht_aus_4 (Dielenlicht aus) - Successfully created rule
+2026-01-21 16:56:19,115 - INFO -   [API] Created new rule: Diele_Helligkeit_Diele_setzen_5
+2026-01-21 16:56:19,116 - INFO - [RULE] Created: Diele_Helligkeit_Diele_setzen_5 (Helligkeit Diele setzen) - Successfully created rule
+2026-01-21 16:56:19,117 - INFO -   [API] Created new rule: Diele_geklingelt_6
+2026-01-21 16:56:19,118 - INFO - [RULE] Created: Diele_geklingelt_6 (geklingelt) - Successfully created rule
+2026-01-21 16:56:19,119 - INFO -   [API] Created new rule: Empore_Empore_Init_virtual_Items_1
+2026-01-21 16:56:19,120 - INFO - [RULE] Created: Empore_Empore_Init_virtual_Items_1 (Empore Init virtual Items) - Successfully created rule
+2026-01-21 16:56:19,122 - INFO -   [API] Created new rule: Empore_Emporenschalter_Einfachdruck_neu_2
+2026-01-21 16:56:19,122 - INFO - [RULE] Created: Empore_Emporenschalter_Einfachdruck_neu_2 (Emporenschalter Einfachdruck neu) - Successfully created rule
+2026-01-21 16:56:19,124 - INFO -   [API] Created new rule: Empore_Emporenschalter_Doppeldruck_3
+2026-01-21 16:56:19,124 - INFO - [RULE] Created: Empore_Emporenschalter_Doppeldruck_3 (Emporenschalter Doppeldruck) - Successfully created rule
+2026-01-21 16:56:19,126 - INFO -   [API] Created new rule: Empore_Treppennachtlicht_wieder_aus_4
+2026-01-21 16:56:19,126 - INFO - [RULE] Created: Empore_Treppennachtlicht_wieder_aus_4 (Treppennachtlicht wieder aus) - Successfully created rule
+2026-01-21 16:56:19,128 - INFO -   [API] Created new rule: Empore_Emporenschalter_Dreifachdruck_5
+2026-01-21 16:56:19,128 - INFO - [RULE] Created: Empore_Emporenschalter_Dreifachdruck_5 (Emporenschalter Dreifachdruck) - Successfully created rule
+2026-01-21 16:56:19,130 - INFO -   [API] Created new rule: Garten_Garten_Init_virtual_Items_1
+2026-01-21 16:56:19,130 - INFO - [RULE] Created: Garten_Garten_Init_virtual_Items_1 (Garten Init virtual Items) - Successfully created rule
+2026-01-21 16:56:19,132 - INFO -   [API] Created new rule: Garten_Es_regnet_2
+2026-01-21 16:56:19,132 - INFO - [RULE] Created: Garten_Es_regnet_2 (Es regnet) - Successfully created rule
+2026-01-21 16:56:19,133 - INFO -   [API] Created new rule: Garten_Regenansage_3
+2026-01-21 16:56:19,134 - INFO - [RULE] Created: Garten_Regenansage_3 (Regenansage) - Successfully created rule
+2026-01-21 16:56:19,135 - INFO -   [API] Created new rule: Garten_Regen_Ansagen_Reset_4
+2026-01-21 16:56:19,135 - INFO - [RULE] Created: Garten_Regen_Ansagen_Reset_4 (Regen Ansagen Reset) - Successfully created rule
+2026-01-21 16:56:19,137 - INFO -   [API] Created new rule: Garten_Es_regnet_nicht_mehr_5
+2026-01-21 16:56:19,137 - INFO - [RULE] Created: Garten_Es_regnet_nicht_mehr_5 (Es regnet nicht mehr) - Successfully created rule
+2026-01-21 16:56:19,139 - INFO -   [API] Created new rule: Garten_Garten_Helligkeit_Sonnenschutz_6
+2026-01-21 16:56:19,139 - INFO - [RULE] Created: Garten_Garten_Helligkeit_Sonnenschutz_6 (Garten Helligkeit Sonnenschutz) - Successfully created rule
+2026-01-21 16:56:19,141 - INFO -   [API] Created new rule: Garten_Terrassenbeleuchtung_kurze_Seite_einschalten_7
+2026-01-21 16:56:19,141 - INFO - [RULE] Created: Garten_Terrassenbeleuchtung_kurze_Seite_einschalten_7 (Terrassenbeleuchtung kurze Seite einschalten) - Successfully created rule
+2026-01-21 16:56:19,143 - INFO -   [API] Created new rule: Garten_Garten_Terrassenbeleuchtung_kurze_Seite_TimerAus_8
+2026-01-21 16:56:19,143 - INFO - [RULE] Created: Garten_Garten_Terrassenbeleuchtung_kurze_Seite_TimerAus_8 (Garten Terrassenbeleuchtung kurze Seite Timer-Aus) - Successfully created rule
+2026-01-21 16:56:19,145 - INFO -   [API] Created new rule: Garten_Garten_Terrassenbeleuchtung_kurze_Seite_wieder_aus_9
+2026-01-21 16:56:19,145 - INFO - [RULE] Created: Garten_Garten_Terrassenbeleuchtung_kurze_Seite_wieder_aus_9 (Garten Terrassenbeleuchtung kurze Seite wieder aus) - Successfully created rule
+2026-01-21 16:56:19,147 - INFO -   [API] Created new rule: Garten_Terrassenbeleuchtung_lange_Seite_einschalten_10
+2026-01-21 16:56:19,147 - INFO - [RULE] Created: Garten_Terrassenbeleuchtung_lange_Seite_einschalten_10 (Terrassenbeleuchtung lange Seite einschalten) - Successfully created rule
+2026-01-21 16:56:19,149 - INFO -   [API] Created new rule: Garten_Garten_Terrassenbeleuchtung_lange_Seite_TimerAus_11
+2026-01-21 16:56:19,149 - INFO - [RULE] Created: Garten_Garten_Terrassenbeleuchtung_lange_Seite_TimerAus_11 (Garten Terrassenbeleuchtung lange Seite Timer-Aus) - Successfully created rule
+2026-01-21 16:56:19,150 - INFO -   [API] Created new rule: Garten_Garten_Terrassenbeleuchtung_lange_Seite_wieder_aus_12
+2026-01-21 16:56:19,151 - INFO - [RULE] Created: Garten_Garten_Terrassenbeleuchtung_lange_Seite_wieder_aus_12 (Garten Terrassenbeleuchtung lange Seite wieder aus) - Successfully created rule
+2026-01-21 16:56:19,152 - INFO -   [API] Created new rule: Garten_speichere_Zeitpunkt_der_letzten_Wettervorhersage_13
+2026-01-21 16:56:19,152 - INFO - [RULE] Created: Garten_speichere_Zeitpunkt_der_letzten_Wettervorhersage_13 (speichere Zeitpunkt der letzten Wettervorhersage) - Successfully created rule
+2026-01-21 16:56:19,154 - INFO -   [API] Created new rule: Garten_Drainagepumpe_an_wegen_Regens_14
+2026-01-21 16:56:19,154 - INFO - [RULE] Created: Garten_Drainagepumpe_an_wegen_Regens_14 (Drainagepumpe an wegen Regens) - Successfully created rule
+2026-01-21 16:56:19,156 - INFO -   [API] Created new rule: Garten_Drainagepumpe_zuverlaessig_aus_15
+2026-01-21 16:56:19,156 - INFO - [RULE] Created: Garten_Drainagepumpe_zuverlaessig_aus_15 (Drainagepumpe zuverlaessig aus) - Successfully created rule
+2026-01-21 16:56:19,158 - INFO -   [API] Created new rule: Garten_Drainageschwimmer_an_angeschlagen_16
+2026-01-21 16:56:19,158 - INFO - [RULE] Created: Garten_Drainageschwimmer_an_angeschlagen_16 (Drainageschwimmer an angeschlagen) - Successfully created rule
+2026-01-21 16:56:19,160 - INFO -   [API] Created new rule: Garten_Landroid_Befehl_17
+2026-01-21 16:56:19,160 - INFO - [RULE] Created: Garten_Landroid_Befehl_17 (Landroid Befehl) - Successfully created rule
+2026-01-21 16:56:19,161 - INFO -   [API] Created new rule: Garten_Landroid_StatusUpdate_18
+2026-01-21 16:56:19,162 - INFO - [RULE] Created: Garten_Landroid_StatusUpdate_18 (Landroid Status-Update) - Successfully created rule
+2026-01-21 16:56:19,163 - INFO -   [API] Created new rule: Garten_Landroid_zeitgesteuerter_Start_19
+2026-01-21 16:56:19,164 - INFO - [RULE] Created: Garten_Landroid_zeitgesteuerter_Start_19 (Landroid zeitgesteuerter Start) - Successfully created rule
+2026-01-21 16:56:19,166 - INFO -   [API] Created new rule: Garten_Landroid_Start_20
+2026-01-21 16:56:19,166 - INFO - [RULE] Created: Garten_Landroid_Start_20 (Landroid Start) - Successfully created rule
+2026-01-21 16:56:19,168 - INFO -   [API] Created new rule: Garten_Landroid_Stop_21
+2026-01-21 16:56:19,168 - INFO - [RULE] Created: Garten_Landroid_Stop_21 (Landroid Stop) - Successfully created rule
+2026-01-21 16:56:19,170 - INFO -   [API] Created new rule: Garten_Landroid_ProxyBefehl_22
+2026-01-21 16:56:19,170 - INFO - [RULE] Created: Garten_Landroid_ProxyBefehl_22 (Landroid Proxy-Befehl) - Successfully created rule
+2026-01-21 16:56:19,172 - INFO -   [API] Created new rule: Garten_Landroid_festgefahren_23
+2026-01-21 16:56:19,172 - INFO - [RULE] Created: Garten_Landroid_festgefahren_23 (Landroid festgefahren) - Successfully created rule
+2026-01-21 16:56:19,174 - INFO -   [API] Created new rule: Garten_Landroid_kommt_evtl_zurueck_24
+2026-01-21 16:56:19,174 - INFO - [RULE] Created: Garten_Landroid_kommt_evtl_zurueck_24 (Landroid kommt evtl. zurueck) - Successfully created rule
+2026-01-21 16:56:19,176 - INFO -   [API] Created new rule: Garten_Landroid_startet_selbst_25
+2026-01-21 16:56:19,176 - INFO - [RULE] Created: Garten_Landroid_startet_selbst_25 (Landroid startet selbst) - Successfully created rule
+2026-01-21 16:56:19,178 - INFO -   [API] Created new rule: Garten_Landroid_ist_zurueck_26
+2026-01-21 16:56:19,179 - INFO - [RULE] Created: Garten_Landroid_ist_zurueck_26 (Landroid ist zurueck) - Successfully created rule
+2026-01-21 16:56:19,180 - INFO -   [API] Created new rule: Garten_Garagenstrahler_an_27
+2026-01-21 16:56:19,181 - INFO - [RULE] Created: Garten_Garagenstrahler_an_27 (Garagenstrahler an) - Successfully created rule
+2026-01-21 16:56:19,183 - INFO -   [API] Created new rule: Garten_Garagenstrahler_AusTimer_28
+2026-01-21 16:56:19,183 - INFO - [RULE] Created: Garten_Garagenstrahler_AusTimer_28 (Garagenstrahler Aus-Timer) - Successfully created rule
+2026-01-21 16:56:19,185 - INFO -   [API] Created new rule: Garten_Garagenstrahler_wieder_aus_29
+2026-01-21 16:56:19,185 - INFO - [RULE] Created: Garten_Garagenstrahler_wieder_aus_29 (Garagenstrahler wieder aus) - Successfully created rule
+2026-01-21 16:56:19,187 - INFO -   [API] Created new rule: Garten_Dynamische_Korrektur_Terrassentemperatursensoren_30
+2026-01-21 16:56:19,187 - INFO - [RULE] Created: Garten_Dynamische_Korrektur_Terrassentemperatursensoren_30 (Dynamische Korrektur Terrassentemperatursensoren) - Successfully created rule
+2026-01-21 16:56:19,189 - INFO -   [API] Created new rule: Garten_update_proxy_temperature_values_31
+2026-01-21 16:56:19,189 - INFO - [RULE] Created: Garten_update_proxy_temperature_values_31 (update proxy temperature values) - Successfully created rule
+2026-01-21 16:56:19,191 - INFO -   [API] Created new rule: Bad_Bad_betreten_1
+2026-01-21 16:56:19,191 - INFO - [RULE] Created: Bad_Bad_betreten_1 (Bad betreten) - Successfully created rule
+2026-01-21 16:56:19,193 - INFO -   [API] Created new rule: Bad_Bad_verlassen_Nachlauf_2
+2026-01-21 16:56:19,194 - INFO - [RULE] Created: Bad_Bad_verlassen_Nachlauf_2 (Bad verlassen Nachlauf) - Successfully created rule
+2026-01-21 16:56:19,204 - INFO -   [API] Created new rule: Bad_Bad_verlassen_3
+2026-01-21 16:56:19,205 - INFO - [RULE] Created: Bad_Bad_verlassen_3 (Bad verlassen) - Successfully created rule
+2026-01-21 16:56:19,207 - INFO -   [API] Created new rule: Bad_Bad_Helligkeit_setzen_4
+2026-01-21 16:56:19,207 - INFO - [RULE] Created: Bad_Bad_Helligkeit_setzen_4 (Bad Helligkeit setzen) - Successfully created rule
+2026-01-21 16:56:19,209 - INFO -   [API] Created new rule: Bad_Badtuer_innen_einfach_gedrueckt_5
+2026-01-21 16:56:19,209 - INFO - [RULE] Created: Bad_Badtuer_innen_einfach_gedrueckt_5 (Badtuer innen einfach gedrueckt) - Successfully created rule
+2026-01-21 16:56:19,211 - INFO -   [API] Created new rule: Bad_Badtuer_innen_doppelt_gedrueckt_6
+2026-01-21 16:56:19,211 - INFO - [RULE] Created: Bad_Badtuer_innen_doppelt_gedrueckt_6 (Badtuer innen doppelt gedrueckt) - Successfully created rule
+2026-01-21 16:56:19,213 - INFO -   [API] Created new rule: Bad_Badtuer_innen_dreifach_gedrueckt_7
+2026-01-21 16:56:19,213 - INFO - [RULE] Created: Bad_Badtuer_innen_dreifach_gedrueckt_7 (Badtuer innen dreifach gedrueckt) - Successfully created rule
+2026-01-21 16:56:19,215 - INFO -   [API] Created new rule: Steuerung_Steuerung_Init_virtual_Items_1
+2026-01-21 16:56:19,216 - INFO - [RULE] Created: Steuerung_Steuerung_Init_virtual_Items_1 (Steuerung Init virtual Items) - Successfully created rule
+2026-01-21 16:56:19,217 - INFO -   [API] Created new rule: Steuerung_Morgenschaltung_Sonnenaufgang_wochentags_2
+2026-01-21 16:56:19,218 - INFO - [RULE] Created: Steuerung_Morgenschaltung_Sonnenaufgang_wochentags_2 (Morgenschaltung Sonnenaufgang wochentags) - Successfully created rule
+2026-01-21 16:56:19,219 - INFO -   [API] Created new rule: Steuerung_Morgenschaltung_Sonnenaufgang_Wochenende_3
+2026-01-21 16:56:19,220 - INFO - [RULE] Created: Steuerung_Morgenschaltung_Sonnenaufgang_Wochenende_3 (Morgenschaltung Sonnenaufgang Wochenende) - Successfully created rule
+2026-01-21 16:56:19,222 - INFO -   [API] Created new rule: Steuerung_Rollaeden_schalten_4
+2026-01-21 16:56:19,222 - INFO - [RULE] Created: Steuerung_Rollaeden_schalten_4 (Rollaeden schalten) - Successfully created rule
+2026-01-21 16:56:19,224 - INFO -   [API] Created new rule: Steuerung_Rolladenschaltung_5
+2026-01-21 16:56:19,224 - INFO - [RULE] Created: Steuerung_Rolladenschaltung_5 (Rolladenschaltung) - Successfully created rule
+2026-01-21 16:56:19,226 - INFO -   [API] Created new rule: Steuerung_Morgenschaltung_wochentags_6
+2026-01-21 16:56:19,226 - INFO - [RULE] Created: Steuerung_Morgenschaltung_wochentags_6 (Morgenschaltung wochentags) - Successfully created rule
+2026-01-21 16:56:19,228 - INFO -   [API] Created new rule: Steuerung_Morgenschaltung_wochenends_und_Ferien_7
+2026-01-21 16:56:19,228 - INFO - [RULE] Created: Steuerung_Morgenschaltung_wochenends_und_Ferien_7 (Morgenschaltung wochenends und Ferien) - Successfully created rule
+2026-01-21 16:56:19,230 - INFO -   [API] Created new rule: Steuerung_Tagschaltung_8
+2026-01-21 16:56:19,230 - INFO - [RULE] Created: Steuerung_Tagschaltung_8 (Tagschaltung) - Successfully created rule
+2026-01-21 16:56:19,232 - INFO -   [API] Created new rule: Steuerung_Sonnenuntergang_9
+2026-01-21 16:56:19,232 - INFO - [RULE] Created: Steuerung_Sonnenuntergang_9 (Sonnenuntergang) - Successfully created rule
+2026-01-21 16:56:19,234 - INFO -   [API] Created new rule: Steuerung_Rolladen_passend_zur_Szene_setzen_10
+2026-01-21 16:56:19,234 - INFO - [RULE] Created: Steuerung_Rolladen_passend_zur_Szene_setzen_10 (Rolladen passend zur Szene setzen) - Successfully created rule
+2026-01-21 16:56:19,236 - INFO -   [API] Created new rule: Steuerung_Nachtschaltung_aktiviert_11
+2026-01-21 16:56:19,236 - INFO - [RULE] Created: Steuerung_Nachtschaltung_aktiviert_11 (Nachtschaltung aktiviert) - Successfully created rule
+2026-01-21 16:56:19,238 - INFO -   [API] Created new rule: Steuerung_Ferien_Status_setzen_12
+2026-01-21 16:56:19,238 - INFO - [RULE] Created: Steuerung_Ferien_Status_setzen_12 (Ferien Status setzen) - Successfully created rule
+2026-01-21 16:56:19,240 - INFO -   [API] Created new rule: Steuerung_Saugroboter_starten_13
+2026-01-21 16:56:19,240 - INFO - [RULE] Created: Steuerung_Saugroboter_starten_13 (Saugroboter starten) - Successfully created rule
+2026-01-21 16:56:19,242 - INFO -   [API] Created new rule: Steuerung_Saugroboter_Job_14
+2026-01-21 16:56:19,242 - INFO - [RULE] Created: Steuerung_Saugroboter_Job_14 (Saugroboter Job) - Successfully created rule
+2026-01-21 16:56:19,244 - INFO -   [API] Created new rule: Steuerung_Saugroboter_ist_zurueck_15
+2026-01-21 16:56:19,244 - INFO - [RULE] Created: Steuerung_Saugroboter_ist_zurueck_15 (Saugroboter ist zurueck) - Successfully created rule
+2026-01-21 16:56:19,246 - INFO -   [API] Created new rule: Steuerung_Bianca_aufgestanden_16
+2026-01-21 16:56:19,246 - INFO - [RULE] Created: Steuerung_Bianca_aufgestanden_16 (Bianca aufgestanden) - Successfully created rule
+2026-01-21 16:56:19,248 - INFO -   [API] Created new rule: Steuerung_Markus_aufgestanden_17
+2026-01-21 16:56:19,249 - INFO - [RULE] Created: Steuerung_Markus_aufgestanden_17 (Markus aufgestanden) - Successfully created rule
+2026-01-21 16:56:19,251 - INFO -   [API] Created new rule: Steuerung_Kinder_sind_aufgestanden_18
+2026-01-21 16:56:19,251 - INFO - [RULE] Created: Steuerung_Kinder_sind_aufgestanden_18 (Kinder sind aufgestanden) - Successfully created rule
+2026-01-21 16:56:19,253 - INFO -   [API] Created new rule: Steuerung_Guten_Morgen_Kaffee_1_19
+2026-01-21 16:56:19,254 - INFO - [RULE] Created: Steuerung_Guten_Morgen_Kaffee_1_19 (Guten Morgen Kaffee 1) - Successfully created rule
+2026-01-21 16:56:19,256 - INFO -   [API] Created new rule: Steuerung_Kaffeeansage_abspielen_20
+2026-01-21 16:56:19,256 - INFO - [RULE] Created: Steuerung_Kaffeeansage_abspielen_20 (Kaffeeansage abspielen) - Successfully created rule
+2026-01-21 16:56:19,258 - INFO -   [API] Created new rule: Steuerung_CoronaHomeofficeTage_21
+2026-01-21 16:56:19,258 - INFO - [RULE] Created: Steuerung_CoronaHomeofficeTage_21 (Corona-Homeoffice-Tage) - Successfully created rule
+2026-01-21 16:56:19,260 - INFO -   [API] Created new rule: Init_Init_virtual_Items_1
+2026-01-21 16:56:19,260 - INFO - [RULE] Created: Init_Init_virtual_Items_1 (Init virtual Items) - Successfully created rule
+2026-01-21 16:56:19,260 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 16:56:19,260 - INFO - Execution completed at 2026-01-21 16:56:19.260662
+2026-01-21 16:56:19,260 - INFO - Total duration: 33.65 seconds
+2026-01-21 16:56:19,261 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 16:56:19,261 - INFO - Items Created: 459
+2026-01-21 16:56:19,261 - INFO - Items Updated: 166
+2026-01-21 16:56:19,261 - INFO - Rules Created: 201
+2026-01-21 16:56:19,261 - INFO - Rules Skipped: 0
+2026-01-21 16:56:19,261 - INFO - Bindings Installed: 3
+2026-01-21 16:56:19,261 - INFO - Bindings Failed: 0
+2026-01-21 16:56:19,261 - INFO - Bindings Not Installable: 1
+2026-01-21 16:56:19,261 - INFO - Errors: 9
+2026-01-21 16:56:19,261 - INFO - Success Rate: 98.92%
+2026-01-21 16:56:19,261 - INFO - 
+All logs saved to: shared_data/20260121_165545_gemini_fully
+2026-01-21 16:56:19,262 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_165545_gemini_fully/complete.txt

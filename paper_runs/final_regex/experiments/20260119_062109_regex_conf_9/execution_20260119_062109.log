@@ -1,0 +1,208 @@
+2026-01-19 06:21:09,980 - INFO - Execution started at 2026-01-19 06:21:09.980518
+2026-01-19 06:21:09,980 - INFO - Output directory: shared_data/20260119_062109_regex_conf_9
+2026-01-19 06:21:09,981 - INFO - Output directory: shared_data/20260119_062109_regex_conf_9
+2026-01-19 06:21:09,981 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:21:09,981 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:21:09,985 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:21:12,995 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:21:15,999 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:21:19,069 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:21:22,083 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:21:25,140 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:21:25,141 - INFO - Fetched - 17 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:21:25,141 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:21:25,141 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:21:25,141 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:21:25,141 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:21:25,149 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:21:25,150 - INFO - [WARN] No filter specified. Deleting all 12 rules.
+2026-01-19 06:21:25,156 - INFO -   [DELETED] Rule: general_link_general_with_in_and_awake_1
+2026-01-19 06:21:25,162 - INFO -   [DELETED] Rule: link_living_lamps_link_living_room_roof_lamp_and_floor_lamp__1
+2026-01-19 06:21:25,166 - INFO -   [DELETED] Rule: general_link_general_with_in_and_awake_OFF_2
+2026-01-19 06:21:25,169 - INFO -   [DELETED] Rule: heater_start_morning_open_heater_every_work_day_1
+2026-01-19 06:21:25,173 - INFO -   [DELETED] Rule: switch_lights_living_control_light_dining_2
+2026-01-19 06:21:25,177 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:21:25,180 - INFO -   [DELETED] Rule: switch_lights_living_control_light_living_1
+2026-01-19 06:21:25,183 - INFO -   [DELETED] Rule: demo_automatically_turn_off_blanket_1
+2026-01-19 06:21:25,185 - INFO -   [DELETED] Rule: heater_stop_stop_heater_after_x_min_1
+2026-01-19 06:21:25,189 - INFO -   [DELETED] Rule: autoLight_auto_light_at_coming_home_or_sun_out_1
+2026-01-19 06:21:25,194 - INFO -   [DELETED] Rule: ampli_automatically_turn_on_and_off_ampli_1
+2026-01-19 06:21:25,197 - INFO -   [DELETED] Rule: router_restart_restart_router_after_10_seconds_1
+2026-01-19 06:21:25,198 - INFO - Deleted 11 rules, failed 1.
+2026-01-19 06:21:25,198 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:21:25,198 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:21:25,203 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:21:25,203 - INFO - [WARN] No filter specified. Deleting all 17 items.
+2026-01-19 06:21:25,207 - INFO -   [DELETED] Item: Light_Dining
+2026-01-19 06:21:25,210 - INFO -   [DELETED] Item: switch_living_living
+2026-01-19 06:21:25,212 - INFO -   [DELETED] Item: OnlyWhenPresent
+2026-01-19 06:21:25,214 - INFO -   [DELETED] Item: Ampli
+2026-01-19 06:21:25,216 - INFO -   [DELETED] Item: Router
+2026-01-19 06:21:25,219 - INFO -   [DELETED] Item: heater
+2026-01-19 06:21:25,221 - INFO -   [DELETED] Item: TV_Cons
+2026-01-19 06:21:25,222 - INFO -   [DELETED] Item: awake
+2026-01-19 06:21:25,224 - INFO -   [DELETED] Item: switch_living_dining
+2026-01-19 06:21:25,226 - INFO -   [DELETED] Item: daylight
+2026-01-19 06:21:25,228 - INFO -   [DELETED] Item: someone_in
+2026-01-19 06:21:25,230 - INFO -   [DELETED] Item: Light_Deco
+2026-01-19 06:21:25,231 - INFO -   [DELETED] Item: SDB_Switch
+2026-01-19 06:21:25,233 - INFO -   [DELETED] Item: TV_Switch
+2026-01-19 06:21:25,235 - INFO -   [DELETED] Item: Light_Living
+2026-01-19 06:21:25,237 - INFO -   [DELETED] Item: Floor_Lamp
+2026-01-19 06:21:25,239 - INFO -   [DELETED] Item: general
+2026-01-19 06:21:25,239 - INFO - Deleted 17 items, failed 0.
+2026-01-19 06:21:25,239 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:21:25,241 - INFO - 
+--- Creating 35 Items ---
+2026-01-19 06:21:25,249 - INFO - [API] Created new item: Jardin_Humedad
+2026-01-19 06:21:25,250 - INFO - [ITEM] Created: Jardin_Humedad (Number) - Successfully created item
+2026-01-19 06:21:25,252 - INFO - [API] Created new item: Timer1Guardar
+2026-01-19 06:21:25,253 - INFO - [ITEM] Created: Timer1Guardar (String) - Successfully created item
+2026-01-19 06:21:25,255 - INFO - [API] Created new item: Humidex_Jardin_Min
+2026-01-19 06:21:25,255 - INFO - [ITEM] Created: Humidex_Jardin_Min (Number) - Successfully created item
+2026-01-19 06:21:25,258 - INFO - [API] Created new item: Jardin_TemperaturaRTC_LastUpdate
+2026-01-19 06:21:25,258 - INFO - [ITEM] Created: Jardin_TemperaturaRTC_LastUpdate (Number) - Successfully created item
+2026-01-19 06:21:25,260 - INFO - [API] Created new item: BotonPorton
+2026-01-19 06:21:25,261 - INFO - [ITEM] Created: BotonPorton (Switch) - Successfully created item
+2026-01-19 06:21:25,263 - INFO - [API] Created new item: RiegoRelojSyncFlag
+2026-01-19 06:21:25,264 - INFO - [ITEM] Created: RiegoRelojSyncFlag (Switch) - Successfully created item
+2026-01-19 06:21:25,267 - INFO - [API] Created new item: Jardin_Humedad_LastUpdate
+2026-01-19 06:21:25,268 - INFO - [ITEM] Created: Jardin_Humedad_LastUpdate (Switch) - Successfully created item
+2026-01-19 06:21:25,271 - INFO - [API] Created new item: Sonoff_Action_Test
+2026-01-19 06:21:25,272 - INFO - [ITEM] Created: Sonoff_Action_Test (Switch) - Successfully created item
+2026-01-19 06:21:25,275 - INFO - [API] Created new item: Jardin_Humedad_Min
+2026-01-19 06:21:25,275 - INFO - [ITEM] Created: Jardin_Humedad_Min (Number) - Successfully created item
+2026-01-19 06:21:25,278 - INFO - [API] Created new item: PuertaExterior
+2026-01-19 06:21:25,279 - INFO - [ITEM] Created: PuertaExterior (Switch) - Successfully created item
+2026-01-19 06:21:25,281 - INFO - [API] Created new item: Jardin_TemperaturaRTC_Max
+2026-01-19 06:21:25,281 - INFO - [ITEM] Created: Jardin_TemperaturaRTC_Max (Number) - Successfully created item
+2026-01-19 06:21:25,284 - INFO - [API] Created new item: Humidex_Jardin_Max
+2026-01-19 06:21:25,284 - INFO - [ITEM] Created: Humidex_Jardin_Max (Number) - Successfully created item
+2026-01-19 06:21:25,286 - INFO - [API] Created new item: RiegoTimer2Minuto
+2026-01-19 06:21:25,286 - INFO - [ITEM] Created: RiegoTimer2Minuto (Number) - Successfully created item
+2026-01-19 06:21:25,289 - INFO - [API] Created new item: Jardin_Temperatura_Max
+2026-01-19 06:21:25,289 - INFO - [ITEM] Created: Jardin_Temperatura_Max (Number) - Successfully created item
+2026-01-19 06:21:25,291 - INFO - [API] Created new item: Sonoff_Action
+2026-01-19 06:21:25,291 - INFO - [ITEM] Created: Sonoff_Action (Switch) - Successfully created item
+2026-01-19 06:21:25,293 - INFO - [API] Created new item: RiegoRelojSync
+2026-01-19 06:21:25,293 - INFO - [ITEM] Created: RiegoRelojSync (String) - Successfully created item
+2026-01-19 06:21:25,295 - INFO - [API] Created new item: Jardin_TemperaturaRTC_Min
+2026-01-19 06:21:25,296 - INFO - [ITEM] Created: Jardin_TemperaturaRTC_Min (Number) - Successfully created item
+2026-01-19 06:21:25,298 - INFO - [API] Created new item: RiegoTimer1Minuto
+2026-01-19 06:21:25,298 - INFO - [ITEM] Created: RiegoTimer1Minuto (Number) - Successfully created item
+2026-01-19 06:21:25,300 - INFO - [API] Created new item: Jardin_TemperaturaRTC
+2026-01-19 06:21:25,301 - INFO - [ITEM] Created: Jardin_TemperaturaRTC (Number) - Successfully created item
+2026-01-19 06:21:25,303 - INFO - [API] Created new item: Jardin_Humedad_Max
+2026-01-19 06:21:25,303 - INFO - [ITEM] Created: Jardin_Humedad_Max (Number) - Successfully created item
+2026-01-19 06:21:25,305 - INFO - [API] Created new item: RiegoTimer2Hora
+2026-01-19 06:21:25,305 - INFO - [ITEM] Created: RiegoTimer2Hora (Number) - Successfully created item
+2026-01-19 06:21:25,307 - INFO - [API] Created new item: Jardin_Temperatura_Min
+2026-01-19 06:21:25,308 - INFO - [ITEM] Created: Jardin_Temperatura_Min (Number) - Successfully created item
+2026-01-19 06:21:25,310 - INFO - [API] Created new item: RiegoRegar
+2026-01-19 06:21:25,310 - INFO - [ITEM] Created: RiegoRegar (Switch) - Successfully created item
+2026-01-19 06:21:25,313 - INFO - [API] Created new item: BotonPuertaExterior
+2026-01-19 06:21:25,313 - INFO - [ITEM] Created: BotonPuertaExterior (Switch) - Successfully created item
+2026-01-19 06:21:25,315 - INFO - [API] Created new item: Humidex_Jardin
+2026-01-19 06:21:25,315 - INFO - [ITEM] Created: Humidex_Jardin (Number) - Successfully created item
+2026-01-19 06:21:25,317 - INFO - [API] Created new item: RiegoTimer1Hora
+2026-01-19 06:21:25,317 - INFO - [ITEM] Created: RiegoTimer1Hora (Number) - Successfully created item
+2026-01-19 06:21:25,323 - INFO - [API] Created new item: gReachable
+2026-01-19 06:21:25,323 - INFO - [ITEM] Created: gReachable (Group) - Successfully created item
+2026-01-19 06:21:25,327 - INFO - [API] Created new item: Timer2Guardar
+2026-01-19 06:21:25,327 - INFO - [ITEM] Created: Timer2Guardar (String) - Successfully created item
+2026-01-19 06:21:25,330 - INFO - [API] Created new item: RiegoTimer2
+2026-01-19 06:21:25,330 - INFO - [ITEM] Created: RiegoTimer2 (Number) - Successfully created item
+2026-01-19 06:21:25,333 - INFO - [API] Created new item: Timer1GuardarButton
+2026-01-19 06:21:25,333 - INFO - [ITEM] Created: Timer1GuardarButton (Switch) - Successfully created item
+2026-01-19 06:21:25,336 - INFO - [API] Created new item: Timer2GuardarButton
+2026-01-19 06:21:25,336 - INFO - [ITEM] Created: Timer2GuardarButton (Switch) - Successfully created item
+2026-01-19 06:21:25,339 - INFO - [API] Created new item: Jardin_Temperatura_LastUpdate
+2026-01-19 06:21:25,340 - INFO - [ITEM] Created: Jardin_Temperatura_LastUpdate (Number) - Successfully created item
+2026-01-19 06:21:25,342 - INFO - [API] Created new item: Jardin_Temperatura
+2026-01-19 06:21:25,342 - INFO - [ITEM] Created: Jardin_Temperatura (Number) - Successfully created item
+2026-01-19 06:21:25,344 - INFO - [API] Created new item: RiegoTimer1
+2026-01-19 06:21:25,345 - INFO - [ITEM] Created: RiegoTimer1 (Number) - Successfully created item
+2026-01-19 06:21:25,352 - INFO - [API] Created new item: BotonPortonFunciones
+2026-01-19 06:21:25,353 - INFO - [ITEM] Created: BotonPortonFunciones (Switch) - Successfully created item
+2026-01-19 06:21:25,353 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:21:25,355 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:21:25,356 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:21:25,356 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:21:25,356 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:21:25,357 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:21:25,359 - INFO - 
+--- Creating 24 Rules ---
+2026-01-19 06:21:25,365 - INFO -   [API] Created new rule: jardin_Jardin_Temperatura_MaxMin_1
+2026-01-19 06:21:25,366 - INFO - [RULE] Created: jardin_Jardin_Temperatura_MaxMin_1 (Jardin_Temperatura Max/Min) - Successfully created rule
+2026-01-19 06:21:25,369 - INFO -   [API] Created new rule: jardin_Jardin_Humedad_MaxMin_2
+2026-01-19 06:21:25,369 - INFO - [RULE] Created: jardin_Jardin_Humedad_MaxMin_2 (Jardin_Humedad Max/Min) - Successfully created rule
+2026-01-19 06:21:25,375 - INFO -   [API] Created new rule: jardin_Jardin_TemperaturaRTC_MaxMin_3
+2026-01-19 06:21:25,376 - INFO - [RULE] Created: jardin_Jardin_TemperaturaRTC_MaxMin_3 (Jardin_TemperaturaRTC Max/Min) - Successfully created rule
+2026-01-19 06:21:25,380 - INFO -   [API] Created new rule: jardin_Jardin_Humidex_MaxMin_4
+2026-01-19 06:21:25,380 - INFO - [RULE] Created: jardin_Jardin_Humidex_MaxMin_4 (Jardin_Humidex Max/Min) - Successfully created rule
+2026-01-19 06:21:25,385 - INFO -   [API] Created new rule: jardin_Humidex_calculation_5
+2026-01-19 06:21:25,385 - INFO - [RULE] Created: jardin_Humidex_calculation_5 (Humidex calculation) - Successfully created rule
+2026-01-19 06:21:25,387 - INFO -   [API] Created new rule: jardin_Jardin_Temperatura_LastUpdate_6
+2026-01-19 06:21:25,388 - INFO - [RULE] Created: jardin_Jardin_Temperatura_LastUpdate_6 (Jardin_Temperatura LastUpdate) - Successfully created rule
+2026-01-19 06:21:25,390 - INFO -   [API] Created new rule: jardin_Jardin_Humedad_LastUpdate_7
+2026-01-19 06:21:25,390 - INFO - [RULE] Created: jardin_Jardin_Humedad_LastUpdate_7 (Jardin_Humedad LastUpdate) - Successfully created rule
+2026-01-19 06:21:25,393 - INFO -   [API] Created new rule: jardin_Jardin_TemperaturaRTC_LastUpdate_8
+2026-01-19 06:21:25,393 - INFO - [RULE] Created: jardin_Jardin_TemperaturaRTC_LastUpdate_8 (Jardin_TemperaturaRTC LastUpdate) - Successfully created rule
+2026-01-19 06:21:25,396 - INFO -   [API] Created new rule: jardin_RiegoTimer1_Update_9
+2026-01-19 06:21:25,396 - INFO - [RULE] Created: jardin_RiegoTimer1_Update_9 (RiegoTimer1 Update) - Successfully created rule
+2026-01-19 06:21:25,398 - INFO -   [API] Created new rule: jardin_RiegoTimer2_Update_10
+2026-01-19 06:21:25,399 - INFO - [RULE] Created: jardin_RiegoTimer2_Update_10 (RiegoTimer2 Update) - Successfully created rule
+2026-01-19 06:21:25,401 - INFO -   [API] Created new rule: jardin_RiegoTimer1_Prepare_Update_11
+2026-01-19 06:21:25,401 - INFO - [RULE] Created: jardin_RiegoTimer1_Prepare_Update_11 (RiegoTimer1 Prepare Update) - Successfully created rule
+2026-01-19 06:21:25,403 - INFO -   [API] Created new rule: jardin_RiegoTimer1_Send_Command_12
+2026-01-19 06:21:25,404 - INFO - [RULE] Created: jardin_RiegoTimer1_Send_Command_12 (RiegoTimer1 Send Command) - Successfully created rule
+2026-01-19 06:21:25,406 - INFO -   [API] Created new rule: jardin_RiegoTimer2_Prepare_Update_13
+2026-01-19 06:21:25,406 - INFO - [RULE] Created: jardin_RiegoTimer2_Prepare_Update_13 (RiegoTimer2 Prepare Update) - Successfully created rule
+2026-01-19 06:21:25,409 - INFO -   [API] Created new rule: jardin_RiegoTimer2_Send_Command_14
+2026-01-19 06:21:25,409 - INFO - [RULE] Created: jardin_RiegoTimer2_Send_Command_14 (RiegoTimer2 Send Command) - Successfully created rule
+2026-01-19 06:21:25,412 - INFO -   [API] Created new rule: jardin_RiegoReloj_SYNC_15
+2026-01-19 06:21:25,412 - INFO - [RULE] Created: jardin_RiegoReloj_SYNC_15 (RiegoReloj SYNC) - Successfully created rule
+2026-01-19 06:21:25,414 - INFO -   [API] Created new rule: jardin_Notify_Riego_Jardin_Status_ON_16
+2026-01-19 06:21:25,415 - INFO - [RULE] Created: jardin_Notify_Riego_Jardin_Status_ON_16 (Notify Riego Jardin Status ON) - Successfully created rule
+2026-01-19 06:21:25,417 - INFO -   [API] Created new rule: jardin_Notify_Riego_Jardin_Status_Off_17
+2026-01-19 06:21:25,417 - INFO - [RULE] Created: jardin_Notify_Riego_Jardin_Status_Off_17 (Notify Riego Jardin Status Off) - Successfully created rule
+2026-01-19 06:21:25,420 - INFO -   [API] Created new rule: sonoff_Sonoff_Maintenance_Test_1
+2026-01-19 06:21:25,420 - INFO - [RULE] Created: sonoff_Sonoff_Maintenance_Test_1 (Sonoff Maintenance Test) - Successfully created rule
+2026-01-19 06:21:25,423 - INFO -   [API] Created new rule: sonoff_Sonoff_Maintenance_2
+2026-01-19 06:21:25,423 - INFO - [RULE] Created: sonoff_Sonoff_Maintenance_2 (Sonoff Maintenance) - Successfully created rule
+2026-01-19 06:21:25,425 - INFO -   [API] Created new rule: sonoff_Sonoff_Reachability_Status_Notification_3
+2026-01-19 06:21:25,426 - INFO - [RULE] Created: sonoff_Sonoff_Reachability_Status_Notification_3 (Sonoff Reachability Status Notification) - Successfully created rule
+2026-01-19 06:21:25,428 - INFO -   [API] Created new rule: porton_Porton_Electrico_Funciones_1
+2026-01-19 06:21:25,428 - INFO - [RULE] Created: porton_Porton_Electrico_Funciones_1 (Porton Electrico Funciones) - Successfully created rule
+2026-01-19 06:21:25,430 - INFO -   [API] Created new rule: porton_Porton_Electrico_2
+2026-01-19 06:21:25,430 - INFO - [RULE] Created: porton_Porton_Electrico_2 (Porton Electrico) - Successfully created rule
+2026-01-19 06:21:25,433 - INFO -   [API] Created new rule: porton_Puerta_Electrica_3
+2026-01-19 06:21:25,433 - INFO - [RULE] Created: porton_Puerta_Electrica_3 (Puerta Electrica) - Successfully created rule
+2026-01-19 06:21:25,435 - INFO -   [API] Created new rule: porton_Boton_Puerta_Electrica_4
+2026-01-19 06:21:25,435 - INFO - [RULE] Created: porton_Boton_Puerta_Electrica_4 (Boton Puerta Electrica) - Successfully created rule
+2026-01-19 06:21:25,435 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:21:25,435 - INFO - Execution completed at 2026-01-19 06:21:25.435980
+2026-01-19 06:21:25,436 - INFO - Total duration: 15.46 seconds
+2026-01-19 06:21:25,436 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:21:25,436 - INFO - Items Created: 35
+2026-01-19 06:21:25,436 - INFO - Items Updated: 0
+2026-01-19 06:21:25,436 - INFO - Rules Created: 24
+2026-01-19 06:21:25,436 - INFO - Rules Skipped: 0
+2026-01-19 06:21:25,436 - INFO - Bindings Installed: 0
+2026-01-19 06:21:25,436 - INFO - Bindings Failed: 0
+2026-01-19 06:21:25,436 - INFO - Bindings Not Installable: 1
+2026-01-19 06:21:25,436 - INFO - Errors: 1
+2026-01-19 06:21:25,436 - INFO - Success Rate: 98.33%
+2026-01-19 06:21:25,436 - INFO - 
+All logs saved to: shared_data/20260119_062109_regex_conf_9
+2026-01-19 06:21:25,437 - INFO - Created completion marker: shared_data/20260119_062109_regex_conf_9/complete.txt

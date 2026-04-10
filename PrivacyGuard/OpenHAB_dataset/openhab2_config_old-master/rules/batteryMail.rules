@@ -1,0 +1,20 @@
+val String mailTo = "niels@teekens.info"
+val int lowBatteryThreshold = 30
+
+rule "Battery Monitor"
+when Time cron "0 0 0/12 * * ?"
+then
+    	logInfo("rules","Rule batteryMail runs")
+
+        for(member in gBattery.allMembers){
+            if(member.state <lowBatteryThreshold){
+            val report = ""
+
+            val message = "Battery levels:\n\n" + report +
+                "\n\nRegards,\n\nOpenHab"
+
+            sendMail(mailTo, "Low battery alert", message)
+            }
+        }
+end
+

@@ -1,0 +1,130 @@
+2026-01-21 06:34:48,853 - INFO - Execution started at 2026-01-21 06:34:48.853195
+2026-01-21 06:34:48,853 - INFO - Output directory: shared_data/20260121_063448_gemini_openHAB-data-master
+2026-01-21 06:34:48,853 - INFO - Output directory: shared_data/20260121_063448_gemini_openHAB-data-master
+2026-01-21 06:34:48,853 - INFO - === Experiment Configuration ===
+2026-01-21 06:34:48,854 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:34:48,854 - INFO - USE_GEMINI: True
+2026-01-21 06:34:48,854 - INFO - ================================
+2026-01-21 06:34:48,855 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:34:48,855 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:34:48,858 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:34:51,864 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:34:54,874 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:34:57,972 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:35:01,006 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:35:01,006 - INFO - Fetched - 3 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:35:01,007 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:35:01,007 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:35:01,007 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:35:01,007 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:35:01,015 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:35:01,016 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-21 06:35:01,021 - INFO -   [DELETED] Rule: default_Convert_Temp_CtoF_1
+2026-01-21 06:35:01,027 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:35:01,027 - INFO - Deleted 1 rules, failed 1.
+2026-01-21 06:35:01,028 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:35:01,028 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:35:01,034 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:35:01,034 - INFO - [WARN] No filter specified. Deleting all 3 items.
+2026-01-21 06:35:01,040 - INFO -   [DELETED] Item: esp_dht22_h
+2026-01-21 06:35:01,044 - INFO -   [DELETED] Item: esp_dht22
+2026-01-21 06:35:01,047 - INFO -   [DELETED] Item: esp_dht22_t
+2026-01-21 06:35:01,047 - INFO - Deleted 3 items, failed 0.
+2026-01-21 06:35:01,047 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:35:01,048 - INFO - 
+--- Extracting Items from 6 Rule Files ---
+2026-01-21 06:35:01,048 - INFO - [Gemini Mode] Using Gemini API to extract items from 6 rule files
+2026-01-21 06:37:41,196 - INFO - [Extraction Complete] Found 14 items
+2026-01-21 06:37:41,198 - INFO - 
+--- Creating 14 Items ---
+2026-01-21 06:37:41,292 - INFO - [API] Created new item: steckdose_iz_mondlampe_anaus
+2026-01-21 06:37:41,293 - INFO - [ITEM] Created: steckdose_iz_mondlampe_anaus (Switch) - Successfully created item
+2026-01-21 06:37:41,303 - INFO - [API] Created new item: nacht_event
+2026-01-21 06:37:41,303 - INFO - [ITEM] Created: nacht_event (Switch) - Successfully created item
+2026-01-21 06:37:41,312 - INFO - [API] Created new item: steckdose_bz_wama_watt
+2026-01-21 06:37:41,313 - INFO - [ITEM] Created: steckdose_bz_wama_watt (Number) - Successfully created item
+2026-01-21 06:37:41,321 - INFO - [API] Created new item: wama_status
+2026-01-21 06:37:41,322 - INFO - [ITEM] Created: wama_status (Number) - Successfully created item
+2026-01-21 06:37:41,334 - INFO - [API] Created new item: wetter_temperatur
+2026-01-21 06:37:41,336 - INFO - [ITEM] Created: wetter_temperatur (Number) - Successfully created item
+2026-01-21 06:37:41,343 - INFO - [API] Created new item: wetter_luftfeuchtigkeit
+2026-01-21 06:37:41,344 - INFO - [ITEM] Created: wetter_luftfeuchtigkeit (Number) - Successfully created item
+2026-01-21 06:37:41,374 - INFO - [API] Updated existing item: wama_status
+2026-01-21 06:37:41,374 - INFO - [ITEM] Updated: wama_status (Number) - Successfully updated item
+2026-01-21 06:37:41,380 - INFO - [API] Created new item: licht_bz_duschlampe_helligkeit
+2026-01-21 06:37:41,380 - INFO - [ITEM] Created: licht_bz_duschlampe_helligkeit (Dimmer) - Successfully created item
+2026-01-21 06:37:41,389 - INFO - [API] Created new item: licht_bz_spiegellampe_helligkeit
+2026-01-21 06:37:41,390 - INFO - [ITEM] Created: licht_bz_spiegellampe_helligkeit (Dimmer) - Successfully created item
+2026-01-21 06:37:41,396 - INFO - [API] Created new item: kodi_control
+2026-01-21 06:37:41,396 - INFO - [ITEM] Created: kodi_control (Player) - Successfully created item
+2026-01-21 06:37:41,402 - INFO - [API] Created new item: koid_control
+2026-01-21 06:37:41,403 - INFO - [ITEM] Created: koid_control (Player) - Successfully created item
+2026-01-21 06:37:41,409 - INFO - [API] Updated existing item: nacht_event
+2026-01-21 06:37:41,410 - INFO - [ITEM] Updated: nacht_event (Switch) - Successfully updated item
+2026-01-21 06:37:41,417 - INFO - [API] Created new item: licht_wz_sofalampe_helligkeit
+2026-01-21 06:37:41,417 - INFO - [ITEM] Created: licht_wz_sofalampe_helligkeit (Dimmer) - Successfully created item
+2026-01-21 06:37:41,422 - INFO - [API] Created new item: licht_wz_stehlampe_helligkeit
+2026-01-21 06:37:41,422 - INFO - [ITEM] Created: licht_wz_stehlampe_helligkeit (Dimmer) - Successfully created item
+2026-01-21 06:37:41,423 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:37:41,425 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-21 06:37:41,425 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 06:37:41,425 - INFO -   - telegram: Telegram actions (in 1 file(s))
+2026-01-21 06:37:41,425 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:37:41,434 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 06:37:41,438 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 06:37:41,438 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 06:37:41,447 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-21 06:37:41,448 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-21 06:37:41,448 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-21 06:37:41,450 - INFO - 
+--- Creating 12 Rules ---
+2026-01-21 06:37:41,457 - INFO -   [API] Created new rule: ingasmondlicht_Ingas_Mond_nach_30_Minuten_ausmachen_1
+2026-01-21 06:37:41,458 - INFO - [RULE] Created: ingasmondlicht_Ingas_Mond_nach_30_Minuten_ausmachen_1 (Ingas Mond nach 30 Minuten ausmachen) - Successfully created rule
+2026-01-21 06:37:41,461 - INFO -   [API] Created new rule: nacht_Sonnenaufgang__Nachtende_1
+2026-01-21 06:37:41,461 - INFO - [RULE] Created: nacht_Sonnenaufgang__Nachtende_1 (Sonnenaufgang - Nachtende) - Successfully created rule
+2026-01-21 06:37:41,464 - INFO -   [API] Created new rule: nacht_Sonnenuntergang__Nachtbeginn_2
+2026-01-21 06:37:41,465 - INFO - [RULE] Created: nacht_Sonnenuntergang__Nachtbeginn_2 (Sonnenuntergang - Nachtbeginn) - Successfully created rule
+2026-01-21 06:37:41,469 - INFO -   [API] Created new rule: wama_status_Waschmaschinenstatus_1
+2026-01-21 06:37:41,470 - INFO - [RULE] Created: wama_status_Waschmaschinenstatus_1 (Waschmaschinenstatus) - Successfully created rule
+2026-01-21 06:37:41,475 - INFO -   [API] Created new rule: twitter_Guten_Morgen_Tweet_1
+2026-01-21 06:37:41,475 - INFO - [RULE] Created: twitter_Guten_Morgen_Tweet_1 (Guten Morgen Tweet) - Successfully created rule
+2026-01-21 06:37:41,478 - INFO -   [API] Created new rule: twitter_WaMa_Standby_2
+2026-01-21 06:37:41,479 - INFO - [RULE] Created: twitter_WaMa_Standby_2 (WaMa Standby) - Successfully created rule
+2026-01-21 06:37:41,481 - INFO -   [API] Created new rule: twitter_WaMa_Aktiv_3
+2026-01-21 06:37:41,482 - INFO - [RULE] Created: twitter_WaMa_Aktiv_3 (WaMa Aktiv) - Successfully created rule
+2026-01-21 06:37:41,485 - INFO -   [API] Created new rule: twitter_WaMa_fertig_4
+2026-01-21 06:37:41,486 - INFO - [RULE] Created: twitter_WaMa_fertig_4 (WaMa fertig) - Successfully created rule
+2026-01-21 06:37:41,490 - INFO -   [API] Created new rule: badezimmer_nachtlicht_Nachts_im_Badezimmer_Licht_dimmen_1
+2026-01-21 06:37:41,490 - INFO - [RULE] Created: badezimmer_nachtlicht_Nachts_im_Badezimmer_Licht_dimmen_1 (Nachts im Badezimmer Licht dimmen) - Successfully created rule
+2026-01-21 06:37:41,499 - INFO -   [API] Created new rule: badezimmer_nachtlicht_Morgens_das_Licht_im_Badezimmer_wieder_hell_2
+2026-01-21 06:37:41,500 - INFO - [RULE] Created: badezimmer_nachtlicht_Morgens_das_Licht_im_Badezimmer_wieder_hell_2 (Morgens das Licht im Badezimmer wieder hell) - Successfully created rule
+2026-01-21 06:37:41,508 - INFO -   [API] Created new rule: kodi_Etwas_Licht_wenn_Kodi_pausiert_1
+2026-01-21 06:37:41,509 - INFO - [RULE] Created: kodi_Etwas_Licht_wenn_Kodi_pausiert_1 (Etwas Licht, wenn Kodi pausiert) - Successfully created rule
+2026-01-21 06:37:41,513 - INFO -   [API] Created new rule: kodi_Licht_fast_aus_wenn_Kodi_luft_2
+2026-01-21 06:37:41,515 - INFO - [RULE] Created: kodi_Licht_fast_aus_wenn_Kodi_luft_2 (Licht fast aus, wenn Kodi läuft) - Successfully created rule
+2026-01-21 06:37:41,516 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:37:41,516 - INFO - Execution completed at 2026-01-21 06:37:41.516770
+2026-01-21 06:37:41,516 - INFO - Total duration: 172.66 seconds
+2026-01-21 06:37:41,517 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:37:41,517 - INFO - Items Created: 12
+2026-01-21 06:37:41,517 - INFO - Items Updated: 2
+2026-01-21 06:37:41,517 - INFO - Rules Created: 12
+2026-01-21 06:37:41,517 - INFO - Rules Skipped: 0
+2026-01-21 06:37:41,517 - INFO - Bindings Installed: 2
+2026-01-21 06:37:41,518 - INFO - Bindings Failed: 0
+2026-01-21 06:37:41,518 - INFO - Bindings Not Installable: 0
+2026-01-21 06:37:41,518 - INFO - Errors: 1
+2026-01-21 06:37:41,518 - INFO - Success Rate: 96.43%
+2026-01-21 06:37:41,518 - INFO - 
+All logs saved to: shared_data/20260121_063448_gemini_openHAB-data-master
+2026-01-21 06:37:41,518 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_063448_gemini_openHAB-data-master/complete.txt

@@ -1,0 +1,83 @@
+	
+var String MspUpdate = ""
+var Boolean inPackage = false
+
+rule "MSP on update"
+	when 
+		Item Msp received update
+	then
+		val String justReceived = Msp.state.toString.trim 
+		if(justReceived.notBlank){
+				if(! MspUpdate.startsWith("|||"))
+				{
+						//reset the string, as it does not start with |||
+						MspUpdate = "";
+				}
+				
+				//check if fresh package and starts proper
+	    		if(justReceived.startsWith("|||")){
+	    			inPackage = true;
+	    		}
+	    		//only add data if it start correct!
+	    		if (inPackage){
+	    			MspUpdate = MspUpdate + justReceived
+	    			
+	    		}
+	    		
+	    		
+	    		if(inPackage && MspUpdate.endsWith(";;;")){
+	    			print("processing: "+ MspUpdate)
+					val typeCmd = MspUpdate 
+					
+					if(typeCmd.equals("a")){
+						//big remote
+						if (MspUpdate.contains("a1511")){
+							if (!Scene_General.state.equals(2)) postUpdate(Scene_General, 2);
+						}
+						else if (MspUpdate.contains("a1514")){
+							if (!Scene_General.state.equals(0)) postUpdate(Scene_General, 0);
+						}
+						
+						
+						//tiny remote
+						else if (MspUpdate.contains("a419D41")){
+							if (!Scene_General.state.equals(2)) postUpdate(Scene_General, 2);
+						}
+						else if (MspUpdate.contains("a419D42")){
+							if (!Scene_General.state.equals(0)) postUpdate(Scene_General, 0);
+						}
+						else if (MspUpdate.contains("a419D44")){
+							if (!Scene_General.state.equals(1)) postUpdate(Scene_General, 1);
+						}
+						else if (MspUpdate.contains("a419D48")){
+							if (!Scene_General.state.equals(3)) postUpdate(Scene_General, 3);
+						}
+						else{
+							println("unknown remote for 'a' " +MspUpdate );
+						}
+					}
+					else if (typeCmd.equals("c")){
+						println("received Temperature: " + MspUpdate)
+						var Number temp = 0.0f
+						if(MspUpdate == 3){
+							temp = Integer::parseInt(MspUpdate ) * 10;
+							temp = temp + Integer::parseInt(MspUpdate );
+							//the .value
+							temp = temp + (Integer::parseInt(MspUpdate ) * 0.1);
+							postUpdate(Weather_Temp_Balcony, temp);	
+						}
+						else
+						{
+							println("unconfigured sensor...");
+						}
+						
+					}
+					else
+					{
+						println("unknown data: " + MspUpdate);
+					}
+					MspUpdate = "";
+					inPackage = false;
+				}				
+		  }
+end

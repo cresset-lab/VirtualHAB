@@ -1,0 +1,5 @@
+Group   gAstro  (gOutdoor)
+Switch  AstroIsNight  "Nacht [%s]" (gAstro)
+DateTime    AstroDayLightStart  "Tageslicht Start [%1$tH:%1$tM]"  (gAstro)  {channel="astro:sun:local:daylight#start"}
+DateTime    AstroDayLightEnd  "Tageslicht Ende [%1$tH:%1$tM]"  (gAstro)  {channel="astro:sun:local:daylight#end"}
+

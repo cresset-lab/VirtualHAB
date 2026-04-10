@@ -1,0 +1,11 @@
+ Group     gCloudItems     "All items exposed to myopenhab cloud"     <ohcloudgroup>   
+
+ Dimmer     Cloud_LedStrip_GF_ComputerRoom_brightness     "TV backlight brightness"     <dimmablelight>     (gCloudItems)     ["Lighting"]     {channel="yeelight:Stripe:0x0000000003427b02:Brightness"} 
+
+ Color     Cloud_LedStrip_GF_ComputerRoom_color     "TV backlight color"     <colorlight>     (gCloudItems)     ["Lighting"]     {channel="yeelight:Stripe:0x0000000003427b02:Color"}   
+
+ Switch     Cloud_Scene_GF_ComputerRoom_chromecast     "Chromecast"     <irblaster>     (gCloudItems)     ["Switchable"]     {expire="1s,command=OFF"} 
+
+ Switch     Cloud_Scene_GF_ComputerRoom_computer     "Computer"     <irblaster>     (gCloudItems)     ["Switchable"]     {expire="1s,command=OFF"} 
+
+ Switch     Cloud_Scene_GF_ComputerRoom_allOff     "All Off"     <irblaster>     (gCloudItems)     ["Switchable"]     {expire="1s,command=OFF"}  

@@ -1,0 +1,51 @@
+SUMMARY
+App Name,openhab-config-master_13
+Experiment Mode,regex
+Execution Folder,20260119_064106_regex_openhab-config-master_13
+Total Expected,26
+Total Created,28
+Correctly Created,16
+Misconfigured,10
+Missing,0
+Extra,2
+Accuracy (%),61.54
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+vAlexaGone,Switch,Alexa is gone
+localCurrentTemperature,Number:Temperature,Current temperature [%.1f %unit%]
+LivingRoom_WallplugTV,Switch,Wohnzimmer Wallplug TV
+LivingRoom_DoorSensor,Contact,Wohnzimmer Türsensor Status
+SpeedtestRunning,String,Speedtest running ... [%s]
+vMichelGone,Switch,Michel is gone
+vEverybodyGone,Switch,Everybody is gone
+vMichelWorkBoxOnline,Switch,Michels Workbox is online
+vHeatingSeason,Switch,Define Heating Season
+LivingRoom_SetPoint,Number,Wohnzimmer Temperatur Vorwahl [%.1f °C]
+vIsNight,Switch,Nightime indicater
+SpeedtestSummary,String,Speedtest [%s]
+SpeedtestRerun,Switch,Start manually
+BathRoom_SetPoint,Number,Bad Temperatur Vorwahl [%.1f °C]
+BathRoom_DoorSensor,Contact,Bad Türsensor Status
+BedRoom_SetPoint,Number,Schlafzimmer Temperatur Vorwahl [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+SpeedtestResultDown,Number,Rollershutter,Type mismatch
+SpeedtestResultPing,Number,Switch,Type mismatch
+SpeedtestResultDate,DateTime,String,Type mismatch
+phoneMichelOnline,Contact,Number,Type mismatch
+SpeedtestResultUp,Number,Rollershutter,Type mismatch
+BedRoom_ThermMode,Number,Switch,Type mismatch
+LivingRoom_ThermMode,Number,Switch,Type mismatch
+phoneAlexaOnline,Contact,Number,Type mismatch
+xps13,Contact,Switch,Type mismatch
+BathRoom_ThermMode,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+item,Number,Created
+HeatingTimeLivingRoom,Number,Created

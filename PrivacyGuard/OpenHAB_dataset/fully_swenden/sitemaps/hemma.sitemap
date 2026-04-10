@@ -1,0 +1,22 @@
+sitemap hemma label="Hemma"
+{
+	
+	Frame label="Närvaro" {
+			Selection item=Presence mappings=[0="Hemma", 1="Natt", 2="Borta", 3="Semester"] label="Närvaro" icon="present"
+			Selection item=Mode mappings=[0="Dag", 1="Natt", 2="Mys", 3="Städning"] label="Läge" icon="present" 		
+		
+	}
+	Frame label="Belysning" {
+		Switch item=All_Lights mappings=[OFF="Släck allt", ON="Tänd allt"]
+		Switch item=All_Lights_GroundFloor mappings=[OFF="Släck allt", ON="Tänd allt"]
+		Switch item=All_Lights_FirstFloor mappings=[OFF="Släck allt", ON="Tänd allt"]
+		Switch item=All_Lights_Outdoor mappings=[OFF="Släck allt", ON="Tänd allt"]
+	}
+	Frame label="Grupper" {
+		Group item=gFirstFloor label="Övervåning" icon="firstfloor"
+		Group item=gGroundFloor label="Entréplan" icon="groundfloor"
+		Group item=gOutdoor label="Utomhus" icon="garden"
+		Group item=gSystem label="Teknikrummet" icon="cellar"
+		Group item=gAstro label="Sol" icon="sun"
+	}
+}

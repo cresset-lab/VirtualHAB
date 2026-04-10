@@ -1,0 +1,49 @@
+SUMMARY
+App Name,openhab-config-master_22
+Experiment Mode,gemini
+Execution Folder,20260121_170557_gemini_openhab-config-master_22
+Total Expected,26
+Total Created,26
+Correctly Created,23
+Misconfigured,3
+Missing,0
+Extra,0
+Accuracy (%),88.46
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+boiler_sw,Switch,
+ac_fan,Number,Fan Speed
+bathroom_light,Switch,תאורה אמבטיה
+boiler_m,Number,Start (Minutes)[%02d]
+ac_temp,Number,Temperature [%d °C]
+kitchen_light,Dimmer,תאורת מטבח
+bathroom_heater,Switch,תנור אמבטיה
+ac_state,Number,
+ac_i_feel,Switch,I Feel
+boiler_h,Number,Start (Hours)[%d]
+boiler_d,Number,Duration[%d]
+livingroom_tv,String,livingroom tv
+livingTemp01,Number,טמפרטורה [%.1f °C]
+VoiceCommand,String,VoiceCommand
+livingHum01,Number,לחות: [%.1f %%]
+livingroom_nuc_suspend,Switch,livingroom nuc suspend
+boiler_p,Number,Power
+ac_power,Switch,Power
+leavingHome,Switch,כיבוי כללי
+livingroom_nuc_wol,Switch,livingroom nuc
+rollershutter_livingroom,Rollershutter,תריס סלון [%d %%]
+ac_mode,Number,Mode
+livingroom_receiver,String,livingroom receiver
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+night_light,Number,Dimmer,Type mismatch
+Arduino,String,Number,Type mismatch
+livingroom_mediacenter,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

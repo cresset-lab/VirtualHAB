@@ -1,0 +1,226 @@
+rule "Garage Sensor - Mike"
+when
+	Item MikeGarageSensor changed from CLOSED to OPEN
+then
+	sendPushoverMessage(pushoverBuilder("Mike Garage Sensor - OPEN"))
+	logInfo("Garage","Mike - OPEN")
+	// frontdoorD.sendCommand(ON)
+	frontdoorH.sendCommand(ON)
+	MikeGarageVirtual.sendCommand(ON)
+end
+
+rule "Garage Sensor - Mike closed"
+when
+        Item MikeGarageSensor changed from OPEN to CLOSED
+then
+        sendPushoverMessage(pushoverBuilder("Mike Garage Sensor - CLOSED"))
+        logInfo("Garage","Mike - CLOSED")
+	// frontdoorD.sendCommand(OFF)
+	frontdoorH.sendCommand(OFF)
+	MikeGarageVirtual.sendCommand(OFF)
+end
+
+rule "mike garage virtual turned off"
+when
+	Item MikeGarageVirtual changed from ON to OFF
+then
+	// if garage open, close it
+	if(MikeGarageSensor.state == OPEN){
+		MikeGarage.sendCommand(ON)
+	}	
+end
+
+rule "mike garage virtual turned on"
+when
+	Item MikeGarageVirtual changed from OFF to ON
+then
+	//if garage closed, open it
+	if(MikeGarageSensor.state == CLOSED){
+		MikeGarage.sendCommand(ON)
+	}
+end
+
+rule "Garage Sensor - Diane"
+when
+        Item DianeGarageSensor changed from CLOSED to OPEN
+then
+        sendPushoverMessage(pushoverBuilder("Diane Garage Sensor - OPEN"))
+        logInfo("Garage","Diane - OPEN")
+	frontdoorG.sendCommand(ON)
+	DianeGarageVirtual.sendCommand(ON)
+end
+
+rule "Garage Sensor - Diane closed"
+when
+        Item DianeGarageSensor changed from OPEN to CLOSED
+then
+        sendPushoverMessage(pushoverBuilder("Diane Garage Sensor - CLOSED"))
+        logInfo("Garage","Diane - CLOSED")
+	frontdoorG.sendCommand(OFF)
+	DianeGarageVirtual.sendCommand(OFF)
+end
+
+rule "diane garage virtual turned off"
+when
+        Item DianeGarageVirtual changed from ON to OFF
+then
+        // if garage open, close it
+        if(DianeGarageSensor.state == OPEN){
+                DianeGarage.sendCommand(ON)
+        }
+end
+
+rule "diane garage virtual turned on"
+when
+        Item DianeGarageVirtual changed from OFF to ON
+then
+        //if garage closed, open it
+        if(DianeGarageSensor.state == CLOSED){
+                DianeGarage.sendCommand(ON)
+        }
+end
+
+ 
+rule "test-switch-diane-on"
+when 
+        Item TestSwitchDiane changed to ON
+then
+        sendPushoverMessage(pushoverBuilder("Switch-diane-on linked to C"))
+        frontdoorC.sendCommand(ON)
+	logInfo("Garage", "Diane test switch ON")
+end
+
+rule "test-switch-diane-off"
+when 
+        Item TestSwitchDiane changed to OFF
+then
+        sendPushoverMessage(pushoverBuilder("Switch-diane-off linked to C"))
+        // frontdoorC.sendCommand(OFF)
+	logInfo("Garage", "Diane test switch OFF")
+end
+
+rule "test-switch-mike-on"
+when 
+        Item TestSwitchMike changed to ON
+then
+        sendPushoverMessage(pushoverBuilder("Switch-mike-on linked to D"))
+        // frontdoorD.sendCommand(ON)
+	logInfo("Garage", "Mike test switch ON")
+end
+
+rule "test-switch-mike-off"
+when 
+        Item TestSwitchMike changed to OFF
+then
+        sendPushoverMessage(pushoverBuilder("Switch-mike-off linked to D"))
+        // frontdoorD.sendCommand(OFF)
+	logInfo("Garage", "Mike test switch OFF")
+end
+
+
+rule "frontdoorc-on"
+when
+        Item frontdoorC changed to ON
+then
+        sendPushoverMessage(pushoverBuilder("C - on"))
+	logInfo("Garage","Keypad C - on")
+	TestSwitchDiane.postUpdate(ON)
+end
+
+rule "frontdoorc-off"
+when
+        Item frontdoorC changed to OFF
+then
+        sendPushoverMessage(pushoverBuilder("C - off"))
+	logInfo("Garage","Keypad C - off")
+	TestSwitchDiane.postUpdate(OFF)
+end
+
+rule "frontdoord-on"
+when
+        Item frontdoorD changed to ON
+then
+        sendPushoverMessage(pushoverBuilder("D - on"))
+	logInfo("Garage","Keypad D - on")
+	TestSwitchMike.postUpdate(ON)
+end
+
+rule "frontdoord-off"
+when
+        Item frontdoorD changed to OFF
+then
+        sendPushoverMessage(pushoverBuilder("D - off"))
+	logInfo("Garage","Keypad D - off")
+	TestSwitchMike.postUpdate(OFF)
+end
+ 
+
+rule "Mike Garage - sync as needed"
+when
+        Time cron "0 0/10 * 1/1 * ? *" // every 10 minutes
+then
+        if(MikeGarageSensor.state == CLOSED){
+                // kaypad lights on? turn off
+		if(DebugSwitch.state == ON){
+                        sendPushoverMessage(pushoverBuilder("mike garage is closed"))
+                }
+                if(frontdoorH.state == ON){
+                        frontdoorH.sendCommand(OFF)
+                        if(DebugSwitch.state == ON){
+                                sendPushoverMessage(pushoverBuilder("Mike Door Closed, but keypad on: turning off"))
+                        }
+                }
+        }
+        if(MikeGarageSensor.state == OPEN){
+                // keypad lights off? turn on
+		if(DebugSwitch.state == ON){
+                        sendPushoverMessage(pushoverBuilder("mike garage is open"))
+                }
+                if(frontdoorH.state == OFF){
+                        frontdoorH.sendCommand(ON)
+                        if(DebugSwitch.state == ON){
+                                sendPushoverMessage(pushoverBuilder("Mike Door Open, but keypad off: turning on"))
+                        }
+                }
+        }
+end
+
+rule "Diane Garage - sync as needed"
+when
+        Time cron "0 0/10 * 1/1 * ? *" // every 10 minutes
+then
+        if(DianeGarageSensor.state == CLOSED){
+                // kaypad lights on? turn off
+                if(frontdoorG.state == ON){
+                        frontdoorG.sendCommand(OFF)
+                        if(DebugSwitch.state == ON){
+                                sendPushoverMessage(pushoverBuilder("Diane Door Closed, but keypad on: turning off"))
+                        }
+                }
+        }
+        if(DianeGarageSensor.state == OPEN){
+                // keypad lights off? turn on
+                if(frontdoorG.state == OFF){
+                        frontdoorG.sendCommand(ON)
+                        if(DebugSwitch.state == ON){
+                                sendPushoverMessage(pushoverBuilder("Diane Door Open, but keypad off: turning on"))
+                        }
+                }
+        }
+end
+
+rule "9pm close garages"
+when 
+    Time cron "0 0 21 1/1 * ? *"//9pm
+then
+    if(DianeGarageSensor.state == OPEN){
+	Echo_Playroom_TTS.sendCommand("It's 9pm. The Garage door is open, I'm closing it for you.")
+        sendPushoverMessage(pushoverBuilder("9pm close Diane garage"))
+        DianeGarage.sendCommand(ON)
+    }
+    if(MikeGarageSensor.state == OPEN){
+	Echo_Playroom_TTS.sendCommand("It's 9pm. The Garage door is open, I'm closing it for you.")
+        sendPushoverMessage(pushoverBuilder("9pm close Mike garage"))
+        MikeGarage.sendCommand(ON)
+    }
+end

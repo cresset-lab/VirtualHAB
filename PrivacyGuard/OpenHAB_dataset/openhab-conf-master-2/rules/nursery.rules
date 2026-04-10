@@ -1,0 +1,54 @@
+import java.util.Map
+import org.openhab.core.library.types.Object
+
+val logName = "nursery.rules"
+
+rule "Play a story"
+when 
+  Item Nursery_Story_Switch changed to ON
+then 
+
+    for(item in Nursery_Story_Switch.members ){
+if (item.state == ON) {
+        val story = stories.get(item.name)
+        logInfo(logName, "Playing story: " + story)
+        Nursery_Speaker_URL.sendCommand(story)
+      }
+    }
+    Nursery_Random_Story.postUpdate(ON)
+end
+
+rule "Play a random story"
+when
+  Item Nursery_Random_Story received command ON
+then
+  val stories = Nursery_Story_Switch.members
+  val  rand =  null
+  val index = rand
+  stories.get(index).sendCommand(ON)
+end
+
+
+rule "Stop Speaker"
+when 
+  Item Nursery_Story_Switch changed to OFF
+then 
+  logInfo(logName, "Stopping speaker")
+  Nursery_Speaker.sendCommand(PAUSE)
+  Nursery_Random_Story.postUpdate(OFF)
+end
+
+rule "Switch off stories"
+when
+  Item Nursery_Speaker_Status changed to "UNDEF" or
+  Item Nursery_Random_Story received command OFF
+then
+
+    for(item in Nursery_Story_Switch.members){
+     if (item.state == ON) {
+        val story = stories.get(item.name)
+        logInfo(logName, "Turning OFF story: " + story)
+        item.postUpdate(OFF)
+      }
+    }
+end

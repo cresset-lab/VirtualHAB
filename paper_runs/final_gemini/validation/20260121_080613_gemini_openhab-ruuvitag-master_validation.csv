@@ -1,0 +1,32 @@
+SUMMARY
+App Name,openhab-ruuvitag-master
+Experiment Mode,gemini
+Execution Folder,20260121_080613_gemini_openhab-ruuvitag-master
+Total Expected,9
+Total Created,8
+Correctly Created,8
+Misconfigured,0
+Missing,1
+Extra,0
+Accuracy (%),88.89
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ruuvi1Temperature,Number,Temperature [%.2f °C]
+ruuvi1Measurements,String,Measurement:
+ruuvi1Pressure,Number,Pressure [%.2f hPa]
+ruuvi1Battery,Number,Battery Voltage [%.2f V]
+ruuvi1BatteryIcon,Number,Battery State [%d %%]
+ruuvi1Humidity,Number,Humidity [%.2f %%]
+ruuvi1LastUpdate,DateTime,Last Update [%1$td.%1$tm.%1$tY %1$tR]
+ruuvi1RssiIcon,Number,Rssi State
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+ruuvi1Rssi,Number,Rssi [%d dBm]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

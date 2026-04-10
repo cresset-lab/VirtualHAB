@@ -1,0 +1,82 @@
+2026-01-19 06:22:49,893 - INFO - Execution started at 2026-01-19 06:22:49.893859
+2026-01-19 06:22:49,894 - INFO - Output directory: shared_data/20260119_062249_regex_fritzbox-calls
+2026-01-19 06:22:49,894 - INFO - Output directory: shared_data/20260119_062249_regex_fritzbox-calls
+2026-01-19 06:22:49,894 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:22:49,894 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:22:49,897 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:22:52,900 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:22:55,909 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:22:59,003 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:23:02,033 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:23:05,063 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:23:05,063 - INFO - Fetched - 2 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:23:05,063 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:23:05,063 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:23:05,063 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:23:05,063 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:23:05,070 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:23:05,070 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:23:05,074 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:23:05,078 - INFO -   [DELETED] Rule: tf_open_or_close_garage_door_1
+2026-01-19 06:23:05,078 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:23:05,079 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:23:05,079 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:23:05,082 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:23:05,082 - INFO - [WARN] No filter specified. Deleting all 2 items.
+2026-01-19 06:23:05,085 - INFO -   [DELETED] Item: Garage
+2026-01-19 06:23:05,088 - INFO -   [DELETED] Item: DualRelay2
+2026-01-19 06:23:05,088 - INFO - Deleted 2 items, failed 0.
+2026-01-19 06:23:05,088 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:23:05,089 - INFO - 
+--- Creating 6 Items ---
+2026-01-19 06:23:05,096 - INFO - [API] Created new item: fboxIncomingCallResolved
+2026-01-19 06:23:05,096 - INFO - [ITEM] Created: fboxIncomingCallResolved (Number) - Successfully created item
+2026-01-19 06:23:05,099 - INFO - [API] Created new item: fboxRinging_Out
+2026-01-19 06:23:05,100 - INFO - [ITEM] Created: fboxRinging_Out (Switch) - Successfully created item
+2026-01-19 06:23:05,103 - INFO - [API] Created new item: fboxMissedCalls
+2026-01-19 06:23:05,104 - INFO - [ITEM] Created: fboxMissedCalls (Number) - Successfully created item
+2026-01-19 06:23:05,107 - INFO - [API] Created new item: fboxRinging_In
+2026-01-19 06:23:05,107 - INFO - [ITEM] Created: fboxRinging_In (Switch) - Successfully created item
+2026-01-19 06:23:05,110 - INFO - [API] Created new item: fboxOutgoingCall
+2026-01-19 06:23:05,111 - INFO - [ITEM] Created: fboxOutgoingCall (Number) - Successfully created item
+2026-01-19 06:23:05,113 - INFO - [API] Created new item: fboxIncomingCall
+2026-01-19 06:23:05,114 - INFO - [ITEM] Created: fboxIncomingCall (Number) - Successfully created item
+2026-01-19 06:23:05,114 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:23:05,115 - INFO - No bindings found in rules dataset
+2026-01-19 06:23:05,116 - INFO - 
+--- Creating 5 Rules ---
+2026-01-19 06:23:05,122 - INFO -   [API] Created new rule: calls_missed_calls_changes_1
+2026-01-19 06:23:05,123 - INFO - [RULE] Created: calls_missed_calls_changes_1 (missed calls changes) - Successfully created rule
+2026-01-19 06:23:05,126 - INFO -   [API] Created new rule: calls_Incoming_call_2
+2026-01-19 06:23:05,127 - INFO - [RULE] Created: calls_Incoming_call_2 (Incoming call) - Successfully created rule
+2026-01-19 06:23:05,130 - INFO -   [API] Created new rule: calls_Incoming_call_end_3
+2026-01-19 06:23:05,131 - INFO - [RULE] Created: calls_Incoming_call_end_3 (Incoming call end) - Successfully created rule
+2026-01-19 06:23:05,134 - INFO -   [API] Created new rule: calls_Outgoing_call_4
+2026-01-19 06:23:05,134 - INFO - [RULE] Created: calls_Outgoing_call_4 (Outgoing call) - Successfully created rule
+2026-01-19 06:23:05,137 - INFO -   [API] Created new rule: calls_Outgoing_call_end_5
+2026-01-19 06:23:05,138 - INFO - [RULE] Created: calls_Outgoing_call_end_5 (Outgoing call end) - Successfully created rule
+2026-01-19 06:23:05,138 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:23:05,138 - INFO - Execution completed at 2026-01-19 06:23:05.138295
+2026-01-19 06:23:05,138 - INFO - Total duration: 15.24 seconds
+2026-01-19 06:23:05,138 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:23:05,138 - INFO - Items Created: 6
+2026-01-19 06:23:05,138 - INFO - Items Updated: 0
+2026-01-19 06:23:05,139 - INFO - Rules Created: 5
+2026-01-19 06:23:05,139 - INFO - Rules Skipped: 0
+2026-01-19 06:23:05,139 - INFO - Bindings Installed: 0
+2026-01-19 06:23:05,139 - INFO - Bindings Failed: 0
+2026-01-19 06:23:05,139 - INFO - Bindings Not Installable: 0
+2026-01-19 06:23:05,139 - INFO - Errors: 1
+2026-01-19 06:23:05,139 - INFO - Success Rate: 90.91%
+2026-01-19 06:23:05,139 - INFO - 
+All logs saved to: shared_data/20260119_062249_regex_fritzbox-calls
+2026-01-19 06:23:05,139 - INFO - Created completion marker: shared_data/20260119_062249_regex_fritzbox-calls/complete.txt

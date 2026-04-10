@@ -1,0 +1,99 @@
+2026-01-19 06:27:56,001 - INFO - Execution started at 2026-01-19 06:27:56.001457
+2026-01-19 06:27:56,001 - INFO - Output directory: shared_data/20260119_062755_regex_light-with-motion-sensor
+2026-01-19 06:27:56,001 - INFO - Output directory: shared_data/20260119_062755_regex_light-with-motion-sensor
+2026-01-19 06:27:56,002 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:27:56,002 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:27:56,004 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:27:59,023 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:02,025 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:05,122 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:08,128 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:11,176 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:28:11,176 - INFO - Fetched - 6 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:28:11,176 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:28:11,176 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:28:11,177 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:28:11,177 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:28:11,185 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:28:11,185 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-19 06:28:11,190 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:28:11,190 - INFO - Deleted 0 rules, failed 1.
+2026-01-19 06:28:11,190 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:28:11,190 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:28:11,195 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:28:11,195 - INFO - [WARN] No filter specified. Deleting all 6 items.
+2026-01-19 06:28:11,199 - INFO -   [DELETED] Item: SUNRISE_EVENT
+2026-01-19 06:28:11,202 - INFO -   [DELETED] Item: SUNSET_EVENT
+2026-01-19 06:28:11,205 - INFO -   [DELETED] Item: RELAY_2
+2026-01-19 06:28:11,207 - INFO -   [DELETED] Item: RELAY_1
+2026-01-19 06:28:11,210 - INFO -   [DELETED] Item: OPS_MODE
+2026-01-19 06:28:11,212 - INFO -   [DELETED] Item: SUNSET_TIME
+2026-01-19 06:28:11,212 - INFO - Deleted 6 items, failed 0.
+2026-01-19 06:28:11,212 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:28:11,214 - INFO - 
+--- Creating 6 Items ---
+2026-01-19 06:28:11,221 - INFO - [API] Created new item: Light_Floor_Upstairs_ColorTemperature
+2026-01-19 06:28:11,222 - INFO - [ITEM] Created: Light_Floor_Upstairs_ColorTemperature (Color) - Successfully created item
+2026-01-19 06:28:11,224 - INFO - [API] Created new item: Sensor_Stairs_Upstairs_Presence
+2026-01-19 06:28:11,225 - INFO - [ITEM] Created: Sensor_Stairs_Upstairs_Presence (Switch) - Successfully created item
+2026-01-19 06:28:11,228 - INFO - [API] Created new item: Light_Floor_Upstairs_Brightness
+2026-01-19 06:28:11,228 - INFO - [ITEM] Created: Light_Floor_Upstairs_Brightness (Dimmer) - Successfully created item
+2026-01-19 06:28:11,230 - INFO - [API] Created new item: Sensor_Working_Room_Door_Presence
+2026-01-19 06:28:11,231 - INFO - [ITEM] Created: Sensor_Working_Room_Door_Presence (Contact) - Successfully created item
+2026-01-19 06:28:11,233 - INFO - [API] Created new item: Upper_Floor_Presence
+2026-01-19 06:28:11,233 - INFO - [ITEM] Created: Upper_Floor_Presence (Switch) - Successfully created item
+2026-01-19 06:28:11,235 - INFO - [API] Created new item: Sensor_Floor_Upstairs_Presence
+2026-01-19 06:28:11,236 - INFO - [ITEM] Created: Sensor_Floor_Upstairs_Presence (Switch) - Successfully created item
+2026-01-19 06:28:11,236 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:28:11,236 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-19 06:28:11,236 - INFO -   - telegram: Telegram actions (in 1 file(s))
+2026-01-19 06:28:11,236 - INFO -   - chromecast: Chromecast thing channels (in 1 file(s))
+2026-01-19 06:28:11,236 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:28:11,241 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 06:28:11,242 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 06:28:11,242 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 06:28:11,244 - INFO - [API] Successfully installed addon: binding-chromecast
+2026-01-19 06:28:11,244 - INFO - [BINDING] Installed: chromecast - Chromecast thing channels
+2026-01-19 06:28:11,244 - INFO -   [BINDING] Success: Binding 'chromecast' installed
+2026-01-19 06:28:11,245 - INFO - 
+--- Creating 7 Rules ---
+2026-01-19 06:28:11,249 - INFO -   [API] Created new rule: light_Motion_Sensors_Floor_Upstairs_present_on_1
+2026-01-19 06:28:11,250 - INFO - [RULE] Created: light_Motion_Sensors_Floor_Upstairs_present_on_1 (Motion Sensors Floor Upstairs present on) - Successfully created rule
+2026-01-19 06:28:11,254 - INFO -   [API] Created new rule: light_Motion_Sensors_Floor_Upstairs_update_2
+2026-01-19 06:28:11,255 - INFO - [RULE] Created: light_Motion_Sensors_Floor_Upstairs_update_2 (Motion Sensors Floor Upstairs update) - Successfully created rule
+2026-01-19 06:28:11,258 - INFO -   [API] Created new rule: light_Motion_Sensors_Floor_Upstairs_present_off_3
+2026-01-19 06:28:11,258 - INFO - [RULE] Created: light_Motion_Sensors_Floor_Upstairs_present_off_3 (Motion Sensors Floor Upstairs present off) - Successfully created rule
+2026-01-19 06:28:11,261 - INFO -   [API] Created new rule: light_Init_Floor_Upstairs_Light_4
+2026-01-19 06:28:11,261 - INFO - [RULE] Created: light_Init_Floor_Upstairs_Light_4 (Init Floor Upstairs Light) - Successfully created rule
+2026-01-19 06:28:11,264 - INFO -   [API] Created new rule: light_Floor_Upstairs_Light_on_5
+2026-01-19 06:28:11,264 - INFO - [RULE] Created: light_Floor_Upstairs_Light_on_5 (Floor Upstairs Light on) - Successfully created rule
+2026-01-19 06:28:11,266 - INFO -   [API] Created new rule: light_Floor_Upstairs_Light_off_6
+2026-01-19 06:28:11,267 - INFO - [RULE] Created: light_Floor_Upstairs_Light_off_6 (Floor Upstairs Light off) - Successfully created rule
+2026-01-19 06:28:11,269 - INFO -   [API] Created new rule: light_lightfloorupstairs_goes_Offline__audio_notification_7
+2026-01-19 06:28:11,269 - INFO - [RULE] Created: light_lightfloorupstairs_goes_Offline__audio_notification_7 (light-floor-upstairs goes Offline - audio notification) - Successfully created rule
+2026-01-19 06:28:11,269 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:28:11,269 - INFO - Execution completed at 2026-01-19 06:28:11.269602
+2026-01-19 06:28:11,269 - INFO - Total duration: 15.27 seconds
+2026-01-19 06:28:11,269 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:28:11,270 - INFO - Items Created: 6
+2026-01-19 06:28:11,270 - INFO - Items Updated: 0
+2026-01-19 06:28:11,270 - INFO - Rules Created: 7
+2026-01-19 06:28:11,270 - INFO - Rules Skipped: 0
+2026-01-19 06:28:11,270 - INFO - Bindings Installed: 2
+2026-01-19 06:28:11,270 - INFO - Bindings Failed: 0
+2026-01-19 06:28:11,270 - INFO - Bindings Not Installable: 0
+2026-01-19 06:28:11,270 - INFO - Errors: 1
+2026-01-19 06:28:11,270 - INFO - Success Rate: 93.33%
+2026-01-19 06:28:11,270 - INFO - 
+All logs saved to: shared_data/20260119_062755_regex_light-with-motion-sensor
+2026-01-19 06:28:11,270 - INFO - Created completion marker: shared_data/20260119_062755_regex_light-with-motion-sensor/complete.txt

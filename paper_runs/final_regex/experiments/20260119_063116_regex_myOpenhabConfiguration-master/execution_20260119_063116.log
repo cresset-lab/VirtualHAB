@@ -1,0 +1,118 @@
+2026-01-19 06:31:16,113 - INFO - Execution started at 2026-01-19 06:31:16.113177
+2026-01-19 06:31:16,113 - INFO - Output directory: shared_data/20260119_063116_regex_myOpenhabConfiguration-master
+2026-01-19 06:31:16,113 - INFO - Output directory: shared_data/20260119_063116_regex_myOpenhabConfiguration-master
+2026-01-19 06:31:16,113 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:31:16,114 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:31:16,117 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:19,125 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:22,193 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:25,260 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:28,270 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:31:31,314 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:31:31,314 - INFO - Fetched - 16 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:31:31,315 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:31:31,315 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:31:31,315 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:31:31,315 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:31:31,323 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:31:31,323 - INFO - [WARN] No filter specified. Deleting all 10 rules.
+2026-01-19 06:31:31,329 - INFO -   [DELETED] Rule: thuis_Ledstrip_met_Adres2_1byte_kleuren_3
+2026-01-19 06:31:31,333 - INFO -   [DELETED] Rule: thuis_dimmer_bed_Bedlight_RGB_1
+2026-01-19 06:31:31,338 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:31:31,341 - INFO -   [DELETED] Rule: thuis-alarm_WakeUp_alarm__1
+2026-01-19 06:31:31,344 - INFO -   [DELETED] Rule: thuis_Ledstrip_met_Adres1_1byte_kleuren_2
+2026-01-19 06:31:31,347 - INFO -   [DELETED] Rule: thuis-system_Initialize_light_states_1
+2026-01-19 06:31:31,350 - INFO -   [DELETED] Rule: thuis-inbound_MSP_on_update_1
+2026-01-19 06:31:31,353 - INFO -   [DELETED] Rule: thuis-moods_iphone_detect_1
+2026-01-19 06:31:31,356 - INFO -   [DELETED] Rule: thuis-temperature_Update_max_and_min_temperatures_1
+2026-01-19 06:31:31,358 - INFO -   [DELETED] Rule: thuis-moods_change_mood_2
+2026-01-19 06:31:31,358 - INFO - Deleted 9 rules, failed 1.
+2026-01-19 06:31:31,359 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:31:31,359 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:31:31,363 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:31:31,363 - INFO - [WARN] No filter specified. Deleting all 16 items.
+2026-01-19 06:31:31,366 - INFO -   [DELETED] Item: Light_kast
+2026-01-19 06:31:31,369 - INFO -   [DELETED] Item: Weather_Temperature
+2026-01-19 06:31:31,371 - INFO -   [DELETED] Item: Kast_led
+2026-01-19 06:31:31,373 - INFO -   [DELETED] Item: dimmer_bed
+2026-01-19 06:31:31,375 - INFO -   [DELETED] Item: Muur_strip
+2026-01-19 06:31:31,378 - INFO -   [DELETED] Item: Msp
+2026-01-19 06:31:31,380 - INFO -   [DELETED] Item: Weather_Temp_Min
+2026-01-19 06:31:31,382 - INFO -   [DELETED] Item: Light_hoek
+2026-01-19 06:31:31,384 - INFO -   [DELETED] Item: Scene_General
+2026-01-19 06:31:31,385 - INFO -   [DELETED] Item: sleepTimer
+2026-01-19 06:31:31,387 - INFO -   [DELETED] Item: light
+2026-01-19 06:31:31,389 - INFO -   [DELETED] Item: Scene_Radio
+2026-01-19 06:31:31,391 - INFO -   [DELETED] Item: Weather_Temp_Balcony
+2026-01-19 06:31:31,392 - INFO -   [DELETED] Item: Weather_Temp_Max
+2026-01-19 06:31:31,394 - INFO -   [DELETED] Item: netIPhone
+2026-01-19 06:31:31,396 - INFO -   [DELETED] Item: Light_bureau
+2026-01-19 06:31:31,396 - INFO - Deleted 16 items, failed 0.
+2026-01-19 06:31:31,396 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:31:31,398 - INFO - 
+--- Creating 12 Items ---
+2026-01-19 06:31:31,404 - INFO - [API] Created new item: td_sensor_11_1_min
+2026-01-19 06:31:31,405 - INFO - [ITEM] Created: td_sensor_11_1_min (Number) - Successfully created item
+2026-01-19 06:31:31,407 - INFO - [API] Created new item: Switch
+2026-01-19 06:31:31,408 - INFO - [ITEM] Created: Switch (Switch) - Successfully created item
+2026-01-19 06:31:31,410 - INFO - [API] Created new item: SunRiseTimer
+2026-01-19 06:31:31,411 - INFO - [ITEM] Created: SunRiseTimer (String) - Successfully created item
+2026-01-19 06:31:31,413 - INFO - [API] Created new item: td_device_21
+2026-01-19 06:31:31,413 - INFO - [ITEM] Created: td_device_21 (Switch) - Successfully created item
+2026-01-19 06:31:31,415 - INFO - [API] Created new item: SunRise
+2026-01-19 06:31:31,415 - INFO - [ITEM] Created: SunRise (Number) - Successfully created item
+2026-01-19 06:31:31,417 - INFO - [API] Created new item: SunRiseTime
+2026-01-19 06:31:31,418 - INFO - [ITEM] Created: SunRiseTime (Number) - Successfully created item
+2026-01-19 06:31:31,420 - INFO - [API] Created new item: SunSetTimer
+2026-01-19 06:31:31,420 - INFO - [ITEM] Created: SunSetTimer (String) - Successfully created item
+2026-01-19 06:31:31,422 - INFO - [API] Created new item: SunSet
+2026-01-19 06:31:31,422 - INFO - [ITEM] Created: SunSet (Number) - Successfully created item
+2026-01-19 06:31:31,424 - INFO - [API] Created new item: SunSetTime
+2026-01-19 06:31:31,425 - INFO - [ITEM] Created: SunSetTime (Number) - Successfully created item
+2026-01-19 06:31:31,426 - INFO - [API] Created new item: td_sensor_11_1_max
+2026-01-19 06:31:31,427 - INFO - [ITEM] Created: td_sensor_11_1_max (Number) - Successfully created item
+2026-01-19 06:31:31,429 - INFO - [API] Created new item: td_sensor_mandolyn_11_1
+2026-01-19 06:31:31,429 - INFO - [ITEM] Created: td_sensor_mandolyn_11_1 (Switch) - Successfully created item
+2026-01-19 06:31:31,431 - INFO - [API] Created new item: td_device_43
+2026-01-19 06:31:31,432 - INFO - [ITEM] Created: td_device_43 (Number) - Successfully created item
+2026-01-19 06:31:31,432 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:31:31,432 - INFO - No bindings found in rules dataset
+2026-01-19 06:31:31,433 - INFO - 
+--- Creating 6 Rules ---
+2026-01-19 06:31:31,436 - INFO -   [API] Created new rule: sun2_Derive_Local_Sunrise_Time_1
+2026-01-19 06:31:31,437 - INFO - [RULE] Created: sun2_Derive_Local_Sunrise_Time_1 (Derive Local Sunrise Time) - Successfully created rule
+2026-01-19 06:31:31,439 - INFO -   [API] Created new rule: sun2_Derive_Local_Sunset_Time_2
+2026-01-19 06:31:31,439 - INFO - [RULE] Created: sun2_Derive_Local_Sunset_Time_2 (Derive Local Sunset Time) - Successfully created rule
+2026-01-19 06:31:31,442 - INFO -   [API] Created new rule: temp_Update_max_and_min_temperatures_1
+2026-01-19 06:31:31,442 - INFO - [RULE] Created: temp_Update_max_and_min_temperatures_1 (Update max and min temperatures) - Successfully created rule
+2026-01-19 06:31:31,444 - INFO -   [API] Created new rule: outdoor_lights_React_to_sunrise_1
+2026-01-19 06:31:31,445 - INFO - [RULE] Created: outdoor_lights_React_to_sunrise_1 (React to sunrise) - Successfully created rule
+2026-01-19 06:31:31,447 - INFO -   [API] Created new rule: outdoor_lights_React_to_sunset_2
+2026-01-19 06:31:31,447 - INFO - [RULE] Created: outdoor_lights_React_to_sunset_2 (React to sunset) - Successfully created rule
+2026-01-19 06:31:31,450 - INFO -   [API] Created new rule: outdoor_lights_Controller_43_3
+2026-01-19 06:31:31,451 - INFO - [RULE] Created: outdoor_lights_Controller_43_3 (Controller 43) - Successfully created rule
+2026-01-19 06:31:31,451 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:31:31,451 - INFO - Execution completed at 2026-01-19 06:31:31.451180
+2026-01-19 06:31:31,451 - INFO - Total duration: 15.34 seconds
+2026-01-19 06:31:31,451 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:31:31,451 - INFO - Items Created: 12
+2026-01-19 06:31:31,451 - INFO - Items Updated: 0
+2026-01-19 06:31:31,451 - INFO - Rules Created: 6
+2026-01-19 06:31:31,451 - INFO - Rules Skipped: 0
+2026-01-19 06:31:31,451 - INFO - Bindings Installed: 0
+2026-01-19 06:31:31,452 - INFO - Bindings Failed: 0
+2026-01-19 06:31:31,452 - INFO - Bindings Not Installable: 0
+2026-01-19 06:31:31,452 - INFO - Errors: 1
+2026-01-19 06:31:31,452 - INFO - Success Rate: 94.44%
+2026-01-19 06:31:31,452 - INFO - 
+All logs saved to: shared_data/20260119_063116_regex_myOpenhabConfiguration-master
+2026-01-19 06:31:31,452 - INFO - Created completion marker: shared_data/20260119_063116_regex_myOpenhabConfiguration-master/complete.txt

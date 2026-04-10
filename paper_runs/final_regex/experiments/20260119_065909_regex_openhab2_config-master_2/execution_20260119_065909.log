@@ -1,0 +1,166 @@
+2026-01-19 06:59:09,651 - INFO - Execution started at 2026-01-19 06:59:09.651366
+2026-01-19 06:59:09,651 - INFO - Output directory: shared_data/20260119_065909_regex_openhab2_config-master_2
+2026-01-19 06:59:09,651 - INFO - Output directory: shared_data/20260119_065909_regex_openhab2_config-master_2
+2026-01-19 06:59:09,652 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:59:09,652 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:59:09,655 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:12,662 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:15,664 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:18,748 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:21,765 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:24,810 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:59:24,810 - INFO - Fetched - 33 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:59:24,810 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:59:24,810 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:59:24,811 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:59:24,811 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:59:24,820 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:59:24,821 - INFO - [WARN] No filter specified. Deleting all 19 rules.
+2026-01-19 06:59:24,827 - INFO -   [DELETED] Rule: ku.evening.shutters_Close_shutters_KU_half_on_sunset2_1
+2026-01-19 06:59:24,831 - INFO -   [DELETED] Rule: sz.panel_Panel_Button_4_triggers_long_2
+2026-01-19 06:59:24,835 - INFO -   [DELETED] Rule: household_Washingmachine_Consumption_State_Machine_Extended_1
+2026-01-19 06:59:24,840 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:59:24,843 - INFO -   [DELETED] Rule: weather.extremecond_Alert_if_snow_is_falling_1
+2026-01-19 06:59:24,846 - INFO -   [DELETED] Rule: blinds_sunsetfull_Close_shutters_full_on_night_1
+2026-01-19 06:59:24,849 - INFO -   [DELETED] Rule: weather.extremecond_Push_UWZ_Alerts_2
+2026-01-19 06:59:24,851 - INFO -   [DELETED] Rule: wz.evening.shutters_Close_shutters_WZ_half_on_sunset2_1
+2026-01-19 06:59:24,854 - INFO -   [DELETED] Rule: blinds_sunsetfull_Helper_Close_shutters_full_on_night_2
+2026-01-19 06:59:24,856 - INFO -   [DELETED] Rule: weather.extremecond_DWD_Changed_4
+2026-01-19 06:59:24,858 - INFO -   [DELETED] Rule: wohnzimmer_motion_sideboardbutton_Wohnzimmer_Motion_1_Button_1_triggers_short_1
+2026-01-19 06:59:24,861 - INFO -   [DELETED] Rule: household_Letterbox_Notification_2
+2026-01-19 06:59:24,863 - INFO -   [DELETED] Rule: sz.panel_Panel_Button_4_triggers_short_1
+2026-01-19 06:59:24,865 - INFO -   [DELETED] Rule: wz.morning.shutters_Open_shutters_WZ_half_on_sunrise_1
+2026-01-19 06:59:24,867 - INFO -   [DELETED] Rule: blinds_sunsetdim1_Close_shutters_half_on_sunset2_1
+2026-01-19 06:59:24,869 - INFO -   [DELETED] Rule: wz.day.shutters_Close_shutters_half_on_morning_dawn_1
+2026-01-19 06:59:24,872 - INFO -   [DELETED] Rule: weather.extremecond_WeatherAlert_RAWMessage_Changed_3
+2026-01-19 06:59:24,874 - INFO -   [DELETED] Rule: ku.morning.shutters_Open_shutters_KU_half_on_sunrise_1
+2026-01-19 06:59:24,876 - INFO -   [DELETED] Rule: fl.light.doors_Light_the_hallway_if_door_is_open_1
+2026-01-19 06:59:24,876 - INFO - Deleted 18 rules, failed 1.
+2026-01-19 06:59:24,876 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:59:24,876 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:59:24,881 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:59:24,881 - INFO - [WARN] No filter specified. Deleting all 33 items.
+2026-01-19 06:59:24,884 - INFO -   [DELETED] Item: WeatherAlert_RAWMessage
+2026-01-19 06:59:24,886 - INFO -   [DELETED] Item: WeatherAlert_Message
+2026-01-19 06:59:24,888 - INFO -   [DELETED] Item: Bad_Waschmaschine_Energieverbrauch
+2026-01-19 06:59:24,890 - INFO -   [DELETED] Item: WeatherAlertActive
+2026-01-19 06:59:24,892 - INFO -   [DELETED] Item: DWD_AlertActive
+2026-01-19 06:59:24,894 - INFO -   [DELETED] Item: Bad_Waschmaschine_Power_Aktuell
+2026-01-19 06:59:24,896 - INFO -   [DELETED] Item: WeatherAlert
+2026-01-19 06:59:24,898 - INFO -   [DELETED] Item: UWZ_AlertActive
+2026-01-19 06:59:24,900 - INFO -   [DELETED] Item: WeatherAlert_LastUpdate
+2026-01-19 06:59:24,902 - INFO -   [DELETED] Item: Wohnzimmer_RolladeK_Level
+2026-01-19 06:59:24,903 - INFO -   [DELETED] Item: DWD_Message
+2026-01-19 06:59:24,905 - INFO -   [DELETED] Item: AstroSunData_Position_Elevation
+2026-01-19 06:59:24,907 - INFO -   [DELETED] Item: dwd
+2026-01-19 06:59:24,910 - INFO -   [DELETED] Item: WZ_RolladenActive
+2026-01-19 06:59:24,912 - INFO -   [DELETED] Item: Washingmachine_OpState
+2026-01-19 06:59:24,914 - INFO -   [DELETED] Item: WittenWetter_Current_CurrentConditions
+2026-01-19 06:59:24,916 - INFO -   [DELETED] Item: Flur_Tuer_State
+2026-01-19 06:59:24,917 - INFO -   [DELETED] Item: UWZ_Message
+2026-01-19 06:59:24,919 - INFO -   [DELETED] Item: Wohnzimmer_RolladeR_Level
+2026-01-19 06:59:24,921 - INFO -   [DELETED] Item: Kueche_Rollade_Level
+2026-01-19 06:59:24,923 - INFO -   [DELETED] Item: WohnzimmerSideboard_Eingeschaltet
+2026-01-19 06:59:24,924 - INFO -   [DELETED] Item: Diele_Tuer_State
+2026-01-19 06:59:24,926 - INFO -   [DELETED] Item: AstroSunData_Position_Azimuth
+2026-01-19 06:59:24,928 - INFO -   [DELETED] Item: KU_RolladenActive
+2026-01-19 06:59:24,930 - INFO -   [DELETED] Item: DWD_LastUpdate
+2026-01-19 06:59:24,932 - INFO -   [DELETED] Item: uwz
+2026-01-19 06:59:24,933 - INFO -   [DELETED] Item: Washingmachine_PowerStart
+2026-01-19 06:59:24,935 - INFO -   [DELETED] Item: Wohnzimmer_RolladeL_Level
+2026-01-19 06:59:24,937 - INFO -   [DELETED] Item: Diele_Dimmer_Level
+2026-01-19 06:59:24,939 - INFO -   [DELETED] Item: Washingmachine_PowerEnd
+2026-01-19 06:59:24,941 - INFO -   [DELETED] Item: Flur_Briefkasten_Zustand
+2026-01-19 06:59:24,942 - INFO -   [DELETED] Item: Bad_Waschmaschine_Zustand
+2026-01-19 06:59:24,944 - INFO -   [DELETED] Item: Washingmachine_PowerUsedCycle
+2026-01-19 06:59:24,944 - INFO - Deleted 33 items, failed 0.
+2026-01-19 06:59:24,944 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:59:24,948 - INFO - 
+--- Creating 19 Items ---
+2026-01-19 06:59:24,954 - INFO - [API] Created new item: LivingRoom_Wall_Light
+2026-01-19 06:59:24,955 - INFO - [ITEM] Created: LivingRoom_Wall_Light (Switch) - Successfully created item
+2026-01-19 06:59:24,957 - INFO - [API] Created new item: item
+2026-01-19 06:59:24,957 - INFO - [ITEM] Created: item (Switch) - Successfully created item
+2026-01-19 06:59:24,959 - INFO - [API] Created new item: VoiceCommand
+2026-01-19 06:59:24,960 - INFO - [ITEM] Created: VoiceCommand (Switch) - Successfully created item
+2026-01-19 06:59:24,962 - INFO - [API] Created new item: netStateProxy_lightController1
+2026-01-19 06:59:24,962 - INFO - [ITEM] Created: netStateProxy_lightController1 (Switch) - Successfully created item
+2026-01-19 06:59:24,964 - INFO - [API] Created new item: Corridor_Door_Light
+2026-01-19 06:59:24,964 - INFO - [ITEM] Created: Corridor_Door_Light (Contact) - Successfully created item
+2026-01-19 06:59:24,966 - INFO - [API] Created new item: Door
+2026-01-19 06:59:24,966 - INFO - [ITEM] Created: Door (Contact) - Successfully created item
+2026-01-19 06:59:24,969 - INFO - [API] Created new item: Bathroom_Mirror_Light
+2026-01-19 06:59:24,969 - INFO - [ITEM] Created: Bathroom_Mirror_Light (Switch) - Successfully created item
+2026-01-19 06:59:24,971 - INFO - [API] Created new item: NewYearFun_Switch
+2026-01-19 06:59:24,972 - INFO - [ITEM] Created: NewYearFun_Switch (Switch) - Successfully created item
+2026-01-19 06:59:24,974 - INFO - [API] Created new item: Corridor_Light
+2026-01-19 06:59:24,974 - INFO - [ITEM] Created: Corridor_Light (Switch) - Successfully created item
+2026-01-19 06:59:24,976 - INFO - [API] Created new item: netStateProxy_Door
+2026-01-19 06:59:24,977 - INFO - [ITEM] Created: netStateProxy_Door (Contact) - Successfully created item
+2026-01-19 06:59:24,979 - INFO - [API] Created new item: Bathroom_ExtractorFan
+2026-01-19 06:59:24,980 - INFO - [ITEM] Created: Bathroom_ExtractorFan (Switch) - Successfully created item
+2026-01-19 06:59:24,982 - INFO - [API] Created new item: DoorLastClosed
+2026-01-19 06:59:24,982 - INFO - [ITEM] Created: DoorLastClosed (Contact) - Successfully created item
+2026-01-19 06:59:24,984 - INFO - [API] Created new item: DoorLastOpen
+2026-01-19 06:59:24,984 - INFO - [ITEM] Created: DoorLastOpen (Contact) - Successfully created item
+2026-01-19 06:59:24,986 - INFO - [API] Created new item: Wardrobe_Light
+2026-01-19 06:59:24,986 - INFO - [ITEM] Created: Wardrobe_Light (Switch) - Successfully created item
+2026-01-19 06:59:24,993 - INFO - [API] Created new item: gLights
+2026-01-19 06:59:24,994 - INFO - [ITEM] Created: gLights (Group) - Successfully created item
+2026-01-19 06:59:24,998 - INFO - [API] Created new item: VoiceCommandTurnOn
+2026-01-19 06:59:24,999 - INFO - [ITEM] Created: VoiceCommandTurnOn (Switch) - Successfully created item
+2026-01-19 06:59:25,002 - INFO - [API] Created new item: LivingRoom_Light
+2026-01-19 06:59:25,002 - INFO - [ITEM] Created: LivingRoom_Light (Switch) - Successfully created item
+2026-01-19 06:59:25,004 - INFO - [API] Created new item: Bathroom_Light
+2026-01-19 06:59:25,005 - INFO - [ITEM] Created: Bathroom_Light (Switch) - Successfully created item
+2026-01-19 06:59:25,007 - INFO - [API] Created new item: VoiceCommandTurnOff
+2026-01-19 06:59:25,008 - INFO - [ITEM] Created: VoiceCommandTurnOff (Switch) - Successfully created item
+2026-01-19 06:59:25,008 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:59:25,009 - INFO - No bindings found in rules dataset
+2026-01-19 06:59:25,010 - INFO - 
+--- Creating 10 Rules ---
+2026-01-19 06:59:25,017 - INFO -   [API] Created new rule: lights_Controller_offline_1
+2026-01-19 06:59:25,017 - INFO - [RULE] Created: lights_Controller_offline_1 (Controller offline) - Successfully created rule
+2026-01-19 06:59:25,020 - INFO -   [API] Created new rule: lights_Controller_offline_2
+2026-01-19 06:59:25,021 - INFO - [RULE] Created: lights_Controller_offline_2 (Controller offline) - Successfully created rule
+2026-01-19 06:59:25,024 - INFO -   [API] Created new rule: lights_Bathroom_fan_1_3
+2026-01-19 06:59:25,024 - INFO - [RULE] Created: lights_Bathroom_fan_1_3 (Bathroom fan 1) - Successfully created rule
+2026-01-19 06:59:25,027 - INFO -   [API] Created new rule: lights_Bathroom_fan_2_4
+2026-01-19 06:59:25,027 - INFO - [RULE] Created: lights_Bathroom_fan_2_4 (Bathroom fan 2) - Successfully created rule
+2026-01-19 06:59:25,030 - INFO -   [API] Created new rule: testing_New_year_fun_1
+2026-01-19 06:59:25,031 - INFO - [RULE] Created: testing_New_year_fun_1 (New year fun) - Successfully created rule
+2026-01-19 06:59:25,033 - INFO -   [API] Created new rule: door_Door_open_1
+2026-01-19 06:59:25,033 - INFO - [RULE] Created: door_Door_open_1 (Door open) - Successfully created rule
+2026-01-19 06:59:25,036 - INFO -   [API] Created new rule: door_Door_closed_2
+2026-01-19 06:59:25,036 - INFO - [RULE] Created: door_Door_closed_2 (Door closed) - Successfully created rule
+2026-01-19 06:59:25,038 - INFO -   [API] Created new rule: voice_VoiceControl_1
+2026-01-19 06:59:25,039 - INFO - [RULE] Created: voice_VoiceControl_1 (VoiceControl) - Successfully created rule
+2026-01-19 06:59:25,041 - INFO -   [API] Created new rule: voice_VoiceCommandTurnOn_2
+2026-01-19 06:59:25,041 - INFO - [RULE] Created: voice_VoiceCommandTurnOn_2 (VoiceCommandTurnOn) - Successfully created rule
+2026-01-19 06:59:25,043 - INFO -   [API] Created new rule: voice_VoiceCommandTurnOff_3
+2026-01-19 06:59:25,044 - INFO - [RULE] Created: voice_VoiceCommandTurnOff_3 (VoiceCommandTurnOff) - Successfully created rule
+2026-01-19 06:59:25,044 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:59:25,044 - INFO - Execution completed at 2026-01-19 06:59:25.044530
+2026-01-19 06:59:25,044 - INFO - Total duration: 15.39 seconds
+2026-01-19 06:59:25,045 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:59:25,045 - INFO - Items Created: 19
+2026-01-19 06:59:25,045 - INFO - Items Updated: 0
+2026-01-19 06:59:25,045 - INFO - Rules Created: 10
+2026-01-19 06:59:25,045 - INFO - Rules Skipped: 0
+2026-01-19 06:59:25,045 - INFO - Bindings Installed: 0
+2026-01-19 06:59:25,045 - INFO - Bindings Failed: 0
+2026-01-19 06:59:25,045 - INFO - Bindings Not Installable: 0
+2026-01-19 06:59:25,045 - INFO - Errors: 1
+2026-01-19 06:59:25,045 - INFO - Success Rate: 96.55%
+2026-01-19 06:59:25,045 - INFO - 
+All logs saved to: shared_data/20260119_065909_regex_openhab2_config-master_2
+2026-01-19 06:59:25,045 - INFO - Created completion marker: shared_data/20260119_065909_regex_openhab2_config-master_2/complete.txt

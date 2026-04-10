@@ -1,0 +1,33 @@
+Number WZ_Multisensor_Helligkeit "Helligkeit [%s LUX]" (all, rrd4j) {channel="zwave:device:7d97f490:node2:sensor_luminance"}
+Number WZ_Multisensor_Temperatur "Temperatur [%s °C]" (all, rrd4j) {channel="zwave:device:7d97f490:node2:sensor_temperature"}
+Number WZ_Multisensor_Feuchtigkeit "Feuchtigkeit [%s %%]" (all, rrd4j) {channel="zwave:device:7d97f490:node2:sensor_relhumidity"}
+
+Number WZ_Mutlisensor_Diagramm_Time <line>
+
+Number Tim_Multisensor_Helligkeit "Helligkeit [%s LUX]" (all, rrd4j) {channel="zwave:device:7d97f490:node13:sensor_luminance"}
+Number Tim_Multisensor_Temperatur "Temperatur [%s °C]" (all, rrd4j) {channel="zwave:device:7d97f490:node13:sensor_temperature"}
+Number Tim_Multisensor_Feuchtigkeit "Feuchtigkeit [%s %%]" (all, rrd4j) {channel="zwave:device:7d97f490:node13:sensor_relhumidity"}
+
+Number Tim_Multisensor_Diagramm_Time <line>
+
+//Flur Bewegungsmelder
+Number Flur_Bewegungsmelder_Helligkeit "Flur Helligkeit [%s LUX]" (Flur_Bewegungsmelder) {channel="hue:0106:0017882a3d69:6:illuminance"}
+Switch Flur_Bewegungsmelder_Bewegung "Flur Bewegung" (Anwesenheit, Flur_Bewegungsmelder) {channel="hue:0107:0017882a3d69:5:presence"}
+Group Flur_Bewegungsmelder "Flur Bewegungsmelder" (all)
+
+//Wohnzimmer Bewegungsmelder
+Number WZ_Bewegungsmelder_Helligkeit "Wohnzimmer Helligkeit [%s LUX]" (WZ_Bewegungsmelder) {channel="hue:0106:0017882a3d69:10:illuminance"}
+Switch WZ_Bewegungsmelder_Bewegung "Wohnzimmer Bewegung" (Anwesenheit, WZ_Bewegungsmelder) {channel="hue:0107:0017882a3d69:9:presence"}
+Group WZ_Bewegungsmelder "Wohnzimmer Bewegungsmelder" (all)
+
+//Kueche Bewegungsmelder
+Number Kueche_Bewegungsmelder_Helligkeit "Küche Helligkeit [%s LUX]" (Kueche_Bewegungsmelder) {channel="hue:0106:001788a0700f:7:illuminance"}
+Switch Kueche_Bewegungsmelder_Bewegung "Küche Bewegung" (Anwesenheit, Kueche_Bewegungsmelder) {channel="hue:0107:001788a0700f:6:presence"}
+Group Kueche_Bewegungsmelder "Küche Bewegungsmelder" (all)
+
+//-------------------------SCHALTER---------------------//
+Number WZ_Decke_Schalter "Deckenlichtschalter" {channel="hue:0820:0017882a3d69:2:dimmer_switch"}
+Number Tim_Schalter "Tim Lichtschalter" {channel="hue:0820:001788a0700f:2:dimmer_switch"}
+Number Kueche_Schalter "Küche Lichtschalter" {channel="hue:0820:001788a0700f:9:dimmer_switch"}
+
+Group Controll "Verwaltung" <settings>

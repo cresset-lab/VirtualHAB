@@ -1,0 +1,6 @@
+rule "Clock"
+    when
+	        Time cron "0 0/1 * * * ?"
+    then
+            sendCommand(TF_LCD, "2018-08-30")
+end

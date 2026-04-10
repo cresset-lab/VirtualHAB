@@ -1,0 +1,38 @@
+SUMMARY
+App Name,openhab-config-master-28
+Experiment Mode,regex
+Execution Folder,20260119_063951_regex_openhab-config-master-28
+Total Expected,9
+Total Created,15
+Correctly Created,6
+Misconfigured,3
+Missing,0
+Extra,6
+Accuracy (%),66.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+HVAC1_CoolSetPoint,Number,Downstairs Cool Set [%.0f F]
+HVAC2_CoolSetPoint,Number,Upstairs Cool Set [%.0f F]
+sw_BackPorchLight,Switch,Back Porch
+sw_FrontPorchLight,Switch,Front Porch
+HVAC1_HeatSetPoint,Number,Downstairs Heat Set [%.0f F]
+sw_BedroomVent,Switch,Bedroom Vent
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+dm_KitchenCabinet,Dimmer,Number,Type mismatch
+dm_FamilyRoomLamp,Dimmer,Number,Type mismatch
+dm_MasterBedroomLamp,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+sw_Sunrise,Switch,Created
+sw_WorkDay,Number,Created
+wx_Temperature,Number,Created
+sw_PreSunset,Switch,Created
+sw_CivilDawn,Switch,Created
+sw_Vacation,Number,Created

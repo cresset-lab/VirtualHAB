@@ -1,0 +1,72 @@
+//-----------------------------------------------------------------------------
+// Date and time
+//-----------------------------------------------------------------------------
+String VoiceCommand
+
+
+//-----------------------------------------------------------------------------
+// Date and time
+//-----------------------------------------------------------------------------
+String CurrentDate
+
+
+//-----------------------------------------------------------------------------
+// Lights
+//-----------------------------------------------------------------------------
+
+Group Lights
+Switch Light_Bedroom_lamp  (Lights) {mqtt=">[mosquitto:/bedroom/lamp/command:command:*:default],<[mosquitto:/bedroom/lamp/state:command:default]"}
+
+
+//-----------------------------------------------------------------------------
+// Security
+//-----------------------------------------------------------------------------
+
+Group Security
+Contact Door {mqtt="<[mosquitto:/door/state:state:default]"}
+DateTime DoorLastOpen
+DateTime DoorLastClosed
+
+
+//-----------------------------------------------------------------------------
+// Resources
+//-----------------------------------------------------------------------------
+
+Group Resources
+Number meter_Gas_counter
+Number meter_Gas
+
+Number meter_Gas_perMinute
+String meter_Gas_perMinuteUsage
+
+Number meter_Gas_perHour
+String meter_Gas_perHourUsage
+
+Number meter_Gas_perDay
+String meter_Gas_perDayUsage
+String meter_Gas_perDayUsageWidget
+
+Number meter_Gas_perYesterday
+String meter_Gas_perYesterdayUsage
+
+Number meter_Gas_perBeforeYesterday
+String meter_Gas_perBeforeYesterdayUsage
+
+Number meter_Gas_chartPeriod
+Number meter_Gas_chartHourPeriod
+
+Number meter_Electricity
+
+Number meter_Water
+
+Number meter_Gas_perYesterdayHistory
+
+
+//-----------------------------------------------------------------------------
+// Presence
+//-----------------------------------------------------------------------------
+
+Switch presence_M
+Switch presence_I
+
+

@@ -1,0 +1,70 @@
+
+Group:Switch:OR(ON, OFF) g_light_all
+Group:Switch:OR(ON, OFF) g_light_eg
+
+// Balkon light
+Group:Switch:OR(ON, OFF) balkon_light "Balkon light [%s]" <light>
+Group:Dimmer:MAX balkon_light_dim "Balkon DIM [%d %%]" <light>
+Group:Dimmer:MAX balkon_light_ct "Balkon CT [%d %%]" <light>
+
+Group:Switch:OR(ON, OFF) g_light_eg_flur <light>
+Group:Switch:OR(ON, OFF) g_light_eg_bz <light>
+Group:Switch:OR(ON, OFF) g_light_eg_fs <light>
+Group:Switch:OR(ON, OFF) g_light_eg_sz <light>
+Group:Switch:OR(ON, OFF) g_light_eg_ku <light>
+Group:Switch:OR(ON, OFF) g_light_eg_ns <light>
+
+Group:Switch:OR(ON, OFF) g_light_eg_sz_decor
+Group:Switch:OR(ON, OFF) g_light_eg_sz_night
+Group:Dimmer:MAX g_light_eg_sz_night_brightness
+Group:Dimmer:MAX g_light_eg_sz_decor_brightness
+
+// Group of lamps to set auto color depending on daytime
+Group:Dimmer:AVG g_light_astro_color "Astrocolor CT [%d %%]" <light>
+
+// KG and Treppe lamps
+Group:Switch:OR(ON, OFF) g_light_kg // All lamps in KG
+Group:Switch:OR(ON, OFF) g_light_kg_auto // Lamps to be on by "All ON"
+Group:Switch:OR(ON, OFF) g_light_treppe
+Group:Switch:OR(ON, OFF) g_light_lager_auto
+Group:Dimmer:MAX g_dim_treppe
+Group:Dimmer:MAX g_ct_treppe
+Group:Dimmer:MAX g_dim_lager_auto
+
+// Switches to control: manual override for auto light
+Switch treppe_manual_sw "KG Treppe manual SW" <light> { expire="3h,command=OFF" }
+Switch kg_lager4_manual_sw "KG Lager 4 manual SW" <light> { expire="3h,command=OFF" }
+
+// Switch to debounce BZ
+
+// Petro desktop gracefull power control
+Switch desktop_petro_power_try "Petro desktop power gracefull [%s]"
+
+// Holydays: exterrior light
+Group:Switch:AND(ON, OFF) g_light_christmas "Christmas light [%s]" <light>
+
+String light_all_mode "Light mode" <light>
+Switch light_sunrise_enabled "Sunrise enabled [%s]" <light>
+Switch light_astrocolor_enabled "Astrocolor enabled [%s]" <light>
+
+// ====== EG
+
+Switch	yel_rgb_sw	"Питание" (g_light_all, g_light_eg)
+Dimmer	yel_rgb_brightness	"Яркость"
+Number	yel_rgb_temp	"Цветовая температура" <colorpicker>
+Color	yel_rgb_color	"Цвет"
+
+Switch snf_eg_ns "EG Nagel Studio Licht" <light> (g_light_all, g_light_eg, g_light_eg_ns) { channel="mqtt:topic:openhab:snf-eg-ns:power" }
+
+Switch snf_eg_fl "EG Flur" <light> (g_light_all, g_light_eg, g_light_eg_flur) { channel="mqtt:topic:openhab:snf-eg-fl:power" }
+Switch snf_eg_fl_spiegel "EG Flur Spiegel" <light> (g_light_all, g_light_eg, g_light_eg_flur, g_light_eg_sz_night) { channel="mqtt:topic:openhab:snf-eg-fl-spiegel:power" }
+Dimmer snf_eg_fl_spiegel_brightness "EG Flur Spiegel dim" <light> { channel="mqtt:topic:openhab:snf-eg-fl-spiegel:brightness" }
+Switch snf_eg_sz "EG Schlaffzimmer Licht" <light> (g_light_all, g_light_eg, g_light_eg_sz) { channel="mqtt:topic:openhab:snf-eg-sz:power" }
+Switch snf_eg_fs "EG Foto Studio Licht" <light> (g_light_all, g_light_eg, g_light_eg_fs) { channel="mqtt:topic:openhab:snf-eg-fs:power" }
+
+
+// Yeelight (Night SZ)
+
+// Switch yel_white_1_sw "YL Night" <light> (g_light_all, g_light_eg, g_light_eg_sz, g_light_eg_sz_night)
+// Dimmer yel_white_1_brightness "YL Night dim" <light> (g_light_eg_sz_night_brightness)
+// Number yel_white_1_temp "YL Night color [%d K]" <colorpicker>

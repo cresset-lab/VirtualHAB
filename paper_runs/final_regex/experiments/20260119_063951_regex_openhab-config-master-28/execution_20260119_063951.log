@@ -1,0 +1,151 @@
+2026-01-19 06:39:51,667 - INFO - Execution started at 2026-01-19 06:39:51.667673
+2026-01-19 06:39:51,667 - INFO - Output directory: shared_data/20260119_063951_regex_openhab-config-master-28
+2026-01-19 06:39:51,668 - INFO - Output directory: shared_data/20260119_063951_regex_openhab-config-master-28
+2026-01-19 06:39:51,668 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:39:51,668 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:39:51,670 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:39:54,672 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:39:57,747 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:40:00,838 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:40:03,866 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:40:03,867 - INFO - Fetched - 8 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:40:03,867 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:40:03,867 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:40:03,869 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:40:03,870 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:40:03,877 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:40:03,878 - INFO - [WARN] No filter specified. Deleting all 10 rules.
+2026-01-19 06:40:03,885 - INFO -   [DELETED] Rule: sonos_Pause_Sonos_1758_MONSUN_1
+2026-01-19 06:40:03,893 - INFO -   [DELETED] Rule: lighting_Turn_on_at_SunSet_1
+2026-01-19 06:40:03,898 - INFO -   [DELETED] Rule: pv_Get_PV_Data__every_5_minutes_1
+2026-01-19 06:40:03,908 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:40:03,912 - INFO -   [DELETED] Rule: lighting_Turn_off_message_at_234450_FRISAT_4
+2026-01-19 06:40:03,918 - INFO -   [DELETED] Rule: lg_tv_Send_Journaal_Toast_message_1755_MONSUN_1
+2026-01-19 06:40:03,922 - INFO -   [DELETED] Rule: lighting_All_lights_off_6
+2026-01-19 06:40:03,927 - INFO -   [DELETED] Rule: lighting_Turn_off_at_234500_FRISAT_5
+2026-01-19 06:40:03,931 - INFO -   [DELETED] Rule: lighting_Turn_off_at_233000_SUNTHU_3
+2026-01-19 06:40:03,936 - INFO -   [DELETED] Rule: lighting_Turn_off_message_at_232950_SUNTHU_2
+2026-01-19 06:40:03,936 - INFO - Deleted 9 rules, failed 1.
+2026-01-19 06:40:03,937 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:40:03,937 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:40:03,942 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:40:03,943 - INFO - [WARN] No filter specified. Deleting all 8 items.
+2026-01-19 06:40:03,948 - INFO -   [DELETED] Item: LG_TV0_Toast
+2026-01-19 06:40:03,960 - INFO -   [DELETED] Item: Sonos_Controller
+2026-01-19 06:40:03,964 - INFO -   [DELETED] Item: PV_CurrentPower
+2026-01-19 06:40:03,967 - INFO -   [DELETED] Item: D
+2026-01-19 06:40:03,970 - INFO -   [DELETED] Item: Lights
+2026-01-19 06:40:03,973 - INFO -   [DELETED] Item: PV_CurrentStatus
+2026-01-19 06:40:03,976 - INFO -   [DELETED] Item: ZWaveNode2ZMNHDAFlushDimmer_Dimmer
+2026-01-19 06:40:03,979 - INFO -   [DELETED] Item: ZWaveNode3ZMNHDAFlushDimmer_Dimmer
+2026-01-19 06:40:03,980 - INFO - Deleted 8 items, failed 0.
+2026-01-19 06:40:03,980 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:40:03,982 - INFO - 
+--- Creating 16 Items ---
+2026-01-19 06:40:03,996 - INFO - [API] Created new item: sw_CivilDawn
+2026-01-19 06:40:03,997 - INFO - [ITEM] Created: sw_CivilDawn (Switch) - Successfully created item
+2026-01-19 06:40:04,003 - INFO - [API] Created new item: dm_KitchenCabinet
+2026-01-19 06:40:04,009 - INFO - [ITEM] Created: dm_KitchenCabinet (Number) - Successfully created item
+2026-01-19 06:40:04,013 - INFO - [API] Created new item: dm_FamilyRoomLamp
+2026-01-19 06:40:04,014 - INFO - [ITEM] Created: dm_FamilyRoomLamp (Number) - Successfully created item
+2026-01-19 06:40:04,020 - INFO - [API] Created new item: HVAC2_CoolSetPoint
+2026-01-19 06:40:04,022 - INFO - [ITEM] Created: HVAC2_CoolSetPoint (Number) - Successfully created item
+2026-01-19 06:40:04,026 - INFO - [API] Created new item: HVAC1_HeatSetPoint
+2026-01-19 06:40:04,027 - INFO - [ITEM] Created: HVAC1_HeatSetPoint (Number) - Successfully created item
+2026-01-19 06:40:04,032 - INFO - [API] Created new item: sw_BackPorchLight
+2026-01-19 06:40:04,032 - INFO - [ITEM] Created: sw_BackPorchLight (Switch) - Successfully created item
+2026-01-19 06:40:04,038 - INFO - [API] Created new item: sw_WorkDay
+2026-01-19 06:40:04,038 - INFO - [ITEM] Created: sw_WorkDay (Number) - Successfully created item
+2026-01-19 06:40:04,042 - INFO - [API] Created new item: sw_PreSunset
+2026-01-19 06:40:04,043 - INFO - [ITEM] Created: sw_PreSunset (Switch) - Successfully created item
+2026-01-19 06:40:04,048 - INFO - [API] Created new item: sw_Sunrise
+2026-01-19 06:40:04,052 - INFO - [ITEM] Created: sw_Sunrise (Switch) - Successfully created item
+2026-01-19 06:40:04,057 - INFO - [API] Created new item: sw_BedroomVent
+2026-01-19 06:40:04,059 - INFO - [ITEM] Created: sw_BedroomVent (Switch) - Successfully created item
+2026-01-19 06:40:04,065 - INFO - [API] Created new item: wx_Temperature
+2026-01-19 06:40:04,066 - INFO - [ITEM] Created: wx_Temperature (Number) - Successfully created item
+2026-01-19 06:40:04,070 - INFO - [API] Created new item: HVAC1_CoolSetPoint
+2026-01-19 06:40:04,073 - INFO - [ITEM] Created: HVAC1_CoolSetPoint (Number) - Successfully created item
+2026-01-19 06:40:04,078 - INFO - [API] Created new item: sw_FrontPorchLight
+2026-01-19 06:40:04,081 - INFO - [ITEM] Created: sw_FrontPorchLight (Switch) - Successfully created item
+2026-01-19 06:40:04,087 - INFO - [API] Created new item: dm_MasterBedroomLamp
+2026-01-19 06:40:04,087 - INFO - [ITEM] Created: dm_MasterBedroomLamp (Number) - Successfully created item
+2026-01-19 06:40:04,091 - INFO - [API] Created new item: sw_Vacation
+2026-01-19 06:40:04,091 - INFO - [ITEM] Created: sw_Vacation (Number) - Successfully created item
+2026-01-19 06:40:04,094 - ERROR - [ERROR] ItemCreation in create_item_from_builder for sw_WFH: Failed to create/update {'type': 'Number', 'name': 'sw_WFH', 'label': 'Virtual: sw WFH', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,094 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:40:04,095 - INFO - No bindings found in rules dataset
+2026-01-19 06:40:04,096 - INFO - 
+--- Creating 32 Rules ---
+2026-01-19 06:40:04,098 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Vacation_On_1: Failed to create/update {'uid': 'climate_Vacation_On_1', 'name': 'Vacation On', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(HVAC1_HeatSetPoint, 62)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Vacation On', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,100 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Vacation_Off_2: Failed to create/update {'uid': 'climate_Vacation_Off_2', 'name': 'Vacation Off', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(HVAC1_HeatSetPoint, 68)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Vacation Off', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,104 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_WFH_On_3: Failed to create/update {'uid': 'climate_WFH_On_3', 'name': 'WFH On', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item sw_WFH received update ON', 'configuration': {'itemName': 'sw_WFH'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'sw_WorkDay.state == ON', 'configuration': {'itemName': 'sw_WorkDay', 'state': 'ON', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(sw_WorkDay.state == ON) {\nsendCommand(HVAC1_HeatSetPoint, 68)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: WFH On', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,108 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Downstairs_HVAC__Before_Work_4: Failed to create/update {'uid': 'climate_Downstairs_HVAC__Before_Work_4', 'name': 'Downstairs HVAC - Before Work', 'triggers': [], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'sw_Vacation.state == OFF', 'configuration': {'itemName': 'sw_Vacation', 'state': 'OFF', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(sw_Vacation.state == OFF) {\nsendCommand(HVAC1_HeatSetPoint, 68)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Downstairs HVAC - Before Work', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,119 - INFO -   [API] Created new rule: climate_Downstairs_HVAC__Before_Work_on_Workout_Mornings_5
+2026-01-19 06:40:04,120 - INFO - [RULE] Created: climate_Downstairs_HVAC__Before_Work_on_Workout_Mornings_5 (Downstairs HVAC - Before Work on Workout Mornings) - Successfully created rule
+2026-01-19 06:40:04,124 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Downstairs_HVAC__During_Work_6: Failed to create/update {'uid': 'climate_Downstairs_HVAC__During_Work_6', 'name': 'Downstairs HVAC - During Work', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(sw_BedroomVent, OFF)\nsendCommand(sw_WorkDay, ON)\nif(sw_WFH.state == OFF) {\nsendCommand(HVAC1_HeatSetPoint, 62)\nsendCommand(HVAC1_CoolSetPoint, 78)\nsendCommand(HVAC2_CoolSetPoint, 82)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Downstairs HVAC - During Work', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,127 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Upstairs_HVAC__Afternoon_Checkpoint_1_7: Failed to create/update {'uid': 'climate_Upstairs_HVAC__Afternoon_Checkpoint_1_7', 'name': 'Upstairs HVAC - Afternoon Checkpoint 1', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(wx_Temperature.state > 80.0) {\nsendCommand(sw_BedroomVent, ON)\n}\nif(wx_Temperature.state < 50.0) {\nsendCommand(sw_BedroomVent, ON)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Upstairs HVAC - Afternoon Checkpoint 1', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,131 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_HVAC__Afternoon_Checkpoint_1_8: Failed to create/update {'uid': 'climate_HVAC__Afternoon_Checkpoint_1_8', 'name': 'HVAC - Afternoon Checkpoint 1', 'triggers': [], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'sw_Vacation.state == OFF', 'configuration': {'itemName': 'sw_Vacation', 'state': 'OFF', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(sw_Vacation.state == OFF) {\nif(wx_Temperature.state < 30.0) {\nif(HVAC1_HeatSetPoint.state < 66) {\nsendCommand(HVAC1_HeatSetPoint, 66)\n}\n}\nif(wx_Temperature.state > 90.0) {\nif(HVAC2_CoolSetPoint.state > 80) {\nsendCommand(HVAC2_CoolSetPoint, 80)\n}\n}\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: HVAC - Afternoon Checkpoint 1', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,135 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Predawn_Bedroom_Vent_9: Failed to create/update {'uid': 'climate_Predawn_Bedroom_Vent_9', 'name': 'Pre-dawn Bedroom Vent', 'triggers': [], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'sw_Vacation.state == OFF', 'configuration': {'itemName': 'sw_Vacation', 'state': 'OFF', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(sw_Vacation.state == OFF) {\nif(wx_Temperature.state < 50) {\nsendCommand(sw_BedroomVent, ON)\n}\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Pre-dawn Bedroom Vent', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,142 - INFO -   [API] Created new rule: climate_Weekday_Morning_Vent_635_10
+2026-01-19 06:40:04,144 - INFO - [RULE] Created: climate_Weekday_Morning_Vent_635_10 (Weekday Morning Vent 6:35) - Successfully created rule
+2026-01-19 06:40:04,151 - INFO -   [API] Created new rule: climate_Downstairs_HVAC__Afternoon_Checkpoint_2_11
+2026-01-19 06:40:04,152 - INFO - [RULE] Created: climate_Downstairs_HVAC__Afternoon_Checkpoint_2_11 (Downstairs HVAC - Afternoon Checkpoint 2) - Successfully created rule
+2026-01-19 06:40:04,157 - INFO -   [API] Created new rule: climate_Downstairs_HVAC__Home_From_Work_12
+2026-01-19 06:40:04,157 - INFO - [RULE] Created: climate_Downstairs_HVAC__Home_From_Work_12 (Downstairs HVAC - Home From Work) - Successfully created rule
+2026-01-19 06:40:04,162 - INFO -   [API] Created new rule: climate_HVAC_715pm_13
+2026-01-19 06:40:04,163 - INFO - [RULE] Created: climate_HVAC_715pm_13 (HVAC 7:15pm) - Successfully created rule
+2026-01-19 06:40:04,167 - INFO -   [API] Created new rule: climate_PreBedtime_14
+2026-01-19 06:40:04,168 - INFO - [RULE] Created: climate_PreBedtime_14 (Pre-Bedtime) - Successfully created rule
+2026-01-19 06:40:04,170 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Downstairs_HVAC__Bedtime_15: Failed to create/update {'uid': 'climate_Downstairs_HVAC__Bedtime_15', 'name': 'Downstairs HVAC - Bedtime', 'triggers': [], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'sw_Vacation.state == OFF', 'configuration': {'itemName': 'sw_Vacation', 'state': 'OFF', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(sw_Vacation.state == OFF) {\nsendCommand(HVAC1_HeatSetPoint, 65)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Downstairs HVAC - Bedtime', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,176 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Downstairs_HVAC__Night_Check_16: Failed to create/update {'uid': 'climate_Downstairs_HVAC__Night_Check_16', 'name': 'Downstairs HVAC - Night Check', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(wx_Temperature.state < 70.0) {\nif(HVAC1_CoolSetPoint < 76) {\nsendCommand(HVAC1_CoolSetPoint, 76)\n}\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Downstairs HVAC - Night Check', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,180 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for climate_Downstairs_HVAC__Weekend_17: Failed to create/update {'uid': 'climate_Downstairs_HVAC__Weekend_17', 'name': 'Downstairs HVAC - Weekend', 'triggers': [], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'sw_Vacation.state == OFF', 'configuration': {'itemName': 'sw_Vacation', 'state': 'OFF', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(sw_Vacation.state == OFF) {\nsendCommand(HVAC1_HeatSetPoint, 68)\n}\nelse {\nsendCommand(HVAC1_HeatSetPoint, 62)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Downstairs HVAC - Weekend', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,185 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for lights_Sunset_Lights_1: Failed to create/update {'uid': 'lights_Sunset_Lights_1', 'name': 'Sunset Lights', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item sw_PreSunset received update ON', 'configuration': {'itemName': 'sw_PreSunset'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(sw_FrontPorchLight, ON)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Sunset Lights', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,194 - INFO -   [API] Created new rule: lights_PreSunrise_Lights_2
+2026-01-19 06:40:04,195 - INFO - [RULE] Created: lights_PreSunrise_Lights_2 (Pre-Sunrise Lights) - Successfully created rule
+2026-01-19 06:40:04,203 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for lights_Sunrise_Lights_3: Failed to create/update {'uid': 'lights_Sunrise_Lights_3', 'name': 'Sunrise Lights', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item sw_Sunrise received update ON', 'configuration': {'itemName': 'sw_Sunrise'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(sw_FrontPorchLight, OFF)\nsendCommand(sw_BackPorchLight, OFF)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Sunrise Lights', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,215 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for lights_Night_Lights__Weekday_4: Failed to create/update {'uid': 'lights_Night_Lights__Weekday_4', 'name': 'Night Lights - Weekday', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(sw_FrontPorchLight, OFF)\nsendCommand(sw_BackPorchLight, OFF)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Night Lights - Weekday', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,220 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for lights_Early_Workout_Lights_531_5: Failed to create/update {'uid': 'lights_Early_Workout_Lights_531_5', 'name': 'Early Workout Lights 5:31', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(dm_FamilyRoomLamp, 5)\nsendCommand(dm_KitchenCabinet, 14)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Early Workout Lights 5:31', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,231 - INFO -   [API] Created new rule: lights_Early_Workout_Lights_535_6
+2026-01-19 06:40:04,233 - INFO - [RULE] Created: lights_Early_Workout_Lights_535_6 (Early Workout Lights 5:35) - Successfully created rule
+2026-01-19 06:40:04,238 - INFO -   [API] Created new rule: lights_Wake_Up_Lights_625_Weekday_7
+2026-01-19 06:40:04,242 - INFO - [RULE] Created: lights_Wake_Up_Lights_625_Weekday_7 (Wake Up Lights 6:25 Weekday) - Successfully created rule
+2026-01-19 06:40:04,248 - INFO -   [API] Created new rule: lights_Wake_Up_Lights_630_Weekday_8
+2026-01-19 06:40:04,255 - INFO - [RULE] Created: lights_Wake_Up_Lights_630_Weekday_8 (Wake Up Lights 6:30 Weekday) - Successfully created rule
+2026-01-19 06:40:04,262 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for lights_Wake_Up_Lights_635_Weekday_9: Failed to create/update {'uid': 'lights_Wake_Up_Lights_635_Weekday_9', 'name': 'Wake Up Lights 6:35 Weekday', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(dm_MasterBedroomLamp.state > 0) {\nif(dm_MasterBedroomLamp.state < 20) {\nsendCommand(dm_MasterBedroomLamp, 20)\n}\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Wake Up Lights 6:35 Weekday', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,268 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for lights_Wake_Up_Lights_640_Weekday_10: Failed to create/update {'uid': 'lights_Wake_Up_Lights_640_Weekday_10', 'name': 'Wake Up Lights 6:40 Weekday', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'if(dm_MasterBedroomLamp.state > 0) {\nsendCommand(dm_MasterBedroomLamp, 100)\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Wake Up Lights 6:40 Weekday', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:40:04,272 - INFO -   [API] Created new rule: lights_Wake_Up_Lights_650_Weekday_11
+2026-01-19 06:40:04,273 - INFO - [RULE] Created: lights_Wake_Up_Lights_650_Weekday_11 (Wake Up Lights 6:50 Weekday) - Successfully created rule
+2026-01-19 06:40:04,279 - INFO -   [API] Created new rule: lights_Workday_Morning_Light_Check_12
+2026-01-19 06:40:04,280 - INFO - [RULE] Created: lights_Workday_Morning_Light_Check_12 (Workday Morning Light Check) - Successfully created rule
+2026-01-19 06:40:04,285 - INFO -   [API] Created new rule: lights_Early_Evening_13
+2026-01-19 06:40:04,286 - INFO - [RULE] Created: lights_Early_Evening_13 (Early Evening) - Successfully created rule
+2026-01-19 06:40:04,289 - INFO -   [API] Created new rule: lights_Mid_Evening_14
+2026-01-19 06:40:04,291 - INFO - [RULE] Created: lights_Mid_Evening_14 (Mid Evening) - Successfully created rule
+2026-01-19 06:40:04,295 - INFO -   [API] Created new rule: lights_Kid_Bedtime_15
+2026-01-19 06:40:04,296 - INFO - [RULE] Created: lights_Kid_Bedtime_15 (Kid Bedtime) - Successfully created rule
+2026-01-19 06:40:04,296 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:40:04,296 - INFO - Execution completed at 2026-01-19 06:40:04.296718
+2026-01-19 06:40:04,296 - INFO - Total duration: 12.63 seconds
+2026-01-19 06:40:04,297 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:40:04,298 - INFO - Items Created: 15
+2026-01-19 06:40:04,298 - INFO - Items Updated: 0
+2026-01-19 06:40:04,298 - INFO - Rules Created: 15
+2026-01-19 06:40:04,298 - INFO - Rules Skipped: 0
+2026-01-19 06:40:04,298 - INFO - Bindings Installed: 0
+2026-01-19 06:40:04,298 - INFO - Bindings Failed: 0
+2026-01-19 06:40:04,298 - INFO - Bindings Not Installable: 0
+2026-01-19 06:40:04,298 - INFO - Errors: 19
+2026-01-19 06:40:04,299 - INFO - Success Rate: 36.67%
+2026-01-19 06:40:04,299 - INFO - 
+All logs saved to: shared_data/20260119_063951_regex_openhab-config-master-28
+2026-01-19 06:40:04,300 - INFO - Created completion marker: shared_data/20260119_063951_regex_openhab-config-master-28/complete.txt

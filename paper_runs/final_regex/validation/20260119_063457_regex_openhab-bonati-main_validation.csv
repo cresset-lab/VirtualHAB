@@ -1,0 +1,36 @@
+SUMMARY
+App Name,openhab-bonati-main
+Experiment Mode,regex
+Execution Folder,20260119_063457_regex_openhab-bonati-main
+Total Expected,3
+Total Created,13
+Correctly Created,1
+Misconfigured,2
+Missing,0
+Extra,10
+Accuracy (%),33.33
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+S0_Temperature,Number:Temperature,Temperature [%.1f %unit%]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Settings_FanMinOnTime,Number,Switch,Type mismatch
+Settings_HvacMode,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+UserClimateRef,Switch,Created
+alerts,Number,Created
+GetClimates,Switch,Created
+UserHeat,Number,Created
+UserCool,Number,Created
+GetEvents,Switch,Created
+SetTemperatureHold,Switch,Created
+GetAlerts,Switch,Created
+AcknowledgeAlert,Switch,Created
+SendMessage,Switch,Created

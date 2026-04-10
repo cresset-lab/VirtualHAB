@@ -1,0 +1,81 @@
+2026-01-19 06:28:47,172 - INFO - Execution started at 2026-01-19 06:28:47.172603
+2026-01-19 06:28:47,175 - INFO - Output directory: shared_data/20260119_062847_regex_my-openHAB-config-master_2
+2026-01-19 06:28:47,176 - INFO - Output directory: shared_data/20260119_062847_regex_my-openHAB-config-master_2
+2026-01-19 06:28:47,176 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:28:47,177 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:28:47,180 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:50,182 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:53,258 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:56,324 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:28:59,357 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:02,379 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:05,384 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:08,392 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:11,406 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:14,444 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:17,466 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:20,481 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:23,501 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:26,523 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:29,540 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:32,553 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:35,563 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:38,580 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:41,598 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:44,612 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:47,617 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-19 06:29:47,618 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:29:47,618 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:29:47,618 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:29:47,618 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:29:47,650 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:29:47,650 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:29:47,659 - INFO -   [DELETED] Rule: mb-connect_Call_mbconnect_python_script_with_data_arg_1
+2026-01-19 06:29:47,664 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:29:47,664 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:29:47,665 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:29:47,665 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:29:47,667 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:29:47,668 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-19 06:29:47,668 - INFO - No items to delete.
+2026-01-19 06:29:47,668 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:29:47,669 - INFO - 
+--- Creating 1 Items ---
+2026-01-19 06:29:47,692 - INFO - [API] Created new item: MarksLampe2
+2026-01-19 06:29:47,692 - INFO - [ITEM] Created: MarksLampe2 (Switch) - Successfully created item
+2026-01-19 06:29:47,692 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:29:47,693 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:29:47,693 - INFO -   - telegram: Telegram actions (in 1 file(s))
+2026-01-19 06:29:47,693 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:29:47,698 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 06:29:47,698 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 06:29:47,698 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 06:29:47,699 - INFO - 
+--- Creating 1 Rules ---
+2026-01-19 06:29:47,705 - INFO -   [API] Created new rule: telegram_Send_telegram_with_Fixed_Message_1
+2026-01-19 06:29:47,706 - INFO - [RULE] Created: telegram_Send_telegram_with_Fixed_Message_1 (Send telegram with Fixed Message) - Successfully created rule
+2026-01-19 06:29:47,706 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:29:47,706 - INFO - Execution completed at 2026-01-19 06:29:47.706438
+2026-01-19 06:29:47,706 - INFO - Total duration: 60.53 seconds
+2026-01-19 06:29:47,706 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:29:47,706 - INFO - Items Created: 1
+2026-01-19 06:29:47,706 - INFO - Items Updated: 0
+2026-01-19 06:29:47,707 - INFO - Rules Created: 1
+2026-01-19 06:29:47,707 - INFO - Rules Skipped: 0
+2026-01-19 06:29:47,707 - INFO - Bindings Installed: 1
+2026-01-19 06:29:47,707 - INFO - Bindings Failed: 0
+2026-01-19 06:29:47,707 - INFO - Bindings Not Installable: 0
+2026-01-19 06:29:47,707 - INFO - Errors: 2
+2026-01-19 06:29:47,707 - INFO - Success Rate: 33.33%
+2026-01-19 06:29:47,707 - INFO - 
+All logs saved to: shared_data/20260119_062847_regex_my-openHAB-config-master_2
+2026-01-19 06:29:47,707 - INFO - Created completion marker: shared_data/20260119_062847_regex_my-openHAB-config-master_2/complete.txt

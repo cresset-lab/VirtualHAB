@@ -1,0 +1,19 @@
+import org.eclipse.smarthome.core.library.types.DateTimeType
+
+rule "Flood Sensor Kitchen Alarm"
+when
+    Item Flood_Kitchen_Alert changed to ON
+then
+    Flood_Kitchen_LastAlert.postUpdate("2011-01-09")
+    sendBroadcastNotification("Wassermelder Küche meldet ALARM!!")
+
+    createTimer(now.plusSeconds(2200))
+    if (Flood_Kitchen_Alert.state == ON) {
+            sendBroadcastNotification("Wassermelder Küche meldet ALARM #2 !!")
+            createTimer(now.plusSeconds(3200))
+            if (Flood_Kitchen_Alert.state == ON) {
+                        sendBroadcastNotification("Wassermelder Küche meldet ALARM #3 !!")
+                }
+        }
+end
+

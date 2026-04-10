@@ -1,0 +1,132 @@
+SUMMARY
+App Name,openhab-config-master_15
+Experiment Mode,regex
+Execution Folder,20260119_064155_regex_openhab-config-master_15
+Total Expected,12
+Total Created,109
+Correctly Created,5
+Misconfigured,7
+Missing,0
+Extra,97
+Accuracy (%),41.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Wallplug_GF_LivingRoomAudio_wallplug,Switch,Living room audio wallplug state is [%s]
+Sensor_GF_Bedroom_Window2_sensor,Contact,Bedroom window 2 sensor state is [%s]
+LivingRoomAudio_receiver_visibility,Switch,Receiver visibility
+Sensor_GF_Bedroom_Window1_sensor,Contact,Bedroom window 1 sensor state is [%s]
+Sensor_GF_LivingRoomWall_sensorBinary,Switch,Living room Binary Sensor state is [%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+LivingRoomAudio_squeeze_control,Number,Switch,Type mismatch
+LightSensor_GF_Bedroom_SqueezeboxRadio_ValueString,String,Switch,Type mismatch
+LivingRoomAudio_receiver_control,Number,Switch,Type mismatch
+LightSensor_FF_Kid1Room_SqueezeboxRadio_ValueString,String,Switch,Type mismatch
+LivingRoomAudio_chromecast_control,Number,Switch,Type mismatch
+LivingRoomAudio_receiver_volume,Number,Dimmer,Type mismatch
+LivingRoom_WallLights_AutoOff_control,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+triggeringItem,Number,Created
+Network_GF_LivingRoomAudio_Wallplug,Number,Created
+AutoOffStatusItem,Switch,Created
+MotionTriggerStatusItem,Switch,Created
+LaundryRoom_MainLights_AutoOff_setTime,Number,Created
+Wallswitch_GF_ComputerRoom_scene,Switch,Created
+minuteItem,Number,Created
+itemChanged,Number,Created
+VolumeItem,Number,Created
+EnergyMonitor_Household_Efergy_ValueString,Switch,Created
+MotionTriggerStartitem,Switch,Created
+ReceiverWallplugItem,Switch,Created
+ItemChanged,Switch,Created
+Kid1Room_Lights_MotionTrigger_control,Switch,Created
+Sensor_CL_LaundryRoom_sensorLuminance,Switch,Created
+Cloud_Scene_GF_ComputerRoom_computer,Switch,Created
+Window2SensorItem,Switch,Created
+AutoOffControlItem,Number,Created
+Window1SensorItem,Switch,Created
+Kid1Room_Lights_MotionTrigger_startHour,Switch,Created
+LaudryRoom_WashingMachine_RunningState,Switch,Created
+ControlItem,Number,Created
+val,Switch,Created
+CoffeeStatusItem,Switch,Created
+LaudryRoom_TumbleDryer_RunningState,Switch,Created
+MachineStateItem,Switch,Created
+ScheduleStatusItem,Switch,Created
+CoffeeSwitch,Number,Created
+device,Number,Created
+CoffeeTimer_wallplug,Switch,Created
+hourItem,Number,Created
+CoffeeTimer_scheduleMinute,Switch,Created
+Wallplug_CL_LaundryRoom_WashingMachine_SensorPower,Switch,Created
+LaundryRoom_MainLights_AutoOff_control,Switch,Created
+Sensor_FF_Kid1Room_SensorBinary,Switch,Created
+TvBacklightDimUpTriggerItem,Switch,Created
+PanelOvenControlItem,Switch,Created
+ScheduleHourItem,Number,Created
+Chromecast_GF_LivingRoom_volume,Dimmer,Created
+CoffeeTimer_scheduleHour,Switch,Created
+LightBrightnessItem,Dimmer,Created
+CoffeeControlItem,Number,Created
+ComputerRoom_TvBacklight_DimDown_trigger,Dimmer,Created
+StringReadValue,Number,Created
+StringExitValue,Number,Created
+IrBlasterItem,Switch,Created
+Cloud_Scene_GF_ComputerRoom_allOff,Switch,Created
+LaundryRoom_MainLights_MotionTrigger_control,Switch,Created
+MotionTriggerEnditem,Switch,Created
+RoofLightDimmer,Dimmer,Created
+statusNumberItem,Switch,Created
+NumberItemToUpdate,Switch,Created
+CoffeeTimeLeftItem,Switch,Created
+CoffeeTimer_control,Switch,Created
+MainSwitch,Switch,Created
+ComputerRoom_IrBlaster_TV_control,Switch,Created
+CoffeeSetTimeItem,Number,Created
+ScheduleMinuteItem,Number,Created
+DateTimeRecordValidReadout,String,Created
+dimDownItem,Switch,Created
+CoffeeTimer_setTime,Switch,Created
+statusTextItem,Switch,Created
+LastValidReadoutItem,Number,Created
+StringItem,Number,Created
+dimmerItem,Dimmer,Created
+LastNotifiedItem,String,Created
+Network_GF_LivingRoom_IrBlaster,Number,Created
+Kid1Room_Lights_AutoOff_control,Switch,Created
+DateTimeItemToUpdate,String,Created
+switchToOperate,Number,Created
+Wallplug_CL_LaudryRoom_TumbleDryer_SensorPower,Switch,Created
+CoffeeTimer_scheduleEnable,Number,Created
+NumberItem,String,Created
+dimUpItem,Switch,Created
+s,Number,Created
+Network_GF_ComputerRoom_TV,Switch,Created
+AutoOffTimeItem,Number,Created
+WallLightsGroup,Switch,Created
+ComputerRoom_IrBlaster_scenes_control,Switch,Created
+ScheduleEnableItem,Number,Created
+Kid1Room_Lights_MotionTrigger_endHour,Switch,Created
+TvBacklightDimDownTriggerItem,Switch,Created
+MotionTriggerItem,Switch,Created
+Squeeze_GF_LivingRoom_Mute,Number,Created
+MotionTriggerSensorItem,Switch,Created
+Kid1Room_Lights_AutoOff_setTime,Switch,Created
+Squeeze_GF_LivingRoom_Volume,Dimmer,Created
+MotionTriggerControlItem,Switch,Created
+itemCommanded,Switch,Created
+AudioControlItem,Switch,Created
+as,Switch,Created
+itemUpdated,Number,Created
+Sensor_CL_LaundryRoom_sensorLuminance_LastReadout,String,Created
+Cloud_Scene_GF_ComputerRoom_chromecast,Switch,Created
+AutoOffSetTimeItem,Number,Created
+ComputerRoom_IrBlaster_Audio_control,Switch,Created
+ComputerRoom_TvBacklight_DimUp_trigger,Dimmer,Created

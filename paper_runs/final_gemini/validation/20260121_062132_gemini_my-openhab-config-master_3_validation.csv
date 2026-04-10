@@ -1,0 +1,54 @@
+SUMMARY
+App Name,my-openhab-config-master_3
+Experiment Mode,gemini
+Execution Folder,20260121_062132_gemini_my-openhab-config-master_3
+Total Expected,17
+Total Created,31
+Correctly Created,17
+Misconfigured,0
+Missing,0
+Extra,14
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+sw_toilet_fan_trigger_by,String,Toilet Fan Trigger By
+m_living_tv_off,Switch,Macro: Living TV Off
+sw_toilet_heater_trigger_by,String,Toilet Heater Trigger By
+m_all_off,Switch,Macro: All Off
+light_toilet_countdown,Switch,Toilet Light Countdown
+v_away,Switch,Away Home
+sw_toilet_fan_countdown,Switch,Toilet Fan Off Countdown
+m_living_ac_off,Switch,Macro: Living AC Off
+light_corridor_countdown,Switch,Corridor Light Countdown
+sw_toilet_fan_on_countdown,Switch,Toilet Fan On Countdown
+sw_toilet_heater_countdown,Switch,Toilet Heater Countdown
+m_public_off,Switch,Macro: Public Off
+sw_toilet_warmer_trigger_by,String,Toilet Warmer Trigger By
+light_corridor_trigger_by,String,Corridor Light Trigger By
+v_sunup,Switch,Sun is up
+sw_toilet_warmer_countdown,Switch,Toilet Warmer Countdown
+light_toilet_trigger_by,String,Toilet Light Trigger By
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+g_all,Group,Created
+sw_disable_automation,Switch,Updated
+g_pub,Group,Created
+sw_toilet_warmer,Switch,Created
+light_toilet,Switch,Created
+g_room1,Group,Created
+g_master,Group,Created
+motion_shower,Switch,Created
+sw_toilet_heater,Switch,Created
+motion_toilet,Switch,Created
+motion_corridor,Switch,Created
+light_corridor,Switch,Created
+g_room2,Group,Created
+sw_toilet_fan,Switch,Updated

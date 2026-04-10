@@ -1,0 +1,246 @@
+2026-01-21 06:15:48,310 - INFO - Execution started at 2026-01-21 06:15:48.310095
+2026-01-21 06:15:48,310 - INFO - Output directory: shared_data/20260121_061548_gemini_glommensgate
+2026-01-21 06:15:48,310 - INFO - Output directory: shared_data/20260121_061548_gemini_glommensgate
+2026-01-21 06:15:48,310 - INFO - === Experiment Configuration ===
+2026-01-21 06:15:48,310 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:15:48,310 - INFO - USE_GEMINI: True
+2026-01-21 06:15:48,310 - INFO - ================================
+2026-01-21 06:15:48,310 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:15:48,311 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:15:48,313 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:15:51,317 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:15:54,373 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:15:57,420 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:16:00,523 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:16:00,525 - INFO - Fetched - 50 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:16:00,529 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:16:00,531 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:16:00,532 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:16:00,535 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:16:00,560 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:16:00,563 - INFO - [WARN] No filter specified. Deleting all 13 rules.
+2026-01-21 06:16:00,572 - INFO -   [DELETED] Rule: astro_astro_event_2
+2026-01-21 06:16:00,585 - INFO -   [DELETED] Rule: weather_daemon_3
+2026-01-21 06:16:00,623 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:16:00,631 - INFO -   [DELETED] Rule: weather_Lawn_irrigation_1
+2026-01-21 06:16:00,644 - INFO -   [DELETED] Rule: weather_SysStart_4
+2026-01-21 06:16:00,651 - INFO -   [DELETED] Rule: proc_WAN_Address_change_4
+2026-01-21 06:16:00,657 - INFO -   [DELETED] Rule: bat_CHECK_batteries_2
+2026-01-21 06:16:00,667 - INFO -   [DELETED] Rule: proc_Irrigation_ON_2
+2026-01-21 06:16:00,672 - INFO -   [DELETED] Rule: bat_battery_change_1
+2026-01-21 06:16:00,677 - INFO -   [DELETED] Rule: astro_noon_1
+2026-01-21 06:16:00,682 - INFO -   [DELETED] Rule: weather_Depressure_2
+2026-01-21 06:16:00,688 - INFO -   [DELETED] Rule: proc_Irrigation_OFF_3
+2026-01-21 06:16:00,694 - INFO -   [DELETED] Rule: proc_Update_Water_Level_Switch_1
+2026-01-21 06:16:00,696 - INFO - Deleted 12 rules, failed 1.
+2026-01-21 06:16:00,696 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:16:00,696 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:16:00,712 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:16:00,713 - INFO - [WARN] No filter specified. Deleting all 50 items.
+2026-01-21 06:16:00,722 - INFO -   [DELETED] Item: MoonRise
+2026-01-21 06:16:00,729 - INFO -   [DELETED] Item: MANUAL_IRRIGATION_TIME
+2026-01-21 06:16:00,735 - INFO -   [DELETED] Item: water_on_off
+2026-01-21 06:16:00,738 - INFO -   [DELETED] Item: LAWN_IRRIGATION_TIME
+2026-01-21 06:16:00,741 - INFO -   [DELETED] Item: LocalCurrentCloudiness
+2026-01-21 06:16:00,745 - INFO -   [DELETED] Item: RainAverage
+2026-01-21 06:16:00,752 - INFO -   [DELETED] Item: Sunset_Time
+2026-01-21 06:16:00,761 - INFO -   [DELETED] Item: isRaining_out
+2026-01-21 06:16:00,771 - INFO -   [DELETED] Item: SystemStatusText
+2026-01-21 06:16:00,783 - INFO -   [DELETED] Item: Display_level_out
+2026-01-21 06:16:00,791 - INFO -   [DELETED] Item: Valve_Switch
+2026-01-21 06:16:00,804 - INFO -   [DELETED] Item: MoonPhase
+2026-01-21 06:16:00,813 - INFO -   [DELETED] Item: Hum_Solar1
+2026-01-21 06:16:00,819 - INFO -   [DELETED] Item: LastEvent
+2026-01-21 06:16:00,824 - INFO -   [DELETED] Item: SunCulm1
+2026-01-21 06:16:00,829 - INFO -   [DELETED] Item: Irr_Switch
+2026-01-21 06:16:00,838 - INFO -   [DELETED] Item: LawnIrrigationInterVal
+2026-01-21 06:16:00,843 - INFO -   [DELETED] Item: wanAddress
+2026-01-21 06:16:00,849 - INFO -   [DELETED] Item: Level_out
+2026-01-21 06:16:00,855 - ERROR - [ERROR] DeleteItem in delete_all_items for LawnIrrigationTimeLeft: Status code: 404
+2026-01-21 06:16:00,858 - ERROR - [ERROR] DeleteItem in delete_all_items for ForecastRainVolumesGroup: Status code: 404
+2026-01-21 06:16:00,865 - ERROR - [ERROR] DeleteItem in delete_all_items for MoonDistance: Status code: 404
+2026-01-21 06:16:00,870 - ERROR - [ERROR] DeleteItem in delete_all_items for irr_on_off: Status code: 404
+2026-01-21 06:16:00,874 - ERROR - [ERROR] DeleteItem in delete_all_items for Sunrise_Time: Status code: 404
+2026-01-21 06:16:00,879 - ERROR - [ERROR] DeleteItem in delete_all_items for SoilHumTreshold: Status code: 404
+2026-01-21 06:16:00,883 - ERROR - [ERROR] DeleteItem in delete_all_items for NoIrrigationPreset: Status code: 404
+2026-01-21 06:16:00,888 - ERROR - [ERROR] DeleteItem in delete_all_items for IgnoreWeatherSwitch: Status code: 404
+2026-01-21 06:16:00,892 - ERROR - [ERROR] DeleteItem in delete_all_items for InitSwitch: Status code: 404
+2026-01-21 06:16:00,897 - ERROR - [ERROR] DeleteItem in delete_all_items for Irrigating: Status code: 404
+2026-01-21 06:16:00,903 - ERROR - [ERROR] DeleteItem in delete_all_items for gBatteriesMin: Status code: 404
+2026-01-21 06:16:00,907 - ERROR - [ERROR] DeleteItem in delete_all_items for FillTimerActive: Status code: 404
+2026-01-21 06:16:00,915 - INFO -   [DELETED] Item: Set_alive
+2026-01-21 06:16:00,921 - INFO -   [DELETED] Item: SCRIPT_DIR
+2026-01-21 06:16:00,926 - INFO -   [DELETED] Item: Fill_Switch
+2026-01-21 06:16:00,933 - INFO -   [DELETED] Item: MoonSet
+2026-01-21 06:16:00,937 - INFO -   [DELETED] Item: SOIL_HUM_TRESHOLD
+2026-01-21 06:16:00,941 - ERROR - [ERROR] DeleteItem in delete_all_items for UpdateLevelSwitch: Status code: 404
+2026-01-21 06:16:00,943 - ERROR - [ERROR] DeleteItem in delete_all_items for GardencontrolPowerSupply: Status code: 404
+2026-01-21 06:16:00,949 - ERROR - [ERROR] DeleteItem in delete_all_items for StatusText: Status code: 404
+2026-01-21 06:16:00,957 - ERROR - [ERROR] DeleteItem in delete_all_items for gWeatherItems: Status code: 404
+2026-01-21 06:16:00,971 - INFO -   [DELETED] Item: TempAverage
+2026-01-21 06:16:00,976 - ERROR - [ERROR] DeleteItem in delete_all_items for DEPRESSURE_TIME: Status code: 404
+2026-01-21 06:16:00,982 - ERROR - [ERROR] DeleteItem in delete_all_items for LawnIrrigationSwitch: Status code: 404
+2026-01-21 06:16:00,986 - ERROR - [ERROR] DeleteItem in delete_all_items for gBatteries: Status code: 404
+2026-01-21 06:16:00,991 - ERROR - [ERROR] DeleteItem in delete_all_items for Elevation: Status code: 404
+2026-01-21 06:16:00,996 - ERROR - [ERROR] DeleteItem in delete_all_items for Azimuth: Status code: 404
+2026-01-21 06:16:01,001 - INFO -   [DELETED] Item: RainProb
+2026-01-21 06:16:01,005 - INFO -   [DELETED] Item: Temp_Solar1
+2026-01-21 06:16:01,009 - INFO -   [DELETED] Item: LocalCurrentRainVolume
+2026-01-21 06:16:01,014 - INFO -   [DELETED] Item: TestModeSwitch
+2026-01-21 06:16:01,015 - INFO - Deleted 29 items, failed 21.
+2026-01-21 06:16:01,015 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:16:01,018 - INFO - 
+--- Extracting Items from 5 Rule Files ---
+2026-01-21 06:16:01,019 - INFO - [Gemini Mode] Using Gemini API to extract items from 5 rule files
+2026-01-21 06:16:09,302 - INFO - [Extraction Complete] Found 36 items
+2026-01-21 06:16:09,303 - INFO - 
+--- Creating 36 Items ---
+2026-01-21 06:16:09,322 - INFO - [API] Created new item: garage_door_1
+2026-01-21 06:16:09,323 - INFO - [ITEM] Created: garage_door_1 (Switch) - Successfully created item
+2026-01-21 06:16:09,332 - INFO - [API] Created new item: garage_door_2
+2026-01-21 06:16:09,333 - INFO - [ITEM] Created: garage_door_2 (Switch) - Successfully created item
+2026-01-21 06:16:09,340 - INFO - [API] Created new item: message_received
+2026-01-21 06:16:09,345 - INFO - [ITEM] Created: message_received (Switch) - Successfully created item
+2026-01-21 06:16:09,351 - INFO - [API] Created new item: push_message_text
+2026-01-21 06:16:09,352 - INFO - [ITEM] Created: push_message_text (String) - Successfully created item
+2026-01-21 06:16:09,359 - INFO - [API] Created new item: Home
+2026-01-21 06:16:09,360 - INFO - [ITEM] Created: Home (Switch) - Successfully created item
+2026-01-21 06:16:09,366 - INFO - [API] Created new item: boss_lan
+2026-01-21 06:16:09,367 - INFO - [ITEM] Created: boss_lan (Switch) - Successfully created item
+2026-01-21 06:16:09,372 - INFO - [API] Created new item: nas_lan
+2026-01-21 06:16:09,373 - INFO - [ITEM] Created: nas_lan (Switch) - Successfully created item
+2026-01-21 06:16:09,379 - INFO - [API] Created new item: motion_detector
+2026-01-21 06:16:09,380 - INFO - [ITEM] Created: motion_detector (Switch) - Successfully created item
+2026-01-21 06:16:09,386 - INFO - [API] Updated existing item: Home
+2026-01-21 06:16:09,387 - INFO - [ITEM] Updated: Home (Switch) - Successfully updated item
+2026-01-21 06:16:09,391 - INFO - [API] Created new item: light
+2026-01-21 06:16:09,392 - INFO - [ITEM] Created: light (Switch) - Successfully created item
+2026-01-21 06:16:09,411 - INFO - [API] Created new item: Mobile_Stein_Wlan
+2026-01-21 06:16:09,412 - INFO - [ITEM] Created: Mobile_Stein_Wlan (Switch) - Successfully created item
+2026-01-21 06:16:09,419 - INFO - [API] Created new item: stein_home
+2026-01-21 06:16:09,423 - INFO - [ITEM] Created: stein_home (Switch) - Successfully created item
+2026-01-21 06:16:09,430 - INFO - [API] Created new item: Mobile_Anette_Wlan
+2026-01-21 06:16:09,431 - INFO - [ITEM] Created: Mobile_Anette_Wlan (Switch) - Successfully created item
+2026-01-21 06:16:09,439 - INFO - [API] Created new item: anette_home
+2026-01-21 06:16:09,440 - INFO - [ITEM] Created: anette_home (Switch) - Successfully created item
+2026-01-21 06:16:09,446 - INFO - [API] Updated existing item: Home
+2026-01-21 06:16:09,447 - INFO - [ITEM] Updated: Home (Switch) - Successfully updated item
+2026-01-21 06:16:09,454 - INFO - [API] Created new item: Heating
+2026-01-21 06:16:09,455 - INFO - [ITEM] Created: Heating (Switch) - Successfully created item
+2026-01-21 06:16:09,463 - INFO - [API] Created new item: kontor_panelovn
+2026-01-21 06:16:09,464 - INFO - [ITEM] Created: kontor_panelovn (Switch) - Successfully created item
+2026-01-21 06:16:09,471 - INFO - [API] Updated existing item: push_message_text
+2026-01-21 06:16:09,471 - INFO - [ITEM] Updated: push_message_text (String) - Successfully updated item
+2026-01-21 06:16:09,476 - INFO - [API] Created new item: OutdoorTemperature
+2026-01-21 06:16:09,476 - INFO - [ITEM] Created: OutdoorTemperature (Number) - Successfully created item
+2026-01-21 06:16:09,485 - INFO - [API] Created new item: stue_panelovn
+2026-01-21 06:16:09,485 - INFO - [ITEM] Created: stue_panelovn (Switch) - Successfully created item
+2026-01-21 06:16:09,493 - INFO - [API] Created new item: power_panelovn
+2026-01-21 06:16:09,493 - INFO - [ITEM] Created: power_panelovn (Number) - Successfully created item
+2026-01-21 06:16:09,500 - INFO - [API] Created new item: stue_vifteovn
+2026-01-21 06:16:09,501 - INFO - [ITEM] Created: stue_vifteovn (Switch) - Successfully created item
+2026-01-21 06:16:09,509 - INFO - [API] Created new item: stue_vifteovn_2
+2026-01-21 06:16:09,510 - INFO - [ITEM] Created: stue_vifteovn_2 (Switch) - Successfully created item
+2026-01-21 06:16:09,517 - INFO - [API] Created new item: left_double_switch
+2026-01-21 06:16:09,518 - INFO - [ITEM] Created: left_double_switch (Switch) - Successfully created item
+2026-01-21 06:16:09,525 - INFO - [API] Created new item: right_double_switch
+2026-01-21 06:16:09,526 - INFO - [ITEM] Created: right_double_switch (Switch) - Successfully created item
+2026-01-21 06:16:09,543 - INFO - [API] Updated existing item: push_message_text
+2026-01-21 06:16:09,544 - INFO - [ITEM] Updated: push_message_text (String) - Successfully updated item
+2026-01-21 06:16:09,556 - INFO - [API] Updated existing item: garage_door_1
+2026-01-21 06:16:09,557 - INFO - [ITEM] Updated: garage_door_1 (Rollershutter) - Successfully updated item
+2026-01-21 06:16:09,567 - INFO - [API] Updated existing item: garage_door_2
+2026-01-21 06:16:09,568 - INFO - [ITEM] Updated: garage_door_2 (Rollershutter) - Successfully updated item
+2026-01-21 06:16:09,578 - INFO - [API] Updated existing item: Heating
+2026-01-21 06:16:09,579 - INFO - [ITEM] Updated: Heating (Switch) - Successfully updated item
+2026-01-21 06:16:09,595 - INFO - [API] Updated existing item: kontor_panelovn
+2026-01-21 06:16:09,596 - INFO - [ITEM] Updated: kontor_panelovn (Switch) - Successfully updated item
+2026-01-21 06:16:09,605 - INFO - [API] Created new item: guest_home
+2026-01-21 06:16:09,606 - INFO - [ITEM] Created: guest_home (Switch) - Successfully created item
+2026-01-21 06:16:09,616 - INFO - [API] Updated existing item: Home
+2026-01-21 06:16:09,617 - INFO - [ITEM] Updated: Home (Switch) - Successfully updated item
+2026-01-21 06:16:09,623 - INFO - [API] Updated existing item: light
+2026-01-21 06:16:09,623 - INFO - [ITEM] Updated: light (Switch) - Successfully updated item
+2026-01-21 06:16:09,632 - INFO - [API] Updated existing item: OutdoorTemperature
+2026-01-21 06:16:09,633 - INFO - [ITEM] Updated: OutdoorTemperature (Number) - Successfully updated item
+2026-01-21 06:16:09,641 - INFO - [API] Created new item: router_wlan
+2026-01-21 06:16:09,641 - INFO - [ITEM] Created: router_wlan (Switch) - Successfully created item
+2026-01-21 06:16:09,648 - INFO - [API] Created new item: LivingRoomTemperature
+2026-01-21 06:16:09,649 - INFO - [ITEM] Created: LivingRoomTemperature (Number) - Successfully created item
+2026-01-21 06:16:09,649 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:16:09,651 - INFO - No bindings found in rules dataset
+2026-01-21 06:16:09,655 - INFO - 
+--- Creating 24 Rules ---
+2026-01-21 06:16:09,663 - INFO -   [API] Created new rule: garage_Send_a_message_if_garage_door_has_been_open_for_30_minutes_1
+2026-01-21 06:16:09,664 - INFO - [RULE] Created: garage_Send_a_message_if_garage_door_has_been_open_for_30_minutes_1 (Send a message if garage door has been open for 30 minutes) - Successfully created rule
+2026-01-21 06:16:09,669 - INFO -   [API] Created new rule: garage_Reset_timer_if_someone_closes_the_garage_door_and_both_is_closed_2
+2026-01-21 06:16:09,674 - INFO - [RULE] Created: garage_Reset_timer_if_someone_closes_the_garage_door_and_both_is_closed_2 (Reset timer if someone closes the garage door, and both is closed) - Successfully created rule
+2026-01-21 06:16:09,683 - INFO -   [API] Created new rule: garage_Send_a_message_after_10_minutes_if_garage_door_is_open_and_nobody_is_home_3
+2026-01-21 06:16:09,684 - INFO - [RULE] Created: garage_Send_a_message_after_10_minutes_if_garage_door_is_open_and_nobody_is_home_3 (Send a message after 10 minutes if garage door is open and nobody is home) - Successfully created rule
+2026-01-21 06:16:09,689 - INFO -   [API] Created new rule: garage_Send_a_status_message_at_22_if_anything_is_NOT_ok_4
+2026-01-21 06:16:09,694 - INFO - [RULE] Created: garage_Send_a_status_message_at_22_if_anything_is_NOT_ok_4 (Send a status message at 22 if anything is NOT ok) - Successfully created rule
+2026-01-21 06:16:09,698 - INFO -   [API] Created new rule: lights_Motion_detected_1
+2026-01-21 06:16:09,699 - INFO - [RULE] Created: lights_Motion_detected_1 (Motion detected) - Successfully created rule
+2026-01-21 06:16:09,704 - INFO -   [API] Created new rule: lights_No_motion_detected_2
+2026-01-21 06:16:09,705 - INFO - [RULE] Created: lights_No_motion_detected_2 (No motion detected) - Successfully created rule
+2026-01-21 06:16:09,710 - INFO -   [API] Created new rule: proximity_Stein_Mobile_Wlan_Proximity_Enter_1
+2026-01-21 06:16:09,710 - INFO - [RULE] Created: proximity_Stein_Mobile_Wlan_Proximity_Enter_1 (Stein Mobile Wlan Proximity Enter) - Successfully created rule
+2026-01-21 06:16:09,715 - INFO -   [API] Created new rule: proximity_Anette_Mobile_Wlan_Proximity_Enter_2
+2026-01-21 06:16:09,716 - INFO - [RULE] Created: proximity_Anette_Mobile_Wlan_Proximity_Enter_2 (Anette Mobile Wlan Proximity Enter) - Successfully created rule
+2026-01-21 06:16:09,722 - INFO -   [API] Created new rule: proximity_Stein_Mobile_Wlan_Proximity_Timer_Leave_3
+2026-01-21 06:16:09,725 - INFO - [RULE] Created: proximity_Stein_Mobile_Wlan_Proximity_Timer_Leave_3 (Stein Mobile Wlan Proximity Timer Leave) - Successfully created rule
+2026-01-21 06:16:09,730 - INFO -   [API] Created new rule: proximity_Anette_Mobile_Wlan_Proximity_Timer_Leave_4
+2026-01-21 06:16:09,731 - INFO - [RULE] Created: proximity_Anette_Mobile_Wlan_Proximity_Timer_Leave_4 (Anette Mobile Wlan Proximity Timer Leave) - Successfully created rule
+2026-01-21 06:16:09,734 - INFO -   [API] Created new rule: heating_Switch_on_heating_when_someone_comes_home_or_of_when_someone_leaves_1
+2026-01-21 06:16:09,735 - INFO - [RULE] Created: heating_Switch_on_heating_when_someone_comes_home_or_of_when_someone_leaves_1 (Switch on heating when someone comes home or of when someone leaves) - Successfully created rule
+2026-01-21 06:16:09,739 - INFO -   [API] Created new rule: heating_If_the_room_is_to_cold_and_we_are_home_then_heat_it_up_but_only_if_it_is_less_than_10_degrees_outside_2
+2026-01-21 06:16:09,740 - INFO - [RULE] Created: heating_If_the_room_is_to_cold_and_we_are_home_then_heat_it_up_but_only_if_it_is_less_than_10_degrees_outside_2 (If the room is to cold and we are home, then heat it up, but only if it is less than 10 degrees outside) - Successfully created rule
+2026-01-21 06:16:09,748 - INFO -   [API] Created new rule: heating_Switch_off_heating_if_temp_for_panelovn_is_ok_but_leave_panelovn_on_unless_more_than_10_degrees_outside_3
+2026-01-21 06:16:09,748 - INFO - [RULE] Created: heating_Switch_off_heating_if_temp_for_panelovn_is_ok_but_leave_panelovn_on_unless_more_than_10_degrees_outside_3 (Switch off heating if temp for panelovn is ok, but leave panelovn on, unless more than 10 degrees outside) - Successfully created rule
+2026-01-21 06:16:09,753 - INFO -   [API] Created new rule: heating_Switch_off_heating_during_the_week_or_when_last_one_leaves_home_4
+2026-01-21 06:16:09,758 - INFO - [RULE] Created: heating_Switch_off_heating_during_the_week_or_when_last_one_leaves_home_4 (Switch off heating during the week, or when last one leaves home) - Successfully created rule
+2026-01-21 06:16:09,763 - INFO -   [API] Created new rule: heating_Switch_off_heating_in_the_evening_5
+2026-01-21 06:16:09,764 - INFO - [RULE] Created: heating_Switch_off_heating_in_the_evening_5 (Switch off heating in the evening) - Successfully created rule
+2026-01-21 06:16:09,768 - INFO -   [API] Created new rule: heating_Start_heating_but_only_if_there_are_someone_at_home_6
+2026-01-21 06:16:09,769 - INFO - [RULE] Created: heating_Start_heating_but_only_if_there_are_someone_at_home_6 (Start heating, but only if there are someone at home) - Successfully created rule
+2026-01-21 06:16:09,774 - INFO -   [API] Created new rule: heating_Start_heating_if_button_is_switched_to_ON_7
+2026-01-21 06:16:09,775 - INFO - [RULE] Created: heating_Start_heating_if_button_is_switched_to_ON_7 (Start heating if button is switched to ON) - Successfully created rule
+2026-01-21 06:16:09,779 - INFO -   [API] Created new rule: heating_Stop_heating_if_button_is_switched_to_off_8
+2026-01-21 06:16:09,782 - INFO - [RULE] Created: heating_Stop_heating_if_button_is_switched_to_off_8 (Stop heating if button is switched to off) - Successfully created rule
+2026-01-21 06:16:09,787 - INFO -   [API] Created new rule: heating_Left_double_switch_9
+2026-01-21 06:16:09,788 - INFO - [RULE] Created: heating_Left_double_switch_9 (Left double switch) - Successfully created rule
+2026-01-21 06:16:09,792 - INFO -   [API] Created new rule: status_Check_garage_doors_when_clicking_button_1
+2026-01-21 06:16:09,792 - INFO - [RULE] Created: status_Check_garage_doors_when_clicking_button_1 (Check garage doors when clicking button) - Successfully created rule
+2026-01-21 06:16:09,798 - INFO -   [API] Created new rule: status_Leaving_house_2
+2026-01-21 06:16:09,800 - INFO - [RULE] Created: status_Leaving_house_2 (Leaving house) - Successfully created rule
+2026-01-21 06:16:09,809 - INFO -   [API] Created new rule: status_Alarm_is_being_armed_3
+2026-01-21 06:16:09,810 - INFO - [RULE] Created: status_Alarm_is_being_armed_3 (Alarm is being armed) - Successfully created rule
+2026-01-21 06:16:09,816 - INFO -   [API] Created new rule: status_Alarm_is_being_disarmed_4
+2026-01-21 06:16:09,818 - INFO - [RULE] Created: status_Alarm_is_being_disarmed_4 (Alarm is being disarmed) - Successfully created rule
+2026-01-21 06:16:09,825 - INFO -   [API] Created new rule: status_When_text_is_changes_send_a_push_message_5
+2026-01-21 06:16:09,829 - INFO - [RULE] Created: status_When_text_is_changes_send_a_push_message_5 (When text is changes, send a push message) - Successfully created rule
+2026-01-21 06:16:09,830 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:16:09,830 - INFO - Execution completed at 2026-01-21 06:16:09.830102
+2026-01-21 06:16:09,830 - INFO - Total duration: 21.52 seconds
+2026-01-21 06:16:09,831 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:16:09,831 - INFO - Items Created: 25
+2026-01-21 06:16:09,831 - INFO - Items Updated: 11
+2026-01-21 06:16:09,831 - INFO - Rules Created: 24
+2026-01-21 06:16:09,831 - INFO - Rules Skipped: 0
+2026-01-21 06:16:09,831 - INFO - Bindings Installed: 0
+2026-01-21 06:16:09,832 - INFO - Bindings Failed: 0
+2026-01-21 06:16:09,832 - INFO - Bindings Not Installable: 0
+2026-01-21 06:16:09,833 - INFO - Errors: 22
+2026-01-21 06:16:09,833 - INFO - Success Rate: 63.33%
+2026-01-21 06:16:09,833 - INFO - 
+All logs saved to: shared_data/20260121_061548_gemini_glommensgate
+2026-01-21 06:16:09,835 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_061548_gemini_glommensgate/complete.txt

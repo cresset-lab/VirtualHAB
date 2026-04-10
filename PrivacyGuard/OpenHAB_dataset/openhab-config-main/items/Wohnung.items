@@ -1,0 +1,44 @@
+//INDOOR
+Group gIndoor "Indoor" ["Indoor"]
+
+//OUTDOOR
+Group gOutdoor "Outdoor" ["Outdoor"]
+Group gTerrace "Terrasse" <terrace> (gOutdoor) ["Terrace"]
+
+Group	Wohnzimmer	"Wohnzimmer"	<sofa>	(gIndoor)   ["LivingRoom"]
+Group	Kueche	"Küche"	<kitchen>	(gIndoor)   ["Kitchen"]
+Group	Badezimmer	"Badezimmer"	<bath>	(gIndoor)   ["Bathroom"]
+Group	Kinderzimmer_Maria	"Maria"	<girl_3>	(gIndoor)   ["FamilyRoom"]
+Group	Kinderzimmer_Tim	"Tim"	<boy_1>	(gIndoor)   ["FamilyRoom"]
+Group	Schlafzimmer	"Schlafzimmer"	<bedroom>	(gIndoor)   ["Bedroom"]
+Group   Korridor    "Flur"  <corridor>  (gIndoor)   ["Corridor"]
+
+Group   zwaveLastWakeup "Last Wakeup Items"
+// Helper Gruppen	
+Group	Init	// diese Werte werden beim Startup auf 0 initialisiert
+Group	SwitchesOffInAlertMode // Wenn AlarmModus = ON werden diese Schalter auf OFF gesetzt
+Group	BatteryStatus	// Diese items werden als Batterieladung behandelt und entsprechend regulaer geprueft
+Group 	TemperatureSensors	// Alle Temperatur-Sensoren
+Group:Contact:OR(OPEN,CLOSED)	ContactSensors	// Alle Fenster-Tuer Kontakt Sensoren
+Group	MotionSensors	// Alle Bewegungsmelder
+Group   WallPlugs    // Alle Steckdosen
+Group	WeatherUpdate	// Alle Wetter-Condition Items
+
+// Globale Schalter und Operations-Variablen
+Number OperationMode	"Szene"	<scene>     // Einstellung der Szenen aller OpenHab Geraete
+// Switch NightMode	"Nachtmodus"	// Nachtmodus!
+Switch LEDManualMode	"Manuelle LED Steuerung"	(SwitchesOffInAlertMode)
+Switch PresenceDetection	"Presence Detection"
+
+/* At Home/Alarm Custom Switch */
+//old: Switch	MAN_AlarmMode	"Alarm aktivieren" <lock>	(Wohnzimmer)
+String Health	"Status [MAP(Health.map):%s]"	// Gesamt Status aller OpenHAB Komponenten bzw. der Wohnung
+String HealthDetails "Details [%s]"	// Gesundheitsdetails
+
+Group MS_Chart   /* Charts der Motionsensor 6 Daten */
+Group Charting /* Chart relevante Items */
+Number MS_Chart_Period	"Hauptsensor Chart Zeitraum" /* Variable fuer Auswertungszeitraum */
+Group DCH_Kontakt_Chart	/* D-Link Kontakt Historie /Lueftung/ */
+String MS_Chart_Entry	"Hauptsensor Historie"	<chart>	/* Menu-Eintrag für Motionsensor 6 Charts */
+String LastMovementOverall	"Letzte Bewegung [%s]"
+String OpenWindowsOverall "Offene Fenster [%s]"

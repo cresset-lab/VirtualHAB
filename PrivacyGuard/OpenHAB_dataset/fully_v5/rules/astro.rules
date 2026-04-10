@@ -1,0 +1,76 @@
+rule "OpenHAB system started - astro"
+when
+    System started
+then
+    createTimer(now.plusSeconds(180))
+    if (now.isAfter((SunsetTime.state as DateTimeType).calendar.timeInMillis) ||
+            now.isBefore((SunriseTime.state as DateTimeType).calendar.timeInMillis)
+        ) {
+            postUpdate(NightState, ON)
+        } else {
+            postUpdate(NightState, OFF)
+        }
+end
+
+rule "Update NightState"
+when
+    Item Elevation changed
+then
+    if(Elevation.state > 0){
+        if(NightState.state != OFF){
+		postUpdate(NightState, OFF)
+	}
+    } else {
+        if(NightState.state != ON){ 
+		postUpdate(NightState, ON)
+	}
+    }
+end
+
+rule "sunrise"
+when
+    Channel 'astro:sun:home:daylight#event' triggered START
+then
+    logInfo("astroRules", "Sunrise Occurred")
+    if(DebugSwitch.state == ON){
+        sendPushoverMessage(pushoverBuilder("Daylight triggered start"))
+    }
+end
+
+rule "Civil Dawn"
+when
+    Channel 'astro:sun:home:civilDawn#event' triggered START
+then
+    logInfo("astroRules", "Sunrise Occurred")
+    if(DebugSwitch.state == ON){
+        sendPushoverMessage(pushoverBuilder("Civil Dawn triggered Start"))
+    }
+end
+
+rule "sunset"
+when
+    Channel 'astro:sun:home:daylight#event' triggered END
+then
+    logInfo("astroRules", "Sunset Occurred")
+    if(DebugSwitch.state == ON){
+        sendPushoverMessage(pushoverBuilder("Daylight triggeredend!!!"))
+    }
+    Outside_Lights.sendCommand(ON)
+end
+
+rule "Civil Dusk"
+when
+    Channel 'astro:sun:home:civilDusk#event' triggered START
+then
+    logInfo("astroRules", "Sunset Occurred")
+    if(DebugSwitch.state == ON){
+        sendPushoverMessage(pushoverBuilder("Civil Dusk triggered Start"))
+    }
+    Outside_Lights.sendCommand(ON)
+    TVRoomAccent.sendCommand(7)
+    Living_Room_Accent.sendCommand(20)
+    MainFloorHallway.sendCommand(40)
+    Bookshelf.sendCommand(20)
+    Upstairs_Hallway.sendCommand(20)
+    DiningRoom.sendCommand(ON)
+end

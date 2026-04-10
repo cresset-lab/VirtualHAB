@@ -1,0 +1,155 @@
+2026-01-19 07:00:00,888 - INFO - Execution started at 2026-01-19 07:00:00.888831
+2026-01-19 07:00:00,889 - INFO - Output directory: shared_data/20260119_070000_regex_openhab2config-master_2
+2026-01-19 07:00:00,889 - INFO - Output directory: shared_data/20260119_070000_regex_openhab2config-master_2
+2026-01-19 07:00:00,889 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:00:00,889 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:00:00,893 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:03,899 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:06,917 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:09,995 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:13,029 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:16,052 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:00:16,052 - INFO - Fetched - 12 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:00:16,052 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:00:16,053 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:00:16,053 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:00:16,053 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:00:16,061 - INFO - [API] Fetched all rules successfully.
+2026-01-19 07:00:16,062 - INFO - [WARN] No filter specified. Deleting all 17 rules.
+2026-01-19 07:00:16,069 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 07:00:16,076 - INFO -   [DELETED] Rule: hvac_Auto_verwarming_badk_hoog_ochtend_8
+2026-01-19 07:00:16,083 - INFO -   [DELETED] Rule: hvac_Automatic_ventilation_12
+2026-01-19 07:00:16,089 - INFO -   [DELETED] Rule: hvac_Auto_fan_off_7
+2026-01-19 07:00:16,093 - INFO -   [DELETED] Rule: hvac_Auto_fan_on_6
+2026-01-19 07:00:16,098 - INFO -   [DELETED] Rule: hvac_Auto_verwarming_badk_hoog_avond_10
+2026-01-19 07:00:16,103 - INFO -   [DELETED] Rule: hvac_badTempHigh_1
+2026-01-19 07:00:16,107 - INFO -   [DELETED] Rule: kerst_Switch_jezus_on_2
+2026-01-19 07:00:16,112 - INFO -   [DELETED] Rule: hvac_badTempLow_2
+2026-01-19 07:00:16,126 - INFO -   [DELETED] Rule: hvac_FanHigh_3
+2026-01-19 07:00:16,131 - INFO -   [DELETED] Rule: hvac_FanLow_5
+2026-01-19 07:00:16,135 - INFO -   [DELETED] Rule: hvac_Auto_verwarming_badk_laag_ochtend_9
+2026-01-19 07:00:16,138 - INFO -   [DELETED] Rule: hvac_Auto_verwarming_badk_laag_avond_11
+2026-01-19 07:00:16,143 - INFO -   [DELETED] Rule: kerst_Switch_jezus_off_1
+2026-01-19 07:00:16,146 - INFO -   [DELETED] Rule: espresso_Switch_coffee_machine_off_1
+2026-01-19 07:00:16,150 - INFO -   [DELETED] Rule: espresso_Switch_coffee_machine_on_2
+2026-01-19 07:00:16,153 - INFO -   [DELETED] Rule: hvac_FanMed_4
+2026-01-19 07:00:16,153 - INFO - Deleted 16 rules, failed 1.
+2026-01-19 07:00:16,154 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:00:16,154 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:00:16,159 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:00:16,159 - INFO - [WARN] No filter specified. Deleting all 12 items.
+2026-01-19 07:00:16,162 - INFO -   [DELETED] Item: etage2BadkamerTemperatuur
+2026-01-19 07:00:16,165 - INFO -   [DELETED] Item: etage3Ventilatie2
+2026-01-19 07:00:16,168 - INFO -   [DELETED] Item: etage0WCTemperatuur
+2026-01-19 07:00:16,171 - INFO -   [DELETED] Item: Fan
+2026-01-19 07:00:16,174 - INFO -   [DELETED] Item: Espressotimer
+2026-01-19 07:00:16,176 - INFO -   [DELETED] Item: badTemp
+2026-01-19 07:00:16,179 - INFO -   [DELETED] Item: jezus
+2026-01-19 07:00:16,182 - INFO -   [DELETED] Item: etage0WCHumidity
+2026-01-19 07:00:16,185 - INFO -   [DELETED] Item: etage2BadkamerHumidity
+2026-01-19 07:00:16,189 - INFO -   [DELETED] Item: member
+2026-01-19 07:00:16,193 - INFO -   [DELETED] Item: etage2BadkamerVerwarmingStand
+2026-01-19 07:00:16,195 - INFO -   [DELETED] Item: etage3Ventilatie3
+2026-01-19 07:00:16,196 - INFO - Deleted 12 items, failed 0.
+2026-01-19 07:00:16,196 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:00:16,198 - INFO - 
+--- Creating 17 Items ---
+2026-01-19 07:00:16,208 - INFO - [API] Created new item: SunsetEvent
+2026-01-19 07:00:16,209 - INFO - [ITEM] Created: SunsetEvent (Switch) - Successfully created item
+2026-01-19 07:00:16,215 - INFO - [API] Created new item: SunBackwards
+2026-01-19 07:00:16,216 - INFO - [ITEM] Created: SunBackwards (Switch) - Successfully created item
+2026-01-19 07:00:16,221 - INFO - [API] Created new item: Shutter_FF_Bath
+2026-01-19 07:00:16,222 - INFO - [ITEM] Created: Shutter_FF_Bath (Rollershutter) - Successfully created item
+2026-01-19 07:00:16,228 - INFO - [API] Created new item: allShutters
+2026-01-19 07:00:16,228 - INFO - [ITEM] Created: allShutters (Switch) - Successfully created item
+2026-01-19 07:00:16,232 - INFO - [API] Created new item: SunEating
+2026-01-19 07:00:16,233 - INFO - [ITEM] Created: SunEating (Switch) - Successfully created item
+2026-01-19 07:00:16,237 - INFO - [API] Created new item: SunBuero
+2026-01-19 07:00:16,238 - INFO - [ITEM] Created: SunBuero (Switch) - Successfully created item
+2026-01-19 07:00:16,241 - INFO - [API] Created new item: Season_Name
+2026-01-19 07:00:16,242 - INFO - [ITEM] Created: Season_Name (Number) - Successfully created item
+2026-01-19 07:00:16,245 - INFO - [API] Created new item: WeatherTemp_Outside
+2026-01-19 07:00:16,245 - INFO - [ITEM] Created: WeatherTemp_Outside (Number) - Successfully created item
+2026-01-19 07:00:16,248 - INFO - [API] Created new item: OutsideColder
+2026-01-19 07:00:16,249 - INFO - [ITEM] Created: OutsideColder (Switch) - Successfully created item
+2026-01-19 07:00:16,252 - INFO - [API] Created new item: Elevation
+2026-01-19 07:00:16,252 - INFO - [ITEM] Created: Elevation (Number) - Successfully created item
+2026-01-19 07:00:16,257 - INFO - [API] Created new item: Window_FF_OpenSpaceG
+2026-01-19 07:00:16,258 - INFO - [ITEM] Created: Window_FF_OpenSpaceG (Contact) - Successfully created item
+2026-01-19 07:00:16,262 - INFO - [API] Created new item: Azimuth
+2026-01-19 07:00:16,262 - INFO - [ITEM] Created: Azimuth (Number) - Successfully created item
+2026-01-19 07:00:16,265 - INFO - [API] Created new item: Temperature_FF_Office
+2026-01-19 07:00:16,266 - INFO - [ITEM] Created: Temperature_FF_Office (Number) - Successfully created item
+2026-01-19 07:00:16,283 - INFO - [API] Created new item: Shutter_FF_BiblioLarge
+2026-01-19 07:00:16,286 - INFO - [ITEM] Created: Shutter_FF_BiblioLarge (Rollershutter) - Successfully created item
+2026-01-19 07:00:16,293 - INFO - [API] Created new item: Window_FF_Bath
+2026-01-19 07:00:16,294 - INFO - [ITEM] Created: Window_FF_Bath (Contact) - Successfully created item
+2026-01-19 07:00:16,298 - INFO - [API] Created new item: WeatherRain
+2026-01-19 07:00:16,298 - INFO - [ITEM] Created: WeatherRain (Number) - Successfully created item
+2026-01-19 07:00:16,302 - INFO - [API] Created new item: Heating_FF_BathH
+2026-01-19 07:00:16,302 - INFO - [ITEM] Created: Heating_FF_BathH (Switch) - Successfully created item
+2026-01-19 07:00:16,302 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:00:16,303 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 07:00:16,303 - INFO -   - telegram: Telegram actions (in 4 file(s))
+2026-01-19 07:00:16,303 - INFO - 
+--- Installing Bindings ---
+2026-01-19 07:00:16,312 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 07:00:16,313 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 07:00:16,313 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 07:00:16,316 - INFO - 
+--- Creating 15 Rules ---
+2026-01-19 07:00:16,327 - INFO -   [API] Created new rule: temperatur_Info_to_open_or_close_windows_1
+2026-01-19 07:00:16,328 - INFO - [RULE] Created: temperatur_Info_to_open_or_close_windows_1 (Info to open or close windows) - Successfully created rule
+2026-01-19 07:00:16,332 - INFO -   [API] Created new rule: temperatur_Inform_if_outside_colder_2
+2026-01-19 07:00:16,333 - INFO - [RULE] Created: temperatur_Inform_if_outside_colder_2 (Inform if outside colder) - Successfully created rule
+2026-01-19 07:00:16,338 - INFO -   [API] Created new rule: temperatur_Inform_if_outside_warmer_3
+2026-01-19 07:00:16,339 - INFO - [RULE] Created: temperatur_Inform_if_outside_warmer_3 (Inform if outside warmer) - Successfully created rule
+2026-01-19 07:00:16,346 - INFO -   [API] Created new rule: startup_Initialize_all_items_1
+2026-01-19 07:00:16,348 - INFO - [RULE] Created: startup_Initialize_all_items_1 (Initialize all items) - Successfully created rule
+2026-01-19 07:00:16,362 - INFO -   [API] Created new rule: startup_ToDo_if_System_goes_down_2
+2026-01-19 07:00:16,364 - INFO - [RULE] Created: startup_ToDo_if_System_goes_down_2 (ToDo if System goes down) - Successfully created rule
+2026-01-19 07:00:16,373 - INFO -   [API] Created new rule: shutters_alle_Rolllden_hochfahren_1
+2026-01-19 07:00:16,374 - INFO - [RULE] Created: shutters_alle_Rolllden_hochfahren_1 (alle Rollläden hochfahren) - Successfully created rule
+2026-01-19 07:00:16,381 - INFO -   [API] Created new rule: shutters_alle_Rolllden_runterfahren_2
+2026-01-19 07:00:16,382 - INFO - [RULE] Created: shutters_alle_Rolllden_runterfahren_2 (alle Rollläden runterfahren) - Successfully created rule
+2026-01-19 07:00:16,397 - INFO -   [API] Created new rule: shutters_Bad_Heizkrper_ausschalten_wenn_Fenster_geffnet_wird_3
+2026-01-19 07:00:16,400 - INFO - [RULE] Created: shutters_Bad_Heizkrper_ausschalten_wenn_Fenster_geffnet_wird_3 (Bad: Heizkörper ausschalten wenn Fenster geöffnet wird) - Successfully created rule
+2026-01-19 07:00:16,408 - INFO -   [API] Created new rule: shutters_Lesezimmer_Rollladen_hochfahren_wenn_Fenster_geffnet_wird_4
+2026-01-19 07:00:16,409 - INFO - [RULE] Created: shutters_Lesezimmer_Rollladen_hochfahren_wenn_Fenster_geffnet_wird_4 (Lesezimmer: Rollladen hochfahren wenn Fenster geöffnet wird) - Successfully created rule
+2026-01-19 07:00:16,415 - INFO -   [API] Created new rule: shutters_Badezimmer_Rollladen_hochfahren_wenn_Fenster_geffnet_wird_5
+2026-01-19 07:00:16,415 - INFO - [RULE] Created: shutters_Badezimmer_Rollladen_hochfahren_wenn_Fenster_geffnet_wird_5 (Badezimmer: Rollladen hochfahren wenn Fenster geöffnet wird) - Successfully created rule
+2026-01-19 07:00:16,418 - INFO -   [API] Created new rule: astro_Where_is_the_sun_1
+2026-01-19 07:00:16,419 - INFO - [RULE] Created: astro_Where_is_the_sun_1 (Where is the sun?) - Successfully created rule
+2026-01-19 07:00:16,426 - INFO -   [API] Created new rule: astro_Send_Info_when_SunSidewards_changed_2
+2026-01-19 07:00:16,427 - INFO - [RULE] Created: astro_Send_Info_when_SunSidewards_changed_2 (Send Info when SunSidewards changed) - Successfully created rule
+2026-01-19 07:00:16,436 - INFO -   [API] Created new rule: astro_Send_Info_when_SunBackward_changed_3
+2026-01-19 07:00:16,437 - INFO - [RULE] Created: astro_Send_Info_when_SunBackward_changed_3 (Send Info when SunBackward changed) - Successfully created rule
+2026-01-19 07:00:16,446 - INFO -   [API] Created new rule: astro_Send_Info_when_SunBackward_changed_to_OFF_4
+2026-01-19 07:00:16,447 - INFO - [RULE] Created: astro_Send_Info_when_SunBackward_changed_to_OFF_4 (Send Info when SunBackward changed to OFF) - Successfully created rule
+2026-01-19 07:00:16,453 - INFO -   [API] Created new rule: astro_30_minutes_to_sunset_5
+2026-01-19 07:00:16,454 - INFO - [RULE] Created: astro_30_minutes_to_sunset_5 (30 minutes to sunset) - Successfully created rule
+2026-01-19 07:00:16,454 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:00:16,454 - INFO - Execution completed at 2026-01-19 07:00:16.454714
+2026-01-19 07:00:16,454 - INFO - Total duration: 15.57 seconds
+2026-01-19 07:00:16,455 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:00:16,455 - INFO - Items Created: 17
+2026-01-19 07:00:16,455 - INFO - Items Updated: 0
+2026-01-19 07:00:16,455 - INFO - Rules Created: 15
+2026-01-19 07:00:16,455 - INFO - Rules Skipped: 0
+2026-01-19 07:00:16,455 - INFO - Bindings Installed: 1
+2026-01-19 07:00:16,455 - INFO - Bindings Failed: 0
+2026-01-19 07:00:16,455 - INFO - Bindings Not Installable: 0
+2026-01-19 07:00:16,456 - INFO - Errors: 1
+2026-01-19 07:00:16,456 - INFO - Success Rate: 96.97%
+2026-01-19 07:00:16,456 - INFO - 
+All logs saved to: shared_data/20260119_070000_regex_openhab2config-master_2
+2026-01-19 07:00:16,457 - INFO - Created completion marker: shared_data/20260119_070000_regex_openhab2config-master_2/complete.txt

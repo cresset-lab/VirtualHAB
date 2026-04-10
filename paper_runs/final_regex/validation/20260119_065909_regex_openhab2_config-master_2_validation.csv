@@ -1,0 +1,42 @@
+SUMMARY
+App Name,openhab2_config-master_2
+Experiment Mode,regex
+Execution Folder,20260119_065909_regex_openhab2_config-master_2
+Total Expected,17
+Total Created,19
+Correctly Created,10
+Misconfigured,7
+Missing,0
+Extra,2
+Accuracy (%),58.82
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Bathroom_Mirror_Light,Switch,Світло біля дзеркала у ванній
+netStateProxy_lightController1,Switch,
+Door,Contact,
+Bathroom_ExtractorFan,Switch,Витяжка у ванній
+LivingRoom_Light,Switch,Світло у вітальні
+LivingRoom_Wall_Light,Switch,Світло на стіні у вітальні
+Corridor_Light,Switch,Світло у коридорі
+Wardrobe_Light,Switch,Світло у гардеробі
+Bathroom_Light,Switch,Світло у ванній
+NewYearFun_Switch,Switch,Тест Гірлянда
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Corridor_Door_Light,Switch,Contact,Type mismatch
+VoiceCommand,String,Switch,Type mismatch
+VoiceCommandTurnOn,String,Switch,Type mismatch
+DoorLastClosed,DateTime,Contact,Type mismatch
+DoorLastOpen,DateTime,Contact,Type mismatch
+netStateProxy_Door,Switch,Contact,Type mismatch
+VoiceCommandTurnOff,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+item,Switch,Created
+gLights,Group,Created

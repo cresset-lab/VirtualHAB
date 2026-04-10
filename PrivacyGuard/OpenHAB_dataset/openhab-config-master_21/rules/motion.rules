@@ -1,0 +1,50 @@
+rule "Hue_Motion_Flur"
+    when
+    	Item Hue_Motion_Flur changed
+    then
+        logInfo("motion.rules", "Motion detected: Flur")
+        if(Hue_Motion_Flur.state == ON){
+            if (SWITCH_ALARM_SYSTEM.state == ON) {
+                logInfo("motion.rules", "Alarm triggered")
+                sendBroadcastNotification("Bewegung erkannt! - Flur")
+            }
+            logInfo("motion.rules", "Hour of day: " + now.getHourOfDay())
+            logInfo("motion.rules", "MR1: " + HUE_MODE_SZ.state)
+            logInfo("motion.rules", "MR2: " + HUE_MODE_WZ.state)
+            logInfo("motion.rules", "MR3: " + SW_SETTINGS_FERNSEHEN.state)
+            logInfo("motion.rules", "MR4: " + OSRAM_KUECHE_STRIP.state)
+            if ((HUE_MODE_SZ.state == "OFF" || HUE_MODE_SZ.state == 0 || HUE_MODE_SZ.state == NULL) &&
+                (HUE_MODE_WZ.state == "OFF" || HUE_MODE_WZ.state == 0 || HUE_MODE_WZ.state == NULL) &&
+                (SW_SETTINGS_FERNSEHEN.state == "OFF" || SW_SETTINGS_FERNSEHEN.state == 0 || SW_SETTINGS_FERNSEHEN.state == NULL) &&
+                (OSRAM_KUECHE_STRIP.state == "OFF" || OSRAM_KUECHE_STRIP.state == 0 || OSRAM_KUECHE_STRIP.state == NULL)) {
+                logInfo("motion.rules", "MR5: active")
+                // Morning
+                if (now.getHourOfDay() > 5 && now.getHourOfDay() < 6) {
+                    HUE_MODE_WZ.sendCommand(100)
+                    HUE_MODE_WZ_CT.sendCommand(70)
+                }
+                // Evening
+                if (now.getHourOfDay() > 16 && now.getHourOfDay() < 21) {
+                    HUE_MODE_WZ.sendCommand(100)
+                    HUE_MODE_WZ_CT.sendCommand(70)
+                }
+            }
+        } else {
+            logInfo("motion.rules", "Alarm not triggered")
+        }
+end
+
+rule "Hue_Motion_Kueche"
+    when
+    	Item Hue_Motion_Kueche changed
+    then
+        logInfo("motion.rules", "Motion detected: Kueche")
+        if(Hue_Motion_Kueche.state == ON){
+            if (SWITCH_ALARM_SYSTEM.state == ON) {
+               logInfo("motion.rules", "Alarm triggered")
+                sendBroadcastNotification("Bewegung erkannt! - Küche")
+            } else {
+                logInfo("motion.rules", "Alarm not triggered")
+            }
+        }
+end

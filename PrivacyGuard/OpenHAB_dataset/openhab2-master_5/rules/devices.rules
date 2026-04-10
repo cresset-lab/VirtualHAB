@@ -1,0 +1,9 @@
+rule "Device Desktop chanfes"
+when Item Network_Desktop changed
+then 
+	callScript("lights")
+	if(My_Status.state < 4 && Network_Desktop.state == OFF){
+		createTimer(now ) 
+        callScript("standby")
+	}
+end

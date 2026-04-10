@@ -1,0 +1,61 @@
+[
+  {
+    "name": "BD_Deckenlicht_TimerActive",
+    "type": "Switch",
+    "label": "Deckenlicht Timer Aktiv",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "BD_Deckenlicht_TimerEnd",
+    "type": "DateTime",
+    "label": "Deckenlicht Timer Ende",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "BD_Deckenlicht_TimerDuration",
+    "type": "Number",
+    "label": "Deckenlicht Timer Dauer",
+    "category": "timer",
+    "tags": [
+      "Timestamp"
+    ]
+  },
+  {
+    "name": "BD_Deckenlicht",
+    "type": "Switch",
+    "label": "Deckenlicht",
+    "category": "light",
+    "tags": [
+      "Lamp"
+    ]
+  },
+  {
+    "name": "Night_State",
+    "type": "Switch",
+    "label": "Nacht Modus",
+    "category": "scene",
+    "tags": [
+      "NightMode"
+    ]
+  },
+  {
+    "name": "Rule_BD_Door_Light",
+    "type": "Switch",
+    "label": "Bad T\u00fcr Licht Regel",
+    "category": "settings",
+    "tags": [
+      "Rule"
+    ]
+  },
+  {
+    "name": "BD_Tuer_State",
+    "type": "Contact",
+    "label": "Bad T\u00fcr Status",
+    "category": "door",
+    "tags": [
+      "Door"
+    ]
+  }
+]

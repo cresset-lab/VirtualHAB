@@ -1,0 +1,37 @@
+SUMMARY
+App Name,openhab-legion-master
+Experiment Mode,regex
+Execution Folder,20260119_065202_regex_openhab-legion-master
+Total Expected,14
+Total Created,3
+Correctly Created,0
+Misconfigured,3
+Missing,11
+Extra,0
+Accuracy (%),0.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Door1Closed,Switch,Contact,Type mismatch
+Door1,Number,Contact,Type mismatch
+Switch1,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+Door2Closed,Switch,Contact 2 closed
+TestButton,Switch,Test button
+Switch2,Switch,Switch 2
+Door2,Number,Door 2 [MAP(contact.map):%s]
+remote2button1,Switch,Remote 2 button 1
+Door2Open,Switch,Contact 2 open
+Dimmer1,Dimmer,Dimmer 1: [%d %%]
+remote2button2,Switch,Remote 2 button 2
+remote2button3,Switch,Remote 2 button 3
+Door1Open,Switch,Contact 1 open
+Dimmer2,Dimmer,Dimmer 2: [%d %%]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

@@ -1,0 +1,130 @@
+2026-01-19 06:17:07,485 - INFO - Execution started at 2026-01-19 06:17:07.485775
+2026-01-19 06:17:07,486 - INFO - Output directory: shared_data/20260119_061707_regex_Elevator-AI-master
+2026-01-19 06:17:07,486 - INFO - Output directory: shared_data/20260119_061707_regex_Elevator-AI-master
+2026-01-19 06:17:07,486 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:17:07,487 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:17:07,490 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:10,501 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:13,504 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:16,570 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:19,579 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:22,631 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:17:22,631 - INFO - Fetched - 22 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:17:22,631 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:17:22,632 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:17:22,632 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:17:22,632 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:17:22,641 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:17:22,641 - INFO - [WARN] No filter specified. Deleting all 9 rules.
+2026-01-19 06:17:22,649 - INFO -   [DELETED] Rule: ComfoAirQ_Update_Ventilation_Gateway_Connection_State_Last_Update_4
+2026-01-19 06:17:22,656 - INFO -   [DELETED] Rule: ComfoAirQ_Set_Reload_Homie_Devices_on_System_start_3
+2026-01-19 06:17:22,666 - INFO -   [DELETED] Rule: ComfoAirQ_set_EQ_Ventilation_Fan_Mode_End_Date_8
+2026-01-19 06:17:22,670 - INFO -   [DELETED] Rule: ComfoAirQ_set_EQ_Ventilation_State_7
+2026-01-19 06:17:22,679 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:17:22,683 - INFO -   [DELETED] Rule: ComfoAirQ_gEQ_Ventilation_Conditions_update_state_6
+2026-01-19 06:17:22,686 - INFO -   [DELETED] Rule: ComfoAirQ_Reload_ComfoAirQ_Homie_2
+2026-01-19 06:17:22,691 - INFO -   [DELETED] Rule: ComfoAirQ_Check_and_Reload_ComfoAirQ_Homie_5
+2026-01-19 06:17:22,694 - INFO -   [DELETED] Rule: ComfoAirQ_gEQ_Ventilation_Mode_End_Date_String_update_end_date_1
+2026-01-19 06:17:22,695 - INFO - Deleted 8 rules, failed 1.
+2026-01-19 06:17:22,695 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:17:22,695 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:17:22,700 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:17:22,701 - INFO - [WARN] No filter specified. Deleting all 22 items.
+2026-01-19 06:17:22,705 - INFO -   [DELETED] Item: val
+2026-01-19 06:17:22,708 - INFO -   [DELETED] Item: EQ_Ventilation_Supply_Fan_Start_Time
+2026-01-19 06:17:22,714 - INFO -   [DELETED] Item: sensorCondition
+2026-01-19 06:17:22,719 - INFO -   [DELETED] Item: vQ_Ventilation_Gateway_Connection_State_Last_Update
+2026-01-19 06:17:22,722 - INFO -   [DELETED] Item: originalSensor
+2026-01-19 06:17:22,726 - INFO -   [DELETED] Item: EQ_Ventilation_State
+2026-01-19 06:17:22,729 - INFO -   [DELETED] Item: EQ_Ventilation_Fan_Mode_End_Date
+2026-01-19 06:17:22,733 - INFO -   [DELETED] Item: EQ_Ventilation_Extract_Temperature
+2026-01-19 06:17:22,736 - INFO -   [DELETED] Item: EQ_Ventilation_Gateway_Connection_State
+2026-01-19 06:17:22,740 - INFO -   [DELETED] Item: vEQ_Ventilation_Gateway_Reload_Timer
+2026-01-19 06:17:22,743 - INFO -   [DELETED] Item: EQ_Ventilation_Exhaust_Fan_Start_Date
+2026-01-19 06:17:22,748 - INFO -   [DELETED] Item: EQ_Ventilation_Exhaust_Fan_Start_Time
+2026-01-19 06:17:22,752 - INFO -   [DELETED] Item: EQ_Ventilation_Current_Mode
+2026-01-19 06:17:22,757 - INFO -   [DELETED] Item: sensorHumidity
+2026-01-19 06:17:22,763 - INFO -   [DELETED] Item: sensor
+2026-01-19 06:17:22,766 - INFO -   [DELETED] Item: EQ_Ventilation_Bypass_State
+2026-01-19 06:17:22,770 - INFO -   [DELETED] Item: EQ_Ventilation_Outdoor_Temperature
+2026-01-19 06:17:22,774 - INFO -   [DELETED] Item: EQ_Ventilation_Supply_Flow
+2026-01-19 06:17:22,777 - INFO -   [DELETED] Item: EQ_Ventilation_Supply_Fan_Start_Date
+2026-01-19 06:17:22,780 - INFO -   [DELETED] Item: EQ_Ventilation_Supply_Temperature
+2026-01-19 06:17:22,784 - INFO -   [DELETED] Item: EQ_Ventilation_Exhaust_Flow
+2026-01-19 06:17:22,788 - INFO -   [DELETED] Item: sensorTemperature
+2026-01-19 06:17:22,788 - INFO - Deleted 22 items, failed 0.
+2026-01-19 06:17:22,788 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:17:22,792 - INFO - 
+--- Creating 12 Items ---
+2026-01-19 06:17:22,804 - INFO - [API] Created new item: PowerMode
+2026-01-19 06:17:22,806 - INFO - [ITEM] Created: PowerMode (Number) - Successfully created item
+2026-01-19 06:17:22,809 - INFO - [API] Created new item: LEDColorStr
+2026-01-19 06:17:22,810 - INFO - [ITEM] Created: LEDColorStr (Switch) - Successfully created item
+2026-01-19 06:17:22,813 - INFO - [API] Created new item: NFCTagID
+2026-01-19 06:17:22,813 - INFO - [ITEM] Created: NFCTagID (Number) - Successfully created item
+2026-01-19 06:17:22,816 - INFO - [API] Created new item: SwitchAdapter
+2026-01-19 06:17:22,816 - INFO - [ITEM] Created: SwitchAdapter (Switch) - Successfully created item
+2026-01-19 06:17:22,819 - INFO - [API] Created new item: PowerStatus
+2026-01-19 06:17:22,820 - INFO - [ITEM] Created: PowerStatus (Switch) - Successfully created item
+2026-01-19 06:17:22,824 - INFO - [API] Created new item: PisoNFC
+2026-01-19 06:17:22,827 - INFO - [ITEM] Created: PisoNFC (Number) - Successfully created item
+2026-01-19 06:17:22,835 - INFO - [API] Created new item: OficinaNFC
+2026-01-19 06:17:22,838 - INFO - [ITEM] Created: OficinaNFC (Number) - Successfully created item
+2026-01-19 06:17:22,843 - INFO - [API] Created new item: results
+2026-01-19 06:17:22,843 - INFO - [ITEM] Created: results (Switch) - Successfully created item
+2026-01-19 06:17:22,846 - INFO - [API] Created new item: OptionOutputNFC
+2026-01-19 06:17:22,850 - INFO - [ITEM] Created: OptionOutputNFC (String) - Successfully created item
+2026-01-19 06:17:22,853 - INFO - [API] Created new item: B4
+2026-01-19 06:17:22,853 - INFO - [ITEM] Created: B4 (Switch) - Successfully created item
+2026-01-19 06:17:22,856 - INFO - [API] Created new item: B2
+2026-01-19 06:17:22,856 - INFO - [ITEM] Created: B2 (Switch) - Successfully created item
+2026-01-19 06:17:22,859 - INFO - [API] Created new item: OptionInputNFC
+2026-01-19 06:17:22,859 - INFO - [ITEM] Created: OptionInputNFC (Switch) - Successfully created item
+2026-01-19 06:17:22,859 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:17:22,860 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:17:22,860 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:17:22,860 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:17:22,860 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:17:22,860 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:17:22,861 - INFO - 
+--- Creating 7 Rules ---
+2026-01-19 06:17:22,864 - INFO -   [API] Created new rule: elevator_ON_Startup_Initialize_Floor_Switches_1
+2026-01-19 06:17:22,864 - INFO - [RULE] Created: elevator_ON_Startup_Initialize_Floor_Switches_1 (ON Startup: Initialize Floor Switches) - Successfully created rule
+2026-01-19 06:17:22,867 - INFO -   [API] Created new rule: elevator_Power_Mode_Options_2
+2026-01-19 06:17:22,867 - INFO - [RULE] Created: elevator_Power_Mode_Options_2 (Power Mode Options) - Successfully created rule
+2026-01-19 06:17:22,869 - INFO -   [API] Created new rule: elevator_Activate_Pisos_Y_Oficinas_3
+2026-01-19 06:17:22,870 - INFO - [RULE] Created: elevator_Activate_Pisos_Y_Oficinas_3 (Activate Pisos Y Oficinas) - Successfully created rule
+2026-01-19 06:17:22,873 - INFO -   [API] Created new rule: elevator_NFC_Tag_ID_Search_Add_Delete_4
+2026-01-19 06:17:22,874 - INFO - [RULE] Created: elevator_NFC_Tag_ID_Search_Add_Delete_4 (NFC Tag ID: Search, Add, Delete) - Successfully created rule
+2026-01-19 06:17:22,877 - INFO -   [API] Created new rule: elevator_LED_Controller_Turn_off_5
+2026-01-19 06:17:22,877 - INFO - [RULE] Created: elevator_LED_Controller_Turn_off_5 (LED Controller: Turn off) - Successfully created rule
+2026-01-19 06:17:22,880 - INFO -   [API] Created new rule: elevator_Botonera_Contact_B2_6
+2026-01-19 06:17:22,880 - INFO - [RULE] Created: elevator_Botonera_Contact_B2_6 (Botonera Contact B2) - Successfully created rule
+2026-01-19 06:17:22,883 - INFO -   [API] Created new rule: elevator_Botonera_Switch_B4_7
+2026-01-19 06:17:22,883 - INFO - [RULE] Created: elevator_Botonera_Switch_B4_7 (Botonera Switch B4) - Successfully created rule
+2026-01-19 06:17:22,883 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:17:22,883 - INFO - Execution completed at 2026-01-19 06:17:22.883837
+2026-01-19 06:17:22,883 - INFO - Total duration: 15.40 seconds
+2026-01-19 06:17:22,884 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:17:22,884 - INFO - Items Created: 12
+2026-01-19 06:17:22,884 - INFO - Items Updated: 0
+2026-01-19 06:17:22,884 - INFO - Rules Created: 7
+2026-01-19 06:17:22,884 - INFO - Rules Skipped: 0
+2026-01-19 06:17:22,884 - INFO - Bindings Installed: 0
+2026-01-19 06:17:22,884 - INFO - Bindings Failed: 0
+2026-01-19 06:17:22,884 - INFO - Bindings Not Installable: 1
+2026-01-19 06:17:22,884 - INFO - Errors: 1
+2026-01-19 06:17:22,884 - INFO - Success Rate: 95.00%
+2026-01-19 06:17:22,884 - INFO - 
+All logs saved to: shared_data/20260119_061707_regex_Elevator-AI-master
+2026-01-19 06:17:22,885 - INFO - Created completion marker: shared_data/20260119_061707_regex_Elevator-AI-master/complete.txt

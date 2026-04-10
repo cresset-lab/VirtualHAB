@@ -1,0 +1,18 @@
+ 
+
+rule "FindMyiPhone state"
+when
+Item gButtons changed
+then
+	
+    for(item in gButtons.members){
+        if(item.state==ON){
+            item.postUpdate(OFF)
+        }
+    }  
+
+
+end
+
+
+

@@ -1,0 +1,37 @@
+SUMMARY
+App Name,openhab_configurations-master
+Experiment Mode,regex
+Execution Folder,20260119_070315_regex_openhab_configurations-master
+Total Expected,11
+Total Created,14
+Correctly Created,9
+Misconfigured,2
+Missing,0
+Extra,3
+Accuracy (%),81.82
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+OU_Garage_Light,Switch,Garage Light
+OU_Backyard_Light,Switch,Garden Light
+GF_LivingRoom_Door,Contact,Sitting Room Door [%s]
+Alarm_Panic_Btn,Switch,
+Alarm_Arming_Switch,Switch,
+AT_Geyser,Switch,Geyser
+F2_Bedroom_Door,Contact,Bedroom Door [%s]
+GF_Front_Door,Contact,Front Door [%s]
+Alarm_Panic_Level_One_NO_DISPLAY,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+OU_Water_Pump,Switch,Number,Type mismatch
+Alarm_Door_Status_Light_NO_DISPLAY,Switch,Contact,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+ishmael_huawei_is_home,Number,Created
+esther_huawei_is_home,Number,Created
+keith_pc_is_on,Number,Created

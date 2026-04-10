@@ -1,0 +1,277 @@
+2026-01-20 07:35:48,059 - INFO - Execution started at 2026-01-20 07:35:48.059391
+2026-01-20 07:35:48,059 - INFO - Output directory: shared_data/20260120_073548_gemini_MyOpenhab-master
+2026-01-20 07:35:48,059 - INFO - Output directory: shared_data/20260120_073548_gemini_MyOpenhab-master
+2026-01-20 07:35:48,059 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:35:48,059 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:35:48,061 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:35:51,064 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:35:54,112 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:35:57,168 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:36:00,213 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:36:00,213 - INFO - Fetched - 4 successfully.
+ **** OpenHAB is ready! ****
+2026-01-20 07:36:00,214 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-20 07:36:00,214 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-20 07:36:00,214 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-20 07:36:00,214 - INFO - 
+--- Deleting All Rules ---
+2026-01-20 07:36:00,222 - INFO - [API] Fetched all rules successfully.
+2026-01-20 07:36:00,222 - INFO - [WARN] No filter specified. Deleting all 4 rules.
+2026-01-20 07:36:00,228 - INFO -   [DELETED] Rule: default_2D_Diffusor_dimmen_3
+2026-01-20 07:36:00,235 - INFO -   [DELETED] Rule: default_set_gpio_to_pwm_on_startup_1
+2026-01-20 07:36:00,241 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-20 07:36:00,245 - INFO -   [DELETED] Rule: default_Fabis_Phone_Shake_2
+2026-01-20 07:36:00,245 - INFO - Deleted 3 rules, failed 1.
+2026-01-20 07:36:00,245 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-20 07:36:00,245 - INFO - 
+--- Deleting All Items ---
+2026-01-20 07:36:00,248 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:36:00,249 - INFO - [WARN] No filter specified. Deleting all 4 items.
+2026-01-20 07:36:00,252 - INFO -   [DELETED] Item: fabse_phone_shake
+2026-01-20 07:36:00,255 - INFO -   [DELETED] Item: Light_2DDiffusor_Links
+2026-01-20 07:36:00,257 - INFO -   [DELETED] Item: Light_2DDiffusor_Links_hw
+2026-01-20 07:36:00,260 - INFO -   [DELETED] Item: Scene_General
+2026-01-20 07:36:00,260 - INFO - Deleted 4 items, failed 0.
+2026-01-20 07:36:00,260 - INFO - 
+--- Cleanup Complete ---
+2026-01-20 07:36:13,443 - INFO - 
+--- Creating 83 Items ---
+2026-01-20 07:36:13,483 - INFO - [API] Created new item: panasonic_kwh_heat
+2026-01-20 07:36:13,484 - INFO - [ITEM] Created: panasonic_kwh_heat (Number) - Successfully created item
+2026-01-20 07:36:13,490 - INFO - [API] Created new item: panasonic_hwater
+2026-01-20 07:36:13,491 - INFO - [ITEM] Created: panasonic_hwater (Number) - Successfully created item
+2026-01-20 07:36:13,498 - INFO - [API] Created new item: panasonic_kwh_hwater
+2026-01-20 07:36:13,499 - INFO - [ITEM] Created: panasonic_kwh_hwater (Number) - Successfully created item
+2026-01-20 07:36:13,505 - INFO - [API] Created new item: panasonic_heat_pump_walve_state
+2026-01-20 07:36:13,506 - INFO - [ITEM] Created: panasonic_heat_pump_walve_state (Number) - Successfully created item
+2026-01-20 07:36:13,520 - INFO - [API] Updated existing item: panasonic_kwh_hwater
+2026-01-20 07:36:13,521 - INFO - [ITEM] Updated: panasonic_kwh_hwater (Number) - Successfully updated item
+2026-01-20 07:36:13,526 - INFO - [API] Updated existing item: panasonic_kwh_heat
+2026-01-20 07:36:13,527 - INFO - [ITEM] Updated: panasonic_kwh_heat (Number) - Successfully updated item
+2026-01-20 07:36:13,531 - INFO - [API] Updated existing item: panasonic_kwh_hwater
+2026-01-20 07:36:13,532 - INFO - [ITEM] Updated: panasonic_kwh_hwater (Number) - Successfully updated item
+2026-01-20 07:36:13,537 - INFO - [API] Created new item: panasonic_heat_pump_Mode
+2026-01-20 07:36:13,538 - INFO - [ITEM] Created: panasonic_heat_pump_Mode (Number) - Successfully created item
+2026-01-20 07:36:13,542 - INFO - [API] Updated existing item: panasonic_kwh_heat
+2026-01-20 07:36:13,543 - INFO - [ITEM] Updated: panasonic_kwh_heat (Number) - Successfully updated item
+2026-01-20 07:36:13,546 - INFO - [API] Created new item: panasonic_kwh_waterdiff1minute
+2026-01-20 07:36:13,547 - INFO - [ITEM] Created: panasonic_kwh_waterdiff1minute (Number) - Successfully created item
+2026-01-20 07:36:13,550 - INFO - [API] Created new item: panasonic_kwh_heatdiff
+2026-01-20 07:36:13,550 - INFO - [ITEM] Created: panasonic_kwh_heatdiff (Number) - Successfully created item
+2026-01-20 07:36:13,554 - INFO - [API] Created new item: panasonic_kwh_watercons
+2026-01-20 07:36:13,554 - INFO - [ITEM] Created: panasonic_kwh_watercons (Number) - Successfully created item
+2026-01-20 07:36:13,558 - INFO - [API] Created new item: panasonic_cons_heatnew
+2026-01-20 07:36:13,558 - INFO - [ITEM] Created: panasonic_cons_heatnew (Number) - Successfully created item
+2026-01-20 07:36:13,563 - INFO - [API] Created new item: panasonic_cons_coolnew
+2026-01-20 07:36:13,563 - INFO - [ITEM] Created: panasonic_cons_coolnew (Number) - Successfully created item
+2026-01-20 07:36:13,567 - INFO - [API] Created new item: panasonic_kwh_cool
+2026-01-20 07:36:13,567 - INFO - [ITEM] Created: panasonic_kwh_cool (Number) - Successfully created item
+2026-01-20 07:36:13,571 - INFO - [API] Updated existing item: panasonic_kwh_watercons
+2026-01-20 07:36:13,571 - INFO - [ITEM] Updated: panasonic_kwh_watercons (Number) - Successfully updated item
+2026-01-20 07:36:13,575 - INFO - [API] Updated existing item: panasonic_cons_coolnew
+2026-01-20 07:36:13,575 - INFO - [ITEM] Updated: panasonic_cons_coolnew (Number) - Successfully updated item
+2026-01-20 07:36:13,579 - INFO - [API] Updated existing item: panasonic_cons_heatnew
+2026-01-20 07:36:13,580 - INFO - [ITEM] Updated: panasonic_cons_heatnew (Number) - Successfully updated item
+2026-01-20 07:36:13,585 - INFO - [API] Created new item: panasonic_heat_pump_RoomTherTemp
+2026-01-20 07:36:13,586 - INFO - [ITEM] Created: panasonic_heat_pump_RoomTherTemp (Number) - Successfully created item
+2026-01-20 07:36:13,590 - INFO - [API] Created new item: Lueftung_Ablufttemperatur
+2026-01-20 07:36:13,591 - INFO - [ITEM] Created: Lueftung_Ablufttemperatur (Number) - Successfully created item
+2026-01-20 07:36:13,596 - INFO - [API] Created new item: panasonic_heat_pump_Shift_mode
+2026-01-20 07:36:13,596 - INFO - [ITEM] Created: panasonic_heat_pump_Shift_mode (Number) - Successfully created item
+2026-01-20 07:36:13,600 - INFO - [API] Created new item: panasonic_heat_pump_PumpFlow
+2026-01-20 07:36:13,600 - INFO - [ITEM] Created: panasonic_heat_pump_PumpFlow (Number) - Successfully created item
+2026-01-20 07:36:13,604 - INFO - [API] Created new item: Real_outlet
+2026-01-20 07:36:13,605 - INFO - [ITEM] Created: Real_outlet (Number) - Successfully created item
+2026-01-20 07:36:13,609 - INFO - [API] Created new item: Real_inlet
+2026-01-20 07:36:13,609 - INFO - [ITEM] Created: Real_inlet (Number) - Successfully created item
+2026-01-20 07:36:13,613 - INFO - [API] Created new item: panasonic_w
+2026-01-20 07:36:13,614 - INFO - [ITEM] Created: panasonic_w (Number) - Successfully created item
+2026-01-20 07:36:13,617 - INFO - [API] Created new item: Real_cop
+2026-01-20 07:36:13,617 - INFO - [ITEM] Created: Real_cop (Number) - Successfully created item
+2026-01-20 07:36:13,621 - INFO - [API] Updated existing item: Real_outlet
+2026-01-20 07:36:13,622 - INFO - [ITEM] Updated: Real_outlet (Number) - Successfully updated item
+2026-01-20 07:36:13,625 - INFO - [API] Updated existing item: panasonic_w
+2026-01-20 07:36:13,626 - INFO - [ITEM] Updated: panasonic_w (Number) - Successfully updated item
+2026-01-20 07:36:13,629 - INFO - [API] Created new item: Outlet_delta
+2026-01-20 07:36:13,630 - INFO - [ITEM] Created: Outlet_delta (Number) - Successfully created item
+2026-01-20 07:36:13,634 - INFO - [API] Created new item: panasonic_avg
+2026-01-20 07:36:13,634 - INFO - [ITEM] Created: panasonic_avg (Number) - Successfully created item
+2026-01-20 07:36:13,638 - INFO - [API] Updated existing item: Outlet_delta
+2026-01-20 07:36:13,639 - INFO - [ITEM] Updated: Outlet_delta (Number) - Successfully updated item
+2026-01-20 07:36:13,643 - INFO - [API] Updated existing item: panasonic_avg
+2026-01-20 07:36:13,644 - INFO - [ITEM] Updated: panasonic_avg (Number) - Successfully updated item
+2026-01-20 07:36:13,647 - INFO - [API] Created new item: In_air_temp
+2026-01-20 07:36:13,648 - INFO - [ITEM] Created: In_air_temp (Number) - Successfully created item
+2026-01-20 07:36:13,651 - INFO - [API] Created new item: HeatDemand
+2026-01-20 07:36:13,651 - INFO - [ITEM] Created: HeatDemand (Number) - Successfully created item
+2026-01-20 07:36:13,654 - INFO - [API] Updated existing item: HeatDemand
+2026-01-20 07:36:13,654 - INFO - [ITEM] Updated: HeatDemand (Number) - Successfully updated item
+2026-01-20 07:36:13,657 - INFO - [API] Created new item: HeatDemandMode
+2026-01-20 07:36:13,657 - INFO - [ITEM] Created: HeatDemandMode (Switch) - Successfully created item
+2026-01-20 07:36:13,661 - INFO - [API] Updated existing item: HeatDemand
+2026-01-20 07:36:13,661 - INFO - [ITEM] Updated: HeatDemand (Number) - Successfully updated item
+2026-01-20 07:36:13,664 - INFO - [API] Created new item: panasonic_heat_pump_Holiday
+2026-01-20 07:36:13,664 - INFO - [ITEM] Created: panasonic_heat_pump_Holiday (Number) - Successfully created item
+2026-01-20 07:36:13,667 - INFO - [API] Updated existing item: HeatDemandMode
+2026-01-20 07:36:13,667 - INFO - [ITEM] Updated: HeatDemandMode (Switch) - Successfully updated item
+2026-01-20 07:36:13,670 - INFO - [API] Updated existing item: HeatDemand
+2026-01-20 07:36:13,671 - INFO - [ITEM] Updated: HeatDemand (Number) - Successfully updated item
+2026-01-20 07:36:13,674 - INFO - [API] Updated existing item: panasonic_heat_pump_Holiday
+2026-01-20 07:36:13,675 - INFO - [ITEM] Updated: panasonic_heat_pump_Holiday (Number) - Successfully updated item
+2026-01-20 07:36:13,678 - INFO - [API] Updated existing item: panasonic_heat_pump_Holiday
+2026-01-20 07:36:13,678 - INFO - [ITEM] Updated: panasonic_heat_pump_Holiday (Number) - Successfully updated item
+2026-01-20 07:36:13,681 - INFO - [API] Updated existing item: HeatDemandMode
+2026-01-20 07:36:13,681 - INFO - [ITEM] Updated: HeatDemandMode (Switch) - Successfully updated item
+2026-01-20 07:36:13,684 - INFO - [API] Updated existing item: panasonic_heat_pump_Holiday
+2026-01-20 07:36:13,684 - INFO - [ITEM] Updated: panasonic_heat_pump_Holiday (Number) - Successfully updated item
+2026-01-20 07:36:13,687 - INFO - [API] Created new item: Zone1
+2026-01-20 07:36:13,688 - INFO - [ITEM] Created: Zone1 (Switch) - Successfully created item
+2026-01-20 07:36:13,691 - INFO - [API] Created new item: Zone2
+2026-01-20 07:36:13,692 - INFO - [ITEM] Created: Zone2 (Switch) - Successfully created item
+2026-01-20 07:36:13,696 - INFO - [API] Created new item: Zone3
+2026-01-20 07:36:13,697 - INFO - [ITEM] Created: Zone3 (Switch) - Successfully created item
+2026-01-20 07:36:13,701 - INFO - [API] Created new item: Zone4
+2026-01-20 07:36:13,701 - INFO - [ITEM] Created: Zone4 (Switch) - Successfully created item
+2026-01-20 07:36:13,705 - INFO - [API] Created new item: Zone1_proxy
+2026-01-20 07:36:13,705 - INFO - [ITEM] Created: Zone1_proxy (Number) - Successfully created item
+2026-01-20 07:36:13,709 - INFO - [API] Created new item: Zone1_count
+2026-01-20 07:36:13,709 - INFO - [ITEM] Created: Zone1_count (Number) - Successfully created item
+2026-01-20 07:36:13,713 - INFO - [API] Created new item: Zone2_proxy
+2026-01-20 07:36:13,713 - INFO - [ITEM] Created: Zone2_proxy (Number) - Successfully created item
+2026-01-20 07:36:13,716 - INFO - [API] Created new item: Zone2_count
+2026-01-20 07:36:13,717 - INFO - [ITEM] Created: Zone2_count (Number) - Successfully created item
+2026-01-20 07:36:13,720 - INFO - [API] Created new item: Zone3_proxy
+2026-01-20 07:36:13,721 - INFO - [ITEM] Created: Zone3_proxy (Number) - Successfully created item
+2026-01-20 07:36:13,724 - INFO - [API] Created new item: Zone3_count
+2026-01-20 07:36:13,725 - INFO - [ITEM] Created: Zone3_count (Number) - Successfully created item
+2026-01-20 07:36:13,728 - INFO - [API] Created new item: Zone4_proxy
+2026-01-20 07:36:13,728 - INFO - [ITEM] Created: Zone4_proxy (Number) - Successfully created item
+2026-01-20 07:36:13,731 - INFO - [API] Created new item: Zone4_count
+2026-01-20 07:36:13,733 - INFO - [ITEM] Created: Zone4_count (Number) - Successfully created item
+2026-01-20 07:36:13,736 - INFO - [API] Created new item: Lueftung_Aussenlufttemperatur
+2026-01-20 07:36:13,736 - INFO - [ITEM] Created: Lueftung_Aussenlufttemperatur (Number) - Successfully created item
+2026-01-20 07:36:13,739 - INFO - [API] Created new item: Lueftung_Fortlufttemperatur
+2026-01-20 07:36:13,740 - INFO - [ITEM] Created: Lueftung_Fortlufttemperatur (Number) - Successfully created item
+2026-01-20 07:36:13,742 - INFO - [API] Created new item: Lueftung_Zulufttemperatur
+2026-01-20 07:36:13,743 - INFO - [ITEM] Created: Lueftung_Zulufttemperatur (Number) - Successfully created item
+2026-01-20 07:36:13,746 - INFO - [API] Updated existing item: Lueftung_Ablufttemperatur
+2026-01-20 07:36:13,746 - INFO - [ITEM] Updated: Lueftung_Ablufttemperatur (Number) - Successfully updated item
+2026-01-20 07:36:13,749 - INFO - [API] Created new item: Lueftung_eff
+2026-01-20 07:36:13,749 - INFO - [ITEM] Created: Lueftung_eff (Number) - Successfully created item
+2026-01-20 07:36:13,752 - INFO - [API] Created new item: Lueftung_Filterlaufzeit
+2026-01-20 07:36:13,752 - INFO - [ITEM] Created: Lueftung_Filterlaufzeit (Number) - Successfully created item
+2026-01-20 07:36:13,755 - INFO - [API] Created new item: Lueftung_Filterlaufzeit_Message
+2026-01-20 07:36:13,755 - INFO - [ITEM] Created: Lueftung_Filterlaufzeit_Message (String) - Successfully created item
+2026-01-20 07:36:13,760 - INFO - [API] Created new item: Lueftung_Fehlermeldung
+2026-01-20 07:36:13,762 - INFO - [ITEM] Created: Lueftung_Fehlermeldung (String) - Successfully created item
+2026-01-20 07:36:13,771 - INFO - [API] Created new item: Lueftung_FilterfehlerI
+2026-01-20 07:36:13,771 - INFO - [ITEM] Created: Lueftung_FilterfehlerI (Number) - Successfully created item
+2026-01-20 07:36:13,775 - INFO - [API] Created new item: Lueftung_FilterfehlerE
+2026-01-20 07:36:13,776 - INFO - [ITEM] Created: Lueftung_FilterfehlerE (Number) - Successfully created item
+2026-01-20 07:36:13,779 - INFO - [API] Created new item: Lueftung_Status_Message
+2026-01-20 07:36:13,779 - INFO - [ITEM] Created: Lueftung_Status_Message (String) - Successfully created item
+2026-01-20 07:36:13,782 - INFO - [API] Created new item: Lueftung_Aussentemperatur_Message
+2026-01-20 07:36:13,782 - INFO - [ITEM] Created: Lueftung_Aussentemperatur_Message (String) - Successfully created item
+2026-01-20 07:36:13,785 - INFO - [API] Created new item: Lueftung_Innentemperatur_Message
+2026-01-20 07:36:13,785 - INFO - [ITEM] Created: Lueftung_Innentemperatur_Message (String) - Successfully created item
+2026-01-20 07:36:13,788 - INFO - [API] Created new item: Lueftung_Zuluft
+2026-01-20 07:36:13,788 - INFO - [ITEM] Created: Lueftung_Zuluft (Number) - Successfully created item
+2026-01-20 07:36:13,791 - INFO - [API] Created new item: Lueftung_Abluft
+2026-01-20 07:36:13,791 - INFO - [ITEM] Created: Lueftung_Abluft (Number) - Successfully created item
+2026-01-20 07:36:13,794 - INFO - [API] Created new item: Lueftung_Ventilator_Message
+2026-01-20 07:36:13,794 - INFO - [ITEM] Created: Lueftung_Ventilator_Message (String) - Successfully created item
+2026-01-20 07:36:13,797 - INFO - [API] Created new item: Lueftung_Fan_Level
+2026-01-20 07:36:13,797 - INFO - [ITEM] Created: Lueftung_Fan_Level (Dimmer) - Successfully created item
+2026-01-20 07:36:13,800 - INFO - [API] Created new item: Lueftung_Auto_Mode
+2026-01-20 07:36:13,800 - INFO - [ITEM] Created: Lueftung_Auto_Mode (Switch) - Successfully created item
+2026-01-20 07:36:13,803 - INFO - [API] Created new item: Lauko_TP
+2026-01-20 07:36:13,804 - INFO - [ITEM] Created: Lauko_TP (Number) - Successfully created item
+2026-01-20 07:36:13,806 - INFO - [API] Created new item: Lueftung_Bypass
+2026-01-20 07:36:13,806 - INFO - [ITEM] Created: Lueftung_Bypass (Switch) - Successfully created item
+2026-01-20 07:36:13,809 - INFO - [API] Created new item: Zhender_baypass
+2026-01-20 07:36:13,809 - INFO - [ITEM] Created: Zhender_baypass (Switch) - Successfully created item
+2026-01-20 07:36:13,812 - INFO - [API] Created new item: VoiceCommand
+2026-01-20 07:36:13,813 - INFO - [ITEM] Created: VoiceCommand (String) - Successfully created item
+2026-01-20 07:36:13,815 - INFO - [API] Created new item: GateDoors
+2026-01-20 07:36:13,816 - INFO - [ITEM] Created: GateDoors (Switch) - Successfully created item
+2026-01-20 07:36:13,818 - INFO - [API] Created new item: Auto_Mode
+2026-01-20 07:36:13,819 - INFO - [ITEM] Created: Auto_Mode (Number) - Successfully created item
+2026-01-20 07:36:13,821 - INFO - [API] Created new item: Paradox_Arm0
+2026-01-20 07:36:13,822 - INFO - [ITEM] Created: Paradox_Arm0 (String) - Successfully created item
+2026-01-20 07:36:13,824 - INFO - [API] Created new item: Proxy_Paradox_Arm0
+2026-01-20 07:36:13,825 - INFO - [ITEM] Created: Proxy_Paradox_Arm0 (String) - Successfully created item
+2026-01-20 07:36:13,828 - INFO - [API] Created new item: GateButton
+2026-01-20 07:36:13,828 - INFO - [ITEM] Created: GateButton (Switch) - Successfully created item
+2026-01-20 07:36:13,828 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-20 07:36:13,829 - INFO - No bindings found in rules dataset
+2026-01-20 07:36:13,831 - INFO - 
+--- Creating 24 Rules ---
+2026-01-20 07:36:13,835 - INFO -   [API] Created new rule: panasonic_Calculate_Kwh_Heat_water_comsumption_1
+2026-01-20 07:36:13,835 - INFO - [RULE] Created: panasonic_Calculate_Kwh_Heat_water_comsumption_1 (Calculate Kwh Heat water comsumption) - Successfully created rule
+2026-01-20 07:36:13,839 - INFO -   [API] Created new rule: panasonic_Calculate_Kwh_HeatCool_and_water_comsumption_in_seperate_graphs_2
+2026-01-20 07:36:13,839 - INFO - [RULE] Created: panasonic_Calculate_Kwh_HeatCool_and_water_comsumption_in_seperate_graphs_2 (Calculate Kwh Heat/Cool and water comsumption in seperate graphs) - Successfully created rule
+2026-01-20 07:36:13,842 - INFO -   [API] Created new rule: panasonic_COP_Calulation_3
+2026-01-20 07:36:13,843 - INFO - [RULE] Created: panasonic_COP_Calulation_3 (COP Calulation) - Successfully created rule
+2026-01-20 07:36:13,845 - INFO -   [API] Created new rule: panasonic_Sun_detection_4
+2026-01-20 07:36:13,846 - INFO - [RULE] Created: panasonic_Sun_detection_4 (Sun detection) - Successfully created rule
+2026-01-20 07:36:13,848 - INFO -   [API] Created new rule: panasonic_Heating_demand_5
+2026-01-20 07:36:13,849 - INFO - [RULE] Created: panasonic_Heating_demand_5 (Heating demand) - Successfully created rule
+2026-01-20 07:36:13,851 - INFO -   [API] Created new rule: panasonic_Auto_Heating_StopStart_6
+2026-01-20 07:36:13,852 - INFO - [RULE] Created: panasonic_Auto_Heating_StopStart_6 (Auto Heating Stop/Start) - Successfully created rule
+2026-01-20 07:36:13,856 - INFO -   [API] Created new rule: irrigation_Irrigation_zone_counting_1
+2026-01-20 07:36:13,857 - INFO - [RULE] Created: irrigation_Irrigation_zone_counting_1 (Irrigation zone counting) - Successfully created rule
+2026-01-20 07:36:13,859 - INFO -   [API] Created new rule: irrigation_Reset_Daily_Counter_2
+2026-01-20 07:36:13,860 - INFO - [RULE] Created: irrigation_Reset_Daily_Counter_2 (Reset Daily Counter) - Successfully created rule
+2026-01-20 07:36:13,863 - INFO -   [API] Created new rule: airflow_Heat_recovery_efficiency_1
+2026-01-20 07:36:13,864 - INFO - [RULE] Created: airflow_Heat_recovery_efficiency_1 (Heat recovery efficiency) - Successfully created rule
+2026-01-20 07:36:13,867 - INFO -   [API] Created new rule: airflow_Filter_Status_2
+2026-01-20 07:36:13,868 - INFO - [RULE] Created: airflow_Filter_Status_2 (Filter Status) - Successfully created rule
+2026-01-20 07:36:13,871 - INFO -   [API] Created new rule: airflow_Status_Meldung_3
+2026-01-20 07:36:13,872 - INFO - [RULE] Created: airflow_Status_Meldung_3 (Status Meldung) - Successfully created rule
+2026-01-20 07:36:13,875 - INFO -   [API] Created new rule: airflow_Aussentemperatur_Meldung_4
+2026-01-20 07:36:13,875 - INFO - [RULE] Created: airflow_Aussentemperatur_Meldung_4 (Aussentemperatur Meldung) - Successfully created rule
+2026-01-20 07:36:13,879 - INFO -   [API] Created new rule: airflow_Innentemperatur_Meldung_5
+2026-01-20 07:36:13,880 - INFO - [RULE] Created: airflow_Innentemperatur_Meldung_5 (Innentemperatur Meldung) - Successfully created rule
+2026-01-20 07:36:13,883 - INFO -   [API] Created new rule: airflow_Ventilator_Meldung_6
+2026-01-20 07:36:13,883 - INFO - [RULE] Created: airflow_Ventilator_Meldung_6 (Ventilator Meldung) - Successfully created rule
+2026-01-20 07:36:13,886 - INFO -   [API] Created new rule: airflow_Filter_Fehler_7
+2026-01-20 07:36:13,886 - INFO - [RULE] Created: airflow_Filter_Fehler_7 (Filter Fehler) - Successfully created rule
+2026-01-20 07:36:13,889 - INFO -   [API] Created new rule: airflow_Filter_wechseln_8
+2026-01-20 07:36:13,889 - INFO - [RULE] Created: airflow_Filter_wechseln_8 (Filter wechseln) - Successfully created rule
+2026-01-20 07:36:13,892 - INFO -   [API] Created new rule: airflow_Manueller_Eingriff_9
+2026-01-20 07:36:13,892 - INFO - [RULE] Created: airflow_Manueller_Eingriff_9 (Manueller Eingriff) - Successfully created rule
+2026-01-20 07:36:13,895 - INFO -   [API] Created new rule: airflow_Winter_fix_10
+2026-01-20 07:36:13,896 - INFO - [RULE] Created: airflow_Winter_fix_10 (Winter fix) - Successfully created rule
+2026-01-20 07:36:13,903 - INFO -   [API] Created new rule: airflow_Lfterstufe_11
+2026-01-20 07:36:13,904 - INFO - [RULE] Created: airflow_Lfterstufe_11 (Lüfterstufe) - Successfully created rule
+2026-01-20 07:36:13,907 - INFO -   [API] Created new rule: gate_Gate_Voice_Control_1
+2026-01-20 07:36:13,908 - INFO - [RULE] Created: gate_Gate_Voice_Control_1 (Gate Voice Control) - Successfully created rule
+2026-01-20 07:36:13,910 - INFO -   [API] Created new rule: paradox_Manual_Mode_1
+2026-01-20 07:36:13,910 - INFO - [RULE] Created: paradox_Manual_Mode_1 (Manual Mode) - Successfully created rule
+2026-01-20 07:36:13,913 - INFO -   [API] Created new rule: paradox_Auto_arm_and_disarm_2
+2026-01-20 07:36:13,913 - INFO - [RULE] Created: paradox_Auto_arm_and_disarm_2 (Auto arm and disarm) - Successfully created rule
+2026-01-20 07:36:13,915 - INFO -   [API] Created new rule: paradox_Paradox_Arm0_proxy_3
+2026-01-20 07:36:13,916 - INFO - [RULE] Created: paradox_Paradox_Arm0_proxy_3 (Paradox_Arm0 proxy) - Successfully created rule
+2026-01-20 07:36:13,918 - INFO -   [API] Created new rule: paradox_Gate_Button_disable_4
+2026-01-20 07:36:13,918 - INFO - [RULE] Created: paradox_Gate_Button_disable_4 (Gate Button disable) - Successfully created rule
+2026-01-20 07:36:13,918 - INFO - All operations complete - going into STAND BY ...
+2026-01-20 07:36:13,919 - INFO - Execution completed at 2026-01-20 07:36:13.919002
+2026-01-20 07:36:13,919 - INFO - Total duration: 25.86 seconds
+2026-01-20 07:36:13,919 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-20 07:36:13,919 - INFO - Items Created: 63
+2026-01-20 07:36:13,919 - INFO - Items Updated: 20
+2026-01-20 07:36:13,919 - INFO - Rules Created: 24
+2026-01-20 07:36:13,919 - INFO - Rules Skipped: 0
+2026-01-20 07:36:13,919 - INFO - Bindings Installed: 0
+2026-01-20 07:36:13,919 - INFO - Bindings Failed: 0
+2026-01-20 07:36:13,919 - INFO - Bindings Not Installable: 0
+2026-01-20 07:36:13,919 - INFO - Errors: 1
+2026-01-20 07:36:13,919 - INFO - Success Rate: 99.07%
+2026-01-20 07:36:13,919 - INFO - 
+All logs saved to: shared_data/20260120_073548_gemini_MyOpenhab-master
+2026-01-20 07:36:13,920 - INFO - Created completion marker: shared_data/20260120_073548_gemini_MyOpenhab-master/complete.txt

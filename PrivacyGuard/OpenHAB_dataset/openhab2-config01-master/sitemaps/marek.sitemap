@@ -1,0 +1,93 @@
+sitemap marek label="Marek's Dash" {
+   Frame label="Tube Status" {
+      Text item=CentralLine label="Central Line [%s]"
+      Text item=NorthernLine label="Northern Line [%s]"
+   }
+   Frame label="1st Floor" icon="firstfloor" {
+      Group item=TH_16_113_Temperature label="Corridor" icon="corridor" {
+         Switch item=T1_3_109_Switch_1 label="Automated Light" icon="light"
+         Text item=TH_16_113_Temperature label="Temperature: [%s °C]" icon="temperature"
+         Text item=TH_16_113_Humidity label="Humidity: [%s]" icon="humidity"
+         Text item=TH_16_113_DewPoint label="DewPoint: [%s °C]" icon="temperature"
+         Slider item=TR_1_BackLight label="Back Light" icon="slider"
+         Slider item=TR_1_ExternalLight label="Ext Light" icon="slider"
+      }
+      Group item=SV__119_Temperature label="Bathroom" icon="bath" {
+         Switch item=T1_3_109_Switch_2 label="Main Light" icon="light"
+         Switch item=T1_3_109_Switch_3 label="Sink Light" icon="light"
+         Slider item=SV__119_Dimmer icon="slider" label="Sink brightness"
+         Text item=SV__119_Temperature label="Temperature: [%s °C]" icon="temperature"
+         Text item=SV__119_Humidity label="Humidity: [%s]" icon="humidity"
+         Text item=SV__119_DewPoint label="DewPoint: [%s °C]" icon="temperature"
+      }
+      Group item=T1_3_106_Switch_1 label="Bedroom" icon="bedroom" {
+         Switch item=T1_3_106_Switch_1 label="Main Light" icon="light"
+         Switch item=T1_3_106_Switch_2 label="Wall Lights" icon="light"
+         Switch item=T1_3_106_Switch_3 label="Night Light" icon="light"
+      }
+      Group item=T1_3_107_Switch_1 label="Lab" icon="bedroom" {
+         Switch item=T1_3_107_Switch_1 label="Main Light" icon="light"
+         Switch item=T1_3_107_Switch_2 label="Desk Ligths" icon="light"
+         Switch item=T1_3_107_Switch_3 label="Aux Lights" icon="light"
+      }
+      Group item=TransliteAddamsSwitch_MainSwitch label="Addams Family Trslte" icon="energy" {
+         Switch item=TransliteAddamsSwitch_MainSwitch icon="light" label="Translite power"
+      }
+   }
+   Frame label="Ground Floor" icon="groundfloor" {
+      Group item=T1_3_108_Switch_1 label="Living Room" icon="groundfloor" {
+         Switch item=T1_3_108_Switch_1 label="Main Light" icon="light"
+         Switch item=T1_3_108_Switch_2 label="Night Light" icon="light"
+         Switch item=Dual__102_Switch_1 label="Mains Socket CH1" icon="light"
+         Switch item=Dual__102_Switch_2 label="Mains Socket CH2" icon="light"
+         Switch item=D1__126_Switch_1 label="Mood Light" icon="light"
+         Slider item=D1__126_Dimmer icon="slider" label="Mood Light Bright"
+         Switch item=T1_3_112_Open label="Open Curtain" icon="blinds"
+         Switch item=T1_3_112_Stop label="Stop Curtain" icon="blinds"
+         Switch item=T1_3_112_Close label="Close Curtain" icon="blinds"
+      }
+      Group item=T1_2_105_Switch_2 label="Dining Room" icon="kitchen" {
+         Switch item=T1_2_105_Switch_2 label="Main Light" icon="light"
+         Switch item=T1_2_105_Switch_1 label="UNUSED-NOW" icon="light"
+         Switch item=D1__126_Switch_1 label="Mood Light" icon="light"
+         Slider item=D1__126_Dimmer icon="slider" label="Mood Light Bright"
+         Switch item=WFCS_2_130_Open label="Open Curtain" icon="blinds"
+         Switch item=WFCS_2_130_Stop label="Stop Curtain" icon="blinds"
+         Switch item=WFCS_2_130_Close label="Close Curtain" icon="blinds"
+      }
+      Group item=TH_16_101_Temperature label="Kitchen" icon="kitchen" {
+         Text item=TH_16_101_Temperature label="Temperature: [%s °C]" icon="temperature"
+         Text item=TH_16_101_Humidity label="Humidity: [%s]" icon="humidity"
+         Text item=TH_16_101_DewPoint label="DewPoint: [%s °C]" icon="temperature"
+      }
+   }
+	Frame label="Presence" icon="groundfloor" {
+      Group item=MareksPhone label="Marek's more..." {
+         Text item=MareksPhone
+         Text item=MareksPhoneIP
+         Text item=MareksPhoneAP
+         Text item=MareksPhoneESSID
+         Text item=MareksPhoneRSSI
+         Text item=MareksPhoneUptime
+         Text item=MareksPhoneLastSeen
+      }
+      Group item=LiwiasPhone label="Liwia's more..." {
+         Text item=LiwiasPhone
+         Text item=LiwiasPhoneIP
+         Text item=LiwiasPhoneAP
+         Text item=LiwiasPhoneESSID
+         Text item=LiwiasPhoneRSSI
+         Text item=LiwiasPhoneUptime
+         Text item=LiwiasPhoneLastSeen
+      }
+      Group item=WeynisPhone label="Weyni's more..." {
+         Text item=WeynisPhone
+         Text item=WeynisPhoneIP
+         Text item=WeynisPhoneAP
+         Text item=WeynisPhoneESSID
+         Text item=WeynisPhoneRSSI
+         Text item=WeynisPhoneUptime
+         Text item=WeynisPhoneLastSeen
+      }
+	}
+}

@@ -1,0 +1,7 @@
+Strategies {
+	default = everyUpdate
+}
+
+Items {
+	persistence* : strategy = default, restoreOnStartup
+}

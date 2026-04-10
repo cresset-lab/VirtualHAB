@@ -1,0 +1,100 @@
+2026-01-21 06:47:34,048 - INFO - Execution started at 2026-01-21 06:47:34.048914
+2026-01-21 06:47:34,049 - INFO - Output directory: shared_data/20260121_064734_gemini_openhab-config-jessie-master
+2026-01-21 06:47:34,049 - INFO - Output directory: shared_data/20260121_064734_gemini_openhab-config-jessie-master
+2026-01-21 06:47:34,049 - INFO - === Experiment Configuration ===
+2026-01-21 06:47:34,049 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:47:34,049 - INFO - USE_GEMINI: True
+2026-01-21 06:47:34,049 - INFO - ================================
+2026-01-21 06:47:34,049 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:47:34,049 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:47:34,056 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:47:37,070 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:47:40,079 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:47:43,145 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:47:46,169 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:47:46,169 - INFO - Fetched - 4 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:47:46,169 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:47:46,169 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:47:46,169 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:47:46,169 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:47:46,175 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:47:46,176 - INFO - [WARN] No filter specified. Deleting all 6 rules.
+2026-01-21 06:47:46,180 - INFO -   [DELETED] Rule: homie_Athena_Aften_3
+2026-01-21 06:47:46,184 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:47:46,188 - INFO -   [DELETED] Rule: homie_color_to_rgb_1
+2026-01-21 06:47:46,191 - INFO -   [DELETED] Rule: Sun_Sunrise_1
+2026-01-21 06:47:46,194 - INFO -   [DELETED] Rule: Sun_Sunset_2
+2026-01-21 06:47:46,198 - INFO -   [DELETED] Rule: homie_Athena_Morgen_2
+2026-01-21 06:47:46,198 - INFO - Deleted 5 rules, failed 1.
+2026-01-21 06:47:46,198 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:47:46,199 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:47:46,203 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:47:46,203 - INFO - [WARN] No filter specified. Deleting all 4 items.
+2026-01-21 06:47:46,207 - INFO -   [DELETED] Item: homie_sensor_rgb
+2026-01-21 06:47:46,209 - INFO -   [DELETED] Item: homie_sensor_light
+2026-01-21 06:47:46,211 - INFO -   [DELETED] Item: homie_sensor_color
+2026-01-21 06:47:46,213 - INFO -   [DELETED] Item: sonoff_1_state
+2026-01-21 06:47:46,213 - INFO - Deleted 4 items, failed 0.
+2026-01-21 06:47:46,213 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:47:46,214 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 06:47:46,214 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 06:48:02,583 - INFO - [Extraction Complete] Found 8 items
+2026-01-21 06:48:02,584 - INFO - 
+--- Creating 8 Items ---
+2026-01-21 06:48:02,610 - INFO - [API] Created new item: esp_dht22
+2026-01-21 06:48:02,611 - INFO - [ITEM] Created: esp_dht22 (String) - Successfully created item
+2026-01-21 06:48:02,617 - INFO - [API] Created new item: esp_dht22_t
+2026-01-21 06:48:02,617 - INFO - [ITEM] Created: esp_dht22_t (Number:Temperature) - Successfully created item
+2026-01-21 06:48:02,622 - INFO - [API] Created new item: esp_dht22_h
+2026-01-21 06:48:02,622 - INFO - [ITEM] Created: esp_dht22_h (Number:Dimensionless) - Successfully created item
+2026-01-21 06:48:02,627 - INFO - [API] Created new item: esp1_dht22_t
+2026-01-21 06:48:02,627 - INFO - [ITEM] Created: esp1_dht22_t (Number:Temperature) - Successfully created item
+2026-01-21 06:48:02,630 - INFO - [API] Created new item: esp2_dht22_t
+2026-01-21 06:48:02,631 - INFO - [ITEM] Created: esp2_dht22_t (Number:Temperature) - Successfully created item
+2026-01-21 06:48:02,634 - INFO - [API] Created new item: esp3_dht22_t
+2026-01-21 06:48:02,634 - INFO - [ITEM] Created: esp3_dht22_t (Number:Temperature) - Successfully created item
+2026-01-21 06:48:02,638 - INFO - [API] Created new item: temperatures_avg
+2026-01-21 06:48:02,638 - INFO - [ITEM] Created: temperatures_avg (Number:Temperature) - Successfully created item
+2026-01-21 06:48:02,641 - INFO - [API] Created new item: flux_ble_1
+2026-01-21 06:48:02,642 - INFO - [ITEM] Created: flux_ble_1 (Dimmer) - Successfully created item
+2026-01-21 06:48:02,642 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:48:02,642 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 06:48:02,642 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 06:48:02,642 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:48:02,642 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 06:48:02,642 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 06:48:02,643 - INFO - 
+--- Creating 3 Rules ---
+2026-01-21 06:48:02,647 - INFO -   [API] Created new rule: default_Convert_Temp_CtoF_1
+2026-01-21 06:48:02,647 - INFO - [RULE] Created: default_Convert_Temp_CtoF_1 (Convert_Temp_CtoF) - Successfully created rule
+2026-01-21 06:48:02,651 - INFO -   [API] Created new rule: default_Average_Temperature_2
+2026-01-21 06:48:02,651 - INFO - [RULE] Created: default_Average_Temperature_2 (Average_Temperature) - Successfully created rule
+2026-01-21 06:48:02,654 - INFO -   [API] Created new rule: default_Flux_BLE_dimmer_3
+2026-01-21 06:48:02,654 - INFO - [RULE] Created: default_Flux_BLE_dimmer_3 (Flux_BLE_dimmer) - Successfully created rule
+2026-01-21 06:48:02,654 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:48:02,654 - INFO - Execution completed at 2026-01-21 06:48:02.654507
+2026-01-21 06:48:02,654 - INFO - Total duration: 28.61 seconds
+2026-01-21 06:48:02,655 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:48:02,655 - INFO - Items Created: 8
+2026-01-21 06:48:02,655 - INFO - Items Updated: 0
+2026-01-21 06:48:02,655 - INFO - Rules Created: 3
+2026-01-21 06:48:02,655 - INFO - Rules Skipped: 0
+2026-01-21 06:48:02,655 - INFO - Bindings Installed: 0
+2026-01-21 06:48:02,655 - INFO - Bindings Failed: 0
+2026-01-21 06:48:02,655 - INFO - Bindings Not Installable: 1
+2026-01-21 06:48:02,655 - INFO - Errors: 1
+2026-01-21 06:48:02,655 - INFO - Success Rate: 91.67%
+2026-01-21 06:48:02,655 - INFO - 
+All logs saved to: shared_data/20260121_064734_gemini_openhab-config-jessie-master
+2026-01-21 06:48:02,655 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_064734_gemini_openhab-config-jessie-master/complete.txt

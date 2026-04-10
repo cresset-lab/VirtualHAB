@@ -1,0 +1,87 @@
+2026-01-19 07:06:15,005 - INFO - Execution started at 2026-01-19 07:06:15.005238
+2026-01-19 07:06:15,005 - INFO - Output directory: shared_data/20260119_070615_regex_weatherstation
+2026-01-19 07:06:15,005 - INFO - Output directory: shared_data/20260119_070615_regex_weatherstation
+2026-01-19 07:06:15,005 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:06:15,005 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:06:15,007 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:06:18,010 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:06:21,052 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:06:24,109 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:06:27,141 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:06:27,143 - INFO - Fetched - 1 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:06:27,143 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:06:27,143 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:06:27,144 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:06:27,144 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:06:27,152 - INFO - [API] Fetched all rules successfully.
+2026-01-19 07:06:27,154 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-19 07:06:27,162 - INFO -   [DELETED] Rule: default_Switchon_Aquarium_Light_2
+2026-01-19 07:06:27,171 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 07:06:27,179 - INFO -   [DELETED] Rule: default_Switchoff_Aquarium_Light_1
+2026-01-19 07:06:27,179 - INFO - Deleted 2 rules, failed 1.
+2026-01-19 07:06:27,179 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:06:27,179 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:06:27,184 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:06:27,185 - INFO - [WARN] No filter specified. Deleting all 1 items.
+2026-01-19 07:06:27,191 - INFO -   [DELETED] Item: Light_GF_LV_Aquarium
+2026-01-19 07:06:27,191 - INFO - Deleted 1 items, failed 0.
+2026-01-19 07:06:27,194 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:06:27,196 - INFO - 
+--- Creating 7 Items ---
+2026-01-19 07:06:27,205 - INFO - [API] Created new item: TF_Button0
+2026-01-19 07:06:27,212 - INFO - [ITEM] Created: TF_Button0 (Switch) - Successfully created item
+2026-01-19 07:06:27,238 - INFO - [API] Created new item: TF_Humdity
+2026-01-19 07:06:27,240 - INFO - [ITEM] Created: TF_Humdity (Number) - Successfully created item
+2026-01-19 07:06:27,246 - INFO - [API] Created new item: TF_LCDBacklight
+2026-01-19 07:06:27,251 - INFO - [ITEM] Created: TF_LCDBacklight (Number) - Successfully created item
+2026-01-19 07:06:27,257 - INFO - [API] Created new item: TF_Barometer
+2026-01-19 07:06:27,258 - INFO - [ITEM] Created: TF_Barometer (Number) - Successfully created item
+2026-01-19 07:06:27,263 - INFO - [API] Created new item: TF_Barometer_Temperature
+2026-01-19 07:06:27,267 - INFO - [ITEM] Created: TF_Barometer_Temperature (Number) - Successfully created item
+2026-01-19 07:06:27,271 - INFO - [API] Created new item: TF_LCD
+2026-01-19 07:06:27,275 - INFO - [ITEM] Created: TF_LCD (Switch) - Successfully created item
+2026-01-19 07:06:27,281 - INFO - [API] Created new item: TF_AmbientLight
+2026-01-19 07:06:27,282 - INFO - [ITEM] Created: TF_AmbientLight (Number) - Successfully created item
+2026-01-19 07:06:27,282 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:06:27,283 - INFO - No bindings found in rules dataset
+2026-01-19 07:06:27,284 - INFO - 
+--- Creating 7 Rules ---
+2026-01-19 07:06:27,289 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_init_from_Backlight_1
+2026-01-19 07:06:27,290 - INFO - [RULE] Created: tf_Weatherstation_LCD_init_from_Backlight_1 (Weatherstation LCD init from Backlight) - Successfully created rule
+2026-01-19 07:06:27,294 - INFO -   [API] Created new rule: tf_Goodbye_2
+2026-01-19 07:06:27,296 - INFO - [RULE] Created: tf_Goodbye_2 (Goodbye) - Successfully created rule
+2026-01-19 07:06:27,302 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_Backlight_3
+2026-01-19 07:06:27,303 - INFO - [RULE] Created: tf_Weatherstation_LCD_Backlight_3 (Weatherstation LCD Backlight) - Successfully created rule
+2026-01-19 07:06:27,309 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_update_temperature_4
+2026-01-19 07:06:27,310 - INFO - [RULE] Created: tf_Weatherstation_LCD_update_temperature_4 (Weatherstation LCD update temperature) - Successfully created rule
+2026-01-19 07:06:27,314 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_update_humidity_5
+2026-01-19 07:06:27,319 - INFO - [RULE] Created: tf_Weatherstation_LCD_update_humidity_5 (Weatherstation LCD update humidity) - Successfully created rule
+2026-01-19 07:06:27,325 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_update_airpressure_6
+2026-01-19 07:06:27,326 - INFO - [RULE] Created: tf_Weatherstation_LCD_update_airpressure_6 (Weatherstation LCD update airpressure) - Successfully created rule
+2026-01-19 07:06:27,336 - INFO -   [API] Created new rule: tf_Weatherstation_LCD_update_ambientLight_7
+2026-01-19 07:06:27,336 - INFO - [RULE] Created: tf_Weatherstation_LCD_update_ambientLight_7 (Weatherstation LCD update ambientLight) - Successfully created rule
+2026-01-19 07:06:27,337 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:06:27,337 - INFO - Execution completed at 2026-01-19 07:06:27.337526
+2026-01-19 07:06:27,337 - INFO - Total duration: 12.33 seconds
+2026-01-19 07:06:27,339 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:06:27,339 - INFO - Items Created: 7
+2026-01-19 07:06:27,339 - INFO - Items Updated: 0
+2026-01-19 07:06:27,339 - INFO - Rules Created: 7
+2026-01-19 07:06:27,339 - INFO - Rules Skipped: 0
+2026-01-19 07:06:27,339 - INFO - Bindings Installed: 0
+2026-01-19 07:06:27,340 - INFO - Bindings Failed: 0
+2026-01-19 07:06:27,340 - INFO - Bindings Not Installable: 0
+2026-01-19 07:06:27,340 - INFO - Errors: 1
+2026-01-19 07:06:27,340 - INFO - Success Rate: 92.86%
+2026-01-19 07:06:27,340 - INFO - 
+All logs saved to: shared_data/20260119_070615_regex_weatherstation
+2026-01-19 07:06:27,341 - INFO - Created completion marker: shared_data/20260119_070615_regex_weatherstation/complete.txt

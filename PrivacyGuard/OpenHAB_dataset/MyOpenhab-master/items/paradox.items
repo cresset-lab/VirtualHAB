@@ -1,0 +1,7 @@
+String Zone			"Zone [%s]"		(Paradox)   {mqtt="<[broker:paradoxdCTL/out:state:JSONPATH($.data)]"}
+String Status			"Status [%s]"		(Paradox)   {mqtt="<[broker:paradoxdCTL/out:state:JSONPATH($.eventD)]"}
+String Paradox_Arm0   "Zone 0"     (Group_HabPanel_Dashboard) {mqtt=">[broker:paradoxdCTL/in:command:*:MAP(paradox0.map)],<[broker:paradoxdCTL/hassio/Arm:state:default]"}
+String Paradox_Arm1   "Zone 1"     {mqtt=">[broker:paradoxdCTL/in:command:*:MAP(paradox1.map)],<[broker:paradoxdCTL/hassio/Arm:state:default]"}
+//Number Labas              "Status"    {http="<[https://mano.labas.lt/api/login{Authorization=Basic KzM3MDYzODQyODc0OnpvbWJpczIwMDk=}:60000:REGEX(.*?<title>(.*?)</title>(.*))]"}
+Number Auto_Mode   "Arm Mode"  <selfAutoMode> (Paradox)
+String Proxy_Paradox_Arm0 "Zone 0 [%s]" (Group_HabPanel_Dashboard)

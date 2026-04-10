@@ -1,0 +1,102 @@
+SUMMARY
+App Name,fully_v5
+Experiment Mode,regex
+Execution Folder,20260119_062434_regex_fully_v5
+Total Expected,73
+Total Created,79
+Correctly Created,38
+Misconfigured,35
+Missing,0
+Extra,6
+Accuracy (%),52.05
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+StartingWork,Switch,Starting Work Scene
+Pool_Request_Status,Switch,
+WashingMachineEnergyW,Number,Washing Machine Watts [%.2f W]
+BasementStairsTop,Switch,Basement Stairs
+TestSwitchMike,Switch,
+MikeGarageVirtual,Switch,Mike Garage
+Awning,Rollershutter,Awning
+OutdoorPortable,Switch,Christmas Lights
+Awning2,Switch,Awning
+frontdoorE,Switch,front door keypad button E
+frontdoorG,Switch,front door keypad button G
+Outside_Lights,Switch,Outside Lights
+Backyard,Switch,Backyard Lights
+frontdoorD,Switch,front door keypad button D
+Playroom,Switch,Playroom lights
+Basement,Switch,Basement Lights
+Bedtime,Switch,Bedtime Scene
+SchoolMorning,Switch,School Day Morning Scene
+MikeGarage,Switch,Michael Garage
+SunsetTime,DateTime,Sunset [%1$tH:%1$tM]
+DianeGarage,Switch,DGarage
+Pool_Heater,Switch,Pool Heater
+DianeGarageVirtual,Switch,Diane Garage
+MainHallway,Switch,Main Hallway Lights
+Master_Fan,Number,Master Fan
+WashingMachineEnergyA,Number,Washing Machine Current [%.2f A]
+frontdoorH,Switch,front door keypad button H
+Pool_Light,Switch,Pool Light
+Laundry_Room,Switch,Laundry Room
+FrontDoorSensor,Contact,Front door is [%s]
+Master_Fan2,Switch,Master Fan
+frontdoorC,Switch,front door keypad button C
+SunriseTime,DateTime,Sunrise [%1$tH:%1$tM]
+GarageLight,Switch,Garage Light
+TestSwitchDiane,Switch,
+Elevation,Number,Elevation
+frontdoorB,Switch,front door keypad button B
+Landscape_Light,Switch,Landscape Lights
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Master_Diane,Dimmer,Switch,Type mismatch
+Powder_Room,Dimmer,Switch,Type mismatch
+Bookshelf,Dimmer,Switch,Type mismatch
+MikeGarageSensor,Contact,Switch,Type mismatch
+GroundFloor,Group,Switch,Type mismatch
+Echo_Playroom_TTS,String,Switch,Type mismatch
+Echo_Office_TTS,String,Switch,Type mismatch
+Laundry_Room_Hallway,Dimmer,Switch,Type mismatch
+MainFloorHallway,Dimmer,Switch,Type mismatch
+PowderRoomFoyer,Dimmer,Switch,Type mismatch
+BasementStairsScene,Number,Switch,Type mismatch
+Powder_Room_Sconce,Dimmer,Switch,Type mismatch
+BasementRoom,Group,Switch,Type mismatch
+Upstairs_Hallway,Dimmer,Switch,Type mismatch
+Master_Light,Dimmer,Switch,Type mismatch
+TVRoom,Dimmer,Switch,Type mismatch
+DiningRoomMain,Dimmer,Switch,Type mismatch
+NightState,Switch,Number,Type mismatch
+TVRoomScene,Number,Switch,Type mismatch
+DianeGarageSensor,Contact,Switch,Type mismatch
+Upstairs,Group,Switch,Type mismatch
+Laundry_Room_Freezer,Dimmer,Switch,Type mismatch
+Living_Room_Lamp_Left,Dimmer,Switch,Type mismatch
+Living_Room_Lamp_Right,Dimmer,Switch,Type mismatch
+Pool_Pump,Dimmer,Number,Type mismatch
+Master_Mike,Dimmer,Switch,Type mismatch
+TVRoomFireplace,Dimmer,Switch,Type mismatch
+LaundryRoom,Group,Switch,Type mismatch
+DebugSwitch,Switch,Number,Type mismatch
+DiningRoom,Group,Switch,Type mismatch
+Pool_Heat_Timer,String,Number,Type mismatch
+TVRoomAccent,Dimmer,Switch,Type mismatch
+Living_Room_Switch,Dimmer,Number,Type mismatch
+Living_Room_Accent,Dimmer,Switch,Type mismatch
+DiningRoomCentre,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Outside_Lights_Fast,Switch,Created
+BasementMiddle,Switch,Created
+Echo_Mike_TTS,Switch,Created
+LivingRoomLamps,Switch,Created
+BasementRight,Switch,Created
+BasementLeft,Switch,Created

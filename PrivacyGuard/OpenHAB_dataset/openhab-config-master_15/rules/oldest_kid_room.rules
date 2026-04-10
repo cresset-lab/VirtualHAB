@@ -1,0 +1,309 @@
+ 
+// Constants
+val String  LOGGER_NAME = "kd1RmLght"
+var     CONTROL_MODE_NOCHANGE = -1  // indicates "no change needed"
+var     CONTROL_MODE_DISABLE = 0    // indicates to deactivate auto off functionality
+var     CONTROL_MODE_START = 1      // indicates start/restart auto off timer
+
+// Globals
+var   g_kid1RoomLightsOffTimer = null   // For turning off Oldest kid room lights
+
+// Lambdas
+def logStateChange(loggerName,
+    itemChanged){
+    val String LOGGER = loggerName //+ ".stateChange"
+    logDebug(LOGGER, "State of item '{}' changed to '{}'",
+        itemChanged.name,
+        itemChanged.state.toString())
+    true
+}
+
+def logReceivedCommand(loggerName,
+    itemCommanded,
+    command){
+    val String LOGGER = loggerName //+ ".cmdReceived"
+    logDebug(LOGGER, "Item '{}' received command '{}'",
+        itemCommanded.name,
+        command)
+    true
+}
+
+def logReceivedUpdate(loggerName,
+    itemUpdated){
+    val String LOGGER = loggerName //+ ".updReceived"
+    logDebug(LOGGER, "Item '{}' received update",
+        itemUpdated.name)
+    true
+}
+
+
+def logUnexpectedState(loggerName,
+    itemChanged){
+    val String LOGGER = loggerName //+ ".logUnexpectedState"
+    logError(LOGGER, "The state '{}' of item '{}' was unexpected!",
+        itemChanged.state.toString(),
+        itemChanged.name)
+    true
+}
+
+def logReceivedUpdateWithState(loggerName,
+    itemUpdated){
+    val String LOGGER = loggerName //+ ".logReceivedUpdateWithState"
+    logDebug(LOGGER, "Item '{}' received update '{}'",
+        itemUpdated.name,
+        itemUpdated.state)
+    true
+}
+
+def stopTimer(loggerName,
+    timerToStop,
+    timerName){
+    val String LOGGER = loggerName + ".stopTimer"
+    var String dispName = "unknown"
+    if( timerName !== null ) {dispName = timerName}
+    if( timerToStop !== null ) {
+        logDebug(LOGGER,"Stopping timer '{}', isRunning: {}", timerName, timerToStop.isRunning())
+        timerToStop.cancel()
+    } else {
+        logDebug(LOGGER,"Not stopping timer '{}' as it was not instantiated", timerName)
+    }
+    true
+}
+ 
+
+// Motion sensor controls lights
+// Except when motion sensor trigger is disabled
+rule "Oldest kid room lights, motion received update"
+when
+    Item Sensor_FF_Kid1Room_SensorBinary received update
+then
+    val String LOGGER = LOGGER_NAME + ".mtn"
+    val GenericItem itemChanged = Sensor_FF_Kid1Room_SensorBinary
+    val RoofLightDimmer = Dimmer_FF_Kid1Room_SwitchDimmer
+    val SwitchItem MotionTriggerControlItem = Kid1Room_Lights_MotionTrigger_control
+    val NumberItem MotionTriggerStartitem = Kid1Room_Lights_MotionTrigger_startHour
+    val NumberItem MotionTriggerEnditem = Kid1Room_Lights_MotionTrigger_endHour
+    val AutoOffTimeItem = Kid1Room_Lights_AutoOff_setTime
+
+    logReceivedUpdateWithState.apply(LOGGER, itemChanged)
+
+    if( MotionTriggerControlItem.state == OnOffType::ON ) {
+        // Failsafe: newly defined items will hav unknown state until updated
+        if(MotionTriggerStartitem.state == NULL || MotionTriggerStartitem.state == UNDEF ) {
+            logError(LOGGER, "Will not change state of lights as start hour for motion trigger is not set!")
+        } else if(MotionTriggerEnditem.state == NULL || MotionTriggerEnditem.state == UNDEF ) {
+            logError(LOGGER, "Will not change state of lights as start hour for motion trigger is not set!")
+        } else {
+            // Motion trigger timespan is defined, determine config
+            var startHourValue = MotionTriggerStartitem.state
+            logDebug(LOGGER, "Motion trigger start hour value is '{}' configured by item '{}'", startHourValue, MotionTriggerStartitem.name)
+            var endHourValue = MotionTriggerEnditem.state
+            logDebug(LOGGER, "Motion trigger start hour value is '{}' configured by item '{}'", endHourValue, MotionTriggerEnditem.name)
+            val startTime = now.withTimeAtStartOfDay.plusHours(startHourValue)
+            var endtime = now.withTimeAtStartOfDay.plusHours(endHourValue)
+            if( startHourValue > endHourValue ) {
+                // Timespan overlaps midnight, add 1 day to ends time
+                endtime = now.withTimeAtStartOfDay.plusHours(endHourValue).plusDays(1)
+            }
+            logDebug(LOGGER, "Motion trigger start time value is '{}'", startTime)
+            logDebug(LOGGER, "Motion trigger ends time value is '{}'", endtime)
+
+            // Check if current time is within given timespan
+            if( !( now.isAfter(startTime) && now.isBefore(endtime) ) ) {
+                logDebug(LOGGER, "Will not change state of lights as current date '{}' is not between '{}' and '{}'.", now, startTime, endtime)
+            } else {
+                // Log
+                if( startHourValue == endHourValue ) {
+                    logDebug(LOGGER, "Motion will affect lights as current configuration is ON always.")
+                } else {
+                    logDebug(LOGGER, "Motion will affect lights as current date '{}' is between '{}' and '{}'.", now, startTime, endtime)
+                }
+
+ 
+
+                // Kill auto off timer if exists
+                // Do not care if motion is detected or no longer detected,
+                // a new auto off timer will be created as needed below
+                stopTimer.apply(LOGGER, g_kid1RoomLightsOffTimer, "Lights auto off")
+
+   
+                if( itemChanged.state == OnOffType::ON ) {
+                    // Motion detected and hour of day is within timespan of motion trigger enabled --> Turn lights on
+                    logDebug(LOGGER, "Turning lights on.")
+                    RoofLightDimmer.sendCommand(OnOffType::ON)
+                } else if(itemChanged.state == OnOffType::OFF) {
+                    // Motion no longer detected and hour of day is within timespan of motion trigger enabled
+                    //  --> If a timeout for auto off is configured, turn lights off after defined time
+                    var setTimeValue = AutoOffTimeItem.state
+                    if( setTimeValue > 0 ) {
+                        // Start new auto off timer
+                        logDebug(LOGGER, "Setting timer for turning lights off, lights will turn off in {} minutes.", setTimeValue)
+                        
+                        g_kid1RoomLightsOffTimer = createTimer(now.plusMinutes(setTimeValue))
+                        logDebug(LOGGER, "Lights auto off triggered")
+                            RoofLightDimmer.sendCommand(OnOffType::OFF)
+                    } else {
+                        logDebug(LOGGER, "Lights will not turn off automatically as timeout for auto off is {} minutes.", setTimeValue)
+                    }
+                } else {
+                    logUnexpectedState.apply(LOGGER, itemChanged)
+                }
+            }  
+        }  
+
+    } else if( MotionTriggerControlItem.state == OnOffType::OFF ) {
+        logDebug(LOGGER, "Motion trigger is disabled, not changing lights.")
+    } else {
+        logUnexpectedState.apply(LOGGER, MotionTriggerControlItem)
+    }
+end
+
+// When time for auto off changes:
+//  If auto off is disabled stop the auto off timer
+//  If motion sensor is untriggered, re-trigger it to have the motion rule apply a new auto off timer
+//  Update UI status text for auto off
+rule "Oldest kid room lights, Auto off time updated"
+when
+    Item Kid1Room_Lights_AutoOff_setTime received update
+then
+    val String LOGGER = LOGGER_NAME + ".aOffTmeUpd"
+    val GenericItem itemChanged = Kid1Room_Lights_AutoOff_setTime
+    val MotionTriggerSensorItem = Sensor_FF_Kid1Room_SensorBinary
+    val StringItem AutoOffStatusItem = Kid1Room_Lights_AutoOff_setTime_config
+    var controlValue = itemChanged.state
+    var String statusText
+
+    logReceivedUpdateWithState.apply(LOGGER, itemChanged)
+
+    if( controlValue < 1 ) {
+        logDebug(LOGGER, "Auto off time is {} minutes, cancelling auto off timer if it exists.", controlValue)
+        stopTimer.apply(LOGGER, g_kid1RoomLightsOffTimer, "Lights auto off")
+        statusText = "OFF"
+    } else {
+        logDebug(LOGGER, "Auto off time is {} minutes.", controlValue)
+        // If montion sensor is untriggered it must be re-triggered to activate auto off timer
+        // if montion sensor is triggered it will post OFF state itself after configured intervall
+        if( MotionTriggerSensorItem.state == OnOffType::OFF ) {
+            logDebug(LOGGER, "Will re-trigger motion sensor to (re-)activate auto off timer.", controlValue)
+            MotionTriggerSensorItem.postUpdate(OnOffType::OFF)
+        }
+        statusText = controlValue
+    }
+
+    logDebug(LOGGER, "Auto off UI text is: {}", statusText)
+    AutoOffStatusItem.postUpdate(statusText)
+end
+
+// When auto off is enabled/disabled:
+//  If auto off is disabled stop the auto off timer
+//  If auto off is enabled and motion sensor is untriggered, re-trigger it to have the motion rule apply a new auto off timer
+//  Update UI status text for motion trigger
+rule "Oldest kid room lights, Motion trigger control received update"
+when
+    Item Kid1Room_Lights_MotionTrigger_control received update
+then
+    val String LOGGER = LOGGER_NAME + ".aOffCtlChg"
+    val GenericItem itemChanged = Kid1Room_Lights_MotionTrigger_control
+    val SwitchItem MotionTriggerSensorItem = Sensor_FF_Kid1Room_SensorBinary
+    val NumberItem MotionTriggerStartitem = Kid1Room_Lights_MotionTrigger_startHour
+    val NumberItem MotionTriggerEnditem = Kid1Room_Lights_MotionTrigger_endHour
+    val StringItem MotionTriggerStatusItem = Kid1Room_Lights_MotionTrigger_config
+
+    logReceivedUpdateWithState.apply(LOGGER, itemChanged)
+
+    if( itemChanged.state == OnOffType::OFF ) {
+        logDebug(LOGGER, "Cancelling auto off timer if it exists.")
+        stopTimer.apply(LOGGER, g_kid1RoomLightsOffTimer, "Lights auto off")
+    } else {
+        // If montion sensor is untriggered it must be re-triggered to activate auto off timer
+        // if montion sensor is triggered it will post OFF state itself after configured intervall
+        if( MotionTriggerSensorItem.state == OnOffType::OFF ) {
+            logDebug(LOGGER, "Will re-trigger motion sensor to activate auto off timer.")
+            MotionTriggerSensorItem.postUpdate(OnOffType::OFF)
+        }
+    }
+
+    // Determine UI status text
+    var startHourValue = MotionTriggerStartitem.state
+    logDebug(LOGGER, "Motion trigger start hour value is '{}' configured by item '{}'", startHourValue, MotionTriggerStartitem.name)
+    var endHourValue = MotionTriggerEnditem.state
+    logDebug(LOGGER, "Motion trigger start hour value is '{}' configured by item '{}'", endHourValue, MotionTriggerEnditem.name)
+    var String statusText = itemChanged.state
+    if( itemChanged.state == OnOffType::ON ) {
+        if( startHourValue == endHourValue ) {
+            statusText += " always"
+        } else {
+            statusText += startHourValue+endHourValue
+        }
+    }
+
+    // Update UI status text
+    logDebug(LOGGER, "Motion control UI text is: {}", statusText)
+    MotionTriggerStatusItem.postUpdate(statusText)
+
+end
+
+// When the start or ends time changes
+//  Trigger motion trigger control rule to have it handle logic with updated value
+rule "Oldest kid room lights, Auto off start/ends time state change"
+when
+    Item Kid1Room_Lights_MotionTrigger_startHour changed
+    or
+    Item Kid1Room_Lights_MotionTrigger_endHour changed
+then
+    val String LOGGER = LOGGER_NAME + ".aOfftimeChg"
+    val SwitchItem MotionTriggerControlItem = Kid1Room_Lights_MotionTrigger_control
+    logStateChange.apply(LOGGER, triggeringItem)
+
+    // Motion trigger control will re-trigger motion item as needed and update UI status text
+    // Post update to control with current state to trigger it's logic
+    MotionTriggerControlItem.postUpdate(MotionTriggerControlItem.state)
+end
+ 
+// When the UI control element change state
+rule "Oldest kid room lights, Auto off control item state change"
+when
+    Item Kid1Room_Lights_AutoOff_control received update
+then
+    val String LOGGER = LOGGER_NAME + ".aOffTm"
+    logReceivedUpdateWithState.apply(LOGGER, triggeringItem)
+
+    val NumberItem AutoOffControlItem = Kid1Room_Lights_AutoOff_control
+    val NumberItem AutoOffSetTimeItem = Kid1Room_Lights_AutoOff_setTime
+
+    var controlValue = AutoOffControlItem.state
+
+    logDebug(LOGGER, "Auto off control received command {}.", controlValue)
+
+    if( controlValue != CONTROL_MODE_NOCHANGE ) {
+        // Failsafe default to timer off in case of problems
+        if( AutoOffSetTimeItem.state == NULL || AutoOffSetTimeItem.state == UNDEF ) {
+            logWarn(LOGGER, "Item '{}' has state NULL or UNDEF!", AutoOffSetTimeItem.name)
+            AutoOffSetTimeItem.postUpdate(0)
+        }
+
+        // Determine new set time
+        // Failsafe default to timer off in case of problems
+        var int setTimeValue = 0
+        if( AutoOffSetTimeItem.state != NULL && AutoOffSetTimeItem.state != UNDEF ) {
+            setTimeValue = (AutoOffSetTimeItem.state as DecimalType).intValue
+        } else {
+            logWarn(LOGGER, "Item '{}' has state NULL or UNDEF, default set time {} will be used!", AutoOffSetTimeItem.name, setTimeValue)
+        }
+        logDebug(LOGGER, "Current set time value is {}", setTimeValue)
+
+        var int newSetTime = Math.max(0, setTimeValue + controlValue) // never negative
+        if( controlValue == CONTROL_MODE_START ) {
+            newSetTime = setTimeValue   // no change, just start/restart auto off timer
+        } else if( controlValue == CONTROL_MODE_DISABLE) {
+            newSetTime = 0              // 0 will result in termination of auto off timer
+        }
+        logDebug(LOGGER, "New set time value is {}", newSetTime)
+
+        // Apply new set time
+        AutoOffSetTimeItem.postUpdate(newSetTime)
+
+        // To prevent the UI showing button in "pressed" state
+        AutoOffControlItem.postUpdate(CONTROL_MODE_NOCHANGE)
+    }
+end

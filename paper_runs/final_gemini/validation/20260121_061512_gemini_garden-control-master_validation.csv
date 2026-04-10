@@ -1,0 +1,73 @@
+SUMMARY
+App Name,garden-control-master
+Experiment Mode,gemini
+Execution Folder,20260121_061512_gemini_garden-control-master
+Total Expected,38
+Total Created,50
+Correctly Created,35
+Misconfigured,3
+Missing,0
+Extra,12
+Accuracy (%),92.11
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+StatusText,String,
+LastEvent,String,
+Irr_Switch,Switch,
+Elevation,Number,Elevation
+LawnIrrigationInterVal,Number,
+Sunset_Time,DateTime,[%1$tH:%1$tM]
+Fill_Switch,Switch,
+LocalCurrentCloudiness,Number:Dimensionless,Current cloudiness [%d %unit%]
+SoilHumTreshold,Number,
+RainProb,Number,
+UpdateLevelSwitch,Switch,
+NoIrrigationPreset,Switch,
+Azimuth,Number:Angle,Azimuth
+Display_level_out,Number,
+LawnIrrigationTimeLeft,Number,
+TestModeSwitch,Switch,
+Irrigating,Switch,
+MoonDistance,Number:Length,MoonDistance [%.1f %unit%]
+LawnIrrigationSwitch,Switch,
+SystemStatusText,String,
+Valve_Switch,Switch,
+Hum_Solar1,Number,
+MoonRise,DateTime,Mondaufgang
+FillTimerActive,Switch,
+MoonPhase,String,MoonPhase
+MoonSet,DateTime,Monduntergang
+IgnoreWeatherSwitch,Switch,
+Set_alive,Switch,
+InitSwitch,Switch,
+Level_out,String,
+LocalCurrentRainVolume,Number,Current rain volume [%.1f %unit%]
+SunCulm1,Number,
+GardencontrolPowerSupply,Switch,Stromversorgung Pumpe und Ventil
+wanAddress,String,
+Sunrise_Time,DateTime,[%1$tH:%1$tM]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+water_on_off,String,Number,Type mismatch
+isRaining_out,String,Switch,Type mismatch
+irr_on_off,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+DEPRESSURE_TIME,Number,Created
+gBatteries,Group,Created
+gWeatherItems,Group,Created
+MANUAL_IRRIGATION_TIME,Number,Created
+TempAverage,Number,Created
+Temp_Solar1,Number,Created
+LAWN_IRRIGATION_TIME,Number,Created
+RainAverage,Number,Created
+ForecastRainVolumesGroup,Group,Updated
+SOIL_HUM_TRESHOLD,Number,Created
+gBatteriesMin,Group,Created
+SCRIPT_DIR,String,Created

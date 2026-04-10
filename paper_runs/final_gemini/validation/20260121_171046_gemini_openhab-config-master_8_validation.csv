@@ -1,0 +1,43 @@
+SUMMARY
+App Name,openhab-config-master_8
+Experiment Mode,gemini
+Execution Folder,20260121_171046_gemini_openhab-config-master_8
+Total Expected,19
+Total Created,20
+Correctly Created,14
+Misconfigured,5
+Missing,0
+Extra,1
+Accuracy (%),73.68
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+espresso,Switch,Espresso Machine
+miniRemoteButtonC,Switch,mini remote button c
+diningCeiling,Dimmer,Dining Room Ceiling [%%]
+entryDoorSensor,Contact,door sensor [MAP(contact.map):%s]
+miniRemoteButtonA,Switch,mini remote button a
+bedsideRight,Dimmer,Bedside Right [%%]
+bathroomFan,Switch,Bathroom Fan
+leakSensor,Contact,leak sensor [MAP(contact.map):%s]
+kitchenCeiling,Dimmer,Kitchen Ceiling [%%]
+miniRemoteButtonB,Switch,mini remote button b
+kitchenMiddle_Color,Color,Kitchen Middle Globe
+vacationMode,Switch,Vacation Mode
+entryCeiling,Dimmer,Entry Ceiling [%%]
+Sunset_Event,Switch,Sunset Event
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+kitchenRandom,Color,Switch,Type mismatch
+gHueKitchenCT,Group,Dimmer,Type mismatch
+gHueKitchenColor,Group,Color,Type mismatch
+gHueKitchen,Group,Dimmer,Type mismatch
+livingRoomLamp,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gLights,Group,Created

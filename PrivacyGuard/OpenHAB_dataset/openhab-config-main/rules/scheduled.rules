@@ -1,0 +1,79 @@
+import org.openhab.core.library.types.*
+import org.openhab.core.persistence.*
+import org.openhab.model.script.actions.*
+import org.joda.time.*
+
+//var Boolean nightMode = false
+
+val int lowBatteryThreshold = 30
+
+rule "Battery Monitor"
+when Time cron "00 00 05 ? * MON"
+then
+    int cnt=0
+    for(member in BatteryStatus.allMembers){
+    	if(member.state<lowBatteryThreshold){
+    		cnt=cnt+1
+    	}
+    }
+    if(cnt>0){
+    val report = ""
+
+        val message = "Battery levels:\n\n" + report + "\n\nRegards,\n\nopenHab"
+
+        sendNotification("jh.stores1@gmail.com", message)
+    }
+end
+
+rule "Schedule: Initialize Weekly: Sonntag 00 Uhr"
+when
+	Time cron "00 00 00 ? * SUN"
+then
+	// Schlafzimmerfenster
+	DCH_WT_Kontakt_LueftungenWoechentlich.postUpdate (DCH_WT_Kontakt_LueftungenProWoche.state)
+	DCH_WT_Kontakt_LueftungenProWoche.postUpdate (0)
+	// Terrassentuer
+	DCH_Kontakt_LueftungenWoechentlich.postUpdate (DCH_Kontakt_LueftungenProWoche.state)
+	DCH_Kontakt_LueftungenProWoche.postUpdate (0)
+	// Kinderzimmer
+	DCH_KID_Kontakt_LueftungenWoechentlich.postUpdate (DCH_KID_Kontakt_LueftungenProWoche.state)
+	DCH_KID_Kontakt_LueftungenProWoche.postUpdate (0)
+	// Arbeitszimmer / Kind 2
+	DCH_WORK_Kontakt_LueftungenWoechentlich.postUpdate (DCH_WORK_Kontakt_LueftungenProWoche.state)
+	DCH_WORK_Kontakt_LueftungenProWoche.postUpdate (0)
+end
+
+rule "Schedule: Alarm OFF 6AM Mo.-So"
+when
+	Time cron "0 0 6 ? * *"
+then
+	NightMode.postUpdate ( OFF )
+	
+	if (OperationMode.state < 3) {
+		sendCommand(MAN_AlarmMode, OFF)
+	}
+end
+
+ 
+rule "Schedule: Alarm OFF 7AM Sa.-So."
+when
+	Time cron "0 0 7 ? * SAT-SUN"
+then
+	NightMode.postUpdate ( OFF )
+	
+	if (OperationMode.state < 3) {
+		sendCommand(MAN_AlarmMode, OFF)	
+	}
+end
+ 
+
+rule "Schedule: Alarm ON 1AM Mo.-So."
+when
+	Time cron "0 0 1 ? * *"
+then
+	sendCommand(MAN_AlarmMode, ON)
+	NightMode.postUpdate ( ON )
+end
+
+
+ 

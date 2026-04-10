@@ -1,0 +1,100 @@
+SUMMARY
+App Name,openhab3_casatenovo-master
+Experiment Mode,gemini
+Execution Folder,20260121_171429_gemini_openhab3_casatenovo-master
+Total Expected,58
+Total Created,77
+Correctly Created,58
+Misconfigured,0
+Missing,0
+Extra,19
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+M_Total_Real_Power_Value_abs,Number:Power,Assorbimento [%.1f kW]
+DaikinACUnit_Power_Soggiorno,Switch,ON/OFF Condizionatore Soggiorno
+DaikinACUnit_SetPoint_Letto,Number:Temperature,SetPoint Condizionatore Camera da Letto
+DaikinACUnit_Power_Studio,Switch,ON/OFF Condizionatore Studio
+Prodino0_in1,String,Stato Antifurto [%s]
+SpeedtestResultUp,Number,Upload [%.2f Mbit/s]
+ElettrovalvolaAcqua,Switch,Elettrovalvola acqua []
+SpeedtestResultPing,Number,Ping [%.3f ms]
+AvgTemperature,Number:Temperature,Temperatura media interna [%.1f °C]
+Riscaldamento_Modo,Number,Modo riscaldamento
+IkeaLed1B,Dimmer,Intensità luminosa Led1 Ingresso [%d %%]
+SpeedtestRunning,String,Speedtest running ... [%s]
+SpeedtestRerun,Switch,Manuale
+SpeedtestSummary,String,Speedtest [%s]
+Lumi1M,String,Term. Mode [%s]
+Total_Radiation,Number:Intensity,Irraggiamento totale [%.2f %unit%]
+I_AC_Power_Value,Number:Power,Produzione [%.1f kW]
+ResetContatoreAcqua,Switch,Reset contatore acqua []
+DaikinACUnit_SetPoint_Cameretta,Number:Temperature,SetPoint Condizionatore Cameretta
+FGBS222_013_Input2,Switch,IR Corridoio [MAP(ir.map):%s]
+Scena,Number,Scena
+Presence_Auto,Switch,
+StudioLuce,Switch,Luce Studio
+DaikinACUnit_Mode_Soggiorno,String,Modalità Condizionatore Soggiorno
+SunElevation,Number,Elevazione
+FGBS001_007_SensorBinary1,Switch,Stato Serranda Garage[MAP(serrande.map):%s]
+Power_Teoric_Available,Number:Power,Potenza teorica disponibile [%.1f kW]
+DaikinACUnit_SetPoint_Studio,Number:Temperature,SetPoint Condizionatore Studio
+FGS221_016_SwitchBinary1,Switch,"TV, Ampli"
+DaikinACUnit_Mode_Studio,String,Modalità Condizionatore Studio
+Aqara2M,String,Term. Mode [%s]
+Presence_Timer,Switch,
+Riscaldamento_Auto_SP,Number,SetPoint Auto [%.1f °C]
+M_Total_Real_Power_Value,Number:Power,Potenza totale reale [%.1f kW]
+SpeedtestResultDown,Number,Download [%.2f Mbit/s]
+EqCondSetPoint,Number:Temperature,SetPoint ALL [%.1f °C]
+Riscaldamento_Man_SP,Number,SetPoint manuale [%.1f °C]
+IkeaIngressoB,Dimmer,Ingresso Intesità [%d %%]
+SpeedtestResultImage,String,Immagine
+DaikinACUnit_SetPoint_Soggiorno,Number:Temperature,SetPoint Condizionatore Soggiorno
+Aqara1S,Number,SetPoint [%.1f °C]
+Aqara1M,String,Term. Mode [%s]
+DaikinACUnit_Power_Letto,Switch,ON/OFF Condizionatore Camera da Letto
+DaikinACUnit_Power_Cameretta,Switch,ON/OFF Condizionatore Cameretta
+DaikinACUnit_Mode_Cameretta,String,Modalità Condizionatore Cameretta
+DaikinACUnit_Mode_Letto,String,Modalità Condizionatore Camera da Letto
+Power_Used,Number:Power,Potenza richiesta [%.1f kW]
+FGD211_003_SwitchDimmer,Dimmer,Luce Corridoio [%d %%]
+FGS221_002_SwitchBinary2,Switch,Caldaia [MAP(caldaia.map):%s]
+Aqara2S,Number,SetPoint [%.1f °C]
+FGS222_004_SwitchBinary1,Switch,Luce Portone
+Lumi1T,Number:Temperature,Temperatura Corridoio Lumi1T [%.1f °C]
+Presence,Switch,Someone is Present
+SpeedtestResultDate,DateTime,"Last Run [%1$td.%1$tm.%1$tY, %1$tH:%1$tM]"
+IkeaLed2B,Dimmer,Intensità luminosa Led2 Ingresso [%d %%]
+AvgUmidita,Number,Umidità media interna [%.0f %%]
+Lumi1S,Number,SetPoint [%.1f °C]
+FGS222_006_SwitchBinary2,Switch,Luce Garage
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+FGS221_22_switch_binary1,Switch,Created
+Counter,Number,Created
+M_AC_Power_POST,Number,Created
+WPS104_tensione_potenza,String,Created
+FGS222_18_switch_binary,Switch,Created
+gWaterSensors,Group,Created
+MeterWatts_R220P_QE_ZW11,Number:Power,Created
+gPresence_Sensors,Group,Updated
+SwitchBinary1_LuceLatoPorta_Cameretta_ZW18,Switch,Created
+DaikinACUnit_SetPoint_All,Number,Created
+ResetCounter,Switch,Created
+SensorBinary1_IRMotion_Cameretta_ZW17,Switch,Created
+gAvgUmidita,Group,Created
+SwitchDimmer_Luce_Corridoio_ZW20,Dimmer,Created
+DaikinACUnit_Power_Salotto,Switch,Created
+M_AC_Power_POST_abs,Number,Created
+gAvgTemperatura,Group,Created
+gEqCondSetPoint,Group,Created
+SwitchBinary1_AlberoNatale_Salotto_ZW22,Switch,Created

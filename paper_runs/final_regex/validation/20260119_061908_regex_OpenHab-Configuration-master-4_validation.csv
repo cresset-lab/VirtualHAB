@@ -1,0 +1,54 @@
+SUMMARY
+App Name,OpenHab-Configuration-master-4
+Experiment Mode,regex
+Execution Folder,20260119_061908_regex_OpenHab-Configuration-master-4
+Total Expected,30
+Total Created,31
+Correctly Created,20
+Misconfigured,10
+Missing,0
+Extra,1
+Accuracy (%),66.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Light_LivingroomC,Switch,Białe
+Light_GF_Living_TableSL,Switch,Salon żyrandol
+Light_GF_Toilet,Number,Światło [%d lx ]
+Temperature_GF_Balcony,Number,Balkon [%.1f °C]
+Lightning,Number,Uderzył piorun: [%d ]
+Humidity_GF_Balcony,Number,Wilgotność na balkonie [%.1f]
+Rain,Number,Deszcz [%d ]
+PresenceMagda_PhoneMqttHome,Switch,Magda @ Home
+Light_GF_Bath,Number,Światło w łazience [%d lx ]
+Temperature_GF_Kitchen,Number,Kuchnia [%.1f °C]
+LightningDistance,Number,Odleglość ostatniego pioruna [%d km]
+Light_GF_Balcony,Number,Światło na balkonie [%d lx ]
+RuchKorytarz,Switch,
+Light_GF_Bedroom_CeilingSL,Switch,Sypialnia żyrandol
+PresenceCayco_PhoneMqttHome,Switch,Cayco @ Home
+Humidity_GF_Toilet,Number,Wilgotność w toalecie [%.1f]
+Gas_GF_Kitchen,Number,Dym [%.1f ppm]
+Pressure,Number,Ciśnienie [%.1f Pa ]
+Voltage_GF_Kitchen,Number,Stan baterii [%d mV]	
+TestSwitch,Switch,Test Switch
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+RGBLight1,Color,Switch,Type mismatch
+Noise_GF_Bath,Dimmer,Number,Type mismatch
+FanSwitch,Switch,Number,Type mismatch
+RGBLight3,Color,Switch,Type mismatch
+Lodowka,Contact,Number,Type mismatch
+Scene_General,Number,Switch,Type mismatch
+Window_GF_Fridge,Number,Contact,Type mismatch
+Pranie,Switch,Number,Type mismatch
+RGBLight,Color,Switch,Type mismatch
+Light_GF_ToiletS,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Lights,Switch,Created

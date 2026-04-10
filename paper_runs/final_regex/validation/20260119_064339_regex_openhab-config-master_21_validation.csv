@@ -1,0 +1,52 @@
+SUMMARY
+App Name,openhab-config-master_21
+Experiment Mode,regex
+Execution Folder,20260119_064339_regex_openhab-config-master_21
+Total Expected,29
+Total Created,29
+Correctly Created,10
+Misconfigured,19
+Missing,0
+Extra,0
+Accuracy (%),34.48
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SWITCH_HKAVR,Switch,Receiver
+SWITCH_APLTV,Switch,Apple TV
+HUE_LAMP_WZD_CT,Dimmer,Wohnzimmer Decke CT
+HUE_LAMP_WZW,Dimmer,Wohnzimmer Wand
+OSRAM_WOHNWAND,Switch,Wohnwand
+HUE_LAMP_WZD,Dimmer,Wohnzimmer Decke
+Hue_Motion_Kueche,Switch,
+Hue_Motion_Flur,Switch,
+HUE_LAMP_WZW_CT,Dimmer,Wohnzimmer Wand CT
+SWITCH_LGTV,Switch,TV
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+HUE_LAMP_KUK,Dimmer,Switch,Type mismatch
+HUE_MODE_SZ,Color,String,Type mismatch
+HUE_MODE_KU,Dimmer,String,Type mismatch
+HUE_LAMP_EZD,Dimmer,Switch,Type mismatch
+HARMONY_HKAVR,String,Switch,Type mismatch
+HUE_LAMP_FLD,Color,Number,Type mismatch
+HARMONY_APLTV,String,Switch,Type mismatch
+HUE_LAMP_SZL,Color,Switch,Type mismatch
+HUE_MODE_ALL,Color,String,Type mismatch
+HUE_LAMP_EZD_CT,Dimmer,Switch,Type mismatch
+Hue_Remote_Flur,String,Number,Type mismatch
+SW_SETTINGS_FERNSEHEN,Switch,Number,Type mismatch
+HUE_MODE_WZ_CT,Dimmer,String,Type mismatch
+OSRAM_KUECHE_STRIP,Switch,Number,Type mismatch
+SWITCH_ALARM_SYSTEM,Switch,Number,Type mismatch
+HUE_LAMP_SZD,Color,Switch,Type mismatch
+HARMONY_LGTV,String,Switch,Type mismatch
+Hue_Remote_SZ,String,Number,Type mismatch
+HUE_MODE_WZ,Dimmer,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

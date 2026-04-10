@@ -1,0 +1,169 @@
+SUMMARY
+App Name,openhab-config-main
+Experiment Mode,gemini
+Execution Folder,20260121_224640_gemini_openhab-config-main
+Total Expected,127
+Total Created,144
+Correctly Created,124
+Misconfigured,1
+Missing,2
+Extra,19
+Accuracy (%),97.64
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+wzRGBW_R,Dimmer,Rot [%d %%]
+wzRGBW_B,Dimmer,Blau [%d %%]
+DCH_Kontakt,Contact,Terrassentür [MAP(OpenClosed_Window.map):%s]
+EyeMotion,Switch,Bad Motion [%s]
+WP_Universal,Switch,Hifi
+iPhone_Julia,Switch,Julia iPhone [%s]
+HueZoneKorridorSwitch,Switch,Hue Zone: Vorderer Flur [%s]
+AquariumState,String,Aquarium [%s]
+WohnzimmerHealth,String,Wohnen [%s]
+WP_WohnzimmerColorOff,Number,LED Modus OFF
+DCH_WT_Kontakt_LueftungenProWoche,Number,Anzahl Lüftungen diese Woche [%.0f]
+PlayPS4_Dummy,Switch,Enable PS4
+EyeBattery,Number,Bad Batterie [%d %%]
+Flood_Kitchen_LastAlert,DateTime,Flood Alert Kueche [%1$td.%1$tm. %1$tH:%1$tM]
+BadHealth,String,Bad [%s]
+MAN_AlarmMode,Switch,Alarm aktivieren
+BadStatus,String,Bad: [%s]
+DCH_KID_Kontakt_LastOpen,DateTime,Letzte Lüftung [%1$td.%1$tm. %1$tH:%1$tM]
+Wall_Plug,Switch,Kaffeemaschine
+DCH_WT_Temperatur,Number,Schlafzimmer Temperatur [%.1f °C]
+DCH_WORK_Kontakt,Contact,Tim Fenster [MAP(OpenClosed_Window.map):%s]
+HP_Command_DisplayLight,Dimmer,Display Helligkeit
+DCH_WORK_Kontakt_LastOpen,DateTime,Letzte Lüftung [%1$td.%1$tm. %1$tH:%1$tM]
+MiRobot_Vacuum_Spot_Echo,Switch,Spotsauger
+SchlafzimmerHealth,String,Schlafen [%s]
+MS_Lumin,Number,Multisensor Luminance [%.0f Lux]
+DCH_WORK_Helligkeit,Number,Tim Helligkeit [%.0f %%]
+TemperatureSensors,Group,
+HueZoneTVSwitch,Switch,Hue Zone TV [%s]
+DCH_BM_Battery,Number,Flur Batterie [%d %%]
+HP_Command,String,
+MS_Motion,Switch,Multisensor Bewegung [%s]
+ArbeitszimmerHealth3,String,Lüftung [%s]
+EyeTemperature,Number,Bad Temperatur [%.1f °C]
+EyeLuminance,Number,Bad Helligkeit [%.1f]
+NAS,Switch,Festplatte
+DCH_BM_Motion_LastMovement,DateTime,Bewegung Flur [%1$td.%1$tm. %1$tH:%1$tM]
+DCH_KID_Battery,Number,Maria Batterie [%d %%]
+SchlafzimmerHealth3,String,Lüftung [%s]
+DCH_BM_Temperatur,Number,Flur Temperatur [%.1f °C]
+FlurHealth2,String,Bewegung [%s]
+BadStatusType,String,[%s]
+FlurHealth1,String,Klima [%s]
+WohnzimmerHealth3,String,Lüftung [%s]
+DCH_KID_Kontakt,Contact,Maria Fenster [MAP(OpenClosed_Window.map):%s]
+LG_TV_Volume,Dimmer,Volume [%d]
+DCH_Kontakt_LueftungenWoechentlich,Number,Lüftungen/Woche (avg.) [%.0f]
+AstroIsNight,Switch,Nacht [%s]
+DCH_KID_Kontakt_LueftungenWoechentlich,Number,Lüftungen/Woche (avg.) [%.0f]
+wzRGBW_ManualTrigger,Switch,Trigger manually
+Eye_Motion_LastMovement,DateTime,Bewegung Bad [%1$td.%1$tm. %1$tH:%1$tM]
+KinderzimmerHealth2,String,Offen [%s]
+DCH_WT_Kontakt_Lueftungsdauer,Number,Letzte Lüftungsdauer [%.0f min]
+KinderzimmerHealth1,String,Klima [%s]
+DCH_WORK_Kontakt_LueftungenWoechentlich,Number,Lüftungen/Woche (avg.) [%.0f]
+RM3,String,Remote
+denon_avr_command,String,Command [%s]
+OpenWindowsOverall,String,Offene Fenster [%s]
+DCH_BM_Motion,Switch,Flur [%s]
+DCH_KID_Kontakt_Lueftungsdauer,Number,Letzte Lüftungsdauer [%.0f min]
+TV_Power_Echo,Switch,Fernseher
+DCH_KID_Temperatur,Number,Maria Temperatur [%.1f °C]
+LEDManualMode,Switch,Manuelle LED Steuerung
+BatteryStatus,Group,
+KinderzimmerHealth,String,Maria [%s]
+ArbeitszimmerHealth,String,Tim [%s]
+DCH_KID_Helligkeit,Number,Maria Helligkeit [%.0f %%]
+Aussensteckdose,Switch,Kaffeemaschine
+FlurStatus,String,Flur: [%s]
+HP_Command_DimScreen,Switch,Tablet
+WallPlug_AutoOff,Switch,Automatisch Abschaltung Steckdosen
+DCH_WORK_Kontakt_LueftungenProWoche,Number,Anzahl Lüftungen diese Woche [%.0f]
+DCH_Kontakt_LueftungenProWoche,Number,Anzahl Lüftungen diese Woche [%.0f]
+LG_TV_ChannelDummy,Number,ChannelUpDown
+WP_Universal_Power,Number,Aktueller Verbrauch [%.1f W]
+WohnzimmerHealth2,String,Bewegung [%s]
+PresenceDetection,Switch,Presence Detection
+ArbeitszimmerHealth2,String,Offen [%s]
+HP_Command_BlinkFlash,Switch,Blinken
+SchlafzimmerHealth1,String,Klima [%s]
+DCH_WT_Kontakt,Contact,Schlafzimmerfenster [MAP(OpenClosed_Window.map):%s]
+FlurHealth,String,Flur [%s]
+DCH_WORK_Kontakt_Lueftungsdauer,Number,Letzte Lüftungsdauer [%.0f min]
+DCH_KID_Kontakt_LueftungenProWoche,Number,Anzahl Lüftungen diese Woche [%.0f]
+DCH_WORK_Temperatur,Number,Tim Temperatur [%.1f °C]
+wzRGBW_All,Dimmer,Helligkeit [%d %%]
+All_Echo,Switch,Alles
+HueZoneTVBrightness,Dimmer,Hue Zone TV Brightness [%d]
+DCH_Kontakt_LastOpen,DateTime,Letzte Lüftung [%1$td.%1$tm. %1$tH:%1$tM]
+NAS1,Switch,Nas1
+ArbeitszimmerHealth1,String,Klima [%s]
+KinderzimmerHealth3,String,Lüftung [%s]
+DCH_WT_Kontakt_LueftungenWoechentlich,Number,Lüftungen/Woche (avg.) [%.0f]
+Flood_Kitchen_Alert,Switch,Flood Alert Kueche [%s]
+denon_avr_power,Switch,AVR Power
+MS_Motion_LastMovement,DateTime,Multisensor Bewegung [%1$td.%1$tm. %1$tH:%1$tM]
+DCH_BM_Helligkeit,Number,Flur Helligkeit [%.0f %%]
+MS_Temp,Number,Multisensor Temperatur [%.1f °C]
+LastMovementOverall,String,Letzte Bewegung [%s]
+SchlafzimmerHealth2,String,Offen [%s]
+MS_Humid,Number,Multisensor Humidity [%.0f %%]
+HP_Command_UpdateItems,Switch,Items aktualisieren
+WP_Wohnzimmer,Switch,IP Kamera
+DCH_WT_Battery,Number,Schlafen Batterie [%d %%]
+Health,String,Status [MAP(Health.map):%s]
+MiRobot_Vacuum_Echo,Switch,Staubsauger
+WP_Universal_AutoOff_State,String,Hifi Auto-Off Status [%s]
+DCH_WORK_Battery,Number,Tim Batterie [%d %%]
+LG_TV_VolDummy,Number,VolumeUpDown
+DCH_Kontakt_Lueftungsdauer,Number,Letzte Lüftungsdauer [%.0f min]
+DCH_WT_Kontakt_LastOpen,DateTime,Letzte Lüftung [%1$td.%1$tm. %1$tH:%1$tM]
+FlurStatusType,String,[%s]
+NightMode,Switch,Nachtmodus
+iPhone_Joerg,Switch,Joerg iPhone [%s]
+actionControl,String,Vacuum Control
+HealthDetails,String,Details [%s]
+HueKuechenschrankColor,Color,Hue: Küchenschrank Color [%s]
+MotionSensors,Group,
+DCH_WT_Helligkeit,Number,Schlafzimmer Helligkeit [%.0f %%]
+WohnzimmerHealth1,String,Klima [%s]
+wzRGBWState,String,Status [%s]
+wzRGBW_G,Dimmer,Grün [%d %%]
+LG_TV_Power,Switch,TV Power
+OperationMode,Number,Szene
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+RGB_SelectedColor,Number,Color,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+FlurHealth3,String,Aktivität [%s]
+MS_Battery,Number,Multisensor Battery [%d %%]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+FischeFuettern,Switch,Created
+MariaStatus,String,Created
+Dimmer_Sofa,Switch,Created
+WohnenStatusType,String,Created
+WohnenStatus,String,Created
+TimStatusType,String,Created
+Dimmer_Maria,Switch,Created
+tradfriSchlafzimmerHelligkeit,Dimmer,Created
+Dimmer_Duration,Number,Created
+SchlafenStatusType,String,Created
+tradfriSofaleuchteHelligkeit,Dimmer,Created
+SwitchesOffInAlertMode,Group,Created
+SchlafenStatus,String,Created
+ContactSensors,Group,Updated
+MariaStatusType,String,Created
+Dimmer_Schlafzimmer,Switch,Created
+TimStatus,String,Created
+tradfriMariaHelligkeit,Dimmer,Created
+Personen,Contact,Created

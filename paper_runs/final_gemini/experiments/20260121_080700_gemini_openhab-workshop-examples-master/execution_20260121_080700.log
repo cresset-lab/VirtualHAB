@@ -1,0 +1,89 @@
+2026-01-21 08:07:00,950 - INFO - Execution started at 2026-01-21 08:07:00.950931
+2026-01-21 08:07:00,951 - INFO - Output directory: shared_data/20260121_080700_gemini_openhab-workshop-examples-master
+2026-01-21 08:07:00,951 - INFO - Output directory: shared_data/20260121_080700_gemini_openhab-workshop-examples-master
+2026-01-21 08:07:00,951 - INFO - === Experiment Configuration ===
+2026-01-21 08:07:00,951 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:07:00,951 - INFO - USE_GEMINI: True
+2026-01-21 08:07:00,951 - INFO - ================================
+2026-01-21 08:07:00,952 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:07:00,952 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:07:00,954 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:07:03,965 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:07:06,968 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:07:10,052 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:07:13,078 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:07:13,080 - INFO - Fetched - 8 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:07:13,080 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:07:13,080 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:07:13,081 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:07:13,081 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:07:13,088 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:07:13,090 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-21 08:07:13,097 - INFO -   [DELETED] Rule: ruuvi1_ruuvi1Update_1
+2026-01-21 08:07:13,108 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:07:13,108 - INFO - Deleted 1 rules, failed 1.
+2026-01-21 08:07:13,108 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:07:13,109 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:07:13,117 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:07:13,117 - INFO - [WARN] No filter specified. Deleting all 8 items.
+2026-01-21 08:07:13,122 - INFO -   [DELETED] Item: ruuvi1Humidity
+2026-01-21 08:07:13,128 - INFO -   [DELETED] Item: ruuvi1Temperature
+2026-01-21 08:07:13,132 - INFO -   [DELETED] Item: ruuvi1Pressure
+2026-01-21 08:07:13,139 - INFO -   [DELETED] Item: ruuvi1Measurements
+2026-01-21 08:07:13,143 - INFO -   [DELETED] Item: ruuvi1RssiIcon
+2026-01-21 08:07:13,148 - INFO -   [DELETED] Item: ruuvi1LastUpdate
+2026-01-21 08:07:13,151 - INFO -   [DELETED] Item: ruuvi1BatteryIcon
+2026-01-21 08:07:13,153 - INFO -   [DELETED] Item: ruuvi1Battery
+2026-01-21 08:07:13,153 - INFO - Deleted 8 items, failed 0.
+2026-01-21 08:07:13,153 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:07:13,154 - INFO - 
+--- Extracting Items from 2 Rule Files ---
+2026-01-21 08:07:13,154 - INFO - [Gemini Mode] Using Gemini API to extract items from 2 rule files
+2026-01-21 08:07:38,672 - INFO - [Extraction Complete] Found 5 items
+2026-01-21 08:07:38,673 - INFO - 
+--- Creating 5 Items ---
+2026-01-21 08:07:38,719 - INFO - [API] Created new item: Softbutton
+2026-01-21 08:07:38,720 - INFO - [ITEM] Created: Softbutton (Switch) - Successfully created item
+2026-01-21 08:07:38,729 - INFO - [API] Created new item: gLED
+2026-01-21 08:07:38,730 - INFO - [ITEM] Created: gLED (Group) - Successfully created item
+2026-01-21 08:07:38,737 - INFO - [API] Created new item: ESP_Button
+2026-01-21 08:07:38,737 - INFO - [ITEM] Created: ESP_Button (Switch) - Successfully created item
+2026-01-21 08:07:38,744 - INFO - [API] Created new item: RcSwitch_Hackcenter_Shelf_Light
+2026-01-21 08:07:38,744 - INFO - [ITEM] Created: RcSwitch_Hackcenter_Shelf_Light (Switch) - Successfully created item
+2026-01-21 08:07:38,750 - INFO - [API] Created new item: ESP_Led2
+2026-01-21 08:07:38,751 - INFO - [ITEM] Created: ESP_Led2 (Switch) - Successfully created item
+2026-01-21 08:07:38,751 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:07:38,753 - INFO - No bindings found in rules dataset
+2026-01-21 08:07:38,754 - INFO - 
+--- Creating 3 Rules ---
+2026-01-21 08:07:38,771 - INFO -   [API] Created new rule: led_Handle_Softbutton_1
+2026-01-21 08:07:38,772 - INFO - [RULE] Created: led_Handle_Softbutton_1 (Handle Softbutton) - Successfully created rule
+2026-01-21 08:07:38,783 - INFO -   [API] Created new rule: button_toggle_RcSwitch_1
+2026-01-21 08:07:38,784 - INFO - [RULE] Created: button_toggle_RcSwitch_1 (toggle RcSwitch) - Successfully created rule
+2026-01-21 08:07:38,789 - INFO -   [API] Created new rule: button_Foo_while_button_pressed_2
+2026-01-21 08:07:38,789 - INFO - [RULE] Created: button_Foo_while_button_pressed_2 (Foo while button pressed) - Successfully created rule
+2026-01-21 08:07:38,790 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:07:38,790 - INFO - Execution completed at 2026-01-21 08:07:38.790094
+2026-01-21 08:07:38,790 - INFO - Total duration: 37.84 seconds
+2026-01-21 08:07:38,790 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:07:38,790 - INFO - Items Created: 5
+2026-01-21 08:07:38,790 - INFO - Items Updated: 0
+2026-01-21 08:07:38,791 - INFO - Rules Created: 3
+2026-01-21 08:07:38,791 - INFO - Rules Skipped: 0
+2026-01-21 08:07:38,791 - INFO - Bindings Installed: 0
+2026-01-21 08:07:38,791 - INFO - Bindings Failed: 0
+2026-01-21 08:07:38,791 - INFO - Bindings Not Installable: 0
+2026-01-21 08:07:38,791 - INFO - Errors: 1
+2026-01-21 08:07:38,791 - INFO - Success Rate: 87.50%
+2026-01-21 08:07:38,791 - INFO - 
+All logs saved to: shared_data/20260121_080700_gemini_openhab-workshop-examples-master
+2026-01-21 08:07:38,792 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_080700_gemini_openhab-workshop-examples-master/complete.txt

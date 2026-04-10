@@ -1,0 +1,116 @@
+2026-01-19 06:56:35,638 - INFO - Execution started at 2026-01-19 06:56:35.638100
+2026-01-19 06:56:35,638 - INFO - Output directory: shared_data/20260119_065635_regex_openhab2-config-master_4
+2026-01-19 06:56:35,638 - INFO - Output directory: shared_data/20260119_065635_regex_openhab2-config-master_4
+2026-01-19 06:56:35,638 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:56:35,638 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:56:35,641 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:56:38,650 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:56:41,656 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:56:44,734 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:56:47,751 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:56:50,793 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:56:50,793 - INFO - Fetched - 8 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:56:50,793 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:56:50,794 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:56:50,794 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:56:50,794 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:56:50,801 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:56:50,801 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:56:50,806 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:56:50,810 - INFO -   [DELETED] Rule: dashbutton_Audiobutton_pressed_1
+2026-01-19 06:56:50,810 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:56:50,810 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:56:50,810 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:56:50,815 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:56:50,815 - INFO - [WARN] No filter specified. Deleting all 8 items.
+2026-01-19 06:56:50,818 - INFO -   [DELETED] Item: Zone1Volume
+2026-01-19 06:56:50,821 - INFO -   [DELETED] Item: Zone1Power
+2026-01-19 06:56:50,823 - INFO -   [DELETED] Item: Zone1Mute
+2026-01-19 06:56:50,826 - INFO -   [DELETED] Item: Zone2Mute
+2026-01-19 06:56:50,828 - INFO -   [DELETED] Item: Zone2Volume
+2026-01-19 06:56:50,830 - INFO -   [DELETED] Item: Zone2Power
+2026-01-19 06:56:50,833 - INFO -   [DELETED] Item: Zone2InputSource
+2026-01-19 06:56:50,835 - INFO -   [DELETED] Item: Zone1InputSource
+2026-01-19 06:56:50,835 - INFO - Deleted 8 items, failed 0.
+2026-01-19 06:56:50,835 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:56:50,838 - INFO - 
+--- Creating 14 Items ---
+2026-01-19 06:56:50,845 - INFO - [API] Created new item: TrafficLightGreen
+2026-01-19 06:56:50,845 - INFO - [ITEM] Created: TrafficLightGreen (Switch) - Successfully created item
+2026-01-19 06:56:50,848 - INFO - [API] Created new item: TrafficLightYellow
+2026-01-19 06:56:50,848 - INFO - [ITEM] Created: TrafficLightYellow (Switch) - Successfully created item
+2026-01-19 06:56:50,850 - INFO - [API] Created new item: toolCribLights
+2026-01-19 06:56:50,851 - INFO - [ITEM] Created: toolCribLights (Number) - Successfully created item
+2026-01-19 06:56:50,853 - INFO - [API] Created new item: FLV_Fan
+2026-01-19 06:56:50,853 - INFO - [ITEM] Created: FLV_Fan (Number) - Successfully created item
+2026-01-19 06:56:50,855 - INFO - [API] Created new item: displayLEDmatrix
+2026-01-19 06:56:50,855 - INFO - [ITEM] Created: displayLEDmatrix (String) - Successfully created item
+2026-01-19 06:56:50,857 - INFO - [API] Created new item: DiscoBall
+2026-01-19 06:56:50,858 - INFO - [ITEM] Created: DiscoBall (Switch) - Successfully created item
+2026-01-19 06:56:50,860 - INFO - [API] Created new item: FLV_Request
+2026-01-19 06:56:50,860 - INFO - [ITEM] Created: FLV_Request (String) - Successfully created item
+2026-01-19 06:56:50,862 - INFO - [API] Created new item: MachineShopMotion
+2026-01-19 06:56:50,862 - INFO - [ITEM] Created: MachineShopMotion (Switch) - Successfully created item
+2026-01-19 06:56:50,864 - INFO - [API] Created new item: virtualSignBuffer
+2026-01-19 06:56:50,865 - INFO - [ITEM] Created: virtualSignBuffer (Number) - Successfully created item
+2026-01-19 06:56:50,866 - INFO - [API] Created new item: FLV_Status
+2026-01-19 06:56:50,867 - INFO - [ITEM] Created: FLV_Status (String) - Successfully created item
+2026-01-19 06:56:50,869 - INFO - [API] Created new item: TrafficLightRed
+2026-01-19 06:56:50,869 - INFO - [ITEM] Created: TrafficLightRed (Switch) - Successfully created item
+2026-01-19 06:56:50,871 - INFO - [API] Created new item: commonsLights
+2026-01-19 06:56:50,872 - INFO - [ITEM] Created: commonsLights (Number) - Successfully created item
+2026-01-19 06:56:50,874 - INFO - [API] Created new item: display16seg
+2026-01-19 06:56:50,874 - INFO - [ITEM] Created: display16seg (String) - Successfully created item
+2026-01-19 06:56:50,876 - INFO - [API] Created new item: light
+2026-01-19 06:56:50,877 - INFO - [ITEM] Created: light (Switch) - Successfully created item
+2026-01-19 06:56:50,877 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:56:50,877 - INFO - No bindings found in rules dataset
+2026-01-19 06:56:50,879 - INFO - 
+--- Creating 11 Rules ---
+2026-01-19 06:56:50,883 - INFO -   [API] Created new rule: motion_Motion_1
+2026-01-19 06:56:50,883 - INFO - [RULE] Created: motion_Motion_1 (Motion) - Successfully created rule
+2026-01-19 06:56:50,886 - INFO -   [API] Created new rule: trafficSignal_Traffic_Signal_Stop_1
+2026-01-19 06:56:50,886 - INFO - [RULE] Created: trafficSignal_Traffic_Signal_Stop_1 (Traffic Signal Stop) - Successfully created rule
+2026-01-19 06:56:50,889 - INFO -   [API] Created new rule: test_Sign_1
+2026-01-19 06:56:50,889 - INFO - [RULE] Created: test_Sign_1 (Sign) - Successfully created rule
+2026-01-19 06:56:50,891 - INFO -   [API] Created new rule: disco_Disco_fever_1
+2026-01-19 06:56:50,892 - INFO - [RULE] Created: disco_Disco_fever_1 (Disco fever) - Successfully created rule
+2026-01-19 06:56:50,896 - INFO -   [API] Created new rule: dashButtons_Tool_Crib_Dash_button_pressed_1
+2026-01-19 06:56:50,896 - INFO - [RULE] Created: dashButtons_Tool_Crib_Dash_button_pressed_1 (Tool Crib Dash button pressed) - Successfully created rule
+2026-01-19 06:56:50,899 - INFO -   [API] Created new rule: testing_Fan_on_1
+2026-01-19 06:56:50,900 - INFO - [RULE] Created: testing_Fan_on_1 (Fan on) - Successfully created rule
+2026-01-19 06:56:50,902 - INFO -   [API] Created new rule: testing_Fan_off_2
+2026-01-19 06:56:50,902 - INFO - [RULE] Created: testing_Fan_off_2 (Fan off) - Successfully created rule
+2026-01-19 06:56:50,905 - INFO -   [API] Created new rule: fablabVent_fan_state_control_1
+2026-01-19 06:56:50,905 - INFO - [RULE] Created: fablabVent_fan_state_control_1 (fan state control) - Successfully created rule
+2026-01-19 06:56:50,908 - INFO -   [API] Created new rule: fablabVent_fan_status_indicator_2
+2026-01-19 06:56:50,908 - INFO - [RULE] Created: fablabVent_fan_status_indicator_2 (fan status indicator) - Successfully created rule
+2026-01-19 06:56:50,911 - INFO -   [API] Created new rule: lightGroups_Commons_Lights_1
+2026-01-19 06:56:50,911 - INFO - [RULE] Created: lightGroups_Commons_Lights_1 (Commons Lights) - Successfully created rule
+2026-01-19 06:56:50,914 - INFO -   [API] Created new rule: lightGroups_Tool_Crib_Lights_2
+2026-01-19 06:56:50,914 - INFO - [RULE] Created: lightGroups_Tool_Crib_Lights_2 (Tool Crib Lights) - Successfully created rule
+2026-01-19 06:56:50,914 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:56:50,914 - INFO - Execution completed at 2026-01-19 06:56:50.914486
+2026-01-19 06:56:50,914 - INFO - Total duration: 15.28 seconds
+2026-01-19 06:56:50,914 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:56:50,914 - INFO - Items Created: 14
+2026-01-19 06:56:50,915 - INFO - Items Updated: 0
+2026-01-19 06:56:50,915 - INFO - Rules Created: 11
+2026-01-19 06:56:50,915 - INFO - Rules Skipped: 0
+2026-01-19 06:56:50,915 - INFO - Bindings Installed: 0
+2026-01-19 06:56:50,915 - INFO - Bindings Failed: 0
+2026-01-19 06:56:50,915 - INFO - Bindings Not Installable: 0
+2026-01-19 06:56:50,915 - INFO - Errors: 1
+2026-01-19 06:56:50,915 - INFO - Success Rate: 96.00%
+2026-01-19 06:56:50,915 - INFO - 
+All logs saved to: shared_data/20260119_065635_regex_openhab2-config-master_4
+2026-01-19 06:56:50,915 - INFO - Created completion marker: shared_data/20260119_065635_regex_openhab2-config-master_4/complete.txt

@@ -1,0 +1,41 @@
+var  logName = "Time Of Day"
+
+rule "Calculate time of day state" 
+when
+  System started or 
+  Channel 'astro:sun:local:rise#event' triggered START or
+  Channel 'astro:sun:local:nauticDusk#event' triggered START or
+  Time cron "0 1 0 * * ? *" or 
+  Time cron "0 0 22 * * ? *"
+then
+
+  logInfo(logName, "Calculating time of day...")
+
+  // Calculate the times for the static tods and populate the associated Items
+  // Update when changing static times
+  // Jump to tomorrow and subtract to avoid problems at the change over to/from DST
+  //var morning_start = now.withTimeAtStartOfDay.plusDays(1).minusHours(18)
+  //vMorning_Time.postUpdate(morning_start.toString)
+
+  //var night_start = now.withTimeAtStartOfDay.plusDays(1).minusHours(1)
+  //vNight_Time.postUpdate(night_start.toString)
+
+  var bed_start = now.withTimeAtStartOfDay.plusDays(1).minusHours(2)
+  vBed_Time.postUpdate(bed_start.toString)
+
+  // Convert the Astro Items to Joda DateTime
+  var day_start = vSunrise_Time
+  var tomorrow_day_start = day_start.plusHours(24)
+  var evening_start = vSunset_Time.state
+  //var afternoon_start = vEvening_Time.state
+
+  // Calculate the current time of day
+  var curr = "UNKNOWN"
+  
+  // Publish the current state
+  logInfo(logName, "Calculated time of day is " + curr)
+  if (vTimeOfDay.state.toString != curr) {
+     vTimeOfDay.sendCommand(curr)
+  }
+end
+

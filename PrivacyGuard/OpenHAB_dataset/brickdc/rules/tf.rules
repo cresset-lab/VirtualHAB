@@ -1,0 +1,17 @@
+import org.openhab.core.library.types.*
+
+rule "percentdimmer"
+    when 
+        Item RULEDIMMER received command INCREASE
+    then
+       sendCommand(DIMMERPERCENT, 1)
+end
+
+rule "percentdimmerdecrease"
+    when 
+        Item RULEDIMMER received command DECREASE
+    then
+       sendCommand(DIMMERPERCENT, 0.25)
+end
+
+

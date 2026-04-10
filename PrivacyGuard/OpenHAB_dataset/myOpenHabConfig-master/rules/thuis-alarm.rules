@@ -1,0 +1,16 @@
+
+rule "WakeUp alarm "
+    when 
+        Time is midnight or
+        Time cron "0 7 * * * ?"
+    then
+        dimmer_bed
+end
+
+
+rule "Sleep Timer settings"
+when Item sleepTimer changed to ON
+then
+	callScript("sleep_timer.script")
+
+end

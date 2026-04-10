@@ -1,0 +1,13 @@
+rule "Astro: Nacht beginnt"
+when
+    Channel 'astro:sun:local:set#event' triggered START
+then
+    AstroIsNight.sendCommand(ON)
+end
+
+rule "Astro: Tag beginnt"
+when
+    Channel 'astro:sun:local:rise#event' triggered START
+then
+    AstroIsNight.sendCommand(OFF)
+end

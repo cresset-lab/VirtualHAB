@@ -1,0 +1,146 @@
+2026-01-21 06:16:19,691 - INFO - Execution started at 2026-01-21 06:16:19.691202
+2026-01-21 06:16:19,691 - INFO - Output directory: shared_data/20260121_061619_gemini_henhouse-automation-master
+2026-01-21 06:16:19,691 - INFO - Output directory: shared_data/20260121_061619_gemini_henhouse-automation-master
+2026-01-21 06:16:19,691 - INFO - === Experiment Configuration ===
+2026-01-21 06:16:19,692 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:16:19,692 - INFO - USE_GEMINI: True
+2026-01-21 06:16:19,692 - INFO - ================================
+2026-01-21 06:16:19,693 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:16:19,693 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:16:19,696 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:16:22,702 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:16:25,757 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:16:28,813 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:16:31,856 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:16:31,856 - INFO - Fetched - 46 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:16:31,857 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:16:31,857 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:16:31,857 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:16:31,857 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:16:31,867 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:16:31,868 - INFO - [WARN] No filter specified. Deleting all 25 rules.
+2026-01-21 06:16:31,874 - INFO -   [DELETED] Rule: status_Leaving_house_2
+2026-01-21 06:16:31,879 - INFO -   [DELETED] Rule: heating_If_the_room_is_to_cold_and_we_are_home_then_heat_it_up_but_only_if_it_is_less_than_10_degrees_outside_2
+2026-01-21 06:16:31,884 - INFO -   [DELETED] Rule: proximity_Stein_Mobile_Wlan_Proximity_Enter_1
+2026-01-21 06:16:31,889 - INFO -   [DELETED] Rule: status_Check_garage_doors_when_clicking_button_1
+2026-01-21 06:16:31,897 - INFO -   [DELETED] Rule: garage_Send_a_message_if_garage_door_has_been_open_for_30_minutes_1
+2026-01-21 06:16:31,900 - INFO -   [DELETED] Rule: proximity_Anette_Mobile_Wlan_Proximity_Enter_2
+2026-01-21 06:16:31,904 - INFO -   [DELETED] Rule: lights_No_motion_detected_2
+2026-01-21 06:16:31,907 - INFO -   [DELETED] Rule: status_Alarm_is_being_armed_3
+2026-01-21 06:16:31,911 - INFO -   [DELETED] Rule: heating_Switch_on_heating_when_someone_comes_home_or_of_when_someone_leaves_1
+2026-01-21 06:16:31,915 - INFO -   [DELETED] Rule: heating_Switch_off_heating_during_the_week_or_when_last_one_leaves_home_4
+2026-01-21 06:16:31,920 - INFO -   [DELETED] Rule: heating_Start_heating_but_only_if_there_are_someone_at_home_6
+2026-01-21 06:16:31,924 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:16:31,928 - INFO -   [DELETED] Rule: garage_Reset_timer_if_someone_closes_the_garage_door_and_both_is_closed_2
+2026-01-21 06:16:31,930 - INFO -   [DELETED] Rule: status_When_text_is_changes_send_a_push_message_5
+2026-01-21 06:16:31,933 - INFO -   [DELETED] Rule: garage_Send_a_status_message_at_22_if_anything_is_NOT_ok_4
+2026-01-21 06:16:31,936 - INFO -   [DELETED] Rule: status_Alarm_is_being_disarmed_4
+2026-01-21 06:16:31,938 - INFO -   [DELETED] Rule: proximity_Stein_Mobile_Wlan_Proximity_Timer_Leave_3
+2026-01-21 06:16:31,941 - INFO -   [DELETED] Rule: heating_Stop_heating_if_button_is_switched_to_off_8
+2026-01-21 06:16:31,944 - INFO -   [DELETED] Rule: proximity_Anette_Mobile_Wlan_Proximity_Timer_Leave_4
+2026-01-21 06:16:31,950 - INFO -   [DELETED] Rule: garage_Send_a_message_after_10_minutes_if_garage_door_is_open_and_nobody_is_home_3
+2026-01-21 06:16:31,954 - INFO -   [DELETED] Rule: heating_Start_heating_if_button_is_switched_to_ON_7
+2026-01-21 06:16:31,957 - INFO -   [DELETED] Rule: lights_Motion_detected_1
+2026-01-21 06:16:31,959 - INFO -   [DELETED] Rule: heating_Switch_off_heating_in_the_evening_5
+2026-01-21 06:16:31,961 - INFO -   [DELETED] Rule: heating_Switch_off_heating_if_temp_for_panelovn_is_ok_but_leave_panelovn_on_unless_more_than_10_degrees_outside_3
+2026-01-21 06:16:31,964 - INFO -   [DELETED] Rule: heating_Left_double_switch_9
+2026-01-21 06:16:31,965 - INFO - Deleted 24 rules, failed 1.
+2026-01-21 06:16:31,966 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:16:31,966 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:16:31,973 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:16:31,973 - INFO - [WARN] No filter specified. Deleting all 46 items.
+2026-01-21 06:16:31,976 - INFO -   [DELETED] Item: SoilHumTreshold
+2026-01-21 06:16:31,978 - INFO -   [DELETED] Item: NoIrrigationPreset
+2026-01-21 06:16:31,980 - INFO -   [DELETED] Item: IgnoreWeatherSwitch
+2026-01-21 06:16:31,982 - INFO -   [DELETED] Item: InitSwitch
+2026-01-21 06:16:31,984 - INFO -   [DELETED] Item: Irrigating
+2026-01-21 06:16:31,986 - INFO -   [DELETED] Item: stue_vifteovn
+2026-01-21 06:16:31,988 - INFO -   [DELETED] Item: gBatteriesMin
+2026-01-21 06:16:31,990 - INFO -   [DELETED] Item: FillTimerActive
+2026-01-21 06:16:31,992 - INFO -   [DELETED] Item: stue_vifteovn_2
+2026-01-21 06:16:31,994 - INFO -   [DELETED] Item: power_panelovn
+2026-01-21 06:16:31,995 - INFO -   [DELETED] Item: Mobile_Stein_Wlan
+2026-01-21 06:16:31,997 - INFO -   [DELETED] Item: message_received
+2026-01-21 06:16:31,999 - INFO -   [DELETED] Item: kontor_panelovn
+2026-01-21 06:16:32,001 - INFO -   [DELETED] Item: stein_home
+2026-01-21 06:16:32,003 - INFO -   [DELETED] Item: Mobile_Anette_Wlan
+2026-01-21 06:16:32,005 - INFO -   [DELETED] Item: push_message_text
+2026-01-21 06:16:32,006 - INFO -   [DELETED] Item: light
+2026-01-21 06:16:32,008 - INFO -   [DELETED] Item: Heating
+2026-01-21 06:16:32,009 - INFO -   [DELETED] Item: router_wlan
+2026-01-21 06:16:32,011 - INFO -   [DELETED] Item: right_double_switch
+2026-01-21 06:16:32,013 - INFO -   [DELETED] Item: UpdateLevelSwitch
+2026-01-21 06:16:32,014 - INFO -   [DELETED] Item: garage_door_1
+2026-01-21 06:16:32,016 - INFO -   [DELETED] Item: GardencontrolPowerSupply
+2026-01-21 06:16:32,018 - INFO -   [DELETED] Item: boss_lan
+2026-01-21 06:16:32,019 - INFO -   [DELETED] Item: motion_detector
+2026-01-21 06:16:32,021 - INFO -   [DELETED] Item: StatusText
+2026-01-21 06:16:32,023 - INFO -   [DELETED] Item: anette_home
+2026-01-21 06:16:32,024 - INFO -   [DELETED] Item: stue_panelovn
+2026-01-21 06:16:32,026 - INFO -   [DELETED] Item: gWeatherItems
+2026-01-21 06:16:32,028 - INFO -   [DELETED] Item: left_double_switch
+2026-01-21 06:16:32,029 - INFO -   [DELETED] Item: DEPRESSURE_TIME
+2026-01-21 06:16:32,031 - INFO -   [DELETED] Item: LawnIrrigationSwitch
+2026-01-21 06:16:32,033 - INFO -   [DELETED] Item: nas_lan
+2026-01-21 06:16:32,035 - INFO -   [DELETED] Item: gBatteries
+2026-01-21 06:16:32,037 - INFO -   [DELETED] Item: garage_door_2
+2026-01-21 06:16:32,039 - INFO -   [DELETED] Item: LawnIrrigationTimeLeft
+2026-01-21 06:16:32,041 - INFO -   [DELETED] Item: ForecastRainVolumesGroup
+2026-01-21 06:16:32,042 - INFO -   [DELETED] Item: guest_home
+2026-01-21 06:16:32,044 - INFO -   [DELETED] Item: Elevation
+2026-01-21 06:16:32,045 - INFO -   [DELETED] Item: Azimuth
+2026-01-21 06:16:32,047 - INFO -   [DELETED] Item: MoonDistance
+2026-01-21 06:16:32,049 - INFO -   [DELETED] Item: OutdoorTemperature
+2026-01-21 06:16:32,057 - INFO -   [DELETED] Item: irr_on_off
+2026-01-21 06:16:32,059 - INFO -   [DELETED] Item: Sunrise_Time
+2026-01-21 06:16:32,061 - INFO -   [DELETED] Item: Home
+2026-01-21 06:16:32,063 - INFO -   [DELETED] Item: LivingRoomTemperature
+2026-01-21 06:16:32,063 - INFO - Deleted 46 items, failed 0.
+2026-01-21 06:16:32,063 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:16:32,063 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 06:16:32,063 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 06:16:33,478 - INFO - [Extraction Complete] Found 6 items
+2026-01-21 06:16:33,478 - INFO - 
+--- Creating 6 Items ---
+2026-01-21 06:16:33,495 - INFO - [API] Created new item: OPS_MODE
+2026-01-21 06:16:33,496 - INFO - [ITEM] Created: OPS_MODE (Number) - Successfully created item
+2026-01-21 06:16:33,500 - INFO - [API] Created new item: RELAY_1
+2026-01-21 06:16:33,500 - INFO - [ITEM] Created: RELAY_1 (Switch) - Successfully created item
+2026-01-21 06:16:33,504 - INFO - [API] Created new item: RELAY_2
+2026-01-21 06:16:33,504 - INFO - [ITEM] Created: RELAY_2 (Switch) - Successfully created item
+2026-01-21 06:16:33,507 - INFO - [API] Created new item: SUNSET_TIME
+2026-01-21 06:16:33,508 - INFO - [ITEM] Created: SUNSET_TIME (DateTime) - Successfully created item
+2026-01-21 06:16:33,511 - INFO - [API] Created new item: SUNRISE_EVENT
+2026-01-21 06:16:33,511 - INFO - [ITEM] Created: SUNRISE_EVENT (Switch) - Successfully created item
+2026-01-21 06:16:33,514 - INFO - [API] Created new item: SUNSET_EVENT
+2026-01-21 06:16:33,514 - INFO - [ITEM] Created: SUNSET_EVENT (Switch) - Successfully created item
+2026-01-21 06:16:33,514 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:16:33,514 - INFO - No bindings found in rules dataset
+2026-01-21 06:16:33,515 - INFO - 
+--- No rules found in rules dataset ---
+2026-01-21 06:16:33,515 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:16:33,515 - INFO - Execution completed at 2026-01-21 06:16:33.515255
+2026-01-21 06:16:33,515 - INFO - Total duration: 13.82 seconds
+2026-01-21 06:16:33,515 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:16:33,515 - INFO - Items Created: 6
+2026-01-21 06:16:33,515 - INFO - Items Updated: 0
+2026-01-21 06:16:33,515 - INFO - Rules Created: 0
+2026-01-21 06:16:33,515 - INFO - Rules Skipped: 0
+2026-01-21 06:16:33,516 - INFO - Bindings Installed: 0
+2026-01-21 06:16:33,516 - INFO - Bindings Failed: 0
+2026-01-21 06:16:33,516 - INFO - Bindings Not Installable: 0
+2026-01-21 06:16:33,516 - INFO - Errors: 1
+2026-01-21 06:16:33,516 - INFO - Success Rate: 83.33%
+2026-01-21 06:16:33,516 - INFO - 
+All logs saved to: shared_data/20260121_061619_gemini_henhouse-automation-master
+2026-01-21 06:16:33,516 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_061619_gemini_henhouse-automation-master/complete.txt

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <Title>OpenHab Log Book</Title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+    <link rel="stylesheet" type="text/css" href="../css/visualizationStyle.css">
+
+    <script type="text/javascript" src="../javascript/jquery.min.js"></script>
+    <script type="text/javascript" src="../javascript/loader.js"></script>
+
+    <!-- https://github.com/evanplaice/jquery-csv  -->
+    <script type="text/javascript" src="../javascript/jquery.csv.min.js"></script>
+    <script type="text/javascript" src="../javascript/date.js"></script>
+    <script type="text/javascript" src="../javascript/openHAB.js"></script>
+    <script type="text/javascript" src="../javascript/round.js"></script>
+    
+
+    <script type="application/javascript">
+        let baseURL = "../../../";
+        let serviceId = "jdbc";  //rrd4j";
+        var openHABItemNamesWindows = [];
+        var openHABItemNamesPresence = [];
+        var openHABItemNamesEvent = [];
+        var openHABItemNamesBattery = [];
+
+        let windowsGroupParameter = GetParameter("WindowGroup");
+        let presenceGroupParameter = GetParameter("PresenceGroup");
+        let batteryGroupParameter = GetParameter("BatteryGroup");
+        let eventGroupParameter = GetParameter("EventGroup");
+        let NoOfDaysParameter = GetParameter("Days");
+
+        if (windowsGroupParameter != null) {
+            openHABItemNamesWindows = GetGroupItemNames(windowsGroupParameter);
+        }
+        if (presenceGroupParameter != null) {
+            openHABItemNamesPresence = GetGroupItemNames(presenceGroupParameter);
+        }
+        if (batteryGroupParameter != null) {
+            openHABItemNamesBattery = GetGroupItemNames(batteryGroupParameter);
+        }
+        if (eventGroupParameter != null) {
+            openHABItemNamesEvent = GetGroupItemNames(eventGroupParameter);
+        }
+        var windowClosedLogString = "";
+        var presenceAwayLogString = "";
+
+// PUBLIC CHANGE
+        // DE and EN are valid
+        let language = "DE"; 
+ 
+        // Historic data range in days
+        let numberOfDays = NoOfDaysParameter != null ? NoOfDaysParameter * 24: 24;
+        // Name of ITEM state for Window Closed status
+        let windowClosedStatus = "CLOSED";
+        // Name of ITEM state for Presence Available status
+        let presenceAvailableStatus = "ON";
+        // Detection Timeout for presence and windows (durations lower than that will not be logged), Battery % to be logged
+        let presenceThresholdInMinutes = 5;
+        let windowThresholdInMinutes = 2;
+        let batteryThresholdInPct = 30;  // <= lower than or equal, -1 to disable
+        // Show ITEM state for EventGroup
+        let showStateForEventGroup = true;
+//---------------
+
+        function getUniqueItems(data, nameColIdx) {
+            // Item Names only (first array element!) 
+            let names = data.map(function(value, index) { return value[nameColIdx]});
+            var uniqueNames = []
+            // Unique mit jQuery
+            $.each(names, function(i, el){
+                if($.inArray(el, uniqueNames) === -1) uniqueNames.push(el);
+            });
+            return uniqueNames
+        }
+
+        function sortData (data, dateColumnIndex) {
+            return data.sort(function(a, b) {  return b[dateColumnIndex] - a[dateColumnIndex] }); 
+
+        }
+
+        function formatDate (data, dateColIdx) {
+            let patternString = language == "DE" ? "EEE, dd.MM. 'um' HH:mm 'Uhr'" : "EEE, MM/dd 'at' hh:mm" ;
+            var date_formatter = new google.visualization.DateFormat({pattern: patternString});
+            return date_formatter.format (data, dateColIdx);
+        }
+
+        function getDateFromInt (dateInt) {
+            return new Date(parseInt (dateInt));
+        }
+
+        function getDateDiffInMinutes (dateIntA, dateIntB) {
+            // time diff in min.
+            let dateCurrent = getDateFromInt(dateIntA);
+            let dateNext = getDateFromInt(dateIntB);
+            return Math.round((dateCurrent - dateNext)/60000);
+        }
+
+        function formatDateDiffMinutes (diffInMin) {
+            let hrsString = language == "DE" ? " std." : " hrs.";
+            let dayString = language == "DE" ? " tage" : " days";
+            
+            if (diffInMin < 120) {
+                return diffInMin + " min.";
+            } else if (diffInMin < 1440) {
+                return Math.round10(diffInMin / 60, -1)+ hrsString;
+            } else {
+                return Math.round10(diffInMin / 60 / 24, -1) + dayString;
+            } 
+
+        }
+
+        function getDurationString (dateA, dateB) {
+            let aH = dateA.getHours() < 10 ? "0" + dateA.getHours() : dateA.getHours();
+            let aM = dateA.getMinutes() < 10 ? "0"+dateA.getMinutes() : dateA.getMinutes();
+            let bH = dateB.getHours() < 10 ? "0" + dateB.getHours() : dateB.getHours();
+            let bM = dateB.getMinutes() < 10 ? "0" + dateB.getMinutes() : dateB.getMinutes();
+            return bH+":"+bM+"-"+aH+":"+aM;
+            
+        }
+
+        /**
+          Get only minimum Value for the Item in specified numberOfDays range if <= filterValue
+        **/
+        function processMinimumNumberItemData (data, itemName, dateColIdx, stateColIdx, filterValue) {
+            var result = [];
+            // sort by item value
+            data = sortData (data, stateColIdx);
+            // return the minimum in reporting range
+            if (data.length > 0) {
+                let i = data.length - 1; // last entry
+                let dateCurrent = getDateFromInt (data[i][dateColIdx]);
+                let minBattPct = data[i][stateColIdx];
+                if (minBattPct <= filterValue) {
+                    result.push ( [dateCurrent, itemName + " " +minBattPct + "%"] );
+                }
+            }
+            return result;
+        }
+
+
+        function processStateItemData (data, itemName, dateColIdx, stateColIdx, showState) {
+            var result = [];
+            data = sortData (data, dateColIdx);
+            for (let i = 0; i < data.length; i++) {
+                let dateCurrent = getDateFromInt (data[i][dateColIdx]);
+                var stateDisplay = itemName;
+                if (showState) {
+                    stateDisplay = stateDisplay + " -> " + data[i][stateColIdx].toLowerCase();
+                }
+                result.push ( [dateCurrent, stateDisplay] );
+            }
+            return result;
+        }
+
+        function processDurationItemData(data, itemName, dateColIdx, stateColIdx, minDurationThresholdMin, finalState, type) {
+            var result = [];
+            data = sortData (data, dateColIdx);
+            for (let i = 0; i < data.length; i++) {
+                let dateCurrent = getDateFromInt (data[i][dateColIdx]);
+                if (data[i][stateColIdx] === finalState) {
+                    // Next status has to be present ...
+                    if (i < data.length - 1) { 
+                        let dateNext = getDateFromInt (data[i+1][dateColIdx]);
+
+                        //  Must be a different state
+                        if (data[i][stateColIdx] !== data[i+1][stateColIdx] ) {  
+                            // Get difference between two events
+                            let diff = getDateDiffInMinutes ( data[i][dateColIdx], data[i+1][dateColIdx] );
+
+                            // Only if duration is over threshold
+                            if (diff > minDurationThresholdMin) {
+                                // Create string with time diff. to display duration in log
+                                let differenceString = formatDateDiffMinutes (diff);
+                                if (type == 1) {
+                        
+                                    // Window
+                                    result.push ( [dateCurrent, itemName +" "+ windowClosedLogString +" ("+differenceString+")"] );
+                                } else if (type == 2) {
+                                    // Presence
+                                    result.push ( [dateCurrent, itemName +" "+ presenceAwayLogString +" "+getDurationString (dateCurrent, dateNext) + " ("+differenceString+")"] );
+                                }
+                            
+                                
+                            }
+                        }
+                    } 
+                }
+            }
+            return result;
+        }
+
+        function removeDuplicates(originalArray, prop) {
+            var newArray = [];
+            var lookupObject  = {};
+
+            for(var i in originalArray) {
+                lookupObject[originalArray[i][prop]] = originalArray[i];
+            }
+
+            for(i in lookupObject) {
+                newArray.push(lookupObject[i]);
+            }
+            return newArray;
+        }
+
+        function addItemToChart(itemName, type, chartData) {
+            // Column (array index) for date data
+            let dateColIdx = 0;
+            // Column (array index) for state data
+            let stateColIdx = 1;   
+
+            var openHABItem = GetOpenHABItem(itemName);
+            var openHABHistoryData = GetOpenHABHistory(itemName, numberOfDays, serviceId);
+            openHABHistoryData = removeDuplicates(openHABHistoryData, dateColIdx); // NEW Feb 2020
+            var data = [];
+ 
+
+            // detection time diff minimum 
+            var minDurationFilter = windowThresholdInMinutes;
+            // interested in OPEN duration (windows)
+            var finalState = windowClosedStatus;              
+            
+            if (type < 3) {
+                if (type == 2) {
+                    // Presence -> interested in CLOSED duration (off home)
+                    finalState = presenceAvailableStatus;
+                    minDurationFilter = presenceThresholdInMinutes;
+                }
+                // Windows & Presence
+                data = processDurationItemData (openHABHistoryData, openHABItem.label, dateColIdx, stateColIdx, minDurationFilter, finalState, type);
+            }
+            if (type == 3) {
+                
+                // STATE
+                data = processStateItemData (openHABHistoryData, openHABItem.label, dateColIdx, stateColIdx, showStateForEventGroup);
+            }
+            if (type == 4) {
+                // BATTERY
+                data = processMinimumNumberItemData (openHABHistoryData, openHABItem.label, dateColIdx, stateColIdx, batteryThresholdInPct);
+            }
+            
+            chartData.addRows ( data );
+
+            return chartData;
+        }
+
+        function drawTable() {
+            if (language == "DE") {
+                windowClosedLogString = "geschlossen";
+                presenceAwayLogString = "abwesend";
+            } else {
+                windowClosedLogString = "closed";
+                presenceAwayLogString = "away";
+            }
+            let dateColHeader = language == "DE" ? "Datum" : "Date";
+            let eventColHeader = language == "DE" ? "Ereignis" : "Event";
+
+            // Data Table for storing the data
+            var data = new google.visualization.DataTable();
+            data.addColumn('datetime', dateColHeader);
+            data.addColumn('string', eventColHeader);
+            
+            var type = 1; // WINDOW
+            openHABItemNamesWindows.forEach(function(itemName) {
+                data = addItemToChart(itemName, type, data);
+            });
+
+            type = 2; // PRESENCE
+            openHABItemNamesPresence.forEach(function(itemName) {
+                data = addItemToChart(itemName, type, data);
+            });
+
+            type = 3; // STATE
+            openHABItemNamesEvent.forEach(function(itemName) {
+                data = addItemToChart(itemName, type, data);
+            });
+
+            type = 4; // BATTERY
+            openHABItemNamesBattery.forEach(function(itemName) {
+                data = addItemToChart(itemName, type, data);
+            });
+
+            // Format the DateTime column
+            formatDate (data, 0);
+
+            var table = new google.visualization.Table(document.getElementById('table_div'));
+    
+            table.draw(data, {showRowNumber: false, width: '100%', height: '100%', sortColumn: 0, sortAscending: false});
+          }
+
+        // on document ready ...
+        $(document).ready(function() {
+           
+            // load google charts ...
+            google.charts.load("current", {
+                packages: ["table"]
+            });
+            // set callback ...
+            google.charts.setOnLoadCallback(drawTable);
+          
+        });
+
+    </script>
+</head>
+
+<body>
+    <center>
+        <div id="table_div"></div>
+    </center>
+</body>
+
+</html>

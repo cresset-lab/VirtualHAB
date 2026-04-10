@@ -1,0 +1,161 @@
+
+var Number noOfTimesWithNoPresence = 0
+var Timer flurTimer
+var Timer presenceDetection
+var Boolean humidityWarning = false
+
+rule "Szenen Auswahl"
+when
+	Item OperationMode received command
+then
+	if(OperationMode.state){
+	sendCommand(MAN_AlarmMode, ON)
+	}
+
+end
+
+
+rule "Alarm eingeschaltet"
+when
+	Item MAN_AlarmMode changed to ON
+then
+	// LED Aus
+	//sendCommand(wzRGBW_All, "0")
+	//LEDManualMode.postUpdate ( OFF )
+	// Receiver aus
+	//sendCommand(AV_Pwr, OFF)
+	// Steckdosen aus
+	
+	for(item in SwitchesOffInAlertMode.members){
+		if(item.state==ON){
+			item.sendCommand( OFF )
+		}
+	}
+	
+	// Broadlink
+	//sendCommand (RM3, "LED_KITCHEN_OFF")  
+
+	// Kamera an, wenn Alarm Mode = ON (NEU seit 3.9.16)
+	if (WP_Wohnzimmer.state != ON) {
+		sendCommand(WP_Wohnzimmer, ON)
+	}
+end
+
+rule "Alarm ausgeschaltet"
+when
+	Item MAN_AlarmMode changed to OFF
+then
+	// Kamera aus, wenn Alarm Mode = OFF (NEU seit 3.9.16)
+	if (WP_Wohnzimmer.state != OFF) {
+		sendCommand(WP_Wohnzimmer, OFF)
+	}
+end
+
+rule "NAS DS718+ eingeschaltet"
+when
+	Item NAS changed to ON
+then
+	// Da nur ON ne funktion hat, sofort wieder auf OFF setzen
+	val actions = getActions("network", "network:pingdevice:jhnas")
+	if (actions === null) {
+		logInfo("actions", "Actions for JH NAS DS718+ device not found, check thing ID")
+		return
+	} else {
+		actions.sendWakeOnLanPacket()
+	}
+	sendCommand(NAS, OFF)
+end
+
+rule "NAS DS212+ eingeschaltet"
+when
+	Item NAS1 changed to ON
+then
+	// Da nur ON ne funktion hat, sofort wieder auf OFF setzen
+	val actions = getActions("network", "network:pingdevice:jhnas2")
+	if (actions === null) {
+		logInfo("actions", "Actions for JH NAS DS212+ device not found, check thing ID")
+		return
+	} else {
+		actions.sendWakeOnLanPacket()
+	}
+	sendCommand(NAS1, OFF)
+end
+
+rule "Bewegungsmelder Flur und Flur dunkel"
+when
+	Item DCH_BM_Motion changed to ON
+then
+	logInfo("Nachtlicht", "Bewegung im Flur erkannt")
+	
+	DCH_BM_Motion_LastMovement.postUpdate("08-02")
+	LastMovementOverall.postUpdate ( "2012-09-03+ (Flur)" )
+	
+ 
+end
+
+
+rule "Hohe Luftfeuchtigkeit"
+when
+	Item MS_Humid changed
+then
+	if (MS_Humid.state > 70 && humidityWarning == false) {
+		// sendBroadcastNotification ("Luftfeuchtigkeit > 70% im Wohnzimmer, bitte lüften!")
+		humidityWarning = true
+	}
+	if (MS_Humid.state <= 70) {
+		humidityWarning = false
+	}
+end
+
+
+
+rule "Alarm bei Bewegung"
+when
+	Item MS_Motion changed to ON
+then
+	
+	MS_Motion_LastMovement.postUpdate (	"2011-01-09" )
+	LastMovementOverall.postUpdate ( "2011-01-09  (Wohnzimmer)" )
+
+	if (MAN_AlarmMode.state == ON) {
+		// sendMail ("joerg.hannemann@gmail.com", "ALARM: Bewegung im Wohnzimmer", "Bewegung im Wohnzimmer festgestellt")
+		sendNotification("jh.stores1@gmail.com", "ALARM: Bewegung im Wohnzimmer festgestellt!")
+		
+	}
+
+end
+
+rule "Aquarium offline"
+when
+	Thing 'zwave:device:162ba72dc55:node24' changed from ONLINE to OFFLINE
+then
+    logInfo("Aquarium", "Aquarium is offline!")
+//    sendNotification("jh.stores1@gmail.com", "Aquarium is offline!")
+	AquariumState.postUpdate("OFFLINE")
+end
+
+rule "Aquarium online"
+when
+	Thing 'zwave:device:162ba72dc55:node24' changed from OFFLINE to ONLINE
+then
+    logInfo("Aquarium", "Aquarium is online!")
+   sendNotification("jh.stores1@gmail.com", "Aquarium is online!")
+	AquariumState.postUpdate("ONLINE")
+end
+
+
+rule "Letzte Bewegung overall"
+when 
+	Item MS_Motion changed to ON or
+	Item DCH_BM_Motion changed to ON or
+then
+	var String room
+	if (DCH_BM_Motion.state == ON) {
+		room = "Flur"
+	} else if (MS_Motion.state == ON) {
+		room = "Wohnzimmer"
+	} 
+	LastMovementOverall.postUpdate (	"2011-01-09 ("+ room +")" )
+	
+end
+

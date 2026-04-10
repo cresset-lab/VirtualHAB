@@ -1,0 +1,52 @@
+SUMMARY
+App Name,openhab-config-master_21
+Experiment Mode,gemini
+Execution Folder,20260121_170511_gemini_openhab-config-master_21
+Total Expected,29
+Total Created,29
+Correctly Created,17
+Misconfigured,12
+Missing,0
+Extra,0
+Accuracy (%),58.62
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SW_SETTINGS_FERNSEHEN,Switch,Fernseher
+SWITCH_HKAVR,Switch,Receiver
+Hue_Motion_Flur,Switch,
+HUE_LAMP_WZW,Dimmer,Wohnzimmer Wand
+SWITCH_LGTV,Switch,TV
+Hue_Motion_Kueche,Switch,
+HUE_LAMP_EZD,Dimmer,Esszimmer
+SWITCH_APLTV,Switch,Apple TV
+HUE_LAMP_WZD_CT,Dimmer,Wohnzimmer Decke CT
+Hue_Remote_SZ,String,
+HUE_LAMP_WZD,Dimmer,Wohnzimmer Decke
+HUE_LAMP_WZW_CT,Dimmer,Wohnzimmer Wand CT
+OSRAM_WOHNWAND,Switch,Wohnwand
+HUE_LAMP_EZD_CT,Dimmer,Esszimmer CT
+SWITCH_ALARM_SYSTEM,Switch,Alarmanlage
+Hue_Remote_Flur,String,
+HUE_LAMP_KUK,Dimmer,Kueche klein
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+HUE_LAMP_SZD,Color,Dimmer,Type mismatch
+HARMONY_HKAVR,String,Player,Type mismatch
+HUE_MODE_WZ_CT,Dimmer,Number,Type mismatch
+HUE_LAMP_SZL,Color,Dimmer,Type mismatch
+HARMONY_LGTV,String,Player,Type mismatch
+HUE_MODE_WZ,Dimmer,Number,Type mismatch
+HUE_MODE_KU,Dimmer,Switch,Type mismatch
+OSRAM_KUECHE_STRIP,Switch,Dimmer,Type mismatch
+HUE_MODE_ALL,Color,Switch,Type mismatch
+HUE_LAMP_FLD,Color,Dimmer,Type mismatch
+HUE_MODE_SZ,Color,Switch,Type mismatch
+HARMONY_APLTV,String,Player,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

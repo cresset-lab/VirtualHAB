@@ -1,0 +1,35 @@
+SUMMARY
+App Name,openhab-configuration-pi-master
+Experiment Mode,gemini
+Execution Folder,20260121_075903_gemini_openhab-configuration-pi-master
+Total Expected,9
+Total Created,12
+Correctly Created,7
+Misconfigured,2
+Missing,0
+Extra,3
+Accuracy (%),77.78
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+BueroAlle,Switch,Buero Alle
+MOBILE_IPAD,Switch,Ipad Mini
+MOBILE_SONY_Z3_MICHAEL,Switch,Phone Michael
+SchlafzimmerAlle,Switch,Schlafzimmer Alle
+MOBILE_SAMSUNG_SERENA,Switch,Phone Serena
+ALL_WZ_Alle,Dimmer,Alle
+BUERO_SCHRANK,Switch,Schrank-Lampe
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+XBMC_PLAYER_STATE,String,Player,Type mismatch
+BRIGDE_2_1_BUERO_FENSTERBANK,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+BRIGDE_2_3_SZ_MICHAEL,Dimmer,Created
+BRIGDE_2_2_BUERO_DECKE,Switch,Created
+BRIGDE_2_4_SZ_SERENA,Dimmer,Created

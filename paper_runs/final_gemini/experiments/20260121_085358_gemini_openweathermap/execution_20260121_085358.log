@@ -1,0 +1,106 @@
+2026-01-21 08:53:58,150 - INFO - Execution started at 2026-01-21 08:53:58.150290
+2026-01-21 08:53:58,150 - INFO - Output directory: shared_data/20260121_085358_gemini_openweathermap
+2026-01-21 08:53:58,150 - INFO - Output directory: shared_data/20260121_085358_gemini_openweathermap
+2026-01-21 08:53:58,150 - INFO - === Experiment Configuration ===
+2026-01-21 08:53:58,150 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:53:58,150 - INFO - USE_GEMINI: True
+2026-01-21 08:53:58,151 - INFO - ================================
+2026-01-21 08:53:58,151 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:53:58,151 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:53:58,156 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:54:01,159 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:54:04,168 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:54:07,253 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:54:10,273 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:54:10,273 - INFO - Fetched - 14 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:54:10,274 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:54:10,274 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:54:10,274 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:54:10,274 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:54:10,282 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:54:10,282 - INFO - [WARN] No filter specified. Deleting all 15 rules.
+2026-01-21 08:54:10,288 - INFO -   [DELETED] Rule: home_LOUD_ALARM_SIREN_SCREAMER_13
+2026-01-21 08:54:10,292 - INFO -   [DELETED] Rule: home_OUTSIDE_LIGHTS_OFF_3
+2026-01-21 08:54:10,297 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:54:10,300 - INFO -   [DELETED] Rule: home_SPRINKLER_SYSTEM_MANUAL_TRIGGER_9
+2026-01-21 08:54:10,304 - INFO -   [DELETED] Rule: home_SOFT_ALARM_SIREN_SCREAMER_12
+2026-01-21 08:54:10,307 - INFO -   [DELETED] Rule: home_GEYSER_WEEKDAYS_ON_4
+2026-01-21 08:54:10,310 - INFO -   [DELETED] Rule: home_OUTSIDE_LIGHTS_ON_2
+2026-01-21 08:54:10,312 - INFO -   [DELETED] Rule: home_SPRINKLER_SYSTEM_AUTO_TIMER_ON_8
+2026-01-21 08:54:10,315 - INFO -   [DELETED] Rule: home_SYSTEM_INITIALIZATION_1
+2026-01-21 08:54:10,318 - INFO -   [DELETED] Rule: home_ALARM_PRESENCE_DETECTION_14
+2026-01-21 08:54:10,320 - INFO -   [DELETED] Rule: home_GEYSER_WEEKEND_ON_6
+2026-01-21 08:54:10,323 - INFO -   [DELETED] Rule: home_ARMING_ALARM_SYSTEM_10
+2026-01-21 08:54:10,325 - INFO -   [DELETED] Rule: home_GEYSER_WEEKEND_OFF_7
+2026-01-21 08:54:10,327 - INFO -   [DELETED] Rule: home_GEYSER_WEEKDAYS_OFF_5
+2026-01-21 08:54:10,329 - INFO -   [DELETED] Rule: home_ALARM_TRIGGERED_11
+2026-01-21 08:54:10,329 - INFO - Deleted 14 rules, failed 1.
+2026-01-21 08:54:10,330 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:54:10,330 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:54:10,334 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:54:10,334 - INFO - [WARN] No filter specified. Deleting all 14 items.
+2026-01-21 08:54:10,336 - INFO -   [DELETED] Item: Alarm_Panic_Level_One_NO_DISPLAY
+2026-01-21 08:54:10,338 - INFO -   [DELETED] Item: Alarm_Door_Status_Light_NO_DISPLAY
+2026-01-21 08:54:10,340 - INFO -   [DELETED] Item: OU_Garage_Light
+2026-01-21 08:54:10,342 - INFO -   [DELETED] Item: keith_pc_is_on
+2026-01-21 08:54:10,344 - INFO -   [DELETED] Item: ishmael_huawei_is_home
+2026-01-21 08:54:10,346 - INFO -   [DELETED] Item: OU_Backyard_Light
+2026-01-21 08:54:10,348 - INFO -   [DELETED] Item: F2_Bedroom_Door
+2026-01-21 08:54:10,350 - INFO -   [DELETED] Item: Alarm_Panic_Btn
+2026-01-21 08:54:10,353 - INFO -   [DELETED] Item: AT_Geyser
+2026-01-21 08:54:10,355 - INFO -   [DELETED] Item: Alarm_Arming_Switch
+2026-01-21 08:54:10,357 - INFO -   [DELETED] Item: GF_Front_Door
+2026-01-21 08:54:10,359 - INFO -   [DELETED] Item: OU_Water_Pump
+2026-01-21 08:54:10,361 - INFO -   [DELETED] Item: esther_huawei_is_home
+2026-01-21 08:54:10,362 - INFO -   [DELETED] Item: GF_LivingRoom_Door
+2026-01-21 08:54:10,363 - INFO - Deleted 14 items, failed 0.
+2026-01-21 08:54:10,363 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:54:10,363 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 08:54:10,363 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 08:54:26,292 - INFO - [Extraction Complete] Found 6 items
+2026-01-21 08:54:26,293 - INFO - 
+--- Creating 6 Items ---
+2026-01-21 08:54:26,321 - INFO - [API] Created new item: homef12Temperature
+2026-01-21 08:54:26,322 - INFO - [ITEM] Created: homef12Temperature (Number:Temperature) - Successfully created item
+2026-01-21 08:54:26,329 - INFO - [API] Created new item: homef12Humidity
+2026-01-21 08:54:26,329 - INFO - [ITEM] Created: homef12Humidity (Number:Dimensionless) - Successfully created item
+2026-01-21 08:54:26,336 - INFO - [API] Created new item: homef12Cloudiness
+2026-01-21 08:54:26,337 - INFO - [ITEM] Created: homef12Cloudiness (Number:Dimensionless) - Successfully created item
+2026-01-21 08:54:26,342 - INFO - [API] Created new item: homef12Condition
+2026-01-21 08:54:26,342 - INFO - [ITEM] Created: homef12Condition (String) - Successfully created item
+2026-01-21 08:54:26,348 - INFO - [API] Created new item: homef12RainVolume
+2026-01-21 08:54:26,349 - INFO - [ITEM] Created: homef12RainVolume (Number:Length) - Successfully created item
+2026-01-21 08:54:26,353 - INFO - [API] Created new item: homef12SnowVolume
+2026-01-21 08:54:26,354 - INFO - [ITEM] Created: homef12SnowVolume (Number:Length) - Successfully created item
+2026-01-21 08:54:26,354 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:54:26,354 - INFO - No bindings found in rules dataset
+2026-01-21 08:54:26,355 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 08:54:26,360 - INFO -   [API] Created new rule: weather_Weather_forecast_for_tomorrow_1
+2026-01-21 08:54:26,361 - INFO - [RULE] Created: weather_Weather_forecast_for_tomorrow_1 (Weather forecast for tomorrow) - Successfully created rule
+2026-01-21 08:54:26,361 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:54:26,361 - INFO - Execution completed at 2026-01-21 08:54:26.361532
+2026-01-21 08:54:26,361 - INFO - Total duration: 28.21 seconds
+2026-01-21 08:54:26,362 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:54:26,362 - INFO - Items Created: 6
+2026-01-21 08:54:26,362 - INFO - Items Updated: 0
+2026-01-21 08:54:26,362 - INFO - Rules Created: 1
+2026-01-21 08:54:26,362 - INFO - Rules Skipped: 0
+2026-01-21 08:54:26,362 - INFO - Bindings Installed: 0
+2026-01-21 08:54:26,362 - INFO - Bindings Failed: 0
+2026-01-21 08:54:26,362 - INFO - Bindings Not Installable: 0
+2026-01-21 08:54:26,362 - INFO - Errors: 1
+2026-01-21 08:54:26,362 - INFO - Success Rate: 85.71%
+2026-01-21 08:54:26,362 - INFO - 
+All logs saved to: shared_data/20260121_085358_gemini_openweathermap
+2026-01-21 08:54:26,363 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_085358_gemini_openweathermap/complete.txt

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Wallplug_CL_LaudryRoom_TumbleDryer_SensorPower",
+    "type": "Number:Power",
+    "label": "Tumble Dryer Power",
+    "category": "energy",
+    "tags": [
+      "Power",
+      "Measurement"
+    ]
+  },
+  {
+    "name": "Wallplug_CL_LaundryRoom_WashingMachine_SensorPower",
+    "type": "Number:Power",
+    "label": "Washing Machine Power",
+    "category": "energy",
+    "tags": [
+      "Power",
+      "Measurement"
+    ]
+  },
+  {
+    "name": "LaudryRoom_WashingMachine_RunningState",
+    "type": "Switch",
+    "label": "Washing Machine Running State",
+    "category": "washingmachine",
+    "tags": [
+      "Status",
+      "Control"
+    ]
+  },
+  {
+    "name": "LaudryRoom_TumbleDryer_RunningState",
+    "type": "Switch",
+    "label": "Tumble Dryer Running State",
+    "category": "drying",
+    "tags": [
+      "Status",
+      "Control"
+    ]
+  },
+  {
+    "name": "LaundryRoom_MainLights_AutoOff_setTime",
+    "type": "Number:Time",
+    "label": "Laundry Room Main Lights Auto Off Set Time",
+    "category": "time",
+    "tags": [
+      "Setpoint",
+      "Control"
+    ]
+  },
+  {
+    "name": "LaundryRoom_MainLights_MotionTrigger_control",
+    "type": "Switch",
+    "label": "Laundry Room Main Lights Motion Trigger Control",
+    "category": "motion",
+    "tags": [
+      "Control",
+      "Motion"
+    ]
+  },
+  {
+    "name": "LaundryRoom_MainLights_AutoOff_control",
+    "type": "Number",
+    "label": "Laundry Room Main Lights Auto Off Mode",
+    "category": "settings",
+    "tags": [
+      "Control",
+      "Mode"
+    ]
+  },
+  {
+    "name": "Sensor_CL_LaundryRoom_sensorLuminance",
+    "type": "Number:Illuminance",
+    "label": "Laundry Room Illuminance Sensor",
+    "category": "light",
+    "tags": [
+      "Measurement",
+      "Light"
+    ]
+  },
+  {
+    "name": "Sensor_CL_LaundryRoom_sensorLuminance_LastReadout",
+    "type": "DateTime",
+    "label": "Laundry Room Illuminance Sensor Last Readout",
+    "category": "time",
+    "tags": [
+      "Timestamp",
+      "Status"
+    ]
+  }
+]

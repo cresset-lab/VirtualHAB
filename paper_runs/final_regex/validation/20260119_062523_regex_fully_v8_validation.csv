@@ -1,0 +1,66 @@
+SUMMARY
+App Name,fully_v8
+Experiment Mode,regex
+Execution Folder,20260119_062523_regex_fully_v8
+Total Expected,35
+Total Created,43
+Correctly Created,25
+Misconfigured,10
+Missing,0
+Extra,8
+Accuracy (%),71.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+DR_Radiator_PresetTemp,Number,DR_Radiator Set temperature timer program [%.1f °C]
+BAB_Radiator_PresetTemp,Number,BAB_Radiator Set temperature timer program [%.1f °C]
+Home_Heating_Mode,String,Home heating mode [%s]
+EN_Radiator_PresetTemp,Number,EN_Radiator Set temperature timer program [%.1f °C]
+LR_WallThermostat_SetTemp,Number,LR_WallThermostat Set temperature [%.1f °C]
+Bulb1_colorpicker,Color,Upstairs Livarno bulb 1
+KI_Radiator_PresetTemp,Number,KI_Radiator Set temperature timer program [%.1f °C]
+HA_Radiator_PresetTemp,Number,HA_Radiator Set temperature timer program [%.1f °C]
+Bulb2_colorpicker,Color,Upstairs Livarno bulb 2
+LR_Radiator_PresetTemp,Number,LR_Radiator Set temperature timer program [%.1f °C]
+Home_Heating_UpdateHeater,Switch,Sending Set-temperatures to thermostats
+CubeOne_Side,Number,Cube One Angle
+BAB_WallThermostat_SetTemp,Number,BAB_WallThermostat Set temperature [%.1f °C]
+HA_EN_WallThermostat_SetTemp,Number,HA & EN WallThermostat Set temperature [%.1f °C]
+MAB_Radiator_PresetTemp,Number,MAB_Radiator Set temperature timer program [%.1f °C]
+CubeOne_Angle,Number,Cube One Angle
+VRC700_DayTemp,Number,VRC700 Desired day temperature [%.2f °C]
+Presence,Switch,Home presence [%s]
+Presence_Timer,Switch,
+Bulb_colorpicker,Color,Downstairs Livarno bulb
+Homematic_Reload_Datapoints,Switch,Reload Datapoints
+MIB_WallThermostat_SetTemp,Number,MIB_WallThermostat Set temperature [%.1f °C]
+KI_WallThermostat_SetTemp,Number,KI_WallThermostat Set temperature [%.1f °C]
+MAB_WallThermostat_SetTemp,Number,MAB_WallThermostat Set temperature [%.1f °C]
+MIB_Radiator_PresetTemp,Number,MIB_Radiator Set temperature timer program [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Switch_bulb,Switch,Number,Type mismatch
+Dim_bulb,Dimmer,Number,Type mismatch
+DR_Radiator_Manu,Number,Switch,Type mismatch
+Bulb1_color,String,Color,Type mismatch
+EN_Radiator_Manu,Number,Switch,Type mismatch
+Bulb_color_temp,Dimmer,Color,Type mismatch
+Bulb_color,String,Color,Type mismatch
+Bulb2_color,String,Color,Type mismatch
+CubeOne_Action,String,Number,Type mismatch
+Bulb_colour_cycle,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Presence_Sensors,Switch,Created
+light,Switch,Created
+item,Number,Created
+hue,Switch,Created
+lightColor,Switch,Created
+WZ_Wandtherm_Manu,Switch,Created
+mode,Number,Created
+Bulb_colour_change,Number,Created

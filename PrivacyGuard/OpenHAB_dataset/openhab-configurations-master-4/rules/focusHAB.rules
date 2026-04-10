@@ -1,0 +1,137 @@
+ 
+rule StartUp
+when System started
+then 
+	sendCommand(DeviceOwner, "David")
+end
+
+rule Netatmo_Noise_Hue_3
+when
+	Item Netatmo_Winti_Indoor_Noise changed
+then
+ 
+	var String colorString = Netatmo_Winti_Indoor_Noise.state +",90.0,100"
+	logInfo("**** Rule Netatmo_Noise_Hue_3", colorString)
+	sendCommand(Hue_Color_3, colorString)
+end
+
+rule SendMailTest
+  when Item Mail_Test received update ON
+then
+  var String mailSubject = "Mail Test" + now
+  logInfo("**** Send Mail Test", mailSubject)
+  sendMail( "david@davidulrich.ch" , mailSubject , "Mail Test");
+end
+
+rule TwitterTest
+  when Item Twitter_Test received update ON
+then
+  var String tweetMsg = "Tweet Test" + now
+  logInfo("**** Tweet Test", tweetMsg)
+  sendTweet(tweetMsg)
+end
+
+ rule VoiceControl
+ when
+    Item VoiceCommand received command
+ then
+ 	val String[] hueCommand = receivedCommand 
+ 	
+ 	 if( hueCommand.get(0)!="party" && hueCommand.get(0)!="lampen" )
+ 	{
+ 		callScript("error")
+ 	}
+ 	else{
+
+    Hue_Color_1.sendCommand(hue + ",100,100")
+ 	Hue_OnOff.sendCommand(ON)
+ 		
+
+ 	}
+ 	
+
+ end
+
+rule NeueNetzwerkDinge
+	when Item Fing_NumHosts changed
+then 
+	
+	//var String farb2 = Hue_Color_2.state.toString
+	
+	var states = storeStates(Hue_Color_2)
+
+	var String netzzahl = Fing_NumHosts.state.toString
+	//logInfo("***** Farbe vorhher", farb2)
+	
+	sendCommand(Hue_Color_2, "240,100,100") 
+	logInfo("***** Fing Number", netzzahl)
+
+	//logInfo("***** Farbe nach blau", farb2.toString)
+	Thread::sleep(2000)
+	
+	//sendCommand(Hue_Color_2, farb2)
+	
+	restoreStates(states)
+	
+	
+
+end	
+
+rule "Light scene"
+	when
+		Item Lamp_Scene received command
+	then
+		switch(receivedCommand) {
+			case 0 : sendCommand(Hue_OnOff, OFF)
+			case 1 : {
+				sendCommand(Hue_OnOff, ON);
+				sendCommand(Hue_Color_1, "240,100,100");
+				sendCommand(Hue_Color_2, "0,100,100");
+				sendCommand(Hue_Color_3, "240,100,100");
+				}
+			case 2 : {
+				sendCommand(Hue_OnOff, ON);
+				sendCommand(Hue_Color_1, "60,100,10");
+				sendCommand(Hue_Color_2, "60,100,10");
+				sendCommand(Hue_Color_3, "60,100,10");
+				}
+		}
+end
+
+rule "Adjust living room lighting when XBMC starts/stops"
+when
+    Item XbmcLiving_State changed
+then
+    var String state = XbmcLiving_State.state.toString()
+    
+    switch (state ) {
+		case "play"  : Hue_OnOff.send(OFF)
+		case "pause" : Hue_OnOff.send(ON)
+		case "stop"  : Hue_OnOff.send(ON)
+ 	}
+end
+
+rule XMBC_Title_Changed
+when
+	Item XMBC_Player_Title changed 
+then
+	say("Now playing item" + XMBC_Player_Title)
+end
+
+rule OwnersDeviceOffNetwork
+when
+    Item NetworkHealth_OwnersDevice received update OFF
+then
+    if (XbmcLiving_State.state == "Play") {
+        var String msg = DeviceOwner.state + " hat den Raum verlassen..."
+        logInfo("Rule OwnersDeviceOffNetwork", msg)
+        sendXbmcNotification("localhost",8081, "XBMC Deaktivierung!", msg)
+        sendCommand(XbmcLiving_Stop, ON)
+        
+        //Lampen an
+        sendCommand(HueLights, OFF)
+
+    } else {
+        logInfo("Rule OwnersDeviceOffNetwork", "state war nicht play *************" +XbmcLiving_State.state)
+    }
+end

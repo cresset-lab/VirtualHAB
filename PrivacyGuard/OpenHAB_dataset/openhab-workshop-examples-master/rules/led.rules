@@ -1,0 +1,15 @@
+rule "Handle Softbutton"
+when
+    Item Softbutton changed
+then
+    
+    
+
+    for(item in gLED.allMembers){
+        if (Softbutton.state == ON){
+                sendCommand(item, ON)
+            }else{
+                sendCommand(item, OFF)
+            }
+    }
+end

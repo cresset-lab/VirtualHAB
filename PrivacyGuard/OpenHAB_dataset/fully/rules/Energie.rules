@@ -1,0 +1,67 @@
+val telegramAction = getActions("telegram","telegram:telegramBot:openhab")
+
+val Number UPS_Warnung_Restlaufzeit = 300
+
+rule "USV Statusaenderung"
+when
+        Item USV_Status changed
+then
+        logInfo("Energie", "USV Status hat sich geändert auf " + USV_Status.state + ".")
+end
+
+ 
+
+ 
+rule "USV Alarm Zustandswechsel"
+when
+        Item USV_Status changed from OL
+then
+	val msg = "USV Status hat sich geändert auf " + USV_Status.state + "."
+        logWarn("Energie", msg)
+	getActions("telegram","telegram:telegramBot:openhab").sendTelegram(markus_telegram_chatid.state, msg)
+end
+
+
+rule "USV Alarm Restlaufzeit"
+when
+        Item USV_Batterie_Laufzeit changed
+then
+        if ((USV_Batterie_Laufzeit.state as Number) < UPS_Warnung_Restlaufzeit) {
+		val msg = "USV hat nur noch eine Restlaufzeit auf Batterie von " + USV_Batterie_Laufzeit.state + " Sekunden."
+		logWarn("Energie", msg)
+		getActions("telegram","telegram:telegramBot:openhab")
+		telegramAction.sendTelegram((markus_telegram_chatid.state as Number).longValue(), msg)
+	}
+end
+ 
+
+ 
+rule "Fenster offen ?"
+when
+        Item Fensteroeffnung_ueberpruefen changed
+	or
+	Member of Fenster changed
+	or
+	Time cron "30 * * ? * *"
+then
+	val Boolean offeneFenster = false
+	var String msg = "Fenster zu lange offen:"
+
+
+
+	for(s in Fenster.members){
+
+    if (!s.state==OPEN) {
+            logDebug("Energie", "Fenster " + f.label + " ist länger als " + Fensteroeffnung_maxDauer.state + " Minute offen.")
+            msg = msg + " " + f.label
+            offeneFenster = true
+        }
+
+    }
+        if (offeneFenster) {
+		logWarn("Energie", msg)
+		getActions("telegram","telegram:telegramBot:openhab")
+		telegramAction.sendTelegram((markus_telegram_chatid.state as Number).longValue(), msg)
+	}
+end
+ 

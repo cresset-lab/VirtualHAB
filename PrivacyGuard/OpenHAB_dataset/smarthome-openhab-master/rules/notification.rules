@@ -1,0 +1,33 @@
+
+rule "Online notify"
+when
+	Item gOnline changed
+then
+
+	var notifyMsg = ""
+	
+	if (ON == gOnline.state) {
+		logInfo("online", "All devices online")
+		notifyMsg = "All devices online"
+	} else {
+		val offlineDevices = gOnline.members 
+		val devList = null	
+		
+
+
+		for(dev in offlineDevices){
+devList.add(dev )
+		}
+		logInfo("online", "OFFLINE: " + devList.join(", "))
+		notifyMsg = "OFFLINE: " + devList.join(",")
+	}
+	sendBroadcastNotification(notifyMsg)
+end
+
+rule "LowBattery notify"
+when
+	Item g_battery_low changed from OFF to ON
+then
+	sendBroadcastNotification("Battery warning")
+end
+

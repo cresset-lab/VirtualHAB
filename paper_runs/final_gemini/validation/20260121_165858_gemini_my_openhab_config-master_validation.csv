@@ -1,0 +1,46 @@
+SUMMARY
+App Name,my_openhab_config-master
+Experiment Mode,gemini
+Execution Folder,20260121_165858_gemini_my_openhab_config-master
+Total Expected,18
+Total Created,23
+Correctly Created,16
+Misconfigured,2
+Missing,0
+Extra,5
+Accuracy (%),88.89
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+nilan_t12_tempset,Number,Target Heatpump (t12) [(%d °C)]
+nilan_user_tempset_div,Number,Target air temp [%d °C]
+nilanuser_t12_currently_reduced,Switch,Is the temperature currently reduced [%s]
+nilan_t12_tempset_div,Number,Target Heatpump (t12) [(current: %2.2f °C)]
+nilan_t11_tempset_div,Number,Target electric heater (t11) [(current: %2.2f °C)]
+nilanuser_t12_nonreduced_backup,Number,Non reduced temp backuped [%2.2f °C]
+nilan_t11_tempset,Number,Target electric heater (t11) [(%d °C)]
+nilanuser_en_t12_autoreduction,Switch,Enable auto night time t12 reduction [%s]
+nilan_boiler_nighttime_set_event,Switch,
+nilan_boiler_nighttime,Switch,Is Currently nighttime [%s]
+nilan_t12_estimated_finished,String,T12 estimated time until heated up [%s]
+nilan_t12_trend_k,String,T12 temperature trend [%s °K/h]
+nilan_boiler_nighttime_reset_event,Switch,
+nilan_t12_div,Number,Boiler Bottom (t12) [%2.2f °C]
+nilanuser_t12_reduced,Number,Reduced Boiler Bottom (t12) [%2.2f °C]
+nilan_user_tempset,Number,Target air temp [%d °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+nilan_boiler_nighttime_begin,DateTime,Number,Type mismatch
+nilan_boiler_nighttime_end,DateTime,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Sunset_Event_2hPre,Switch,Created
+heat_nilan,Group,Created
+Sunrise_Event_2hPost,Switch,Created
+gRRD4J_1,Number,Created
+heat_nilan_aggregated,Group,Created

@@ -1,0 +1,143 @@
+2026-01-19 06:23:15,382 - INFO - Execution started at 2026-01-19 06:23:15.382171
+2026-01-19 06:23:15,382 - INFO - Output directory: shared_data/20260119_062315_regex_full_v4
+2026-01-19 06:23:15,382 - INFO - Output directory: shared_data/20260119_062315_regex_full_v4
+2026-01-19 06:23:15,382 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:23:15,382 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:23:15,385 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:23:18,387 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:23:21,472 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:23:24,528 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:23:27,556 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:23:27,557 - INFO - Fetched - 6 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:23:27,558 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:23:27,558 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:23:27,558 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:23:27,558 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:23:27,568 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:23:27,568 - INFO - [WARN] No filter specified. Deleting all 6 rules.
+2026-01-19 06:23:27,577 - INFO -   [DELETED] Rule: calls_Incoming_call_2
+2026-01-19 06:23:27,584 - INFO -   [DELETED] Rule: calls_missed_calls_changes_1
+2026-01-19 06:23:27,599 - INFO -   [DELETED] Rule: calls_Outgoing_call_end_5
+2026-01-19 06:23:27,610 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:23:27,621 - INFO -   [DELETED] Rule: calls_Incoming_call_end_3
+2026-01-19 06:23:27,625 - INFO -   [DELETED] Rule: calls_Outgoing_call_4
+2026-01-19 06:23:27,626 - INFO - Deleted 5 rules, failed 1.
+2026-01-19 06:23:27,626 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:23:27,626 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:23:27,632 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:23:27,632 - INFO - [WARN] No filter specified. Deleting all 6 items.
+2026-01-19 06:23:27,640 - INFO -   [DELETED] Item: fboxRinging_In
+2026-01-19 06:23:27,653 - INFO -   [DELETED] Item: fboxOutgoingCall
+2026-01-19 06:23:27,658 - INFO -   [DELETED] Item: fboxIncomingCall
+2026-01-19 06:23:27,663 - INFO -   [DELETED] Item: fboxIncomingCallResolved
+2026-01-19 06:23:27,666 - INFO -   [DELETED] Item: fboxMissedCalls
+2026-01-19 06:23:27,673 - INFO -   [DELETED] Item: fboxRinging_Out
+2026-01-19 06:23:27,673 - INFO - Deleted 6 items, failed 0.
+2026-01-19 06:23:27,673 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:23:27,683 - INFO - 
+--- Creating 30 Items ---
+2026-01-19 06:23:27,703 - INFO - [API] Created new item: Yr_sOnline
+2026-01-19 06:23:27,704 - INFO - [ITEM] Created: Yr_sOnline (Number) - Successfully created item
+2026-01-19 06:23:27,708 - INFO - [API] Created new item: Get_sOnline
+2026-01-19 06:23:27,709 - INFO - [ITEM] Created: Get_sOnline (Number) - Successfully created item
+2026-01-19 06:23:27,714 - INFO - [API] Created new item: sEvening
+2026-01-19 06:23:27,715 - INFO - [ITEM] Created: sEvening (Switch) - Successfully created item
+2026-01-19 06:23:27,719 - INFO - [API] Created new item: sMorning
+2026-01-19 06:23:27,720 - INFO - [ITEM] Created: sMorning (Switch) - Successfully created item
+2026-01-19 06:23:27,724 - INFO - [API] Created new item: ApplianceWashingMachine_nMode
+2026-01-19 06:23:27,727 - INFO - [ITEM] Created: ApplianceWashingMachine_nMode (Number) - Successfully created item
+2026-01-19 06:23:27,731 - INFO - [API] Created new item: ApplianceClothesDryer_nPower
+2026-01-19 06:23:27,732 - INFO - [ITEM] Created: ApplianceClothesDryer_nPower (Number) - Successfully created item
+2026-01-19 06:23:27,735 - INFO - [API] Created new item: ApplianceClothesDryer_nMode
+2026-01-19 06:23:27,736 - INFO - [ITEM] Created: ApplianceClothesDryer_nMode (Number) - Successfully created item
+2026-01-19 06:23:27,739 - INFO - [API] Created new item: Internet_sUpdate
+2026-01-19 06:23:27,740 - INFO - [ITEM] Created: Internet_sUpdate (Switch) - Successfully created item
+2026-01-19 06:23:27,743 - INFO - [API] Created new item: NRK_sOnline
+2026-01-19 06:23:27,746 - INFO - [ITEM] Created: NRK_sOnline (Number) - Successfully created item
+2026-01-19 06:23:27,750 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Internet_tLastUpdate: Failed to create/update {'type': 'String', 'name': 'Internet_tLastUpdate', 'label': 'Virtual: Internet tLastUpdate', 'category': 'time', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,756 - ERROR - [ERROR] ItemCreation in create_item_from_builder for sInternet: Failed to create/update {'type': 'Switch', 'name': 'sInternet', 'label': 'Virtual: sInternet', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,761 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Google_sOnline: Failed to create/update {'type': 'Number', 'name': 'Google_sOnline', 'label': 'Virtual: Google sOnline', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,769 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ApplianceDishwasher_nPower: Failed to create/update {'type': 'Number', 'name': 'ApplianceDishwasher_nPower', 'label': 'Virtual: ApplianceDishwasher nPower', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,773 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Mains_nEnergy: Failed to create/update {'type': 'Number', 'name': 'Mains_nEnergy', 'label': 'Virtual: Mains nEnergy', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,775 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ApplianceWaterHeater_nPower: Failed to create/update {'type': 'Number', 'name': 'ApplianceWaterHeater_nPower', 'label': 'Virtual: ApplianceWaterHeater nPower', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,777 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Internet_sOnline: Failed to create/update {'type': 'Switch', 'name': 'Internet_sOnline', 'label': 'Virtual: Internet sOnline', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,782 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ApplianceWaterHeater_nMode: Failed to create/update {'type': 'Number', 'name': 'ApplianceWaterHeater_nMode', 'label': 'Virtual: ApplianceWaterHeater nMode', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,784 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Mains_nEnergy24h: Failed to create/update {'type': 'Switch', 'name': 'Mains_nEnergy24h', 'label': 'Virtual: Mains nEnergy24h', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,788 - INFO - [API] Created new item: B01T001_sReset
+2026-01-19 06:23:27,788 - INFO - [ITEM] Created: B01T001_sReset (Switch) - Successfully created item
+2026-01-19 06:23:27,790 - ERROR - [ERROR] ItemCreation in create_item_from_builder for sDay: Failed to create/update {'type': 'Switch', 'name': 'sDay', 'label': 'Virtual: sDay', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,794 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Internet_nLatency: Failed to create/update {'type': 'Switch', 'name': 'Internet_nLatency', 'label': 'Virtual: Internet nLatency', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,798 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Dropbox_sOnline: Failed to create/update {'type': 'Number', 'name': 'Dropbox_sOnline', 'label': 'Virtual: Dropbox sOnline', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,801 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Internet_nDownload: Failed to create/update {'type': 'Switch', 'name': 'Internet_nDownload', 'label': 'Virtual: Internet nDownload', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,802 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Event: Failed to create/update {'type': 'String', 'name': 'Event', 'label': 'Virtual: Event', 'category': None, 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,804 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Internet_nUpload: Failed to create/update {'type': 'Switch', 'name': 'Internet_nUpload', 'label': 'Virtual: Internet nUpload', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,807 - INFO - [API] Created new item: ApplianceWashingMachine_nPower
+2026-01-19 06:23:27,810 - INFO - [ITEM] Created: ApplianceWashingMachine_nPower (Number) - Successfully created item
+2026-01-19 06:23:27,814 - INFO - [API] Created new item: ApplianceFreezer_nMode
+2026-01-19 06:23:27,816 - INFO - [ITEM] Created: ApplianceFreezer_nMode (Number) - Successfully created item
+2026-01-19 06:23:27,823 - INFO - [API] Created new item: sNight
+2026-01-19 06:23:27,824 - INFO - [ITEM] Created: sNight (Switch) - Successfully created item
+2026-01-19 06:23:27,828 - INFO - [API] Created new item: ApplianceDishwasher_nMode
+2026-01-19 06:23:27,840 - INFO - [ITEM] Created: ApplianceDishwasher_nMode (Number) - Successfully created item
+2026-01-19 06:23:27,845 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ApplianceFreezer_nPower: Failed to create/update {'type': 'Number', 'name': 'ApplianceFreezer_nPower', 'label': 'Virtual: ApplianceFreezer nPower', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,845 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:23:27,847 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:23:27,847 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:23:27,847 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:23:27,847 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:23:27,847 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:23:27,850 - INFO - 
+--- Creating 19 Rules ---
+2026-01-19 06:23:27,861 - INFO -   [API] Created new rule: s_general_Initialize_1
+2026-01-19 06:23:27,865 - INFO - [RULE] Created: s_general_Initialize_1 (Initialize) - Successfully created rule
+2026-01-19 06:23:27,870 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_general_Start_of_morning_2: Failed to create/update {'uid': 's_general_Start_of_morning_2', 'name': 'Start of morning', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sNight.postUpdate(OFF)\nsMorning.postUpdate(ON)\nlogInfo("s_general", "Start of morning")\nEvent.postUpdate("Start of morning")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Start of morning', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,875 - INFO -   [API] Created new rule: s_general_Start_of_day_3
+2026-01-19 06:23:27,876 - INFO - [RULE] Created: s_general_Start_of_day_3 (Start of day) - Successfully created rule
+2026-01-19 06:23:27,881 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_general_Start_of_evening_4: Failed to create/update {'uid': 's_general_Start_of_evening_4', 'name': 'Start of evening', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sDay.postUpdate(OFF)\nsEvening.postUpdate(ON)\nlogInfo("s_general", "Start of evening")\nEvent.postUpdate("Start of evening")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Start of evening', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,884 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_general_Start_of_night_5: Failed to create/update {'uid': 's_general_Start_of_night_5', 'name': 'Start of night', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sEvening.postUpdate(OFF)\nsNight.postUpdate(ON)\nlogInfo("s_general", "Start of night")\nEvent.postUpdate("Start of night")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Start of night', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,887 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_network_Internet__Connectivity_1: Failed to create/update {'uid': 's_network_Internet__Connectivity_1', 'name': 'Internet - Connectivity', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item Google_sOnline received update or', 'configuration': {'itemName': 'Google_sOnline'}}, {'id': 'trigger_2', 'type': 'core.ItemCommandTrigger', 'label': 'Item Get_sOnline received update or', 'configuration': {'itemName': 'Get_sOnline'}}, {'id': 'trigger_3', 'type': 'core.ItemCommandTrigger', 'label': 'Item Dropbox_sOnline received update or', 'configuration': {'itemName': 'Dropbox_sOnline'}}, {'id': 'trigger_4', 'type': 'core.ItemCommandTrigger', 'label': 'Item Yr_sOnline received update or', 'configuration': {'itemName': 'Yr_sOnline'}}, {'id': 'trigger_5', 'type': 'core.ItemCommandTrigger', 'label': 'Item NRK_sOnline received update', 'configuration': {'itemName': 'NRK_sOnline'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'Google_sOnline.state == OFF', 'configuration': {'itemName': 'Google_sOnline', 'state': 'OFF', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemStateUpdateAction', 'label': 'Update sInternet to OFF', 'configuration': {'itemName': 'sInternet', 'state': 'OFF'}}, {'id': 'action_2', 'type': 'core.ItemStateUpdateAction', 'label': 'Update Internet_sOnline to ON', 'configuration': {'itemName': 'Internet_sOnline', 'state': 'ON'}}, {'id': 'action_3', 'type': 'core.ItemStateUpdateAction', 'label': 'Update Internet_tLastUpdate to "20:00:00"', 'configuration': {'itemName': 'Internet_tLastUpdate', 'state': '"20:00:00"'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Internet - Connectivity', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,888 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_network_Internet__Speed_test_2: Failed to create/update {'uid': 's_network_Internet__Speed_test_2', 'name': 'Internet - Speed test', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item Internet_sUpdate received command ON', 'configuration': {'itemName': 'Internet_sUpdate', 'command': 'ON'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'logInfo("s_network", "Speedtest started")\nvar String speedtestOutput = executeCommandLine("/usr/local/bin/speedtest-cli@@--simple", 120*1000)\nif (speedtestOutput.startsWith("Ping")) {\nvar String[] results = speedtestOutput.split("\\\\r?\\\\n")\nvar float latency\t= results.get(0)\nvar float download\t= results.get(1)\nvar float upload\t= results.get(2)\nInternet_nLatency.postUpdate(latency)\nInternet_nDownload.postUpdate(download)\nInternet_nUpload.postUpdate(upload)\nlogInfo("s_network", "Speedtest finished successfully")\n}\nelse {\nInternet_nLatency.postUpdate(0.0)\nInternet_nDownload.postUpdate(0.0)\nInternet_nUpload.postUpdate(0.0)\nlogError("s_network", "Speedtest failed. Output:\\n" + speedtestOutput + "\\n")\n}'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Internet - Speed test', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,892 - INFO -   [API] Created new rule: s_electricity_Update_1
+2026-01-19 06:23:27,894 - INFO - [RULE] Created: s_electricity_Update_1 (Update) - Successfully created rule
+2026-01-19 06:23:27,904 - INFO -   [API] Created new rule: s_appliances_Appliance__Washing_machine__rule_1_1
+2026-01-19 06:23:27,905 - INFO - [RULE] Created: s_appliances_Appliance__Washing_machine__rule_1_1 (Appliance - Washing machine - rule #1) - Successfully created rule
+2026-01-19 06:23:27,912 - INFO -   [API] Created new rule: s_appliances_Appliance__Washing_machine__rule_2_2
+2026-01-19 06:23:27,913 - INFO - [RULE] Created: s_appliances_Appliance__Washing_machine__rule_2_2 (Appliance - Washing machine - rule #2) - Successfully created rule
+2026-01-19 06:23:27,920 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_appliances_Appliance__Washing_machine__rule_3_3: Failed to create/update {'uid': 's_appliances_Appliance__Washing_machine__rule_3_3', 'name': 'Appliance - Washing machine - rule #3', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item ApplianceWashingMachine_nMode changed from MODE_STANDBY', 'configuration': {'itemName': 'ApplianceWashingMachine_nMode', 'previousState': 'MODE_STANDBY'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'tApplianceWashingMachine?.cancel()\ntApplianceWashingMachine = null'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Appliance - Washing machine - rule #3', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,923 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_appliances_Appliance__Clothes_dryer__rule_1_4: Failed to create/update {'uid': 's_appliances_Appliance__Clothes_dryer__rule_1_4', 'name': 'Appliance - Clothes dryer - rule #1', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item ApplianceClothesDryer_nPower changed', 'configuration': {'itemName': 'ApplianceClothesDryer_nPower'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'ApplianceClothesDryer_nPower.state == NULL', 'configuration': {'itemName': 'ApplianceClothesDryer_nPower', 'state': 'NULL', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemStateUpdateAction', 'label': 'Update ApplianceClothesDryer_nMode to MODE_OFF', 'configuration': {'itemName': 'ApplianceClothesDryer_nMode', 'state': 'MODE_OFF'}}, {'id': 'action_2', 'type': 'core.ItemStateUpdateAction', 'label': 'Update ApplianceClothesDryer_nMode to MODE_STANDBY', 'configuration': {'itemName': 'ApplianceClothesDryer_nMode', 'state': 'MODE_STANDBY'}}, {'id': 'action_3', 'type': 'core.ItemStateUpdateAction', 'label': 'Update ApplianceClothesDryer_nMode to MODE_ACTIVE', 'configuration': {'itemName': 'ApplianceClothesDryer_nMode', 'state': 'MODE_ACTIVE'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Appliance - Clothes dryer - rule #1', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,925 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_appliances_Appliance__Clothes_dryer__rule_2_5: Failed to create/update {'uid': 's_appliances_Appliance__Clothes_dryer__rule_2_5', 'name': 'Appliance - Clothes dryer - rule #2', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item ApplianceClothesDryer_nMode changed from MODE_ACTIVE to MODE_STANDBY', 'configuration': {'itemName': 'ApplianceClothesDryer_nMode', 'state': 'MODE_STANDBY', 'previousState': 'MODE_ACTIVE'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'tApplianceClothesDryer = createTimer(now.plusMinutes(5))\nlogInfo("s_appliances", "Clothes dryer : Program finished")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Appliance - Clothes dryer - rule #2', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,931 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_appliances_Appliance__Clothes_dryer__rule_3_6: Failed to create/update {'uid': 's_appliances_Appliance__Clothes_dryer__rule_3_6', 'name': 'Appliance - Clothes dryer - rule #3', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item ApplianceClothesDryer_nMode changed from MODE_STANDBY', 'configuration': {'itemName': 'ApplianceClothesDryer_nMode', 'previousState': 'MODE_STANDBY'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'tApplianceClothesDryer?.cancel()\ntApplianceClothesDryer = null'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Appliance - Clothes dryer - rule #3', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,934 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_appliances_Appliance__Dishwasher__rule_1_7: Failed to create/update {'uid': 's_appliances_Appliance__Dishwasher__rule_1_7', 'name': 'Appliance - Dishwasher - rule #1', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item ApplianceDishwasher_nPower changed', 'configuration': {'itemName': 'ApplianceDishwasher_nPower'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'ApplianceDishwasher_nPower.state == NULL', 'configuration': {'itemName': 'ApplianceDishwasher_nPower', 'state': 'NULL', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemStateUpdateAction', 'label': 'Update ApplianceDishwasher_nMode to MODE_OFF', 'configuration': {'itemName': 'ApplianceDishwasher_nMode', 'state': 'MODE_OFF'}}, {'id': 'action_2', 'type': 'core.ItemStateUpdateAction', 'label': 'Update ApplianceDishwasher_nMode to MODE_STANDBY', 'configuration': {'itemName': 'ApplianceDishwasher_nMode', 'state': 'MODE_STANDBY'}}, {'id': 'action_3', 'type': 'core.ItemStateUpdateAction', 'label': 'Update ApplianceDishwasher_nMode to MODE_ACTIVE', 'configuration': {'itemName': 'ApplianceDishwasher_nMode', 'state': 'MODE_ACTIVE'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Appliance - Dishwasher - rule #1', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,938 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for s_appliances_Appliance__Dishwasher__rule_2_8: Failed to create/update {'uid': 's_appliances_Appliance__Dishwasher__rule_2_8', 'name': 'Appliance - Dishwasher - rule #2', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item ApplianceDishwasher_nMode changed from MODE_ACTIVE to MODE_STANDBY', 'configuration': {'itemName': 'ApplianceDishwasher_nMode', 'state': 'MODE_STANDBY', 'previousState': 'MODE_ACTIVE'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'tApplianceDishwasher = createTimer(now.plusMinutes(5))\nlogInfo("s_appliances", "Dishwasher : Program finished")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Appliance - Dishwasher - rule #2', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:23:27,950 - INFO -   [API] Created new rule: s_appliances_Appliance__Dishwasher__rule_3_9
+2026-01-19 06:23:27,953 - INFO - [RULE] Created: s_appliances_Appliance__Dishwasher__rule_3_9 (Appliance - Dishwasher - rule #3) - Successfully created rule
+2026-01-19 06:23:27,958 - INFO -   [API] Created new rule: s_appliances_Appliance__Freezer__rule_1_10
+2026-01-19 06:23:27,959 - INFO - [RULE] Created: s_appliances_Appliance__Freezer__rule_1_10 (Appliance - Freezer - rule #1) - Successfully created rule
+2026-01-19 06:23:27,966 - INFO -   [API] Created new rule: s_appliances_Appliance__Water_heater__rule_1_11
+2026-01-19 06:23:27,967 - INFO - [RULE] Created: s_appliances_Appliance__Water_heater__rule_1_11 (Appliance - Water heater - rule #1) - Successfully created rule
+2026-01-19 06:23:27,968 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:23:27,969 - INFO - Execution completed at 2026-01-19 06:23:27.969520
+2026-01-19 06:23:27,969 - INFO - Total duration: 12.59 seconds
+2026-01-19 06:23:27,970 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:23:27,971 - INFO - Items Created: 14
+2026-01-19 06:23:27,971 - INFO - Items Updated: 0
+2026-01-19 06:23:27,971 - INFO - Rules Created: 8
+2026-01-19 06:23:27,971 - INFO - Rules Skipped: 0
+2026-01-19 06:23:27,971 - INFO - Bindings Installed: 0
+2026-01-19 06:23:27,971 - INFO - Bindings Failed: 0
+2026-01-19 06:23:27,972 - INFO - Bindings Not Installable: 1
+2026-01-19 06:23:27,972 - INFO - Errors: 28
+2026-01-19 06:23:27,972 - INFO - Success Rate: -21.74%
+2026-01-19 06:23:27,972 - INFO - 
+All logs saved to: shared_data/20260119_062315_regex_full_v4
+2026-01-19 06:23:27,973 - INFO - Created completion marker: shared_data/20260119_062315_regex_full_v4/complete.txt

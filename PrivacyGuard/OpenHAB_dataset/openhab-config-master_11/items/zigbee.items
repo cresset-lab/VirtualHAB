@@ -1,0 +1,10 @@
+Switch Motion_Wohnzimmer_Occupancy "Wohnzimmer/Anwesenheit" <motion> {mqtt="<[broker:zigbee/motion_wohnzimmer:state:JS(getZigbeeOccupancy.js)]" }
+Number Motion_Wohnzimmer_Illuminance "Wohnzimmer/Helligkeit" {mqtt="<[broker:zigbee/motion_wohnzimmer:state:JSONPATH($.illuminance)]" }
+Number Motion_Wohnzimmer_Temperature "Wohnzimmer/Temperatur" <temperature> {mqtt="<[broker:zigbee/motion_wohnzimmer:state:JSONPATH($.temperature)]" }
+
+Number Motion_Wohnzimmer_Battery "Wohnzimmer/Battery" <battery> {mqtt="<[broker:zigbee/motion_wohnzimmer:state:JSONPATH($.battery)]" }
+
+Switch Motion_Flur1_Occupancy "Flur1/Anwesenheit" <motion> {mqtt="<[broker:zigbee/motion_flur1:state:JS(getZigbeeOccupancy.js)]" }
+Switch Motion_Flur2_Occupancy "Flur2/Anwesenheit" <motion> {mqtt="<[broker:zigbee/motion_flur2:state:JS(getZigbeeOccupancy.js)]" }
+
+Switch Windows_Screen_Closed "Leinwand Oben" <window> {mqtt="<[broker:zigbee/window_screen:state:JS(getZigbeeWindowStatus.js)]" }

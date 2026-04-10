@@ -1,0 +1,85 @@
+SUMMARY
+App Name,openHAB2-Configuration-master
+Experiment Mode,regex
+Execution Folder,20260119_063408_regex_openHAB2-Configuration-master
+Total Expected,28
+Total Created,62
+Correctly Created,8
+Misconfigured,20
+Missing,0
+Extra,34
+Accuracy (%),28.57
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Homekit_Szene_Fernsehen,Switch,Szene Fernsehen
+Homekit_Szene_Essen,Switch,Szene Essen
+Time_Night_S,Switch,Night
+Homekit_Szene_Gemuetlich,Switch,Szene Gemuetlich
+Homekit_Szene_Gute_Nacht,Switch,Szene Gute Nacht
+S_updateConfiguration_S,Switch,Update Configuration
+S_BR_Ceiling_S,Switch,Ceiling
+Time_Day_S,Switch,Day
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Homekit_LR_DiningTable_D,Dimmer,Switch,Type mismatch
+Homekit_LR_Couch_D,Dimmer,Switch,Type mismatch
+Time_SunriseLampsOff,DateTime,Number,Type mismatch
+Time_SunsetLampsOn,DateTime,Number,Type mismatch
+Time_TimeOfDay,String,Switch,Type mismatch
+Homekit_LR_Books_D,Dimmer,Switch,Type mismatch
+S_GR_Ceiling_D,Dimmer,Switch,Type mismatch
+Homekit_GR_Bed_D,Dimmer,Switch,Type mismatch
+Time_Sunset,DateTime,Number,Type mismatch
+S_BR_Ceiling_D,Dimmer,Switch,Type mismatch
+S_HW_Ceiling_D,Dimmer,Switch,Type mismatch
+Homekit_HW_Shelf_D,Dimmer,Switch,Type mismatch
+Time_Sunrise,DateTime,Number,Type mismatch
+Homekit_HW_Ceiling_D,Dimmer,Switch,Type mismatch
+Homekit_BR_Bed_D,Dimmer,Switch,Type mismatch
+Homekit_GR_Ceiling_D,Dimmer,Switch,Type mismatch
+R_LR_Scene,String,Number,Type mismatch
+R_BR_Scene,String,Number,Type mismatch
+Homekit_BR_Ceiling_D,Dimmer,Switch,Type mismatch
+S_HW_Shelf_D,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+R_BR_D,Switch,Created
+H_Scene,Number,Created
+R_BR_S,Switch,Created
+R_GR_Shelf_S,Switch,Created
+S_Day_S,Switch,Created
+C_LR_Couch_S,Switch,Created
+R_LR_D,Switch,Created
+R_HW_Ceiling_S,Switch,Created
+C_LR_Books_S,Switch,Created
+R_GR_Ceiling_S,Switch,Created
+R_HW_D,Switch,Created
+R_BR_Ceiling_S,Switch,Created
+C_GR_Bed_D,Switch,Created
+C_LR_DiningTable_D,Switch,Created
+R_BR_T,Switch,Created
+R_LR_T,Switch,Created
+R_GR_S,Switch,Created
+R_HW_Scene,Number,Created
+R_GR_Scene,Number,Created
+C_LR_Couch_D,Switch,Created
+G_PresenceAll_S,Switch,Created
+C_LR_DiningTable_S,Switch,Created
+R_HW_T,Switch,Created
+R_BR_Bed_S,Switch,Created
+C_BR_Bed_D,Switch,Created
+G_PresenceAll_s,Switch,Created
+R_LR_S,Switch,Created
+C_LR_Books_D,Switch,Created
+R_GR_T,Switch,Created
+S_Night_S,Number,Created
+R_HW_Shelf_S,Switch,Created
+R_GR_D,Switch,Created
+C_BR_Bed_S,Switch,Created
+R_HW_S,Switch,Created

@@ -1,0 +1,217 @@
+2026-01-21 17:14:03,833 - INFO - Execution started at 2026-01-21 17:14:03.833949
+2026-01-21 17:14:03,834 - INFO - Output directory: shared_data/20260121_171403_gemini_openhab2-config01-master
+2026-01-21 17:14:03,834 - INFO - Output directory: shared_data/20260121_171403_gemini_openhab2-config01-master
+2026-01-21 17:14:03,834 - INFO - === Experiment Configuration ===
+2026-01-21 17:14:03,834 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:14:03,834 - INFO - USE_GEMINI: True
+2026-01-21 17:14:03,834 - INFO - ================================
+2026-01-21 17:14:03,835 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:14:03,835 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:14:03,838 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:14:06,873 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:14:09,877 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:14:12,942 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:14:16,030 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:14:19,113 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:14:19,114 - INFO - Fetched - 76 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:14:19,114 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:14:19,114 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:14:19,114 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:14:19,114 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:14:19,123 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:14:19,124 - INFO - [WARN] No filter specified. Deleting all 17 rules.
+2026-01-21 17:14:19,130 - INFO -   [DELETED] Rule: az_AZ_Mode_7
+2026-01-21 17:14:19,134 - INFO -   [DELETED] Rule: az_Item_Steckdose_KevinPC_1
+2026-01-21 17:14:19,137 - INFO -   [DELETED] Rule: heizung-az_Turn_Heizung_Off_1
+2026-01-21 17:14:19,140 - INFO -   [DELETED] Rule: sz_Update_Cost_1
+2026-01-21 17:14:19,144 - INFO -   [DELETED] Rule: az_Item_Steckdose_Lampe_3
+2026-01-21 17:14:19,147 - INFO -   [DELETED] Rule: heizung-az_Boost_3
+2026-01-21 17:14:19,150 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:14:19,152 - INFO -   [DELETED] Rule: sz_Update_Cost_SZ_Watt_2
+2026-01-21 17:14:19,155 - INFO -   [DELETED] Rule: az_Item_Steckdose_Drucker_4
+2026-01-21 17:14:19,157 - INFO -   [DELETED] Rule: heizung-az_Check_Boost_2
+2026-01-21 17:14:19,159 - INFO -   [DELETED] Rule: az_Check_AZ_Mode_8
+2026-01-21 17:14:19,161 - INFO -   [DELETED] Rule: demo_clean_2
+2026-01-21 17:14:19,164 - INFO -   [DELETED] Rule: az_Item_Steckdose_NAS_2
+2026-01-21 17:14:19,166 - INFO -   [DELETED] Rule: heizung-az_Check_Battery_4
+2026-01-21 17:14:19,168 - INFO -   [DELETED] Rule: demo_Records_last_weather_update_time_1
+2026-01-21 17:14:19,170 - INFO -   [DELETED] Rule: az_Check_Device_temperature_6
+2026-01-21 17:14:19,172 - INFO -   [DELETED] Rule: az_Check_AZ_room_temperatures_5
+2026-01-21 17:14:19,172 - INFO - Deleted 16 rules, failed 1.
+2026-01-21 17:14:19,172 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:14:19,172 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:14:19,182 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:14:19,182 - INFO - [WARN] No filter specified. Deleting all 76 items.
+2026-01-21 17:14:19,185 - INFO -   [DELETED] Item: Deurbel_3
+2026-01-21 17:14:19,188 - INFO -   [DELETED] Item: Light_Overloop_Plafond__Button
+2026-01-21 17:14:19,191 - INFO -   [DELETED] Item: Deurbel_1
+2026-01-21 17:14:19,193 - INFO -   [DELETED] Item: WakeUpMusic
+2026-01-21 17:14:19,196 - INFO -   [DELETED] Item: Motion_LastMotion_Schuur
+2026-01-21 17:14:19,198 - INFO -   [DELETED] Item: Countdown_Kitchen__Scene_Motion
+2026-01-21 17:14:19,200 - INFO -   [DELETED] Item: KitchenEcho_Speak
+2026-01-21 17:14:19,203 - INFO -   [DELETED] Item: WakeUpHour
+2026-01-21 17:14:19,206 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Proxy
+2026-01-21 17:14:19,208 - INFO -   [DELETED] Item: KitechEcho_Speak
+2026-01-21 17:14:19,210 - INFO -   [DELETED] Item: WakeUpMusicFade
+2026-01-21 17:14:19,213 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light_color__Scene_Motion_Night
+2026-01-21 17:14:19,215 - INFO -   [DELETED] Item: Enable_Motion_Shed__Scene_Motion
+2026-01-21 17:14:19,217 - INFO -   [DELETED] Item: OpenhabCleaner
+2026-01-21 17:14:19,220 - INFO -   [DELETED] Item: Motion_Status_Voortuin
+2026-01-21 17:14:19,222 - INFO -   [DELETED] Item: Light_Overloop_Plafond_color_temp__Button
+2026-01-21 17:14:19,224 - INFO -   [DELETED] Item: Door_Office
+2026-01-21 17:14:19,226 - INFO -   [DELETED] Item: Switch_hold_Overloop
+2026-01-21 17:14:19,229 - INFO -   [DELETED] Item: Bed_Marielle_Voet
+2026-01-21 17:14:19,231 - INFO -   [DELETED] Item: Illumination_Hal_Achter
+2026-01-21 17:14:19,234 - INFO -   [DELETED] Item: Heizung_Boost
+2026-01-21 17:14:19,236 - INFO -   [DELETED] Item: Steckdose_NAS
+2026-01-21 17:14:19,238 - INFO -   [DELETED] Item: Steckdose_KevinPC
+2026-01-21 17:14:19,240 - INFO -   [DELETED] Item: Steckdose_sz_wattKosten
+2026-01-21 17:14:19,242 - INFO -   [DELETED] Item: Weather_LastUpdate
+2026-01-21 17:14:19,244 - INFO -   [DELETED] Item: Steckdose_Lampe
+2026-01-21 17:14:19,246 - INFO -   [DELETED] Item: Light_Living_Room_Towers__Button
+2026-01-21 17:14:19,248 - INFO -   [DELETED] Item: Heizung_FF_Office
+2026-01-21 17:14:19,250 - INFO -   [DELETED] Item: Duration_Motion_Toilet__Scene_Motion
+2026-01-21 17:14:19,252 - INFO -   [DELETED] Item: Light_Frontdoor_1__Proxy
+2026-01-21 17:14:19,254 - INFO -   [DELETED] Item: Light_Hal_Achter_Color__Motion
+2026-01-21 17:14:19,255 - INFO -   [DELETED] Item: Countdown_Hallway__Scene_Motion
+2026-01-21 17:14:19,257 - INFO -   [DELETED] Item: Light_Schuur__Motion
+2026-01-21 17:14:19,259 - INFO -   [DELETED] Item: Steckdose_Drucker
+2026-01-21 17:14:19,261 - INFO -   [DELETED] Item: CNF_SCENE_Action
+2026-01-21 17:14:19,262 - INFO -   [DELETED] Item: BasementFloodSensor_BinarySensorFlood
+2026-01-21 17:14:19,264 - INFO -   [DELETED] Item: Light_Bedroom__Button
+2026-01-21 17:14:19,266 - INFO -   [DELETED] Item: Light_Living_Room_Towers__Motion
+2026-01-21 17:14:19,268 - INFO -   [DELETED] Item: Light_Kitchen
+2026-01-21 17:14:19,270 - INFO -   [DELETED] Item: Hum_FF_Office
+2026-01-21 17:14:19,271 - INFO -   [DELETED] Item: Illumination_Motion_Shed__Scene_Motion
+2026-01-21 17:14:19,274 - INFO -   [DELETED] Item: Light_Kitchen__Scene_Motion_Night
+2026-01-21 17:14:19,275 - INFO -   [DELETED] Item: Light_Shed_Garden__Rules
+2026-01-21 17:14:19,278 - INFO -   [DELETED] Item: Bedroom_Lamp
+2026-01-21 17:14:19,281 - INFO -   [DELETED] Item: AZ_Mode
+2026-01-21 17:14:19,283 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Scene_Motion_Night
+2026-01-21 17:14:19,284 - INFO -   [DELETED] Item: Door_Toilet
+2026-01-21 17:14:19,286 - INFO -   [DELETED] Item: Duration_Motion_Shed__Scene_Motion
+2026-01-21 17:14:19,288 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond__Button
+2026-01-21 17:14:19,289 - INFO -   [DELETED] Item: Color_FF_Bed_Torch
+2026-01-21 17:14:19,291 - INFO -   [DELETED] Item: Heizung_Bat_FF_Office
+2026-01-21 17:14:19,294 - INFO -   [DELETED] Item: Light_Frontdoor_1_color
+2026-01-21 17:14:19,296 - INFO -   [DELETED] Item: Countdown_Kitchen_Table_Light__Scene_Motion
+2026-01-21 17:14:19,298 - INFO -   [DELETED] Item: Enable_NightMotion_Werkkamer_Plafond__Scene_Motion
+2026-01-21 17:14:19,299 - INFO -   [DELETED] Item: Steckdose_sz_kwh
+2026-01-21 17:14:19,302 - INFO -   [DELETED] Item: Switch_hold_1
+2026-01-21 17:14:19,304 - INFO -   [DELETED] Item: Steckdose_sz_kwhKosten
+2026-01-21 17:14:19,305 - INFO -   [DELETED] Item: vBed_Time
+2026-01-21 17:14:19,307 - INFO -   [DELETED] Item: Enable_Motion_Werkkamer_Plafond__Scene_Motion
+2026-01-21 17:14:19,313 - INFO -   [DELETED] Item: Light_Garden__Scene
+2026-01-21 17:14:19,318 - INFO -   [DELETED] Item: WakeUpFadeTime
+2026-01-21 17:14:19,320 - INFO -   [DELETED] Item: Weather_Temperature
+2026-01-21 17:14:19,321 - INFO -   [DELETED] Item: Light_Garden_color__Rules
+2026-01-21 17:14:19,323 - INFO -   [DELETED] Item: Light_Frontdoor_2_color__Scene
+2026-01-21 17:14:19,325 - INFO -   [DELETED] Item: Steckdose_sz_watt
+2026-01-21 17:14:19,327 - INFO -   [DELETED] Item: Enable_NightMotion_Overloop_Plafond__Scene_Motion
+2026-01-21 17:14:19,328 - INFO -   [DELETED] Item: Light_Kitchen_Table_Light__Scene_Motion
+2026-01-21 17:14:19,330 - INFO -   [DELETED] Item: Illumination_Hal
+2026-01-21 17:14:19,332 - INFO -   [DELETED] Item: Countdown_Garden__Scene_Motion
+2026-01-21 17:14:19,333 - INFO -   [DELETED] Item: Light_Living_Room
+2026-01-21 17:14:19,335 - INFO -   [DELETED] Item: Light_Werkkamer_Plafond_color__Scene_Motion_Night
+2026-01-21 17:14:19,336 - INFO -   [DELETED] Item: Door_Front
+2026-01-21 17:14:19,338 - INFO -   [DELETED] Item: Raspberry_Temperature
+2026-01-21 17:14:19,340 - INFO -   [DELETED] Item: Light_Frontdoor_1__Scene
+2026-01-21 17:14:19,342 - INFO -   [DELETED] Item: Temperature_FF_Office
+2026-01-21 17:14:19,344 - INFO -   [DELETED] Item: NauticDawnTime
+2026-01-21 17:14:19,344 - INFO - Deleted 76 items, failed 0.
+2026-01-21 17:14:19,344 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:14:19,345 - INFO - 
+--- Extracting Items from 2 Rule Files ---
+2026-01-21 17:14:19,345 - INFO - [Gemini Mode] Using Gemini API to extract items from 2 rule files
+2026-01-21 17:14:19,358 - INFO - [Extraction Complete] Found 16 items
+2026-01-21 17:14:19,358 - INFO - 
+--- Creating 16 Items ---
+2026-01-21 17:14:19,366 - INFO - [API] Created new item: T1_3_109_Switch_1
+2026-01-21 17:14:19,367 - INFO - [ITEM] Created: T1_3_109_Switch_1 (Switch) - Successfully created item
+2026-01-21 17:14:19,369 - INFO - [API] Created new item: TR_1_BackLight
+2026-01-21 17:14:19,370 - INFO - [ITEM] Created: TR_1_BackLight (Dimmer) - Successfully created item
+2026-01-21 17:14:19,372 - INFO - [API] Created new item: TR_1_ExternalLight
+2026-01-21 17:14:19,373 - INFO - [ITEM] Created: TR_1_ExternalLight (Dimmer) - Successfully created item
+2026-01-21 17:14:19,375 - INFO - [API] Created new item: T1_3_108_Switch_3
+2026-01-21 17:14:19,376 - INFO - [ITEM] Created: T1_3_108_Switch_3 (Switch) - Successfully created item
+2026-01-21 17:14:19,378 - INFO - [API] Created new item: D1__126_Dimmer
+2026-01-21 17:14:19,378 - INFO - [ITEM] Created: D1__126_Dimmer (Dimmer) - Successfully created item
+2026-01-21 17:14:19,380 - INFO - [API] Created new item: T1_2_105_Switch_1
+2026-01-21 17:14:19,381 - INFO - [ITEM] Created: T1_2_105_Switch_1 (Switch) - Successfully created item
+2026-01-21 17:14:19,383 - INFO - [API] Created new item: SV__119_Dimmer
+2026-01-21 17:14:19,383 - INFO - [ITEM] Created: SV__119_Dimmer (Dimmer) - Successfully created item
+2026-01-21 17:14:19,385 - INFO - [API] Created new item: T1_3_112_Close
+2026-01-21 17:14:19,385 - INFO - [ITEM] Created: T1_3_112_Close (Switch) - Successfully created item
+2026-01-21 17:14:19,387 - INFO - [API] Created new item: WFCS_2_130_Close
+2026-01-21 17:14:19,388 - INFO - [ITEM] Created: WFCS_2_130_Close (Switch) - Successfully created item
+2026-01-21 17:14:19,390 - INFO - [API] Created new item: SV__119_Switch_2
+2026-01-21 17:14:19,390 - INFO - [ITEM] Created: SV__119_Switch_2 (Switch) - Successfully created item
+2026-01-21 17:14:19,392 - INFO - [API] Created new item: T1_3_112_Open
+2026-01-21 17:14:19,393 - INFO - [ITEM] Created: T1_3_112_Open (Switch) - Successfully created item
+2026-01-21 17:14:19,394 - INFO - [API] Created new item: WFCS_2_130_Open
+2026-01-21 17:14:19,395 - INFO - [ITEM] Created: WFCS_2_130_Open (Switch) - Successfully created item
+2026-01-21 17:14:19,396 - INFO - [API] Created new item: T1_3_108_Switch_1
+2026-01-21 17:14:19,397 - INFO - [ITEM] Created: T1_3_108_Switch_1 (Switch) - Successfully created item
+2026-01-21 17:14:19,399 - INFO - [API] Created new item: T1_3_108_Switch_2
+2026-01-21 17:14:19,399 - INFO - [ITEM] Created: T1_3_108_Switch_2 (Switch) - Successfully created item
+2026-01-21 17:14:19,401 - INFO - [API] Created new item: D1__126_Switch_1
+2026-01-21 17:14:19,401 - INFO - [ITEM] Created: D1__126_Switch_1 (Switch) - Successfully created item
+2026-01-21 17:14:19,403 - INFO - [API] Created new item: AlarmClockMarek
+2026-01-21 17:14:19,404 - INFO - [ITEM] Created: AlarmClockMarek (Number) - Successfully created item
+2026-01-21 17:14:19,404 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:14:19,404 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 17:14:19,404 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 17:14:19,404 - INFO - 
+--- Installing Bindings ---
+2026-01-21 17:14:19,410 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 17:14:19,412 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 17:14:19,412 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 17:14:19,412 - INFO - 
+--- Creating 11 Rules ---
+2026-01-21 17:14:19,416 - INFO -   [API] Created new rule: switches_React_on_staris_light_switch_T1_3_109_Switch_1_changeupdate_off_1
+2026-01-21 17:14:19,417 - INFO - [RULE] Created: switches_React_on_staris_light_switch_T1_3_109_Switch_1_changeupdate_off_1 (React on staris light switch (T1_3_109_Switch_1) change/update off) - Successfully created rule
+2026-01-21 17:14:19,419 - INFO -   [API] Created new rule: switches_React_on_staris_light_switch_T1_3_109_Switch_1_changeupdate_on_2
+2026-01-21 17:14:19,420 - INFO - [RULE] Created: switches_React_on_staris_light_switch_T1_3_109_Switch_1_changeupdate_on_2 (React on staris light switch (T1_3_109_Switch_1) change/update on) - Successfully created rule
+2026-01-21 17:14:19,422 - INFO -   [API] Created new rule: switches_Disable_stairs_light_for_night_time_3
+2026-01-21 17:14:19,422 - INFO - [RULE] Created: switches_Disable_stairs_light_for_night_time_3 (Disable stairs light for night time) - Successfully created rule
+2026-01-21 17:14:19,424 - INFO -   [API] Created new rule: switches_Enable_stairs_light_for_day_time_4
+2026-01-21 17:14:19,424 - INFO - [RULE] Created: switches_Enable_stairs_light_for_day_time_4 (Enable stairs light for day time) - Successfully created rule
+2026-01-21 17:14:19,426 - INFO -   [API] Created new rule: switches_Operating_the_big_lamp_switch_from_living_ON_5
+2026-01-21 17:14:19,427 - INFO - [RULE] Created: switches_Operating_the_big_lamp_switch_from_living_ON_5 (Operating the big lamp switch from living ON) - Successfully created rule
+2026-01-21 17:14:19,429 - INFO -   [API] Created new rule: switches_Operating_the_big_lamp_switch_from_living_OFF_6
+2026-01-21 17:14:19,429 - INFO - [RULE] Created: switches_Operating_the_big_lamp_switch_from_living_OFF_6 (Operating the big lamp switch from living OFF) - Successfully created rule
+2026-01-21 17:14:19,431 - INFO -   [API] Created new rule: switches_Operating_the_big_lamp_switch_from_dining_ON_7
+2026-01-21 17:14:19,432 - INFO - [RULE] Created: switches_Operating_the_big_lamp_switch_from_dining_ON_7 (Operating the big lamp switch from dining ON) - Successfully created rule
+2026-01-21 17:14:19,434 - INFO -   [API] Created new rule: switches_Operating_the_big_lamp_switch_from_dining_OFF_8
+2026-01-21 17:14:19,434 - INFO - [RULE] Created: switches_Operating_the_big_lamp_switch_from_dining_OFF_8 (Operating the big lamp switch from dining OFF) - Successfully created rule
+2026-01-21 17:14:19,436 - INFO -   [API] Created new rule: switches_Operations_at_sunset_9
+2026-01-21 17:14:19,436 - INFO - [RULE] Created: switches_Operations_at_sunset_9 (Operations at sunset) - Successfully created rule
+2026-01-21 17:14:19,439 - INFO -   [API] Created new rule: switches_Operations_at_sunrise_10
+2026-01-21 17:14:19,439 - INFO - [RULE] Created: switches_Operations_at_sunrise_10 (Operations at sunrise) - Successfully created rule
+2026-01-21 17:14:19,442 - INFO -   [API] Created new rule: mobileapp_Alarm_Clock_Marek_1
+2026-01-21 17:14:19,442 - INFO - [RULE] Created: mobileapp_Alarm_Clock_Marek_1 (Alarm Clock Marek) - Successfully created rule
+2026-01-21 17:14:19,442 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:14:19,442 - INFO - Execution completed at 2026-01-21 17:14:19.442661
+2026-01-21 17:14:19,442 - INFO - Total duration: 15.61 seconds
+2026-01-21 17:14:19,443 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:14:19,443 - INFO - Items Created: 16
+2026-01-21 17:14:19,443 - INFO - Items Updated: 0
+2026-01-21 17:14:19,443 - INFO - Rules Created: 11
+2026-01-21 17:14:19,443 - INFO - Rules Skipped: 0
+2026-01-21 17:14:19,443 - INFO - Bindings Installed: 1
+2026-01-21 17:14:19,443 - INFO - Bindings Failed: 0
+2026-01-21 17:14:19,443 - INFO - Bindings Not Installable: 0
+2026-01-21 17:14:19,443 - INFO - Errors: 1
+2026-01-21 17:14:19,443 - INFO - Success Rate: 96.43%
+2026-01-21 17:14:19,443 - INFO - 
+All logs saved to: shared_data/20260121_171403_gemini_openhab2-config01-master
+2026-01-21 17:14:19,443 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_171403_gemini_openhab2-config01-master/complete.txt

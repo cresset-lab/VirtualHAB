@@ -1,0 +1,38 @@
+var weather_forecast = ""
+var rain_value = ""
+var Number rain_value_rounded = ""
+var rain_unit = ""
+var snow_value = ""
+var Number snow_value_rounded = ""
+var snow_unit = ""
+var weather_forecast_send = ""
+
+
+rule "Weather forecast for tomorrow"
+when
+    Time cron "0 30 17 * * ?"
+then
+    // 6am
+    weather_forecast = "Weather tomorrow 6am: " + homef12Temperature.state
+    weather_forecast = weather_forecast + ", Humidity: " + homef12Humidity.state
+    weather_forecast = weather_forecast + ", Cloudiness: " + homef12Cloudiness.state
+    weather_forecast = weather_forecast + ", " + homef12Condition.state
+
+    rain_value = homef12RainVolume.state 
+    rain_value_rounded =  round( rain_value)
+    rain_unit = homef12RainVolume.state 
+
+    if (rain_value_rounded > 1) {
+        weather_forecast = weather_forecast + ", Rain: " + rain_value_rounded + " " + rain_unit
+    }
+
+    snow_value = homef12SnowVolume.state 
+    snow_value_rounded =  round(snow_value)
+    snow_unit = homef12SnowVolume.state 
+
+    if (snow_value_rounded > 1) {
+        weather_forecast = weather_forecast + ", Snow: " + snow_value_rounded + " " + snow_unit
+    }
+    logInfo("Weather forecast", weather_forecast)
+    // send notification here
+end

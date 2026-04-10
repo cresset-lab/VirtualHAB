@@ -1,0 +1,235 @@
+
+// The Rules DSL has deprecated importing whole libraries using *, import those classes you actually
+// use individually.
+import java.util.List
+import java.util.Vector
+
+var Timer windowTimerWohnen
+var Timer windowTimerSchlafen
+var Timer windowTimerMaria
+var Timer windowTimerTim
+
+// Those who come from Java will recognize this syntax. The < > lets us define the types of the 
+// arguments as well as the return value. If you plan on using this syntax make sure the last line in the 
+// lambda matches the type of the last item in the < >
+//
+// https://community.openhab.org/t/reusable-functions-a-simple-lambda-example-with-copious-notes/15888/16
+// https://community.openhab.org/t/is-there-a-simple-lambda-example/11753/21
+// You no longer need supply the types for the arguments (stuff before the |)
+
+
+def windowOpen(items) {
+	items.get(0).postUpdate("Fenster seit 10 min offen")
+	items.get(1).postUpdate("WARNING")
+}
+
+def okayStatus(items){
+	items.get(0).postUpdate("")
+	items.get(1).postUpdate("OK")
+}
+
+
+rule "Lüftungsdauer Schlafzimmer"
+when
+	Item DCH_WT_Kontakt changed to CLOSED
+then
+	var statusItemsSchlafen = null
+	statusItemsSchlafen.add(SchlafenStatus)
+	statusItemsSchlafen.add(SchlafenStatusType)
+	okayStatus.apply (statusItemsSchlafen)
+
+	if (MAN_AlarmMode.state == OFF) { // Nur wenn nicht im AlarmModus
+		// Lueftungsdauer messen
+		var Number dauer = (now.toInstant.toEpochMilli - (DCH_WT_Kontakt_LastOpen.state as DateTimeType).zonedDateTime.toInstant.toEpochMilli)/60000
+		// Anzahl Lueftungen pro Wocher counter erhoehen wenn Lueftung laenger als 1 min
+		if (dauer > 1) {
+			DCH_WT_Kontakt_Lueftungsdauer.postUpdate ( dauer )
+			DCH_WT_Kontakt_LueftungenProWoche.postUpdate (Double.parseDouble(DCH_WT_Kontakt_LueftungenProWoche.state.toString) + 1)
+		}
+	}
+	windowTimerSchlafen.cancel()
+end
+
+rule "Lüftungsdauer Terrassentuer"
+when
+	Item DCH_Kontakt changed to CLOSED
+then
+	
+	var items = null
+	items.add(WohnenStatus)
+	items.add(WohnenStatusType)
+	okayStatus.apply (items)
+	
+	if (MAN_AlarmMode.state == OFF) { // Nur wenn nicht im AlarmModus
+		// Lueftungsdauer messen
+		var Number dauer = (now  - DCH_Kontakt_LastOpen.state)/60000
+		
+		// Nur als Lueftung zaehlen, wenn laenger als 1 min > Anzahl Lueftungen pro Woche erhoehen und letzte Lueftungsdauer setzen
+		if (dauer > 1) {
+			DCH_Kontakt_Lueftungsdauer.postUpdate ( dauer )
+			DCH_Kontakt_LueftungenProWoche.postUpdate (DCH_Kontakt_LueftungenProWoche.state + 1)
+		}
+		
+	}
+	windowTimerWohnen.cancel()
+end
+
+rule "Lüftungsdauer Kinderzimmerfenster"
+when
+	Item DCH_KID_Kontakt changed to CLOSED
+then
+	def statusItemsMaria = nll
+	statusItemsMaria.add(MariaStatus)
+	statusItemsMaria.add(MariaStatusType)
+	okayStatus.apply (statusItemsMaria)
+	logInfo("Lüftungsdauer Kinderzimmerfenster", "Items: "+statusItemsMaria)
+
+	if (MAN_AlarmMode.state == OFF) { // Nur wenn nicht im AlarmModus
+		// Lueftungsdauer messen
+		var Number dauer = (now  - DCH_KID_Kontakt_LastOpen.state)/60000
+		logInfo("Lüftungsdauer Kinderzimmerfenster", "Dauer: "+dauer)
+
+		// Nur als Lueftung zaehlen, wenn laenger als 1 min > Anzahl Lueftungen pro Woche erhoehen und letzte Lueftungsdauer setzen
+		if (dauer > 1) {
+			DCH_KID_Kontakt_Lueftungsdauer.postUpdate ( dauer )
+			DCH_KID_Kontakt_LueftungenProWoche.postUpdate (Double.parseDouble(DCH_KID_Kontakt_LueftungenProWoche.state.toString) + 1)
+		}
+		
+	}
+	windowTimerMaria.cancel()
+end
+
+rule "Lüftungsdauer Arbeitszimmerfenster"
+when
+	Item DCH_WORK_Kontakt changed to CLOSED
+then
+	var statusItemsTim = null
+	statusItemsTim.add(TimStatus)
+	statusItemsTim.add(TimStatusType)
+	okayStatus.apply (statusItemsTim)
+	logInfo("Lüftungsdauer Arbeitszimmerfenster", "Items: "+statusItemsTim)
+
+	if (MAN_AlarmMode.state == OFF) { // Nur wenn nicht im AlarmModus
+		// Lueftungsdauer messen
+		var Number dauer = (now - DCH_WORK_Kontakt_LastOpen.state)/60000
+		logInfo("Lüftungsdauer Arbeitszimmerfenster", "Dauer: "+dauer)
+		// Nur als Lueftung zaehlen, wenn laenger als 1 min > Anzahl Lueftungen pro Woche erhoehen und letzte Lueftungsdauer setzen
+		if (dauer > 1) {
+			DCH_WORK_Kontakt_Lueftungsdauer.postUpdate ( dauer )
+			DCH_WORK_Kontakt_LueftungenProWoche.postUpdate (Double.parseDouble(DCH_WORK_Kontakt_LueftungenProWoche.state.toString) + 1)
+		}
+		
+	}
+	windowTimerTim.cancel()
+end
+
+
+
+rule "Einbruchsalarm Terrassentuer"
+when
+	Item DCH_Kontakt changed to OPEN
+then
+
+	DCH_Kontakt_LastOpen.postUpdate("2012-09-03")
+
+	var items = null
+	items.add(WohnenStatus)
+	items.add(WohnenStatusType)
+	// Nach n min Status Item des Raumes setzen
+	windowTimerWohnen = createTimer(now.plusMinutes(10))
+	windowOpen.apply(items)
+
+	if (MAN_AlarmMode.state == ON) {
+		sendNotification("jh.stores1@gmail.com", "Terrassentür geöffnet, ohwohl Alarm Modus aktiv!")
+	}
+end 
+ 
+rule "Einbruchsalarm Schlafzimmerfenster"
+when
+	Item DCH_WT_Kontakt changed to OPEN
+then
+	DCH_WT_Kontakt_LastOpen.postUpdate("2012-09-03")
+
+	var items = null
+	items.add(SchlafenStatus)
+	items.add(SchlafenStatusType)
+
+	// Nach n min Status Item des Raumes setzen
+	windowTimerSchlafen = createTimer(now.plusMinutes(10))
+	windowOpen.apply (items)
+	if (MAN_AlarmMode.state == ON) {
+		sendNotification("jh.stores1@gmail.com", "Schlafzimmerfenster geöffnet, ohwohl Alarm Modus aktiv!")
+	}
+end 
+
+rule "Einbruchsalarm Kinderzimmerfenster"
+when
+	Item DCH_KID_Kontakt changed to OPEN
+then
+	DCH_KID_Kontakt_LastOpen.postUpdate("2011-01-09")
+
+	var items = null
+	items.add(MariaStatus)
+	items.add(MariaStatusType)
+	// Nach n min Status Item des Raumes setzen
+	windowTimerMaria = createTimer(now.plusMinutes(10))
+	windowOpen.apply (items)
+
+	if (MAN_AlarmMode.state == ON) {
+		sendNotification("jh.stores1@gmail.com", "Kinderzimmerfenster geöffnet, ohwohl Alarm Modus aktiv!")
+	}
+end 
+
+rule "Einbruchsalarm Arbeitszimmerfenster"
+when
+	Item DCH_WORK_Kontakt changed to OPEN
+then
+	DCH_WORK_Kontakt_LastOpen.postUpdate("2011-01-09")
+
+	var items = null
+	items.add(TimStatus)
+	items.add(TimStatusType)
+	// Nach n min Status Item des Raumes setzen
+	windowTimerTim = createTimer(now.plusMinutes(10))
+	windowOpen.apply (items)
+	
+	if (MAN_AlarmMode.state == ON) {
+		sendNotification("jh.stores1@gmail.com", "Arbeitszimmerfenster geöffnet, ohwohl Alarm Modus aktiv!")
+	}
+end 
+
+rule "Tueren offen insgesamt"
+when
+	Item DCH_KID_Kontakt changed or
+	Item DCH_WT_Kontakt changed or
+	Item DCH_Kontakt changed or
+	Item DCH_WORK_Kontakt changed
+then
+	var String result = ""
+	
+	if (DCH_Kontakt.state == OPEN) {
+		result = result + "Wohnen, "
+	}
+	if (DCH_WT_Kontakt.state == OPEN) {
+		result = result + "Schlafen, "
+	}
+	if (DCH_KID_Kontakt.state == OPEN) {
+		result = result + "Maria, "
+	}
+	if (DCH_WORK_Kontakt.state == OPEN) {
+		result = result + "Tim, "
+	}
+	if (DCH_Kontakt.state == CLOSED && DCH_WT_Kontakt.state == CLOSED && DCH_KID_Kontakt.state == CLOSED && DCH_WORK_Kontakt.state == CLOSED) {
+		result = "kein Fenster geöffnet  "
+		// Steckdose IP-Kamera - OFF Mode: Aus=Alle fenster zu; Rot=mind. 1 Fenster offen
+		WP_WohnzimmerColorOff.sendCommand(8)
+	} else {
+		// Steckdose IP-Kamera - OFF Mode: Aus(8)=Alle fenster zu; Rot (2)=mind. 1 Fenster offen
+		WP_WohnzimmerColorOff.sendCommand(2)
+	}
+	OpenWindowsOverall.postUpdate ( result )
+end
+
+
+
+

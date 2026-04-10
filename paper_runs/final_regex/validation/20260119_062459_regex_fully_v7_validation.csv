@@ -1,0 +1,64 @@
+SUMMARY
+App Name,fully_v7
+Experiment Mode,regex
+Execution Folder,20260119_062459_regex_fully_v7
+Total Expected,41
+Total Created,31
+Correctly Created,10
+Misconfigured,21
+Missing,10
+Extra,0
+Accuracy (%),24.39
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+TasterObenOff,Switch,TasterObenOff
+UntenUp,Switch,UntenUp
+UntenDown,Switch,UntenDown
+AllUp,Switch,ObenUp
+TasterWohnzimmer,Switch,TasterWohnzimmer
+ObenDown,Switch,ObenDown
+LichtKueche,Switch,LichtKueche
+ObenUp,Switch,ObenUp
+AllDown,Switch,ObenDown
+WohnzimmerUp,Switch,WohnzimmerUp
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+JalousieKuecheDown,Switch,Rollershutter,Type mismatch
+JalousieElternUp,Switch,Rollershutter,Type mismatch
+JalousieWohnzimmerTuerDown,Switch,Rollershutter,Type mismatch
+TasterAnnika,Switch,Number,Type mismatch
+JalousieAnnikaUp,Switch,Rollershutter,Type mismatch
+JalousieElternDown,Switch,Rollershutter,Type mismatch
+TasterWohnzimmerMitte,Switch,Number,Type mismatch
+JalousieWohnzimmerGrossDown,Switch,Rollershutter,Type mismatch
+LichtBuero,Switch,Number,Type mismatch
+LichtSchlafzimmer,Switch,Number,Type mismatch
+JalousieKuecheUp,Switch,Rollershutter,Type mismatch
+TasterKueche,Switch,Number,Type mismatch
+JalousieWohnzimmerKleinUp,Switch,Rollershutter,Type mismatch
+JalousieBueroDown,Switch,Rollershutter,Type mismatch
+JalousieAnnikaDown,Switch,Rollershutter,Type mismatch
+VoiceCommand,String,Number,Type mismatch
+JalousieBueroUp,Switch,Rollershutter,Type mismatch
+LichtFlurOG,Switch,Number,Type mismatch
+JalousieWohnzimmerGrossUp,Switch,Rollershutter,Type mismatch
+TasterSchlafzimmer,Switch,Number,Type mismatch
+LichtAnnika,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+TasterFlurOG,Switch,TasterFlurOG
+TasterWohnzimmerSofaecke,Switch,TasterWohnzimmerSofaecke
+JalousieWohnzimmerKleinDown,Switch,JalousieWohnzimmerKleinDown
+TasterUnten,Switch,TasterUnten
+TasterObenOn,Switch,TasterObenOn
+JalousieWohnzimmerTuerUp,Switch,JalousieWohnzimmerTuerUp
+TasterBuero,Switch,TasterBuero
+TasterFlurEG,Switch,TasterFlurEG
+TasterLichtDachboden,Switch,TasterLichtDachboden
+WohnzimmerDown,Switch,WohnzimmerDown
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

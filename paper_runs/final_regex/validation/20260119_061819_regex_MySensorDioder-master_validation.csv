@@ -1,0 +1,27 @@
+SUMMARY
+App Name,MySensorDioder-master
+Experiment Mode,regex
+Execution Folder,20260119_061819_regex_MySensorDioder-master
+Total Expected,4
+Total Created,4
+Correctly Created,1
+Misconfigured,3
+Missing,0
+Extra,0
+Accuracy (%),25.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Color_Bedroom_Dioder,Color,Bedroom Ikea Dioder
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+MySensorID6RGBCommand,String,Switch,Type mismatch
+MySensorID6RGBState,String,Switch,Type mismatch
+MySensorID6DimmerCommand,Number,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

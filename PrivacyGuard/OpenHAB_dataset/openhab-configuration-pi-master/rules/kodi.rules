@@ -1,0 +1,44 @@
+ 
+
+rule "Dim Light while Play"
+when 
+	Item XBMC_PLAYER_STATE changed to Play
+then 
+
+	logInfo("Xbmc", "Play")
+	if(ALL_WZ_Alle.state  > 0) {
+		sendCommand(ALL_WZ_Alle,10);		
+	} else {
+		logInfo("Xbmc", "Light Off")
+	}
+		
+end
+
+
+
+rule "Raise Light while Pause"
+when 
+	Item XBMC_PLAYER_STATE changed to Pause
+then 
+	logInfo("Xbmc", "Pause")
+	if(ALL_WZ_Alle.state  > 0) {
+		sendCommand(ALL_WZ_Alle, 90);
+	} else {
+		logInfo("Xbmc", "Light Off")
+	}
+
+end
+
+rule "Raise Light while Stop"
+when 
+	Item XBMC_PLAYER_STATE changed to Stop
+then 
+	logInfo("Xbmc", "Stop")
+	if(ALL_WZ_Alle.state  > 0) {
+		sendCommand(ALL_WZ_Alle, 90);
+	} else {
+		logInfo("Xbmc", "Light Off")
+	}
+end
+/////////////////////////
+ 

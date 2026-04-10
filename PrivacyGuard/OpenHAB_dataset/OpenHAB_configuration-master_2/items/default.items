@@ -1,0 +1,152 @@
+//~~~~~~~~~~~~~~~~~Переменные
+Number vNightLightBedroomHue (gVar)
+Number vNightLightBedroomSaturation (gVar)
+Number vNightLightBedroomBrightness (gVar)
+Number vNightLightBedroomKelvin (gVar)
+	
+//~~~~~~~~~~~~~~~~~Сцены
+Switch sNobodyhome "Никого нет дома" <home> (gScenes)
+Switch sNight "Ночь" (gScenes)
+Number sLightsAll "Сцены" <light> (gScenes)
+Number selHeater "Лимит [%.1f °C]" <heater> (gScenes)
+Switch sLightsDay "Свет: День" <light> (gScenes)
+Switch sLightsEvening "Свет: Вечер" <light> (gScenes)
+Switch sLightsPostEvening "Свет: Вечер" <light> (gScenes)
+Switch sLightsPreNight "Свет: Поздний вечер" <light> 
+Switch sLightsNight "Света: Ночь" <light>
+Number sLightsBedroom "Сцены" <light> (sLights)
+Number sLightsLiving "Сцены" <light> (sLights)
+Number sLightsHall "Сцены" <light> (sLights)
+Switch sLightsBedroomDay "Спальня: День" <light>
+Switch sLightsBedroomEvening "Спальня: Вечер" <light>
+Switch sLightsBedroomPostEvening "Спальня: Вечер" <light> 
+Switch sLightsBedroomPreNight "Спальня: Поздний вечер" <light>
+Switch sLightsBedroomNight "Спальня: Ночь" <light>
+Switch sLightsBedroomMainTriple "Сцена 3 нажатия" {zwave="4:command=SCENE_ACTIVATION,scene=15,state=1"}
+Switch sLightsLivingMainTriple "Сцена 3 нажатия" {zwave="6:command=SCENE_ACTIVATION,scene=15,state=1"}
+Switch sLightsHallMainHold "Сцена долгое нажатия" {zwave="2:command=SCENE_ACTIVATION,scene=13,state=1"}
+
+//~~~~~~~~~~~~~~~~~Группы
+Group gVar
+Group gSun
+Group gScenes
+Group sLights
+Group gPlex
+Group gMyopenhab
+Group gBattery
+Group gRules
+Group gClimate
+Group gTvBedroom "ТВ в спальне" <tv>
+Group:Number:AVG() gTempHouseAvg "Дома [%.1f °C]" <temperature>
+Group:Switch:OR(ON, OFF) gButtons
+Group:Switch:OR(ON, OFF) gOutletsAll "Все устройства [%d]" <outlet>
+Group:Switch:OR(ON, OFF) gBedroom "Спальня [%d]" <bedroom>
+Group:Switch:OR(ON, OFF) gLiving "Зал [%d]" <living>
+Group:Switch:OR(ON, OFF) gKitchen "Кухня [%d]" <kitchen>
+Group:Switch:OR(ON, OFF) gToilet "Уборная [%d]" <toilet>
+Group:Switch:OR(ON, OFF) gLightsBedroom "Свет в Спальне [%d]" <light>
+Group:Switch:OR(ON, OFF) gLightsLiving "Свет в Зале [%d]" <light>
+Group:Switch:OR(ON, OFF) gLightsHall "Свет в Коридоре [%d]" <light>
+Group:Switch:OR(ON, OFF) gLightsAll "Весь свет [%d]" <light>
+Group:Switch:OR(ON, OFF) gHall "Коридор [%d]" <hall>
+
+//~~~~~~~~~~~~~~~~~Спальня
+Switch LightBedroomMainSwitch "Вкл/Выкл [%d]" <light> (gLightsBedroom, gLightsAll, gBedroom) {zwave="4:restore_last_value=true"}
+Dimmer LightBedroomMainDimmer "Диммер [%d]" <light> (gLightsBedroom, gLightsAll, gBedroom) {zwave="4:restore_last_value=true"}
+Dimmer LightBedroomMainLevel "Уровень [%d %%]" <light> {zwave="4:command=configuration,parameter=40"}
+
+Color NightlightBedroomColor "Цвет" <light>
+Switch NightlightBedroomPower  {exec="OFF:/volume1/HomeAutomation/lifxlan/bin/off.py, ON:/volume1/HomeAutomation/lifxlan/bin/on.py"}
+Dimmer NightlightBedroomBrightness "Яркость" <light> (gLightsBedroom, gLightsAll, gBedroom)
+Dimmer NightlightBedroomSaturation "Насыщенность" <light>
+Dimmer NightlightBedroomHue "Тон" <light>
+Dimmer NightlightBedroomKelvin "Температура" <light>
+
+Number TempBedroomPeriod <period>
+Number TempBedroomMenu "Спальня [%.1f °C]" <temperature> (gBedroom, gClimate) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/temperature:state:default]"}
+Number TempBedroom "Температура [%.1f °C]" <temperature> (gBedroom, gClimate, gTempHouseAvg) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/temperature:state:default]"}
+Number HumidityBedroom "Влажность [%.1f %%]" <temperature> (gBedroom, gClimate) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/humidity:state:default]"}
+
+Switch TvBedroomPower "Выключить" <tv> (gTvBedroom, gButtons) {samsungtv="OFF:Bedroom:KEY_POWEROFF"}
+Switch TvBedroomMute "Выкл звук" <tv> (gTvBedroom, gButtons) {samsungtv="OFF:Bedroom:KEY_MUTE, ON:Bedroom:KEY_MUTE"}
+Number TvBedroomSource <tv>
+Switch TvBedroomSourceButton "Источник" <tv> (gTvBedroom, gButtons) {samsungtv="ON:Bedroom:KEY_SOURCE"}
+Switch TvBedroomTv "TV" <tv> (gTvBedroom, gButtons) {samsungtv="ON:Bedroom:KEY_TV"}
+Switch TvBedroomHdmi "HDMI" <tv> (gTvBedroom, gButtons) {samsungtv="ON:Bedroom:KEY_HDMI"}
+Rollershutter TvBedroomVolume "Громкость" <tv> (gTvBedroom, gButtons) {samsungtv="UP:Bedroom:KEY_VOLUP, DOWN:Bedroom:KEY_VOLDOWN"}
+Rollershutter TvBedroomChannel "Канал" <tv> (gTvBedroom, gButtons) {samsungtv="UP:Bedroom:KEY_CHUP, DOWN:Bedroom:KEY_CHDOWN"}
+Switch TvBedroomInfo "Инфо" <tv> (gTvBedroom, gButtons) {samsungtv="OFF:Bedroom:KEY_INFO, ON:Bedroom:KEY_INFO"}
+
+//String PlexBedroomState "В спальне [MAP(ru.map):%s]" <plex> (gPlex) {plex="d4fd4f47-0162-4a2e-86dc-74cf059aa5ba_Video#state"}
+
+//~~~~~~~~~~~~~~~~~Зал
+Switch LightLivingMainSwitch "Вкл/Вык" <light> (gLightsLiving, gLiving) {zwave="6:restore_last_value=true"}
+Dimmer LightLivingMainDimmer "Диммер [%d]" <light> (gLightsLiving, gLiving) {zwave="6:restore_last_value=true"}
+Dimmer LightLivingMainLevel "Уровень [%d %%]" <light> {zwave="6:command=configuration,parameter=40"}
+
+Number TempLivingPeriod <period>
+Number TempLivingMenu "Зал [%.1f °C]" <temperature> (gLiving, gClimate) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/temperature:state:default]"}
+Number TempLiving "Температура [%.1f °C]" <temperature> (gLiving, gClimate, gTempHouseAvg) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/temperature:state:default]"}
+
+//~~~~~~~~~~~~~~~~~Коридор
+Switch LightHallMainSwitch "Вкл/Выкл" <light> (gLightsHall, gHall) {zwave="2:restore_last_value=true"}
+Dimmer LightHallMainDimmer "Диммер [%d]" <light> (gLightsHall, gHall) {zwave="2:restore_last_value=true"}
+Dimmer LightHallMainLevel "Уровень [%d %%]" <light> {zwave="2:command=configuration,parameter=40"}
+Switch SensorHallMotion "Движение [MAP(motion.map):%s]" <motion> (gHall) {zwave="5:command=SENSOR_BINARY" }
+Number SensorHallBattery "Батарея [%s %%]" <battery> (gHall, gBattery)  {zwave="5:command=BATTERY" }
+
+Number TempHallPeriod <period>
+Number TempHall "Температура [%.1f °C]" <temperature> (gHall, gClimate, gTempHouseAvg) {zwave="5:command=SENSOR_MULTILEVEL,sensor_type=1" }
+Number TempHallMenu "Коридор [%.1f °C]" <temperature> (gHall, gClimate) {zwave="5:command=SENSOR_MULTILEVEL,sensor_type=1"}
+
+//~~~~~~~~~~~~~~~~~Кухня
+Number RpiCpuTempKitchen "Температура ЦПУ [%d °C]" {mqtt="<[mosquitto:/kitchen/101/cpu_temperature:state:default]"}
+
+Number TempKitchenPeriod <period>
+Number TempKitchenMenu "Кухня [%.1f °C]" <temperature> (gKitchen, gClimate) {mqtt="<[mosquitto:/message/house/kitchen/climate/rasplex101/temperature:state:default]"}
+Number TempKitchen "Температура [%.1f °C]" <temperature> (gKitchen, gClimate, gTempHouseAvg) {mqtt="<[mosquitto:/message/house/kitchen/climate/rasplex101/temperature:state:default]"}
+Number HumidityKitchen "Влажность [%.1f %%]" <temperature> (gKitchen, gClimate) {mqtt="<[mosquitto:/message/house/kitchen/climate/rasplex101/humidity:state:default]"}
+
+//~~~~~~~~~~~~~~~~~Улица
+Number TempOutPeriod <period>
+Number TempOutMenu "На улице [%.1f °C]" <temperature> {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/temperatureOutdoor:state:default]"}
+Number TempOut "Температура [%.1f °C]" <temperature> (gClimate) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/temperatureOutdoor:state:default]"}
+Number HumidityOut "Влажность [%.1f %%]" <humidity>  (gClimate) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/humidityOutdoor:state:default]"}
+Number Pressure "Давление [%.1f мм]" <temperature> (gClimate) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/pressure:state:default]"}
+String Precipitation "Осадки [%s]" <temperature> (gClimate) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/precipitation:state:default]"}
+Number Illuminance "Освещенность [%d лк]" <temperature> (gClimate) {mqtt="<[mosquitto:/message/house/bedroom/climate/esp102/illuminance:state:default]"}
+
+
+DateTime DawnStart "Рассвет [%1$tH:%1$tM]" <sunrise> (gSun) {astro="planet=sun,type=civilDawn,property=start"}
+DateTime DawnEnd "Рассвет к [%1$tH:%1$tM]" <sunrise> (gSun) {astro="planet=sun,type=civilDawn,property=end"}
+DateTime DuskStart "Закат [%1$tH:%1$tM]" <sunrise> (gSun) {astro="planet=sun,type=civilDusk,property=start"}
+DateTime DuskEnd "Закат к [%1$tH:%1$tM]" <sunrise> (gSun) {astro="planet=sun,type=civilDusk,property=end"}
+
+//~~~~~~~~~~~~~~~~~Туалет
+Switch Waterheating "Водонагреватель" <waterheating> (gToilet, gOutletsAll)
+
+//~~~~~~~~~~~~~~~~~Разное
+Number HeaterTemp "Лимит" <heater> {mqtt=">[mosquitto:/command/house/other/climate/heater102/temperature:command:*:default]"}
+Switch HeaterState "Состояние" <heater> (gOutletsAll) {mqtt=">[mosquitto:/command/house/other/climate/heater102/state:command:*:default]"}
+
+//~~~~~~~~~~~~~~~~~MQTT ack
+Switch HeaterStateAck {mqtt="<[mosquitto:/ack/house/other/climate/heater102/state:command:default]"}
+Number HeaterTempAck {mqtt="<[mosquitto:/ack/house/other/climate/heater102/temperature:command:default]"}
+String HeaterModeAck "Режим [MAP(heater.map):%s]" <heater> {mqtt="<[mosquitto:/ack/house/other/climate/heater102/mode:command:default]"}
+
+//~~~~~~~~~~~Телефоны
+Switch iPhone1Find "iPhone Влад" <phone> (gButtons) {exec="ON:php /volume1/HomeAutomation/FindMyiPhone/brutevinch.php"}
+Switch iPhone2Find "iPhone Женя" <phone> (gButtons) {exec="ON:php /volume1/HomeAutomation/FindMyiPhone/evaguseva.php"}
+
+//~~~~~~~~~~~Разное
+Number YandexTraffic "Пробки" {http="<[http://export.yandex.ru/bar/reginfo.xml?ncrnd=1204:600000:XSLT(yandex_probki.xsl)]"}
+
+//~~~~~~~~~~~~PLEX
+Switch PlexUpdate "Plex" <plex> (gPlex, gButtons) {exec="ON:/opt/HomeAutomation/Scripts/UpdatePlex.sh"}
+//String PlexKitchenState "На кухне [MAP(ru.map):%s]" <plex> (gPlex) {plex="a95a3e3d-05ea-47c3-9380-f0059dcdc71f_Video#state"}
+
+//~~~~~~~~~~~АВТОМАТИЗАЦИЯ
+Switch rMotionHall "Сенсор в коридоре" <rules> (gRules) {exec="OFF:mv /opt/HomeAutomation/openhab/configurations/rules/motion_hall.rules /opt/HomeAutomation/openhab/configurations/disabled_rules/, ON:mv /opt/HomeAutomation/openhab/configurations/disabled_rules/motion_hall.rules /opt/HomeAutomation/openhab/configurations/rules"}
+
+Switch test1 "pin6" {mqtt=">[mosquitto:/bedroom/102/gpio:command:ON:12_ON],>[mosquitto:/bedroom/102/gpio:command:OFF:12_OFF]"}
+Dimmer test2 "pin6_pwm" {mqtt=">[mosquitto:/bedroom/102/gpio_pwm:command:*:MAP(EspGpio12_X.map)]"}

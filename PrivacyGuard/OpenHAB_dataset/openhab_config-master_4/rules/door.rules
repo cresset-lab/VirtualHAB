@@ -1,0 +1,56 @@
+
+var Timer doorAlarmTimer = null
+var lock1 = null
+
+rule "Door open"
+when
+    Item Door changed to OPEN
+then
+    lock1.lock()
+     netStateProxy_Door.postUpdate(ON)
+
+        DoorLastOpen.postUpdate(now)
+
+        if (doorAlarmTimer == null)
+        {
+            doorAlarmTimer = createTimer(now.plusMinutes(4))
+            var DateTime timeDiff = now.minus((DoorLastOpen.state as DateTimeType).calendar.timeInMillis)
+
+                var String message = String::format("Двері відчинено вже %d хвилин!", timeDiff.getMinuteOfHour())
+                pushover(message, 1)
+//              logInfo("TestRule", message)
+                
+                doorAlarmTimer.reschedule(now.plusMinutes(1))
+        }
+
+        pushover("Двері відчинено")
+        logInfo("TestRule", "Двері відчинено")
+   lock1.unlock()
+end
+
+rule "Door closed"
+when
+    Item Door changed to CLOSED
+then
+    lock1.lock()
+
+    netStateProxy_Door.postUpdate(ON)
+
+        DoorLastClosed.postUpdate(now)
+
+        var DateTime timeDiff = now.minus((DoorLastOpen.state as DateTimeType).calendar.timeInMillis)
+
+        if (doorAlarmTimer != null)
+        {
+            doorAlarmTimer.cancel()
+            doorAlarmTimer = null
+        }
+
+        var String message = String::format("Двері зачинено (було відчинено %d хв %d сек)", timeDiff.getMinuteOfHour(), timeDiff.getSecondOfMinute())
+
+        pushover(message)
+        logInfo("TestRule", message)
+
+   lock1.unlock()
+end
+

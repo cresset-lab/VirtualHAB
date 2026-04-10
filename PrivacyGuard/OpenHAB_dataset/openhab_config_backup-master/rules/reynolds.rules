@@ -1,0 +1,395 @@
+ 
+var Timer timer = null
+var Timer timerporch = null
+// var Timer DeckWaterTimer = null
+
+
+	
+rule "Select Sonos Radio Station"
+    when
+        Item SonosKitchen_select received command
+    then
+        sendCommand(SonosKitchen_Radio, "triplej" )
+end
+
+rule "Adjust Bedroom lighting when Kodi starts/stops"
+when
+    Item Media_Bedroom_State changed
+then
+	if(House_Select.state < 3) {
+	    var String state = Media_Bedroom_State.state  
+	    logInfo("XBMC State:", state.toString)
+	    switch (state.lowerCase) {
+		 	case "play" :  {
+		 		   		sendCommand(Light_FF_BedMaster_Ceiling, OFF)
+		 				 }
+		 	case "pause" : {
+		 		   		sendCommand(Light_FF_BedMaster_Ceiling, 20)
+		 	}
+		 	case "stop"  : {
+			 		   		sendCommand(Light_FF_BedMaster_Ceiling, 20)
+							timer = createTimer(now.plusSeconds(70))
+							sendCommand(Light_FF_BedMaster_Ceiling, OFF)
+							timer = null
+		 	}
+		}
+	}
+end
+
+rule "Adjust Lounge lighting when Kodi starts/stops"
+when
+    Item Media_Loungeroom_State changed
+then
+	if(House_Select.state < 3) {
+	    var String stateL = Media_Loungeroom_State.state.toString()
+        logInfo("Lounge Kodi State:", stateL.toString)
+	    switch (stateL.lowerCase) {
+		 	case "play" :  {
+		 		   		sendCommand(Light_GF_Living_Lounge, OFF)
+		 		   		sendCommand(Light_GF_Living_TV, OFF)
+		 		   		sendCommand(Light_GF_Kitchen_High, OFF)
+		 		   		sendCommand(Light_GF_Kitchen_Low, OFF)	 		   		
+		 				 }
+		 	case "pause" : {
+		 		   		sendCommand(Light_GF_Living_TV, 40)
+		 	}
+		 	case "stop"  : {
+		 		   		sendCommand(Light_GF_Living_TV, 40)
+//	 		   		sendCommand(Light_GF_Living_Lounge, 40)
+		 	}
+		}
+ 	}
+end
+
+
+rule "Darren Home"
+when
+	Item PresenceDarren received command
+then
+	if(receivedCommand==ON) {
+		if(House_Select.state < 3) {
+			sendCommand(Light_Outdoor_Front_Porch, ON)
+			if(timerporch==null) {
+				timerporch = createTimer(now.plusSeconds(180))
+				sendCommand(Light_Outdoor_Front_Porch, OFF)
+				timerporch = null
+			} else {
+			// subsequent ON command, so reschedule the existing timer
+			timerporch.reschedule(now.plusSeconds(180))
+			}
+		} 
+	} else if(receivedCommand==OFF) {
+		// remove any previously scheduled timer
+		if(timerporch!=null) {
+			timerporch.cancel
+			timerporch = null
+		}	
+	}
+end
+
+rule "Beacon Front Porch Light control"
+	when
+		Item PresenceDarren_PhoneMqttFD changed to ON
+	then
+		if(House_Select.state < 3)
+			if (Light_Outdoor_Front_Porch.state == ON) {
+//				sendCommand(Light_Outdoor_Front_Porch, OFF)
+			} else { 
+				sendCommand(Light_Outdoor_Front_Porch, ON)
+				if(timerporch==null) {
+					timerporch = createTimer(now.plusSeconds(180))
+					sendCommand(Light_Outdoor_Front_Porch, OFF)
+					timerporch = null
+//			} else {
+			// subsequent ON command, so reschedule the existing timer
+//			timerporch.reschedule(now.plusSeconds(180))
+				}			
+			}
+
+end
+
+
+
+
+rule "TimeOfDay"
+	when
+		Item TimeOfDay received command   // ** not enabled ** from IFTTT
+	then
+		switch (receivedCommand) 
+		{
+			case 1 : { // Evening
+						if (House_Select.state == 4)  {
+							sendCommand(Light_Outdoor_Frontyard, ON)
+							}
+						else sendCommand(House_Select, 1 )	
+						}
+			case 2 : { // Night
+						if (House_Select.state == 4)  {
+							sendCommand(Lights, OFF)
+							sendCommand(Light_FF_Hall_Stairs, OFF) 
+							}
+						else sendCommand(House_Select, 2 )	
+						}
+			case 3 : { // Day
+						if (House_Select.state == 4)  { 
+							sendCommand(AllLights, OFF)
+							}
+						else sendCommand(House_Select, 3 )	
+						} 
+			}
+end
+
+rule "House Mode"
+	when
+		Item House_Select received command
+	then
+		switch (receivedCommand) 
+		{
+			case 0 : {
+						sendCommand(Light_FF_Hall_Stairs, ON)
+						postUpdate(House_Mode, "Bedtime" )	
+						sendCommand(Lights, OFF)
+						timer = createTimer(now.plusSeconds(120))
+						sendCommand(Light_FF_Hall_Stairs, OFF)
+//						timer.cancel
+						timer = null
+						} 
+			case 1 : {
+						postUpdate(House_Mode, "Evening" )	
+						sendCommand(gEvening, ON)
+						}
+			case 2 : {
+						postUpdate(House_Mode, "Night" )
+						sendCommand(Lights, OFF)
+						} 
+			case 3 : {
+						postUpdate(House_Mode, "Day" )	
+						}
+			case 4 : 	postUpdate(House_Mode, "Holiday" )	
+		}
+end
+
+rule "Deck Watering Timer"
+when
+	Item Water_Back_Deck received command
+then
+	if(receivedCommand==ON) {
+		if(timer==null) {
+			// first ON command, so create a timer to turn the light off again
+			timer = createTimer(now.plusSeconds(120)) 
+			sendCommand(Water_Back_Deck, OFF)
+		} else {
+			// subsequent ON command, so reschedule the existing timer
+			timer.reschedule(now.plusSeconds(120))
+		}
+	} else if(receivedCommand==OFF) {
+		// remove any previously scheduled timer
+		if(timer!=null) {
+			timer.cancel
+			timer = null
+		}	
+	}
+end
+
+
+rule "Peanut Night Lights"
+when
+	Item Peanut received command
+then
+	if(receivedCommand==ON) {
+		if(timer==null) {
+			// first ON command, so create a timer to turn the light off again
+			timer = createTimer(now.plusSeconds(300))
+			sendCommand(Peanut, OFF)
+		} else {
+			// subsequent ON command, so reschedule the existing timer
+			timer.reschedule(now.plusSeconds(300))
+		}
+	} else if(receivedCommand==OFF) {
+		// remove any previously scheduled timer
+		if(timer!=null) {
+			timer.cancel
+			timer = null
+		}	
+	}
+end
+
+rule Doorbell
+when
+	Item Doorbell changed to ON
+then
+//	sendCommand("SonosLounge_PlayUri" , "x-rincon-mp3radio://10.0.26.20/sounds/doorbell.mp3")
+//	sendCommand("SonosLounge_Save", "ON")
+	sendCommand("SonosLounge_Save", "ON")
+	Thread::sleep(10000)
+	sendCommand("SonosKit_Save", "ON")
+	Thread::sleep(10000)
+	sendCommand("LoungeLine", "Lounge")
+//	sendCommand(SonosAddKitchen ,"Lounge")
+	sendCommand("SonosAddLounge" ,"Kitchen")
+	Thread::sleep(3000)
+	playSound("doorbell.mp3")
+	Thread::sleep(3000)
+	sendCommand("Doorbell", "OFF")
+	Thread::sleep(10000)
+	sendCommand("SonosLounge_Restore", "ON")
+//	Thread::sleep(10000)
+	sendCommand("SonosKit_Restore", "ON")
+	sendCommand("SonosKitchen" ,"ON")	
+end
+
+
+rule "Xmas Santa ON"
+when
+	Time cron "0 0 17 1/1 * ? *"
+then
+	sendCommand(Light_Outdoor_Frontyard, ON)
+end
+
+rule "Xmas Santa OFF"
+when
+	Time cron "0 0 21 1/1 * ? *"
+then
+	sendCommand(Light_Outdoor_Frontyard, OFF)
+end
+
+rule "Xmas Lights ON"
+when
+	Time cron "0 0 19 1/1 * ? *"
+then
+	sendCommand(gXmas, ON)
+end
+
+
+
+
+rule "Darren Home"
+when
+	Item PresenceDarren received command
+then
+	if(receivedCommand==ON) {
+		sendCommand(Light_Outdoor_Front_Porch, ON)
+		if(timerporch==null) {
+			// first ON command, so create a timer to turn the light off again
+			timerporch = createTimer(now.plusSeconds(180))
+			sendCommand(PresenceDarren, OFF)
+		} else {
+			// subsequent ON command, so reschedule the existing timer
+			timerporch.reschedule(now.plusSeconds(180))
+		}
+	} else if(receivedCommand==OFF) {
+		// remove any previously scheduled timer
+		if(timerporch!=null) {
+			timerporch.cancel
+			timerporch = null
+		}	
+	}
+end 
+
+
+rule "Darren Home"
+	when
+        Item PresenceDarren changed from OFF to ON
+	then	{
+ 			sendCommand(Light_Outdoor_Front_Porch, ON)
+			if(timerporch==null) {
+				// first ON command, so create a timer to turn the light off again
+				timerporch = createTimer(now.plusSeconds(180)) 
+				sendCommand(Light_Outdoor_Front_Porch, OFF)
+
+			} else { 
+					// subsequent ON command, so reschedule the existing timer
+					timer.reschedule(now.plusSeconds(180))
+				}
+		}
+//       if(House_Select.state < 3) {
+//			} else { }
+end
+ 
+ 
+rule "Darren Away"
+	when
+        Item PresenceDarren changed from ON to OFF
+	then
+ //       if(House_Select.state < 3) {
+			sendCommand(Light_Outdoor_Front_Porch, OFF)
+//			} else { }
+end
+
+
+rule "Coming home front Light"
+	when
+		Item PresenceDarren_PhoneMqttHome received command
+	then
+		if (PresenceDarren_PhoneMqttHome.state == ON && House_Select.state < 3) {
+//		if (receivedCommand == ON && House_Select.state < 3) {
+			sendCommand(Light_Outdoor_Front_Porch, ON)
+			timer = createTimer(now.plusSeconds(300)) 
+			sendCommand(Light_Outdoor_Front_Porch, OFF)
+			timer.cancel
+			timer = null
+		} else { }
+		postUpdate(House_Select, 3)
+end
+
+rule "Presence Lights ON"
+	when
+		Item DarrenAction changed from leave to enter
+	then
+		if (House_Select.state < 3) {
+			switch (DarrenLocation.state) {            
+            	case "Letterbox" : {
+// 								logInfo("PresenceCheck", "Darren is at the Letterbox")
+//        						sendCommand(Light_Outdoor_Front_Porch, ON)
+								}
+            	case "Kitchen" : {
+               					logInfo("PresenceCheck", "Darren is in the Kitchen")
+ 	     						sendCommand(Light_GF_Kitchen_Bench, ON)
+ 								if (Light_GF_Kitchen_Low.state > 0) {}
+ 								else {
+		       						sendCommand(Light_GF_Kitchen_Low, 40) 
+		       						}  
+		       					}
+            	case "Bedroom"  : {
+//               					logInfo("PresenceCheck", "Darren is in the Bedroom")
+//        						sendCommand(Light_FF_BedMaster_Ceiling, 40)
+								}
+				}
+			}
+		else {
+			switch (DarrenLocation.state) {            
+            	case "Letterbox" : {
+// 								logInfo("PresenceCheck", "Darren is at the Letterbox")
+								}
+            	case "Kitchen" : {
+//               					logInfo("PresenceCheck", "Darren is in the Kitchen")
+ 								}
+            
+            	case "Bedroom" : {
+//               					logInfo("PresenceCheck", "Darren is in the Bedroom")
+								}
+            
+				}
+			}
+ end
+ 
+ rule "Presence Lights OFF"
+	when
+		Item DarrenAction changed from enter to leave
+	then
+		switch (DarrenLocation.state) 
+        {            
+            case "Kitchen" : {
+//        						sendCommand(Light_GF_Kitchen_Low, OFF)
+ //       						sendCommand(Light_GF_Kitchen_Bench, OFF)
+								}
+            
+            case "Bedroom" : {
+//        						sendCommand(Light_FF_BedMaster_Ceiling, OFF)
+								}
+            
+            case "Letterbox" : {
+//        						sendCommand(Light_Outdoor_Front_Porch, OFF)
+								}
+		}
+ end  

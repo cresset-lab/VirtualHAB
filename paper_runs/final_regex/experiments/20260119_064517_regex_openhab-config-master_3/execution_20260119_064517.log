@@ -1,0 +1,664 @@
+2026-01-19 06:45:17,542 - INFO - Execution started at 2026-01-19 06:45:17.542043
+2026-01-19 06:45:17,542 - INFO - Output directory: shared_data/20260119_064517_regex_openhab-config-master_3
+2026-01-19 06:45:17,542 - INFO - Output directory: shared_data/20260119_064517_regex_openhab-config-master_3
+2026-01-19 06:45:17,542 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:45:17,542 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:45:17,545 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:45:20,558 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:45:23,562 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:45:26,646 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:45:29,659 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:45:32,690 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:45:32,690 - INFO - Fetched - 22 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:45:32,690 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:45:32,691 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:45:32,691 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:45:32,691 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:45:32,698 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:45:32,698 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-19 06:45:32,706 - INFO -   [DELETED] Rule: arduino_Light_loznice_led_Switch_Rule_2
+2026-01-19 06:45:32,711 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:45:32,715 - INFO -   [DELETED] Rule: arduino_Arduino_sends_to_Openhab_1
+2026-01-19 06:45:32,715 - INFO - Deleted 2 rules, failed 1.
+2026-01-19 06:45:32,715 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:45:32,716 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:45:32,722 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:45:32,723 - INFO - [WARN] No filter specified. Deleting all 22 items.
+2026-01-19 06:45:32,728 - INFO -   [DELETED] Item: relayItem
+2026-01-19 06:45:32,731 - INFO -   [DELETED] Item: Light_obyvak_led
+2026-01-19 06:45:32,734 - INFO -   [DELETED] Item: KU_Heizung_PresetTemp
+2026-01-19 06:45:32,736 - INFO -   [DELETED] Item: BR_Heizung_Manu
+2026-01-19 06:45:32,739 - INFO -   [DELETED] Item: WZ_Heizung_PresetTemp
+2026-01-19 06:45:32,742 - INFO -   [DELETED] Item: MySensors_CHILDRENROOM_Last_Update
+2026-01-19 06:45:32,744 - INFO -   [DELETED] Item: ac_state
+2026-01-19 06:45:32,746 - INFO -   [DELETED] Item: ac_i_feel
+2026-01-19 06:45:32,749 - INFO -   [DELETED] Item: livingroom_tv
+2026-01-19 06:45:32,751 - INFO -   [DELETED] Item: FG_Heizung_Fault
+2026-01-19 06:45:32,753 - INFO -   [DELETED] Item: Arduino
+2026-01-19 06:45:32,756 - INFO -   [DELETED] Item: ac_power
+2026-01-19 06:45:32,758 - INFO -   [DELETED] Item: SZ_Heizung_PresetTemp
+2026-01-19 06:45:32,760 - INFO -   [DELETED] Item: MySensors_LIVINGROOM_Last_Update
+2026-01-19 06:45:32,762 - INFO -   [DELETED] Item: MySensors_BEDROOM_Last_Update
+2026-01-19 06:45:32,765 - INFO -   [DELETED] Item: night_light
+2026-01-19 06:45:32,767 - INFO -   [DELETED] Item: BD_Heizung_Fault
+2026-01-19 06:45:32,769 - INFO -   [DELETED] Item: arduinoItem
+2026-01-19 06:45:32,771 - INFO -   [DELETED] Item: FG_Heizung_PresetTemp
+2026-01-19 06:45:32,773 - INFO -   [DELETED] Item: SLZ_Heizung_Fault
+2026-01-19 06:45:32,775 - INFO -   [DELETED] Item: boiler_m
+2026-01-19 06:45:32,777 - INFO -   [DELETED] Item: FG_Heizung_Manu
+2026-01-19 06:45:32,777 - INFO - Deleted 22 items, failed 0.
+2026-01-19 06:45:32,777 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:45:32,793 - INFO - 
+--- Creating 192 Items ---
+2026-01-19 06:45:32,800 - INFO - [API] Created new item: SpeedtestResultDate
+2026-01-19 06:45:32,801 - INFO - [ITEM] Created: SpeedtestResultDate (String) - Successfully created item
+2026-01-19 06:45:32,803 - INFO - [API] Created new item: SpeedtestResultUp
+2026-01-19 06:45:32,804 - INFO - [ITEM] Created: SpeedtestResultUp (Rollershutter) - Successfully created item
+2026-01-19 06:45:32,806 - INFO - [API] Created new item: Keychain_Taste4
+2026-01-19 06:45:32,806 - INFO - [ITEM] Created: Keychain_Taste4 (Switch) - Successfully created item
+2026-01-19 06:45:32,809 - INFO - [API] Created new item: item
+2026-01-19 06:45:32,809 - INFO - [ITEM] Created: item (Switch) - Successfully created item
+2026-01-19 06:45:32,811 - INFO - [API] Created new item: Window_State
+2026-01-19 06:45:32,812 - INFO - [ITEM] Created: Window_State (Contact) - Successfully created item
+2026-01-19 06:45:32,814 - INFO - [API] Created new item: KU_Taster_Tokyo_2Short
+2026-01-19 06:45:32,814 - INFO - [ITEM] Created: KU_Taster_Tokyo_2Short (Switch) - Successfully created item
+2026-01-19 06:45:32,816 - INFO - [API] Created new item: KU_Sonos_Volume
+2026-01-19 06:45:32,817 - INFO - [ITEM] Created: KU_Sonos_Volume (Dimmer) - Successfully created item
+2026-01-19 06:45:32,819 - INFO - [API] Created new item: WZ_Sonos_Repeat
+2026-01-19 06:45:32,819 - INFO - [ITEM] Created: WZ_Sonos_Repeat (Switch) - Successfully created item
+2026-01-19 06:45:32,821 - INFO - [API] Created new item: Flur_Deckenlicht_Power
+2026-01-19 06:45:32,822 - INFO - [ITEM] Created: Flur_Deckenlicht_Power (Number) - Successfully created item
+2026-01-19 06:45:32,825 - INFO - [API] Created new item: gSoilMoisture
+2026-01-19 06:45:32,826 - INFO - [ITEM] Created: gSoilMoisture (Group) - Successfully created item
+2026-01-19 06:45:32,829 - INFO - [API] Created new item: WZ_Origami
+2026-01-19 06:45:32,830 - INFO - [ITEM] Created: WZ_Origami (Switch) - Successfully created item
+2026-01-19 06:45:32,832 - INFO - [API] Created new item: WZ_Heizung_Summary
+2026-01-19 06:45:32,832 - INFO - [ITEM] Created: WZ_Heizung_Summary (Switch) - Successfully created item
+2026-01-19 06:45:32,835 - INFO - [API] Created new item: Heater_Valve_Position
+2026-01-19 06:45:32,835 - INFO - [ITEM] Created: Heater_Valve_Position (Number) - Successfully created item
+2026-01-19 06:45:32,838 - INFO - [API] Created new item: KU_Spuelmaschine_Power
+2026-01-19 06:45:32,839 - INFO - [ITEM] Created: KU_Spuelmaschine_Power (Number) - Successfully created item
+2026-01-19 06:45:32,844 - INFO - [API] Created new item: Kodi_Title
+2026-01-19 06:45:32,845 - INFO - [ITEM] Created: Kodi_Title (String) - Successfully created item
+2026-01-19 06:45:32,850 - INFO - [API] Created new item: KU_Heizung_Fault
+2026-01-19 06:45:32,852 - INFO - [ITEM] Created: KU_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:45:32,862 - INFO - [API] Created new item: WZ_Expedit_Power
+2026-01-19 06:45:32,865 - INFO - [ITEM] Created: WZ_Expedit_Power (Number) - Successfully created item
+2026-01-19 06:45:32,869 - INFO - [API] Created new item: Keychain_Taste3
+2026-01-19 06:45:32,869 - INFO - [ITEM] Created: Keychain_Taste3 (Switch) - Successfully created item
+2026-01-19 06:45:32,872 - INFO - [API] Created new item: Whg_Heating_Mode
+2026-01-19 06:45:32,873 - INFO - [ITEM] Created: Whg_Heating_Mode (String) - Successfully created item
+2026-01-19 06:45:32,876 - INFO - [API] Created new item: KU_Taster_Tokyo_2Long
+2026-01-19 06:45:32,876 - INFO - [ITEM] Created: KU_Taster_Tokyo_2Long (Switch) - Successfully created item
+2026-01-19 06:45:32,879 - INFO - [API] Created new item: Heating_OpModes
+2026-01-19 06:45:32,879 - INFO - [ITEM] Created: Heating_OpModes (Switch) - Successfully created item
+2026-01-19 06:45:32,882 - INFO - [API] Created new item: BD_Tuer_State
+2026-01-19 06:45:32,883 - INFO - [ITEM] Created: BD_Tuer_State (Contact) - Successfully created item
+2026-01-19 06:45:32,891 - INFO - [API] Created new item: N100_Hoflicht_Vorbau
+2026-01-19 06:45:32,891 - INFO - [ITEM] Created: N100_Hoflicht_Vorbau (Switch) - Successfully created item
+2026-01-19 06:45:32,895 - INFO - [API] Created new item: KU_Heizung_Manu
+2026-01-19 06:45:32,896 - INFO - [ITEM] Created: KU_Heizung_Manu (Switch) - Successfully created item
+2026-01-19 06:45:32,899 - INFO - [API] Created new item: KU_Taster_Fuse_2Short
+2026-01-19 06:45:32,900 - INFO - [ITEM] Created: KU_Taster_Fuse_2Short (Switch) - Successfully created item
+2026-01-19 06:45:32,904 - INFO - [API] Created new item: KU_Sonos_CurrentTitle
+2026-01-19 06:45:32,905 - INFO - [ITEM] Created: KU_Sonos_CurrentTitle (String) - Successfully created item
+2026-01-19 06:45:32,913 - INFO - [API] Created new item: KU_Sonos_Coordinator
+2026-01-19 06:45:32,914 - INFO - [ITEM] Created: KU_Sonos_Coordinator (Switch) - Successfully created item
+2026-01-19 06:45:32,921 - INFO - [API] Created new item: BD_Heizung_WindowMode
+2026-01-19 06:45:32,922 - INFO - [ITEM] Created: BD_Heizung_WindowMode (Contact) - Successfully created item
+2026-01-19 06:45:32,969 - INFO - [API] Created new item: KU_KuehlschrankTemp_Kuehl
+2026-01-19 06:45:32,971 - INFO - [ITEM] Created: KU_KuehlschrankTemp_Kuehl (Number) - Successfully created item
+2026-01-19 06:45:32,976 - INFO - [API] Created new item: Heater_Act_Temp
+2026-01-19 06:45:32,976 - INFO - [ITEM] Created: Heater_Act_Temp (Number) - Successfully created item
+2026-01-19 06:45:32,981 - INFO - [API] Created new item: BD_Waschmaschine_Power
+2026-01-19 06:45:32,981 - INFO - [ITEM] Created: BD_Waschmaschine_Power (Number) - Successfully created item
+2026-01-19 06:45:32,985 - INFO - [API] Created new item: Presence_Th_Phone
+2026-01-19 06:45:32,985 - INFO - [ITEM] Created: Presence_Th_Phone (Switch) - Successfully created item
+2026-01-19 06:45:32,988 - INFO - [API] Created new item: Fernbedienung_Taste1
+2026-01-19 06:45:32,989 - INFO - [ITEM] Created: Fernbedienung_Taste1 (Switch) - Successfully created item
+2026-01-19 06:45:32,992 - INFO - [API] Created new item: SZ_Heizung_Fault
+2026-01-19 06:45:32,993 - INFO - [ITEM] Created: SZ_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:45:32,997 - INFO - [API] Created new item: N100_Hoflicht_Irene_Relay
+2026-01-19 06:45:32,998 - INFO - [ITEM] Created: N100_Hoflicht_Irene_Relay (Switch) - Successfully created item
+2026-01-19 06:45:33,002 - INFO - [API] Created new item: Window_Mode
+2026-01-19 06:45:33,003 - INFO - [ITEM] Created: Window_Mode (Contact) - Successfully created item
+2026-01-19 06:45:33,008 - INFO - [API] Created new item: BD_Waschmaschine_OpState
+2026-01-19 06:45:33,010 - INFO - [ITEM] Created: BD_Waschmaschine_OpState (Number) - Successfully created item
+2026-01-19 06:45:33,017 - INFO - [API] Created new item: BD_Heizung_Summary
+2026-01-19 06:45:33,018 - INFO - [ITEM] Created: BD_Heizung_Summary (Switch) - Successfully created item
+2026-01-19 06:45:33,029 - INFO - [API] Created new item: member
+2026-01-19 06:45:33,032 - INFO - [ITEM] Created: member (Number) - Successfully created item
+2026-01-19 06:45:33,074 - INFO - [API] Created new item: BD_Deckenlicht
+2026-01-19 06:45:33,093 - INFO - [ITEM] Created: BD_Deckenlicht (Dimmer) - Successfully created item
+2026-01-19 06:45:33,115 - INFO - [API] Created new item: KU_Edison_Dimmer_Power
+2026-01-19 06:45:33,117 - INFO - [ITEM] Created: KU_Edison_Dimmer_Power (Number) - Successfully created item
+2026-01-19 06:45:33,125 - INFO - [API] Created new item: WZ_Origami_Power
+2026-01-19 06:45:33,125 - INFO - [ITEM] Created: WZ_Origami_Power (Number) - Successfully created item
+2026-01-19 06:45:33,132 - INFO - [API] Created new item: KU_Heizung_Summary
+2026-01-19 06:45:33,134 - INFO - [ITEM] Created: KU_Heizung_Summary (Switch) - Successfully created item
+2026-01-19 06:45:33,154 - INFO - [API] Created new item: Sonos_Summary
+2026-01-19 06:45:33,161 - INFO - [ITEM] Created: Sonos_Summary (String) - Successfully created item
+2026-01-19 06:45:33,175 - INFO - [API] Created new item: SZ_Sonos_Coordinator
+2026-01-19 06:45:33,179 - INFO - [ITEM] Created: SZ_Sonos_Coordinator (Switch) - Successfully created item
+2026-01-19 06:45:33,201 - INFO - [API] Created new item: KU_Senseo_Brew
+2026-01-19 06:45:33,205 - INFO - [ITEM] Created: KU_Senseo_Brew (Switch) - Successfully created item
+2026-01-19 06:45:33,225 - INFO - [API] Created new item: WZ_Lacks_Lampe
+2026-01-19 06:45:33,228 - INFO - [ITEM] Created: WZ_Lacks_Lampe (Switch) - Successfully created item
+2026-01-19 06:45:33,239 - INFO - [API] Created new item: KU_Heizung_Preset
+2026-01-19 06:45:33,246 - INFO - [ITEM] Created: KU_Heizung_Preset (Switch) - Successfully created item
+2026-01-19 06:45:33,257 - INFO - [API] Created new item: Whg_Heating_UpdateHeater
+2026-01-19 06:45:33,259 - INFO - [ITEM] Created: Whg_Heating_UpdateHeater (Switch) - Successfully created item
+2026-01-19 06:45:33,272 - INFO - [API] Created new item: BD_Deckenlicht_TimerDuration
+2026-01-19 06:45:33,275 - INFO - [ITEM] Created: BD_Deckenlicht_TimerDuration (Dimmer) - Successfully created item
+2026-01-19 06:45:33,290 - INFO - [API] Created new item: KU_Fenster_State
+2026-01-19 06:45:33,294 - INFO - [ITEM] Created: KU_Fenster_State (Contact) - Successfully created item
+2026-01-19 06:45:33,303 - INFO - [API] Created new item: BD_Fenster_State
+2026-01-19 06:45:33,307 - INFO - [ITEM] Created: BD_Fenster_State (Contact) - Successfully created item
+2026-01-19 06:45:33,341 - INFO - [API] Created new item: Day_Phase
+2026-01-19 06:45:33,343 - INFO - [ITEM] Created: Day_Phase (Switch) - Successfully created item
+2026-01-19 06:45:33,353 - INFO - [API] Created new item: SZ_Heizung_WindowMode
+2026-01-19 06:45:33,356 - INFO - [ITEM] Created: SZ_Heizung_WindowMode (Contact) - Successfully created item
+2026-01-19 06:45:33,366 - INFO - [API] Created new item: Heater_Set_Temp
+2026-01-19 06:45:33,375 - INFO - [ITEM] Created: Heater_Set_Temp (Number) - Successfully created item
+2026-01-19 06:45:33,385 - INFO - [API] Created new item: SpeedtestResultPing
+2026-01-19 06:45:33,389 - INFO - [ITEM] Created: SpeedtestResultPing (Switch) - Successfully created item
+2026-01-19 06:45:33,399 - INFO - [API] Created new item: BD_Heizung_Preset
+2026-01-19 06:45:33,404 - INFO - [ITEM] Created: BD_Heizung_Preset (Switch) - Successfully created item
+2026-01-19 06:45:33,412 - INFO - [API] Created new item: BD_Sonos_CurrentAVtransportURI
+2026-01-19 06:45:33,414 - INFO - [ITEM] Created: BD_Sonos_CurrentAVtransportURI (Switch) - Successfully created item
+2026-01-19 06:45:33,421 - INFO - [API] Created new item: SZ_Heizung_PresetTemp
+2026-01-19 06:45:33,423 - INFO - [ITEM] Created: SZ_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-19 06:45:33,434 - INFO - [API] Created new item: WZ_Lacks_LEDs
+2026-01-19 06:45:33,438 - INFO - [ITEM] Created: WZ_Lacks_LEDs (Switch) - Successfully created item
+2026-01-19 06:45:33,448 - INFO - [API] Created new item: Whg_Light_Preset
+2026-01-19 06:45:33,450 - INFO - [ITEM] Created: Whg_Light_Preset (Switch) - Successfully created item
+2026-01-19 06:45:33,462 - INFO - [API] Created new item: Alexa_KU_Senseo_Brew1Cup
+2026-01-19 06:45:33,465 - INFO - [ITEM] Created: Alexa_KU_Senseo_Brew1Cup (Switch) - Successfully created item
+2026-01-19 06:45:33,473 - INFO - [API] Created new item: Homematic_Reload_Datapoints
+2026-01-19 06:45:33,474 - INFO - [ITEM] Created: Homematic_Reload_Datapoints (Switch) - Successfully created item
+2026-01-19 06:45:33,481 - INFO - [API] Created new item: KU_Taster_Fuse_2Long
+2026-01-19 06:45:33,483 - INFO - [ITEM] Created: KU_Taster_Fuse_2Long (Switch) - Successfully created item
+2026-01-19 06:45:33,492 - INFO - [API] Created new item: BD_Deckenlicht_TimerEnd
+2026-01-19 06:45:33,494 - INFO - [ITEM] Created: BD_Deckenlicht_TimerEnd (Dimmer) - Successfully created item
+2026-01-19 06:45:33,503 - INFO - [API] Created new item: BD_Deckenlicht_Power
+2026-01-19 06:45:33,505 - INFO - [ITEM] Created: BD_Deckenlicht_Power (Number) - Successfully created item
+2026-01-19 06:45:33,512 - INFO - [API] Created new item: Kodi_NotificationId
+2026-01-19 06:45:33,514 - INFO - [ITEM] Created: Kodi_NotificationId (Switch) - Successfully created item
+2026-01-19 06:45:33,521 - INFO - [API] Created new item: WZ_Heizung_Manu
+2026-01-19 06:45:33,522 - INFO - [ITEM] Created: WZ_Heizung_Manu (Switch) - Successfully created item
+2026-01-19 06:45:33,527 - INFO - [API] Created new item: SZ_Orakel
+2026-01-19 06:45:33,529 - INFO - [ITEM] Created: SZ_Orakel (Switch) - Successfully created item
+2026-01-19 06:45:33,537 - INFO - [API] Created new item: WZ_Sonos_Control
+2026-01-19 06:45:33,538 - INFO - [ITEM] Created: WZ_Sonos_Control (Switch) - Successfully created item
+2026-01-19 06:45:33,545 - INFO - [API] Created new item: WZ_Lacks_Lampe_Power
+2026-01-19 06:45:33,546 - INFO - [ITEM] Created: WZ_Lacks_Lampe_Power (Number) - Successfully created item
+2026-01-19 06:45:33,553 - INFO - [API] Created new item: SpeedtestRunning
+2026-01-19 06:45:33,554 - INFO - [ITEM] Created: SpeedtestRunning (String) - Successfully created item
+2026-01-19 06:45:33,562 - INFO - [API] Created new item: Rule_BD_Door_Light
+2026-01-19 06:45:33,563 - INFO - [ITEM] Created: Rule_BD_Door_Light (Contact) - Successfully created item
+2026-01-19 06:45:33,570 - INFO - [API] Created new item: WZ_Lacks_LEDs_Power
+2026-01-19 06:45:33,572 - INFO - [ITEM] Created: WZ_Lacks_LEDs_Power (Number) - Successfully created item
+2026-01-19 06:45:33,579 - INFO - [API] Created new item: Flur_Deckenlicht
+2026-01-19 06:45:33,580 - INFO - [ITEM] Created: Flur_Deckenlicht (Dimmer) - Successfully created item
+2026-01-19 06:45:33,588 - INFO - [API] Created new item: N100_Hoflicht_Vorbau_Button
+2026-01-19 06:45:33,589 - INFO - [ITEM] Created: N100_Hoflicht_Vorbau_Button (Number) - Successfully created item
+2026-01-19 06:45:33,598 - INFO - [API] Created new item: SZ_Orakel_ColorHSB
+2026-01-19 06:45:33,599 - INFO - [ITEM] Created: SZ_Orakel_ColorHSB (Color) - Successfully created item
+2026-01-19 06:45:33,606 - INFO - [API] Created new item: KU_Spuelmaschine_OpState
+2026-01-19 06:45:33,607 - INFO - [ITEM] Created: KU_Spuelmaschine_OpState (Number) - Successfully created item
+2026-01-19 06:45:33,612 - INFO - [API] Created new item: SZ_Sonos_Volume
+2026-01-19 06:45:33,613 - INFO - [ITEM] Created: SZ_Sonos_Volume (Dimmer) - Successfully created item
+2026-01-19 06:45:33,620 - INFO - [API] Created new item: KU_Taster_Schrank_1Short
+2026-01-19 06:45:33,621 - INFO - [ITEM] Created: KU_Taster_Schrank_1Short (Switch) - Successfully created item
+2026-01-19 06:45:33,628 - INFO - [API] Created new item: SZ_Orakel_ColorRGBWString
+2026-01-19 06:45:33,629 - INFO - [ITEM] Created: SZ_Orakel_ColorRGBWString (Color) - Successfully created item
+2026-01-19 06:45:33,634 - INFO - [API] Created new item: KU_Sonos_Repeat
+2026-01-19 06:45:33,634 - INFO - [ITEM] Created: KU_Sonos_Repeat (Switch) - Successfully created item
+2026-01-19 06:45:33,639 - INFO - [API] Created new item: Wohnungstuer_TimerEnd
+2026-01-19 06:45:33,640 - INFO - [ITEM] Created: Wohnungstuer_TimerEnd (Contact) - Successfully created item
+2026-01-19 06:45:33,649 - INFO - [API] Created new item: KU_Sonos_CurrenttrackURI
+2026-01-19 06:45:33,651 - INFO - [ITEM] Created: KU_Sonos_CurrenttrackURI (Switch) - Successfully created item
+2026-01-19 06:45:33,656 - INFO - [API] Created new item: SZ_Heizung_Preset
+2026-01-19 06:45:33,657 - INFO - [ITEM] Created: SZ_Heizung_Preset (Switch) - Successfully created item
+2026-01-19 06:45:33,661 - INFO - [API] Created new item: Rule_WhgDoor_Notification
+2026-01-19 06:45:33,662 - INFO - [ITEM] Created: Rule_WhgDoor_Notification (Contact) - Successfully created item
+2026-01-19 06:45:33,668 - INFO - [API] Created new item: Kodi_System_State
+2026-01-19 06:45:33,669 - INFO - [ITEM] Created: Kodi_System_State (Switch) - Successfully created item
+2026-01-19 06:45:33,673 - INFO - [API] Created new item: N100_Aquarium
+2026-01-19 06:45:33,674 - INFO - [ITEM] Created: N100_Aquarium (Switch) - Successfully created item
+2026-01-19 06:45:33,678 - INFO - [API] Created new item: Presence_PC
+2026-01-19 06:45:33,679 - INFO - [ITEM] Created: Presence_PC (Switch) - Successfully created item
+2026-01-19 06:45:33,682 - INFO - [API] Created new item: SpeedtestResultDown
+2026-01-19 06:45:33,683 - INFO - [ITEM] Created: SpeedtestResultDown (Rollershutter) - Successfully created item
+2026-01-19 06:45:33,686 - INFO - [API] Created new item: BD_Sonos_Repeat
+2026-01-19 06:45:33,686 - INFO - [ITEM] Created: BD_Sonos_Repeat (Switch) - Successfully created item
+2026-01-19 06:45:33,690 - INFO - [API] Created new item: WZ_Fenster_State
+2026-01-19 06:45:33,690 - INFO - [ITEM] Created: WZ_Fenster_State (Contact) - Successfully created item
+2026-01-19 06:45:33,694 - INFO - [API] Created new item: BD_Deckenlicht_TimerActive
+2026-01-19 06:45:33,694 - INFO - [ITEM] Created: BD_Deckenlicht_TimerActive (Dimmer) - Successfully created item
+2026-01-19 06:45:33,697 - INFO - [API] Created new item: WZ_Goldfruchtpalme_Power
+2026-01-19 06:45:33,698 - INFO - [ITEM] Created: WZ_Goldfruchtpalme_Power (Number) - Successfully created item
+2026-01-19 06:45:33,702 - INFO - [API] Created new item: N100_Hoflicht_Irene_Status
+2026-01-19 06:45:33,703 - INFO - [ITEM] Created: N100_Hoflicht_Irene_Status (Switch) - Successfully created item
+2026-01-19 06:45:33,708 - INFO - [API] Created new item: BD_Sonos_Coordinator
+2026-01-19 06:45:33,708 - INFO - [ITEM] Created: BD_Sonos_Coordinator (Switch) - Successfully created item
+2026-01-19 06:45:33,712 - INFO - [API] Created new item: KU_Weihnachtsbaum
+2026-01-19 06:45:33,713 - INFO - [ITEM] Created: KU_Weihnachtsbaum (Switch) - Successfully created item
+2026-01-19 06:45:33,718 - INFO - [API] Created new item: N100_Hoflicht_Irene
+2026-01-19 06:45:33,719 - INFO - [ITEM] Created: N100_Hoflicht_Irene (Switch) - Successfully created item
+2026-01-19 06:45:33,724 - INFO - [API] Created new item: Fernbedienung_Taste2
+2026-01-19 06:45:33,726 - INFO - [ITEM] Created: Fernbedienung_Taste2 (Switch) - Successfully created item
+2026-01-19 06:45:33,729 - INFO - [API] Created new item: SZ_Deckenlicht
+2026-01-19 06:45:33,729 - INFO - [ITEM] Created: SZ_Deckenlicht (Dimmer) - Successfully created item
+2026-01-19 06:45:33,732 - INFO - [API] Created new item: WZ_Sonos_CurrenttrackURI
+2026-01-19 06:45:33,732 - INFO - [ITEM] Created: WZ_Sonos_CurrenttrackURI (Switch) - Successfully created item
+2026-01-19 06:45:33,737 - INFO - [API] Created new item: Kodi_PlayPause
+2026-01-19 06:45:33,738 - INFO - [ITEM] Created: Kodi_PlayPause (Switch) - Successfully created item
+2026-01-19 06:45:33,743 - INFO - [API] Created new item: KU_Edison_Dimmer_Level
+2026-01-19 06:45:33,743 - INFO - [ITEM] Created: KU_Edison_Dimmer_Level (Dimmer) - Successfully created item
+2026-01-19 06:45:33,748 - INFO - [API] Created new item: SZ_Deckenlicht_Power
+2026-01-19 06:45:33,749 - INFO - [ITEM] Created: SZ_Deckenlicht_Power (Number) - Successfully created item
+2026-01-19 06:45:33,764 - INFO - [API] Created new item: Fernbedienung_Taste7
+2026-01-19 06:45:33,767 - INFO - [ITEM] Created: Fernbedienung_Taste7 (Switch) - Successfully created item
+2026-01-19 06:45:33,773 - INFO - [API] Created new item: KU_Taster_Fuse_1Long
+2026-01-19 06:45:33,776 - INFO - [ITEM] Created: KU_Taster_Fuse_1Long (Switch) - Successfully created item
+2026-01-19 06:45:33,782 - INFO - [API] Created new item: FEHLER
+2026-01-19 06:45:33,783 - INFO - [ITEM] Created: FEHLER (String) - Successfully created item
+2026-01-19 06:45:33,788 - INFO - [API] Created new item: WZ_SoundSystem_PowerHigh
+2026-01-19 06:45:33,789 - INFO - [ITEM] Created: WZ_SoundSystem_PowerHigh (Number) - Successfully created item
+2026-01-19 06:45:33,792 - INFO - [API] Created new item: KU_Sonos_CurrentArtist
+2026-01-19 06:45:33,793 - INFO - [ITEM] Created: KU_Sonos_CurrentArtist (String) - Successfully created item
+2026-01-19 06:45:33,800 - INFO - [API] Created new item: SZ_Sonos_Repeat
+2026-01-19 06:45:33,801 - INFO - [ITEM] Created: SZ_Sonos_Repeat (Switch) - Successfully created item
+2026-01-19 06:45:33,806 - INFO - [API] Created new item: WZ_Heizung_WindowMode
+2026-01-19 06:45:33,806 - INFO - [ITEM] Created: WZ_Heizung_WindowMode (Contact) - Successfully created item
+2026-01-19 06:45:33,810 - INFO - [API] Created new item: KU_Sonos_LocalCoordinator
+2026-01-19 06:45:33,810 - INFO - [ITEM] Created: KU_Sonos_LocalCoordinator (Switch) - Successfully created item
+2026-01-19 06:45:33,814 - INFO - [API] Created new item: Kueche_Deckenlicht_Power
+2026-01-19 06:45:33,814 - INFO - [ITEM] Created: Kueche_Deckenlicht_Power (Number) - Successfully created item
+2026-01-19 06:45:33,817 - INFO - [API] Created new item: SZ_Sonos_CurrenttrackURI
+2026-01-19 06:45:33,818 - INFO - [ITEM] Created: SZ_Sonos_CurrenttrackURI (Switch) - Successfully created item
+2026-01-19 06:45:33,822 - INFO - [API] Created new item: KU_Taster_Tokyo_1Long
+2026-01-19 06:45:33,822 - INFO - [ITEM] Created: KU_Taster_Tokyo_1Long (Switch) - Successfully created item
+2026-01-19 06:45:33,827 - INFO - [API] Created new item: Kueche_Deckenlicht
+2026-01-19 06:45:33,827 - INFO - [ITEM] Created: Kueche_Deckenlicht (Dimmer) - Successfully created item
+2026-01-19 06:45:33,831 - INFO - [API] Created new item: KU_Arbeit
+2026-01-19 06:45:33,832 - INFO - [ITEM] Created: KU_Arbeit (Switch) - Successfully created item
+2026-01-19 06:45:33,837 - INFO - [API] Created new item: Heater_Mode
+2026-01-19 06:45:33,838 - INFO - [ITEM] Created: Heater_Mode (String) - Successfully created item
+2026-01-19 06:45:33,841 - INFO - [API] Created new item: KU_KuehlschrankTemp_Summary
+2026-01-19 06:45:33,842 - INFO - [ITEM] Created: KU_KuehlschrankTemp_Summary (Number) - Successfully created item
+2026-01-19 06:45:33,845 - INFO - [API] Created new item: Sunset_Time
+2026-01-19 06:45:33,846 - INFO - [ITEM] Created: Sunset_Time (DateTime) - Successfully created item
+2026-01-19 06:45:33,849 - INFO - [API] Created new item: KU_Taster_Tokyo_1Short
+2026-01-19 06:45:33,850 - INFO - [ITEM] Created: KU_Taster_Tokyo_1Short (Switch) - Successfully created item
+2026-01-19 06:45:33,853 - INFO - [API] Created new item: Kodi_Title_Show
+2026-01-19 06:45:33,854 - INFO - [ITEM] Created: Kodi_Title_Show (String) - Successfully created item
+2026-01-19 06:45:33,856 - INFO - [API] Created new item: Wohnungstuer_TimerActive
+2026-01-19 06:45:33,857 - INFO - [ITEM] Created: Wohnungstuer_TimerActive (Contact) - Successfully created item
+2026-01-19 06:45:33,859 - INFO - [API] Created new item: Fernbedienung_Taste4
+2026-01-19 06:45:33,860 - INFO - [ITEM] Created: Fernbedienung_Taste4 (Switch) - Successfully created item
+2026-01-19 06:45:33,863 - INFO - [API] Created new item: WZ_Taster_1Short
+2026-01-19 06:45:33,864 - INFO - [ITEM] Created: WZ_Taster_1Short (Switch) - Successfully created item
+2026-01-19 06:45:33,867 - INFO - [API] Created new item: KU_Sonos_CurrentAVtransportURI
+2026-01-19 06:45:33,868 - INFO - [ITEM] Created: KU_Sonos_CurrentAVtransportURI (Switch) - Successfully created item
+2026-01-19 06:45:33,873 - INFO - [API] Created new item: KU_Sonos_State
+2026-01-19 06:45:33,874 - INFO - [ITEM] Created: KU_Sonos_State (String) - Successfully created item
+2026-01-19 06:45:33,879 - INFO - [API] Created new item: Sun_Elevation
+2026-01-19 06:45:33,880 - INFO - [ITEM] Created: Sun_Elevation (Number) - Successfully created item
+2026-01-19 06:45:33,884 - INFO - [API] Created new item: Wohnungstuer_State
+2026-01-19 06:45:33,884 - INFO - [ITEM] Created: Wohnungstuer_State (Contact) - Successfully created item
+2026-01-19 06:45:33,888 - INFO - [API] Created new item: Kodi_NotificationText
+2026-01-19 06:45:33,888 - INFO - [ITEM] Created: Kodi_NotificationText (Switch) - Successfully created item
+2026-01-19 06:45:33,891 - INFO - [API] Created new item: SpeedtestRerun
+2026-01-19 06:45:33,892 - INFO - [ITEM] Created: SpeedtestRerun (Switch) - Successfully created item
+2026-01-19 06:45:33,896 - INFO - [API] Created new item: SZ_Heizung_Manu
+2026-01-19 06:45:33,896 - INFO - [ITEM] Created: SZ_Heizung_Manu (Switch) - Successfully created item
+2026-01-19 06:45:33,899 - INFO - [API] Created new item: SZ_Orakel_CWDimmer
+2026-01-19 06:45:33,900 - INFO - [ITEM] Created: SZ_Orakel_CWDimmer (Number) - Successfully created item
+2026-01-19 06:45:33,904 - INFO - [API] Created new item: KU_Sonos_Control
+2026-01-19 06:45:33,905 - INFO - [ITEM] Created: KU_Sonos_Control (Player) - Successfully created item
+2026-01-19 06:45:33,908 - INFO - [API] Created new item: BD_Heizung_PresetTemp
+2026-01-19 06:45:33,909 - INFO - [ITEM] Created: BD_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-19 06:45:33,913 - INFO - [API] Created new item: KU_Heizung_WindowMode
+2026-01-19 06:45:33,913 - INFO - [ITEM] Created: KU_Heizung_WindowMode (Contact) - Successfully created item
+2026-01-19 06:45:33,917 - INFO - [API] Created new item: Keychain_Taste1
+2026-01-19 06:45:33,917 - INFO - [ITEM] Created: Keychain_Taste1 (Switch) - Successfully created item
+2026-01-19 06:45:33,921 - INFO - [API] Created new item: WZ_Sonos_Coordinator
+2026-01-19 06:45:33,922 - INFO - [ITEM] Created: WZ_Sonos_Coordinator (Switch) - Successfully created item
+2026-01-19 06:45:33,930 - INFO - [API] Created new item: KU_Taster_Schrank_2Short
+2026-01-19 06:45:33,931 - INFO - [ITEM] Created: KU_Taster_Schrank_2Short (Switch) - Successfully created item
+2026-01-19 06:45:33,938 - INFO - [API] Created new item: Keychain_Taste2
+2026-01-19 06:45:33,940 - INFO - [ITEM] Created: Keychain_Taste2 (Switch) - Successfully created item
+2026-01-19 06:45:33,945 - INFO - [API] Created new item: WZ_SoundSystem_OpState
+2026-01-19 06:45:33,946 - INFO - [ITEM] Created: WZ_SoundSystem_OpState (String) - Successfully created item
+2026-01-19 06:45:33,952 - INFO - [API] Created new item: Night_State
+2026-01-19 06:45:33,952 - INFO - [ITEM] Created: Night_State (Switch) - Successfully created item
+2026-01-19 06:45:33,955 - INFO - [API] Created new item: Fernbedienung_Taste6
+2026-01-19 06:45:33,956 - INFO - [ITEM] Created: Fernbedienung_Taste6 (Switch) - Successfully created item
+2026-01-19 06:45:33,958 - INFO - [API] Created new item: WZ_zMote_sendkey
+2026-01-19 06:45:33,959 - INFO - [ITEM] Created: WZ_zMote_sendkey (Switch) - Successfully created item
+2026-01-19 06:45:33,961 - INFO - [API] Created new item: down
+2026-01-19 06:45:33,961 - INFO - [ITEM] Created: down (Switch) - Successfully created item
+2026-01-19 06:45:33,964 - INFO - [API] Created new item: BD_Sonos_CurrenttrackURI
+2026-01-19 06:45:33,964 - INFO - [ITEM] Created: BD_Sonos_CurrenttrackURI (Switch) - Successfully created item
+2026-01-19 06:45:33,966 - INFO - [API] Created new item: Sunrise_Time
+2026-01-19 06:45:33,967 - INFO - [ITEM] Created: Sunrise_Time (DateTime) - Successfully created item
+2026-01-19 06:45:33,969 - INFO - [API] Created new item: Heating_TargetTemps
+2026-01-19 06:45:33,970 - INFO - [ITEM] Created: Heating_TargetTemps (Number) - Successfully created item
+2026-01-19 06:45:33,974 - INFO - [API] Created new item: Kodi_Summary
+2026-01-19 06:45:33,974 - INFO - [ITEM] Created: Kodi_Summary (String) - Successfully created item
+2026-01-19 06:45:33,977 - INFO - [API] Created new item: WZ_Sonos_Volume
+2026-01-19 06:45:33,978 - INFO - [ITEM] Created: WZ_Sonos_Volume (Dimmer) - Successfully created item
+2026-01-19 06:45:33,980 - INFO - [API] Created new item: KU_Arbeit_Power
+2026-01-19 06:45:33,980 - INFO - [ITEM] Created: KU_Arbeit_Power (Number) - Successfully created item
+2026-01-19 06:45:33,983 - INFO - [API] Created new item: Fernbedienung_Taste5
+2026-01-19 06:45:33,984 - INFO - [ITEM] Created: Fernbedienung_Taste5 (Switch) - Successfully created item
+2026-01-19 06:45:33,987 - INFO - [API] Created new item: BD_Sonos_Volume
+2026-01-19 06:45:33,987 - INFO - [ITEM] Created: BD_Sonos_Volume (Dimmer) - Successfully created item
+2026-01-19 06:45:33,989 - INFO - [API] Created new item: Sonoff_Action
+2026-01-19 06:45:33,990 - INFO - [ITEM] Created: Sonoff_Action (Switch) - Successfully created item
+2026-01-19 06:45:33,992 - INFO - [API] Created new item: Fernbedienung_Taste3
+2026-01-19 06:45:33,992 - INFO - [ITEM] Created: Fernbedienung_Taste3 (Switch) - Successfully created item
+2026-01-19 06:45:33,994 - INFO - [API] Created new item: Heating_ValveSettings
+2026-01-19 06:45:33,994 - INFO - [ITEM] Created: Heating_ValveSettings (Switch) - Successfully created item
+2026-01-19 06:45:33,997 - INFO - [API] Created new item: KU_KuehlschrankTemp_Gefrier
+2026-01-19 06:45:33,998 - INFO - [ITEM] Created: KU_KuehlschrankTemp_Gefrier (Number) - Successfully created item
+2026-01-19 06:45:34,003 - INFO - [API] Created new item: N100_Hoflicht_Scheune
+2026-01-19 06:45:34,003 - INFO - [ITEM] Created: N100_Hoflicht_Scheune (Switch) - Successfully created item
+2026-01-19 06:45:34,007 - INFO - [API] Created new item: KU_Taster_Fuse_1Short
+2026-01-19 06:45:34,007 - INFO - [ITEM] Created: KU_Taster_Fuse_1Short (Switch) - Successfully created item
+2026-01-19 06:45:34,011 - INFO - [API] Created new item: WZ_Taster_2Short
+2026-01-19 06:45:34,012 - INFO - [ITEM] Created: WZ_Taster_2Short (Switch) - Successfully created item
+2026-01-19 06:45:34,017 - INFO - [API] Created new item: WZ_zMote_sendcode
+2026-01-19 06:45:34,018 - INFO - [ITEM] Created: WZ_zMote_sendcode (Switch) - Successfully created item
+2026-01-19 06:45:34,020 - INFO - [API] Created new item: Time_Of_Day
+2026-01-19 06:45:34,021 - INFO - [ITEM] Created: Time_Of_Day (String) - Successfully created item
+2026-01-19 06:45:34,024 - INFO - [API] Created new item: BD_Heizung_Manu
+2026-01-19 06:45:34,025 - INFO - [ITEM] Created: BD_Heizung_Manu (Switch) - Successfully created item
+2026-01-19 06:45:34,028 - INFO - [API] Created new item: SZ_Heizung_Summary
+2026-01-19 06:45:34,029 - INFO - [ITEM] Created: SZ_Heizung_Summary (Switch) - Successfully created item
+2026-01-19 06:45:34,032 - INFO - [API] Created new item: Fernbedienung_Taste8
+2026-01-19 06:45:34,033 - INFO - [ITEM] Created: Fernbedienung_Taste8 (Switch) - Successfully created item
+2026-01-19 06:45:34,035 - INFO - [API] Created new item: Heating_WindowModes
+2026-01-19 06:45:34,035 - INFO - [ITEM] Created: Heating_WindowModes (Contact) - Successfully created item
+2026-01-19 06:45:34,038 - INFO - [API] Created new item: KU_Taster_Schrank_2Long
+2026-01-19 06:45:34,039 - INFO - [ITEM] Created: KU_Taster_Schrank_2Long (Switch) - Successfully created item
+2026-01-19 06:45:34,043 - INFO - [API] Created new item: SpeedtestSummary
+2026-01-19 06:45:34,044 - INFO - [ITEM] Created: SpeedtestSummary (String) - Successfully created item
+2026-01-19 06:45:34,047 - INFO - [API] Created new item: WZ_Heizung_Preset
+2026-01-19 06:45:34,048 - INFO - [ITEM] Created: WZ_Heizung_Preset (Switch) - Successfully created item
+2026-01-19 06:45:34,052 - INFO - [API] Created new item: WZ_Heizung_Fault
+2026-01-19 06:45:34,053 - INFO - [ITEM] Created: WZ_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:45:34,057 - INFO - [API] Created new item: SZ_Fenster_State
+2026-01-19 06:45:34,058 - INFO - [ITEM] Created: SZ_Fenster_State (Contact) - Successfully created item
+2026-01-19 06:45:34,061 - INFO - [API] Created new item: Sonos_Volumes
+2026-01-19 06:45:34,062 - INFO - [ITEM] Created: Sonos_Volumes (Number) - Successfully created item
+2026-01-19 06:45:34,069 - INFO - [API] Created new item: KU_Taster_Schrank_1Long
+2026-01-19 06:45:34,071 - INFO - [ITEM] Created: KU_Taster_Schrank_1Long (Switch) - Successfully created item
+2026-01-19 06:45:34,075 - INFO - [API] Created new item: WZ_Goldfruchtpalme
+2026-01-19 06:45:34,076 - INFO - [ITEM] Created: WZ_Goldfruchtpalme (Switch) - Successfully created item
+2026-01-19 06:45:34,080 - INFO - [API] Created new item: KU_Heizung_PresetTemp
+2026-01-19 06:45:34,081 - INFO - [ITEM] Created: KU_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-19 06:45:34,085 - INFO - [API] Created new item: SZ_Sonos_CurrentAVtransportURI
+2026-01-19 06:45:34,086 - INFO - [ITEM] Created: SZ_Sonos_CurrentAVtransportURI (Switch) - Successfully created item
+2026-01-19 06:45:34,093 - INFO - [API] Created new item: Whg_Wartung_Trigger
+2026-01-19 06:45:34,094 - INFO - [ITEM] Created: Whg_Wartung_Trigger (Switch) - Successfully created item
+2026-01-19 06:45:34,119 - INFO - [API] Created new item: WZ_Expedit
+2026-01-19 06:45:34,130 - INFO - [ITEM] Created: WZ_Expedit (Switch) - Successfully created item
+2026-01-19 06:45:34,138 - INFO - [API] Created new item: Kodi_Player_State
+2026-01-19 06:45:34,138 - INFO - [ITEM] Created: Kodi_Player_State (String) - Successfully created item
+2026-01-19 06:45:34,143 - INFO - [API] Created new item: BK_Balkonmagic_Power
+2026-01-19 06:45:34,144 - INFO - [ITEM] Created: BK_Balkonmagic_Power (Number) - Successfully created item
+2026-01-19 06:45:34,150 - INFO - [API] Created new item: Night_Start_Event
+2026-01-19 06:45:34,151 - INFO - [ITEM] Created: Night_Start_Event (Switch) - Successfully created item
+2026-01-19 06:45:34,153 - INFO - [API] Created new item: WZ_BirkePC_Command
+2026-01-19 06:45:34,154 - INFO - [ITEM] Created: WZ_BirkePC_Command (String) - Successfully created item
+2026-01-19 06:45:34,156 - INFO - [API] Created new item: WZ_Sonos_CurrentAVtransportURI
+2026-01-19 06:45:34,157 - INFO - [ITEM] Created: WZ_Sonos_CurrentAVtransportURI (Switch) - Successfully created item
+2026-01-19 06:45:34,159 - INFO - [API] Created new item: BK_Balkonmagic
+2026-01-19 06:45:34,160 - INFO - [ITEM] Created: BK_Balkonmagic (Switch) - Successfully created item
+2026-01-19 06:45:34,162 - INFO - [API] Created new item: KU_Senseo_BrewedSize
+2026-01-19 06:45:34,163 - INFO - [ITEM] Created: KU_Senseo_BrewedSize (Number) - Successfully created item
+2026-01-19 06:45:34,164 - INFO - [API] Created new item: Wohnungstuer_TimerDuration
+2026-01-19 06:45:34,165 - INFO - [ITEM] Created: Wohnungstuer_TimerDuration (Contact) - Successfully created item
+2026-01-19 06:45:34,167 - INFO - [API] Created new item: N100_Hoflicht_Pferdestall
+2026-01-19 06:45:34,167 - INFO - [ITEM] Created: N100_Hoflicht_Pferdestall (Switch) - Successfully created item
+2026-01-19 06:45:34,169 - INFO - [API] Created new item: BD_Heizung_Fault
+2026-01-19 06:45:34,170 - INFO - [ITEM] Created: BD_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:45:34,172 - INFO - [API] Created new item: Alexa_KU_Senseo_Brew2Cup
+2026-01-19 06:45:34,172 - INFO - [ITEM] Created: Alexa_KU_Senseo_Brew2Cup (Switch) - Successfully created item
+2026-01-19 06:45:34,174 - INFO - [API] Created new item: updaten
+2026-01-19 06:45:34,174 - INFO - [ITEM] Created: updaten (Switch) - Successfully created item
+2026-01-19 06:45:34,177 - INFO - [API] Created new item: WZ_Heizung_PresetTemp
+2026-01-19 06:45:34,177 - INFO - [ITEM] Created: WZ_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-19 06:45:34,179 - INFO - [API] Created new item: WZ_Wandtherm_Manu
+2026-01-19 06:45:34,180 - INFO - [ITEM] Created: WZ_Wandtherm_Manu (Switch) - Successfully created item
+2026-01-19 06:45:34,180 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:45:34,183 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-19 06:45:34,183 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:45:34,183 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-19 06:45:34,183 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:45:34,183 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:45:34,183 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:45:34,202 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-19 06:45:34,202 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-19 06:45:34,202 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-19 06:45:34,207 - INFO - 
+--- Creating 95 Rules ---
+2026-01-19 06:45:34,214 - INFO -   [API] Created new rule: speedtest_Speedtest_init_1
+2026-01-19 06:45:34,214 - INFO - [RULE] Created: speedtest_Speedtest_init_1 (Speedtest init) - Successfully created rule
+2026-01-19 06:45:34,219 - INFO -   [API] Created new rule: speedtest_Speedtest_2
+2026-01-19 06:45:34,220 - INFO - [RULE] Created: speedtest_Speedtest_2 (Speedtest) - Successfully created rule
+2026-01-19 06:45:34,223 - INFO -   [API] Created new rule: lichtprogramm_Lichtprogramm_Init_1
+2026-01-19 06:45:34,224 - INFO - [RULE] Created: lichtprogramm_Lichtprogramm_Init_1 (Lichtprogramm Init) - Successfully created rule
+2026-01-19 06:45:34,239 - INFO -   [API] Created new rule: lichtprogramm_Schranktaster_Arbeitsbeleuchtung_ON_2
+2026-01-19 06:45:34,240 - INFO - [RULE] Created: lichtprogramm_Schranktaster_Arbeitsbeleuchtung_ON_2 (Schranktaster Arbeitsbeleuchtung ON) - Successfully created rule
+2026-01-19 06:45:34,245 - INFO -   [API] Created new rule: lichtprogramm_Schranktaster_Arbeitsbeleuchtung_OFF_3
+2026-01-19 06:45:34,245 - INFO - [RULE] Created: lichtprogramm_Schranktaster_Arbeitsbeleuchtung_OFF_3 (Schranktaster Arbeitsbeleuchtung OFF) - Successfully created rule
+2026-01-19 06:45:34,248 - INFO -   [API] Created new rule: lichtprogramm_Whg_Light_Preset_Sitemap__Homematic_4
+2026-01-19 06:45:34,249 - INFO - [RULE] Created: lichtprogramm_Whg_Light_Preset_Sitemap__Homematic_4 (Whg_Light_Preset (Sitemap -> Homematic)) - Successfully created rule
+2026-01-19 06:45:34,252 - INFO -   [API] Created new rule: lichtprogramm_Fernbedienung_Regel_1_5
+2026-01-19 06:45:34,253 - INFO - [RULE] Created: lichtprogramm_Fernbedienung_Regel_1_5 (Fernbedienung Regel 1) - Successfully created rule
+2026-01-19 06:45:34,255 - INFO -   [API] Created new rule: lichtprogramm_Fernbedienung_Regel_2_6
+2026-01-19 06:45:34,256 - INFO - [RULE] Created: lichtprogramm_Fernbedienung_Regel_2_6 (Fernbedienung Regel 2) - Successfully created rule
+2026-01-19 06:45:34,283 - INFO -   [API] Created new rule: lichtprogramm_Fernbedienung_Regel_3_7
+2026-01-19 06:45:34,283 - INFO - [RULE] Created: lichtprogramm_Fernbedienung_Regel_3_7 (Fernbedienung Regel 3) - Successfully created rule
+2026-01-19 06:45:34,288 - INFO -   [API] Created new rule: lichtprogramm_Fernbedienung_Regel_4_8
+2026-01-19 06:45:34,289 - INFO - [RULE] Created: lichtprogramm_Fernbedienung_Regel_4_8 (Fernbedienung Regel 4) - Successfully created rule
+2026-01-19 06:45:34,292 - INFO -   [API] Created new rule: lichtprogramm_Fernbedienung_Regel_5_9
+2026-01-19 06:45:34,293 - INFO - [RULE] Created: lichtprogramm_Fernbedienung_Regel_5_9 (Fernbedienung Regel 5) - Successfully created rule
+2026-01-19 06:45:34,296 - INFO -   [API] Created new rule: lichtprogramm_Fernbedienung_Regel_6_10
+2026-01-19 06:45:34,296 - INFO - [RULE] Created: lichtprogramm_Fernbedienung_Regel_6_10 (Fernbedienung Regel 6) - Successfully created rule
+2026-01-19 06:45:34,299 - INFO -   [API] Created new rule: lichtprogramm_Fernbedienung_Regel_7_11
+2026-01-19 06:45:34,300 - INFO - [RULE] Created: lichtprogramm_Fernbedienung_Regel_7_11 (Fernbedienung Regel 7) - Successfully created rule
+2026-01-19 06:45:34,303 - INFO -   [API] Created new rule: lichtprogramm_Fernbedienung_Regel_8_12
+2026-01-19 06:45:34,304 - INFO - [RULE] Created: lichtprogramm_Fernbedienung_Regel_8_12 (Fernbedienung Regel 8) - Successfully created rule
+2026-01-19 06:45:34,307 - INFO -   [API] Created new rule: lichtprogramm_Schlsselanhnger_Taste_1_13
+2026-01-19 06:45:34,307 - INFO - [RULE] Created: lichtprogramm_Schlsselanhnger_Taste_1_13 (Schlüsselanhänger Taste 1) - Successfully created rule
+2026-01-19 06:45:34,310 - INFO -   [API] Created new rule: lichtprogramm_Schlsselanhnger_Taste_2_14
+2026-01-19 06:45:34,310 - INFO - [RULE] Created: lichtprogramm_Schlsselanhnger_Taste_2_14 (Schlüsselanhänger Taste 2) - Successfully created rule
+2026-01-19 06:45:34,313 - INFO -   [API] Created new rule: lichtprogramm_Schlsselanhnger_Taste_3_15
+2026-01-19 06:45:34,313 - INFO - [RULE] Created: lichtprogramm_Schlsselanhnger_Taste_3_15 (Schlüsselanhänger Taste 3) - Successfully created rule
+2026-01-19 06:45:34,315 - INFO -   [API] Created new rule: lichtprogramm_Schlsselanhnger_Taste_4_16
+2026-01-19 06:45:34,316 - INFO - [RULE] Created: lichtprogramm_Schlsselanhnger_Taste_4_16 (Schlüsselanhänger Taste 4) - Successfully created rule
+2026-01-19 06:45:34,318 - INFO -   [API] Created new rule: lichtprogramm_Wohnzimmer_Taster_oben_kurz_17
+2026-01-19 06:45:34,318 - INFO - [RULE] Created: lichtprogramm_Wohnzimmer_Taster_oben_kurz_17 (Wohnzimmer Taster oben kurz) - Successfully created rule
+2026-01-19 06:45:34,321 - INFO -   [API] Created new rule: lichtprogramm_Wohnzimmer_Taster_unten_kurz_18
+2026-01-19 06:45:34,322 - INFO - [RULE] Created: lichtprogramm_Wohnzimmer_Taster_unten_kurz_18 (Wohnzimmer Taster unten kurz) - Successfully created rule
+2026-01-19 06:45:34,325 - INFO -   [API] Created new rule: lichtprogramm_Flur_beide_Taster_oben_kurz_19
+2026-01-19 06:45:34,326 - INFO - [RULE] Created: lichtprogramm_Flur_beide_Taster_oben_kurz_19 (Flur beide Taster oben kurz) - Successfully created rule
+2026-01-19 06:45:34,328 - INFO -   [API] Created new rule: lichtprogramm_Flur_beide_Taster_oben_lang_20
+2026-01-19 06:45:34,329 - INFO - [RULE] Created: lichtprogramm_Flur_beide_Taster_oben_lang_20 (Flur beide Taster oben lang) - Successfully created rule
+2026-01-19 06:45:34,332 - INFO -   [API] Created new rule: lichtprogramm_Flur_beide_Taster_unten_kurz_21
+2026-01-19 06:45:34,333 - INFO - [RULE] Created: lichtprogramm_Flur_beide_Taster_unten_kurz_21 (Flur beide Taster unten kurz) - Successfully created rule
+2026-01-19 06:45:34,337 - INFO -   [API] Created new rule: lichtprogramm_Flur_beide_Taster_unten_lang_22
+2026-01-19 06:45:34,337 - INFO - [RULE] Created: lichtprogramm_Flur_beide_Taster_unten_lang_22 (Flur beide Taster unten lang) - Successfully created rule
+2026-01-19 06:45:34,340 - INFO -   [API] Created new rule: heizung-raeume_System_started__Heizung_1
+2026-01-19 06:45:34,341 - INFO - [RULE] Created: heizung-raeume_System_started__Heizung_1 (System started - Heizung) - Successfully created rule
+2026-01-19 06:45:34,372 - INFO -   [API] Created new rule: wartung_Wartung_Unreach_1
+2026-01-19 06:45:34,373 - INFO - [RULE] Created: wartung_Wartung_Unreach_1 (Wartung: Unreach) - Successfully created rule
+2026-01-19 06:45:34,380 - INFO -   [API] Created new rule: wartung_Wartung_FehlerItems_2
+2026-01-19 06:45:34,381 - INFO - [RULE] Created: wartung_Wartung_FehlerItems_2 (Wartung: Fehler-Items) - Successfully created rule
+2026-01-19 06:45:34,385 - INFO -   [API] Created new rule: wartung_Wartung_Batterien_3
+2026-01-19 06:45:34,385 - INFO - [RULE] Created: wartung_Wartung_Batterien_3 (Wartung: Batterien) - Successfully created rule
+2026-01-19 06:45:34,388 - INFO -   [API] Created new rule: sonos_Sonos_init_1
+2026-01-19 06:45:34,389 - INFO - [RULE] Created: sonos_Sonos_init_1 (Sonos init) - Successfully created rule
+2026-01-19 06:45:34,391 - INFO -   [API] Created new rule: sonos_Lautstrke_Morgens_2
+2026-01-19 06:45:34,391 - INFO - [RULE] Created: sonos_Lautstrke_Morgens_2 (Lautstärke Morgens) - Successfully created rule
+2026-01-19 06:45:34,394 - INFO -   [API] Created new rule: sonos_Lautstrke_Abends_3
+2026-01-19 06:45:34,394 - INFO - [RULE] Created: sonos_Lautstrke_Abends_3 (Lautstärke Abends) - Successfully created rule
+2026-01-19 06:45:34,397 - INFO -   [API] Created new rule: sonos_Lautstrke_Nacht_4
+2026-01-19 06:45:34,397 - INFO - [RULE] Created: sonos_Lautstrke_Nacht_4 (Lautstärke Nacht) - Successfully created rule
+2026-01-19 06:45:34,401 - INFO -   [API] Created new rule: sonos_Sonos_Summary_update_5
+2026-01-19 06:45:34,402 - INFO - [RULE] Created: sonos_Sonos_Summary_update_5 (Sonos Summary update) - Successfully created rule
+2026-01-19 06:45:34,404 - INFO -   [API] Created new rule: weihnachtsbaum_Weihnachtsbaum_an_1
+2026-01-19 06:45:34,405 - INFO - [RULE] Created: weihnachtsbaum_Weihnachtsbaum_an_1 (Weihnachtsbaum an) - Successfully created rule
+2026-01-19 06:45:34,407 - INFO -   [API] Created new rule: weihnachtsbaum_Weihnachtsbaum_aus_2
+2026-01-19 06:45:34,408 - INFO - [RULE] Created: weihnachtsbaum_Weihnachtsbaum_aus_2 (Weihnachtsbaum aus) - Successfully created rule
+2026-01-19 06:45:34,410 - INFO -   [API] Created new rule: senseoWifi_Senseo_1Cup_1
+2026-01-19 06:45:34,410 - INFO - [RULE] Created: senseoWifi_Senseo_1Cup_1 (Senseo: 1Cup) - Successfully created rule
+2026-01-19 06:45:34,413 - INFO -   [API] Created new rule: senseoWifi_Senseo_2Cup_2
+2026-01-19 06:45:34,414 - INFO - [RULE] Created: senseoWifi_Senseo_2Cup_2 (Senseo: 2Cup) - Successfully created rule
+2026-01-19 06:45:34,416 - INFO -   [API] Created new rule: senseoWifi_Senseo_Fertig_Benachrichtigung_3
+2026-01-19 06:45:34,417 - INFO - [RULE] Created: senseoWifi_Senseo_Fertig_Benachrichtigung_3 (Senseo Fertig: Benachrichtigung) - Successfully created rule
+2026-01-19 06:45:34,419 - INFO -   [API] Created new rule: medientechnik_BirkePC_Command_1
+2026-01-19 06:45:34,420 - INFO - [RULE] Created: medientechnik_BirkePC_Command_1 (BirkePC Command) - Successfully created rule
+2026-01-19 06:45:34,426 - INFO -   [API] Created new rule: medientechnik_Sound_System_Turn_onoff_following_PC_2
+2026-01-19 06:45:34,427 - INFO - [RULE] Created: medientechnik_Sound_System_Turn_onoff_following_PC_2 (Sound System: Turn on/off following PC) - Successfully created rule
+2026-01-19 06:45:34,433 - INFO -   [API] Created new rule: medientechnik_Sound_System_Detect_current_OpState_from_Power_3
+2026-01-19 06:45:34,434 - INFO - [RULE] Created: medientechnik_Sound_System_Detect_current_OpState_from_Power_3 (Sound System: Detect current OpState from Power) - Successfully created rule
+2026-01-19 06:45:34,440 - INFO -   [API] Created new rule: medientechnik_Sound_System_Switch_via_Infrared_4
+2026-01-19 06:45:34,440 - INFO - [RULE] Created: medientechnik_Sound_System_Switch_via_Infrared_4 (Sound System: Switch via Infrared) - Successfully created rule
+2026-01-19 06:45:34,443 - INFO -   [API] Created new rule: medientechnik_Sound_System_Kodi_Play_Switch_INPUT_5
+2026-01-19 06:45:34,443 - INFO - [RULE] Created: medientechnik_Sound_System_Kodi_Play_Switch_INPUT_5 (Sound System: Kodi Play, Switch INPUT) - Successfully created rule
+2026-01-19 06:45:34,446 - INFO -   [API] Created new rule: medientechnik_Sound_System_Sonos_Play_Switch_INPUT_6
+2026-01-19 06:45:34,447 - INFO - [RULE] Created: medientechnik_Sound_System_Sonos_Play_Switch_INPUT_6 (Sound System: Sonos Play, Switch INPUT) - Successfully created rule
+2026-01-19 06:45:34,449 - INFO -   [API] Created new rule: heizung-modus_System_started_1
+2026-01-19 06:45:34,449 - INFO - [RULE] Created: heizung-modus_System_started_1 (System started) - Successfully created rule
+2026-01-19 06:45:34,452 - INFO -   [API] Created new rule: heizung-modus_Heizmodus_umschalten_und_Stellglieder_setzen_2
+2026-01-19 06:45:34,452 - INFO - [RULE] Created: heizung-modus_Heizmodus_umschalten_und_Stellglieder_setzen_2 (Heizmodus umschalten und Stellglieder setzen) - Successfully created rule
+2026-01-19 06:45:34,455 - INFO -   [API] Created new rule: heizung-modus_Wohnzimmer_Wandthermostat_folgt_Stellglied_3
+2026-01-19 06:45:34,455 - INFO - [RULE] Created: heizung-modus_Wohnzimmer_Wandthermostat_folgt_Stellglied_3 (Wohnzimmer: Wandthermostat folgt Stellglied) - Successfully created rule
+2026-01-19 06:45:34,458 - INFO -   [API] Created new rule: heizung-modus_Party_Modus_Ende_200_Uhr_4
+2026-01-19 06:45:34,458 - INFO - [RULE] Created: heizung-modus_Party_Modus_Ende_200_Uhr_4 (Party Modus Ende 2:00 Uhr) - Successfully created rule
+2026-01-19 06:45:34,461 - INFO -   [API] Created new rule: heizung-modus_Wochenendtrip_Ende_Montag_1300_Uhr_5
+2026-01-19 06:45:34,461 - INFO - [RULE] Created: heizung-modus_Wochenendtrip_Ende_Montag_1300_Uhr_5 (Wochenendtrip Ende Montag 13:00 Uhr) - Successfully created rule
+2026-01-19 06:45:34,463 - INFO -   [API] Created new rule: heizung-modus_130_Uhr_6
+2026-01-19 06:45:34,464 - INFO - [RULE] Created: heizung-modus_130_Uhr_6 (1:30 Uhr) - Successfully created rule
+2026-01-19 06:45:34,466 - INFO -   [API] Created new rule: heizung-modus_900_Uhr_Wochenende_7
+2026-01-19 06:45:34,466 - INFO - [RULE] Created: heizung-modus_900_Uhr_Wochenende_7 (9:00 Uhr (Wochenende)) - Successfully created rule
+2026-01-19 06:45:34,468 - INFO -   [API] Created new rule: heizung-modus_1000_Uhr_Woche_Homeoffice_8
+2026-01-19 06:45:34,469 - INFO - [RULE] Created: heizung-modus_1000_Uhr_Woche_Homeoffice_8 (10:00 Uhr (Woche Homeoffice)) - Successfully created rule
+2026-01-19 06:45:34,471 - INFO -   [API] Created new rule: heizung-modus_1800_Uhr_9
+2026-01-19 06:45:34,471 - INFO - [RULE] Created: heizung-modus_1800_Uhr_9 (18:00 Uhr) - Successfully created rule
+2026-01-19 06:45:34,473 - INFO -   [API] Created new rule: heizung-modus_2030_Uhr_10
+2026-01-19 06:45:34,473 - INFO - [RULE] Created: heizung-modus_2030_Uhr_10 (20:30 Uhr) - Successfully created rule
+2026-01-19 06:45:34,476 - INFO -   [API] Created new rule: sonoff_Sonoff_init_1
+2026-01-19 06:45:34,476 - INFO - [RULE] Created: sonoff_Sonoff_init_1 (Sonoff init) - Successfully created rule
+2026-01-19 06:45:34,479 - INFO -   [API] Created new rule: sonoff_Sonoff_Maintenance_2
+2026-01-19 06:45:34,479 - INFO - [RULE] Created: sonoff_Sonoff_Maintenance_2 (Sonoff Maintenance) - Successfully created rule
+2026-01-19 06:45:34,481 - INFO -   [API] Created new rule: sonoff_Sonoff_Kuehlschrank_Summary_3
+2026-01-19 06:45:34,482 - INFO - [RULE] Created: sonoff_Sonoff_Kuehlschrank_Summary_3 (Sonoff Kuehlschrank Summary) - Successfully created rule
+2026-01-19 06:45:34,485 - INFO -   [API] Created new rule: system_System_started__System_1
+2026-01-19 06:45:34,485 - INFO - [RULE] Created: system_System_started__System_1 (System started - System) - Successfully created rule
+2026-01-19 06:45:34,488 - INFO -   [API] Created new rule: system_OpenHAB_system_shutting_down_2
+2026-01-19 06:45:34,488 - INFO - [RULE] Created: system_OpenHAB_system_shutting_down_2 (OpenHAB system shutting down) - Successfully created rule
+2026-01-19 06:45:34,491 - INFO -   [API] Created new rule: energy_Energieverbrauch_init_1
+2026-01-19 06:45:34,492 - INFO - [RULE] Created: energy_Energieverbrauch_init_1 (Energieverbrauch init) - Successfully created rule
+2026-01-19 06:45:34,494 - INFO -   [API] Created new rule: badtuer_BadtrAutomatik_Init_1
+2026-01-19 06:45:34,494 - INFO - [RULE] Created: badtuer_BadtrAutomatik_Init_1 (Badtür-Automatik: Init) - Successfully created rule
+2026-01-19 06:45:34,497 - INFO -   [API] Created new rule: badtuer_BadtrAutomatik_Duration_Update_2
+2026-01-19 06:45:34,497 - INFO - [RULE] Created: badtuer_BadtrAutomatik_Duration_Update_2 (Badtür-Automatik: Duration Update) - Successfully created rule
+2026-01-19 06:45:34,501 - INFO -   [API] Created new rule: badtuer_BadtrAutomatik_Tuersensor_schaltet_Deckenlicht_3
+2026-01-19 06:45:34,502 - INFO - [RULE] Created: badtuer_BadtrAutomatik_Tuersensor_schaltet_Deckenlicht_3 (Badtür-Automatik: Tuersensor schaltet Deckenlicht) - Successfully created rule
+2026-01-19 06:45:34,506 - INFO -   [API] Created new rule: badtuer_BadtrAutomatik_Lichtschalter_berschreibt_4
+2026-01-19 06:45:34,506 - INFO - [RULE] Created: badtuer_BadtrAutomatik_Lichtschalter_berschreibt_4 (Badtür-Automatik: Lichtschalter überschreibt) - Successfully created rule
+2026-01-19 06:45:34,509 - INFO -   [API] Created new rule: ailight_AiLight_RGBW__HSBCW_1
+2026-01-19 06:45:34,510 - INFO - [RULE] Created: ailight_AiLight_RGBW__HSBCW_1 (AiLight RGBW -> HSB+CW) - Successfully created rule
+2026-01-19 06:45:34,526 - INFO -   [API] Created new rule: ailight_AiLight_HSBCW__RGBW_2
+2026-01-19 06:45:34,529 - INFO - [RULE] Created: ailight_AiLight_HSBCW__RGBW_2 (AiLight HSB+CW -> RGBW) - Successfully created rule
+2026-01-19 06:45:34,533 - INFO -   [API] Created new rule: amazondashbutton_Dash_button_pressed_1
+2026-01-19 06:45:34,534 - INFO - [RULE] Created: amazondashbutton_Dash_button_pressed_1 (Dash button pressed) - Successfully created rule
+2026-01-19 06:45:34,537 - INFO -   [API] Created new rule: wohnungstuer_WohnungstrAutomatik_Init_1
+2026-01-19 06:45:34,537 - INFO - [RULE] Created: wohnungstuer_WohnungstrAutomatik_Init_1 (Wohnungstür-Automatik: Init) - Successfully created rule
+2026-01-19 06:45:34,540 - INFO -   [API] Created new rule: wohnungstuer_WohnungstrAutomatik_Duration_Update_2
+2026-01-19 06:45:34,540 - INFO - [RULE] Created: wohnungstuer_WohnungstrAutomatik_Duration_Update_2 (Wohnungstür-Automatik: Duration Update) - Successfully created rule
+2026-01-19 06:45:34,545 - INFO -   [API] Created new rule: wohnungstuer_Willkommenslicht_nach_Wohnungstuer_3
+2026-01-19 06:45:34,546 - INFO - [RULE] Created: wohnungstuer_Willkommenslicht_nach_Wohnungstuer_3 (Willkommenslicht nach Wohnungstuer) - Successfully created rule
+2026-01-19 06:45:34,550 - INFO -   [API] Created new rule: wohnungstuer_Wohnungstuer_Benachrichtigung_4
+2026-01-19 06:45:34,551 - INFO - [RULE] Created: wohnungstuer_Wohnungstuer_Benachrichtigung_4 (Wohnungstuer Benachrichtigung) - Successfully created rule
+2026-01-19 06:45:34,555 - INFO -   [API] Created new rule: wohnungstuer_Willkommenslicht_Timer_mit_Badlicht_loeschen_5
+2026-01-19 06:45:34,555 - INFO - [RULE] Created: wohnungstuer_Willkommenslicht_Timer_mit_Badlicht_loeschen_5 (Willkommenslicht Timer mit Badlicht loeschen) - Successfully created rule
+2026-01-19 06:45:34,558 - INFO -   [API] Created new rule: verbraucher_Waschmaschine_berwachung_Init_1
+2026-01-19 06:45:34,558 - INFO - [RULE] Created: verbraucher_Waschmaschine_berwachung_Init_1 (Waschmaschine Überwachung: Init) - Successfully created rule
+2026-01-19 06:45:34,561 - INFO -   [API] Created new rule: verbraucher_Waschmaschine_berwachung_Verbrauchszuordnung_2
+2026-01-19 06:45:34,561 - INFO - [RULE] Created: verbraucher_Waschmaschine_berwachung_Verbrauchszuordnung_2 (Waschmaschine Überwachung: Verbrauchszuordnung) - Successfully created rule
+2026-01-19 06:45:34,564 - INFO -   [API] Created new rule: verbraucher_Waschmaschine_berwachung_Benachrichtigung_3
+2026-01-19 06:45:34,564 - INFO - [RULE] Created: verbraucher_Waschmaschine_berwachung_Benachrichtigung_3 (Waschmaschine Überwachung: Benachrichtigung) - Successfully created rule
+2026-01-19 06:45:34,567 - INFO -   [API] Created new rule: verbraucher_Spuelmaschine_berwachung_Verbrauchszuordnung_4
+2026-01-19 06:45:34,567 - INFO - [RULE] Created: verbraucher_Spuelmaschine_berwachung_Verbrauchszuordnung_4 (Spuelmaschine Überwachung: Verbrauchszuordnung) - Successfully created rule
+2026-01-19 06:45:34,570 - INFO -   [API] Created new rule: verbraucher_Spuelmaschine_berwachung_Benachrichtigung_5
+2026-01-19 06:45:34,571 - INFO - [RULE] Created: verbraucher_Spuelmaschine_berwachung_Benachrichtigung_5 (Spuelmaschine Überwachung: Benachrichtigung) - Successfully created rule
+2026-01-19 06:45:34,573 - INFO -   [API] Created new rule: kodi_Kodi_init_1
+2026-01-19 06:45:34,573 - INFO - [RULE] Created: kodi_Kodi_init_1 (Kodi init) - Successfully created rule
+2026-01-19 06:45:34,576 - INFO -   [API] Created new rule: kodi_Kodi_Summary_update_2
+2026-01-19 06:45:34,576 - INFO - [RULE] Created: kodi_Kodi_Summary_update_2 (Kodi Summary update) - Successfully created rule
+2026-01-19 06:45:34,579 - INFO -   [API] Created new rule: kodi_Kodi_reset_PlayPause_controls_3
+2026-01-19 06:45:34,579 - INFO - [RULE] Created: kodi_Kodi_reset_PlayPause_controls_3 (Kodi reset PlayPause controls) - Successfully created rule
+2026-01-19 06:45:34,581 - INFO -   [API] Created new rule: kodi_Kodi_Notification_triggered_4
+2026-01-19 06:45:34,581 - INFO - [RULE] Created: kodi_Kodi_Notification_triggered_4 (Kodi Notification triggered) - Successfully created rule
+2026-01-19 06:45:34,584 - INFO -   [API] Created new rule: wakeup_Licht_an_1
+2026-01-19 06:45:34,584 - INFO - [RULE] Created: wakeup_Licht_an_1 (Licht an) - Successfully created rule
+2026-01-19 06:45:34,586 - INFO -   [API] Created new rule: wakeup_Licht_an_2
+2026-01-19 06:45:34,586 - INFO - [RULE] Created: wakeup_Licht_an_2 (Licht an) - Successfully created rule
+2026-01-19 06:45:34,589 - INFO -   [API] Created new rule: wakeup_Licht_aus_3
+2026-01-19 06:45:34,589 - INFO - [RULE] Created: wakeup_Licht_aus_3 (Licht aus) - Successfully created rule
+2026-01-19 06:45:34,591 - INFO -   [API] Created new rule: nurzen100_Sonoff_Touch_Vorbau_verschiedene_Tastarten_1
+2026-01-19 06:45:34,591 - INFO - [RULE] Created: nurzen100_Sonoff_Touch_Vorbau_verschiedene_Tastarten_1 (Sonoff Touch Vorbau verschiedene Tastarten) - Successfully created rule
+2026-01-19 06:45:34,600 - INFO -   [API] Created new rule: nurzen100_Sonoff_100_Vorbau_mit_Irene_einschalten_2
+2026-01-19 06:45:34,601 - INFO - [RULE] Created: nurzen100_Sonoff_100_Vorbau_mit_Irene_einschalten_2 (Sonoff 100 Vorbau mit Irene einschalten) - Successfully created rule
+2026-01-19 06:45:34,606 - INFO -   [API] Created new rule: nurzen100_Sonoff_Touch_virtuelles_Item_updaten_3
+2026-01-19 06:45:34,606 - INFO - [RULE] Created: nurzen100_Sonoff_Touch_virtuelles_Item_updaten_3 (Sonoff Touch virtuelles Item updaten) - Successfully created rule
+2026-01-19 06:45:34,612 - INFO -   [API] Created new rule: nurzen100_Aquarium_Beleuchtung_ein_4
+2026-01-19 06:45:34,612 - INFO - [RULE] Created: nurzen100_Aquarium_Beleuchtung_ein_4 (Aquarium Beleuchtung ein) - Successfully created rule
+2026-01-19 06:45:34,615 - INFO -   [API] Created new rule: nurzen100_Aquarium_Beleuchtung_aus_5
+2026-01-19 06:45:34,616 - INFO - [RULE] Created: nurzen100_Aquarium_Beleuchtung_aus_5 (Aquarium Beleuchtung aus) - Successfully created rule
+2026-01-19 06:45:34,618 - INFO -   [API] Created new rule: miflora_Time_to_water_plants_1
+2026-01-19 06:45:34,619 - INFO - [RULE] Created: miflora_Time_to_water_plants_1 (Time to water plants) - Successfully created rule
+2026-01-19 06:45:34,621 - INFO -   [API] Created new rule: balkonmagic_Balkonmagic_an_bei_Sonnenuntergang_und_wenn_Anwesend_1
+2026-01-19 06:45:34,622 - INFO - [RULE] Created: balkonmagic_Balkonmagic_an_bei_Sonnenuntergang_und_wenn_Anwesend_1 (Balkonmagic an bei Sonnenuntergang und wenn Anwesend) - Successfully created rule
+2026-01-19 06:45:34,624 - INFO -   [API] Created new rule: balkonmagic_Balkonmagic_aus_um_130_Uhr_2
+2026-01-19 06:45:34,625 - INFO - [RULE] Created: balkonmagic_Balkonmagic_aus_um_130_Uhr_2 (Balkonmagic aus um 1:30 Uhr) - Successfully created rule
+2026-01-19 06:45:34,628 - INFO -   [API] Created new rule: astro_OpenHAB_system_started__astro_1
+2026-01-19 06:45:34,628 - INFO - [RULE] Created: astro_OpenHAB_system_started__astro_1 (OpenHAB system started - astro) - Successfully created rule
+2026-01-19 06:45:34,631 - INFO -   [API] Created new rule: astro_Update_Night_State_2
+2026-01-19 06:45:34,632 - INFO - [RULE] Created: astro_Update_Night_State_2 (Update Night_State) - Successfully created rule
+2026-01-19 06:45:34,638 - INFO -   [API] Created new rule: astro_Calculate_time_of_day_state_3
+2026-01-19 06:45:34,639 - INFO - [RULE] Created: astro_Calculate_time_of_day_state_3 (Calculate time of day state) - Successfully created rule
+2026-01-19 06:45:34,639 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:45:34,639 - INFO - Execution completed at 2026-01-19 06:45:34.639190
+2026-01-19 06:45:34,639 - INFO - Total duration: 17.10 seconds
+2026-01-19 06:45:34,639 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:45:34,639 - INFO - Items Created: 192
+2026-01-19 06:45:34,639 - INFO - Items Updated: 0
+2026-01-19 06:45:34,639 - INFO - Rules Created: 95
+2026-01-19 06:45:34,639 - INFO - Rules Skipped: 0
+2026-01-19 06:45:34,639 - INFO - Bindings Installed: 1
+2026-01-19 06:45:34,640 - INFO - Bindings Failed: 0
+2026-01-19 06:45:34,640 - INFO - Bindings Not Installable: 1
+2026-01-19 06:45:34,640 - INFO - Errors: 1
+2026-01-19 06:45:34,640 - INFO - Success Rate: 99.65%
+2026-01-19 06:45:34,640 - INFO - 
+All logs saved to: shared_data/20260119_064517_regex_openhab-config-master_3
+2026-01-19 06:45:34,640 - INFO - Created completion marker: shared_data/20260119_064517_regex_openhab-config-master_3/complete.txt

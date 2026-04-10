@@ -1,0 +1,251 @@
+// Hue Items
+Group   gHue    "Alle Hue Lampen"   
+
+// Lightstrip
+Group   gHueLightstrip  "Hue Lightstrip TV (Zone)"  <colorlight>    (Wohnzimmer,gHue)    ["LightStripe"] {
+    widget="oh-colorpicker-card" [
+        item="HueZoneTVColor",
+        title="Fernseher",
+        footer="=\"Helligkeit: \"+ items.HueZoneTVBrightness.state+\"%\""
+    ],
+    listWidget="oh-slider-item" [
+        icon="oh:lightbulb",
+        title="Fernseher",
+        unit="%",
+        subtitle="Helligkeit",
+        item="HueZoneTVBrightness"
+    ],
+    cellWidget="widget:Hue-Card" [
+        dimmerItem="HueZoneTVBrightness",
+        Title="TV Lightstripe",
+        tempItem="HueZoneTVColorTemp"
+    ]
+}
+Switch  HueZoneTVSwitch "Hue Zone TV [%s]"  (gHueLightstrip)  ["Switch"]  {channel="hue:group:ecb5fa22be09:5:switch"}
+Dimmer  HueZoneTVColorTemp "Hue Zone TV Color Temperature [%d]"  (gHueLightstrip)  ["Control","ColorTemperature"]  {channel="hue:group:ecb5fa22be09:5:color_temperature"}
+Dimmer  HueZoneTVBrightness "Hue Zone TV Brightness [%d]"  (gHueLightstrip)  ["Control","Light"]  {channel="hue:group:ecb5fa22be09:5:brightness"}
+Color  HueZoneTVColor "Hue Zone TV Color [%s]"  (gHueLightstrip)  ["Control","Color"]  {channel="hue:group:ecb5fa22be09:5:color"}
+
+// Vorderer Flur
+Group   gHueZoneKorridor    "Hue Zone: Vorderer Flur (Zone)"    <colorlight>    (Korridor,gHue)  ["Lightbulb"] {
+    widget="oh-colorpicker-card" [
+        item="HueZoneKorridorColor",
+        title="Flurlicht",
+        footer="=\"Helligkeit: \"+ items.HueZoneKorridorBrightness.state+\"%\""
+    ],
+    listWidget="oh-slider-item" [
+        icon="oh:lightbulb",
+        title="Flurlicht",
+        label=true,
+        unit="%",
+        subtitle="Helligkeit",
+        item="HueZoneKorridorBrightness"
+    ],
+    cellWidget="oh-slider-cell" [
+        item="HueZoneKorridorBrightness",
+        header="Deckenlampe",
+        title="Flur",
+        label=true,
+        unit="%",
+        subtitle="=items.HueZoneKorridorBrightness.state+\"%\"",
+        footer="Helligkeit",
+        icon="oh:lightbulb"
+    ]
+}
+Switch  HueZoneKorridorSwitch   "Hue Zone: Vorderer Flur [%s]"  (gHueZoneKorridor)    ["Switch"]    {channel="hue:group:ecb5fa22be09:9:switch"}
+Color   HueZoneKorridorColor   "Hue Zone: Vorderer Flur Color [%s]"  (gHueZoneKorridor)    ["Control","Color"]    {channel="hue:group:ecb5fa22be09:9:color"}
+Dimmer  HueZoneKorridorBrightness   "Hue Zone: Vorderer Flur Brightness [%d]"   (gHueZoneKorridor)   ["Control","Light"]   {channel="hue:group:ecb5fa22be09:9:brightness"}
+
+// Sofa
+Group   gHueZoneSofa    "Hue Zone: Sofa (Zone)"    <lightbulb>    (Wohnzimmer,gHue)  ["Lightbulb"] {
+    widget="oh-slider-card" [
+        item="HueZoneSofaBrightness",
+        title="Sofa",
+        label=true,
+        unit="%",
+        footer="=\"Helligkeit: \"+ items.HueZoneSofaBrightness.state+\"%\""
+    ],
+    listWidget="oh-slider-item" [
+        icon="oh:lightbulb",
+        title="Sofa",
+        label=true,
+        unit="%",
+        subtitle="Helligkeit",
+        item="HueZoneSofaBrightness"
+    ],
+    cellWidget="widget:Hue-Card" [
+        dimmerItem="HueZoneSofaBrightness",
+        Title="Sofa",
+        tempItem="HueZoneSofaColorTemp"
+    ]
+}
+Switch  HueZoneSofaSwitch   "Hue Zone: Sofa [%s]"  (gHueZoneSofa)    ["Switch"]    {channel="hue:group:ecb5fa22be09:4:switch"}
+Dimmer  HueZoneSofaBrightness   "Hue Zone: Sofa Brightness [%d]"   (gHueZoneSofa)   ["Control","Light"]   {channel="hue:group:ecb5fa22be09:4:brightness"}
+Dimmer  HueZoneSofaColorTemp   "Hue Zone: Sofa Color Temperature [%d]"   (gHueZoneSofa)   ["Control","ColorTemperature"]   {channel="hue:group:ecb5fa22be09:4:color_temperature"}
+//String  HueZoneKorridorScene    "Hue Zone: Vorderer Flur Scene [%s]"  (gHueZoneKorridor)  ["Status"]  {channel="hue:group:ecb5fa22be09:9:scene"}
+
+// Esstisch
+Group   gHueEsstisch    "Hue: Esstisch"    <lightbulb>    (Kueche,gHue)  ["Lightbulb"] {
+    widget="oh-slider-card" [
+        item="HueEsstischBrightness",
+        title="Esstisch",
+        label=true,
+        unit="%",
+        footer="=\"Helligkeit: \"+ items.HueEsstischBrightness.state+\"%\""
+    ],
+    listWidget="oh-slider-item" [
+        icon="oh:lightbulb",
+        title="Esstisch",
+        label=true,
+        unit="%",
+        subtitle="Helligkeit",
+        item="HueEsstischBrightness"
+    ],
+    cellWidget="widget:Hue-Card" [
+        dimmerItem="HueEsstischBrightness",
+        Title="Esstisch",
+        tempItem="HueEsstischColorTemp"
+    ]
+}
+Switch  HueEsstischSwitch   "Hue: Esstisch [%s]"  (gHueEsstisch)    ["Switch"]    {channel="hue:0220:ecb5fa22be09:7:brightness"}
+Dimmer  HueEsstischBrightness   "Hue: Esstisch Brightness [%d]"   (gHueEsstisch)   ["Control","Light"]   {channel="hue:0220:ecb5fa22be09:7:brightness"}
+Dimmer  HueEsstischColorTemp   "Hue: Esstisch Color Temperature [%d]"   (gHueEsstisch)   ["Control","ColorTemperature"]   {channel="hue:0220:ecb5fa22be09:7:color_temperature"}
+
+// Küche 
+Group   gHueKueche    "Hue: Küche"    <lightbulb>    (Kueche,gHue)  ["Lightbulb"] {
+    widget="oh-slider-card" [
+        item="HueKuecheBrightness",
+        title="Kücheninsel",
+        label=true,
+        unit="%",
+        footer="=\"Helligkeit: \"+ items.HueKuecheBrightness.state+\"%\""
+    ],
+    listWidget="oh-slider-item" [
+        icon="oh:lightbulb",
+        title="Kücheninsel",
+        label=true,
+        unit="%",
+        subtitle="Helligkeit",
+        item="HueKuecheBrightness"
+    ],
+    cellWidget="widget:Hue-Card" [
+        dimmerItem="HueKuecheBrightness",
+        Title="Küche",
+        tempItem="HueKuecheColorTemp"
+    ]
+}
+Switch  HueKuecheSwitch   "Hue: Küche [%s]"  (gHueKueche)    ["Switch"]    {channel="hue:0220:ecb5fa22be09:9:brightness"}
+Dimmer  HueKuecheBrightness   "Hue: Küche Brightness [%d]"   (gHueKueche)   ["Control","Light"]   {channel="hue:0220:ecb5fa22be09:9:brightness"}
+Dimmer  HueKuecheColorTemp   "Hue: Küche Color Temperature [%d]"   (gHueKueche)   ["Control","ColorTemperature"]   {channel="hue:0220:ecb5fa22be09:9:color_temperature"}
+
+// Eingang 
+Group   gHueEingang    "Hue: Eingang"    <lightbulb>    (Wohnzimmer,gHue)  ["Lightbulb"] {
+    widget="oh-slider-card" [
+        item="HueEingangBrightness",
+        title="Eingangsbereich",
+        label=true,
+        unit="%",
+        footer="=\"Helligkeit: \"+ items.HueEingangBrightness.state+\"%\""
+    ],
+    listWidget="oh-slider-item" [
+        icon="oh:lightbulb",
+        title="Eingangsbereich",
+        label=true,
+        unit="%",
+        subtitle="Helligkeit",
+        item="HueEingangBrightness"
+    ],
+    cellWidget="widget:Hue-Card" [
+        dimmerItem="HueEingangBrightness",
+        Title="Eingang",
+        tempItem="HueEingangColorTemp"
+    ]
+}
+Switch  HueEingangSwitch   "Hue: Eingang [%s]"  (gHueEingang)    ["Switch"]    {channel="hue:0220:ecb5fa22be09:14:brightness"}
+Dimmer  HueEingangBrightness   "Hue: Eingang Brightness [%d]"   (gHueEingang)   ["Control","Light"]   {channel="hue:0220:ecb5fa22be09:14:brightness"}
+Dimmer  HueEingangColorTemp   "Hue: Eingang Color Temperature [%d]"   (gHueEingang)   ["Control","ColorTemperature"]   {channel="hue:0220:ecb5fa22be09:14:color_temperature"}
+
+// Maria
+Group   gHueMaria    "Hue: Maria"    <lightbulb>    (Kinderzimmer_Maria,gHue)  ["Lightbulb"] {
+    widget="oh-slider-card" [
+        item="HueMariaBrightness",
+        title="Maria",
+        label=true,
+        unit="%",
+        footer="=\"Helligkeit: \"+ items.HueMariaBrightness.state+\"%\""
+    ],
+    listWidget="oh-slider-item" [
+        icon="oh:lightbulb",
+        title="Maria",
+        label=true,
+        unit="%",
+        subtitle="Helligkeit",
+        item="HueMariaBrightness"
+    ],
+    cellWidget="oh-slider-cell" [
+        item="HueMariaBrightness",
+        header="Nachttisch",
+        title="Maria",
+        label=true,
+        unit="%",
+        subtitle="=items.HueMariaBrightness.state+\"%\"",
+        footer="Helligkeit",
+        icon="oh:lightbulb"
+    ]
+}
+Switch  HueMariaSwitch   "Hue: Maria [%s]"  (gHueMaria)    ["Switch"]    {channel="hue:0220:ecb5fa22be09:6:brightness"}
+Dimmer  HueMariaBrightness   "Hue: Maria Brightness [%d]"   (gHueMaria)   ["Control","Light"]   {channel="hue:0220:ecb5fa22be09:6:brightness"}
+
+// Kuechenschrank
+Group   gHueKuechenschrank    "Hue: Küchenschrank Lightstripe"    <lightbulb>    (Kueche,gHue)  ["LightStripe"] {
+    widget="oh-colorpicker-card" [
+        item="HueKuechenschrankColor",
+        title="Küchenschrank",
+        footer="=\"Helligkeit: \"+ items.HueKuechenschrankColor.state.split(',')[2]+\"%\""
+    ],
+    listWidget="oh-slider-item" [
+        icon="oh:lightbulb",
+        title="Küchenschrank Lightstripe",
+        label=true,
+        unit="%",
+        subtitle="Helligkeit",
+        item="HueKuechenschrankColor"
+    ],
+    cellWidget="oh-slider-cell" [
+        item="HueKuechenschrankColor",
+        header="Lightstripe",
+        title="Küchenschrank",
+        label=true,
+        unit="%",
+        subtitle="=items.HueKuechenschrankColor.state.split(',')[2]+\"%\"",
+        footer="Helligkeit",
+        icon="oh:lightbulb"
+    ]
+}
+Switch  HueKuechenschrankSwitch   "Hue: Küchenschrank Lightstrip [%s]"  (gHueKuechenschrank)    ["Switch","Light"]    {channel="hue:0210:ecb5fa22be09:15:color"}
+Color  HueKuechenschrankColor "Hue: Küchenschrank Color [%s]"  (gHueKuechenschrank)  ["Control","Color"]  {channel="hue:0210:ecb5fa22be09:15:color"}
+Dimmer  HueKuechenschrankColorTemp "Hue: Küchenschrank Color Temperature [%d]"  (gHueKuechenschrank)  ["Control","ColorTemperature"]  {channel="hue:0210:ecb5fa22be09:15:color_temperature"}
+
+Group   gHueMotionSensor1   "Hue: Motion Sensor Flur"   (Korridor,gHue)     ["MotionDetector"] {
+    cellWidget="oh-label-cell" [
+        item="HueMotionSensor1Motion",
+        subtitle="='Flur ('+items.HueMotionSensor1Temperature.displayState+'; '+items.HueMotionSensor1Illuminance.displayState+')'",
+        icon="oh:motion",
+        action="group",
+        label="=items.HueMotionSensor1Motion.state",
+        title="Bewegung",
+        actionGroupPopupItem="gHueMotionSensor1",
+        expandable=false,
+        color="green",
+        footer="=dayjs(items.HueMotionSensor1Updated.state).fromNow()",
+        on="=items.HueMotionSensor1Motion.state === 'ON'"
+    ]
+}
+
+Switch  HueMotionSensor1Motion  "Hue: Motion Sensor Flur [%s]"  <motion>    (gHueMotionSensor1)  ["Presence"]  {channel="hue:0107:ecb5fa22be09:13:presence"}
+DateTime  HueMotionSensor1Updated  "Hue: Motion Sensor Flur Last Motion [%1$td.%1$tm. %1$tH:%1$tM]" (gHueMotionSensor1)  ["Measurement","Timestamp"]  {channel="hue:0107:ecb5fa22be09:13:last_updated"}
+Number  HueMotionSensor1Battery  "Hue: Motion Sensor Flur Battery [%d %%]"  <battery> (gHueMotionSensor1,BatteryStatus)  ["Measurement", "Level"]  {channel="hue:0107:ecb5fa22be09:13:battery_level"}
+Number:Temperature  HueMotionSensor1Temperature  "Hue: Motion Sensor Flur Temperature [%.1f °C]"  <temperature>    (gHueMotionSensor1,TemperatureSensors)  ["Measurement", "Temperature"]  {channel="hue:0302:ecb5fa22be09:15:temperature"}
+Number:Illuminance  HueMotionSensor1Illuminance  "Hue: Motion Sensor Flur Illuminance [%.1f lx]"  <sun>    (gHueMotionSensor1)  ["Measurement", "Light"]  {channel="hue:0106:ecb5fa22be09:14:illuminance"}
+Switch  HueMotionSensor1IsDark  "Hue: Motion Sensor Flur IsDark [%s]"  <moon>    (gHueMotionSensor1)    {channel="hue:0106:ecb5fa22be09:14:dark"}
+Switch  HueMotionSensor1IsDaylight  "Hue: Motion Sensor Flur IsDaylight [%s]"  <sun>    (gHueMotionSensor1) {channel="hue:0106:ecb5fa22be09:14:daylight"}

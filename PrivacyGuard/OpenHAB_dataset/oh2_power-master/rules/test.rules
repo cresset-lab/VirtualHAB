@@ -1,0 +1,7 @@
+rule balancedPowerRule
+when 
+	Item power_l1 received update
+then
+	postUpdate(balanced_power, power_l1.state as DecimalType + power_l2.state as DecimalType + power_l3.state as DecimalType)
+end
+

@@ -1,0 +1,141 @@
+sitemap default label="Backspace"
+{
+	Frame label="Master" {
+		Switch item=Shutdown label="Shutdown All" mappings=[OFF="Engage"]
+		Switch item=ShutdownHackcenter label="Shutdown Hackcenter" mappings=[OFF="Engage"]
+		Switch item=ShutdownLounge label="Shutdown Lounge" mappings=[OFF="Engage"]
+        }
+	Frame label="Spacecontrol" {
+
+		Text label="Lounge" icon="sofa" {
+			Frame label="Temperature" {
+				Text item=temp_lounge_podest label="Temperatur Podest [%.2f °C]"
+				Text item=temp_lounge label="Temperatur Decke [%.2f °C]"
+			}
+			Frame label="Control" {
+				Switch item=ShutdownLounge label="Shutdown" mappings=[OFF="Engage"]
+				Switch item=fs_beamer
+				Switch item=fs_led_bars
+				Switch item=fs_nyancat
+				Switch item=fs_bookshelf
+				Switch item=fs_pedestal_tv
+				Switch item=fs_night_sky
+				Switch item=fs_bar_bar
+				Switch item=fs_subwoofer
+				Switch item=loungeOnkyoPower label="Onkyo Receiver"
+				Switch item=pc_entry_light
+				Switch item=pc_canvas_light
+				Switch item=pc_podest_light
+				Switch item=pc_bar_light
+			}
+		}
+
+		Text label="Hackcenter" icon="cellar" {
+
+			Frame label="Temperature" {
+				Text item=temp_hackcenter_garlic label="Temperatur [%.2f] °C"
+			}
+
+			Frame label="Control" {
+				Switch item=ShutdownHackcenter label="Shutdown" mappings=[OFF="Engage"]
+				Switch item=hcWindowBlindLeft label="Rollo links" mappings=[UP="Hoch", STOP="Stop", DOWN="Runter"]
+				Switch item=hcWindowBlindRight label="Rollo rechts" mappings=[UP="Hoch", STOP="Stop", DOWN="Runter"]
+				Switch item=wr_exit_white
+				Switch item=wr_exit_red
+				Switch item=wr_alarm
+				Switch item=wr_mailbox
+				Switch item=fs_licht_halogen
+				Switch item=fs_licht_oben
+				Switch item=fs_licht_regal
+				Switch item=fs_licht_neon
+				Switch item=fs_elecronic_light
+				Switch item=fs_ledboard
+				Switch item=fs_music_amp
+			}
+		}
+
+		Text label="Küche" icon="kitchen" {
+			Switch item=pc_kitchen_light
+			Switch item=pc_oven
+			Switch item=pc_powersockets
+			Switch item=pc_storage_light
+		}
+
+	}
+
+	Frame label="Direct Module Access" {
+
+		Text label="Webrelais" icon="settings" {
+			Switch item=wr_exit_white
+			Switch item=wr_exit_red
+			Switch item=wr_alarm
+			Switch item=wr_heater
+			Switch item=wr_mailbox
+		}
+
+		Text label="Powerctrl" icon="settings" {
+			Switch item=pc_kitchen_light
+			Switch item=pc_entry_light
+			Switch item=pc_canvas_light
+			Switch item=pc_podest_light
+			Switch item=pc_oven
+			Switch item=pc_powersockets
+			Switch item=pc_storage_light
+			Switch item=pc_bar_light
+		}
+
+		Text label="Funkstrom" icon="socket" {
+			Switch item=fs_licht_halogen
+			Switch item=fs_licht_oben
+			Switch item=fs_licht_regal
+			Switch item=fs_licht_neon
+			Switch item=fs_music_amp
+			Switch item=fs_beamer
+			Switch item=fs_led_bars
+			Switch item=fs_nyancat
+			Switch item=fs_bookshelf
+			Switch item=fs_pedestal_tv
+			Switch item=fs_night_sky
+
+		}
+
+		Text label="Temperatures" icon="temperature" {
+			Text item=temp_aussen label="Aussen [%.2f °C]"
+			Text item=temp_hackcenter_garlic
+			Text item=temp_rack
+			Text item=temp_wc
+			Text item=temp_cnc
+			Text item=temp_lounge_podest label="Lounge Podest [%.2f °C]"
+			Text item=temp_lounge label="Lounge Decke [%.2f °C]"
+		}
+
+		Text label="Testing" icon="bath" {
+			Text item=lastCleanupAlarm label="Last cleanup [%1$tA, %1$td.%1$tm.%1$tY]"
+			Switch item=cleanupAlarmEnable label="Cleanup alarm enable"
+			Setpoint item=debugNumberItem label="Test [%.2f]" minValue=6.0 maxValue=26.0 step=0.5
+			Text item=doorLock
+			Text item=doorFrame
+			Text item=doorBell
+			Text item=backdoorLock
+			Text item=memberCount
+			Switch item=testItem
+			Switch item=Schild
+ 			Chart item=th_lounge_wmid
+ 			Chart item=memberCount
+			Text item=Sunset_Time
+			Text item=WindowBlindShutdownTime
+		}
+	}
+
+	Frame label="Information" {
+		Text item=accountBalance
+		Text item=temp_hackcenter_garlic
+		Text item=temp_lounge
+		Text item=temp_aussen
+		Text item=memberCount
+		Text item=radiationCPM
+		Text item=radiationUSV
+	}
+
+}
+

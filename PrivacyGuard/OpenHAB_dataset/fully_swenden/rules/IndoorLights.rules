@@ -1,0 +1,61 @@
+import org.joda.time.*
+import org.openhab.core.library.types.DateTimeType
+import org.openhab.core.library.types.PercentType
+import org.openhab.core.library.items.SwitchItem
+import org.openhab.core.items.GenericItem
+import java.util.*
+ 
+
+def pointLights = null
+
+rule "IndoorLights, Turn on lights when home"
+when 
+	Item Presence changed to 0
+then
+	logDebug("IndoorLights", "Number of lights to turn on {}", pointLights.size)
+
+	for(light in pointLights){
+			light.sendCommand(ON)
+		}
+
+	pointLights.clear()
+end
+
+rule "IndoorLights, Turn off lights when away"
+when 
+	Item Presence changed to 2
+then
+	pointLights.clear()
+
+
+	for(light in gPointLight.allMembers){
+			if (light.state > 0) {
+				light.sendCommand(OFF)
+				logDebug("IndoorLights", "Adding dimmer {}", light)
+				pointLights.add(light as SwitchItem)
+			}
+		}
+
+		for(light in gCeilingLight.allMembers){
+			if (light.state != OFF) {
+			light.sendCommand(OFF)
+		}
+		}
+
+
+end
+
+rule "IndoorLights, Turn off lights when night"
+when 
+	Item Mode changed to 1
+then
+
+	for(light in gPointLight.allMembers){
+			if (light.state != OFF) {
+			light.sendCommand(OFF)
+		}
+		}
+
+
+	pointLights.clear()
+end

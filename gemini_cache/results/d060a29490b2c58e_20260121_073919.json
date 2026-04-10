@@ -1,0 +1,81 @@
+[
+  {
+    "name": "cleanupAlarmEnable",
+    "type": "Switch",
+    "label": "Cleanup Alarm Enable",
+    "category": "switch",
+    "tags": [
+      "Control"
+    ]
+  },
+  {
+    "name": "cleanupAlarm",
+    "type": "Switch",
+    "label": "Cleanup Alarm",
+    "category": "siren",
+    "tags": [
+      "Alarm",
+      "Control"
+    ]
+  },
+  {
+    "name": "lastCleanupAlarm",
+    "type": "DateTime",
+    "label": "Last Cleanup Alarm",
+    "category": "time",
+    "tags": [
+      "Timestamp",
+      "History"
+    ]
+  },
+  {
+    "name": "outgoingAlarmMessage",
+    "type": "String",
+    "label": "Outgoing Alarm Message",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Message"
+    ]
+  },
+  {
+    "name": "doorLock",
+    "type": "Contact",
+    "label": "Door Lock",
+    "category": "lock",
+    "tags": [
+      "Status",
+      "Security"
+    ]
+  },
+  {
+    "name": "fs_beamer",
+    "type": "Switch",
+    "label": "FS Beamer",
+    "category": "projector",
+    "tags": [
+      "Control",
+      "Power"
+    ]
+  },
+  {
+    "name": "memberCount",
+    "type": "Number",
+    "label": "Member Count",
+    "category": "people",
+    "tags": [
+      "Status",
+      "Measurement"
+    ]
+  },
+  {
+    "name": "memberNames",
+    "type": "String",
+    "label": "Member Names",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Text"
+    ]
+  }
+]

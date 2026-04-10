@@ -1,0 +1,40 @@
+SUMMARY
+App Name,openhab-configuration-master-2
+Experiment Mode,regex
+Execution Folder,20260119_064904_regex_openhab-configuration-master-2
+Total Expected,10
+Total Created,13
+Correctly Created,6
+Misconfigured,0
+Missing,4
+Extra,7
+Accuracy (%),60.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ST1_set,Number:Temperature,Schlafzimmer Soll
+BT1_set,Number:Temperature,Bad Soll (3)
+WT1_set,Number:Temperature,Wohnzimmer Soll (1)
+BT1_cur,Number:Temperature,Bad Ist (3)
+WT3_cur,Number:Temperature,Wohnzimmer Ist (3)
+WT2_cur,Number:Temperature,Wohnzimmer Ist (2)
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+ST1_cur,Number:Temperature,Schlafzimmer Ist
+WT1_cur,Number:Temperature,Wohnzimmer Ist (1)
+WT2_set,Number:Temperature,Wohnzimmer Soll (2)
+WT3_set,Number:Temperature,Wohnzimmer Soll (3)
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+HK_Bad_Thermostat_cur,Switch,Created
+Wohnzimmer_Thermostat_mode,String,Created
+Bad_Thermostat_cur,Switch,Created
+HK_Schlafzimmer_Thermostat_mode,String,Created
+HK_Schlafzimmer_Thermostat_set,Switch,Created
+Wohnzimmer_Thermostat_set,Switch,Created
+Schlafzimmer_Thermostat_set,Switch,Created

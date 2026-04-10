@@ -1,0 +1,5 @@
+Bridge unifi:controller:home "UniFi Controller" [ host="192.168.1.7", port=8443, username="openhab2", password="openhab2", refresh=10 ] {
+    Thing wirelessClient mareksPhone "Marek's phone" [ cid="a6:20:a5:50:e0:93", site="default", considerHome=30 ]
+    Thing wirelessClient liwiasPhone "Liwia's phone" [ cid="9a:8a:8b:9a:b1:b6", site="default", considerHome=30 ]
+    Thing wirelessClient weynisPhone "Weyni's phone" [ cid="6c:c7:ec:af:f9:06", site="default", considerHome=30 ]
+}

@@ -1,0 +1,60 @@
+SUMMARY
+App Name,fully_swenden
+Experiment Mode,regex
+Execution Folder,20260119_062406_regex_fully_swenden
+Total Expected,31
+Total Created,37
+Correctly Created,16
+Misconfigured,15
+Missing,0
+Extra,6
+Accuracy (%),51.61
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Sunrise_Event,Switch,
+KF1_B4Long,Switch,KFOB Long Button 4
+KF1_B2Short,Switch,KFOB Short Button 2
+FrontSide_Temp_Sensor,Number,Temperatur [%.1f °C]
+KF1_B1Long,Switch,KFOB Long Button 1
+FrontSide_Light_Switch,Switch,Belysning framsida
+Sunset_Event,Switch,
+KF1_B3Long,Switch,KFOB Long Button 3
+Sunrise_Time,DateTime,Sunrise [%1$tH:%1$tM]
+KF1_B3Short,Switch,KFOB Short Button 3
+BackSide_Light_Switch,Switch,Belysning baksida
+KF1_B2Long,Switch,KFOB Long Button 2
+Mode,Number,Läge:
+KF1_B4Short,Switch,KFOB Short Button 4
+gMotionSensorIndoor,Group,
+KF1_B1Short,Switch,KFOB Short Button 1
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Entre_Motion_Sensor,Contact,Switch,Type mismatch
+Shower_Motion_Sensor,Contact,Switch,Type mismatch
+BackSide_Motion_Sensor,Contact,Switch,Type mismatch
+Shower_Mirror_Light,Switch,Number,Type mismatch
+Shower_Bench_Light,Switch,Number,Type mismatch
+Bathroom_Dimmer,Dimmer,Number,Type mismatch
+FrontSide_Engine_Heater,Switch,Number,Type mismatch
+Entre_Light_Sensor,Number,Switch,Type mismatch
+Bathroom_Motion_Sensor,Contact,Switch,Type mismatch
+Presence,Number,Switch,Type mismatch
+Outdoor_Motion_Sensor_Active,Switch,Contact,Type mismatch
+Bathroom_Mirror_Light,Switch,Number,Type mismatch
+Shower_Dimmer,Dimmer,Number,Type mismatch
+FrontSide_Motion_Sensor,Contact,Switch,Type mismatch
+Entre_Dimmer,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+light,Switch,Created
+rule,Switch,Created
+import,Switch,Created
+All_Lights_GroundFloor,Switch,Created
+All_Lights_FirstFloor,Switch,Created
+val,Switch,Created

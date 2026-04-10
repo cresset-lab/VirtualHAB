@@ -1,0 +1,150 @@
+2026-01-21 07:59:03,352 - INFO - Execution started at 2026-01-21 07:59:03.352836
+2026-01-21 07:59:03,353 - INFO - Output directory: shared_data/20260121_075903_gemini_openhab-configuration-pi-master
+2026-01-21 07:59:03,353 - INFO - Output directory: shared_data/20260121_075903_gemini_openhab-configuration-pi-master
+2026-01-21 07:59:03,353 - INFO - === Experiment Configuration ===
+2026-01-21 07:59:03,353 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 07:59:03,353 - INFO - USE_GEMINI: True
+2026-01-21 07:59:03,353 - INFO - ================================
+2026-01-21 07:59:03,354 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:59:03,354 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:59:03,356 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:59:06,359 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:59:09,425 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:59:12,472 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:59:15,521 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:59:15,522 - INFO - Fetched - 41 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 07:59:15,522 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 07:59:15,522 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 07:59:15,523 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 07:59:15,523 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 07:59:15,532 - INFO - [API] Fetched all rules successfully.
+2026-01-21 07:59:15,533 - INFO - [WARN] No filter specified. Deleting all 16 rules.
+2026-01-21 07:59:15,537 - INFO -   [DELETED] Rule: home_When_dryer_status_changes_2
+2026-01-21 07:59:15,544 - INFO -   [DELETED] Rule: home_When_manual_override_for_garage_door_is_engaged_6
+2026-01-21 07:59:15,550 - INFO -   [DELETED] Rule: home_When_left_garage_door_sensor_is_armed_9
+2026-01-21 07:59:15,557 - INFO -   [DELETED] Rule: home_When_left_garage_door_closes_4
+2026-01-21 07:59:15,563 - INFO -   [DELETED] Rule: home_Waking_up_rule_14
+2026-01-21 07:59:15,572 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 07:59:15,579 - INFO -   [DELETED] Rule: home_When_manual_override_for_garage_door_is_canceled_7
+2026-01-21 07:59:15,584 - INFO -   [DELETED] Rule: home_Periodically_check_presence_13
+2026-01-21 07:59:15,588 - INFO -   [DELETED] Rule: home_When_right_garage_door_closes_8
+2026-01-21 07:59:15,594 - INFO -   [DELETED] Rule: home_When_right_garage_door_sensor_is_disabled_12
+2026-01-21 07:59:15,598 - INFO -   [DELETED] Rule: home_When_right_garage_door_sensor_is_armed_11
+2026-01-21 07:59:15,602 - INFO -   [DELETED] Rule: home_Going_to_bed_rule_15
+2026-01-21 07:59:15,610 - INFO -   [DELETED] Rule: home_When_left_garage_door_sensor_is_disabled_10
+2026-01-21 07:59:15,616 - INFO -   [DELETED] Rule: home_At_sunset_1
+2026-01-21 07:59:15,624 - INFO -   [DELETED] Rule: home_When_right_garage_door_opens_5
+2026-01-21 07:59:15,629 - INFO -   [DELETED] Rule: home_When_left_garage_door_opens_3
+2026-01-21 07:59:15,629 - INFO - Deleted 15 rules, failed 1.
+2026-01-21 07:59:15,630 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 07:59:15,630 - INFO - 
+--- Deleting All Items ---
+2026-01-21 07:59:15,639 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:59:15,641 - INFO - [WARN] No filter specified. Deleting all 41 items.
+2026-01-21 07:59:15,646 - INFO -   [DELETED] Item: PresenceBlanca_Home
+2026-01-21 07:59:15,649 - INFO -   [DELETED] Item: ThermostatOfficeModeStatus
+2026-01-21 07:59:15,653 - INFO -   [DELETED] Item: dryer
+2026-01-21 07:59:15,655 - INFO -   [DELETED] Item: WinkBulb1
+2026-01-21 07:59:15,658 - INFO -   [DELETED] Item: ThermostatUpstairsHeatCurrentSetpoint
+2026-01-21 07:59:15,661 - INFO -   [DELETED] Item: ThermostatUpstairsHeatSetpointWhenOn
+2026-01-21 07:59:15,664 - INFO -   [DELETED] Item: WinkBulb2
+2026-01-21 07:59:15,669 - INFO -   [DELETED] Item: garageDoorLeftArmed
+2026-01-21 07:59:15,674 - INFO -   [DELETED] Item: Switch4
+2026-01-21 07:59:15,679 - INFO -   [DELETED] Item: Switch3
+2026-01-21 07:59:15,684 - INFO -   [DELETED] Item: ThermostatOfficeSetpoint
+2026-01-21 07:59:15,689 - INFO -   [DELETED] Item: ThermostatUpstairsHeatSetpointWhenOff
+2026-01-21 07:59:15,693 - INFO -   [DELETED] Item: Switch2
+2026-01-21 07:59:15,698 - INFO -   [DELETED] Item: phoneSusheel
+2026-01-21 07:59:15,701 - INFO -   [DELETED] Item: ThermostatUpstairsCoolSetpointWhenOff
+2026-01-21 07:59:15,706 - INFO -   [DELETED] Item: gPresenceHome
+2026-01-21 07:59:15,712 - INFO -   [DELETED] Item: gMobiles
+2026-01-21 07:59:15,717 - INFO -   [DELETED] Item: ThermostatUpstairsCoolCurrentSetpoint
+2026-01-21 07:59:15,720 - INFO -   [DELETED] Item: garageDoorLeft
+2026-01-21 07:59:15,724 - INFO -   [DELETED] Item: ThermostatUpstairsCoolSetpointWhenOn
+2026-01-21 07:59:15,728 - INFO -   [DELETED] Item: ThermostatUpstairsSetpoint
+2026-01-21 07:59:15,732 - INFO -   [DELETED] Item: ThermostatUpstairsCurrentTemperature
+2026-01-21 07:59:15,736 - INFO -   [DELETED] Item: Projector_button
+2026-01-21 07:59:15,740 - INFO -   [DELETED] Item: ThermostatUpstairsModeStatus
+2026-01-21 07:59:15,744 - INFO -   [DELETED] Item: garageDoorRight
+2026-01-21 07:59:15,747 - INFO -   [DELETED] Item: ThermostatOfficeModeState
+2026-01-21 07:59:15,749 - INFO -   [DELETED] Item: Wifi_Switch_1
+2026-01-21 07:59:15,752 - INFO -   [DELETED] Item: ThermostatOfficeHeatSetpointWhenOff
+2026-01-21 07:59:15,754 - INFO -   [DELETED] Item: phoneBlanca
+2026-01-21 07:59:15,757 - INFO -   [DELETED] Item: ManualOverride
+2026-01-21 07:59:15,759 - INFO -   [DELETED] Item: ThermostatUpstairsModeState
+2026-01-21 07:59:15,762 - INFO -   [DELETED] Item: ThermostatOfficeHeatCurrentSetpoint
+2026-01-21 07:59:15,766 - INFO -   [DELETED] Item: SomeoneIsAwake
+2026-01-21 07:59:15,768 - INFO -   [DELETED] Item: ThermostatOfficeCurrentTemperature
+2026-01-21 07:59:15,771 - INFO -   [DELETED] Item: ThermostatOfficeHeatSetpointWhenOn
+2026-01-21 07:59:15,774 - INFO -   [DELETED] Item: Presence
+2026-01-21 07:59:15,777 - INFO -   [DELETED] Item: ThermostatUpstairsState
+2026-01-21 07:59:15,780 - INFO -   [DELETED] Item: PresenceSusheel_Home
+2026-01-21 07:59:15,786 - INFO -   [DELETED] Item: garageDoorRightArmed
+2026-01-21 07:59:15,790 - INFO -   [DELETED] Item: isDark
+2026-01-21 07:59:15,793 - INFO -   [DELETED] Item: manualOverrideGarage
+2026-01-21 07:59:15,793 - INFO - Deleted 41 items, failed 0.
+2026-01-21 07:59:15,794 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 07:59:15,794 - INFO - 
+--- Extracting Items from 3 Rule Files ---
+2026-01-21 07:59:15,794 - INFO - [Gemini Mode] Using Gemini API to extract items from 3 rule files
+2026-01-21 07:59:19,616 - INFO - [Extraction Complete] Found 12 items
+2026-01-21 07:59:19,617 - INFO - 
+--- Creating 12 Items ---
+2026-01-21 07:59:19,634 - INFO - [API] Created new item: MOBILE_IPAD
+2026-01-21 07:59:19,635 - INFO - [ITEM] Created: MOBILE_IPAD (Switch) - Successfully created item
+2026-01-21 07:59:19,640 - INFO - [API] Created new item: MOBILE_SONY_Z3_MICHAEL
+2026-01-21 07:59:19,641 - INFO - [ITEM] Created: MOBILE_SONY_Z3_MICHAEL (Switch) - Successfully created item
+2026-01-21 07:59:19,645 - INFO - [API] Created new item: MOBILE_SAMSUNG_SERENA
+2026-01-21 07:59:19,645 - INFO - [ITEM] Created: MOBILE_SAMSUNG_SERENA (Switch) - Successfully created item
+2026-01-21 07:59:19,648 - INFO - [API] Created new item: BueroAlle
+2026-01-21 07:59:19,649 - INFO - [ITEM] Created: BueroAlle (Switch) - Successfully created item
+2026-01-21 07:59:19,652 - INFO - [API] Created new item: BRIGDE_2_1_BUERO_FENSTERBANK
+2026-01-21 07:59:19,652 - INFO - [ITEM] Created: BRIGDE_2_1_BUERO_FENSTERBANK (Switch) - Successfully created item
+2026-01-21 07:59:19,655 - INFO - [API] Created new item: BRIGDE_2_2_BUERO_DECKE
+2026-01-21 07:59:19,655 - INFO - [ITEM] Created: BRIGDE_2_2_BUERO_DECKE (Switch) - Successfully created item
+2026-01-21 07:59:19,657 - INFO - [API] Created new item: BUERO_SCHRANK
+2026-01-21 07:59:19,658 - INFO - [ITEM] Created: BUERO_SCHRANK (Switch) - Successfully created item
+2026-01-21 07:59:19,660 - INFO - [API] Created new item: SchlafzimmerAlle
+2026-01-21 07:59:19,660 - INFO - [ITEM] Created: SchlafzimmerAlle (Switch) - Successfully created item
+2026-01-21 07:59:19,663 - INFO - [API] Created new item: BRIGDE_2_3_SZ_MICHAEL
+2026-01-21 07:59:19,663 - INFO - [ITEM] Created: BRIGDE_2_3_SZ_MICHAEL (Dimmer) - Successfully created item
+2026-01-21 07:59:19,665 - INFO - [API] Created new item: BRIGDE_2_4_SZ_SERENA
+2026-01-21 07:59:19,666 - INFO - [ITEM] Created: BRIGDE_2_4_SZ_SERENA (Dimmer) - Successfully created item
+2026-01-21 07:59:19,668 - INFO - [API] Created new item: XBMC_PLAYER_STATE
+2026-01-21 07:59:19,668 - INFO - [ITEM] Created: XBMC_PLAYER_STATE (Player) - Successfully created item
+2026-01-21 07:59:19,670 - INFO - [API] Created new item: ALL_WZ_Alle
+2026-01-21 07:59:19,671 - INFO - [ITEM] Created: ALL_WZ_Alle (Dimmer) - Successfully created item
+2026-01-21 07:59:19,671 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 07:59:19,671 - INFO - No bindings found in rules dataset
+2026-01-21 07:59:19,672 - INFO - 
+--- Creating 3 Rules ---
+2026-01-21 07:59:19,676 - INFO -   [API] Created new rule: kodi_Dim_Light_while_Play_1
+2026-01-21 07:59:19,676 - INFO - [RULE] Created: kodi_Dim_Light_while_Play_1 (Dim Light while Play) - Successfully created rule
+2026-01-21 07:59:19,679 - INFO -   [API] Created new rule: kodi_Raise_Light_while_Pause_2
+2026-01-21 07:59:19,679 - INFO - [RULE] Created: kodi_Raise_Light_while_Pause_2 (Raise Light while Pause) - Successfully created rule
+2026-01-21 07:59:19,681 - INFO -   [API] Created new rule: kodi_Raise_Light_while_Stop_3
+2026-01-21 07:59:19,682 - INFO - [RULE] Created: kodi_Raise_Light_while_Stop_3 (Raise Light while Stop) - Successfully created rule
+2026-01-21 07:59:19,682 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 07:59:19,682 - INFO - Execution completed at 2026-01-21 07:59:19.682251
+2026-01-21 07:59:19,682 - INFO - Total duration: 16.33 seconds
+2026-01-21 07:59:19,682 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 07:59:19,682 - INFO - Items Created: 12
+2026-01-21 07:59:19,682 - INFO - Items Updated: 0
+2026-01-21 07:59:19,682 - INFO - Rules Created: 3
+2026-01-21 07:59:19,682 - INFO - Rules Skipped: 0
+2026-01-21 07:59:19,682 - INFO - Bindings Installed: 0
+2026-01-21 07:59:19,682 - INFO - Bindings Failed: 0
+2026-01-21 07:59:19,683 - INFO - Bindings Not Installable: 0
+2026-01-21 07:59:19,683 - INFO - Errors: 1
+2026-01-21 07:59:19,683 - INFO - Success Rate: 93.33%
+2026-01-21 07:59:19,683 - INFO - 
+All logs saved to: shared_data/20260121_075903_gemini_openhab-configuration-pi-master
+2026-01-21 07:59:19,683 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_075903_gemini_openhab-configuration-pi-master/complete.txt

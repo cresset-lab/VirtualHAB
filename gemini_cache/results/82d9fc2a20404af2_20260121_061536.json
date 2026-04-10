@@ -1,0 +1,275 @@
+[
+  {
+    "name": "DEPRESSURE_TIME",
+    "type": "Number",
+    "label": "Depressure Time",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "LAWN_IRRIGATION_TIME",
+    "type": "Number",
+    "label": "Lawn Irrigation Time",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "MANUAL_IRRIGATION_TIME",
+    "type": "Number",
+    "label": "Manual Irrigation Time",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "SCRIPT_DIR",
+    "type": "String",
+    "label": "Script Directory",
+    "category": "folder",
+    "tags": []
+  },
+  {
+    "name": "valveTimer",
+    "type": "Timer",
+    "label": "Valve Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "irrTimer",
+    "type": "Timer",
+    "label": "Irrigation Timer",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "SOIL_HUM_TRESHOLD",
+    "type": "Number",
+    "label": "Soil Hum Threshold",
+    "category": "threshold",
+    "tags": []
+  },
+  {
+    "name": "isRaining_out",
+    "type": "Switch",
+    "label": "Is Raining Out",
+    "category": "weather",
+    "tags": [
+      "state:rain"
+    ]
+  },
+  {
+    "name": "IgnoreWeatherSwitch",
+    "type": "Switch",
+    "label": "Ignore Weather Switch",
+    "category": "switch",
+    "tags": [
+      "button",
+      "control"
+    ]
+  },
+  {
+    "name": "ForecastRainVolumesGroup",
+    "type": "Group",
+    "label": "Forecast Rain Volumes Group",
+    "category": "weather",
+    "tags": [
+      "state:rain"
+    ]
+  },
+  {
+    "name": "Irrigating",
+    "type": "Switch",
+    "label": "Irrigating",
+    "category": "state",
+    "tags": [
+      "state:irrigation"
+    ]
+  },
+  {
+    "name": "water_on_off",
+    "type": "Number",
+    "label": "Water On Off",
+    "category": "switch",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "GardencontrolPowerSupply",
+    "type": "Switch",
+    "label": "Garden Control Power Supply",
+    "category": "power",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "StatusText",
+    "type": "String",
+    "label": "Status Text",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "Valve_Switch",
+    "type": "Switch",
+    "label": "Valve Switch",
+    "category": "valve",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "irr_on_off",
+    "type": "Number",
+    "label": "Irrigation On Off",
+    "category": "switch",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "Irr_Switch",
+    "type": "Switch",
+    "label": "Irrigation Switch",
+    "category": "irrigation",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "LawnIrrigationSwitch",
+    "type": "Switch",
+    "label": "Lawn Irrigation Switch",
+    "category": "irrigation",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "LawnIrrigationTimeLeft",
+    "type": "Number",
+    "label": "Lawn Irrigation Time Left",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "LawnIrrigationInterVal",
+    "type": "Number",
+    "label": "Lawn Irrigation Interval",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "LocalCurrentCloudiness",
+    "type": "Number",
+    "label": "Local Current Cloudiness",
+    "category": "weather",
+    "tags": [
+      "state:cloudiness"
+    ]
+  },
+  {
+    "name": "Set_alive",
+    "type": "Switch",
+    "label": "Set Alive",
+    "category": "state",
+    "tags": []
+  },
+  {
+    "name": "RainProb",
+    "type": "Number",
+    "label": "Rain Probability",
+    "category": "weather",
+    "tags": [
+      "state:rain"
+    ]
+  },
+  {
+    "name": "TestModeSwitch",
+    "type": "Switch",
+    "label": "Test Mode Switch",
+    "category": "switch",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "InitSwitch",
+    "type": "Switch",
+    "label": "Init Switch",
+    "category": "switch",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "SystemStatusText",
+    "type": "String",
+    "label": "System Status Text",
+    "category": "text",
+    "tags": []
+  },
+  {
+    "name": "Fill_Switch",
+    "type": "Switch",
+    "label": "Fill Switch",
+    "category": "switch",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "FillTimerActive",
+    "type": "Switch",
+    "label": "Fill Timer Active",
+    "category": "timer",
+    "tags": []
+  },
+  {
+    "name": "Display_level_out",
+    "type": "Number",
+    "label": "Display Level Out",
+    "category": "level",
+    "tags": []
+  },
+  {
+    "name": "gWeatherItems",
+    "type": "Group",
+    "label": "Weather Items",
+    "category": "weather",
+    "tags": []
+  },
+  {
+    "name": "UpdateLevelSwitch",
+    "type": "Switch",
+    "label": "Update Level Switch",
+    "category": "switch",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "Level_out",
+    "type": "String",
+    "label": "Level Out",
+    "category": "level",
+    "tags": []
+  },
+  {
+    "name": "NoIrrigationPreset",
+    "type": "Switch",
+    "label": "No Irrigation Preset",
+    "category": "irrigation",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "name": "SoilHumTreshold",
+    "type": "Number",
+    "label": "Soil Hum Treshold",
+    "category": "threshold",
+    "tags": []
+  }
+]

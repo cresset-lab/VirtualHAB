@@ -1,0 +1,62 @@
+// Bed Schakelaar
+rule "Bed Schakelaar"
+when
+        Item BedZWScene changed
+then
+      
+	switch(BedZWScene.state) {
+		case 1.0 : { 
+                        if( OverloopAchterScene.state > 0 ) {
+                                sendCommand(OverloopAchterScene, 0)
+                        } else {
+                                sendCommand(OverloopAchterScene, 1)
+                        }
+		}
+		case 1.1 : { }
+		case 1.2 : { }
+
+		case 2.0 : { 
+                        if( FrontHallSwitch.state == ON ) {
+                                sendCommand(FrontHallSwitch, OFF)
+                        } else {
+                                sendCommand(FrontHallSwitch, ON)
+                        }
+                }
+		case 2.1 : { }
+		case 2.2 : { }
+		case 5.0 : { 
+			if( BedScene.state > 0 ) {
+				sendCommand(BedScene, 0)
+			} else {
+				sendCommand(BedScene, 1)
+			}
+
+		}
+		case 5.1 : { }
+		case 5.2 : { 
+			if( BedScene.state != 2 ) {
+				sendCommand(BedScene, 2)
+			} else {
+				sendCommand(BedScene, 1)
+			}
+
+		}
+		case 6.0 : { 
+			if( BedScene.state > 0 ) {
+				sendCommand(BedScene, 0)
+			} else {
+				sendCommand(BedScene, 1)
+			}
+		}
+		case 6.1: { }
+		case 6.2 : { 
+			if( BedScene.state != 2 ) {
+				sendCommand(BedScene, 2)
+			} else {
+				sendCommand(BedScene, 1)
+			}
+		}
+		default : {  }
+        }
+
+end

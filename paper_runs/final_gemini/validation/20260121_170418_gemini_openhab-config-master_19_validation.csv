@@ -1,0 +1,52 @@
+SUMMARY
+App Name,openhab-config-master_19
+Experiment Mode,gemini
+Execution Folder,20260121_170418_gemini_openhab-config-master_19
+Total Expected,22
+Total Created,29
+Correctly Created,21
+Misconfigured,1
+Missing,0
+Extra,7
+Accuracy (%),95.45
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+DaylightEnd,DateTime,Daylight end
+Bedroom_Scene,Number,
+Bedroom_SceneFocus,Switch,Focus
+Bedroom_NightstandLamp_Brightness,Dimmer,Brightness
+Bedroom_NightstandLamp_WhiteTemperature,Dimmer,White temperature
+CallState,String,Call state
+WakeUpLights,Switch,Wake-up lights starter
+WeatherCurrentConditionTemperatureCombo,String,
+Bedroom_SceneRelax,Switch,Relax
+DaylightStart,DateTime,Daylight start
+Bedroom_SceneEveryday,Switch,Everyday
+WeatherCurrentCondition,String,Current condition description
+AlarmClock,Number,Alarm
+Bedroom_SceneSexytime,Switch,Sexy time
+SpotifyDevices,String,Active device [%s]
+SpotifyRaspotifyShuffle,Switch,Raspotify shuffle
+SpotifyTrackPlayer,Player,Player
+SpotifyTrackPlay,String,
+WeatherCurrentOutdoorTemperature,Number:Temperature,Current outdoor temperature
+SpotifyDeviceShuffle,Switch,Shuffle mode
+SpotifyPlaylists,String,Playlists [%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Bedroom_DeskLamp_ColorChooser,Color,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+BedroomLightsBrightness,Dimmer,Created
+BedroomLights,Group,Updated
+GroupWeatherIcons,Group,Created
+TanaPresence,Switch,Created
+SvatoPresence,Switch,Updated
+Bedroom_Scenes,Switch,Created
+BedroomLightsWhiteTemperature,Number,Created

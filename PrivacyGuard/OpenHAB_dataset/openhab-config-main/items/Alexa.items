@@ -1,0 +1,31 @@
+Switch	All_Echo	"Alles"	(Wohnzimmer)	[ "Switchable" ]	
+//Dimmer	TradfriWohnzimmer	"Licht"	[ "Lighting" ]	{channel="tradfri:0220:gwb072bf27946f:65542:brightness", channel="tradfri:0220:gwb072bf27946f:65537:brightness"}
+
+Dimmer  denon_avr_volume_echo  "Verstärker"  [ "Lighting" ]    {channel="denonmarantz:avr:0006784cbb76:mainZone#volume"}
+Switch	TV_Power_Echo	"Fernseher"	[ "Switchable" ]
+/* Echo Items */
+Dimmer	wzRGBW_All_Echo	"Küchenbeleuchtung"	[ "Lighting" ]	{channel="zwave:device:162ba72dc55:node8:switch_dimmer"}
+Switch	Wall_Plug_Echo	"Kaffeemaschine"	[ "Switchable" ]	{channel="zwave:device:162ba72dc55:node24:switch_binary"}
+Switch	WP_Wohnzimmer_Echo	"Kamera"	[ "Switchable" ]	{channel="zwave:device:162ba72dc55:node23:switch_binary"}
+/* Items die allgemein sind aber auch fuer Echo */
+Switch	NightMode	"Nachtmodus"	[ "Switchable" ]
+Switch	NAS	"Festplatte"	[ "Switchable" ] {
+    cellWidget="oh-label-cell" [
+        item="NetworkDevice_NAS",
+        subtitle="Abstellkammer",
+        icon="oh:fan_box",
+        action="toggle",
+        actionItem="NAS",
+        actionCommand="ON",
+        actionCommandAlt="OFF",
+        label="=items.NetworkDevice_NAS.state",
+        title="DS718+",
+        expandable=false,
+        color="green",
+        footer="=\"Last Seen: \"+dayjs(items.NetworkDevice_NAS_LastSeen.state).fromNow()",
+        on="=items.NetworkDevice_NAS.state === 'ON'"
+    ]
+}
+//Switch  Aussensteckdose "Kaffeemaschine"   (SwitchesOffInAlertMode, WallPlugs)    [ "Switchable" ]    {channel="zwave:device:162ba72dc55:node19:switch_binary"}
+Switch	MAN_AlarmMode	"Abwesenheit"	(Wohnzimmer)	[ "Switchable" ]	
+Switch  NAS1     "Nas1"   [ "Switchable" ]

@@ -1,0 +1,64 @@
+SUMMARY
+App Name,openhab-config-master_5
+Experiment Mode,gemini
+Execution Folder,20260121_073756_gemini_openhab-config-master_5
+Total Expected,38
+Total Created,41
+Correctly Created,36
+Misconfigured,2
+Missing,0
+Extra,3
+Accuracy (%),94.74
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+cleanupAlarmEnable,Switch,
+th_hackcenter_wleft,Number,Fenster links [%.1f °C]
+doorFrame,Contact,Türrahmen [%s]
+th_lounge_wmid,Number,Fenster mitte [%.1f °C]
+th_hackcenter_wright,Number,Fenster rechts [%.1f °C]
+wr_alarm,Switch,Alarm
+Sunset_Time,DateTime,Sunset Time [%1$tH:%1$tM]
+doorLock,Contact,Türschloss [%s]
+Tablets,Switch,
+Door,Switch,
+lastCleanupAlarm,DateTime,
+outgoingAlarmMessage,String,
+th_lounge_wleft,Number,Fenster links [%.1f °C]
+Schild,Switch,
+pc_kitchen_light,Switch,Licht Küche
+alarmMessage,String,Letzter Alarm
+wr_exit_red,Switch,Exit: Red
+backdoorLock,Contact,Hintertür Schloss [%s]
+pc_oven,Switch,Backofen
+cleanupAlarm,Switch,
+loungeOnkyoPower,Switch,
+pc_storage_light,Switch,Licht Lager
+fs_subwoofer,Switch,Subwoofer
+th_workshop_w,Number,Fenster [%.1f °C]
+memberCount,Number,Space Members Present
+fs_beamer,Switch,Beamer
+th_lounge_wright,Number,Fenster rechts [%.1f °C]
+WindowBlindShutdownEvent,Switch,
+th_hackcenter_chimney,Number,Kamin [%.1f °C]
+doorBell,Switch,Doorbell [%s]
+doorButton,Switch,Doorbutton [%s]
+memberNames,String,Members
+wr_exit_white,Switch,Exit: White
+pc_entry_light,Switch,Licht Eingang
+loungeOnkyoVolume,Dimmer,Volume [%d]
+wr_heater,Switch,Gastherme
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Boot,Group,Switch,Type mismatch
+pizzaAlarm,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Shutdown,Switch,Updated
+ShutdownHackcenter,Switch,Created
+Sunset_Event,Switch,Created

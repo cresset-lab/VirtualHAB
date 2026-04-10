@@ -1,0 +1,145 @@
+
+val username = "usr"
+val pass = "sergi00xp"
+val login_url = "http://192.168.2.115/dyn/login.json"
+
+val data_url = "http://192.168.2.115/dyn/getValues.json"
+val total_power_code = "6100_40263F00"
+val freq_code = "6100_00465700"
+val lines_power = "6380_40251E00"
+
+var String token = null
+val Integer refreshInterval = 60
+var Integer currentInterval = 0
+
+var Timer zeroPowerIfTooMuchTimeTimer = null
+val minutesWithoutPowerMeasurementBeforSettingZero = 5
+
+rule "Refresh sunny boy token"
+when
+    //Time cron "0 0 * ? * * *"
+    Time cron "0 0/15 6-21 ? * * *"
+    or Item SunnyBoy_Token received command
+    or System started
+then
+    var refreshToken = true
+    if(token!==null){
+        if(currentInterval < refreshInterval){
+            currentInterval ++
+            refreshToken = false
+            logInfo("SunnyBoy","token still valid, not refreshing it: "+currentInterval)
+        }else{
+            currentInterval = 0
+            logInfo("SunnyBoy","token not yet valid, refreshing it ")
+        }
+    }
+    if(refreshToken){
+        val notification_json = '{"right":"' + username + '","pass":"' + pass + '"}'
+        val String rawToken = sendHttpPostRequest(login_url, "application/json", notification_json)
+        logInfo("SunnyBoy","Obtingut resposta dle post: "+rawToken)
+        var String error = rawToken.err 
+        if(error!==null && error.equals(rawToken)){
+            token = rawToken.result.sid 
+            logInfo("SunnyBoy","El token es: "+token)
+            SunnyBoy_Token.postUpdate(token)
+        }else{
+            logError("SunnyBoy", "No s'ha pogut obtenir el token: "+rawToken)
+        }
+    }
+end
+
+rule "Produccio fotovoltaica rule"
+when
+    //Time cron "0/10 * * ? * * *"
+    Time cron "0/10 * 6-21 ? * * *"
+then
+    if(token !== null){
+
+        SunnyBoy_Time_Attempt.postUpdate(now.toString)
+        val notification_json = '{"destDev":[],"keys":["' 
+            + total_power_code + '","'
+            + freq_code + '","'
+            + lines_power + '"]}'
+        logInfo("SunnyBoy","Enviant peticio: "+notification_json)
+        val String rawData = sendHttpPostRequest(data_url+"?sid="+token, "application/json", notification_json)
+        logInfo("SunnyBoy","Obtingut resposta del post: "+rawData)
+        var String error = rawData.err 
+        if(error!==null && error.equals(rawData)){ 
+            var String data =  rawData.result 
+            logInfo("SunnyBoy","La pot usada es: "+data)
+            var Float potUsada=Float::parseFloat(data);
+            SunnyBoy_Pot_Usada.postUpdate(potUsada.intValue)
+            
+            data = rawData.result 
+            logInfo("SunnyBoy","La pot linea 1 es: "+data)
+            var Float potLinea1=Float::parseFloat(data);
+            SunnyBoy_Pot_Actual_Linea1.postUpdate(potLinea1.intValue)
+            data = rawData.result 
+            logInfo("SunnyBoy","La pot usada es: "+data)
+            var Float potLinea2=Float::parseFloat(data);
+            SunnyBoy_Pot_Actual_Linea2.postUpdate(potLinea2.intValue)
+            
+            data = rawData.result 
+            logInfo("SunnyBoy","La freq es: "+data)
+            var Float freq=Float::parseFloat(data)/100;
+            SunnyBoy_Freq.postUpdate(freq)
+            var Float tot_power = 0.0
+            var Float potRebutjada = 0.0
+            if(freq<=51.0){ 
+                logInfo("SunnyBoy","No pot rebutjada!")
+                potRebutjada = 0 
+                tot_power = potUsada
+            }
+            else if(freq>=52.0){
+                logInfo("SunnyBoy","Tota rebutjada!")
+                tot_power=3000
+                potRebutjada = tot_power - potUsada
+            }
+            else {
+                logInfo("SunnyBoy","Soso")
+                tot_power = potUsada / (52-freq)
+                if(tot_power>3000){
+                    tot_power = 3000
+                }
+                potRebutjada = tot_power - potUsada
+            }
+
+            logInfo("SunnyBoy","les potencies son: Tot: "+tot_power+", reb:"+potRebutjada)
+            SunnyBoy_Pot_Rebutjada.postUpdate(potRebutjada)
+            SunnyBoy_Pot_Actual.postUpdate(tot_power)
+            
+            SunnyBoy_Time_Read.postUpdate(now.toString)
+
+            //set up the timer to set the measurements to 0 if too much time without 
+            // measurements => thsi way the rest of the system does not think that
+            // there is unused power from an old measurement.
+            if(zeroPowerIfTooMuchTimeTimer!==null){
+                zeroPowerIfTooMuchTimeTimer.cancel()
+                zeroPowerIfTooMuchTimeTimer=null
+            }
+            zeroPowerIfTooMuchTimeTimer = createTimer(now.plusMinutes(minutesWithoutPowerMeasurementBeforSettingZero))
+            zeroPowerIfTooMuchTimeTimer = null
+                SunnyBoy_Pot_Rebutjada.postUpdate(potRebutjada)
+                SunnyBoy_Pot_Actual.postUpdate(tot_power)
+
+        }else if(error!==null && error.equals("401")){
+            logWarn("SunnyBoy","Obtingut 401 del POST "+rawData+", posant el token a null i forçant refresh del token")
+            token = null
+            SunnyBoy_Token.sendCommand("ToRefresh")
+        }else{
+            logError("SunnyBoy", "No s'ha pogut obtenir les dades: Error: "+error)
+        }
+    }
+    
+end
+
+// per assegurar que a la nit no s'interpreta que hi ha potencia produida o rebutjada
+rule "Assegura nit zero"
+when
+    //Time cron "0/10 * * ? * * *"
+    Time cron "0 0 0,1,2,3,4,5,22,23 ? * * *"
+then
+    SunnyBoy_Pot_Rebutjada.postUpdate(0)
+    SunnyBoy_Pot_Actual.postUpdate(0)
+    SunnyBoy_Pot_Usada.postUpdate(0)
+end

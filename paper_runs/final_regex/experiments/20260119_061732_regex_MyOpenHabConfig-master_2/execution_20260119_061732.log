@@ -1,0 +1,94 @@
+2026-01-19 06:17:32,811 - INFO - Execution started at 2026-01-19 06:17:32.811635
+2026-01-19 06:17:32,812 - INFO - Output directory: shared_data/20260119_061732_regex_MyOpenHabConfig-master_2
+2026-01-19 06:17:32,812 - INFO - Output directory: shared_data/20260119_061732_regex_MyOpenHabConfig-master_2
+2026-01-19 06:17:32,812 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:17:32,813 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:17:32,816 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:35,822 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:38,830 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:41,916 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:17:44,943 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:17:44,944 - INFO - Fetched - 12 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:17:44,944 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:17:44,944 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:17:44,944 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:17:44,944 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:17:44,954 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:17:44,955 - INFO - [WARN] No filter specified. Deleting all 8 rules.
+2026-01-19 06:17:44,961 - INFO -   [DELETED] Rule: elevator_Activate_Pisos_Y_Oficinas_3
+2026-01-19 06:17:44,967 - INFO -   [DELETED] Rule: elevator_NFC_Tag_ID_Search_Add_Delete_4
+2026-01-19 06:17:44,974 - INFO -   [DELETED] Rule: elevator_LED_Controller_Turn_off_5
+2026-01-19 06:17:44,979 - INFO -   [DELETED] Rule: elevator_ON_Startup_Initialize_Floor_Switches_1
+2026-01-19 06:17:44,985 - INFO -   [DELETED] Rule: elevator_Botonera_Contact_B2_6
+2026-01-19 06:17:44,994 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:17:44,999 - INFO -   [DELETED] Rule: elevator_Botonera_Switch_B4_7
+2026-01-19 06:17:45,004 - INFO -   [DELETED] Rule: elevator_Power_Mode_Options_2
+2026-01-19 06:17:45,004 - INFO - Deleted 7 rules, failed 1.
+2026-01-19 06:17:45,004 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:17:45,004 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:17:45,010 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:17:45,011 - INFO - [WARN] No filter specified. Deleting all 12 items.
+2026-01-19 06:17:45,015 - INFO -   [DELETED] Item: B4
+2026-01-19 06:17:45,019 - INFO -   [DELETED] Item: PisoNFC
+2026-01-19 06:17:45,022 - INFO -   [DELETED] Item: SwitchAdapter
+2026-01-19 06:17:45,028 - INFO -   [DELETED] Item: OptionOutputNFC
+2026-01-19 06:17:45,032 - INFO -   [DELETED] Item: LEDColorStr
+2026-01-19 06:17:45,036 - INFO -   [DELETED] Item: OficinaNFC
+2026-01-19 06:17:45,040 - INFO -   [DELETED] Item: NFCTagID
+2026-01-19 06:17:45,045 - INFO -   [DELETED] Item: PowerMode
+2026-01-19 06:17:45,050 - INFO -   [DELETED] Item: PowerStatus
+2026-01-19 06:17:45,053 - INFO -   [DELETED] Item: OptionInputNFC
+2026-01-19 06:17:45,057 - INFO -   [DELETED] Item: results
+2026-01-19 06:17:45,059 - INFO -   [DELETED] Item: B2
+2026-01-19 06:17:45,060 - INFO - Deleted 12 items, failed 0.
+2026-01-19 06:17:45,060 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:17:45,061 - INFO - 
+--- Creating 4 Items ---
+2026-01-19 06:17:45,071 - INFO - [API] Created new item: fabse_phone_shake
+2026-01-19 06:17:45,071 - INFO - [ITEM] Created: fabse_phone_shake (Switch) - Successfully created item
+2026-01-19 06:17:45,075 - INFO - [API] Created new item: Light_2DDiffusor_Links
+2026-01-19 06:17:45,075 - INFO - [ITEM] Created: Light_2DDiffusor_Links (Number) - Successfully created item
+2026-01-19 06:17:45,079 - INFO - [API] Created new item: Light_2DDiffusor_Links_hw
+2026-01-19 06:17:45,083 - INFO - [ITEM] Created: Light_2DDiffusor_Links_hw (Switch) - Successfully created item
+2026-01-19 06:17:45,089 - INFO - [API] Created new item: Scene_General
+2026-01-19 06:17:45,089 - INFO - [ITEM] Created: Scene_General (Number) - Successfully created item
+2026-01-19 06:17:45,090 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:17:45,093 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:17:45,096 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:17:45,097 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:17:45,098 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:17:45,098 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:17:45,099 - INFO - 
+--- Creating 3 Rules ---
+2026-01-19 06:17:45,104 - INFO -   [API] Created new rule: default_set_gpio_to_pwm_on_startup_1
+2026-01-19 06:17:45,105 - INFO - [RULE] Created: default_set_gpio_to_pwm_on_startup_1 (set gpio to pwm on startup) - Successfully created rule
+2026-01-19 06:17:45,112 - INFO -   [API] Created new rule: default_Fabis_Phone_Shake_2
+2026-01-19 06:17:45,113 - INFO - [RULE] Created: default_Fabis_Phone_Shake_2 (Fabis Phone Shake) - Successfully created rule
+2026-01-19 06:17:45,118 - INFO -   [API] Created new rule: default_2D_Diffusor_dimmen_3
+2026-01-19 06:17:45,118 - INFO - [RULE] Created: default_2D_Diffusor_dimmen_3 (2D Diffusor dimmen) - Successfully created rule
+2026-01-19 06:17:45,118 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:17:45,118 - INFO - Execution completed at 2026-01-19 06:17:45.118945
+2026-01-19 06:17:45,119 - INFO - Total duration: 12.31 seconds
+2026-01-19 06:17:45,119 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:17:45,120 - INFO - Items Created: 4
+2026-01-19 06:17:45,120 - INFO - Items Updated: 0
+2026-01-19 06:17:45,120 - INFO - Rules Created: 3
+2026-01-19 06:17:45,120 - INFO - Rules Skipped: 0
+2026-01-19 06:17:45,120 - INFO - Bindings Installed: 0
+2026-01-19 06:17:45,120 - INFO - Bindings Failed: 0
+2026-01-19 06:17:45,121 - INFO - Bindings Not Installable: 1
+2026-01-19 06:17:45,121 - INFO - Errors: 1
+2026-01-19 06:17:45,121 - INFO - Success Rate: 87.50%
+2026-01-19 06:17:45,121 - INFO - 
+All logs saved to: shared_data/20260119_061732_regex_MyOpenHabConfig-master_2
+2026-01-19 06:17:45,122 - INFO - Created completion marker: shared_data/20260119_061732_regex_MyOpenHabConfig-master_2/complete.txt

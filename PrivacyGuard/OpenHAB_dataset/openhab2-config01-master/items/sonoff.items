@@ -1,0 +1,91 @@
+
+Switch   T1_3_109_Switch_1      "Switch-1 [%s]"                            { channel="mqtt:topic:defaultbroker:i_corridor:PowerSwitch1" }
+Switch   T1_3_109_Switch_2      "Switch-2 [%s]"                            { channel="mqtt:topic:defaultbroker:i_corridor:PowerSwitch2" }
+Switch   T1_3_109_Switch_3      "Switch-3 [%s]"                            { channel="mqtt:topic:defaultbroker:i_corridor:PowerSwitch3" }
+Switch   T1_3_109_GetStatus     "Status [%s]"                              { channel="mqtt:topic:defaultbroker:i_corridor:GetStatus" }
+String   T1_3_109_Version       "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:i_corridor:Version" }
+String   T1_3_109_IP            "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:i_corridor:IP" }
+
+Switch   T1_3_108_Switch_1      "Switch-1 [%s]"                            { channel="mqtt:topic:defaultbroker:g_living_room:PowerSwitch1" }
+Switch   T1_3_108_Switch_2      "Switch-2 [%s]"                            { channel="mqtt:topic:defaultbroker:g_living_room:PowerSwitch2" }
+Switch   T1_3_108_Switch_3      "Switch-3 [%s]"                            { channel="mqtt:topic:defaultbroker:g_living_room:PowerSwitch3" }
+Switch   T1_3_108_GetStatus     "Status [%s]"                              { channel="mqtt:topic:defaultbroker:g_living_room:GetStatus" }
+String   T1_3_108_Version       "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:g_living_room:Version" }
+String   T1_3_108_IP            "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:g_living_room:IP" }
+
+Switch   T1_3_106_Switch_1      "Switch-1 [%s]"                            { channel="mqtt:topic:defaultbroker:i_master_bedroom:PowerSwitch1" }
+Switch   T1_3_106_Switch_2      "Switch-2 [%s]"                            { channel="mqtt:topic:defaultbroker:i_master_bedroom:PowerSwitch2" }
+Switch   T1_3_106_Switch_3      "Switch-3 [%s]"                            { channel="mqtt:topic:defaultbroker:i_master_bedroom:PowerSwitch3" }
+Switch   T1_3_106_GetStatus     "Status [%s]"                              { channel="mqtt:topic:defaultbroker:i_master_bedroom:GetStatus" }
+String   T1_3_106_Version       "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:i_master_bedroom:Version" }
+String   T1_3_106_IP            "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:i_master_bedroom:IP" }
+
+Switch   T1_3_107_Switch_1      "Switch-1 [%s]"                            { channel="mqtt:topic:defaultbroker:i_lab:PowerSwitch1" }
+Switch   T1_3_107_Switch_2      "Switch-2 [%s]"                            { channel="mqtt:topic:defaultbroker:i_lab:PowerSwitch2" }
+Switch   T1_3_107_Switch_3      "Switch-3 [%s]"                            { channel="mqtt:topic:defaultbroker:i_lab:PowerSwitch3" }
+Switch   T1_3_107_GetStatus     "Status [%s]"                              { channel="mqtt:topic:defaultbroker:i_lab:GetStatus" }
+String   T1_3_107_Version       "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:i_lab:Version" }
+String   T1_3_107_IP            "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:i_lab:IP" }
+
+Switch   T1_2_105_Switch_1      "Switch-1 [%s]"                            { channel="mqtt:topic:defaultbroker:g_dining_room:PowerSwitch1" }
+Switch   T1_2_105_Switch_2      "Switch-2 [%s]"                            { channel="mqtt:topic:defaultbroker:g_dining_room:PowerSwitch2" }
+Switch   T1_2_105_GetStatus     "Status [%s]"                              { channel="mqtt:topic:defaultbroker:g_dining_room:GetStatus" }
+String   T1_2_105_Version       "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:g_dining_room:Version" }
+String   T1_2_105_IP            "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:g_dining_room:IP" }
+
+Switch   T1_1_104_Switch_1      "Switch [%s]"                              { channel="mqtt:topic:defaultbroker:g_bathroom:PowerSwitch1" }
+Switch   T1_1_104_GetStatus     "Status [%s]"                              { channel="mqtt:topic:defaultbroker:g_bathroom:GetStatus" }
+String   T1_1_104_Version       "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:g_bathroom:Version" }
+String   T1_1_104_IP           "IP: [%s]"                                  { channel="mqtt:topic:defaultbroker:g_bathroom:IP" }
+
+Switch   TH_16_101_Switch       "Switch [%s]"                              { channel="mqtt:topic:defaultbroker:th16_01:PowerSwitch1" }
+String   TH_16_101_Temperature  "Temperature: [%s]"                        { channel="mqtt:topic:defaultbroker:th16_01:Temperature" }
+String   TH_16_101_Humidity     "Humidity: [%s]"                           { channel="mqtt:topic:defaultbroker:th16_01:Humidity" }
+String   TH_16_101_DewPoint     "DewPoint: [%s]"                           { channel="mqtt:topic:defaultbroker:th16_01:DewPoint" }
+Switch   TH_16_101_GetStatus    "Status [%s]"                              { channel="mqtt:topic:defaultbroker:th16_01:GetStatus" }
+String   TH_16_101_Version      "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:th16_01:Version" }
+String   TH_16_101_IP           "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:th16_01:IP" }
+
+Switch   TH_16_113_Switch       "Switch [%s]"                              { channel="mqtt:topic:defaultbroker:th16_02:PowerSwitch1" }
+String   TH_16_113_Temperature  "Temperature: [%s]"                        { channel="mqtt:topic:defaultbroker:th16_02:Temperature" }
+String   TH_16_113_Humidity     "Humidity: [%s]"                           { channel="mqtt:topic:defaultbroker:th16_02:Humidity" }
+String   TH_16_113_DewPoint     "DewPoint: [%s]"                           { channel="mqtt:topic:defaultbroker:th16_02:DewPoint" }
+Switch   TH_16_113_GetStatus    "Status [%s]"                              { channel="mqtt:topic:defaultbroker:th16_02:GetStatus" }
+String   TH_16_113_Version      "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:th16_02:Version" }
+String   TH_16_113_IP           "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:th16_02:IP" }
+
+Switch   Dual__102_Switch_1     "Switch-1 [%s]"                            { channel="mqtt:topic:defaultbroker:dual_01:PowerSwitch1" }
+Switch   Dual__102_Switch_2     "Switch-2 [%s]"                            { channel="mqtt:topic:defaultbroker:dual_01:PowerSwitch2" }
+Switch   Dual__102_GetStatus    "Status [%s]"                              { channel="mqtt:topic:defaultbroker:dual_01:GetStatus" }
+String   Dual__102_Version      "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:dual_01:Version" }
+String   Dual__102_IP           "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:dual_01:IP" }
+
+Switch   SV__119_Switch_1       "Switch-1 [%s]"                            { channel="mqtt:topic:defaultbroker:i_bathroom:PowerSwitch1" }
+Switch   SV__119_Switch_2       "Switch-2 [%s]"                            { channel="mqtt:topic:defaultbroker:i_bathroom:PowerSwitch2" }
+Dimmer   SV__119_Dimmer         "Sink Light [%s]"                          { channel="mqtt:topic:defaultbroker:i_bathroom:SinkLight" }
+String   SV__119_Temperature    "Temperature: [%s]"                        { channel="mqtt:topic:defaultbroker:i_bathroom:Temperature" }
+String   SV__119_Humidity       "Humidity: [%s]"                           { channel="mqtt:topic:defaultbroker:i_bathroom:Humidity" }
+String   SV__119_DewPoint       "DewPoint: [%s]"                           { channel="mqtt:topic:defaultbroker:i_bathroom:DewPoint" }
+Switch   SV__119_GetStatus      "Status [%s]"                              { channel="mqtt:topic:defaultbroker:i_bathroom:GetStatus" }
+String   SV__119_Version        "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:i_bathroom:Version" }
+String   SV__119_IP             "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:i_bathroom:IP" }
+
+Switch   D1__126_Switch_1       "Switch-1 [%s]"                            { channel="mqtt:topic:defaultbroker:big_portable_lamp:PowerSwitch1" }
+Dimmer   D1__126_Dimmer         "Brightness [%s]"                          { channel="mqtt:topic:defaultbroker:big_portable_lamp:Brightness" }
+Switch   D1__126_GetStatus      "Status [%s]"                              { channel="mqtt:topic:defaultbroker:big_portable_lamp:GetStatus" }
+String   D1__126_Version        "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:big_portable_lamp:Version" }
+String   D1__126_IP             "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:big_portable_lamp:IP" }
+
+Switch   WFCS_2_130_Open        "Curtain Open [%s]"                        { channel="mqtt:topic:defaultbroker:g_dining_room_curtain:Open" }
+Switch   WFCS_2_130_Close       "Curtain Close [%s]"                       { channel="mqtt:topic:defaultbroker:g_dining_room_curtain:Close" }
+Switch   WFCS_2_130_Stop        "Curtain Stop [%s]"                        { channel="mqtt:topic:defaultbroker:g_dining_room_curtain:Stop" }
+Switch   WFCS_2_130_GetStatus   "Status [%s]"                              { channel="mqtt:topic:defaultbroker:g_dining_room_curtain:GetStatus" }
+String   WFCS_2_130_Version     "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:g_dining_room_curtain:Version" }
+String   WFCS_2_130_IP          "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:g_dining_room_curtain:IP" }
+
+Switch   T1_3_112_Open          "Curtain Open [%s]"                        { channel="mqtt:topic:defaultbroker:g_sitting_room_curtain:Open" }
+Switch   T1_3_112_Close         "Curtain Close [%s]"                       { channel="mqtt:topic:defaultbroker:g_sitting_room_curtain:Close" }
+Switch   T1_3_112_Stop          "Curtain Stop [%s]"                        { channel="mqtt:topic:defaultbroker:g_sitting_room_curtain:Stop" }
+Switch   T1_3_112_GetStatus     "Status [%s]"                              { channel="mqtt:topic:defaultbroker:g_sitting_room_curtain:GetStatus" }
+String   T1_3_112_Version       "Version: [%s]"                            { channel="mqtt:topic:defaultbroker:g_sitting_room_curtain:Version" }
+String   T1_3_112_IP            "IP: [%s]"                                 { channel="mqtt:topic:defaultbroker:g_sitting_room_curtain:IP" }

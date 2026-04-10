@@ -1,0 +1,68 @@
+SUMMARY
+App Name,OpenHAB_configuration-master_2
+Experiment Mode,gemini
+Execution Folder,20260121_215433_gemini_OpenHAB_configuration-master_2
+Total Expected,32
+Total Created,45
+Correctly Created,28
+Misconfigured,4
+Missing,0
+Extra,13
+Accuracy (%),87.50
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+sLightsHall,Number,Сцены
+TvBedroomSource,Number,
+sLightsAll,Number,Сцены
+NightlightBedroomHue,Dimmer,Тон
+DawnStart,DateTime,Рассвет [%1$tH:%1$tM]
+selHeater,Number,Лимит [%.1f °C]
+sLightsBedroom,Number,Сцены
+SensorHallMotion,Switch,Движение [MAP(motion.map):%s]
+sLightsHallMainHold,Switch,Сцена долгое нажатия
+HeaterState,Switch,Состояние
+sNobodyhome,Switch,Никого нет дома
+TvBedroomTv,Switch,TV
+HeaterStateAck,Switch,
+NightlightBedroomKelvin,Dimmer,Температура
+LightLivingMainDimmer,Dimmer,Диммер [%d]
+DuskEnd,DateTime,Закат к [%1$tH:%1$tM]
+LightHallMainSwitch,Switch,Вкл/Выкл
+NightlightBedroomColor,Color,Цвет
+TempOut,Number,Температура [%.1f °C]
+YandexTraffic,Number,Пробки
+LightHallMainDimmer,Dimmer,Диммер [%d]
+LightBedroomMainDimmer,Dimmer,Диммер [%d]
+NightlightBedroomSaturation,Dimmer,Насыщенность
+NightlightBedroomBrightness,Dimmer,Яркость
+Illuminance,Number,Освещенность [%d лк]
+TvBedroomHdmi,Switch,HDMI
+HeaterTemp,Number,Лимит
+sLightsLiving,Number,Сцены
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+LightHallMainLevel,Dimmer,Number,Type mismatch
+sLights,Group,Number,Type mismatch
+LightLivingMainLevel,Dimmer,Number,Type mismatch
+LightBedroomMainLevel,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gLightsAll,Switch,Created
+iPhone1Battery,Number,Created
+gButtons,Group,Created
+iPhone1Accuracy,Number,Created
+vNightlightBedroomBrightness,Number,Created
+vNightlightBedroomHue,Number,Created
+iPhone1Raw,String,Created
+iPhone1Longitude,Number,Created
+gOutletsAll,Switch,Created
+vNightlightBedroomSaturation,Number,Created
+iPhone1Latitude,Number,Created
+vNightlightBedroomKelvin,Number,Created
+LightBedroomMain,Dimmer,Created

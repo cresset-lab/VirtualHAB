@@ -1,0 +1,29 @@
+import org.openhab.core.library.types.DecimalType
+import org.openhab.model.script.actions.Timer
+
+rule "Initialize virtual Thermostats"
+when
+	System started
+then
+	logInfo("thermostats", "Updating virtual thermostats");
+
+end
+
+
+rule "Thermostats: No ones there anymore"
+when
+	Item memberCount changed to 0
+then
+	logInfo("thermostats", "Cool down space to 17.0")
+	sendCommand(wr_heater, OFF);
+
+	sendCommand(th_lounge_wleft, 17)
+	sendCommand(th_lounge_wmid, 17)
+	sendCommand(th_lounge_wright, 17)
+
+	sendCommand(th_hackcenter_wleft, 17)
+	sendCommand(th_hackcenter_chimney, 17)
+	sendCommand(th_hackcenter_wright, 17)
+
+	sendCommand(th_workshop_w, 17)
+end

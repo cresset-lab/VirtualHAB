@@ -1,0 +1,237 @@
+2026-01-19 06:46:10,674 - INFO - Execution started at 2026-01-19 06:46:10.674743
+2026-01-19 06:46:10,675 - INFO - Output directory: shared_data/20260119_064610_regex_openhab-config-master_5
+2026-01-19 06:46:10,675 - INFO - Output directory: shared_data/20260119_064610_regex_openhab-config-master_5
+2026-01-19 06:46:10,675 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:46:10,675 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:46:10,677 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:46:13,679 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:46:16,696 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:46:19,775 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:46:22,819 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:46:25,861 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:46:25,861 - INFO - Fetched - 28 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:46:25,862 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:46:25,862 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:46:25,862 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:46:25,862 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:46:25,870 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:46:25,870 - INFO - [WARN] No filter specified. Deleting all 13 rules.
+2026-01-19 06:46:25,875 - INFO -   [DELETED] Rule: flukso_Gas_conversion_2
+2026-01-19 06:46:25,881 - INFO -   [DELETED] Rule: flukso_Records_last_Gas_update_time_6
+2026-01-19 06:46:25,889 - INFO -   [DELETED] Rule: sensor_Records_last_bat02_sensor_update_time_2
+2026-01-19 06:46:25,894 - INFO -   [DELETED] Rule: flukso_Water_conversion_3
+2026-01-19 06:46:25,898 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:46:25,903 - INFO -   [DELETED] Rule: sensor_Records_last_bat01_sensor_update_time_1
+2026-01-19 06:46:25,910 - INFO -   [DELETED] Rule: flukso_Cost_conversion_4
+2026-01-19 06:46:25,914 - INFO -   [DELETED] Rule: flukso_Records_last_Water_update_time_7
+2026-01-19 06:46:25,919 - INFO -   [DELETED] Rule: sensor_Records_last_CO2_sensor_update_time_5
+2026-01-19 06:46:25,926 - INFO -   [DELETED] Rule: flukso_Records_last_Elec_update_time_5
+2026-01-19 06:46:25,929 - INFO -   [DELETED] Rule: flukso_Electricity_conversion_1
+2026-01-19 06:46:25,933 - INFO -   [DELETED] Rule: sensor_Records_last_bat04_sensor_update_time_3
+2026-01-19 06:46:25,936 - INFO -   [DELETED] Rule: sensor_Records_last_hall01_sensor_update_time_4
+2026-01-19 06:46:25,936 - INFO - Deleted 12 rules, failed 1.
+2026-01-19 06:46:25,936 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:46:25,936 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:46:25,943 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:46:25,943 - INFO - [WARN] No filter specified. Deleting all 28 items.
+2026-01-19 06:46:25,948 - INFO -   [DELETED] Item: Flukso_Elec_Total
+2026-01-19 06:46:25,951 - INFO -   [DELETED] Item: S_Bat04_LastUpdate
+2026-01-19 06:46:25,953 - INFO -   [DELETED] Item: S_Bat01_LastUpdate
+2026-01-19 06:46:25,955 - INFO -   [DELETED] Item: Elec_Cost_Today
+2026-01-19 06:46:25,958 - INFO -   [DELETED] Item: S_Hall01_LastUpdate
+2026-01-19 06:46:25,960 - INFO -   [DELETED] Item: Flukso_Elec
+2026-01-19 06:46:25,962 - INFO -   [DELETED] Item: Flukso_Gas_LastUpdate
+2026-01-19 06:46:25,965 - INFO -   [DELETED] Item: Gas_Today
+2026-01-19 06:46:25,967 - INFO -   [DELETED] Item: Gas_Cost_Today
+2026-01-19 06:46:25,970 - INFO -   [DELETED] Item: Flukso_Elec_LastUpdate
+2026-01-19 06:46:25,972 - INFO -   [DELETED] Item: Water_Cost_Today
+2026-01-19 06:46:25,975 - INFO -   [DELETED] Item: Flukso_Water_Minute
+2026-01-19 06:46:25,977 - INFO -   [DELETED] Item: Flukso_Water_LastUpdate
+2026-01-19 06:46:25,979 - INFO -   [DELETED] Item: Flukso_Gas_Minute
+2026-01-19 06:46:25,982 - INFO -   [DELETED] Item: Elec_Today
+2026-01-19 06:46:25,985 - INFO -   [DELETED] Item: S_CO2_LastUpdate
+2026-01-19 06:46:25,987 - INFO -   [DELETED] Item: Cost_Today
+2026-01-19 06:46:25,990 - INFO -   [DELETED] Item: S_Bat02_LastUpdate
+2026-01-19 06:46:25,992 - INFO -   [DELETED] Item: Flukso_Gas_Total
+2026-01-19 06:46:25,994 - INFO -   [DELETED] Item: Water_Today
+2026-01-19 06:46:25,996 - INFO -   [DELETED] Item: CO2
+2026-01-19 06:46:25,998 - INFO -   [DELETED] Item: Flukso_Water
+2026-01-19 06:46:26,000 - INFO -   [DELETED] Item: Flukso_Gas
+2026-01-19 06:46:26,002 - INFO -   [DELETED] Item: Flukso_Water_Total
+2026-01-19 06:46:26,004 - INFO -   [DELETED] Item: S_Bat01
+2026-01-19 06:46:26,006 - INFO -   [DELETED] Item: S_Bat02
+2026-01-19 06:46:26,008 - INFO -   [DELETED] Item: S_Bat04
+2026-01-19 06:46:26,009 - INFO -   [DELETED] Item: S_Hall01
+2026-01-19 06:46:26,009 - INFO - Deleted 28 items, failed 0.
+2026-01-19 06:46:26,010 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:46:26,013 - INFO - 
+--- Creating 43 Items ---
+2026-01-19 06:46:26,019 - INFO - [API] Created new item: loungeOnkyoVolume
+2026-01-19 06:46:26,020 - INFO - [ITEM] Created: loungeOnkyoVolume (Switch) - Successfully created item
+2026-01-19 06:46:26,022 - INFO - [API] Created new item: wr_alarm
+2026-01-19 06:46:26,022 - INFO - [ITEM] Created: wr_alarm (Switch) - Successfully created item
+2026-01-19 06:46:26,024 - INFO - [API] Created new item: th_hackcenter_chimney
+2026-01-19 06:46:26,025 - INFO - [ITEM] Created: th_hackcenter_chimney (Switch) - Successfully created item
+2026-01-19 06:46:26,027 - INFO - [API] Created new item: doorLock
+2026-01-19 06:46:26,027 - INFO - [ITEM] Created: doorLock (Number) - Successfully created item
+2026-01-19 06:46:26,029 - INFO - [API] Created new item: th_lounge_wmid
+2026-01-19 06:46:26,030 - INFO - [ITEM] Created: th_lounge_wmid (Switch) - Successfully created item
+2026-01-19 06:46:26,032 - INFO - [API] Created new item: wr_exit_white
+2026-01-19 06:46:26,032 - INFO - [ITEM] Created: wr_exit_white (Switch) - Successfully created item
+2026-01-19 06:46:26,034 - INFO - [API] Created new item: memberNames
+2026-01-19 06:46:26,034 - INFO - [ITEM] Created: memberNames (Number) - Successfully created item
+2026-01-19 06:46:26,037 - INFO - [API] Created new item: Tablets
+2026-01-19 06:46:26,037 - INFO - [ITEM] Created: Tablets (Switch) - Successfully created item
+2026-01-19 06:46:26,039 - INFO - [API] Created new item: outgoingAlarmMessage
+2026-01-19 06:46:26,039 - INFO - [ITEM] Created: outgoingAlarmMessage (String) - Successfully created item
+2026-01-19 06:46:26,041 - INFO - [API] Created new item: lastCleanupAlarm
+2026-01-19 06:46:26,042 - INFO - [ITEM] Created: lastCleanupAlarm (Number) - Successfully created item
+2026-01-19 06:46:26,044 - INFO - [API] Created new item: th_hackcenter_wright
+2026-01-19 06:46:26,044 - INFO - [ITEM] Created: th_hackcenter_wright (Switch) - Successfully created item
+2026-01-19 06:46:26,046 - INFO - [API] Created new item: backdoorLock
+2026-01-19 06:46:26,046 - INFO - [ITEM] Created: backdoorLock (Number) - Successfully created item
+2026-01-19 06:46:26,048 - INFO - [API] Created new item: wr_heater
+2026-01-19 06:46:26,048 - INFO - [ITEM] Created: wr_heater (Switch) - Successfully created item
+2026-01-19 06:46:26,050 - INFO - [API] Created new item: th_lounge_wright
+2026-01-19 06:46:26,051 - INFO - [ITEM] Created: th_lounge_wright (Switch) - Successfully created item
+2026-01-19 06:46:26,052 - INFO - [API] Created new item: th_workshop_w
+2026-01-19 06:46:26,053 - INFO - [ITEM] Created: th_workshop_w (Switch) - Successfully created item
+2026-01-19 06:46:26,054 - INFO - [API] Created new item: cleanupAlarm
+2026-01-19 06:46:26,055 - INFO - [ITEM] Created: cleanupAlarm (Number) - Successfully created item
+2026-01-19 06:46:26,057 - INFO - [API] Created new item: Schild
+2026-01-19 06:46:26,057 - INFO - [ITEM] Created: Schild (Number) - Successfully created item
+2026-01-19 06:46:26,059 - INFO - [API] Created new item: pc_kitchen_light
+2026-01-19 06:46:26,059 - INFO - [ITEM] Created: pc_kitchen_light (Number) - Successfully created item
+2026-01-19 06:46:26,061 - INFO - [API] Created new item: Sunset_Time
+2026-01-19 06:46:26,062 - INFO - [ITEM] Created: Sunset_Time (DateTime) - Successfully created item
+2026-01-19 06:46:26,064 - INFO - [API] Created new item: groupMember
+2026-01-19 06:46:26,064 - INFO - [ITEM] Created: groupMember (Switch) - Successfully created item
+2026-01-19 06:46:26,066 - INFO - [API] Created new item: window
+2026-01-19 06:46:26,066 - INFO - [ITEM] Created: window (Switch) - Successfully created item
+2026-01-19 06:46:26,068 - INFO - [API] Created new item: WindowBlindShutdownEvent
+2026-01-19 06:46:26,069 - INFO - [ITEM] Created: WindowBlindShutdownEvent (Switch) - Successfully created item
+2026-01-19 06:46:26,070 - INFO - [API] Created new item: wr_exit_red
+2026-01-19 06:46:26,071 - INFO - [ITEM] Created: wr_exit_red (Switch) - Successfully created item
+2026-01-19 06:46:26,072 - INFO - [API] Created new item: doorButton
+2026-01-19 06:46:26,073 - INFO - [ITEM] Created: doorButton (Switch) - Successfully created item
+2026-01-19 06:46:26,075 - INFO - [API] Created new item: th_lounge_wleft
+2026-01-19 06:46:26,075 - INFO - [ITEM] Created: th_lounge_wleft (Switch) - Successfully created item
+2026-01-19 06:46:26,077 - INFO - [API] Created new item: doorBell
+2026-01-19 06:46:26,077 - INFO - [ITEM] Created: doorBell (Switch) - Successfully created item
+2026-01-19 06:46:26,079 - INFO - [API] Created new item: Shutdown
+2026-01-19 06:46:26,079 - INFO - [ITEM] Created: Shutdown (Switch) - Successfully created item
+2026-01-19 06:46:26,081 - INFO - [API] Created new item: cleanupAlarmEnable
+2026-01-19 06:46:26,081 - INFO - [ITEM] Created: cleanupAlarmEnable (Number) - Successfully created item
+2026-01-19 06:46:26,083 - INFO - [API] Created new item: pc_storage_light
+2026-01-19 06:46:26,084 - INFO - [ITEM] Created: pc_storage_light (Number) - Successfully created item
+2026-01-19 06:46:26,085 - INFO - [API] Created new item: pc_entry_light
+2026-01-19 06:46:26,086 - INFO - [ITEM] Created: pc_entry_light (Switch) - Successfully created item
+2026-01-19 06:46:26,088 - INFO - [API] Created new item: memberCount
+2026-01-19 06:46:26,088 - INFO - [ITEM] Created: memberCount (Number) - Successfully created item
+2026-01-19 06:46:26,090 - INFO - [API] Created new item: windowBlind
+2026-01-19 06:46:26,090 - INFO - [ITEM] Created: windowBlind (Switch) - Successfully created item
+2026-01-19 06:46:26,092 - INFO - [API] Created new item: th_hackcenter_wleft
+2026-01-19 06:46:26,092 - INFO - [ITEM] Created: th_hackcenter_wleft (Switch) - Successfully created item
+2026-01-19 06:46:26,094 - INFO - [API] Created new item: alarmMessage
+2026-01-19 06:46:26,094 - INFO - [ITEM] Created: alarmMessage (Switch) - Successfully created item
+2026-01-19 06:46:26,096 - INFO - [API] Created new item: doorFrame
+2026-01-19 06:46:26,097 - INFO - [ITEM] Created: doorFrame (Number) - Successfully created item
+2026-01-19 06:46:26,099 - INFO - [API] Created new item: loungeOnkyoPower
+2026-01-19 06:46:26,099 - INFO - [ITEM] Created: loungeOnkyoPower (Number) - Successfully created item
+2026-01-19 06:46:26,102 - INFO - [API] Created new item: fs_subwoofer
+2026-01-19 06:46:26,102 - INFO - [ITEM] Created: fs_subwoofer (Switch) - Successfully created item
+2026-01-19 06:46:26,104 - INFO - [API] Created new item: ShutdownHackcenter
+2026-01-19 06:46:26,105 - INFO - [ITEM] Created: ShutdownHackcenter (Switch) - Successfully created item
+2026-01-19 06:46:26,108 - INFO - [API] Created new item: pc_oven
+2026-01-19 06:46:26,108 - INFO - [ITEM] Created: pc_oven (Switch) - Successfully created item
+2026-01-19 06:46:26,111 - INFO - [API] Created new item: fs_beamer
+2026-01-19 06:46:26,111 - INFO - [ITEM] Created: fs_beamer (Number) - Successfully created item
+2026-01-19 06:46:26,114 - INFO - [API] Created new item: Boot
+2026-01-19 06:46:26,114 - INFO - [ITEM] Created: Boot (Switch) - Successfully created item
+2026-01-19 06:46:26,116 - INFO - [API] Created new item: Door
+2026-01-19 06:46:26,116 - INFO - [ITEM] Created: Door (Contact) - Successfully created item
+2026-01-19 06:46:26,118 - INFO - [API] Created new item: pizzaAlarm
+2026-01-19 06:46:26,118 - INFO - [ITEM] Created: pizzaAlarm (Switch) - Successfully created item
+2026-01-19 06:46:26,118 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:46:26,119 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:46:26,119 - INFO -   - mail: Mail actions (sendMail) (in 3 file(s))
+2026-01-19 06:46:26,119 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:46:26,125 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-19 06:46:26,125 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-19 06:46:26,125 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-19 06:46:26,128 - INFO - 
+--- Creating 24 Rules ---
+2026-01-19 06:46:26,134 - INFO -   [API] Created new rule: onkyo_Sync_Subwoofer_to_onkyo_power_state_1
+2026-01-19 06:46:26,134 - INFO - [RULE] Created: onkyo_Sync_Subwoofer_to_onkyo_power_state_1 (Sync Subwoofer to onkyo power state) - Successfully created rule
+2026-01-19 06:46:26,137 - INFO -   [API] Created new rule: member_Someone_is_here_1
+2026-01-19 06:46:26,137 - INFO - [RULE] Created: member_Someone_is_here_1 (Someone is here) - Successfully created rule
+2026-01-19 06:46:26,140 - INFO -   [API] Created new rule: member_No_one_is_there_anymore_2
+2026-01-19 06:46:26,140 - INFO - [RULE] Created: member_No_one_is_there_anymore_2 (No one is there anymore) - Successfully created rule
+2026-01-19 06:46:26,142 - INFO -   [API] Created new rule: misc_Alarm_message_appeared_1
+2026-01-19 06:46:26,143 - INFO - [RULE] Created: misc_Alarm_message_appeared_1 (Alarm message appeared) - Successfully created rule
+2026-01-19 06:46:26,145 - INFO -   [API] Created new rule: misc_PizzaAlarm_triggered_2
+2026-01-19 06:46:26,146 - INFO - [RULE] Created: misc_PizzaAlarm_triggered_2 (Pizza-Alarm triggered) - Successfully created rule
+2026-01-19 06:46:26,148 - INFO -   [API] Created new rule: misc_Storage_room_off_when_kitchen_light_off_3
+2026-01-19 06:46:26,149 - INFO - [RULE] Created: misc_Storage_room_off_when_kitchen_light_off_3 (Storage room off when kitchen light off) - Successfully created rule
+2026-01-19 06:46:26,152 - INFO -   [API] Created new rule: misc_Shutdown_pressed_4
+2026-01-19 06:46:26,153 - INFO - [RULE] Created: misc_Shutdown_pressed_4 (Shutdown pressed) - Successfully created rule
+2026-01-19 06:46:26,156 - INFO -   [API] Created new rule: misc_Shutdown_Hackcenter_pressed_5
+2026-01-19 06:46:26,156 - INFO - [RULE] Created: misc_Shutdown_Hackcenter_pressed_5 (Shutdown Hackcenter pressed) - Successfully created rule
+2026-01-19 06:46:26,159 - INFO -   [API] Created new rule: misc_Shutdown_window_blinds_if_its_dark_outside_6
+2026-01-19 06:46:26,159 - INFO - [RULE] Created: misc_Shutdown_window_blinds_if_its_dark_outside_6 (Shutdown window blinds if its dark outside) - Successfully created rule
+2026-01-19 06:46:26,163 - INFO -   [API] Created new rule: cleanup_Cleanup_Alarm_begins_1
+2026-01-19 06:46:26,163 - INFO - [RULE] Created: cleanup_Cleanup_Alarm_begins_1 (Cleanup Alarm begins) - Successfully created rule
+2026-01-19 06:46:26,167 - INFO -   [API] Created new rule: cleanup_Cleanup_Alarm_ends_2
+2026-01-19 06:46:26,167 - INFO - [RULE] Created: cleanup_Cleanup_Alarm_ends_2 (Cleanup Alarm ends) - Successfully created rule
+2026-01-19 06:46:26,170 - INFO -   [API] Created new rule: cleanup_Cleanup_Alarm_manual_override_3
+2026-01-19 06:46:26,171 - INFO - [RULE] Created: cleanup_Cleanup_Alarm_manual_override_3 (Cleanup Alarm manual override) - Successfully created rule
+2026-01-19 06:46:26,173 - INFO -   [API] Created new rule: cleanup_Check_for_cleanup_alarm_4
+2026-01-19 06:46:26,174 - INFO - [RULE] Created: cleanup_Check_for_cleanup_alarm_4 (Check for cleanup alarm) - Successfully created rule
+2026-01-19 06:46:26,176 - INFO -   [API] Created new rule: thermostats_Initialize_virtual_Thermostats_1
+2026-01-19 06:46:26,176 - INFO - [RULE] Created: thermostats_Initialize_virtual_Thermostats_1 (Initialize virtual Thermostats) - Successfully created rule
+2026-01-19 06:46:26,179 - INFO -   [API] Created new rule: thermostats_Thermostats_No_ones_there_anymore_2
+2026-01-19 06:46:26,179 - INFO - [RULE] Created: thermostats_Thermostats_No_ones_there_anymore_2 (Thermostats: No ones there anymore) - Successfully created rule
+2026-01-19 06:46:26,181 - INFO -   [API] Created new rule: schild_Switch_Schild_on_1
+2026-01-19 06:46:26,182 - INFO - [RULE] Created: schild_Switch_Schild_on_1 (Switch Schild on) - Successfully created rule
+2026-01-19 06:46:26,184 - INFO -   [API] Created new rule: schild_Switch_Schild_off_2
+2026-01-19 06:46:26,188 - INFO - [RULE] Created: schild_Switch_Schild_off_2 (Switch Schild off) - Successfully created rule
+2026-01-19 06:46:26,192 - INFO -   [API] Created new rule: schild_Check_for_Sunset_to_switch_schild_on_3
+2026-01-19 06:46:26,193 - INFO - [RULE] Created: schild_Check_for_Sunset_to_switch_schild_on_3 (Check for Sunset to switch schild on) - Successfully created rule
+2026-01-19 06:46:26,195 - INFO -   [API] Created new rule: door_Doorbutton_pressed_1
+2026-01-19 06:46:26,196 - INFO - [RULE] Created: door_Doorbutton_pressed_1 (Doorbutton pressed) - Successfully created rule
+2026-01-19 06:46:26,199 - INFO -   [API] Created new rule: door_Door_frame_opens_2
+2026-01-19 06:46:26,199 - INFO - [RULE] Created: door_Door_frame_opens_2 (Door frame opens) - Successfully created rule
+2026-01-19 06:46:26,202 - INFO -   [API] Created new rule: door_Door_frame_closes_3
+2026-01-19 06:46:26,202 - INFO - [RULE] Created: door_Door_frame_closes_3 (Door frame closes) - Successfully created rule
+2026-01-19 06:46:26,204 - INFO -   [API] Created new rule: door_Door_unlocked_4
+2026-01-19 06:46:26,205 - INFO - [RULE] Created: door_Door_unlocked_4 (Door unlocked) - Successfully created rule
+2026-01-19 06:46:26,207 - INFO -   [API] Created new rule: door_Door_locked_5
+2026-01-19 06:46:26,207 - INFO - [RULE] Created: door_Door_locked_5 (Door locked) - Successfully created rule
+2026-01-19 06:46:26,209 - INFO -   [API] Created new rule: door_Doorbell_pressed_6
+2026-01-19 06:46:26,209 - INFO - [RULE] Created: door_Doorbell_pressed_6 (Doorbell pressed) - Successfully created rule
+2026-01-19 06:46:26,209 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:46:26,209 - INFO - Execution completed at 2026-01-19 06:46:26.209840
+2026-01-19 06:46:26,209 - INFO - Total duration: 15.54 seconds
+2026-01-19 06:46:26,210 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:46:26,210 - INFO - Items Created: 43
+2026-01-19 06:46:26,210 - INFO - Items Updated: 0
+2026-01-19 06:46:26,210 - INFO - Rules Created: 24
+2026-01-19 06:46:26,210 - INFO - Rules Skipped: 0
+2026-01-19 06:46:26,210 - INFO - Bindings Installed: 1
+2026-01-19 06:46:26,210 - INFO - Bindings Failed: 0
+2026-01-19 06:46:26,210 - INFO - Bindings Not Installable: 0
+2026-01-19 06:46:26,210 - INFO - Errors: 1
+2026-01-19 06:46:26,210 - INFO - Success Rate: 98.53%
+2026-01-19 06:46:26,210 - INFO - 
+All logs saved to: shared_data/20260119_064610_regex_openhab-config-master_5
+2026-01-19 06:46:26,211 - INFO - Created completion marker: shared_data/20260119_064610_regex_openhab-config-master_5/complete.txt

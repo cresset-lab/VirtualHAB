@@ -1,0 +1,194 @@
+2026-01-19 06:47:02,109 - INFO - Execution started at 2026-01-19 06:47:02.109694
+2026-01-19 06:47:02,109 - INFO - Output directory: shared_data/20260119_064702_regex_openhab-config-master_7
+2026-01-19 06:47:02,109 - INFO - Output directory: shared_data/20260119_064702_regex_openhab-config-master_7
+2026-01-19 06:47:02,110 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:47:02,110 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:47:02,113 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:47:05,128 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:47:08,158 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:47:11,268 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:47:14,321 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:47:17,359 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:47:17,359 - INFO - Fetched - 5 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:47:17,360 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:47:17,360 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:47:17,360 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:47:17,360 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:47:17,370 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:47:17,370 - INFO - [WARN] No filter specified. Deleting all 3 rules.
+2026-01-19 06:47:17,376 - INFO -   [DELETED] Rule: calculate-solor-income_calculate_based_on_the_current_daily_power_how_much_we_earned_in_solar_energy_today_1
+2026-01-19 06:47:17,382 - INFO -   [DELETED] Rule: test_balblabal_1
+2026-01-19 06:47:17,390 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:47:17,390 - INFO - Deleted 2 rules, failed 1.
+2026-01-19 06:47:17,390 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:47:17,391 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:47:17,397 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:47:17,397 - INFO - [WARN] No filter specified. Deleting all 5 items.
+2026-01-19 06:47:17,406 - INFO -   [DELETED] Item: Sonos_Kitchen_PlayUri
+2026-01-19 06:47:17,411 - INFO -   [DELETED] Item: Sonos_Kitchen_TTS
+2026-01-19 06:47:17,415 - INFO -   [DELETED] Item: Solar_Daily_Energy
+2026-01-19 06:47:17,418 - INFO -   [DELETED] Item: Solar_Daily_Income
+2026-01-19 06:47:17,422 - INFO -   [DELETED] Item: Door
+2026-01-19 06:47:17,422 - INFO - Deleted 5 items, failed 0.
+2026-01-19 06:47:17,422 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:47:17,437 - INFO - 
+--- Creating 38 Items ---
+2026-01-19 06:47:17,450 - INFO - [API] Created new item: BlurayStateMacro
+2026-01-19 06:47:17,452 - INFO - [ITEM] Created: BlurayStateMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,456 - INFO - [API] Created new item: WiiStateMacro
+2026-01-19 06:47:17,457 - INFO - [ITEM] Created: WiiStateMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,461 - INFO - [API] Created new item: AV_Batcomputer_IP_WoL
+2026-01-19 06:47:17,464 - INFO - [ITEM] Created: AV_Batcomputer_IP_WoL (Switch) - Successfully created item
+2026-01-19 06:47:17,468 - INFO - [API] Created new item: DirecTVStateMacro
+2026-01-19 06:47:17,468 - INFO - [ITEM] Created: DirecTVStateMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,472 - INFO - [API] Created new item: AV_TV_IP_InputTV
+2026-01-19 06:47:17,473 - INFO - [ITEM] Created: AV_TV_IP_InputTV (Switch) - Successfully created item
+2026-01-19 06:47:17,477 - INFO - [API] Created new item: HTPCStateMacro
+2026-01-19 06:47:17,478 - INFO - [ITEM] Created: HTPCStateMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,482 - INFO - [API] Created new item: BatcomputerStateMacro
+2026-01-19 06:47:17,484 - INFO - [ITEM] Created: BatcomputerStateMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,489 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputMediaPlayer
+2026-01-19 06:47:17,490 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputMediaPlayer (Switch) - Successfully created item
+2026-01-19 06:47:17,494 - INFO - [API] Created new item: WiiUPowerMacro
+2026-01-19 06:47:17,499 - INFO - [ITEM] Created: WiiUPowerMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,504 - INFO - [API] Created new item: OTATVStateMacro
+2026-01-19 06:47:17,505 - INFO - [ITEM] Created: OTATVStateMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,511 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputTV
+2026-01-19 06:47:17,512 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputTV (Switch) - Successfully created item
+2026-01-19 06:47:17,516 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputDVD
+2026-01-19 06:47:17,518 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputDVD (Switch) - Successfully created item
+2026-01-19 06:47:17,524 - INFO - [API] Created new item: AV_DirecTV_IR_Power
+2026-01-19 06:47:17,525 - INFO - [ITEM] Created: AV_DirecTV_IR_Power (Number) - Successfully created item
+2026-01-19 06:47:17,530 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputCBLSAT
+2026-01-19 06:47:17,530 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputCBLSAT (Switch) - Successfully created item
+2026-01-19 06:47:17,534 - INFO - [API] Created new item: AV_Denon3300_IP_Power
+2026-01-19 06:47:17,534 - INFO - [ITEM] Created: AV_Denon3300_IP_Power (Number) - Successfully created item
+2026-01-19 06:47:17,542 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputBluray
+2026-01-19 06:47:17,544 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputBluray (Switch) - Successfully created item
+2026-01-19 06:47:17,547 - INFO - [API] Created new item: ExecTest2
+2026-01-19 06:47:17,548 - INFO - [ITEM] Created: ExecTest2 (Switch) - Successfully created item
+2026-01-19 06:47:17,551 - INFO - [API] Created new item: ExecTest
+2026-01-19 06:47:17,552 - INFO - [ITEM] Created: ExecTest (Switch) - Successfully created item
+2026-01-19 06:47:17,558 - INFO - [API] Created new item: PS4PowerMacro
+2026-01-19 06:47:17,560 - INFO - [ITEM] Created: PS4PowerMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,563 - INFO - [API] Created new item: DirecTVPowerMacro
+2026-01-19 06:47:17,565 - INFO - [ITEM] Created: DirecTVPowerMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,568 - INFO - [API] Created new item: AV_Denon3300_IP_MainPower
+2026-01-19 06:47:17,569 - INFO - [ITEM] Created: AV_Denon3300_IP_MainPower (Switch) - Successfully created item
+2026-01-19 06:47:17,573 - INFO - [API] Created new item: OTATVPowerMacro
+2026-01-19 06:47:17,574 - INFO - [ITEM] Created: OTATVPowerMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,578 - INFO - [API] Created new item: AV_HELPeR_IP_WoL
+2026-01-19 06:47:17,578 - INFO - [ITEM] Created: AV_HELPeR_IP_WoL (Switch) - Successfully created item
+2026-01-19 06:47:17,582 - INFO - [API] Created new item: AV_Denon3300_IP_AudioDirect
+2026-01-19 06:47:17,582 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioDirect (Switch) - Successfully created item
+2026-01-19 06:47:17,587 - INFO - [API] Created new item: PS4StateMacro
+2026-01-19 06:47:17,588 - INFO - [ITEM] Created: PS4StateMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,591 - INFO - [API] Created new item: AV_TV_IP_Power
+2026-01-19 06:47:17,592 - INFO - [ITEM] Created: AV_TV_IP_Power (Number) - Successfully created item
+2026-01-19 06:47:17,597 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputGame
+2026-01-19 06:47:17,598 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputGame (Switch) - Successfully created item
+2026-01-19 06:47:17,604 - INFO - [API] Created new item: AV_Bluray_IR_Power
+2026-01-19 06:47:17,607 - INFO - [ITEM] Created: AV_Bluray_IR_Power (Number) - Successfully created item
+2026-01-19 06:47:17,611 - INFO - [API] Created new item: AllPowerOffMacro
+2026-01-19 06:47:17,611 - INFO - [ITEM] Created: AllPowerOffMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,615 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputAUX2
+2026-01-19 06:47:17,616 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputAUX2 (Switch) - Successfully created item
+2026-01-19 06:47:17,621 - INFO - [API] Created new item: AV_Denon3300_IP_AudioMusic
+2026-01-19 06:47:17,622 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioMusic (Switch) - Successfully created item
+2026-01-19 06:47:17,627 - INFO - [API] Created new item: BlurayPowerMacro
+2026-01-19 06:47:17,627 - INFO - [ITEM] Created: BlurayPowerMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,631 - INFO - [API] Created new item: AV_Denon3300_IP_AudioMovie
+2026-01-19 06:47:17,632 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioMovie (Switch) - Successfully created item
+2026-01-19 06:47:17,636 - INFO - [API] Created new item: HTPCPowerMacro
+2026-01-19 06:47:17,637 - INFO - [ITEM] Created: HTPCPowerMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,641 - INFO - [API] Created new item: WiiPowerMacro
+2026-01-19 06:47:17,643 - INFO - [ITEM] Created: WiiPowerMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,646 - INFO - [API] Created new item: BatcomputerPowerMacro
+2026-01-19 06:47:17,647 - INFO - [ITEM] Created: BatcomputerPowerMacro (Switch) - Successfully created item
+2026-01-19 06:47:17,650 - INFO - [API] Created new item: AV_TV_IP_InputHDMI4
+2026-01-19 06:47:17,651 - INFO - [ITEM] Created: AV_TV_IP_InputHDMI4 (Switch) - Successfully created item
+2026-01-19 06:47:17,654 - INFO - [API] Created new item: AV_Denon3300_IP_AudioGame
+2026-01-19 06:47:17,656 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioGame (Switch) - Successfully created item
+2026-01-19 06:47:17,656 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:47:17,660 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:47:17,660 - INFO -   - exec: Exec actions (executeCommandLine) (in 2 file(s))
+2026-01-19 06:47:17,660 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:47:17,663 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:47:17,663 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:47:17,669 - INFO - 
+--- Creating 25 Rules ---
+2026-01-19 06:47:17,676 - INFO -   [API] Created new rule: HTPCPowerMacro_HTPC_Power_Macro_ON_1
+2026-01-19 06:47:17,676 - INFO - [RULE] Created: HTPCPowerMacro_HTPC_Power_Macro_ON_1 (HTPC Power Macro ON) - Successfully created rule
+2026-01-19 06:47:17,681 - INFO -   [API] Created new rule: HTPCPowerMacro_HTPC_Power_Macro_OFF_2
+2026-01-19 06:47:17,685 - INFO - [RULE] Created: HTPCPowerMacro_HTPC_Power_Macro_OFF_2 (HTPC Power Macro OFF) - Successfully created rule
+2026-01-19 06:47:17,689 - INFO -   [API] Created new rule: WiiStateMacro_Wii_State_Macro_1
+2026-01-19 06:47:17,689 - INFO - [RULE] Created: WiiStateMacro_Wii_State_Macro_1 (Wii State Macro) - Successfully created rule
+2026-01-19 06:47:17,694 - INFO -   [API] Created new rule: BatcomputerPowerMacro_Batcomputer_Power_Macro_ON_1
+2026-01-19 06:47:17,694 - INFO - [RULE] Created: BatcomputerPowerMacro_Batcomputer_Power_Macro_ON_1 (Batcomputer Power Macro ON) - Successfully created rule
+2026-01-19 06:47:17,699 - INFO -   [API] Created new rule: BatcomputerPowerMacro_Batcomputer_Power_Macro_OFF_2
+2026-01-19 06:47:17,700 - INFO - [RULE] Created: BatcomputerPowerMacro_Batcomputer_Power_Macro_OFF_2 (Batcomputer Power Macro OFF) - Successfully created rule
+2026-01-19 06:47:17,703 - INFO -   [API] Created new rule: AllPowerOffMacro_All_Power_OFF_Macro_ON_1
+2026-01-19 06:47:17,704 - INFO - [RULE] Created: AllPowerOffMacro_All_Power_OFF_Macro_ON_1 (All Power OFF Macro ON) - Successfully created rule
+2026-01-19 06:47:17,709 - INFO -   [API] Created new rule: AllPowerOffMacro_All_Power_OFF_Macro_OFF_2
+2026-01-19 06:47:17,709 - INFO - [RULE] Created: AllPowerOffMacro_All_Power_OFF_Macro_OFF_2 (All Power OFF Macro OFF) - Successfully created rule
+2026-01-19 06:47:17,718 - INFO -   [API] Created new rule: BlurayStateMacro_Bluray_State_Macro_1
+2026-01-19 06:47:17,721 - INFO - [RULE] Created: BlurayStateMacro_Bluray_State_Macro_1 (Bluray State Macro) - Successfully created rule
+2026-01-19 06:47:17,727 - INFO -   [API] Created new rule: PS4StateMacro_PS4_State_Macro_1
+2026-01-19 06:47:17,728 - INFO - [RULE] Created: PS4StateMacro_PS4_State_Macro_1 (PS4 State Macro) - Successfully created rule
+2026-01-19 06:47:17,733 - INFO -   [API] Created new rule: DirecTVStateMacro_DirecTV_State_Macro_1
+2026-01-19 06:47:17,734 - INFO - [RULE] Created: DirecTVStateMacro_DirecTV_State_Macro_1 (DirecTV State Macro) - Successfully created rule
+2026-01-19 06:47:17,740 - INFO -   [API] Created new rule: OTATVPowerMacro_OTA_TV_Power_Macro_ON_1
+2026-01-19 06:47:17,740 - INFO - [RULE] Created: OTATVPowerMacro_OTA_TV_Power_Macro_ON_1 (OTA TV Power Macro ON) - Successfully created rule
+2026-01-19 06:47:17,766 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for OTATVPowerMacro_OTA_TV_Power_Macro_OFF_2: Failed to create/update {'uid': 'OTATVPowerMacro_OTA_TV_Power_Macro_OFF_2', 'name': 'OTA TV Power Macro OFF', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item OTATVPowerMacro received command OFF', 'configuration': {'itemName': 'OTATVPowerMacro', 'command': 'OFF'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(AV_TV_IP_Power, OFF)\nsendCommand(AV_Denon3300_IP_Power, OFF)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: OTA TV Power Macro OFF', 'configuration': {}}. Status: 500, Response: {
+"servlet":"cxf-servlet",
+"cause0":"java.lang.NullPointerException: Cannot invoke &quot;org.apache.cxf.transport.MessageObserver.onMessage(org.apache.cxf.message.Message)&quot; because &quot;this.incomingObserver&quot; is null",
+"message":"java.lang.NullPointerException: Cannot invoke &quot;org.apache.cxf.transport.MessageObserver.onMessage(org.apache.cxf.message.Message)&quot; because &quot;this.incomingObserver&quot; is null",
+"url":"/rest/rules",
+"status":"500"
+}
+2026-01-19 06:47:17,770 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for exectest_ExecTest_1: Failed to create/update {'uid': 'exectest_ExecTest_1', 'name': 'ExecTest', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item ExecTest received command', 'configuration': {'itemName': 'ExecTest'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'val results = executeCommandLine(\'/usr/bin/ssh openhab@10.10.10.51 /usr/bin/sudo /home/seth/scripts/PSUon.py\')\nlogInfo("ExecLog", results)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: ExecTest', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:47:17,773 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for OTATVStateMacro_OTA_TV_State_Macro_1: Failed to create/update {'uid': 'OTATVStateMacro_OTA_TV_State_Macro_1', 'name': 'OTA TV State Macro', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item OTATVStateMacro received command', 'configuration': {'itemName': 'OTATVStateMacro'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(AV_TV_IP_InputTV, ON)\nsendCommand(AV_Denon3300_IP_AudioMusic, ON)\nsendCommand(AV_Denon3300_IP_MainInputTV, ON)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: OTA TV State Macro', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:47:17,779 - INFO -   [API] Created new rule: DirecTVPowerMacro_DirecTV_Power_Macro_ON_1
+2026-01-19 06:47:17,780 - INFO - [RULE] Created: DirecTVPowerMacro_DirecTV_Power_Macro_ON_1 (DirecTV Power Macro ON) - Successfully created rule
+2026-01-19 06:47:17,784 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for DirecTVPowerMacro_DirecTV_Power_Macro_OFF_2: Failed to create/update {'uid': 'DirecTVPowerMacro_DirecTV_Power_Macro_OFF_2', 'name': 'DirecTV Power Macro OFF', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item DirecTVPowerMacro received command OFF', 'configuration': {'itemName': 'DirecTVPowerMacro', 'command': 'OFF'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(AV_DirecTV_IR_Power, OFF)\nsendCommand(AV_TV_IP_Power, OFF)\nsendCommand(AV_Denon3300_IP_MainPower, OFF)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: DirecTV Power Macro OFF', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:47:17,788 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for BatcomputerStateMacro_Batcomputer_State_Macro_1: Failed to create/update {'uid': 'BatcomputerStateMacro_Batcomputer_State_Macro_1', 'name': 'Batcomputer State Macro', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item BatcomputerStateMacro received command ON', 'configuration': {'itemName': 'BatcomputerStateMacro', 'command': 'ON'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(AV_Batcomputer_IP_WoL, ON)\nsendCommand(AV_TV_IP_InputHDMI4, ON)\nsendCommand(AV_Denon3300_IP_AudioDirect, ON)\nsendCommand(AV_Denon3300_IP_MainInputDVD, ON)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Batcomputer State Macro', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:47:17,789 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for BlurayPowerMacro_Bluray_Power_Macro_ON_1: Failed to create/update {'uid': 'BlurayPowerMacro_Bluray_Power_Macro_ON_1', 'name': 'Bluray Power Macro ON', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item BlurayPowerMacro received command ON', 'configuration': {'itemName': 'BlurayPowerMacro', 'command': 'ON'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(AV_TV_IP_Power, ON)\nsendCommand(AV_Denon3300_IP_Power, ON)\nsendCommand(AV_Bluray_IR_Power, ON)\nsendCommand(AV_TV_IP_InputHDMI4, ON)\nsendCommand(AV_Denon3300_IP_AudioMovie, ON)\nsendCommand(AV_Denon3300_IP_MainInputBluray, ON)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Bluray Power Macro ON', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:47:17,791 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for BlurayPowerMacro_Bluray_Power_Macro_OFF_2: Failed to create/update {'uid': 'BlurayPowerMacro_Bluray_Power_Macro_OFF_2', 'name': 'Bluray Power Macro OFF', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item BlurayPowerMacro received command OFF', 'configuration': {'itemName': 'BlurayPowerMacro', 'command': 'OFF'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(AV_TV_IP_Power, OFF)\nsendCommand(AV_Bluray_IR_Power, OFF)\nsendCommand(AV_Denon3300_IP_Power, OFF)'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Bluray Power Macro OFF', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:47:17,795 - INFO -   [API] Created new rule: PS4PowerMacro_PS4_Power_Macro_ON_1
+2026-01-19 06:47:17,795 - INFO - [RULE] Created: PS4PowerMacro_PS4_Power_Macro_ON_1 (PS4 Power Macro ON) - Successfully created rule
+2026-01-19 06:47:17,798 - INFO -   [API] Created new rule: PS4PowerMacro_PS4_Power_Macro_OFF_2
+2026-01-19 06:47:17,799 - INFO - [RULE] Created: PS4PowerMacro_PS4_Power_Macro_OFF_2 (PS4 Power Macro OFF) - Successfully created rule
+2026-01-19 06:47:17,802 - INFO -   [API] Created new rule: HTPCStateMacro_HTPC_State_Macro_1
+2026-01-19 06:47:17,803 - INFO - [RULE] Created: HTPCStateMacro_HTPC_State_Macro_1 (HTPC State Macro) - Successfully created rule
+2026-01-19 06:47:17,809 - INFO -   [API] Created new rule: exectest2_ExecTest2_1
+2026-01-19 06:47:17,810 - INFO - [RULE] Created: exectest2_ExecTest2_1 (ExecTest2) - Successfully created rule
+2026-01-19 06:47:17,819 - INFO -   [API] Created new rule: WiiPowerMacro_WiiU_Power_Macro_ON_1
+2026-01-19 06:47:17,820 - INFO - [RULE] Created: WiiPowerMacro_WiiU_Power_Macro_ON_1 (WiiU Power Macro ON) - Successfully created rule
+2026-01-19 06:47:17,825 - INFO -   [API] Created new rule: WiiPowerMacro_Wii_Power_Macro_OFF_2
+2026-01-19 06:47:17,826 - INFO - [RULE] Created: WiiPowerMacro_Wii_Power_Macro_OFF_2 (Wii Power Macro OFF) - Successfully created rule
+2026-01-19 06:47:17,826 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:47:17,826 - INFO - Execution completed at 2026-01-19 06:47:17.826908
+2026-01-19 06:47:17,827 - INFO - Total duration: 15.72 seconds
+2026-01-19 06:47:17,828 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:47:17,828 - INFO - Items Created: 38
+2026-01-19 06:47:17,828 - INFO - Items Updated: 0
+2026-01-19 06:47:17,828 - INFO - Rules Created: 18
+2026-01-19 06:47:17,829 - INFO - Rules Skipped: 0
+2026-01-19 06:47:17,829 - INFO - Bindings Installed: 0
+2026-01-19 06:47:17,829 - INFO - Bindings Failed: 0
+2026-01-19 06:47:17,829 - INFO - Bindings Not Installable: 1
+2026-01-19 06:47:17,829 - INFO - Errors: 8
+2026-01-19 06:47:17,829 - INFO - Success Rate: 85.96%
+2026-01-19 06:47:17,829 - INFO - 
+All logs saved to: shared_data/20260119_064702_regex_openhab-config-master_7
+2026-01-19 06:47:17,830 - INFO - Created completion marker: shared_data/20260119_064702_regex_openhab-config-master_7/complete.txt

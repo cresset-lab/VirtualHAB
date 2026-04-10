@@ -1,0 +1,66 @@
+SUMMARY
+App Name,openhab-configuration-master-3
+Experiment Mode,regex
+Execution Folder,20260119_064928_regex_openhab-configuration-master-3
+Total Expected,30
+Total Created,43
+Correctly Created,18
+Misconfigured,12
+Missing,0
+Extra,13
+Accuracy (%),60.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ThermostatUpstairsSetpoint,Number,
+Switch4,Switch,
+Switch2,Switch,
+ThermostatUpstairsCoolSetpointWhenOn,Number,Cool Setpoint When On [%.1f F]
+ThermostatUpstairsCurrentTemperature,Number,Upstairs Temperature [%.1f F]
+ThermostatOfficeCurrentTemperature,Number,Office Temperature [%.1f F]
+ThermostatOfficeHeatSetpointWhenOn,Number,Heat Setpoint When On [%.1f F]
+Switch3,Switch,
+ThermostatUpstairsHeatCurrentSetpoint,Number,Heat Setpoint [%.1f F]
+PresenceSusheel_Home,Switch,Susheel @ Home
+ThermostatOfficeSetpoint,Number,
+Presence,Switch,
+ThermostatUpstairsHeatSetpointWhenOn,Number,Heat Setpoint When On [%.1f F]
+PresenceBlanca_Home,Switch,Blanca @ Home
+ThermostatOfficeHeatSetpointWhenOff,Number,Heat Setpoint When Off [%.1f F]
+ThermostatUpstairsHeatSetpointWhenOff,Number,Heat Setpoint When Off [%.1f F]
+ThermostatOfficeHeatCurrentSetpoint,Number,Heat Setpoint [%.1f F]
+ThermostatUpstairsCoolCurrentSetpoint,Number,Cool Setpoint [%.1f F]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+ThermostatOfficeModeStatus,String,Number,Type mismatch
+ManualOverride,Switch,Number,Type mismatch
+dryer,String,Number,Type mismatch
+ThermostatUpstairsModeStatus,String,Number,Type mismatch
+garageDoorRight,Switch,Contact,Type mismatch
+phoneBlanca,Switch,Number,Type mismatch
+ThermostatUpstairsModeState,String,Number,Type mismatch
+garageDoorLeft,Switch,Contact,Type mismatch
+sunriseTime,String,Number,Type mismatch
+phoneSusheel,Switch,Number,Type mismatch
+sunsetTime,String,Number,Type mismatch
+SomeoneIsAwake,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+MotionSensorLivingRoom,Switch,Created
+Projector_button,Switch,Created
+isDark,Number,Created
+garageDoorRightArmed,Contact,Created
+DoorSensorOffice,Contact,Created
+member,Number,Created
+MotionSensorOffice,Switch,Created
+WinkBulb2,Switch,Created
+SmokeDetectorHallway,Switch,Created
+WinkBulb1,Switch,Created
+garageDoorLeftArmed,Contact,Created
+manualOverrideGarage,Number,Created
+Wifi_Switch_1,Number,Created

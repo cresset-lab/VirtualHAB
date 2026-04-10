@@ -1,0 +1,28 @@
+SUMMARY
+App Name,openhab-config-master_6
+Experiment Mode,gemini
+Execution Folder,20260121_074028_gemini_openhab-config-master_6
+Total Expected,3
+Total Created,5
+Correctly Created,2
+Misconfigured,1
+Missing,0
+Extra,2
+Accuracy (%),66.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Solar_Daily_Energy,Number,Solar daily energy [%s kWh]
+Solar_Daily_Income,Number,Daily solar income [€ %.2f]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Door,Switch,Contact,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Sonos_Kitchen_TTS,String,Created
+Sonos_Kitchen_PlayUri,Player,Created

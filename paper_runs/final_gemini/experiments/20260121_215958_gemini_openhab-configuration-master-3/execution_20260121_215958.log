@@ -1,0 +1,229 @@
+2026-01-21 21:59:58,513 - INFO - Execution started at 2026-01-21 21:59:58.513248
+2026-01-21 21:59:58,513 - INFO - Output directory: shared_data/20260121_215958_gemini_openhab-configuration-master-3
+2026-01-21 21:59:58,513 - INFO - Output directory: shared_data/20260121_215958_gemini_openhab-configuration-master-3
+2026-01-21 21:59:58,513 - INFO - === Experiment Configuration ===
+2026-01-21 21:59:58,513 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 21:59:58,513 - INFO - USE_GEMINI: True
+2026-01-21 21:59:58,514 - INFO - ================================
+2026-01-21 21:59:58,514 - INFO - Waiting for OpenHAB to start...
+2026-01-21 21:59:58,514 - INFO - Waiting for OpenHAB to start...
+2026-01-21 21:59:58,517 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:00:01,519 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:00:04,524 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:00:07,630 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:00:10,650 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:00:13,977 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:16,993 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:20,026 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:23,055 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:26,071 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:29,085 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:32,093 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:35,108 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:38,121 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:41,133 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:44,148 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:47,299 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:50,328 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:53,350 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:56,365 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:59,371 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 22:00:59,371 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 22:00:59,371 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 22:00:59,372 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 22:00:59,372 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 22:00:59,407 - INFO - [API] Fetched all rules successfully.
+2026-01-21 22:00:59,408 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 22:00:59,421 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 22:00:59,421 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 22:00:59,422 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 22:00:59,422 - INFO - 
+--- Deleting All Items ---
+2026-01-21 22:00:59,425 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:00:59,425 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 22:00:59,425 - INFO - No items to delete.
+2026-01-21 22:00:59,425 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 22:00:59,426 - INFO - 
+--- Extracting Items from 2 Rule Files ---
+2026-01-21 22:00:59,426 - INFO - [Gemini Mode] Using Gemini API to extract items from 2 rule files
+2026-01-21 22:01:42,974 - INFO - [Extraction Complete] Found 54 items
+2026-01-21 22:01:42,975 - INFO - 
+--- Creating 54 Items ---
+2026-01-21 22:01:43,048 - INFO - [API] Created new item: ThermostatUpstairsHeatSetpointWhenOn
+2026-01-21 22:01:43,049 - INFO - [ITEM] Created: ThermostatUpstairsHeatSetpointWhenOn (Number) - Successfully created item
+2026-01-21 22:01:43,054 - INFO - [API] Created new item: ThermostatUpstairsHeatSetpointWhenOff
+2026-01-21 22:01:43,055 - INFO - [ITEM] Created: ThermostatUpstairsHeatSetpointWhenOff (Number) - Successfully created item
+2026-01-21 22:01:43,061 - INFO - [API] Created new item: ThermostatUpstairsCoolSetpointWhenOn
+2026-01-21 22:01:43,061 - INFO - [ITEM] Created: ThermostatUpstairsCoolSetpointWhenOn (Number) - Successfully created item
+2026-01-21 22:01:43,067 - INFO - [API] Created new item: ThermostatUpstairsCoolSetpointWhenOff
+2026-01-21 22:01:43,067 - INFO - [ITEM] Created: ThermostatUpstairsCoolSetpointWhenOff (Number) - Successfully created item
+2026-01-21 22:01:43,070 - INFO - [API] Created new item: ThermostatOfficeHeatSetpointWhenOn
+2026-01-21 22:01:43,071 - INFO - [ITEM] Created: ThermostatOfficeHeatSetpointWhenOn (Number) - Successfully created item
+2026-01-21 22:01:43,074 - INFO - [API] Created new item: ThermostatOfficeHeatSetpointWhenOff
+2026-01-21 22:01:43,075 - INFO - [ITEM] Created: ThermostatOfficeHeatSetpointWhenOff (Number) - Successfully created item
+2026-01-21 22:01:43,078 - INFO - [API] Created new item: ThermostatUpstairsSetpoint
+2026-01-21 22:01:43,079 - INFO - [ITEM] Created: ThermostatUpstairsSetpoint (Number) - Successfully created item
+2026-01-21 22:01:43,082 - INFO - [API] Created new item: ThermostatOfficeSetpoint
+2026-01-21 22:01:43,082 - INFO - [ITEM] Created: ThermostatOfficeSetpoint (Number) - Successfully created item
+2026-01-21 22:01:43,086 - INFO - [API] Created new item: ManualOverride
+2026-01-21 22:01:43,086 - INFO - [ITEM] Created: ManualOverride (Switch) - Successfully created item
+2026-01-21 22:01:43,090 - INFO - [API] Created new item: Switch2
+2026-01-21 22:01:43,091 - INFO - [ITEM] Created: Switch2 (Switch) - Successfully created item
+2026-01-21 22:01:43,094 - INFO - [API] Created new item: PresenceBlanca_Home
+2026-01-21 22:01:43,095 - INFO - [ITEM] Created: PresenceBlanca_Home (Switch) - Successfully created item
+2026-01-21 22:01:43,100 - INFO - [API] Created new item: phoneBlanca
+2026-01-21 22:01:43,100 - INFO - [ITEM] Created: phoneBlanca (Switch) - Successfully created item
+2026-01-21 22:01:43,106 - INFO - [API] Created new item: Presence
+2026-01-21 22:01:43,107 - INFO - [ITEM] Created: Presence (Switch) - Successfully created item
+2026-01-21 22:01:43,113 - INFO - [API] Created new item: garageDoorLeft
+2026-01-21 22:01:43,113 - INFO - [ITEM] Created: garageDoorLeft (Switch) - Successfully created item
+2026-01-21 22:01:43,118 - INFO - [API] Created new item: gPresenceHome
+2026-01-21 22:01:43,119 - INFO - [ITEM] Created: gPresenceHome (Group) - Successfully created item
+2026-01-21 22:01:43,124 - INFO - [API] Created new item: PresenceSusheel_Home
+2026-01-21 22:01:43,125 - INFO - [ITEM] Created: PresenceSusheel_Home (Switch) - Successfully created item
+2026-01-21 22:01:43,130 - INFO - [API] Created new item: phoneSusheel
+2026-01-21 22:01:43,131 - INFO - [ITEM] Created: phoneSusheel (Switch) - Successfully created item
+2026-01-21 22:01:43,135 - INFO - [API] Created new item: garageDoorRight
+2026-01-21 22:01:43,135 - INFO - [ITEM] Created: garageDoorRight (Switch) - Successfully created item
+2026-01-21 22:01:43,173 - INFO - [API] Created new item: Projector_button
+2026-01-21 22:01:43,173 - INFO - [ITEM] Created: Projector_button (Switch) - Successfully created item
+2026-01-21 22:01:43,177 - INFO - [API] Created new item: sunsetTime
+2026-01-21 22:01:43,178 - INFO - [ITEM] Created: sunsetTime (String) - Successfully created item
+2026-01-21 22:01:43,182 - INFO - [API] Created new item: sunriseTime
+2026-01-21 22:01:43,182 - INFO - [ITEM] Created: sunriseTime (String) - Successfully created item
+2026-01-21 22:01:43,185 - INFO - [API] Created new item: isDark
+2026-01-21 22:01:43,186 - INFO - [ITEM] Created: isDark (Switch) - Successfully created item
+2026-01-21 22:01:43,189 - INFO - [API] Created new item: Switch3
+2026-01-21 22:01:43,189 - INFO - [ITEM] Created: Switch3 (Switch) - Successfully created item
+2026-01-21 22:01:43,193 - INFO - [API] Created new item: Switch4
+2026-01-21 22:01:43,193 - INFO - [ITEM] Created: Switch4 (Switch) - Successfully created item
+2026-01-21 22:01:43,196 - INFO - [API] Created new item: Wifi_Switch_1
+2026-01-21 22:01:43,197 - INFO - [ITEM] Created: Wifi_Switch_1 (Switch) - Successfully created item
+2026-01-21 22:01:43,200 - INFO - [API] Created new item: dryer
+2026-01-21 22:01:43,201 - INFO - [ITEM] Created: dryer (Switch) - Successfully created item
+2026-01-21 22:01:43,204 - INFO - [API] Created new item: manualOverrideGarage
+2026-01-21 22:01:43,204 - INFO - [ITEM] Created: manualOverrideGarage (Switch) - Successfully created item
+2026-01-21 22:01:43,207 - INFO - [API] Created new item: garageDoorLeftArmed
+2026-01-21 22:01:43,207 - INFO - [ITEM] Created: garageDoorLeftArmed (Number) - Successfully created item
+2026-01-21 22:01:43,210 - INFO - [API] Created new item: garageDoorRightArmed
+2026-01-21 22:01:43,210 - INFO - [ITEM] Created: garageDoorRightArmed (Number) - Successfully created item
+2026-01-21 22:01:43,213 - INFO - [API] Created new item: ThermostatUpstairsModeState
+2026-01-21 22:01:43,214 - INFO - [ITEM] Created: ThermostatUpstairsModeState (String) - Successfully created item
+2026-01-21 22:01:43,217 - INFO - [API] Created new item: ThermostatUpstairsState
+2026-01-21 22:01:43,217 - INFO - [ITEM] Created: ThermostatUpstairsState (Number) - Successfully created item
+2026-01-21 22:01:43,220 - INFO - [API] Created new item: gMobiles
+2026-01-21 22:01:43,220 - INFO - [ITEM] Created: gMobiles (Group) - Successfully created item
+2026-01-21 22:01:43,246 - INFO - [API] Updated existing item: ManualOverride
+2026-01-21 22:01:43,247 - INFO - [ITEM] Updated: ManualOverride (Switch) - Successfully updated item
+2026-01-21 22:01:43,250 - INFO - [API] Created new item: SomeoneIsAwake
+2026-01-21 22:01:43,251 - INFO - [ITEM] Created: SomeoneIsAwake (Switch) - Successfully created item
+2026-01-21 22:01:43,254 - INFO - [API] Created new item: ThermostatUpstairsModeStatus
+2026-01-21 22:01:43,254 - INFO - [ITEM] Created: ThermostatUpstairsModeStatus (String) - Successfully created item
+2026-01-21 22:01:43,257 - INFO - [API] Created new item: ThermostatOfficeModeStatus
+2026-01-21 22:01:43,257 - INFO - [ITEM] Created: ThermostatOfficeModeStatus (String) - Successfully created item
+2026-01-21 22:01:43,261 - INFO - [API] Updated existing item: ThermostatUpstairsHeatSetpointWhenOn
+2026-01-21 22:01:43,261 - INFO - [ITEM] Updated: ThermostatUpstairsHeatSetpointWhenOn (Number) - Successfully updated item
+2026-01-21 22:01:43,265 - INFO - [API] Updated existing item: ThermostatUpstairsCoolSetpointWhenOn
+2026-01-21 22:01:43,265 - INFO - [ITEM] Updated: ThermostatUpstairsCoolSetpointWhenOn (Number) - Successfully updated item
+2026-01-21 22:01:43,269 - INFO - [API] Created new item: ThermostatUpstairsCurrentTemperature
+2026-01-21 22:01:43,269 - INFO - [ITEM] Created: ThermostatUpstairsCurrentTemperature (Number) - Successfully created item
+2026-01-21 22:01:43,273 - INFO - [API] Created new item: ThermostatOfficeCurrentTemperature
+2026-01-21 22:01:43,273 - INFO - [ITEM] Created: ThermostatOfficeCurrentTemperature (Number) - Successfully created item
+2026-01-21 22:01:43,276 - INFO - [API] Created new item: ThermostatUpstairsHeatCurrentSetpoint
+2026-01-21 22:01:43,276 - INFO - [ITEM] Created: ThermostatUpstairsHeatCurrentSetpoint (Number) - Successfully created item
+2026-01-21 22:01:43,279 - INFO - [API] Created new item: ThermostatUpstairsCoolCurrentSetpoint
+2026-01-21 22:01:43,280 - INFO - [ITEM] Created: ThermostatUpstairsCoolCurrentSetpoint (Number) - Successfully created item
+2026-01-21 22:01:43,283 - INFO - [API] Created new item: ThermostatOfficeHeatCurrentSetpoint
+2026-01-21 22:01:43,284 - INFO - [ITEM] Created: ThermostatOfficeHeatCurrentSetpoint (Number) - Successfully created item
+2026-01-21 22:01:43,288 - INFO - [API] Updated existing item: ThermostatOfficeSetpoint
+2026-01-21 22:01:43,288 - INFO - [ITEM] Updated: ThermostatOfficeSetpoint (Number) - Successfully updated item
+2026-01-21 22:01:43,292 - INFO - [API] Updated existing item: ThermostatOfficeHeatSetpointWhenOn
+2026-01-21 22:01:43,292 - INFO - [ITEM] Updated: ThermostatOfficeHeatSetpointWhenOn (Number) - Successfully updated item
+2026-01-21 22:01:43,297 - INFO - [API] Updated existing item: ThermostatUpstairsSetpoint
+2026-01-21 22:01:43,297 - INFO - [ITEM] Updated: ThermostatUpstairsSetpoint (Number) - Successfully updated item
+2026-01-21 22:01:43,301 - INFO - [API] Updated existing item: ThermostatUpstairsHeatSetpointWhenOff
+2026-01-21 22:01:43,301 - INFO - [ITEM] Updated: ThermostatUpstairsHeatSetpointWhenOff (Number) - Successfully updated item
+2026-01-21 22:01:43,305 - INFO - [API] Updated existing item: ThermostatOfficeHeatSetpointWhenOff
+2026-01-21 22:01:43,306 - INFO - [ITEM] Updated: ThermostatOfficeHeatSetpointWhenOff (Number) - Successfully updated item
+2026-01-21 22:01:43,309 - INFO - [API] Created new item: MotionSensorLivingRoom
+2026-01-21 22:01:43,310 - INFO - [ITEM] Created: MotionSensorLivingRoom (Contact) - Successfully created item
+2026-01-21 22:01:43,313 - INFO - [API] Created new item: WinkBulb1
+2026-01-21 22:01:43,313 - INFO - [ITEM] Created: WinkBulb1 (Switch) - Successfully created item
+2026-01-21 22:01:43,316 - INFO - [API] Created new item: MotionSensorOffice
+2026-01-21 22:01:43,317 - INFO - [ITEM] Created: MotionSensorOffice (Contact) - Successfully created item
+2026-01-21 22:01:43,320 - INFO - [API] Created new item: DoorSensorOffice
+2026-01-21 22:01:43,320 - INFO - [ITEM] Created: DoorSensorOffice (Contact) - Successfully created item
+2026-01-21 22:01:43,323 - INFO - [API] Created new item: SmokeDetectorHallway
+2026-01-21 22:01:43,324 - INFO - [ITEM] Created: SmokeDetectorHallway (Contact) - Successfully created item
+2026-01-21 22:01:43,327 - INFO - [API] Created new item: WinkBulb2
+2026-01-21 22:01:43,327 - INFO - [ITEM] Created: WinkBulb2 (Switch) - Successfully created item
+2026-01-21 22:01:43,327 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 22:01:43,329 - INFO - Found 3 unique binding(s) referenced in rules
+2026-01-21 22:01:43,329 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 22:01:43,329 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-21 22:01:43,329 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 22:01:43,329 - INFO - 
+--- Installing Bindings ---
+2026-01-21 22:01:43,329 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 22:01:43,329 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 22:01:43,334 - INFO - [API] Successfully installed addon: binding-http
+2026-01-21 22:01:43,335 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-21 22:01:43,335 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-21 22:01:43,337 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 22:01:43,337 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 22:01:43,337 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 22:01:43,339 - INFO - 
+--- Creating 15 Rules ---
+2026-01-21 22:01:43,345 - INFO -   [API] Created new rule: home_At_sunset_1
+2026-01-21 22:01:43,346 - INFO - [RULE] Created: home_At_sunset_1 (At sunset) - Successfully created rule
+2026-01-21 22:01:43,349 - INFO -   [API] Created new rule: home_When_dryer_status_changes_2
+2026-01-21 22:01:43,349 - INFO - [RULE] Created: home_When_dryer_status_changes_2 (When dryer status changes) - Successfully created rule
+2026-01-21 22:01:43,351 - INFO -   [API] Created new rule: home_When_left_garage_door_opens_3
+2026-01-21 22:01:43,352 - INFO - [RULE] Created: home_When_left_garage_door_opens_3 (When left garage door opens) - Successfully created rule
+2026-01-21 22:01:43,354 - INFO -   [API] Created new rule: home_When_left_garage_door_closes_4
+2026-01-21 22:01:43,355 - INFO - [RULE] Created: home_When_left_garage_door_closes_4 (When left garage door closes) - Successfully created rule
+2026-01-21 22:01:43,357 - INFO -   [API] Created new rule: home_When_right_garage_door_opens_5
+2026-01-21 22:01:43,357 - INFO - [RULE] Created: home_When_right_garage_door_opens_5 (When right garage door opens) - Successfully created rule
+2026-01-21 22:01:43,360 - INFO -   [API] Created new rule: home_When_manual_override_for_garage_door_is_engaged_6
+2026-01-21 22:01:43,360 - INFO - [RULE] Created: home_When_manual_override_for_garage_door_is_engaged_6 (When manual override for garage door is engaged) - Successfully created rule
+2026-01-21 22:01:43,363 - INFO -   [API] Created new rule: home_When_manual_override_for_garage_door_is_canceled_7
+2026-01-21 22:01:43,363 - INFO - [RULE] Created: home_When_manual_override_for_garage_door_is_canceled_7 (When manual override for garage door is canceled) - Successfully created rule
+2026-01-21 22:01:43,366 - INFO -   [API] Created new rule: home_When_right_garage_door_closes_8
+2026-01-21 22:01:43,366 - INFO - [RULE] Created: home_When_right_garage_door_closes_8 (When right garage door closes) - Successfully created rule
+2026-01-21 22:01:43,368 - INFO -   [API] Created new rule: home_When_left_garage_door_sensor_is_armed_9
+2026-01-21 22:01:43,369 - INFO - [RULE] Created: home_When_left_garage_door_sensor_is_armed_9 (When left garage door sensor is armed) - Successfully created rule
+2026-01-21 22:01:43,371 - INFO -   [API] Created new rule: home_When_left_garage_door_sensor_is_disabled_10
+2026-01-21 22:01:43,372 - INFO - [RULE] Created: home_When_left_garage_door_sensor_is_disabled_10 (When left garage door sensor is disabled) - Successfully created rule
+2026-01-21 22:01:43,374 - INFO -   [API] Created new rule: home_When_right_garage_door_sensor_is_armed_11
+2026-01-21 22:01:43,374 - INFO - [RULE] Created: home_When_right_garage_door_sensor_is_armed_11 (When right garage door sensor is armed) - Successfully created rule
+2026-01-21 22:01:43,379 - INFO -   [API] Created new rule: home_When_right_garage_door_sensor_is_disabled_12
+2026-01-21 22:01:43,379 - INFO - [RULE] Created: home_When_right_garage_door_sensor_is_disabled_12 (When right garage door sensor is disabled) - Successfully created rule
+2026-01-21 22:01:43,382 - INFO -   [API] Created new rule: home_Periodically_check_presence_13
+2026-01-21 22:01:43,383 - INFO - [RULE] Created: home_Periodically_check_presence_13 (Periodically check presence) - Successfully created rule
+2026-01-21 22:01:43,384 - INFO -   [API] Created new rule: home_Waking_up_rule_14
+2026-01-21 22:01:43,385 - INFO - [RULE] Created: home_Waking_up_rule_14 (Waking up rule) - Successfully created rule
+2026-01-21 22:01:43,387 - INFO -   [API] Created new rule: home_Going_to_bed_rule_15
+2026-01-21 22:01:43,387 - INFO - [RULE] Created: home_Going_to_bed_rule_15 (Going to bed rule) - Successfully created rule
+2026-01-21 22:01:43,387 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 22:01:43,387 - INFO - Execution completed at 2026-01-21 22:01:43.387624
+2026-01-21 22:01:43,387 - INFO - Total duration: 104.87 seconds
+2026-01-21 22:01:43,388 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 22:01:43,388 - INFO - Items Created: 46
+2026-01-21 22:01:43,388 - INFO - Items Updated: 8
+2026-01-21 22:01:43,388 - INFO - Rules Created: 15
+2026-01-21 22:01:43,388 - INFO - Rules Skipped: 0
+2026-01-21 22:01:43,388 - INFO - Bindings Installed: 2
+2026-01-21 22:01:43,388 - INFO - Bindings Failed: 0
+2026-01-21 22:01:43,388 - INFO - Bindings Not Installable: 1
+2026-01-21 22:01:43,388 - INFO - Errors: 2
+2026-01-21 22:01:43,388 - INFO - Success Rate: 97.22%
+2026-01-21 22:01:43,388 - INFO - 
+All logs saved to: shared_data/20260121_215958_gemini_openhab-configuration-master-3
+2026-01-21 22:01:43,389 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_215958_gemini_openhab-configuration-master-3/complete.txt

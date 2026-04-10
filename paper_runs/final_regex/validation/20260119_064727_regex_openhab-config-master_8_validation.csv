@@ -1,0 +1,43 @@
+SUMMARY
+App Name,openhab-config-master_8
+Experiment Mode,regex
+Execution Folder,20260119_064727_regex_openhab-config-master_8
+Total Expected,19
+Total Created,20
+Correctly Created,11
+Misconfigured,8
+Missing,0
+Extra,1
+Accuracy (%),57.89
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+miniRemoteButtonA,Switch,mini remote button a
+espresso,Switch,Espresso Machine
+bathroomFan,Switch,Bathroom Fan
+kitchenMiddle_Color,Color,Kitchen Middle Globe
+Sunset_Event,Switch,Sunset Event
+miniRemoteButtonB,Switch,mini remote button b
+entryDoorSensor,Contact,door sensor [MAP(contact.map):%s]
+gHueKitchenCT,Group,
+gHueKitchenColor,Group,
+miniRemoteButtonC,Switch,mini remote button c
+gHueKitchen,Group,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+kitchenCeiling,Dimmer,Number,Type mismatch
+leakSensor,Contact,Switch,Type mismatch
+entryCeiling,Dimmer,Switch,Type mismatch
+kitchenRandom,Color,Switch,Type mismatch
+livingRoomLamp,Dimmer,Switch,Type mismatch
+vacationMode,Switch,Number,Type mismatch
+diningCeiling,Dimmer,Switch,Type mismatch
+bedsideRight,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gLights,Group,Created

@@ -1,0 +1,51 @@
+SUMMARY
+App Name,openhab-configuration-master-2
+Experiment Mode,gemini
+Execution Folder,20260121_075802_gemini_openhab-configuration-master-2
+Total Expected,10
+Total Created,28
+Correctly Created,10
+Misconfigured,0
+Missing,0
+Extra,18
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ST1_set,Number:Temperature,Schlafzimmer Soll
+WT3_cur,Number:Temperature,Wohnzimmer Ist (3)
+ST1_cur,Number:Temperature,Schlafzimmer Ist
+WT1_cur,Number:Temperature,Wohnzimmer Ist (1)
+WT2_set,Number:Temperature,Wohnzimmer Soll (2)
+WT3_set,Number:Temperature,Wohnzimmer Soll (3)
+WT1_set,Number:Temperature,Wohnzimmer Soll (1)
+WT2_cur,Number:Temperature,Wohnzimmer Ist (2)
+BT1_cur,Number:Temperature,Bad Ist (3)
+BT1_set,Number:Temperature,Bad Soll (3)
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Schlafzimmer_Thermostat_mode,String,Created
+HK_Schlafzimmer_Thermostat_set,Number,Updated
+HK_Bad_Thermostat_set,Number,Updated
+Bad_Thermostat_set,Number,Updated
+Bad_Thermostat_cur,Number,Created
+Schlafzimmer_Thermostat_cur,Number,Created
+Schlafzimmer_Thermostat_set,Number,Updated
+Wohnzimmer_Thermostat_cur,Number,Created
+HK_Wohnzimmer_Thermostat_cur,Number,Created
+HK_Schlafzimmer_Thermostat_cur,Number,Created
+Wohnzimmer_Thermostat_mode,String,Created
+Wohnzimmer_Thermostat_set,Number,Updated
+HK_Bad_Thermostat_mode,String,Updated
+HK_Schlafzimmer_Thermostat_mode,String,Updated
+HK_Wohnzimmer_Thermostat_set,Number,Updated
+HK_Bad_Thermostat_cur,Number,Created
+Bad_Thermostat_mode,String,Created
+HK_Wohnzimmer_Thermostat_mode,String,Updated

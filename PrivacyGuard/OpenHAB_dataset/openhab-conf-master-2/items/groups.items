@@ -1,0 +1,44 @@
+// Hallway
+Group Hallway "Hallway"
+Group Hallway_Lights "Hallway Lights" (Hallway)
+Group:Switch:OR(ON,OFF) Hallway_Lights_Switch "Hallway Lights Switch" (Hallway_Lights)
+Group:Dimmer:AVG Hallway_Lights_Dimmer "Hallway Lights" (Hallway_Lights) ["Lighting"]
+Group:Number:MAX Hallway_Luminance "Hallway Luminance" (Hallway)
+
+// Bedroom
+Group Bedroom "Hallway"
+Group Bedroom_Entrance "Bedroom Entrance" (Bedroom)
+Group Bedroom_Entrance_Lights "Bedroom Entrance Lights" (Bedroom_Entrance)
+Group:Switch:OR(ON,OFF) Bedroom_Entrance_Lights_Switch "Bedroom Entrance Lights Switch" (Bedroom_Entrance_Lights)
+Group:Dimmer:AVG Bedroom_Entrance_Lights_Dimmer "Bedroom Entrance Lights" (Bedroom_Entrance_Lights) ["Lighting"] 
+
+// Living Room
+Group Living_Room "Living Room"
+Group:Switch:OR(ON,OFF) Living_Room_Wall_Switch "Living room lights" (Living_Room)
+Group Living_Room_Tv "Living Room TV"
+
+// Balcony
+Group Balcony "Balcony"
+
+// Mia & Mat Bedroom
+Group MM_Bedroom "Mia & Mat Bedroom"
+
+// Entrance
+Group Entrance "Home Entrance"
+
+
+// Xiaomi Roborock Vacuum
+
+Group  gXiaomiVac               "Xiaomi Robot Vacuum"       <fan>
+Group  gXiaomiVacStat           "Status Details"            <status>            (gXiaomiVac)
+Group  gXiaomiVacUsage          "Consumables Usage"         <line-increase>     (gXiaomiVac)
+Group  gXiaomiVacDND            "Do Not Disturb Settings"   <moon>              (gXiaomiVac)
+Group  gXiaomiVacHistory        "Cleaning History"          <calendar>          (gXiaomiVac)
+Group  gXiaomiVacNetwork        "Network Details"           <network>           (gXiaomiVac)
+Group:Switch:OR(ON,OFF)  Vacuum_Zone_Clean_Switches "Vacuum Clean Switches" (gXiaomiVac)
+
+// Nursery
+
+Group Nursery
+Group Nursery_Story (Nursery)
+Group:Switch:OR(ON,OFF) Nursery_Story_Switch (Nursery_Story)

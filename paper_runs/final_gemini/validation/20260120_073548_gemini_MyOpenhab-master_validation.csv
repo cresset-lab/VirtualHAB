@@ -1,0 +1,86 @@
+SUMMARY
+App Name,MyOpenhab-master
+Experiment Mode,gemini
+Execution Folder,20260120_073548_gemini_MyOpenhab-master
+Total Expected,60
+Total Created,63
+Correctly Created,57
+Misconfigured,3
+Missing,0
+Extra,3
+Accuracy (%),95.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Zone1,Switch,North Side
+Lueftung_Ventilator_Message,String,Fan Speed [%s]
+Lueftung_Fortlufttemperatur,Number,Aussenabluft [%.1f °C]
+Zone3,Switch,South Side1
+Zone1_proxy,Number,North Side proxy [%.0f min]
+Lueftung_Ablufttemperatur,Number,Raumabluft [%.1f °C]
+Lueftung_Zuluft,Number,Ventilator Zuluft [%d %%]
+Lueftung_Zulufttemperatur,Number,Raumzuluft [%.1f °C]
+Proxy_Paradox_Arm0,String,Zone 0 [%s]
+panasonic_kwh_heatdiff,Number,Kwh [%.2f Kwh]
+Zone4_proxy,Number,South Side2 proxy [%.0f min]
+Lueftung_Status_Message,String,Status [%s]
+panasonic_avg,Number,power [%.1f W]
+Lueftung_Filterlaufzeit_Message,String,Filter Status [%s]
+Lueftung_eff,Number,Efficiency [%.1f %%]
+Zone3_count,Number,South Side1 Count [%.0f min]
+Zone4_count,Number,South Side2 Count [%.0f min]
+panasonic_heat_pump_Mode,Number,Mode
+Lueftung_FilterfehlerI,Number,Filter (intern) [MAP(filter_de.map):%s]
+Outlet_delta,Number,Delta [%.2f C]
+GateButton,Switch,Gate Doors
+panasonic_cons_heatnew,Number,Kwh [%.2f Kwh]
+VoiceCommand,String,
+Real_outlet,Number,Temp [%.2f °C]
+Zone2_proxy,Number,East Side proxy [%.0f min]
+In_air_temp,Number,temp [%.1f °C]
+GateDoors,Switch,Gate Doors
+Zone2,Switch,East Side
+panasonic_kwh_hwater,Number,Kwh [%.1f Kwh]
+Real_inlet,Number,Temp [%.2f °C]
+Lueftung_Aussentemperatur_Message,String,Outside [%s]
+Paradox_Arm0,String,Zone 0
+panasonic_kwh_heat,Number,Kwh [%.1f Kwh]
+Zone2_count,Number,East Side Count [%.0f min]
+panasonic_hwater,Number,Mode
+Zhender_baypass,Switch,Baypass Status
+panasonic_cons_coolnew,Number,Kwh [%.2f Kwh]
+panasonic_heat_pump_walve_state,Number,walve_state
+Zone1_count,Number,North Side Count [%.0f min]
+Lueftung_Fehlermeldung,String,Fehlercode [%s]
+Auto_Mode,Number,Arm Mode
+Lueftung_FilterfehlerE,Number,Filter (extern) [MAP(filter_de.map):%s]
+Lueftung_Abluft,Number,Ventilator Abluft [%d %%]
+Lueftung_Filterlaufzeit,Number,Filter Usage [%d h]
+Lueftung_Aussenlufttemperatur,Number,Aussenzuluft [%.1f °C]
+panasonic_heat_pump_Shift_mode,Number,Set Heat Shift  [%.0f °C]
+panasonic_heat_pump_PumpFlow,Number,Flow [%.2f L/min]
+Lauko_TP,Number,OutsideTemp [%.1f °C]
+Real_cop,Number,Cop [%.2f]
+HeatDemand,Number,Status [%d]
+Lueftung_Innentemperatur_Message,String,Inside [%s]
+panasonic_kwh_watercons,Number,Kwh [%.2f Kwh]
+panasonic_heat_pump_Holiday,Number,Mode
+Zone4,Switch,South Side2
+panasonic_heat_pump_RoomTherTemp,Number,Temp [%.0f °C]
+panasonic_w,Number,power [%.1f W]
+HeatDemandMode,Switch,AutoHeat
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Lueftung_Auto_Mode,Number,Switch,Type mismatch
+Lueftung_Bypass,Number,Switch,Type mismatch
+Lueftung_Fan_Level,Number,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+panasonic_kwh_cool,Number,Created
+panasonic_kwh_waterdiff1minute,Number,Created
+Zone3_proxy,Number,Created

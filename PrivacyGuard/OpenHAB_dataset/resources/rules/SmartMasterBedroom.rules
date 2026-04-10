@@ -1,0 +1,60 @@
+rule "Smart Master Bedroom Rule"
+when
+	Item SmartMasterBedroom received command
+then
+	logWarn("Bigboxer23", "Smart Master Bedroom: " + receivedCommand + " " + now.getHourOfDay + " " + MattsBedside.state + " " + MasterBedroomFan.state)
+	if (receivedCommand == OFF || receivedCommand == 0)
+	{
+        MasterBedroomOverhead.sendCommand(receivedCommand)
+        Hallway.sendCommand(receivedCommand)
+        MasterCloset.sendCommand(receivedCommand)
+        MainAccent.sendCommand(receivedCommand)
+        MattsOverheadAccent.sendCommand(receivedCommand)
+        MaureensOverheadAccent.sendCommand(receivedCommand)
+		if (now.getHourOfDay >= 7 && now.getHourOfDay < 21)
+        {
+            MasterBedroomFan.sendCommand(OFF)
+            MattsBedside.sendCommand(receivedCommand)
+            MaureensBedside.sendCommand(receivedCommand)
+        } else
+        {
+            var aCommand = 0;
+            if (MasterBedroomFan.state == OFF)
+            {
+                aCommand = 25
+            }
+            MattsBedside.sendCommand(aCommand)
+            MaureensBedside.sendCommand(aCommand)
+            MasterBedroomFan.sendCommand(ON)
+            SmartMasterBathroom.sendCommand(OFF)
+        }
+	} else
+	{
+		var aCommand = receivedCommand;
+		if (aCommand == ON)
+		{
+			aCommand = 100;
+			if (now.getHourOfDay < 7 || now.getHourOfDay >= 21)
+	        {
+	            aCommand = 25;
+	        }
+		}
+		if (now.getHourOfDay < 7 || now.getHourOfDay >= 20)
+		{
+			MasterBedroomFan.sendCommand(ON)
+			MasterCloset.sendCommand(0)
+            MasterBedroomOverhead.sendCommand(0)
+            MainAccent.sendCommand(0)
+            Hallway.sendCommand(0)
+		}
+		if (now.getHourOfDay > 6 && now.getHourOfDay < 10)
+        {
+			MasterBedroomOverhead.sendCommand(aCommand as Number)
+        } else
+        {
+            MattsBedside.sendCommand(aCommand as Number)
+            MaureensBedside.sendCommand(aCommand as Number)
+        }
+
+	}
+end

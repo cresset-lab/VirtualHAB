@@ -1,0 +1,15 @@
+val aName = "Smart Guest Bathroom"
+rule "Smart Guest Bathroom"
+when
+	Item SmartGuestBathroom received command
+then
+        logWarn("Bigboxer23", aName + ": " + receivedCommand)
+		if (receivedCommand == ON)
+        {
+            GuestBathroomAccent.sendCommand(100)
+            GuestBathroomOverhead.sendCommand(100)
+        } else if (receivedCommand == OFF || receivedCommand == 0)
+        {
+            GuestBathroom.sendCommand(OFF)
+        }
+end

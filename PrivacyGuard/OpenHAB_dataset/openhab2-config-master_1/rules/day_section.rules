@@ -1,0 +1,60 @@
+rule "Calculate time of day state"
+when
+  System started or // run at system start in case the time changed when OH was offline
+  Channel 'astro:sun:home:rise#event'    triggered START or
+  Channel 'astro:sun:home:set#event'     triggered START or
+  Channel 'astro:sun:minus90:set#event'  triggered START or
+  Time cron "0 1 0 * * ? *" or // one minute after midnight so give Astro time to calculate the new day's times
+  Time cron "0 0 6 * * ? *" or
+  Time cron "0 0 23 * * ? *"
+then
+
+  logInfo('day_section', "Calculating time of day...")
+
+  // Calculate the times for the static tods and populate the associated Items
+  // Update when changing static times
+  // Jump to tomorrow and subtract to avoid problems at the change over to/from DST
+  val morning_start = now 
+  vMorning_Time.postUpdate(morning_start )
+
+  val night_start = now 
+  vNight_Time.postUpdate(night_start.toString)
+
+  val bed_start = now.withTimeAtStartOfDay
+  vBed_Time.postUpdate(bed_start.toString)
+
+  // Convert the Astro Items to Joda DateTime
+  val day_start = vSunrise_Time.state
+  val evening_start = vSunset_Time.state
+  val afternoon_start = vEvening_Time.state
+  val nautic_evening = NauticDuskTime.state
+  val nautic_morning = NauticDawnTime.state
+
+  // Calculate the current time of day
+  var curr = "UNKNOWN"
+   
+
+  if (now.isAfter(nautic_evening) && now.isBefore(nautic_morning)) {
+    logInfo(logName, "Its now a nautical night" + curr)
+     NauticNight.sendCommand(ON)
+  }
+  else {
+    NauticNight.sendCommand(OFF)
+  }
+
+  // Publish the current state
+  logInfo('day_section', "Calculated time of day is " + curr)
+  vTimeOfDay.sendCommand(curr)
+end
+
+rule "Morning start nightmode off"
+when
+  Item vTimeOfDay received command
+then
+  if (vTimeOfDay.state === "MORNING") {
+    Switch_Night_Mode.sendCommand(OFF)
+  }
+end
+
+
+

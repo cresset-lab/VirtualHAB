@@ -1,0 +1,259 @@
+2026-01-21 05:53:32,500 - INFO - Execution started at 2026-01-21 05:53:32.500326
+2026-01-21 05:53:32,500 - INFO - Output directory: shared_data/20260121_055332_gemini_fully_swenden
+2026-01-21 05:53:32,500 - INFO - Output directory: shared_data/20260121_055332_gemini_fully_swenden
+2026-01-21 05:53:32,500 - INFO - === Experiment Configuration ===
+2026-01-21 05:53:32,500 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 05:53:32,500 - INFO - USE_GEMINI: True
+2026-01-21 05:53:32,501 - INFO - ================================
+2026-01-21 05:53:32,501 - INFO - Waiting for OpenHAB to start...
+2026-01-21 05:53:32,501 - INFO - Waiting for OpenHAB to start...
+2026-01-21 05:53:32,503 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:53:35,505 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:53:38,588 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:53:41,646 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 05:53:44,662 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:53:47,681 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:53:50,692 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:53:53,700 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:53:56,719 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:53:59,742 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:02,757 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:05,769 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:08,781 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:11,788 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:14,801 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:17,817 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:20,830 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:23,839 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:26,852 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:29,866 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:32,873 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 05:54:32,874 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 05:54:32,874 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 05:54:32,874 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 05:54:32,874 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 05:54:32,910 - INFO - [API] Fetched all rules successfully.
+2026-01-21 05:54:32,910 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 05:54:32,917 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 05:54:32,917 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 05:54:32,918 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 05:54:32,918 - INFO - 
+--- Deleting All Items ---
+2026-01-21 05:54:32,921 - INFO - [API] Fetched all items successfully.
+2026-01-21 05:54:32,921 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 05:54:32,921 - INFO - No items to delete.
+2026-01-21 05:54:32,922 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 05:54:32,922 - INFO - 
+--- Extracting Items from 9 Rule Files ---
+2026-01-21 05:54:32,922 - INFO - [Gemini Mode] Using Gemini API to extract items from 9 rule files
+2026-01-21 05:56:56,496 - INFO - [Extraction Complete] Found 45 items
+2026-01-21 05:56:56,496 - INFO - 
+--- Creating 45 Items ---
+2026-01-21 05:56:56,576 - INFO - [API] Created new item: Mode
+2026-01-21 05:56:56,577 - INFO - [ITEM] Created: Mode (Switch) - Successfully created item
+2026-01-21 05:56:56,583 - INFO - [API] Created new item: Entre_Dimmer
+2026-01-21 05:56:56,583 - INFO - [ITEM] Created: Entre_Dimmer (Dimmer) - Successfully created item
+2026-01-21 05:56:56,588 - INFO - [API] Created new item: Entre_Motion_Sensor
+2026-01-21 05:56:56,588 - INFO - [ITEM] Created: Entre_Motion_Sensor (Contact) - Successfully created item
+2026-01-21 05:56:56,594 - INFO - [API] Created new item: Entre_Light_Sensor
+2026-01-21 05:56:56,595 - INFO - [ITEM] Created: Entre_Light_Sensor (Number) - Successfully created item
+2026-01-21 05:56:56,601 - INFO - [API] Created new item: Presence
+2026-01-21 05:56:56,601 - INFO - [ITEM] Created: Presence (Number) - Successfully created item
+2026-01-21 05:56:56,606 - ERROR - [ERROR] ItemCreation in create_item_from_builder for gPointLight: Failed to create/update {'type': 'Group:Dimmer', 'name': 'gPointLight', 'label': 'Point Lights', 'category': 'light', 'tags': ['Light'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 05:56:56,609 - ERROR - [ERROR] ItemCreation in create_item_from_builder for gCeilingLight: Failed to create/update {'type': 'Group:Switch', 'name': 'gCeilingLight', 'label': 'Ceiling Lights', 'category': 'light', 'tags': ['Light'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 05:56:56,634 - INFO - [API] Updated existing item: Mode
+2026-01-21 05:56:56,634 - INFO - [ITEM] Updated: Mode (Number) - Successfully updated item
+2026-01-21 05:56:56,639 - INFO - [API] Created new item: Outdoor_Motion_Sensor_Active
+2026-01-21 05:56:56,639 - INFO - [ITEM] Created: Outdoor_Motion_Sensor_Active (Switch) - Successfully created item
+2026-01-21 05:56:56,644 - INFO - [API] Created new item: Sunrise_Time
+2026-01-21 05:56:56,644 - INFO - [ITEM] Created: Sunrise_Time (DateTime) - Successfully created item
+2026-01-21 05:56:56,649 - INFO - [API] Created new item: gOutsideLights
+2026-01-21 05:56:56,650 - INFO - [ITEM] Created: gOutsideLights (Group) - Successfully created item
+2026-01-21 05:56:56,654 - INFO - [API] Created new item: Sunset_Event
+2026-01-21 05:56:56,654 - INFO - [ITEM] Created: Sunset_Event (Switch) - Successfully created item
+2026-01-21 05:56:56,658 - INFO - [API] Created new item: Sunrise_Event
+2026-01-21 05:56:56,659 - INFO - [ITEM] Created: Sunrise_Event (Switch) - Successfully created item
+2026-01-21 05:56:56,664 - INFO - [API] Updated existing item: Mode
+2026-01-21 05:56:56,665 - INFO - [ITEM] Updated: Mode (Number) - Successfully updated item
+2026-01-21 05:56:56,670 - INFO - [API] Created new item: BackSide_Motion_Sensor
+2026-01-21 05:56:56,671 - INFO - [ITEM] Created: BackSide_Motion_Sensor (Contact) - Successfully created item
+2026-01-21 05:56:56,675 - INFO - [API] Created new item: BackSide_Light_Switch
+2026-01-21 05:56:56,676 - INFO - [ITEM] Created: BackSide_Light_Switch (Switch) - Successfully created item
+2026-01-21 05:56:56,680 - INFO - [API] Created new item: FrontSide_Motion_Sensor
+2026-01-21 05:56:56,681 - INFO - [ITEM] Created: FrontSide_Motion_Sensor (Contact) - Successfully created item
+2026-01-21 05:56:56,686 - INFO - [API] Created new item: FrontSide_Light_Switch
+2026-01-21 05:56:56,686 - INFO - [ITEM] Created: FrontSide_Light_Switch (Switch) - Successfully created item
+2026-01-21 05:56:56,690 - INFO - [API] Updated existing item: Presence
+2026-01-21 05:56:56,690 - INFO - [ITEM] Updated: Presence (Number) - Successfully updated item
+2026-01-21 05:56:56,693 - ERROR - [ERROR] ItemCreation in create_item_from_builder for gMotionSensorIndoor: Failed to create/update {'type': 'Group:Switch', 'name': 'gMotionSensorIndoor', 'label': 'Indoor Motion Sensors', 'category': 'Motion', 'tags': ['Motion', 'Indoor', 'Group'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 05:56:56,697 - INFO - [API] Updated existing item: Mode
+2026-01-21 05:56:56,697 - INFO - [ITEM] Updated: Mode (Number) - Successfully updated item
+2026-01-21 05:56:56,701 - INFO - [API] Updated existing item: Presence
+2026-01-21 05:56:56,702 - INFO - [ITEM] Updated: Presence (Number) - Successfully updated item
+2026-01-21 05:56:56,706 - INFO - [API] Updated existing item: Mode
+2026-01-21 05:56:56,706 - INFO - [ITEM] Updated: Mode (Number) - Successfully updated item
+2026-01-21 05:56:56,710 - INFO - [API] Created new item: Shower_Motion_Sensor
+2026-01-21 05:56:56,710 - INFO - [ITEM] Created: Shower_Motion_Sensor (Contact) - Successfully created item
+2026-01-21 05:56:56,714 - INFO - [API] Created new item: Shower_Dimmer
+2026-01-21 05:56:56,714 - INFO - [ITEM] Created: Shower_Dimmer (Dimmer) - Successfully created item
+2026-01-21 05:56:56,719 - INFO - [API] Created new item: Shower_Bench_Light
+2026-01-21 05:56:56,719 - INFO - [ITEM] Created: Shower_Bench_Light (Switch) - Successfully created item
+2026-01-21 05:56:56,723 - INFO - [API] Created new item: Shower_Mirror_Light
+2026-01-21 05:56:56,724 - INFO - [ITEM] Created: Shower_Mirror_Light (Switch) - Successfully created item
+2026-01-21 05:56:56,727 - INFO - [API] Created new item: KF1_B1Short
+2026-01-21 05:56:56,728 - INFO - [ITEM] Created: KF1_B1Short (Switch) - Successfully created item
+2026-01-21 05:56:56,731 - INFO - [API] Updated existing item: Mode
+2026-01-21 05:56:56,732 - INFO - [ITEM] Updated: Mode (Number) - Successfully updated item
+2026-01-21 05:56:56,735 - INFO - [API] Created new item: KF1_B1Long
+2026-01-21 05:56:56,735 - INFO - [ITEM] Created: KF1_B1Long (Switch) - Successfully created item
+2026-01-21 05:56:56,740 - INFO - [API] Created new item: KF1_B2Short
+2026-01-21 05:56:56,741 - INFO - [ITEM] Created: KF1_B2Short (Switch) - Successfully created item
+2026-01-21 05:56:56,744 - INFO - [API] Created new item: KF1_B2Long
+2026-01-21 05:56:56,745 - INFO - [ITEM] Created: KF1_B2Long (Switch) - Successfully created item
+2026-01-21 05:56:56,748 - INFO - [API] Created new item: KF1_B3Short
+2026-01-21 05:56:56,749 - INFO - [ITEM] Created: KF1_B3Short (Switch) - Successfully created item
+2026-01-21 05:56:56,752 - INFO - [API] Created new item: All_Lights_GroundFloor
+2026-01-21 05:56:56,753 - INFO - [ITEM] Created: All_Lights_GroundFloor (Switch) - Successfully created item
+2026-01-21 05:56:56,757 - INFO - [API] Created new item: KF1_B3Long
+2026-01-21 05:56:56,757 - INFO - [ITEM] Created: KF1_B3Long (Switch) - Successfully created item
+2026-01-21 05:56:56,761 - INFO - [API] Created new item: KF1_B4Short
+2026-01-21 05:56:56,761 - INFO - [ITEM] Created: KF1_B4Short (Switch) - Successfully created item
+2026-01-21 05:56:56,764 - INFO - [API] Created new item: All_Lights_FirstFloor
+2026-01-21 05:56:56,765 - INFO - [ITEM] Created: All_Lights_FirstFloor (Switch) - Successfully created item
+2026-01-21 05:56:56,769 - INFO - [API] Created new item: KF1_B4Long
+2026-01-21 05:56:56,769 - INFO - [ITEM] Created: KF1_B4Long (Switch) - Successfully created item
+2026-01-21 05:56:56,774 - INFO - [API] Updated existing item: Mode
+2026-01-21 05:56:56,774 - INFO - [ITEM] Updated: Mode (Number) - Successfully updated item
+2026-01-21 05:56:56,779 - INFO - [API] Created new item: FrontSide_Temp_Sensor
+2026-01-21 05:56:56,779 - INFO - [ITEM] Created: FrontSide_Temp_Sensor (Number) - Successfully created item
+2026-01-21 05:56:56,782 - INFO - [API] Created new item: FrontSide_Engine_Heater
+2026-01-21 05:56:56,783 - INFO - [ITEM] Created: FrontSide_Engine_Heater (Switch) - Successfully created item
+2026-01-21 05:56:56,786 - INFO - [API] Updated existing item: Mode
+2026-01-21 05:56:56,787 - INFO - [ITEM] Updated: Mode (Number) - Successfully updated item
+2026-01-21 05:56:56,791 - INFO - [API] Created new item: Bathroom_Motion_Sensor
+2026-01-21 05:56:56,791 - INFO - [ITEM] Created: Bathroom_Motion_Sensor (Contact) - Successfully created item
+2026-01-21 05:56:56,796 - INFO - [API] Created new item: Bathroom_Dimmer
+2026-01-21 05:56:56,796 - INFO - [ITEM] Created: Bathroom_Dimmer (Dimmer) - Successfully created item
+2026-01-21 05:56:56,800 - INFO - [API] Created new item: Bathroom_Mirror_Light
+2026-01-21 05:56:56,801 - INFO - [ITEM] Created: Bathroom_Mirror_Light (Switch) - Successfully created item
+2026-01-21 05:56:56,801 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 05:56:56,804 - INFO - No bindings found in rules dataset
+2026-01-21 05:56:56,807 - INFO - 
+--- Creating 47 Rules ---
+2026-01-21 05:56:56,811 - INFO -   [API] Created new rule: Entre_Entre_Initialization_1
+2026-01-21 05:56:56,812 - INFO - [RULE] Created: Entre_Entre_Initialization_1 (Entre, Initialization) - Successfully created rule
+2026-01-21 05:56:56,817 - INFO -   [API] Created new rule: Entre_Entre_Adjust_level_at_change_of_Mode_2
+2026-01-21 05:56:56,818 - INFO - [RULE] Created: Entre_Entre_Adjust_level_at_change_of_Mode_2 (Entre, Adjust level at change of Mode) - Successfully created rule
+2026-01-21 05:56:56,821 - INFO -   [API] Created new rule: Entre_Entre_Turn_on_lights_by_movement_3
+2026-01-21 05:56:56,821 - INFO - [RULE] Created: Entre_Entre_Turn_on_lights_by_movement_3 (Entre, Turn on lights by movement) - Successfully created rule
+2026-01-21 05:56:56,824 - INFO -   [API] Created new rule: Entre_Entre_Turn_on_lights_when_dark_4
+2026-01-21 05:56:56,824 - INFO - [RULE] Created: Entre_Entre_Turn_on_lights_when_dark_4 (Entre, Turn on lights when dark) - Successfully created rule
+2026-01-21 05:56:56,829 - INFO -   [API] Created new rule: Entre_Entre_Turn_off_by_schedule_5
+2026-01-21 05:56:56,829 - INFO - [RULE] Created: Entre_Entre_Turn_off_by_schedule_5 (Entre, Turn off by schedule) - Successfully created rule
+2026-01-21 05:56:56,832 - INFO -   [API] Created new rule: Entre_Entre_Store_new_level_6
+2026-01-21 05:56:56,832 - INFO - [RULE] Created: Entre_Entre_Store_new_level_6 (Entre, Store new level) - Successfully created rule
+2026-01-21 05:56:56,835 - INFO -   [API] Created new rule: IndoorLights_IndoorLights_Turn_on_lights_when_home_1
+2026-01-21 05:56:56,835 - INFO - [RULE] Created: IndoorLights_IndoorLights_Turn_on_lights_when_home_1 (IndoorLights, Turn on lights when home) - Successfully created rule
+2026-01-21 05:56:56,838 - INFO -   [API] Created new rule: IndoorLights_IndoorLights_Turn_off_lights_when_away_2
+2026-01-21 05:56:56,839 - INFO - [RULE] Created: IndoorLights_IndoorLights_Turn_off_lights_when_away_2 (IndoorLights, Turn off lights when away) - Successfully created rule
+2026-01-21 05:56:56,842 - INFO -   [API] Created new rule: IndoorLights_IndoorLights_Turn_off_lights_when_night_3
+2026-01-21 05:56:56,842 - INFO - [RULE] Created: IndoorLights_IndoorLights_Turn_off_lights_when_night_3 (IndoorLights, Turn off lights when night) - Successfully created rule
+2026-01-21 05:56:56,846 - INFO -   [API] Created new rule: OutsideLights_Slck_utebelysning_om_den_r_tnd_av_rrelse_1
+2026-01-21 05:56:56,846 - INFO - [RULE] Created: OutsideLights_Slck_utebelysning_om_den_r_tnd_av_rrelse_1 (Släck utebelysning om den är tänd av rörelse) - Successfully created rule
+2026-01-21 05:56:56,849 - INFO -   [API] Created new rule: OutsideLights_Tnd_utebelysning_eftermiddag_2
+2026-01-21 05:56:56,849 - INFO - [RULE] Created: OutsideLights_Tnd_utebelysning_eftermiddag_2 (Tänd utebelysning eftermiddag) - Successfully created rule
+2026-01-21 05:56:56,851 - INFO -   [API] Created new rule: OutsideLights_Tnd_utebelysning_morgon_vardag_3
+2026-01-21 05:56:56,852 - INFO - [RULE] Created: OutsideLights_Tnd_utebelysning_morgon_vardag_3 (Tänd utebelysning morgon, vardag) - Successfully created rule
+2026-01-21 05:56:56,854 - INFO -   [API] Created new rule: OutsideLights_Tnd_utebelysning_morgon_helg_4
+2026-01-21 05:56:56,854 - INFO - [RULE] Created: OutsideLights_Tnd_utebelysning_morgon_helg_4 (Tänd utebelysning morgon, helg) - Successfully created rule
+2026-01-21 05:56:56,857 - INFO -   [API] Created new rule: OutsideLights_Slck_utebelysning_morgon_5
+2026-01-21 05:56:56,857 - INFO - [RULE] Created: OutsideLights_Slck_utebelysning_morgon_5 (Släck utebelysning morgon) - Successfully created rule
+2026-01-21 05:56:56,860 - INFO -   [API] Created new rule: OutsideLights_Slck_utebelysning_kvll_vardag_6
+2026-01-21 05:56:56,860 - INFO - [RULE] Created: OutsideLights_Slck_utebelysning_kvll_vardag_6 (Släck utebelysning kväll, vardag) - Successfully created rule
+2026-01-21 05:56:56,862 - INFO -   [API] Created new rule: OutsideLights_Slck_utebelysning_kvll_helg_7
+2026-01-21 05:56:56,862 - INFO - [RULE] Created: OutsideLights_Slck_utebelysning_kvll_helg_7 (Släck utebelysning kväll, helg) - Successfully created rule
+2026-01-21 05:56:56,865 - INFO -   [API] Created new rule: OutsideLights_Slck_utebelysning_vid_lgenatt_8
+2026-01-21 05:56:56,865 - INFO - [RULE] Created: OutsideLights_Slck_utebelysning_vid_lgenatt_8 (Släck utebelysning vid läge=natt) - Successfully created rule
+2026-01-21 05:56:56,867 - INFO -   [API] Created new rule: OutsideLights_Tnd_utebelysning_vid_rrelse_frrd_9
+2026-01-21 05:56:56,868 - INFO - [RULE] Created: OutsideLights_Tnd_utebelysning_vid_rrelse_frrd_9 (Tänd utebelysning vid rörelse förråd) - Successfully created rule
+2026-01-21 05:56:56,870 - INFO -   [API] Created new rule: OutsideLights_Slck_utebelysning_vid_rrelse_frrd_10
+2026-01-21 05:56:56,870 - INFO - [RULE] Created: OutsideLights_Slck_utebelysning_vid_rrelse_frrd_10 (Släck utebelysning vid rörelse förråd) - Successfully created rule
+2026-01-21 05:56:56,872 - INFO -   [API] Created new rule: OutsideLights_Tnd_utebelysning_vid_rrelse_framsida_11
+2026-01-21 05:56:56,873 - INFO - [RULE] Created: OutsideLights_Tnd_utebelysning_vid_rrelse_framsida_11 (Tänd utebelysning vid rörelse framsida) - Successfully created rule
+2026-01-21 05:56:56,875 - INFO -   [API] Created new rule: OutsideLights_Slck_utebelysning_vid_rrelse_framsida_12
+2026-01-21 05:56:56,875 - INFO - [RULE] Created: OutsideLights_Slck_utebelysning_vid_rrelse_framsida_12 (Släck utebelysning vid rörelse framsida) - Successfully created rule
+2026-01-21 05:56:56,877 - INFO -   [API] Created new rule: Presence_Presence_Initiering_1
+2026-01-21 05:56:56,878 - INFO - [RULE] Created: Presence_Presence_Initiering_1 (Presence, Initiering) - Successfully created rule
+2026-01-21 05:56:56,880 - INFO -   [API] Created new rule: Presence_Presence_Register_movement_2
+2026-01-21 05:56:56,881 - INFO - [RULE] Created: Presence_Presence_Register_movement_2 (Presence, Register movement) - Successfully created rule
+2026-01-21 05:56:56,884 - INFO -   [API] Created new rule: Presence_Presence_Check_latest_movement_3
+2026-01-21 05:56:56,885 - INFO - [RULE] Created: Presence_Presence_Check_latest_movement_3 (Presence, Check latest movement) - Successfully created rule
+2026-01-21 05:56:56,887 - INFO -   [API] Created new rule: Presence_Presence_Check_latest_presencechange_4
+2026-01-21 05:56:56,887 - INFO - [RULE] Created: Presence_Presence_Check_latest_presencechange_4 (Presence, Check latest presence-change) - Successfully created rule
+2026-01-21 05:56:56,889 - INFO -   [API] Created new rule: Mode_Mode_Initialization_1
+2026-01-21 05:56:56,890 - INFO - [RULE] Created: Mode_Mode_Initialization_1 (Mode, Initialization) - Successfully created rule
+2026-01-21 05:56:56,893 - INFO -   [API] Created new rule: Mode_Mode_Follow_change_of_Presence_2
+2026-01-21 05:56:56,894 - INFO - [RULE] Created: Mode_Mode_Follow_change_of_Presence_2 (Mode, Follow change of Presence) - Successfully created rule
+2026-01-21 05:56:56,897 - INFO -   [API] Created new rule: Dusch_Shower_Initialization_1
+2026-01-21 05:56:56,897 - INFO - [RULE] Created: Dusch_Shower_Initialization_1 (Shower, Initialization) - Successfully created rule
+2026-01-21 05:56:56,900 - INFO -   [API] Created new rule: Dusch_Shower_Turn_off_by_schedule_2
+2026-01-21 05:56:56,901 - INFO - [RULE] Created: Dusch_Shower_Turn_off_by_schedule_2 (Shower, Turn off by schedule) - Successfully created rule
+2026-01-21 05:56:56,903 - INFO -   [API] Created new rule: Dusch_Shower_Turn_on_by_movement_3
+2026-01-21 05:56:56,903 - INFO - [RULE] Created: Dusch_Shower_Turn_on_by_movement_3 (Shower, Turn on by movement) - Successfully created rule
+2026-01-21 05:56:56,906 - INFO -   [API] Created new rule: Dusch_Shower_Ajust_level_at_change_of_Mode_4
+2026-01-21 05:56:56,906 - INFO - [RULE] Created: Dusch_Shower_Ajust_level_at_change_of_Mode_4 (Shower, Ajust level at change of Mode) - Successfully created rule
+2026-01-21 05:56:56,909 - INFO -   [API] Created new rule: Dusch_Shower_Store_new_level_5
+2026-01-21 05:56:56,909 - INFO - [RULE] Created: Dusch_Shower_Store_new_level_5 (Shower, Store new level) - Successfully created rule
+2026-01-21 05:56:56,912 - INFO -   [API] Created new rule: Remote_gen5_Knapp_1_kort_Stt_Hemma_1
+2026-01-21 05:56:56,913 - INFO - [RULE] Created: Remote_gen5_Knapp_1_kort_Stt_Hemma_1 (Knapp 1, kort. Sätt Hemma) - Successfully created rule
+2026-01-21 05:56:56,915 - INFO -   [API] Created new rule: Remote_gen5_Knapp_1_lng_Stt_Natt_2
+2026-01-21 05:56:56,916 - INFO - [RULE] Created: Remote_gen5_Knapp_1_lng_Stt_Natt_2 (Knapp 1, lång. Sätt Natt) - Successfully created rule
+2026-01-21 05:56:56,919 - INFO -   [API] Created new rule: Remote_gen5_Knapp_2_kort_Stt_Borta_3
+2026-01-21 05:56:56,919 - INFO - [RULE] Created: Remote_gen5_Knapp_2_kort_Stt_Borta_3 (Knapp 2, kort. Sätt Borta) - Successfully created rule
+2026-01-21 05:56:56,922 - INFO -   [API] Created new rule: Remote_gen5_Knapp_2_lng_Stt_Semester_4
+2026-01-21 05:56:56,922 - INFO - [RULE] Created: Remote_gen5_Knapp_2_lng_Stt_Semester_4 (Knapp 2, lång. Sätt Semester) - Successfully created rule
+2026-01-21 05:56:56,925 - INFO -   [API] Created new rule: Remote_gen5_Knapp_3_kort_Tnd_nedervning_5
+2026-01-21 05:56:56,925 - INFO - [RULE] Created: Remote_gen5_Knapp_3_kort_Tnd_nedervning_5 (Knapp 3, kort. Tänd nedervåning) - Successfully created rule
+2026-01-21 05:56:56,928 - INFO -   [API] Created new rule: Remote_gen5_Knapp_3_lng_Slck_nedervning_6
+2026-01-21 05:56:56,928 - INFO - [RULE] Created: Remote_gen5_Knapp_3_lng_Slck_nedervning_6 (Knapp 3, lång. Släck nedervåning) - Successfully created rule
+2026-01-21 05:56:56,930 - INFO -   [API] Created new rule: Remote_gen5_Knapp_4_kort_Tnd_vervning_7
+2026-01-21 05:56:56,931 - INFO - [RULE] Created: Remote_gen5_Knapp_4_kort_Tnd_vervning_7 (Knapp 4, kort. Tänd övervåning) - Successfully created rule
+2026-01-21 05:56:56,933 - INFO -   [API] Created new rule: Remote_gen5_Knapp_4_lng_Slck_vervning_8
+2026-01-21 05:56:56,934 - INFO - [RULE] Created: Remote_gen5_Knapp_4_lng_Slck_vervning_8 (Knapp 4, lång. Släck övervåning) - Successfully created rule
+2026-01-21 05:56:56,936 - INFO -   [API] Created new rule: EngineHeater_Framsida_Starta_motorvrmare_1
+2026-01-21 05:56:56,937 - INFO - [RULE] Created: EngineHeater_Framsida_Starta_motorvrmare_1 (Framsida, Starta motorvärmare) - Successfully created rule
+2026-01-21 05:56:56,942 - INFO -   [API] Created new rule: EngineHeater_Framsida_stng_av_motorvrmare_2
+2026-01-21 05:56:56,942 - INFO - [RULE] Created: EngineHeater_Framsida_stng_av_motorvrmare_2 (Framsida, stäng av motorvärmare) - Successfully created rule
+2026-01-21 05:56:56,945 - INFO -   [API] Created new rule: Bathroom_Bathroom_Initialization_1
+2026-01-21 05:56:56,946 - INFO - [RULE] Created: Bathroom_Bathroom_Initialization_1 (Bathroom, Initialization) - Successfully created rule
+2026-01-21 05:56:56,948 - INFO -   [API] Created new rule: Bathroom_Bathroom_Turn_off_with_schedule_2
+2026-01-21 05:56:56,949 - INFO - [RULE] Created: Bathroom_Bathroom_Turn_off_with_schedule_2 (Bathroom, Turn off with schedule) - Successfully created rule
+2026-01-21 05:56:56,952 - INFO -   [API] Created new rule: Bathroom_Bathroom_Turn_on_by_movement_3
+2026-01-21 05:56:56,953 - INFO - [RULE] Created: Bathroom_Bathroom_Turn_on_by_movement_3 (Bathroom, Turn on by movement) - Successfully created rule
+2026-01-21 05:56:56,955 - INFO -   [API] Created new rule: Bathroom_Bathroom_Adjust_level_at_change_of_Mode_4
+2026-01-21 05:56:56,956 - INFO - [RULE] Created: Bathroom_Bathroom_Adjust_level_at_change_of_Mode_4 (Bathroom, Adjust level at change of Mode) - Successfully created rule
+2026-01-21 05:56:56,958 - INFO -   [API] Created new rule: Bathroom_Bathroom_Store_changed_level_5
+2026-01-21 05:56:56,958 - INFO - [RULE] Created: Bathroom_Bathroom_Store_changed_level_5 (Bathroom, Store changed level) - Successfully created rule
+2026-01-21 05:56:56,958 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 05:56:56,958 - INFO - Execution completed at 2026-01-21 05:56:56.958772
+2026-01-21 05:56:56,958 - INFO - Total duration: 204.46 seconds
+2026-01-21 05:56:56,959 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 05:56:56,959 - INFO - Items Created: 33
+2026-01-21 05:56:56,959 - INFO - Items Updated: 9
+2026-01-21 05:56:56,959 - INFO - Rules Created: 47
+2026-01-21 05:56:56,959 - INFO - Rules Skipped: 0
+2026-01-21 05:56:56,959 - INFO - Bindings Installed: 0
+2026-01-21 05:56:56,959 - INFO - Bindings Failed: 0
+2026-01-21 05:56:56,959 - INFO - Bindings Not Installable: 0
+2026-01-21 05:56:56,959 - INFO - Errors: 5
+2026-01-21 05:56:56,959 - INFO - Success Rate: 94.38%
+2026-01-21 05:56:56,959 - INFO - 
+All logs saved to: shared_data/20260121_055332_gemini_fully_swenden
+2026-01-21 05:56:56,960 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_055332_gemini_fully_swenden/complete.txt

@@ -1,0 +1,60 @@
+SUMMARY
+App Name,conf_9
+Experiment Mode,gemini
+Execution Folder,20260121_184321_gemini_conf_9
+Total Expected,35
+Total Created,37
+Correctly Created,27
+Misconfigured,8
+Missing,0
+Extra,2
+Accuracy (%),77.14
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Jardin_Temperatura_Max,Number,Temperatura Maxima de Hoy [%.1f °C]
+Humidex_Jardin,Number,Sensacion Termica Jardin [%.1f °C]
+Jardin_Temperatura,Number,Temperatura Jardin [%.1f °C]
+Jardin_TemperaturaRTC_Min,Number,Temperatura-RTC Minima de Hoy [%.1f °C]
+Timer2Guardar,String,[%s]
+BotonPuertaExterior,Switch,Boton Puerta Exterior
+RiegoRegar,Switch,Riego
+Jardin_Humedad,Number,Humedad Jardin [%.1f %%]
+Jardin_Humedad_Min,Number,Humedad Minima de Hoy [%.1f %%]
+PuertaExterior,Switch,Puerta Exterior
+RiegoTimer2Hora,Number,Hora [%d]
+Humidex_Jardin_Max,Number,Sensacion Termica Maxima Jardin [%.1f °C]
+Timer1Guardar,String,[%s]
+BotonPorton,Switch,Porton Electrico
+gReachable,Group,
+Humidex_Jardin_Min,Number,Sensacion Termica Minima Jardin [%.1f °C]
+RiegoTimer1Hora,Number,Hora [%d]
+Jardin_TemperaturaRTC,Number,Temperatura-RTC Jardin [%.1f °C]
+BotonPortonFunciones,String,Porton Electrico
+RiegoTimer2Minuto,Number,Minuto [%d]
+RiegoTimer2,String,Timer 2 [%s]
+RiegoTimer1Minuto,Number,Minuto [%d]
+Jardin_Temperatura_Min,Number,Temperatura Minima de Hoy [%.1f °C]
+RiegoRelojSyncFlag,Switch,Sincronizar Reloj
+Jardin_TemperaturaRTC_Max,Number,Temperatura-RTC Maxima de Hoy [%.1f °C]
+RiegoTimer1,String,Timer 1 [%s]
+Jardin_Humedad_Max,Number,Humedad Maxima de Hoy [%.1f %%]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Sonoff_Action,String,Switch,Type mismatch
+RiegoRelojSync,String,DateTime,Type mismatch
+Sonoff_Action_Test,String,Switch,Type mismatch
+Timer2GuardarButton,String,Switch,Type mismatch
+Jardin_TemperaturaRTC_LastUpdate,DateTime,String,Type mismatch
+Timer1GuardarButton,String,Switch,Type mismatch
+Jardin_Temperatura_LastUpdate,DateTime,String,Type mismatch
+Jardin_Humedad_LastUpdate,DateTime,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+sonoff_device_ids_test,String,Created
+sonoff_sonoff_device_ids_tests_test,String,Created

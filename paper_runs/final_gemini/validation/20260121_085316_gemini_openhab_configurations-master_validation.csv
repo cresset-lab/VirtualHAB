@@ -1,0 +1,37 @@
+SUMMARY
+App Name,openhab_configurations-master
+Experiment Mode,gemini
+Execution Folder,20260121_085316_gemini_openhab_configurations-master
+Total Expected,11
+Total Created,14
+Correctly Created,11
+Misconfigured,0
+Missing,0
+Extra,3
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+OU_Garage_Light,Switch,Garage Light
+Alarm_Arming_Switch,Switch,
+F2_Bedroom_Door,Contact,Bedroom Door [%s]
+OU_Water_Pump,Switch,Water Fountain
+AT_Geyser,Switch,Geyser
+GF_LivingRoom_Door,Contact,Sitting Room Door [%s]
+Alarm_Panic_Btn,Switch,
+Alarm_Door_Status_Light_NO_DISPLAY,Switch,
+OU_Backyard_Light,Switch,Garden Light
+GF_Front_Door,Contact,Front Door [%s]
+Alarm_Panic_Level_One_NO_DISPLAY,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+keith_pc_is_on,Switch,Created
+ishmael_huawei_is_home,Switch,Created
+esther_huawei_is_home,Switch,Created

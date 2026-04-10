@@ -1,0 +1,152 @@
+2026-01-20 07:34:33,361 - INFO - Execution started at 2026-01-20 07:34:33.361594
+2026-01-20 07:34:33,365 - INFO - Output directory: shared_data/20260120_073433_gemini_ComfoAirQ-Homie-master
+2026-01-20 07:34:33,365 - INFO - Output directory: shared_data/20260120_073433_gemini_ComfoAirQ-Homie-master
+2026-01-20 07:34:33,366 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:34:33,366 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:34:33,372 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:34:36,374 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:34:39,422 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:34:42,475 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:34:45,524 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:34:45,524 - INFO - Fetched - 22 successfully.
+ **** OpenHAB is ready! ****
+2026-01-20 07:34:45,524 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-20 07:34:45,524 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-20 07:34:45,525 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-20 07:34:45,525 - INFO - 
+--- Deleting All Rules ---
+2026-01-20 07:34:45,534 - INFO - [API] Fetched all rules successfully.
+2026-01-20 07:34:45,534 - INFO - [WARN] No filter specified. Deleting all 9 rules.
+2026-01-20 07:34:45,541 - INFO -   [DELETED] Rule: ComfoAirQ_Update_Ventilation_Gateway_Connection_State_Last_Update_4
+2026-01-20 07:34:45,546 - INFO -   [DELETED] Rule: ComfoAirQ_Set_Reload_Homie_Devices_on_System_start_3
+2026-01-20 07:34:45,551 - INFO -   [DELETED] Rule: ComfoAirQ_set_EQ_Ventilation_Fan_Mode_End_Date_8
+2026-01-20 07:34:45,555 - INFO -   [DELETED] Rule: ComfoAirQ_set_EQ_Ventilation_State_7
+2026-01-20 07:34:45,560 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-20 07:34:45,563 - INFO -   [DELETED] Rule: ComfoAirQ_gEQ_Ventilation_Conditions_update_state_6
+2026-01-20 07:34:45,566 - INFO -   [DELETED] Rule: ComfoAirQ_Reload_ComfoAirQ_Homie_2
+2026-01-20 07:34:45,570 - INFO -   [DELETED] Rule: ComfoAirQ_Check_and_Reload_ComfoAirQ_Homie_5
+2026-01-20 07:34:45,573 - INFO -   [DELETED] Rule: ComfoAirQ_gEQ_Ventilation_Mode_End_Date_String_update_end_date_1
+2026-01-20 07:34:45,574 - INFO - Deleted 8 rules, failed 1.
+2026-01-20 07:34:45,574 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-20 07:34:45,574 - INFO - 
+--- Deleting All Items ---
+2026-01-20 07:34:45,579 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:34:45,580 - INFO - [WARN] No filter specified. Deleting all 22 items.
+2026-01-20 07:34:45,583 - INFO -   [DELETED] Item: EQ_Ventilation_Supply_Fan_Start_Time
+2026-01-20 07:34:45,585 - INFO -   [DELETED] Item: EQ_Ventilation_Operation_Mode_End_Date_String
+2026-01-20 07:34:45,587 - INFO -   [DELETED] Item: EQ_Ventilation_Temperature_Passive
+2026-01-20 07:34:45,590 - INFO -   [DELETED] Item: gEQ_Ventilation_Conditions
+2026-01-20 07:34:45,594 - INFO -   [DELETED] Item: vQ_Ventilation_Gateway_Connection_State_Last_Update
+2026-01-20 07:34:45,596 - INFO -   [DELETED] Item: EQ_Ventilation_State
+2026-01-20 07:34:45,598 - INFO -   [DELETED] Item: EQ_Ventilation_Fan_Mode_End_Date
+2026-01-20 07:34:45,599 - INFO -   [DELETED] Item: EQ_Ventilation_Gateway_Connection_State
+2026-01-20 07:34:45,601 - INFO -   [DELETED] Item: vEQ_Ventilation_Gateway_Reload_Timer
+2026-01-20 07:34:45,603 - INFO -   [DELETED] Item: EQ_Ventilation_Exhaust_Fan_Start_Date
+2026-01-20 07:34:45,605 - INFO -   [DELETED] Item: gEQ_Ventilation_Mode_End_Date_String
+2026-01-20 07:34:45,607 - INFO -   [DELETED] Item: EQ_Ventilation_Outdoor_Conditions
+2026-01-20 07:34:45,609 - INFO -   [DELETED] Item: EQ_Ventilation_Exhaust_Fan_Start_Time
+2026-01-20 07:34:45,611 - INFO -   [DELETED] Item: EQ_Ventilation_Humidity_Comfort
+2026-01-20 07:34:45,613 - INFO -   [DELETED] Item: EQ_Ventilation_Current_Mode
+2026-01-20 07:34:45,615 - INFO -   [DELETED] Item: EQ_Ventilation_Bypass_State
+2026-01-20 07:34:45,617 - INFO -   [DELETED] Item: EQ_Ventilation_Outdoor_Temperature
+2026-01-20 07:34:45,618 - INFO -   [DELETED] Item: EQ_Ventilation_Supply_Flow
+2026-01-20 07:34:45,620 - INFO -   [DELETED] Item: EQ_Ventilation_Supply_Fan_Start_Date
+2026-01-20 07:34:45,622 - INFO -   [DELETED] Item: EQ_Ventilation_Supply_Temperature
+2026-01-20 07:34:45,624 - INFO -   [DELETED] Item: EQ_Ventilation_Exhaust_Flow
+2026-01-20 07:34:45,626 - INFO -   [DELETED] Item: gEQ_Ventilation_State
+2026-01-20 07:34:45,626 - INFO - Deleted 22 items, failed 0.
+2026-01-20 07:34:45,626 - INFO - 
+--- Cleanup Complete ---
+2026-01-20 07:34:48,851 - INFO - 
+--- Creating 22 Items ---
+2026-01-20 07:34:48,869 - INFO - [API] Created new item: gEQ_Ventilation_Mode_End_Date_String
+2026-01-20 07:34:48,870 - INFO - [ITEM] Created: gEQ_Ventilation_Mode_End_Date_String (Group) - Successfully created item
+2026-01-20 07:34:48,876 - INFO - [API] Created new item: EQ_Ventilation_Operation_Mode_End_Date_String
+2026-01-20 07:34:48,877 - INFO - [ITEM] Created: EQ_Ventilation_Operation_Mode_End_Date_String (DateTime) - Successfully created item
+2026-01-20 07:34:48,881 - INFO - [API] Created new item: vEQ_Ventilation_Gateway_Reload_Timer
+2026-01-20 07:34:48,882 - INFO - [ITEM] Created: vEQ_Ventilation_Gateway_Reload_Timer (Switch) - Successfully created item
+2026-01-20 07:34:48,886 - INFO - [API] Created new item: EQ_Ventilation_Gateway_Connection_State
+2026-01-20 07:34:48,886 - INFO - [ITEM] Created: EQ_Ventilation_Gateway_Connection_State (String) - Successfully created item
+2026-01-20 07:34:48,889 - INFO - [API] Created new item: vQ_Ventilation_Gateway_Connection_State_Last_Update
+2026-01-20 07:34:48,890 - INFO - [ITEM] Created: vQ_Ventilation_Gateway_Connection_State_Last_Update (DateTime) - Successfully created item
+2026-01-20 07:34:48,893 - INFO - [API] Created new item: gEQ_Ventilation_Conditions
+2026-01-20 07:34:48,893 - INFO - [ITEM] Created: gEQ_Ventilation_Conditions (Group) - Successfully created item
+2026-01-20 07:34:48,897 - INFO - [API] Created new item: EQ_Ventilation_Temperature_Passive
+2026-01-20 07:34:48,898 - INFO - [ITEM] Created: EQ_Ventilation_Temperature_Passive (Number) - Successfully created item
+2026-01-20 07:34:48,901 - INFO - [API] Created new item: EQ_Ventilation_Humidity_Comfort
+2026-01-20 07:34:48,902 - INFO - [ITEM] Created: EQ_Ventilation_Humidity_Comfort (Number) - Successfully created item
+2026-01-20 07:34:48,905 - INFO - [API] Created new item: EQ_Ventilation_Outdoor_Conditions
+2026-01-20 07:34:48,906 - INFO - [ITEM] Created: EQ_Ventilation_Outdoor_Conditions (String) - Successfully created item
+2026-01-20 07:34:48,908 - INFO - [API] Created new item: gEQ_Ventilation_State
+2026-01-20 07:34:48,909 - INFO - [ITEM] Created: gEQ_Ventilation_State (Group) - Successfully created item
+2026-01-20 07:34:48,912 - INFO - [API] Created new item: EQ_Ventilation_Outdoor_Temperature
+2026-01-20 07:34:48,912 - INFO - [ITEM] Created: EQ_Ventilation_Outdoor_Temperature (Number) - Successfully created item
+2026-01-20 07:34:48,915 - INFO - [API] Created new item: EQ_Ventilation_Supply_Temperature
+2026-01-20 07:34:48,915 - INFO - [ITEM] Created: EQ_Ventilation_Supply_Temperature (Number) - Successfully created item
+2026-01-20 07:34:48,918 - INFO - [API] Created new item: EQ_Ventilation_Current_Mode
+2026-01-20 07:34:48,918 - INFO - [ITEM] Created: EQ_Ventilation_Current_Mode (String) - Successfully created item
+2026-01-20 07:34:48,924 - INFO - [API] Created new item: EQ_Ventilation_Supply_Flow
+2026-01-20 07:34:48,924 - INFO - [ITEM] Created: EQ_Ventilation_Supply_Flow (Number) - Successfully created item
+2026-01-20 07:34:48,927 - INFO - [API] Created new item: EQ_Ventilation_Exhaust_Flow
+2026-01-20 07:34:48,928 - INFO - [ITEM] Created: EQ_Ventilation_Exhaust_Flow (Number) - Successfully created item
+2026-01-20 07:34:48,931 - INFO - [API] Created new item: EQ_Ventilation_Bypass_State
+2026-01-20 07:34:48,931 - INFO - [ITEM] Created: EQ_Ventilation_Bypass_State (Number) - Successfully created item
+2026-01-20 07:34:48,934 - INFO - [API] Created new item: EQ_Ventilation_State
+2026-01-20 07:34:48,934 - INFO - [ITEM] Created: EQ_Ventilation_State (String) - Successfully created item
+2026-01-20 07:34:48,937 - INFO - [API] Created new item: EQ_Ventilation_Supply_Fan_Start_Time
+2026-01-20 07:34:48,937 - INFO - [ITEM] Created: EQ_Ventilation_Supply_Fan_Start_Time (Number) - Successfully created item
+2026-01-20 07:34:48,939 - INFO - [API] Created new item: EQ_Ventilation_Exhaust_Fan_Start_Time
+2026-01-20 07:34:48,940 - INFO - [ITEM] Created: EQ_Ventilation_Exhaust_Fan_Start_Time (Number) - Successfully created item
+2026-01-20 07:34:48,942 - INFO - [API] Created new item: EQ_Ventilation_Fan_Mode_End_Date
+2026-01-20 07:34:48,943 - INFO - [ITEM] Created: EQ_Ventilation_Fan_Mode_End_Date (DateTime) - Successfully created item
+2026-01-20 07:34:48,946 - INFO - [API] Created new item: EQ_Ventilation_Supply_Fan_Start_Date
+2026-01-20 07:34:48,946 - INFO - [ITEM] Created: EQ_Ventilation_Supply_Fan_Start_Date (DateTime) - Successfully created item
+2026-01-20 07:34:48,949 - INFO - [API] Created new item: EQ_Ventilation_Exhaust_Fan_Start_Date
+2026-01-20 07:34:48,949 - INFO - [ITEM] Created: EQ_Ventilation_Exhaust_Fan_Start_Date (DateTime) - Successfully created item
+2026-01-20 07:34:48,949 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-20 07:34:48,950 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-20 07:34:48,950 - INFO -   - mqtt: MQTT thing channels (in 1 file(s))
+2026-01-20 07:34:48,950 - INFO - 
+--- Installing Bindings ---
+2026-01-20 07:34:48,956 - INFO - [API] Successfully installed addon: binding-mqtt
+2026-01-20 07:34:48,956 - INFO - [BINDING] Installed: mqtt - MQTT thing channels
+2026-01-20 07:34:48,956 - INFO -   [BINDING] Success: Binding 'mqtt' installed
+2026-01-20 07:34:48,957 - INFO - 
+--- Creating 8 Rules ---
+2026-01-20 07:34:48,961 - INFO -   [API] Created new rule: ComfoAirQ_gEQ_Ventilation_Mode_End_Date_String_update_end_date_1
+2026-01-20 07:34:48,962 - INFO - [RULE] Created: ComfoAirQ_gEQ_Ventilation_Mode_End_Date_String_update_end_date_1 (gEQ_Ventilation_Mode_End_Date_String update end date) - Successfully created rule
+2026-01-20 07:34:48,967 - INFO -   [API] Created new rule: ComfoAirQ_Reload_ComfoAirQ_Homie_2
+2026-01-20 07:34:48,968 - INFO - [RULE] Created: ComfoAirQ_Reload_ComfoAirQ_Homie_2 (Reload ComfoAirQ Homie) - Successfully created rule
+2026-01-20 07:34:48,971 - INFO -   [API] Created new rule: ComfoAirQ_Set_Reload_Homie_Devices_on_System_start_3
+2026-01-20 07:34:48,972 - INFO - [RULE] Created: ComfoAirQ_Set_Reload_Homie_Devices_on_System_start_3 (Set Reload Homie Devices on System start) - Successfully created rule
+2026-01-20 07:34:48,980 - INFO -   [API] Created new rule: ComfoAirQ_Update_Ventilation_Gateway_Connection_State_Last_Update_4
+2026-01-20 07:34:48,980 - INFO - [RULE] Created: ComfoAirQ_Update_Ventilation_Gateway_Connection_State_Last_Update_4 (Update Ventilation_Gateway_Connection_State_Last_Update) - Successfully created rule
+2026-01-20 07:34:48,984 - INFO -   [API] Created new rule: ComfoAirQ_Check_and_Reload_ComfoAirQ_Homie_5
+2026-01-20 07:34:48,984 - INFO - [RULE] Created: ComfoAirQ_Check_and_Reload_ComfoAirQ_Homie_5 (Check and Reload ComfoAirQ Homie) - Successfully created rule
+2026-01-20 07:34:48,988 - INFO -   [API] Created new rule: ComfoAirQ_gEQ_Ventilation_Conditions_update_state_6
+2026-01-20 07:34:48,989 - INFO - [RULE] Created: ComfoAirQ_gEQ_Ventilation_Conditions_update_state_6 (gEQ_Ventilation_Conditions update state) - Successfully created rule
+2026-01-20 07:34:48,994 - INFO -   [API] Created new rule: ComfoAirQ_set_EQ_Ventilation_State_7
+2026-01-20 07:34:48,994 - INFO - [RULE] Created: ComfoAirQ_set_EQ_Ventilation_State_7 (set EQ_Ventilation_State) - Successfully created rule
+2026-01-20 07:34:49,000 - INFO -   [API] Created new rule: ComfoAirQ_set_EQ_Ventilation_Fan_Mode_End_Date_8
+2026-01-20 07:34:49,001 - INFO - [RULE] Created: ComfoAirQ_set_EQ_Ventilation_Fan_Mode_End_Date_8 (set EQ_Ventilation_Fan_Mode_End_Date) - Successfully created rule
+2026-01-20 07:34:49,001 - INFO - All operations complete - going into STAND BY ...
+2026-01-20 07:34:49,001 - INFO - Execution completed at 2026-01-20 07:34:49.001587
+2026-01-20 07:34:49,001 - INFO - Total duration: 15.64 seconds
+2026-01-20 07:34:49,002 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-20 07:34:49,002 - INFO - Items Created: 22
+2026-01-20 07:34:49,003 - INFO - Items Updated: 0
+2026-01-20 07:34:49,003 - INFO - Rules Created: 8
+2026-01-20 07:34:49,003 - INFO - Rules Skipped: 0
+2026-01-20 07:34:49,003 - INFO - Bindings Installed: 1
+2026-01-20 07:34:49,003 - INFO - Bindings Failed: 0
+2026-01-20 07:34:49,003 - INFO - Bindings Not Installable: 0
+2026-01-20 07:34:49,003 - INFO - Errors: 1
+2026-01-20 07:34:49,003 - INFO - Success Rate: 96.77%
+2026-01-20 07:34:49,003 - INFO - 
+All logs saved to: shared_data/20260120_073433_gemini_ComfoAirQ-Homie-master
+2026-01-20 07:34:49,004 - INFO - Created completion marker: shared_data/20260120_073433_gemini_ComfoAirQ-Homie-master/complete.txt

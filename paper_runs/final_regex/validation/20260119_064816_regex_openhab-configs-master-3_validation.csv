@@ -1,0 +1,30 @@
+SUMMARY
+App Name,openhab-configs-master-3
+Experiment Mode,regex
+Execution Folder,20260119_064816_regex_openhab-configs-master-3
+Total Expected,7
+Total Created,7
+Correctly Created,5
+Misconfigured,2
+Missing,0
+Extra,0
+Accuracy (%),71.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ArdenReadingLights,Switch,
+IndiaReadingLights,Switch,
+Sunset_Event,Switch,
+PatioWallLight,Switch,
+Github_Pull_Configs,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+MasterBathLights,Dimmer,Switch,Type mismatch
+GarageDoorSensor,Switch,Contact,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

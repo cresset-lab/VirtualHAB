@@ -1,0 +1,317 @@
+2026-01-19 06:29:58,848 - INFO - Execution started at 2026-01-19 06:29:58.848686
+2026-01-19 06:29:58,848 - INFO - Output directory: shared_data/20260119_062958_regex_my-openhab-config-master
+2026-01-19 06:29:58,849 - INFO - Output directory: shared_data/20260119_062958_regex_my-openhab-config-master
+2026-01-19 06:29:58,849 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:29:58,849 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:29:58,851 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:30:01,854 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:30:04,928 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:30:07,986 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:30:10,993 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:30:14,096 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:30:14,096 - INFO - Fetched - 1 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:30:14,096 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:30:14,096 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:30:14,096 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:30:14,096 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:30:14,104 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:30:14,104 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:30:14,112 - INFO -   [DELETED] Rule: telegram_Send_telegram_with_Fixed_Message_1
+2026-01-19 06:30:14,116 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:30:14,116 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:30:14,117 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:30:14,117 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:30:14,127 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:30:14,127 - INFO - [WARN] No filter specified. Deleting all 1 items.
+2026-01-19 06:30:14,131 - INFO -   [DELETED] Item: MarksLampe2
+2026-01-19 06:30:14,131 - INFO - Deleted 1 items, failed 0.
+2026-01-19 06:30:14,131 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:30:14,136 - INFO - 
+--- Creating 76 Items ---
+2026-01-19 06:30:14,143 - INFO - [API] Created new item: ac_current_temp
+2026-01-19 06:30:14,144 - INFO - [ITEM] Created: ac_current_temp (Number) - Successfully created item
+2026-01-19 06:30:14,147 - INFO - [API] Created new item: remote_light_living_room_corner
+2026-01-19 06:30:14,147 - INFO - [ITEM] Created: remote_light_living_room_corner (Number) - Successfully created item
+2026-01-19 06:30:14,150 - INFO - [API] Created new item: motion_detector_basement
+2026-01-19 06:30:14,150 - INFO - [ITEM] Created: motion_detector_basement (Switch) - Successfully created item
+2026-01-19 06:30:14,153 - INFO - [API] Created new item: sensor_1_lu
+2026-01-19 06:30:14,153 - INFO - [ITEM] Created: sensor_1_lu (Switch) - Successfully created item
+2026-01-19 06:30:14,156 - INFO - [API] Created new item: light_hall_3
+2026-01-19 06:30:14,156 - INFO - [ITEM] Created: light_hall_3 (Number) - Successfully created item
+2026-01-19 06:30:14,158 - INFO - [API] Created new item: light_hall_1
+2026-01-19 06:30:14,159 - INFO - [ITEM] Created: light_hall_1 (Number) - Successfully created item
+2026-01-19 06:30:14,161 - INFO - [API] Created new item: light_bathroom
+2026-01-19 06:30:14,162 - INFO - [ITEM] Created: light_bathroom (Number) - Successfully created item
+2026-01-19 06:30:14,164 - INFO - [API] Created new item: stein_home
+2026-01-19 06:30:14,164 - INFO - [ITEM] Created: stein_home (Switch) - Successfully created item
+2026-01-19 06:30:14,166 - INFO - [API] Created new item: Weather_Humidex
+2026-01-19 06:30:14,167 - INFO - [ITEM] Created: Weather_Humidex (Switch) - Successfully created item
+2026-01-19 06:30:14,169 - INFO - [API] Created new item: Weather_Temp_Max
+2026-01-19 06:30:14,169 - INFO - [ITEM] Created: Weather_Temp_Max (Number) - Successfully created item
+2026-01-19 06:30:14,171 - INFO - [API] Created new item: mode
+2026-01-19 06:30:14,172 - INFO - [ITEM] Created: mode (Number) - Successfully created item
+2026-01-19 06:30:14,174 - INFO - [API] Created new item: remote_light_living_room_window
+2026-01-19 06:30:14,174 - INFO - [ITEM] Created: remote_light_living_room_window (Contact) - Successfully created item
+2026-01-19 06:30:14,176 - INFO - [API] Created new item: right_double_switch
+2026-01-19 06:30:14,177 - INFO - [ITEM] Created: right_double_switch (Switch) - Successfully created item
+2026-01-19 06:30:14,179 - INFO - [API] Created new item: light_basement_4
+2026-01-19 06:30:14,179 - INFO - [ITEM] Created: light_basement_4 (Number) - Successfully created item
+2026-01-19 06:30:14,181 - INFO - [API] Created new item: ac_error
+2026-01-19 06:30:14,182 - INFO - [ITEM] Created: ac_error (String) - Successfully created item
+2026-01-19 06:30:14,184 - INFO - [API] Created new item: ac_mode_previous
+2026-01-19 06:30:14,184 - INFO - [ITEM] Created: ac_mode_previous (String) - Successfully created item
+2026-01-19 06:30:14,187 - INFO - [API] Created new item: previous_mode
+2026-01-19 06:30:14,187 - INFO - [ITEM] Created: previous_mode (String) - Successfully created item
+2026-01-19 06:30:14,189 - INFO - [API] Created new item: ac_power
+2026-01-19 06:30:14,190 - INFO - [ITEM] Created: ac_power (Number) - Successfully created item
+2026-01-19 06:30:14,193 - INFO - [API] Created new item: Mobile_Anette_Wlan
+2026-01-19 06:30:14,193 - INFO - [ITEM] Created: Mobile_Anette_Wlan (Switch) - Successfully created item
+2026-01-19 06:30:14,195 - INFO - [API] Created new item: BasementTemperature
+2026-01-19 06:30:14,196 - INFO - [ITEM] Created: BasementTemperature (Number) - Successfully created item
+2026-01-19 06:30:14,198 - INFO - [API] Created new item: OutdoorTemperature
+2026-01-19 06:30:14,198 - INFO - [ITEM] Created: OutdoorTemperature (Number) - Successfully created item
+2026-01-19 06:30:14,201 - INFO - [API] Created new item: light_bathroom_dimmer
+2026-01-19 06:30:14,201 - INFO - [ITEM] Created: light_bathroom_dimmer (Number) - Successfully created item
+2026-01-19 06:30:14,203 - INFO - [API] Created new item: light_basement_2
+2026-01-19 06:30:14,203 - INFO - [ITEM] Created: light_basement_2 (Number) - Successfully created item
+2026-01-19 06:30:14,206 - INFO - [API] Created new item: sensor_1_update
+2026-01-19 06:30:14,206 - INFO - [ITEM] Created: sensor_1_update (Switch) - Successfully created item
+2026-01-19 06:30:14,208 - INFO - [API] Created new item: scene_light_hall
+2026-01-19 06:30:14,208 - INFO - [ITEM] Created: scene_light_hall (Switch) - Successfully created item
+2026-01-19 06:30:14,211 - INFO - [API] Created new item: ac_set_temp
+2026-01-19 06:30:14,211 - INFO - [ITEM] Created: ac_set_temp (Number) - Successfully created item
+2026-01-19 06:30:14,213 - INFO - [API] Created new item: dryer
+2026-01-19 06:30:14,213 - INFO - [ITEM] Created: dryer (Number) - Successfully created item
+2026-01-19 06:30:14,215 - INFO - [API] Created new item: scene_light_basement
+2026-01-19 06:30:14,216 - INFO - [ITEM] Created: scene_light_basement (Switch) - Successfully created item
+2026-01-19 06:30:14,218 - INFO - [API] Created new item: boss_lan
+2026-01-19 06:30:14,218 - INFO - [ITEM] Created: boss_lan (Number) - Successfully created item
+2026-01-19 06:30:14,220 - INFO - [API] Created new item: light_basement_3
+2026-01-19 06:30:14,221 - INFO - [ITEM] Created: light_basement_3 (Number) - Successfully created item
+2026-01-19 06:30:14,223 - INFO - [API] Created new item: BasementTemperature_LastUpdate
+2026-01-19 06:30:14,223 - INFO - [ITEM] Created: BasementTemperature_LastUpdate (Number) - Successfully created item
+2026-01-19 06:30:14,226 - INFO - [API] Created new item: bathroom_motion
+2026-01-19 06:30:14,226 - INFO - [ITEM] Created: bathroom_motion (Switch) - Successfully created item
+2026-01-19 06:30:14,228 - INFO - [API] Created new item: Mobile_Stein_Wlan
+2026-01-19 06:30:14,229 - INFO - [ITEM] Created: Mobile_Stein_Wlan (Switch) - Successfully created item
+2026-01-19 06:30:14,231 - INFO - [API] Created new item: guest_home
+2026-01-19 06:30:14,231 - INFO - [ITEM] Created: guest_home (Switch) - Successfully created item
+2026-01-19 06:30:14,233 - INFO - [API] Created new item: light_basement_window
+2026-01-19 06:30:14,233 - INFO - [ITEM] Created: light_basement_window (Contact) - Successfully created item
+2026-01-19 06:30:14,236 - INFO - [API] Created new item: garage_door_2
+2026-01-19 06:30:14,236 - INFO - [ITEM] Created: garage_door_2 (Contact) - Successfully created item
+2026-01-19 06:30:14,238 - INFO - [API] Created new item: BatteryLevel_100
+2026-01-19 06:30:14,238 - INFO - [ITEM] Created: BatteryLevel_100 (Number) - Successfully created item
+2026-01-19 06:30:14,240 - INFO - [API] Created new item: tv_power
+2026-01-19 06:30:14,240 - INFO - [ITEM] Created: tv_power (Number) - Successfully created item
+2026-01-19 06:30:14,242 - INFO - [API] Created new item: light_living_old
+2026-01-19 06:30:14,243 - INFO - [ITEM] Created: light_living_old (Switch) - Successfully created item
+2026-01-19 06:30:14,245 - INFO - [API] Created new item: light_basement_1
+2026-01-19 06:30:14,245 - INFO - [ITEM] Created: light_basement_1 (Number) - Successfully created item
+2026-01-19 06:30:14,254 - INFO - [API] Created new item: item
+2026-01-19 06:30:14,254 - INFO - [ITEM] Created: item (Number) - Successfully created item
+2026-01-19 06:30:14,256 - INFO - [API] Created new item: remote_light_basement_window
+2026-01-19 06:30:14,256 - INFO - [ITEM] Created: remote_light_basement_window (Contact) - Successfully created item
+2026-01-19 06:30:14,258 - INFO - [API] Created new item: anette_home
+2026-01-19 06:30:14,259 - INFO - [ITEM] Created: anette_home (Switch) - Successfully created item
+2026-01-19 06:30:14,261 - INFO - [API] Created new item: light_living_room_corner
+2026-01-19 06:30:14,261 - INFO - [ITEM] Created: light_living_room_corner (Switch) - Successfully created item
+2026-01-19 06:30:14,263 - INFO - [API] Created new item: power_freezer
+2026-01-19 06:30:14,264 - INFO - [ITEM] Created: power_freezer (Number) - Successfully created item
+2026-01-19 06:30:14,273 - INFO - [API] Created new item: message_received
+2026-01-19 06:30:14,273 - INFO - [ITEM] Created: message_received (Number) - Successfully created item
+2026-01-19 06:30:14,279 - INFO - [API] Created new item: OfficeTemperature
+2026-01-19 06:30:14,280 - INFO - [ITEM] Created: OfficeTemperature (Number) - Successfully created item
+2026-01-19 06:30:14,283 - INFO - [API] Created new item: ac_mode
+2026-01-19 06:30:14,283 - INFO - [ITEM] Created: ac_mode (String) - Successfully created item
+2026-01-19 06:30:14,286 - INFO - [API] Created new item: gang_panelovn
+2026-01-19 06:30:14,286 - INFO - [ITEM] Created: gang_panelovn (Number) - Successfully created item
+2026-01-19 06:30:14,289 - INFO - [API] Created new item: time_capsule_lan
+2026-01-19 06:30:14,289 - INFO - [ITEM] Created: time_capsule_lan (Number) - Successfully created item
+2026-01-19 06:30:14,291 - INFO - [API] Created new item: light_hall_2
+2026-01-19 06:30:14,291 - INFO - [ITEM] Created: light_hall_2 (Number) - Successfully created item
+2026-01-19 06:30:14,293 - INFO - [API] Created new item: router_wlan
+2026-01-19 06:30:14,294 - INFO - [ITEM] Created: router_wlan (Number) - Successfully created item
+2026-01-19 06:30:14,296 - INFO - [API] Created new item: power_dryer
+2026-01-19 06:30:14,296 - INFO - [ITEM] Created: power_dryer (Number) - Successfully created item
+2026-01-19 06:30:14,298 - INFO - [API] Created new item: smoke_detector
+2026-01-19 06:30:14,299 - INFO - [ITEM] Created: smoke_detector (Switch) - Successfully created item
+2026-01-19 06:30:14,301 - INFO - [API] Created new item: light_basement_power
+2026-01-19 06:30:14,301 - INFO - [ITEM] Created: light_basement_power (Number) - Successfully created item
+2026-01-19 06:30:14,303 - INFO - [API] Created new item: push_message_text
+2026-01-19 06:30:14,303 - INFO - [ITEM] Created: push_message_text (String) - Successfully created item
+2026-01-19 06:30:14,306 - INFO - [API] Created new item: OutdoorHumidity
+2026-01-19 06:30:14,306 - INFO - [ITEM] Created: OutdoorHumidity (Number) - Successfully created item
+2026-01-19 06:30:14,308 - INFO - [API] Created new item: OutdoorTemperature_LastUpdate
+2026-01-19 06:30:14,309 - INFO - [ITEM] Created: OutdoorTemperature_LastUpdate (Contact) - Successfully created item
+2026-01-19 06:30:14,311 - INFO - [API] Created new item: nas_lan
+2026-01-19 06:30:14,311 - INFO - [ITEM] Created: nas_lan (Number) - Successfully created item
+2026-01-19 06:30:14,313 - INFO - [API] Created new item: BatteryLevel_10
+2026-01-19 06:30:14,314 - INFO - [ITEM] Created: BatteryLevel_10 (Number) - Successfully created item
+2026-01-19 06:30:14,316 - INFO - [API] Created new item: kontor_panelovn
+2026-01-19 06:30:14,316 - INFO - [ITEM] Created: kontor_panelovn (Switch) - Successfully created item
+2026-01-19 06:30:14,318 - INFO - [API] Created new item: light_living_room_window
+2026-01-19 06:30:14,319 - INFO - [ITEM] Created: light_living_room_window (Contact) - Successfully created item
+2026-01-19 06:30:14,321 - INFO - [API] Created new item: OfficeTemperature_LastUpdate
+2026-01-19 06:30:14,321 - INFO - [ITEM] Created: OfficeTemperature_LastUpdate (Number) - Successfully created item
+2026-01-19 06:30:14,323 - INFO - [API] Created new item: light_hall_4
+2026-01-19 06:30:14,324 - INFO - [ITEM] Created: light_hall_4 (Number) - Successfully created item
+2026-01-19 06:30:14,326 - INFO - [API] Created new item: sensor_1_luminance
+2026-01-19 06:30:14,326 - INFO - [ITEM] Created: sensor_1_luminance (Switch) - Successfully created item
+2026-01-19 06:30:14,328 - INFO - [API] Created new item: Weather_Temp_Min
+2026-01-19 06:30:14,328 - INFO - [ITEM] Created: Weather_Temp_Min (Number) - Successfully created item
+2026-01-19 06:30:14,330 - INFO - [API] Created new item: stein_email
+2026-01-19 06:30:14,330 - INFO - [ITEM] Created: stein_email (Number) - Successfully created item
+2026-01-19 06:30:14,332 - INFO - [API] Created new item: ac_night_temp
+2026-01-19 06:30:14,332 - INFO - [ITEM] Created: ac_night_temp (Number) - Successfully created item
+2026-01-19 06:30:14,334 - INFO - [API] Created new item: garage_door_1
+2026-01-19 06:30:14,334 - INFO - [ITEM] Created: garage_door_1 (Contact) - Successfully created item
+2026-01-19 06:30:14,336 - INFO - [API] Created new item: LivingRoomTemperature
+2026-01-19 06:30:14,336 - INFO - [ITEM] Created: LivingRoomTemperature (Number) - Successfully created item
+2026-01-19 06:30:14,338 - INFO - [API] Created new item: LivingRoomTemperature_LastUpdate
+2026-01-19 06:30:14,338 - INFO - [ITEM] Created: LivingRoomTemperature_LastUpdate (Number) - Successfully created item
+2026-01-19 06:30:14,340 - INFO - [API] Created new item: remote_light_basement_power
+2026-01-19 06:30:14,341 - INFO - [ITEM] Created: remote_light_basement_power (Number) - Successfully created item
+2026-01-19 06:30:14,342 - INFO - [API] Created new item: light_basement_dimmer
+2026-01-19 06:30:14,343 - INFO - [ITEM] Created: light_basement_dimmer (Dimmer) - Successfully created item
+2026-01-19 06:30:14,345 - INFO - [API] Created new item: ac_lastUpdate
+2026-01-19 06:30:14,345 - INFO - [ITEM] Created: ac_lastUpdate (Switch) - Successfully created item
+2026-01-19 06:30:14,347 - INFO - [API] Created new item: sensor_1_motion
+2026-01-19 06:30:14,347 - INFO - [ITEM] Created: sensor_1_motion (Switch) - Successfully created item
+2026-01-19 06:30:14,349 - INFO - [API] Created new item: scene_light_livingroom
+2026-01-19 06:30:14,349 - INFO - [ITEM] Created: scene_light_livingroom (Number) - Successfully created item
+2026-01-19 06:30:14,350 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:30:14,350 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-19 06:30:14,351 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-19 06:30:14,351 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-19 06:30:14,351 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:30:14,359 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-19 06:30:14,360 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-19 06:30:14,360 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-19 06:30:14,363 - INFO - [API] Successfully installed addon: binding-http
+2026-01-19 06:30:14,363 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-19 06:30:14,363 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-19 06:30:14,366 - INFO - 
+--- Creating 48 Rules ---
+2026-01-19 06:30:14,370 - INFO -   [API] Created new rule: garage_Send_a_message_if_garage_door_LEAF_has_been_open_for_15_minutes_1
+2026-01-19 06:30:14,371 - INFO - [RULE] Created: garage_Send_a_message_if_garage_door_LEAF_has_been_open_for_15_minutes_1 (Send a message if garage door LEAF has been open for 15 minutes) - Successfully created rule
+2026-01-19 06:30:14,373 - INFO -   [API] Created new rule: garage_Send_a_message_if_garage_door_MONDEO_has_been_open_for_15_minutes_2
+2026-01-19 06:30:14,374 - INFO - [RULE] Created: garage_Send_a_message_if_garage_door_MONDEO_has_been_open_for_15_minutes_2 (Send a message if garage door MONDEO has been open for 15 minutes) - Successfully created rule
+2026-01-19 06:30:14,377 - INFO -   [API] Created new rule: garage_Reset_timer_if_someone_closes_the_garage_door_and_both_is_closed_3
+2026-01-19 06:30:14,377 - INFO - [RULE] Created: garage_Reset_timer_if_someone_closes_the_garage_door_and_both_is_closed_3 (Reset timer if someone closes the garage door, and both is closed) - Successfully created rule
+2026-01-19 06:30:14,382 - INFO -   [API] Created new rule: garage_Send_a_message_after_7_minutes_if_garage_door_is_open_and_nobody_is_home_4
+2026-01-19 06:30:14,382 - INFO - [RULE] Created: garage_Send_a_message_after_7_minutes_if_garage_door_is_open_and_nobody_is_home_4 (Send a message after 7 minutes if garage door is open and nobody is home) - Successfully created rule
+2026-01-19 06:30:14,386 - INFO -   [API] Created new rule: modes_A_change_of_mode_1
+2026-01-19 06:30:14,386 - INFO - [RULE] Created: modes_A_change_of_mode_1 (A change of mode) - Successfully created rule
+2026-01-19 06:30:14,389 - INFO -   [API] Created new rule: modes_Switch_to_night_mode_in_the_evening_2
+2026-01-19 06:30:14,390 - INFO - [RULE] Created: modes_Switch_to_night_mode_in_the_evening_2 (Switch to night mode in the evening) - Successfully created rule
+2026-01-19 06:30:14,393 - INFO -   [API] Created new rule: modes_Return_to_day_mode_during_the_week_3
+2026-01-19 06:30:14,393 - INFO - [RULE] Created: modes_Return_to_day_mode_during_the_week_3 (Return to day mode during the week) - Successfully created rule
+2026-01-19 06:30:14,395 - INFO -   [API] Created new rule: modes_Return_to_day_mode_during_weekend_4
+2026-01-19 06:30:14,396 - INFO - [RULE] Created: modes_Return_to_day_mode_during_weekend_4 (Return to day mode during weekend) - Successfully created rule
+2026-01-19 06:30:14,398 - INFO -   [API] Created new rule: security_FireAlarm_1
+2026-01-19 06:30:14,399 - INFO - [RULE] Created: security_FireAlarm_1 (FireAlarm) - Successfully created rule
+2026-01-19 06:30:14,401 - INFO -   [API] Created new rule: lights_send_command_from_remote_to_living_room_light_corner_1
+2026-01-19 06:30:14,401 - INFO - [RULE] Created: lights_send_command_from_remote_to_living_room_light_corner_1 (send command from remote to living room light corner) - Successfully created rule
+2026-01-19 06:30:14,404 - INFO -   [API] Created new rule: lights_send_command_from_remote_to_living_room_light_window_2
+2026-01-19 06:30:14,404 - INFO - [RULE] Created: lights_send_command_from_remote_to_living_room_light_window_2 (send command from remote to living room light window) - Successfully created rule
+2026-01-19 06:30:14,407 - INFO -   [API] Created new rule: lights_send_command_from_remote_to_basement_light_3
+2026-01-19 06:30:14,407 - INFO - [RULE] Created: lights_send_command_from_remote_to_basement_light_3 (send command from remote to basement light) - Successfully created rule
+2026-01-19 06:30:14,410 - INFO -   [API] Created new rule: lights_send_command_from_remote_to_basement_window_light_4
+2026-01-19 06:30:14,410 - INFO - [RULE] Created: lights_send_command_from_remote_to_basement_window_light_4 (send command from remote to basement window light) - Successfully created rule
+2026-01-19 06:30:14,413 - INFO -   [API] Created new rule: lights_scene_for_lights_in_living_room_5
+2026-01-19 06:30:14,413 - INFO - [RULE] Created: lights_scene_for_lights_in_living_room_5 (scene for lights in living room) - Successfully created rule
+2026-01-19 06:30:14,415 - INFO -   [API] Created new rule: lights_Switch_on_living_room_lights_6
+2026-01-19 06:30:14,416 - INFO - [RULE] Created: lights_Switch_on_living_room_lights_6 (Switch on living room lights) - Successfully created rule
+2026-01-19 06:30:14,418 - INFO -   [API] Created new rule: lights_Switch_off_living_room_lights_7
+2026-01-19 06:30:14,418 - INFO - [RULE] Created: lights_Switch_off_living_room_lights_7 (Switch off living room lights) - Successfully created rule
+2026-01-19 06:30:14,420 - INFO -   [API] Created new rule: lights_motion_detected_in_the_living_room_8
+2026-01-19 06:30:14,421 - INFO - [RULE] Created: lights_motion_detected_in_the_living_room_8 (motion detected in the living room) - Successfully created rule
+2026-01-19 06:30:14,423 - INFO -   [API] Created new rule: lights_Lighting_in_living_room_has_changed_9
+2026-01-19 06:30:14,423 - INFO - [RULE] Created: lights_Lighting_in_living_room_has_changed_9 (Lighting in living room has changed) - Successfully created rule
+2026-01-19 06:30:14,426 - INFO -   [API] Created new rule: lights_motion_detected_in_the_bathroom_10
+2026-01-19 06:30:14,426 - INFO - [RULE] Created: lights_motion_detected_in_the_bathroom_10 (motion detected in the bathroom) - Successfully created rule
+2026-01-19 06:30:14,429 - INFO -   [API] Created new rule: lights_light_dimmer_received_an_update_11
+2026-01-19 06:30:14,429 - INFO - [RULE] Created: lights_light_dimmer_received_an_update_11 (light dimmer received an update) - Successfully created rule
+2026-01-19 06:30:14,432 - INFO -   [API] Created new rule: lights_light_dimmer_changed_12
+2026-01-19 06:30:14,432 - INFO - [RULE] Created: lights_light_dimmer_changed_12 (light dimmer changed) - Successfully created rule
+2026-01-19 06:30:14,434 - INFO -   [API] Created new rule: lights_light_in_hall_1st_floor_13
+2026-01-19 06:30:14,435 - INFO - [RULE] Created: lights_light_in_hall_1st_floor_13 (light in hall 1st floor) - Successfully created rule
+2026-01-19 06:30:14,438 - INFO -   [API] Created new rule: lights_lights_in_hall_changed_from_other_source_14
+2026-01-19 06:30:14,439 - INFO - [RULE] Created: lights_lights_in_hall_changed_from_other_source_14 (lights in hall changed from other source) - Successfully created rule
+2026-01-19 06:30:14,442 - INFO -   [API] Created new rule: lights_light_in_basement_hall_15
+2026-01-19 06:30:14,443 - INFO - [RULE] Created: lights_light_in_basement_hall_15 (light in basement hall) - Successfully created rule
+2026-01-19 06:30:14,446 - INFO -   [API] Created new rule: lights_lights_in_basement_hall_changed_from_other_source_16
+2026-01-19 06:30:14,446 - INFO - [RULE] Created: lights_lights_in_basement_hall_changed_from_other_source_16 (lights in basement hall changed from other source) - Successfully created rule
+2026-01-19 06:30:14,448 - INFO -   [API] Created new rule: lights_Motion_detector_in_basement_wants_ut_to_turn_on_the_lights_17
+2026-01-19 06:30:14,449 - INFO - [RULE] Created: lights_Motion_detector_in_basement_wants_ut_to_turn_on_the_lights_17 (Motion detector in basement wants ut to turn on the lights) - Successfully created rule
+2026-01-19 06:30:14,451 - INFO -   [API] Created new rule: proximity_Stein_Mobile_Wlan_Proximity_Enter_1
+2026-01-19 06:30:14,451 - INFO - [RULE] Created: proximity_Stein_Mobile_Wlan_Proximity_Enter_1 (Stein Mobile Wlan Proximity Enter) - Successfully created rule
+2026-01-19 06:30:14,454 - INFO -   [API] Created new rule: proximity_Anette_Mobile_Wlan_Proximity_Enter_2
+2026-01-19 06:30:14,455 - INFO - [RULE] Created: proximity_Anette_Mobile_Wlan_Proximity_Enter_2 (Anette Mobile Wlan Proximity Enter) - Successfully created rule
+2026-01-19 06:30:14,458 - INFO -   [API] Created new rule: proximity_Stein_Mobile_Wlan_Proximity_Timer_Leave_3
+2026-01-19 06:30:14,458 - INFO - [RULE] Created: proximity_Stein_Mobile_Wlan_Proximity_Timer_Leave_3 (Stein Mobile Wlan Proximity Timer Leave) - Successfully created rule
+2026-01-19 06:30:14,461 - INFO -   [API] Created new rule: proximity_Anette_Mobile_Wlan_Proximity_Timer_Leave_4
+2026-01-19 06:30:14,462 - INFO - [RULE] Created: proximity_Anette_Mobile_Wlan_Proximity_Timer_Leave_4 (Anette Mobile Wlan Proximity Timer Leave) - Successfully created rule
+2026-01-19 06:30:14,464 - INFO -   [API] Created new rule: heating_If_the_room_is_too_cold_and_we_are_home_then_heat_it_up_but_only_if_it_is_less_than_10_degrees_outside_1
+2026-01-19 06:30:14,464 - INFO - [RULE] Created: heating_If_the_room_is_too_cold_and_we_are_home_then_heat_it_up_but_only_if_it_is_less_than_10_degrees_outside_1 (If the room is too cold and we are home, then heat it up, but only if it is less than 10 degrees outside) - Successfully created rule
+2026-01-19 06:30:14,467 - INFO -   [API] Created new rule: heating_When_the_error_code_from_the_AC_changes_please_let_me_know_2
+2026-01-19 06:30:14,467 - INFO - [RULE] Created: heating_When_the_error_code_from_the_AC_changes_please_let_me_know_2 (When the error code from the AC changes, please let me know) - Successfully created rule
+2026-01-19 06:30:14,469 - INFO -   [API] Created new rule: status_Startup_1
+2026-01-19 06:30:14,470 - INFO - [RULE] Created: status_Startup_1 (Startup) - Successfully created rule
+2026-01-19 06:30:14,472 - INFO -   [API] Created new rule: status_Leaving_home_we_think_2
+2026-01-19 06:30:14,472 - INFO - [RULE] Created: status_Leaving_home_we_think_2 (Leaving home, we think) - Successfully created rule
+2026-01-19 06:30:14,474 - INFO -   [API] Created new rule: status_Alarm_is_being_disarmed_3
+2026-01-19 06:30:14,475 - INFO - [RULE] Created: status_Alarm_is_being_disarmed_3 (Alarm is being disarmed) - Successfully created rule
+2026-01-19 06:30:14,477 - INFO -   [API] Created new rule: status_When_text_is_changes_send_a_push_message_4
+2026-01-19 06:30:14,477 - INFO - [RULE] Created: status_When_text_is_changes_send_a_push_message_4 (When text is changes, send a push message) - Successfully created rule
+2026-01-19 06:30:14,480 - INFO -   [API] Created new rule: status_Records_last_outdoor_update_time_5
+2026-01-19 06:30:14,480 - INFO - [RULE] Created: status_Records_last_outdoor_update_time_5 (Records last outdoor update time) - Successfully created rule
+2026-01-19 06:30:14,483 - INFO -   [API] Created new rule: status_Records_last_office_temperature_update_time_6
+2026-01-19 06:30:14,483 - INFO - [RULE] Created: status_Records_last_office_temperature_update_time_6 (Records last office temperature update time) - Successfully created rule
+2026-01-19 06:30:14,485 - INFO -   [API] Created new rule: status_Records_last_basement_temperature_update_time_7
+2026-01-19 06:30:14,485 - INFO - [RULE] Created: status_Records_last_basement_temperature_update_time_7 (Records last basement temperature update time) - Successfully created rule
+2026-01-19 06:30:14,488 - INFO -   [API] Created new rule: status_Records_last_living_room_temperature_update_time_8
+2026-01-19 06:30:14,488 - INFO - [RULE] Created: status_Records_last_living_room_temperature_update_time_8 (Records last living room temperature update time) - Successfully created rule
+2026-01-19 06:30:14,491 - INFO -   [API] Created new rule: status_Update_max_and_min_temperatures_9
+2026-01-19 06:30:14,492 - INFO - [RULE] Created: status_Update_max_and_min_temperatures_9 (Update max and min temperatures) - Successfully created rule
+2026-01-19 06:30:14,494 - INFO -   [API] Created new rule: status_Record_last_update_received_from_Samsung_Air_Conditioner_10
+2026-01-19 06:30:14,495 - INFO - [RULE] Created: status_Record_last_update_received_from_Samsung_Air_Conditioner_10 (Record last update received from Samsung Air Conditioner) - Successfully created rule
+2026-01-19 06:30:14,498 - INFO -   [API] Created new rule: status_Set_Samsung_TV_to_same_state_as_LANchecking_and_set_Air_Conditioner_to_QUIETmode_if_TV_is_being_switched_on_11
+2026-01-19 06:30:14,498 - INFO - [RULE] Created: status_Set_Samsung_TV_to_same_state_as_LANchecking_and_set_Air_Conditioner_to_QUIETmode_if_TV_is_being_switched_on_11 (Set Samsung TV to same state as LAN-checking, and set Air Conditioner to QUIET-mode if TV is being switched on) - Successfully created rule
+2026-01-19 06:30:14,501 - INFO -   [API] Created new rule: status_Dryer_has_been_started_notify_me_when_it_is_done_12
+2026-01-19 06:30:14,501 - INFO - [RULE] Created: status_Dryer_has_been_started_notify_me_when_it_is_done_12 (Dryer has been started, notify me when it is done) - Successfully created rule
+2026-01-19 06:30:14,503 - INFO -   [API] Created new rule: status_Freezer_is_suddenly_using_less_power_13
+2026-01-19 06:30:14,504 - INFO - [RULE] Created: status_Freezer_is_suddenly_using_less_power_13 (Freezer is suddenly using less power) - Successfully created rule
+2026-01-19 06:30:14,506 - INFO -   [API] Created new rule: status_Last_update_for_motion_detector_14
+2026-01-19 06:30:14,506 - INFO - [RULE] Created: status_Last_update_for_motion_detector_14 (Last update for motion detector) - Successfully created rule
+2026-01-19 06:30:14,508 - INFO -   [API] Created new rule: status_Send_a_status_message_at_22_if_anything_is_NOT_ok_15
+2026-01-19 06:30:14,508 - INFO - [RULE] Created: status_Send_a_status_message_at_22_if_anything_is_NOT_ok_15 (Send a status message at 22 if anything is NOT ok) - Successfully created rule
+2026-01-19 06:30:14,510 - INFO -   [API] Created new rule: status_Battery_level_changed_16
+2026-01-19 06:30:14,511 - INFO - [RULE] Created: status_Battery_level_changed_16 (Battery level changed) - Successfully created rule
+2026-01-19 06:30:14,511 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:30:14,511 - INFO - Execution completed at 2026-01-19 06:30:14.511304
+2026-01-19 06:30:14,511 - INFO - Total duration: 15.66 seconds
+2026-01-19 06:30:14,511 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:30:14,511 - INFO - Items Created: 76
+2026-01-19 06:30:14,511 - INFO - Items Updated: 0
+2026-01-19 06:30:14,511 - INFO - Rules Created: 48
+2026-01-19 06:30:14,511 - INFO - Rules Skipped: 0
+2026-01-19 06:30:14,511 - INFO - Bindings Installed: 2
+2026-01-19 06:30:14,511 - INFO - Bindings Failed: 0
+2026-01-19 06:30:14,512 - INFO - Bindings Not Installable: 0
+2026-01-19 06:30:14,512 - INFO - Errors: 1
+2026-01-19 06:30:14,512 - INFO - Success Rate: 99.21%
+2026-01-19 06:30:14,512 - INFO - 
+All logs saved to: shared_data/20260119_062958_regex_my-openhab-config-master
+2026-01-19 06:30:14,512 - INFO - Created completion marker: shared_data/20260119_062958_regex_my-openhab-config-master/complete.txt

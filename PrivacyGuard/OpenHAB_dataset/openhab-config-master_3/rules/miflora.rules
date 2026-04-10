@@ -1,0 +1,17 @@
+
+rule "Time to water plants"
+when
+    Item gSoilMoisture changed
+then
+
+
+
+    for(member in gSoilMoisture.members){
+        if(member.state<40) {
+            logInfo("xxx", l.name + " sensor has critical moisture level")
+        }
+    }
+
+end
+
+// vim: syntax=Xtend

@@ -1,0 +1,274 @@
+SUMMARY
+App Name,openhab2-config-master_1
+Experiment Mode,regex
+Execution Folder,20260119_065546_regex_openhab2-config-master_1
+Total Expected,226
+Total Created,209
+Correctly Created,83
+Misconfigured,101
+Missing,42
+Extra,25
+Accuracy (%),36.73
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Duration_Motion_Werkkamer_Plafond__Scene_Motion,Number,
+Duration_Motion_Kitchen_Table_Light__Scene_Motion,Number,
+Enable_Motion_Kitchen_Table_Light__Scene_Motion,Switch,Reageer op beweging
+Switch_hold_Bed,Switch,
+Enable_Motion_Living_Room__Scene_Motion,Switch,Reageer op beweging
+Duration_Motion_Living_Room_Towers__Scene_Motion,Number,
+Enable_NightMotion_Kitchen_Table_Light__Scene_Motion,Switch,Nachtmodus
+CNF_SCENE_Ignore_ROOM1,Switch,Ignore ROOM 1
+Duration_Motion_Hal_Achter__Scene_Motion,Number,
+Door_Office,Contact,Office Door
+Door_Achter_Binnen,Contact,Toilet Door
+Light_Garden_2_color__Rules,Color,
+WakeUpMinute,Number,Wake up minute [%d]
+Enable_Motion_Shed__Scene_Motion,Switch,Reageer op beweging
+Light_Kitchen_Table_Light_color__Motion,Color,
+WakeUpFadeTime,Number,Wake up Time Step [%d]
+Light_Garden_2_color__Motion,Color,
+Door_Bedroom,Contact,Bedroom Door
+Enable_Motion_Living_Room_Towers__Scene_Motion,Switch,Reageer op beweging
+CNF_SCENE_Result,String,[%s]
+Light_Kitchen_Table_Light_color__Scene_Motion_Night,Color,Kleur na beweging nacht
+Enable_NightMotion_Living_Room__Scene_Motion,Switch,Nachtmodus
+Deurbel_3,Switch,Deurbel [%s]
+WakeUpAlarmTriggered,Switch,Wake up alarm triggered [%s]
+Illumination_Huiskamer,Number,Illumination huiskamer [%d]
+Illumination_Keuken,Number,Illumination keuken[%d]
+Enable_NightMotion_Living_Room_Towers__Scene_Motion,Switch,Nachtmodus
+Light_Garden_color__Scene,Color,
+Enable_Motion_Hal_Achter__Scene_Motion,Switch,Reageer op beweging
+vBed_Time,DateTime,Bed [%1$tH:%1$tM]
+vSunrise_Time,DateTime,Day [%1$tH:%1$tM]
+Enable_NightMotion_Overloop_Plafond__Scene_Motion,Switch,Nachtmodus
+vMorning_Time,DateTime,Morning [%1$tH:%1$tM]
+Light_Kitchen_Table_Light_color__Scene_Motion,Color,
+Switch_hold_Bedroom,Switch,
+Sonos_Volume,Dimmer,Volume [%.1f %%]
+Light_Hal_Achter_Color__Motion,Color,
+CNF_SCENE_Action,Number,
+Light_Garden_color__Motion,Color,
+Door_Tussen,Contact,Tussendeur
+Light_Hal_Achter_Color__Scene_Motion,Color,
+Door_Toilet,Contact,Toilet Door
+x10rf,Switch,
+Enable_NightMotion_Hallway__Scene_Motion,Switch,Nachtmodus
+Light_Overloop_Plafond_color__Motion,Color,
+Light_Overloop_Plafond_color__Scene_Motion_Night,Color,Kleur na beweging nacht
+CNF_SCENE_Ignore_ROOM2,Switch,Ignore ROOM 2
+Light_Hal_Achter_Color__Scene_Motion_Night,Color,Kleur na beweging nacht
+WakeUpHour,Number,Wake up hour [%d]
+Deurbel_Flood_protection,Number,"Max rings within 3 minutes [%s rings], 0 for unlimited"
+Enable_Motion_Toilet__Scene_Motion,Switch,Reageer op beweging
+Light_Bedroom_Color,Color,Slaapkamer kleur [%.1f]
+CNF_SCENE_ResultReset,Switch,
+Motion_Trap_Boven,Switch,Motion Trap boven [%s]
+Deurbel_Count,Number,Rings counter [%s]
+Light_Garden_color__Scene_Motion,Color,
+Switch_hold_Office,Switch,
+Light_Schuur__Motion,Switch,
+Enable_Motion_Overloop_Plafond__Scene_Motion,Switch,Reageer op beweging
+Light_Werkkamer_Plafond_color__Scene_Motion_Night,Color,Kleur na beweging nacht
+Enable_Motion_Garden__Scene_Motion,Switch,#1 Reageer op beweging
+Enable_Motion_Werkkamer_Plafond__Scene_Motion,Switch,Reageer op beweging
+Illumination_Hal,Number,Illumination hal [%d]
+Duration_Motion_Kitchen__Scene_Motion,Number,
+vEvening_Time,DateTime,Afternoon [ %1$tH:%1$tM]
+Enable_NightMotion_Garden__Scene_Motion,Switch,#1 Nachtmodus
+NauticNight,Switch,
+vNight_Time,DateTime,Night [%1$tH:%1$tM]
+Duration_Motion_Hallway__Scene_Motion,Number,
+WakeUpAlarmSwitch,Switch,Wake up alarm [%s]
+Illumination_Toilet,Number,Illumination Toilet [%d]
+Deurbel_Duur,Number,"Deurbel ring time [%d sec], 0 for unlimited"
+CNF_SCENE_EditMode,Switch,Edit Mode
+Light_Werkkamer_Plafond_color__Motion,Color,
+Enable_NightMotion_Kitchen__Scene_Motion,Switch,Nachtmodus
+Duration_Motion_Living_Room__Scene_Motion,Number,
+Light_Living_Room_Color__Scene_Motion_Night,Color,Kleur na beweging nacht
+Illumination_Hal_Achter,Number,Illumination hal achter [%d]
+CNF_SCENE_EditingSceneNum,Number,[MAP(scenemap.map):%s]
+WakeUpMusicVolume,Number,Wake up target Sonos volume [%d]
+Illumination_Trap_Boven,Number,Illumination trap boven [%d]
+Light_Garden_color__Scene_Motion_Night,Color,#1 Kleur na beweging nacht
+Enable_Motion_Kitchen__Scene_Motion,Switch,Reageer op beweging
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Light_Toilet__Scene_Motion,Dimmer,Number,Type mismatch
+Light_Toilet__Scene_Motion_Night,Dimmer,Number,Type mismatch
+Countdown_Hal_Achter_Color__Scene_Motion,Number,Color,Type mismatch
+Bed_Marielle_Hoofd,Dimmer,Switch,Type mismatch
+Light_Frontdoor_2_color__Scene,Color,Contact,Type mismatch
+Light_Hal_Achter__Scene_Motion_Night,Dimmer,Number,Type mismatch
+Motion_LastMotion_Schuur,DateTime,Switch,Type mismatch
+Light_Kitchen_Table_Light__Scene_Motion_Night,Dimmer,Number,Type mismatch
+Light_Frontdoor_1,Dimmer,Contact,Type mismatch
+Light_Toilet__Motion,Dimmer,Switch,Type mismatch
+Light_Frontdoor_2_color__Proxy,Color,Contact,Type mismatch
+Light_Garden_2__Motion,Dimmer,Switch,Type mismatch
+Light_Kitchen_Table_Light__Motion,Dimmer,Switch,Type mismatch
+Enable_NightMotion_Hal_Achter_Color__Scene_Motion,Switch,Color,Type mismatch
+Light_Living_Room__Scene_Motion_Night,Dimmer,Number,Type mismatch
+VoiceCommand,String,Number,Type mismatch
+Illumination_Motion_Werkkamer_Plafond__Scene_Motion,Number,Switch,Type mismatch
+Light_Living_Room__Scene_Motion,Dimmer,Number,Type mismatch
+Light_Living_Room__Motion,Dimmer,Switch,Type mismatch
+Countdown_Garden__Scene_Motion,Number,Switch,Type mismatch
+Countdown_Shed__Scene_Motion,Number,Switch,Type mismatch
+Motion_LastMotion_Aanrecht,DateTime,Switch,Type mismatch
+Light_Kitchen_Table_Light,Dimmer,Number,Type mismatch
+Light_Frontdoor_2__Scene,Dimmer,Contact,Type mismatch
+Light_Living_Room_Towers__Button,Dimmer,Switch,Type mismatch
+Light_Garden__Scene_Motion_Night,Dimmer,Number,Type mismatch
+Illumination_Motion_Living_Room__Scene_Motion,Number,Switch,Type mismatch
+NauticDuskTime,DateTime,Number,Type mismatch
+Light_Hallway__Rules,Dimmer,Switch,Type mismatch
+Light_Frontdoor_1_color__Rules,Color,Contact,Type mismatch
+Light_Garden__Scene_Motion,Dimmer,Number,Type mismatch
+Light_Living_Room__Button,Dimmer,Switch,Type mismatch
+Countdown_Living_Room__Scene_Motion,Number,Switch,Type mismatch
+Light_Frontdoor_1_color,Color,Contact,Type mismatch
+Light_Frontdoor_1_color__Proxy,Color,Contact,Type mismatch
+Light_Werkkamer_Plafond__Button,Dimmer,Switch,Type mismatch
+Light_Living_Room,Dimmer,Number,Type mismatch
+Illumination_Motion_Living_Room_Towers__Scene_Motion,Number,Switch,Type mismatch
+Light_Garden__Motion,Dimmer,Switch,Type mismatch
+Motion_LastMotion_Hal_Achter,DateTime,Switch,Type mismatch
+Motion_LastMotion_Keuken,DateTime,Switch,Type mismatch
+Light_Frontdoor_2__Proxy,Dimmer,Contact,Type mismatch
+x10rf_Args,String,Switch,Type mismatch
+Motion_Status_Voortuin,Switch,String,Type mismatch
+Bed_Marielle_Voet,Dimmer,Switch,Type mismatch
+Light_Frontdoor_1__Motion,Dimmer,Contact,Type mismatch
+Light_Frontdoor_1__Rules,Dimmer,Contact,Type mismatch
+Countdown_Kitchen__Scene_Motion,Number,Switch,Type mismatch
+Motion_LastMotion_Trap_Beneden,DateTime,Switch,Type mismatch
+Light_Overloop_Plafond__Scene_Motion_Night,Dimmer,Number,Type mismatch
+Countdown_Overloop_Plafond__Scene_Motion,Number,Switch,Type mismatch
+Light_Hal_Achter__Scene_Motion,Dimmer,Number,Type mismatch
+Light_Living_Room_Towers__Motion,Dimmer,Switch,Type mismatch
+Light_Frontdoor_1_color__Scene,Color,Contact,Type mismatch
+Light_Werkkamer_Plafond__Scene_Motion,Dimmer,Number,Type mismatch
+Light_Frontdoor_2,Dimmer,Contact,Type mismatch
+Light_Frontdoor_1__Scene,Dimmer,Contact,Type mismatch
+Illumination_Motion_Shed__Scene_Motion,Number,Switch,Type mismatch
+Motion_LastMotion_Trap_Boven,DateTime,Switch,Type mismatch
+Light_Overloop_Plafond__Button,Dimmer,Switch,Type mismatch
+Light_Hal_Achter__Motion,Dimmer,Switch,Type mismatch
+SecurityArmed,Switch,Number,Type mismatch
+Light_Hallway__Scene_Motion,Dimmer,Number,Type mismatch
+Countdown_Living_Room_Towers__Scene_Motion,Number,Switch,Type mismatch
+Light_Frontdoor_1__Proxy,Dimmer,Contact,Type mismatch
+Bedroom_Lamp,Switch,Number,Type mismatch
+Deurbel_Enable,Switch,Number,Type mismatch
+Light_Kitchen__Scene_Motion,Dimmer,Number,Type mismatch
+Light_Bedroom,Dimmer,Number,Type mismatch
+Light_Hallway__Motion,Dimmer,Switch,Type mismatch
+Illumination_Motion_Hallway__Scene_Motion,Number,Switch,Type mismatch
+Motion_LastMotion_Office,DateTime,Switch,Type mismatch
+Bed_Job_Voet,Dimmer,Switch,Type mismatch
+Light_Front_Garden_Left__Scene,Dimmer,Number,Type mismatch
+Light_Shed_Garden__Scene,Dimmer,Number,Type mismatch
+Light_Kitchen_Table_Light__Scene_Motion,Dimmer,Number,Type mismatch
+WakeUpMusicFade,Switch,Number,Type mismatch
+Light_Shed_Garden__Rules,Dimmer,Switch,Type mismatch
+Light_Garden_2__Rules,Dimmer,Switch,Type mismatch
+Light_Overloop_Plafond,Dimmer,Number,Type mismatch
+Light_Living_Room_Towers,Dimmer,Number,Type mismatch
+vTimeOfDay,String,Number,Type mismatch
+Light_Werkkamer_Plafond__Scene_Motion_Night,Dimmer,Number,Type mismatch
+Light_Frontdoor_2_color,Color,Contact,Type mismatch
+Motion_LastMotion_Huiskamer,DateTime,Switch,Type mismatch
+Motion_LastMotion_Hal,DateTime,Switch,Type mismatch
+Light_Overloop_Plafond__Motion,Dimmer,Switch,Type mismatch
+Light_Kitchen,Dimmer,Number,Type mismatch
+Countdown_Werkkamer_Plafond__Scene_Motion,Number,Switch,Type mismatch
+Light_Frontdoor_2_color__Rules,Color,Contact,Type mismatch
+Light_Front_Garden_Right__Scene,Dimmer,Number,Type mismatch
+Light_Frontdoor_2__Rules,Dimmer,Contact,Type mismatch
+Light_Bedroom__Button,Dimmer,Switch,Type mismatch
+Illumination_Motion_Toilet__Scene_Motion,Number,Switch,Type mismatch
+Illumination_Motion_Kitchen_Table_Light__Scene_Motion,Number,Switch,Type mismatch
+Illumination_Motion_Kitchen__Scene_Motion,Number,Switch,Type mismatch
+Bed_Job_Hoofd,Dimmer,Switch,Type mismatch
+Light_Front_Garden_Right__Proxy,Dimmer,Number,Type mismatch
+Light_Garden__Rules,Dimmer,Switch,Type mismatch
+Sonos_Controller,Player,Switch,Type mismatch
+Light_Front_Garden_Left__Rules,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+Countdown_Toilet__Scene_Motion,Number,Toilet [%d]
+Motion_LastMotion_Toilet,DateTime,[%1$tY-%1$tm-%1$td  %1$tH:%1$tM]
+Light_Living_Room_Color__Scene_Motion,Color,
+Light_Werkkamer_Plafond__Motion,Dimmer,
+Brievenbus,Contact,Brievenbus
+Light_Werkkamer_Plafond__Proxy,Dimmer,
+Debug,Switch,debug
+Deurbel_Count_3mins,Number,Rings past 3 minutes [%s]
+Light_Front_Garden_Right__Rules,Dimmer,
+Light_Bedroom__Proxy,Dimmer,
+Countdown_Kitchen_Table_Light__Scene_Motion,Number,Kitchen_Table [%d]
+Light_Hallway__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+NauticDawnTime,DateTime,Sunrise [%1$tH:%1$tM]
+Duration_Motion_Shed__Scene_Motion,Number,
+Illumination_Motion_Overloop_Plafond__Scene_Motion,Number,Maximum env. light intensity (Lumen)
+Enable_Motion_Hallway__Scene_Motion,Switch,Reageer op beweging
+Light_Kitchen_Table_Light__Button,Dimmer,
+Light_Kitchen__Motion,Dimmer,
+Door_Front,Contact,Front Door
+Illumination_Aanrecht,Number,Illumination aanrecht [%d]
+Switch_Night_Mode,Switch,
+WakeUpMusic,Switch,Wake up with Sonos music
+Light_Hallway,Dimmer,Hal voor [%.1f]
+Light_Garden_color__Rules,Color,
+Duration_Motion_Overloop_Plafond__Scene_Motion,Number,
+Light_Werkkamer_Plafond_color__Scene_Motion,Color,Kleur na beweging
+Light_Living_Room_Color__Motion,Color,
+vSunset_Time,DateTime,Evening [%1$tH:%1$tM]
+Light_Front_Garden_Left__Proxy,Dimmer,
+Duration_Motion_Toilet__Scene_Motion,Number,[%d]
+Enable_NightMotion_Werkkamer_Plafond__Scene_Motion,Switch,Nachtmodus
+CNF_SCENE_Ignore_ROOM3,Switch,Ignore ROOM 3
+Light_Kitchen__Button,Dimmer,
+Illumination_Schuur,Number,Illumination schuur [%d]
+Light_Garden__Scene,Dimmer,
+Light_Kitchen__Scene_Motion_Night,Dimmer,Intensiteit na beweging nacht
+Illumination_Office,Number,Illumination office [%d]
+Switch_hold_Overloop,Switch,
+Door_Achter,Contact,Achter Door
+Countdown_Hallway__Scene_Motion,Number,Hallway [%d]
+Deurbel_1,Switch,Deurbel drukker [%s]
+Duration_Motion_Garden__Scene_Motion,Number,
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+KitechEcho_Speak,Switch,Created
+zwave_device_6167783f_node5_alarm_tamper2,Number,Created
+proxy,String,Created
+Switch_hold_4,Switch,Created
+button,String,Created
+PatioLight_Dimmer,Dimmer,Created
+in,Switch,Created
+configItem,Switch,Created
+should,Switch,Created
+lightItem,Switch,Created
+KitchenEcho_Speak,Switch,Created
+BedRoomColorGroup,Color,Created
+setby,Number,Created
+Color_FF_Bed_Sue,Color,Created
+zwave_device_6167783f_node8_sensor_door,Contact,Created
+Color_FF_Bed_Torch,Color,Created
+l,Number,Created
+WakeUpDimStep,Number,Created
+sceneItem,Number,Created
+counter,Switch,Created
+zwave_device_6167783f_node8_battery_level,Number,Created
+BasementFloodSensor_BinarySensorFlood,Switch,Created
+FF_Bed,Switch,Created
+ui,String,Created
+rules,String,Created

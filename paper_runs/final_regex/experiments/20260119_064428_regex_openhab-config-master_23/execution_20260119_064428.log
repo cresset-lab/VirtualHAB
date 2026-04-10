@@ -1,0 +1,151 @@
+2026-01-19 06:44:28,171 - INFO - Execution started at 2026-01-19 06:44:28.170926
+2026-01-19 06:44:28,171 - INFO - Output directory: shared_data/20260119_064428_regex_openhab-config-master_23
+2026-01-19 06:44:28,171 - INFO - Output directory: shared_data/20260119_064428_regex_openhab-config-master_23
+2026-01-19 06:44:28,171 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:44:28,171 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:44:28,176 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:44:31,188 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:44:34,200 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:44:37,263 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:44:40,316 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:44:43,349 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:44:43,350 - INFO - Fetched - 27 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:44:43,350 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:44:43,350 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:44:43,350 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:44:43,350 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:44:43,357 - ERROR - [ERROR] DeleteRules in delete_all_rules for all: Failed to get rules. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,357 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:44:43,358 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:44:43,370 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:44:43,371 - INFO - [WARN] No filter specified. Deleting all 27 items.
+2026-01-19 06:44:43,380 - INFO -   [DELETED] Item: livingroom_nuc_suspend
+2026-01-19 06:44:43,388 - INFO -   [DELETED] Item: leavingHome
+2026-01-19 06:44:43,396 - INFO -   [DELETED] Item: livingroom_nuc_wol
+2026-01-19 06:44:43,403 - ERROR - [ERROR] DeleteItem in delete_all_items for ac_state: Status code: 404
+2026-01-19 06:44:43,411 - ERROR - [ERROR] DeleteItem in delete_all_items for ac_i_feel: Status code: 404
+2026-01-19 06:44:43,415 - ERROR - [ERROR] DeleteItem in delete_all_items for livingroom_tv: Status code: 404
+2026-01-19 06:44:43,420 - ERROR - [ERROR] DeleteItem in delete_all_items for Arduino: Status code: 404
+2026-01-19 06:44:43,425 - ERROR - [ERROR] DeleteItem in delete_all_items for ac_power: Status code: 404
+2026-01-19 06:44:43,434 - INFO -   [DELETED] Item: rollershutter_livingroom
+2026-01-19 06:44:43,440 - INFO -   [DELETED] Item: livingTemp01
+2026-01-19 06:44:43,445 - INFO -   [DELETED] Item: VoiceCommand
+2026-01-19 06:44:43,451 - INFO -   [DELETED] Item: livingroom_mediacenter
+2026-01-19 06:44:43,456 - INFO -   [DELETED] Item: kitchen_light
+2026-01-19 06:44:43,461 - INFO -   [DELETED] Item: ac_mode
+2026-01-19 06:44:43,467 - INFO -   [DELETED] Item: livingHum01
+2026-01-19 06:44:43,473 - INFO -   [DELETED] Item: ac_temp
+2026-01-19 06:44:43,480 - INFO -   [DELETED] Item: when
+2026-01-19 06:44:43,488 - ERROR - [ERROR] DeleteItem in delete_all_items for ac_fan: Status code: 404
+2026-01-19 06:44:43,494 - ERROR - [ERROR] DeleteItem in delete_all_items for boiler_h: Status code: 404
+2026-01-19 06:44:43,499 - ERROR - [ERROR] DeleteItem in delete_all_items for livingroom_receiver: Status code: 404
+2026-01-19 06:44:43,505 - ERROR - [ERROR] DeleteItem in delete_all_items for boiler_d: Status code: 404
+2026-01-19 06:44:43,513 - ERROR - [ERROR] DeleteItem in delete_all_items for boiler_sw: Status code: 404
+2026-01-19 06:44:43,518 - ERROR - [ERROR] DeleteItem in delete_all_items for night_light: Status code: 404
+2026-01-19 06:44:43,525 - INFO -   [DELETED] Item: boiler_p
+2026-01-19 06:44:43,530 - INFO -   [DELETED] Item: bathroom_light
+2026-01-19 06:44:43,536 - ERROR - [ERROR] DeleteItem in delete_all_items for bathroom_heater: Status code: 404
+2026-01-19 06:44:43,541 - ERROR - [ERROR] DeleteItem in delete_all_items for boiler_m: Status code: 404
+2026-01-19 06:44:43,541 - INFO - Deleted 14 items, failed 13.
+2026-01-19 06:44:43,542 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:44:43,547 - INFO - 
+--- Creating 23 Items ---
+2026-01-19 06:44:43,553 - ERROR - [ERROR] ItemCreation in create_item_from_builder for SLZ_Heizung_PresetTemp: Failed to create/update {'type': 'Number', 'name': 'SLZ_Heizung_PresetTemp', 'label': 'Virtual: SLZ Heizung PresetTemp', 'category': 'temperature', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,569 - INFO - [API] Created new item: FG_Heizung_Fault
+2026-01-19 06:44:43,572 - INFO - [ITEM] Created: FG_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:44:43,576 - ERROR - [ERROR] ItemCreation in create_item_from_builder for WZ_Heizung_Manu: Failed to create/update {'type': 'Switch', 'name': 'WZ_Heizung_Manu', 'label': 'Virtual: WZ Heizung Manu', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,579 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Whg_Heating_Mode: Failed to create/update {'type': 'String', 'name': 'Whg_Heating_Mode', 'label': 'Virtual: Whg Heating Mode', 'category': None, 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,582 - ERROR - [ERROR] ItemCreation in create_item_from_builder for SLZ_Heizung_Manu: Failed to create/update {'type': 'Switch', 'name': 'SLZ_Heizung_Manu', 'label': 'Virtual: SLZ Heizung Manu', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,585 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Whg_Heating_UpdateHeater: Failed to create/update {'type': 'Switch', 'name': 'Whg_Heating_UpdateHeater', 'label': 'Virtual: Whg Heating UpdateHeater', 'category': 'time', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,589 - ERROR - [ERROR] ItemCreation in create_item_from_builder for BR_Heizung_PresetTemp: Failed to create/update {'type': 'Number', 'name': 'BR_Heizung_PresetTemp', 'label': 'Virtual: BR Heizung PresetTemp', 'category': 'temperature', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,592 - ERROR - [ERROR] ItemCreation in create_item_from_builder for BD_Heizung_PresetTemp: Failed to create/update {'type': 'Number', 'name': 'BD_Heizung_PresetTemp', 'label': 'Virtual: BD Heizung PresetTemp', 'category': 'temperature', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,594 - ERROR - [ERROR] ItemCreation in create_item_from_builder for FK_Heizung_PresetTemp: Failed to create/update {'type': 'Number', 'name': 'FK_Heizung_PresetTemp', 'label': 'Virtual: FK Heizung PresetTemp', 'category': 'temperature', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,596 - ERROR - [ERROR] ItemCreation in create_item_from_builder for BD_Fenster_State: Failed to create/update {'type': 'Contact', 'name': 'BD_Fenster_State', 'label': 'Virtual: BD Fenster State', 'category': None, 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,600 - ERROR - [ERROR] ItemCreation in create_item_from_builder for BD_Heizung_Manu: Failed to create/update {'type': 'Switch', 'name': 'BD_Heizung_Manu', 'label': 'Virtual: BD Heizung Manu', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:44:43,607 - INFO - [API] Created new item: SZ_Heizung_PresetTemp
+2026-01-19 06:44:43,608 - INFO - [ITEM] Created: SZ_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-19 06:44:43,612 - INFO - [API] Created new item: SLZ_Heizung_Fault
+2026-01-19 06:44:43,614 - INFO - [ITEM] Created: SLZ_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:44:43,622 - INFO - [API] Created new item: BR_Heizung_Fault
+2026-01-19 06:44:43,623 - INFO - [ITEM] Created: BR_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:44:43,630 - INFO - [API] Created new item: WZ_Heizung_PresetTemp
+2026-01-19 06:44:43,631 - INFO - [ITEM] Created: WZ_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-19 06:44:43,637 - INFO - [API] Created new item: BD_Heizung_Fault
+2026-01-19 06:44:43,638 - INFO - [ITEM] Created: BD_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:44:43,644 - INFO - [API] Created new item: WZ_Heizung_Fault
+2026-01-19 06:44:43,644 - INFO - [ITEM] Created: WZ_Heizung_Fault (String) - Successfully created item
+2026-01-19 06:44:43,652 - INFO - [API] Created new item: FG_Heizung_PresetTemp
+2026-01-19 06:44:43,653 - INFO - [ITEM] Created: FG_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-19 06:44:43,658 - INFO - [API] Created new item: item
+2026-01-19 06:44:43,659 - INFO - [ITEM] Created: item (Switch) - Successfully created item
+2026-01-19 06:44:43,664 - INFO - [API] Created new item: FG_Heizung_Manu
+2026-01-19 06:44:43,665 - INFO - [ITEM] Created: FG_Heizung_Manu (Switch) - Successfully created item
+2026-01-19 06:44:43,671 - INFO - [API] Created new item: KU_Heizung_PresetTemp
+2026-01-19 06:44:43,673 - INFO - [ITEM] Created: KU_Heizung_PresetTemp (Number) - Successfully created item
+2026-01-19 06:44:43,678 - INFO - [API] Created new item: BR_Heizung_Preset
+2026-01-19 06:44:43,679 - INFO - [ITEM] Created: BR_Heizung_Preset (Switch) - Successfully created item
+2026-01-19 06:44:43,684 - INFO - [API] Created new item: BR_Heizung_Manu
+2026-01-19 06:44:43,685 - INFO - [ITEM] Created: BR_Heizung_Manu (Switch) - Successfully created item
+2026-01-19 06:44:43,686 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:44:43,690 - INFO - No bindings found in rules dataset
+2026-01-19 06:44:43,693 - INFO - 
+--- Creating 17 Rules ---
+2026-01-19 06:44:43,699 - INFO -   [API] Created new rule: heizung-raeume_System_started__Heizung_1
+2026-01-19 06:44:43,700 - INFO - [RULE] Created: heizung-raeume_System_started__Heizung_1 (System started - Heizung) - Successfully created rule
+2026-01-19 06:44:43,707 - INFO -   [API] Created new rule: heizung_fenstersensor_Offenes_Fenster_deaktiviert_Heizung_1
+2026-01-19 06:44:43,709 - INFO - [RULE] Created: heizung_fenstersensor_Offenes_Fenster_deaktiviert_Heizung_1 (Offenes Fenster deaktiviert Heizung) - Successfully created rule
+2026-01-19 06:44:43,717 - INFO -   [API] Created new rule: heizung_fenstersensor_Fenster_wird_geschlossen__Heizung_aktiviert_2
+2026-01-19 06:44:43,718 - INFO - [RULE] Created: heizung_fenstersensor_Fenster_wird_geschlossen__Heizung_aktiviert_2 (Fenster wird geschlossen - Heizung aktiviert) - Successfully created rule
+2026-01-19 06:44:43,724 - INFO -   [API] Created new rule: heizung-modus_System_started_1
+2026-01-19 06:44:43,725 - INFO - [RULE] Created: heizung-modus_System_started_1 (System started) - Successfully created rule
+2026-01-19 06:44:43,732 - INFO -   [API] Created new rule: heizung-modus_Heizmodus_umschalten_und_Stellglieder_setzen_2
+2026-01-19 06:44:43,734 - INFO - [RULE] Created: heizung-modus_Heizmodus_umschalten_und_Stellglieder_setzen_2 (Heizmodus umschalten und Stellglieder setzen) - Successfully created rule
+2026-01-19 06:44:43,739 - INFO -   [API] Created new rule: heizung-modus_Party_Modus_Ende_200_Uhr_3
+2026-01-19 06:44:43,742 - INFO - [RULE] Created: heizung-modus_Party_Modus_Ende_200_Uhr_3 (Party Modus Ende 2:00 Uhr) - Successfully created rule
+2026-01-19 06:44:43,751 - INFO -   [API] Created new rule: heizung-modus_Wochenendtrip_Ende_Montag_1300_Uhr_4
+2026-01-19 06:44:43,752 - INFO - [RULE] Created: heizung-modus_Wochenendtrip_Ende_Montag_1300_Uhr_4 (Wochenendtrip Ende Montag 13:00 Uhr) - Successfully created rule
+2026-01-19 06:44:43,758 - INFO -   [API] Created new rule: heizung-modus_Ferien_anheizen_1130_Uhr_5
+2026-01-19 06:44:43,759 - INFO - [RULE] Created: heizung-modus_Ferien_anheizen_1130_Uhr_5 (Ferien anheizen 11:30 Uhr) - Successfully created rule
+2026-01-19 06:44:43,765 - INFO -   [API] Created new rule: heizung-modus_2300_Uhr_6
+2026-01-19 06:44:43,768 - INFO - [RULE] Created: heizung-modus_2300_Uhr_6 (23:00 Uhr) - Successfully created rule
+2026-01-19 06:44:43,774 - INFO -   [API] Created new rule: heizung-modus_1000_Uhr_Wochenende_7
+2026-01-19 06:44:43,775 - INFO - [RULE] Created: heizung-modus_1000_Uhr_Wochenende_7 (10:00 Uhr (Wochenende)) - Successfully created rule
+2026-01-19 06:44:43,785 - INFO -   [API] Created new rule: heizung-modus_1700_Uhr_anheizen_Feierabend_8
+2026-01-19 06:44:43,787 - INFO - [RULE] Created: heizung-modus_1700_Uhr_anheizen_Feierabend_8 (17:00 Uhr anheizen Feierabend) - Successfully created rule
+2026-01-19 06:44:43,802 - INFO -   [API] Created new rule: heizung-modus_1700_Uhr_anheizen_Montag_9
+2026-01-19 06:44:43,814 - INFO - [RULE] Created: heizung-modus_1700_Uhr_anheizen_Montag_9 (17:00 Uhr anheizen Montag) - Successfully created rule
+2026-01-19 06:44:43,830 - INFO -   [API] Created new rule: heizung-modus_Dienstag_anheizen_1000_Uhr_10
+2026-01-19 06:44:43,833 - INFO - [RULE] Created: heizung-modus_Dienstag_anheizen_1000_Uhr_10 (Dienstag anheizen 10:00 Uhr) - Successfully created rule
+2026-01-19 06:44:43,840 - INFO -   [API] Created new rule: heizung-modus_1200_Uhr_anheizen_Mittwoch_11
+2026-01-19 06:44:43,841 - INFO - [RULE] Created: heizung-modus_1200_Uhr_anheizen_Mittwoch_11 (12:00 Uhr anheizen Mittwoch) - Successfully created rule
+2026-01-19 06:44:43,847 - INFO -   [API] Created new rule: heizung-modus_1830_Uhr_anheizen_Donnerstag_12
+2026-01-19 06:44:43,848 - INFO - [RULE] Created: heizung-modus_1830_Uhr_anheizen_Donnerstag_12 (18:30 Uhr anheizen Donnerstag) - Successfully created rule
+2026-01-19 06:44:43,855 - INFO -   [API] Created new rule: heizung-modus_530_Uhr_Wochentag_Bad_13
+2026-01-19 06:44:43,856 - INFO - [RULE] Created: heizung-modus_530_Uhr_Wochentag_Bad_13 (5:30 Uhr (Wochentag Bad)) - Successfully created rule
+2026-01-19 06:44:43,868 - INFO -   [API] Created new rule: heizung-modus_645_Uhr_Wochentag_Bad_14
+2026-01-19 06:44:43,871 - INFO - [RULE] Created: heizung-modus_645_Uhr_Wochentag_Bad_14 (6:45 Uhr (Wochentag Bad)) - Successfully created rule
+2026-01-19 06:44:43,871 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:44:43,872 - INFO - Execution completed at 2026-01-19 06:44:43.872235
+2026-01-19 06:44:43,873 - INFO - Total duration: 15.70 seconds
+2026-01-19 06:44:43,876 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:44:43,877 - INFO - Items Created: 13
+2026-01-19 06:44:43,877 - INFO - Items Updated: 0
+2026-01-19 06:44:43,881 - INFO - Rules Created: 17
+2026-01-19 06:44:43,881 - INFO - Rules Skipped: 0
+2026-01-19 06:44:43,882 - INFO - Bindings Installed: 0
+2026-01-19 06:44:43,882 - INFO - Bindings Failed: 0
+2026-01-19 06:44:43,882 - INFO - Bindings Not Installable: 0
+2026-01-19 06:44:43,883 - INFO - Errors: 24
+2026-01-19 06:44:43,883 - INFO - Success Rate: 20.00%
+2026-01-19 06:44:43,886 - INFO - 
+All logs saved to: shared_data/20260119_064428_regex_openhab-config-master_23
+2026-01-19 06:44:43,888 - INFO - Created completion marker: shared_data/20260119_064428_regex_openhab-config-master_23/complete.txt

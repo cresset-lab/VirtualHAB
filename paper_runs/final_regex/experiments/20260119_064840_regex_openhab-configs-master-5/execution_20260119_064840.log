@@ -1,0 +1,224 @@
+2026-01-19 06:48:40,686 - INFO - Execution started at 2026-01-19 06:48:40.686825
+2026-01-19 06:48:40,687 - INFO - Output directory: shared_data/20260119_064840_regex_openhab-configs-master-5
+2026-01-19 06:48:40,687 - INFO - Output directory: shared_data/20260119_064840_regex_openhab-configs-master-5
+2026-01-19 06:48:40,687 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:48:40,687 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:48:40,698 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:48:43,702 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:48:46,763 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:48:49,806 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:48:52,906 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:48:52,909 - INFO - Fetched - 7 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:48:52,910 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:48:52,910 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:48:52,910 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:48:52,910 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:48:52,925 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:48:52,926 - INFO - [WARN] No filter specified. Deleting all 13 rules.
+2026-01-19 06:48:52,935 - INFO -   [DELETED] Rule: india_Reading_Lights__Off_at_1030pm_2
+2026-01-19 06:48:52,941 - ERROR - [ERROR] DeleteRule in delete_all_rules for garage-door_Garage_Door_Closes_2: Status code: 404
+2026-01-19 06:48:52,945 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:48:52,950 - ERROR - [ERROR] DeleteRule in delete_all_rules for virtual_Reset_Config_Switch_1: Status code: 404
+2026-01-19 06:48:52,957 - ERROR - [ERROR] DeleteRule in delete_all_rules for arden_Reading_Lights__Off_at_1030pm_2: Status code: 404
+2026-01-19 06:48:52,962 - ERROR - [ERROR] DeleteRule in delete_all_rules for garage-door_Garage_Door_Opens_1: Status code: 404
+2026-01-19 06:48:52,967 - ERROR - [ERROR] DeleteRule in delete_all_rules for bedtime_Bathroom_Lights__75_at_8_1: Status code: 404
+2026-01-19 06:48:52,973 - ERROR - [ERROR] DeleteRule in delete_all_rules for arden_Reading_Lights__On_At_Sunset_1: Status code: 404
+2026-01-19 06:48:52,978 - ERROR - [ERROR] DeleteRule in delete_all_rules for bedtime_Bathroom_Lights__25_at_10_3: Status code: 404
+2026-01-19 06:48:52,983 - ERROR - [ERROR] DeleteRule in delete_all_rules for patio_Patio_Illumination__On_At_Sunset_1: Status code: 404
+2026-01-19 06:48:52,988 - ERROR - [ERROR] DeleteRule in delete_all_rules for bedtime_Bathroom_Lights__50_at_9_2: Status code: 404
+2026-01-19 06:48:52,996 - INFO -   [DELETED] Rule: india_Reading_Lights__On_At_Sunset_1
+2026-01-19 06:48:53,001 - INFO -   [DELETED] Rule: patio_Patio_Illumination__Off_At_Midnight_2
+2026-01-19 06:48:53,004 - INFO - Deleted 3 rules, failed 10.
+2026-01-19 06:48:53,004 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:48:53,005 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:48:53,011 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:48:53,012 - INFO - [WARN] No filter specified. Deleting all 7 items.
+2026-01-19 06:48:53,017 - INFO -   [DELETED] Item: Sunset_Event
+2026-01-19 06:48:53,023 - ERROR - [ERROR] DeleteItem in delete_all_items for ArdenReadingLights: Status code: 404
+2026-01-19 06:48:53,029 - ERROR - [ERROR] DeleteItem in delete_all_items for MasterBathLights: Status code: 404
+2026-01-19 06:48:53,033 - ERROR - [ERROR] DeleteItem in delete_all_items for PatioWallLight: Status code: 404
+2026-01-19 06:48:53,038 - ERROR - [ERROR] DeleteItem in delete_all_items for IndiaReadingLights: Status code: 404
+2026-01-19 06:48:53,045 - ERROR - [ERROR] DeleteItem in delete_all_items for Github_Pull_Configs: Status code: 404
+2026-01-19 06:48:53,050 - INFO -   [DELETED] Item: GarageDoorSensor
+2026-01-19 06:48:53,050 - INFO - Deleted 2 items, failed 5.
+2026-01-19 06:48:53,051 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:48:53,056 - INFO - 
+--- Creating 50 Items ---
+2026-01-19 06:48:53,060 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Wohnzimmer_Light_Brightness: Failed to create/update {'type': 'Dimmer', 'name': 'Wohnzimmer_Light_Brightness', 'label': 'Virtual: Wohnzimmer Light Brightness', 'category': 'light', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,064 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Musik: Failed to create/update {'type': 'Switch', 'name': 'Musik', 'label': 'Virtual: Musik', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,068 - ERROR - [ERROR] ItemCreation in create_item_from_builder for bathroomShutter: Failed to create/update {'type': 'Number', 'name': 'bathroomShutter', 'label': 'Virtual: bathroomShutter', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,073 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Echo_WZ_TTS: Failed to create/update {'type': 'Switch', 'name': 'Echo_WZ_TTS', 'label': 'Virtual: Echo WZ TTS', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,079 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Kinomodus: Failed to create/update {'type': 'Number', 'name': 'Kinomodus', 'label': 'Virtual: Kinomodus', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,083 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Staubsauger: Failed to create/update {'type': 'Switch', 'name': 'Staubsauger', 'label': 'Virtual: Staubsauger', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,087 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Playstation: Failed to create/update {'type': 'Switch', 'name': 'Playstation', 'label': 'Virtual: Playstation', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,093 - ERROR - [ERROR] ItemCreation in create_item_from_builder for BatzisPlatz: Failed to create/update {'type': 'Switch', 'name': 'BatzisPlatz', 'label': 'Virtual: BatzisPlatz', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,101 - ERROR - [ERROR] ItemCreation in create_item_from_builder for FPower: Failed to create/update {'type': 'Switch', 'name': 'FPower', 'label': 'Virtual: FPower', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,177 - ERROR - [ERROR] ItemCreation in create_item_from_builder for NextRecord: Failed to create/update {'type': 'Switch', 'name': 'NextRecord', 'label': 'Virtual: NextRecord', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,212 - INFO - [API] Created new item: NextRecordComment
+2026-01-19 06:48:53,226 - INFO - [ITEM] Created: NextRecordComment (Switch) - Successfully created item
+2026-01-19 06:48:53,240 - INFO - [API] Created new item: STV
+2026-01-19 06:48:53,242 - INFO - [ITEM] Created: STV (Switch) - Successfully created item
+2026-01-19 06:48:53,255 - ERROR - [ERROR] ItemCreation in create_item_from_builder for bathShutter: Failed to create/update {'type': 'Switch', 'name': 'bathShutter', 'label': 'Virtual: bathShutter', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,263 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Computer: Failed to create/update {'type': 'Switch', 'name': 'Computer', 'label': 'Virtual: Computer', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,270 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Echo_AZ_TTS: Failed to create/update {'type': 'Switch', 'name': 'Echo_AZ_TTS', 'label': 'Virtual: Echo AZ TTS', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,274 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Receiver: Failed to create/update {'type': 'Switch', 'name': 'Receiver', 'label': 'Virtual: Receiver', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,276 - ERROR - [ERROR] ItemCreation in create_item_from_builder for LautsprecherPC: Failed to create/update {'type': 'Switch', 'name': 'LautsprecherPC', 'label': 'Virtual: LautsprecherPC', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,284 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Unterhaltung: Failed to create/update {'type': 'Switch', 'name': 'Unterhaltung', 'label': 'Virtual: Unterhaltung', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,288 - ERROR - [ERROR] ItemCreation in create_item_from_builder for FensterBad_LowBattery: Failed to create/update {'type': 'Number', 'name': 'FensterBad_LowBattery', 'label': 'Virtual: FensterBad LowBattery', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,295 - INFO - [API] Created new item: DLAN
+2026-01-19 06:48:53,298 - INFO - [ITEM] Created: DLAN (Switch) - Successfully created item
+2026-01-19 06:48:53,304 - INFO - [API] Created new item: LichtWandschrank
+2026-01-19 06:48:53,307 - INFO - [ITEM] Created: LichtWandschrank (Dimmer) - Successfully created item
+2026-01-19 06:48:53,315 - INFO - [API] Created new item: WaschmaschineECurrent
+2026-01-19 06:48:53,316 - INFO - [ITEM] Created: WaschmaschineECurrent (Number) - Successfully created item
+2026-01-19 06:48:53,325 - INFO - [API] Created new item: Wohnzimmer_Light_Switch
+2026-01-19 06:48:53,326 - INFO - [ITEM] Created: Wohnzimmer_Light_Switch (Switch) - Successfully created item
+2026-01-19 06:48:53,336 - INFO - [API] Created new item: FensterBad
+2026-01-19 06:48:53,337 - INFO - [ITEM] Created: FensterBad (Number) - Successfully created item
+2026-01-19 06:48:53,343 - INFO - [API] Created new item: Echo_Kueche_TTS
+2026-01-19 06:48:53,344 - INFO - [ITEM] Created: Echo_Kueche_TTS (Switch) - Successfully created item
+2026-01-19 06:48:53,353 - INFO - [API] Created new item: FOn
+2026-01-19 06:48:53,354 - INFO - [ITEM] Created: FOn (Switch) - Successfully created item
+2026-01-19 06:48:53,362 - ERROR - [ERROR] ItemCreation in create_item_from_builder for SRadio: Failed to create/update {'type': 'Switch', 'name': 'SRadio', 'label': 'Virtual: SRadio', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,369 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Drucker: Failed to create/update {'type': 'Number', 'name': 'Drucker', 'label': 'Virtual: Drucker', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,376 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Telefondose: Failed to create/update {'type': 'Switch', 'name': 'Telefondose', 'label': 'Virtual: Telefondose', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,386 - ERROR - [ERROR] ItemCreation in create_item_from_builder for FMute: Failed to create/update {'type': 'Switch', 'name': 'FMute', 'label': 'Virtual: FMute', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,392 - ERROR - [ERROR] ItemCreation in create_item_from_builder for GridUpcoming: Failed to create/update {'type': 'Number', 'name': 'GridUpcoming', 'label': 'Virtual: GridUpcoming', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,398 - INFO - [API] Created new item: healthEmergency
+2026-01-19 06:48:53,400 - INFO - [ITEM] Created: healthEmergency (Switch) - Successfully created item
+2026-01-19 06:48:53,409 - INFO - [API] Created new item: Bluetooth
+2026-01-19 06:48:53,412 - INFO - [ITEM] Created: Bluetooth (Switch) - Successfully created item
+2026-01-19 06:48:53,423 - INFO - [API] Created new item: Schrank
+2026-01-19 06:48:53,425 - INFO - [ITEM] Created: Schrank (Switch) - Successfully created item
+2026-01-19 06:48:53,430 - INFO - [API] Created new item: NextRecordStatus
+2026-01-19 06:48:53,432 - INFO - [ITEM] Created: NextRecordStatus (Switch) - Successfully created item
+2026-01-19 06:48:53,439 - INFO - [API] Created new item: healthNormal
+2026-01-19 06:48:53,441 - INFO - [ITEM] Created: healthNormal (Switch) - Successfully created item
+2026-01-19 06:48:53,446 - INFO - [API] Created new item: Spielen
+2026-01-19 06:48:53,449 - INFO - [ITEM] Created: Spielen (Switch) - Successfully created item
+2026-01-19 06:48:53,460 - INFO - [API] Created new item: SBluetooth
+2026-01-19 06:48:53,463 - INFO - [ITEM] Created: SBluetooth (Switch) - Successfully created item
+2026-01-19 06:48:53,469 - ERROR - [ERROR] ItemCreation in create_item_from_builder for BildschirmMarc: Failed to create/update {'type': 'Switch', 'name': 'BildschirmMarc', 'label': 'Virtual: BildschirmMarc', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,476 - ERROR - [ERROR] ItemCreation in create_item_from_builder for Internet: Failed to create/update {'type': 'Switch', 'name': 'Internet', 'label': 'Virtual: Internet', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,481 - ERROR - [ERROR] ItemCreation in create_item_from_builder for SOn: Failed to create/update {'type': 'Switch', 'name': 'SOn', 'label': 'Virtual: SOn', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,487 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ComputerMarc: Failed to create/update {'type': 'Switch', 'name': 'ComputerMarc', 'label': 'Virtual: ComputerMarc', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,491 - ERROR - [ERROR] ItemCreation in create_item_from_builder for SPower: Failed to create/update {'type': 'Switch', 'name': 'SPower', 'label': 'Virtual: SPower', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,499 - INFO - [API] Created new item: TV
+2026-01-19 06:48:53,499 - INFO - [ITEM] Created: TV (Switch) - Successfully created item
+2026-01-19 06:48:53,504 - INFO - [API] Created new item: Rundfunk
+2026-01-19 06:48:53,505 - INFO - [ITEM] Created: Rundfunk (Switch) - Successfully created item
+2026-01-19 06:48:53,509 - INFO - [API] Created new item: Plex_Playstation_State
+2026-01-19 06:48:53,510 - INFO - [ITEM] Created: Plex_Playstation_State (String) - Successfully created item
+2026-01-19 06:48:53,516 - INFO - [API] Created new item: bathlock
+2026-01-19 06:48:53,517 - INFO - [ITEM] Created: bathlock (Switch) - Successfully created item
+2026-01-19 06:48:53,524 - INFO - [API] Created new item: Kino
+2026-01-19 06:48:53,525 - INFO - [ITEM] Created: Kino (Switch) - Successfully created item
+2026-01-19 06:48:53,531 - INFO - [API] Created new item: Plex_Playstation_Title
+2026-01-19 06:48:53,532 - INFO - [ITEM] Created: Plex_Playstation_Title (Number) - Successfully created item
+2026-01-19 06:48:53,538 - INFO - [API] Created new item: NextRecordTitle
+2026-01-19 06:48:53,539 - INFO - [ITEM] Created: NextRecordTitle (Switch) - Successfully created item
+2026-01-19 06:48:53,539 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:48:53,542 - INFO - Found 3 unique binding(s) referenced in rules
+2026-01-19 06:48:53,542 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-19 06:48:53,542 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-19 06:48:53,543 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 06:48:53,543 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:48:53,552 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-19 06:48:53,554 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-19 06:48:53,554 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-19 06:48:53,559 - ERROR - [ERROR] AddonInstall in install_addon for binding-astro: Addon binding-astro not found in available addons
+2026-01-19 06:48:53,560 - INFO - [BINDING] Not Found: astro - Astro thing channels
+2026-01-19 06:48:53,560 - WARNING -   [BINDING] Failed to install binding 'astro': Not Found
+2026-01-19 06:48:53,561 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:48:53,561 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:48:53,565 - INFO - 
+--- Creating 36 Rules ---
+2026-01-19 06:48:53,570 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for health_Health_normal_1: Failed to create/update {'uid': 'health_Health_normal_1', 'name': 'Health normal', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item healthNormal changed to ON', 'configuration': {'itemName': 'healthNormal', 'state': 'ON'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': "Echo_AZ_TTS.sendCommand('Hilfe wird gebraucht.')\nEcho_WZ_TTS.sendCommand('Hilfe wird gebraucht.')\nEcho_Kueche_TTS.sendCommand('Hilfe wird gebraucht.')\nsendBroadcastNotification('Hilfe wird gebraucht.')\nhealthNormal.sendCommand(OFF)"}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Health normal', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,574 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for health_Health_emergency_2: Failed to create/update {'uid': 'health_Health_emergency_2', 'name': 'Health emergency', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item healthEmergency changed to ON', 'configuration': {'itemName': 'healthEmergency', 'state': 'ON'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': "Echo_AZ_TTS.sendCommand('Notruf Hilfe')\nEcho_WZ_TTS.sendCommand('Notruf Hilfe')\nEcho_Kueche_TTS.sendCommand('Notruf Hilfe')\nsendMail('abc@def.com', 'Notruf', 'Notruf wird benötigt.')\nhealthEmergency.sendCommand(OFF)"}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Health emergency', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,592 - INFO -   [API] Created new rule: plex_Kinomodus_Lichter_ein_1
+2026-01-19 06:48:53,593 - INFO - [RULE] Created: plex_Kinomodus_Lichter_ein_1 (Kinomodus Lichter ein) - Successfully created rule
+2026-01-19 06:48:53,597 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for plex_Kinomodus_Lichter_aus_2: Failed to create/update {'uid': 'plex_Kinomodus_Lichter_aus_2', 'name': 'Kinomodus Lichter aus', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Plex_Playstation_State changed', 'configuration': {'itemName': 'Plex_Playstation_State'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'Kinomodus.state == ON', 'configuration': {'itemName': 'Kinomodus', 'state': 'ON', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemCommandAction', 'label': 'Send OFF to Wohnzimmer_Light_Switch', 'configuration': {'itemName': 'Wohnzimmer_Light_Switch', 'command': 'OFF'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Kinomodus Lichter aus', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,601 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for plex_Alexa_Ankndigung_Beginn_3: Failed to create/update {'uid': 'plex_Alexa_Ankndigung_Beginn_3', 'name': 'Alexa Ankündigung Beginn', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Plex_Playstation_Title changed', 'configuration': {'itemName': 'Plex_Playstation_Title'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'Kinomodus.state == ON', 'configuration': {'itemName': 'Kinomodus', 'state': 'ON', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemCommandAction', 'label': 'Send "Jetzt beginnt " + Plex_Playstation_Title.state to Echo_WZ_TTS', 'configuration': {'itemName': 'Echo_WZ_TTS', 'command': '"Jetzt beginnt " + Plex_Playstation_Title.state'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Alexa Ankündigung Beginn', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,607 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for plex_Alexa_Ankndigung_nach_Pause_4: Failed to create/update {'uid': 'plex_Alexa_Ankndigung_nach_Pause_4', 'name': 'Alexa Ankündigung nach Pause', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item Plex_Playstation_State changed', 'configuration': {'itemName': 'Plex_Playstation_State'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'Kinomodus.state == ON', 'configuration': {'itemName': 'Kinomodus', 'state': 'ON', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemCommandAction', 'label': 'Send "Die Wiedergabe wird fortgesetzt." to Echo_WZ_TTS', 'configuration': {'itemName': 'Echo_WZ_TTS', 'command': '"Die Wiedergabe wird fortgesetzt."'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Alexa Ankündigung nach Pause', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,620 - INFO -   [API] Created new rule: rollershutter_Rollladen_Bad_1
+2026-01-19 06:48:53,622 - INFO - [RULE] Created: rollershutter_Rollladen_Bad_1 (Rollladen Bad) - Successfully created rule
+2026-01-19 06:48:53,634 - INFO -   [API] Created new rule: rollershutter_Badfenster_Rollladen_schlieen_2
+2026-01-19 06:48:53,636 - INFO - [RULE] Created: rollershutter_Badfenster_Rollladen_schlieen_2 (Badfenster Rollladen schließen) - Successfully created rule
+2026-01-19 06:48:53,644 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for rollershutter_Rollladen_Bad_sperrenfreigeben_Fenster_offen_3: Failed to create/update {'uid': 'rollershutter_Rollladen_Bad_sperrenfreigeben_Fenster_offen_3', 'name': 'Rollladen Bad sperren/freigeben Fenster offen', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item FensterBad changed', 'configuration': {'itemName': 'FensterBad'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'FensterBad.state == OPEN', 'configuration': {'itemName': 'FensterBad', 'state': 'OPEN', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemCommandAction', 'label': 'Send ON to bathlock', 'configuration': {'itemName': 'bathlock', 'command': 'ON'}}, {'id': 'action_2', 'type': 'core.ItemCommandAction', 'label': 'Send OFF to bathlock', 'configuration': {'itemName': 'bathlock', 'command': 'OFF'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Rollladen Bad sperren/freigeben Fenster offen', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,655 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for rollershutter_Rollladen_Bad_sperrenfreigeben_Batterie_4: Failed to create/update {'uid': 'rollershutter_Rollladen_Bad_sperrenfreigeben_Batterie_4', 'name': 'Rollladen Bad sperren/freigeben Batterie', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemStateChangeTrigger', 'label': 'Item FensterBad_LowBattery changed', 'configuration': {'itemName': 'FensterBad_LowBattery'}}], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'FensterBad_LowBattery.state == ON', 'configuration': {'itemName': 'FensterBad_LowBattery', 'state': 'ON', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemCommandAction', 'label': 'Send ON to bathlock', 'configuration': {'itemName': 'bathlock', 'command': 'ON'}}, {'id': 'action_2', 'type': 'core.ItemCommandAction', 'label': 'Send OFF to bathlock', 'configuration': {'itemName': 'bathlock', 'command': 'OFF'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Rollladen Bad sperren/freigeben Batterie', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,662 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for rollershutter_Rollladen_automatisch_ffen_5: Failed to create/update {'uid': 'rollershutter_Rollladen_automatisch_ffen_5', 'name': 'Rollladen automatisch öffen', 'triggers': [], 'conditions': [{'id': 'condition_1', 'type': 'core.ItemStateCondition', 'label': 'FensterBad_LowBattery.state == OFF', 'configuration': {'itemName': 'FensterBad_LowBattery', 'state': 'OFF', 'operator': '='}}, {'id': 'condition_2', 'type': 'core.ItemStateCondition', 'label': 'FensterBad.state == CLOSED', 'configuration': {'itemName': 'FensterBad', 'state': 'CLOSED', 'operator': '='}}, {'id': 'condition_3', 'type': 'core.ItemStateCondition', 'label': 'bathlock.state == OFF', 'configuration': {'itemName': 'bathlock', 'state': 'OFF', 'operator': '='}}], 'actions': [{'id': 'action_1', 'type': 'core.ItemCommandAction', 'label': "Send 'UP' to bathShutter", 'configuration': {'itemName': 'bathShutter', 'command': "'UP'"}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Rollladen automatisch öffen', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,668 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for waschmaschine_Waschmaschine_fertig_1: Failed to create/update {'uid': 'waschmaschine_Waschmaschine_fertig_1', 'name': 'Waschmaschine fertig', 'triggers': [{'id': 'trigger_1', 'type': 'core.ItemCommandTrigger', 'label': 'Item WaschmaschineECurrent received update', 'configuration': {'itemName': 'WaschmaschineECurrent'}}], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'core.ItemCommandAction', 'label': "Send 'Die Waschmaschine ist fertig.' to Echo_AZ_TTS", 'configuration': {'itemName': 'Echo_AZ_TTS', 'command': "'Die Waschmaschine ist fertig.'"}}, {'id': 'action_2', 'type': 'core.ItemCommandAction', 'label': "Send 'Die Waschmaschine ist fertig.' to Echo_WZ_TTS", 'configuration': {'itemName': 'Echo_WZ_TTS', 'command': "'Die Waschmaschine ist fertig.'"}}, {'id': 'action_3', 'type': 'core.ItemCommandAction', 'label': "Send 'Die Waschmaschine ist fertig.' to Echo_Kueche_TTS", 'configuration': {'itemName': 'Echo_Kueche_TTS', 'command': "'Die Waschmaschine ist fertig.'"}}, {'id': 'action_4', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': "if (WaschmaschineECurrent.state > 0.15 && WaschmaschineECurrent.state < 1.00) {\ncreateTimer(now.plusMinutes(1))\nif ((WaschmaschineECurrent.state < 0.75) && (WaschmaschineECurrent.state > 0) && (told == 0)) {\nEcho_AZ_TTS.sendCommand('Die Waschmaschine ist fertig.')\nEcho_WZ_TTS.sendCommand('Die Waschmaschine ist fertig.')\nEcho_Kueche_TTS.sendCommand('Die Waschmaschine ist fertig.')\ntold = 1\n}\n}"}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Waschmaschine fertig', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:48:53,679 - INFO -   [API] Created new rule: waschmaschine_Zhler_zurcksetzen_2
+2026-01-19 06:48:53,682 - INFO - [RULE] Created: waschmaschine_Zhler_zurcksetzen_2 (Zähler zurücksetzen) - Successfully created rule
+2026-01-19 06:48:53,717 - INFO -   [API] Created new rule: wandschrank_Wandschrank_Licht_an_1
+2026-01-19 06:48:53,721 - INFO - [RULE] Created: wandschrank_Wandschrank_Licht_an_1 (Wandschrank Licht an) - Successfully created rule
+2026-01-19 06:48:53,747 - INFO -   [API] Created new rule: wandschrank_Wandschrank_Licht_aus_2
+2026-01-19 06:48:53,759 - INFO - [RULE] Created: wandschrank_Wandschrank_Licht_aus_2 (Wandschrank Licht aus) - Successfully created rule
+2026-01-19 06:48:53,771 - INFO -   [API] Created new rule: funktionen_FernsehenON_1
+2026-01-19 06:48:53,776 - INFO - [RULE] Created: funktionen_FernsehenON_1 (FernsehenON) - Successfully created rule
+2026-01-19 06:48:53,803 - INFO -   [API] Created new rule: funktionen_FernsehenOFF_2
+2026-01-19 06:48:53,805 - INFO - [RULE] Created: funktionen_FernsehenOFF_2 (FernsehenOFF) - Successfully created rule
+2026-01-19 06:48:53,810 - INFO -   [API] Created new rule: funktionen_KinoON_3
+2026-01-19 06:48:53,811 - INFO - [RULE] Created: funktionen_KinoON_3 (KinoON) - Successfully created rule
+2026-01-19 06:48:53,819 - INFO -   [API] Created new rule: funktionen_KinoOFF_4
+2026-01-19 06:48:53,821 - INFO - [RULE] Created: funktionen_KinoOFF_4 (KinoOFF) - Successfully created rule
+2026-01-19 06:48:53,826 - INFO -   [API] Created new rule: funktionen_PlayerON_5
+2026-01-19 06:48:53,827 - INFO - [RULE] Created: funktionen_PlayerON_5 (PlayerON) - Successfully created rule
+2026-01-19 06:48:53,832 - INFO -   [API] Created new rule: funktionen_PlayerOFF_6
+2026-01-19 06:48:53,834 - INFO - [RULE] Created: funktionen_PlayerOFF_6 (PlayerOFF) - Successfully created rule
+2026-01-19 06:48:53,841 - INFO -   [API] Created new rule: funktionen_UnterhaltungON_7
+2026-01-19 06:48:53,842 - INFO - [RULE] Created: funktionen_UnterhaltungON_7 (UnterhaltungON) - Successfully created rule
+2026-01-19 06:48:53,847 - INFO -   [API] Created new rule: funktionen_UnterhaltungOFF_8
+2026-01-19 06:48:53,848 - INFO - [RULE] Created: funktionen_UnterhaltungOFF_8 (UnterhaltungOFF) - Successfully created rule
+2026-01-19 06:48:53,856 - INFO -   [API] Created new rule: funktionen_RadioON_9
+2026-01-19 06:48:53,857 - INFO - [RULE] Created: funktionen_RadioON_9 (RadioON) - Successfully created rule
+2026-01-19 06:48:53,867 - INFO -   [API] Created new rule: funktionen_RadioOFF_10
+2026-01-19 06:48:53,867 - INFO - [RULE] Created: funktionen_RadioOFF_10 (RadioOFF) - Successfully created rule
+2026-01-19 06:48:53,876 - INFO -   [API] Created new rule: funktionen_ComputerON_11
+2026-01-19 06:48:53,879 - INFO - [RULE] Created: funktionen_ComputerON_11 (ComputerON) - Successfully created rule
+2026-01-19 06:48:53,887 - INFO -   [API] Created new rule: funktionen_ComputerOFF_12
+2026-01-19 06:48:53,888 - INFO - [RULE] Created: funktionen_ComputerOFF_12 (ComputerOFF) - Successfully created rule
+2026-01-19 06:48:53,896 - INFO -   [API] Created new rule: funktionen_SpielenON_13
+2026-01-19 06:48:53,898 - INFO - [RULE] Created: funktionen_SpielenON_13 (SpielenON) - Successfully created rule
+2026-01-19 06:48:53,903 - INFO -   [API] Created new rule: funktionen_SpielenOFF_14
+2026-01-19 06:48:53,905 - INFO - [RULE] Created: funktionen_SpielenOFF_14 (SpielenOFF) - Successfully created rule
+2026-01-19 06:48:53,910 - INFO -   [API] Created new rule: funktionen_InternetON_15
+2026-01-19 06:48:53,912 - INFO - [RULE] Created: funktionen_InternetON_15 (InternetON) - Successfully created rule
+2026-01-19 06:48:53,915 - INFO -   [API] Created new rule: funktionen_InternetOFF_16
+2026-01-19 06:48:53,917 - INFO - [RULE] Created: funktionen_InternetOFF_16 (InternetOFF) - Successfully created rule
+2026-01-19 06:48:53,923 - INFO -   [API] Created new rule: funktionen_StaubsaugerON_17
+2026-01-19 06:48:53,924 - INFO - [RULE] Created: funktionen_StaubsaugerON_17 (StaubsaugerON) - Successfully created rule
+2026-01-19 06:48:53,929 - INFO -   [API] Created new rule: funktionen_StuabsaugerOFF_18
+2026-01-19 06:48:53,930 - INFO - [RULE] Created: funktionen_StuabsaugerOFF_18 (StuabsaugerOFF) - Successfully created rule
+2026-01-19 06:48:53,933 - INFO -   [API] Created new rule: funktionen_TelefondoseON_19
+2026-01-19 06:48:53,935 - INFO - [RULE] Created: funktionen_TelefondoseON_19 (TelefondoseON) - Successfully created rule
+2026-01-19 06:48:53,944 - INFO -   [API] Created new rule: funktionen_TelefondoseOFF_20
+2026-01-19 06:48:53,947 - INFO - [RULE] Created: funktionen_TelefondoseOFF_20 (TelefondoseOFF) - Successfully created rule
+2026-01-19 06:48:53,970 - INFO -   [API] Created new rule: tvheadend_TVHeadend_updated_1
+2026-01-19 06:48:53,973 - INFO - [RULE] Created: tvheadend_TVHeadend_updated_1 (TVHeadend updated) - Successfully created rule
+2026-01-19 06:48:53,973 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:48:53,974 - INFO - Execution completed at 2026-01-19 06:48:53.974581
+2026-01-19 06:48:53,974 - INFO - Total duration: 13.29 seconds
+2026-01-19 06:48:53,977 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:48:53,977 - INFO - Items Created: 23
+2026-01-19 06:48:53,977 - INFO - Items Updated: 0
+2026-01-19 06:48:53,977 - INFO - Rules Created: 27
+2026-01-19 06:48:53,977 - INFO - Rules Skipped: 0
+2026-01-19 06:48:53,978 - INFO - Bindings Installed: 1
+2026-01-19 06:48:53,978 - INFO - Bindings Failed: 1
+2026-01-19 06:48:53,978 - INFO - Bindings Not Installable: 1
+2026-01-19 06:48:53,978 - INFO - Errors: 52
+2026-01-19 06:48:53,979 - INFO - Success Rate: 0.00%
+2026-01-19 06:48:53,979 - INFO - 
+All logs saved to: shared_data/20260119_064840_regex_openhab-configs-master-5
+2026-01-19 06:48:53,980 - INFO - Created completion marker: shared_data/20260119_064840_regex_openhab-configs-master-5/complete.txt

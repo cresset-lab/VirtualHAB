@@ -1,0 +1,22 @@
+Group gSystem
+Number loadAverage1min  "Load avg. 1min [%.1f]" (gSystem) { systeminfo="LoadAverage1Min:120000" }
+Number loadAverage5min  "Load avg. 5min [%.1f]" (gSystem) { systeminfo="LoadAverage5Min:600000" }
+Number loadAverage15min "Load avg. 15min [%.1f]" (gSystem) { systeminfo="LoadAverage15Min:600000" }
+
+String uptime   "Server Uptime [%s]" (gSystem) { systeminfo="UptimeFormatted:6000000" }
+
+Number memFreePercent   	"Mem free [%.1f%%]" (gSystem) { systeminfo="MemFreePercent:600000" }
+Number memUsed  			"Mem used [%.1f]"   (gSystem) { systeminfo="MemUsed:600000" }
+Number memUsedPercent   	"Mem used [%.1f%%]" (gSystem) { systeminfo="MemUsedPercent:600000" }
+Number memActualFree    	"Mem actual free [%.1f]"    (gSystem) { systeminfo="MemActualFree:600000" }
+Number memActualUsed    	"Mem actual used [%.1f]"    (gSystem) { systeminfo="MemActualUsed:600000" }
+Number memTotal 			"Mem total [%.1f]"  (gSystem) { systeminfo="MemTotal:600000" }
+
+Number swapFree 			"Swap free [%.1f]"  (gSystem) { systeminfo="SwapFree:600000" }
+Number swapTotal    		"Swap total [%.1f]" (gSystem) { systeminfo="SwapTotal:600000" }
+Number swapUsed 			"Swap used [%.1f]"  (gSystem) { systeminfo="SwapUsed:600000" }
+
+Number openhabRealMem   	"Real mem [%.1f]"   (gSystem) { systeminfo="ProcessRealMem:600000:$$" }
+Number openhabVirtualMem    "Virtual mem [%.1f]"    (gSystem) { systeminfo="ProcessVirtualMem:600000:$$" }
+Number openhabCpuPercent    "Openhab Cpu [%.1f%%]"  (gSystem) { systeminfo="ProcessCpuPercent:600000:$$" }
+String openhabUptimeFormatted "OpenHab Uptime [%s]" (gSystem) { systeminfo="ProcessUptimeFormatted:6000000:$$" }

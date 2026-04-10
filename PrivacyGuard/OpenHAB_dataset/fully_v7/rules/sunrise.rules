@@ -1,0 +1,23 @@
+
+rule "Sunrise Rule"
+
+when
+    Channel 'astro:sun:house:rise#event' triggered START
+
+then
+    logInfo("time.sunrise", " now "+now)
+    sendCommand(UntenUp, ON)
+    sendCommand(ObenUp, ON)
+end
+
+rule "Sunset Rule"
+
+when
+    Channel 'astro:sun:house:set#event' triggered START
+
+then
+    logInfo("time.sunset", " now "+now+":"+
+						   "-sunset ")
+    sendCommand(UntenDown, ON)
+    sendCommand(ObenDown, ON)
+end

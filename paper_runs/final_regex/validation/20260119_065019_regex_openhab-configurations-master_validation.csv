@@ -1,0 +1,83 @@
+SUMMARY
+App Name,openhab-configurations-master
+Experiment Mode,regex
+Execution Folder,20260119_065019_regex_openhab-configurations-master
+Total Expected,49
+Total Created,60
+Correctly Created,10
+Misconfigured,39
+Missing,0
+Extra,11
+Accuracy (%),20.41
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Sensor_Pressure,Number,Home Cur Baro (Hg) [%.1f Hg]
+Sensor_Temperature,Number,Burlington Cur Temp [%.1f °F]
+UnoSwitch,Switch,Uno Switch
+MegaSwitch,Switch,Mega Switch
+NanoSwitch,Switch,Nano Switch
+Weather_Humidity,Number,Outside Humidity [%.1f %%]
+Weather_Temperature,Number,Outside Temperature [%.1f °F]
+RGB_LED,Color,RGB LED
+Weather_Temp_Max,Number,Todays Maximum [%.1f °C]
+Weather_Temp_Min,Number,Todays Minimum [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+V_LIGHT_209_12,Switch,Number,Type mismatch
+MegaSensorsT6,String,Switch,Type mismatch
+UnoSensorsT5,String,Switch,Type mismatch
+V_LIGHT_205_15,Switch,Number,Type mismatch
+MegaSensorsT11,String,Switch,Type mismatch
+UnoSensorsT4,String,Switch,Type mismatch
+Weather_Humidex,Number,Switch,Type mismatch
+MegaSensorsT8,String,Switch,Type mismatch
+MegaSensorsT3,String,Switch,Type mismatch
+NanoSensorsT0,String,Switch,Type mismatch
+NanoSensorsT2,String,Switch,Type mismatch
+UnoDimmer,Dimmer,Number,Type mismatch
+MegaSensorsT9,String,Switch,Type mismatch
+V_LIGHT_205_13,Switch,Number,Type mismatch
+V_LIGHT_205_12,Switch,Number,Type mismatch
+DemoLocation,Location,String,Type mismatch
+MegaSensorsT0,String,Switch,Type mismatch
+MegaSensorsT4,String,Switch,Type mismatch
+NanoSensorsT1,String,Switch,Type mismatch
+MegaSensorsT7,String,Switch,Type mismatch
+V_LIGHT_209_16,Switch,Number,Type mismatch
+MegaSensorsT1,String,Switch,Type mismatch
+V_LIGHT_209_15,Switch,Number,Type mismatch
+MegaSensorsT5,String,Switch,Type mismatch
+NanoDimmer,Dimmer,Number,Type mismatch
+Arduino,String,Number,Type mismatch
+MegaSensorsT2,String,Switch,Type mismatch
+UnoSensorsT3,String,Switch,Type mismatch
+UnoSensorsT2,String,Switch,Type mismatch
+MegaDimmer,Dimmer,Number,Type mismatch
+NanoSensorsT3,String,Switch,Type mismatch
+UnoSensorsT1,String,Switch,Type mismatch
+V_LIGHT_205_14,Switch,Number,Type mismatch
+V_LIGHT_209_14,Switch,Number,Type mismatch
+UnoSensorsT0,String,Switch,Type mismatch
+V_LIGHT_209_13,Switch,Number,Type mismatch
+Weather_LastUpdate,DateTime,Switch,Type mismatch
+V_LIGHT_205_16,Switch,Number,Type mismatch
+MegaSensorsT10,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+MS_BMP_TEMP,Number,Created
+etek,Switch,Created
+MS_BMP_BARRO,Switch,Created
+MS_DHT_TEMP,Number,Created
+MS_MAIN_TEST,Number,Created
+message,Switch,Created
+sensor,Switch,Created
+MS_PIR,Switch,Created
+data,Switch,Created
+MS_DHT_RHUM,Switch,Created
+MS_THERM,Switch,Created

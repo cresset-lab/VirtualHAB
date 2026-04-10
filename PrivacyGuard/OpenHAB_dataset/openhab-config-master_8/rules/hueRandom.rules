@@ -1,0 +1,8 @@
+rule "Random Kitchen Lights"
+when
+	Item kitchenRandom changed to ON
+then
+	var color = "360,100,100"
+	sendCommand(kitchenMiddle_Color, color)
+end
+

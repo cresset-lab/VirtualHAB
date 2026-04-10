@@ -1,0 +1,65 @@
+import org.openhab.core.persistence.*
+import org.eclipse.smarthome.core.library.types.*
+import org.eclipse.smarthome.model.script.actions.Timer
+import org.openhab.core.library.types.*
+import org.openhab.model.script.actions.*
+import org.eclipse.xtext.xbase.lib.Functions
+
+
+rule "Motion detected voortuin"
+when
+   Item Motion_Status_Voortuin changed to ON
+then
+        if (vTimeOfDay.state.toString == "EVENING" || vTimeOfDay.state.toString == "NIGHT"  || vTimeOfDay.state.toString == "BED") {
+             var l1 = Light_Frontdoor_1_color__Scene.state.toString
+             var l2 = Light_Frontdoor_2_color__Scene.state.toString
+
+            var bri = 5
+            while(bri < 100) {
+                       bri += 5
+//                       sat -= 20
+//                       var DecimalType hue = 240 // 0-360; 0=red, 120=green, 240=blue, 360=red(again)
+//                        var PercentType sat = sat // 0-100
+//                        var PercentType bright = bri // 0-100
+//                        var HSBType light = hue+sat+bright
+                        Light_Frontdoor_1__Motion.sendCommand(bri)
+                        Light_Frontdoor_1__Motion.sendCommand(bri)
+                       Thread::sleep(300)
+           }
+           Thread::sleep(250000)
+           Light_Frontdoor_1_color.sendCommand(l1)
+           Light_Frontdoor_2_color.sendCommand(l2)
+       }
+end
+
+rule "Brievenbus changed to OPEN"
+when
+   Item Brievenbus changed to OPEN
+then
+        if (vTimeOfDay.state.toString == "EVENING" || vTimeOfDay.state.toString == "NIGHT"  || vTimeOfDay.state.toString == "BED") {
+                        var DecimalType hue = 120 // 0-360; 0=red, 120=green, 240=blue, 360=red(again)
+                        var PercentType sat = 100 // 0-100
+                        var PercentType bright = 100 // 0-100
+                        var HSBType light = hue+sat+bright
+           Light_Frontdoor_1_color.sendCommand(light)
+           Light_Frontdoor_2_color.sendCommand(light)
+
+       }
+end
+
+rule "Brievenbus changed to CLOSED"
+when
+   Item Brievenbus changed to CLOSED
+then
+        if (vTimeOfDay.state.toString == "EVENING" || vTimeOfDay.state.toString == "NIGHT"  || vTimeOfDay.state.toString == "BED") {
+             var l1 = Light_Frontdoor_1_color__Scene.state.toString
+             var l2 = Light_Frontdoor_2_color__Scene.state.toString
+             var l3 = Light_Frontdoor_1__Scene.state
+             var l4 = Light_Frontdoor_2__Scene.state
+
+           Light_Frontdoor_1.sendCommand(80)
+           Light_Frontdoor_2.sendCommand(80)
+           Light_Frontdoor_1_color.sendCommand(l1)
+           Light_Frontdoor_2_color.sendCommand(l2)
+       }
+end

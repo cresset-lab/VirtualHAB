@@ -1,0 +1,19 @@
+// VeriSure alarm bridge configuration
+Bridge verisure:bridge:myverisure "VeriSure Bridge" [username="alarm@moerman.online", password="Q1yZS05lfVfJF4OAJmDFE", refresh="600", pin="1310"]
+{
+    Thing alarm                 alarm1                  "Verisure Alarm"            [deviceId="alarm57046073518"]
+    Thing smokeDetector         garageSmokeDetector     "Smoke detector Garage"     [deviceId="2AECWG6E"]
+    Thing smokeDetector         corridorSmokeDetector   "Smoke detector Corridor"   [deviceId="2AECWHNC"]
+    Thing siren                 kitchenSiren            "Siren"                     [deviceId="2S634PLB"]
+    Thing nightControl          corridorNightControl    "Night Control"             [deviceId="2AB8WD4L"]
+    Thing doorWindowSensor      sculleryDoorSensor      "Door sensor Scullery"      [deviceId="2JDZVFUT"]
+    Thing doorWindowSensor      bedroomDoorSensor       "Door sensor Bedroom"       [deviceId="2JDYVT2U"]
+    Thing doorWindowSensor      livingroomDoorSensor    "Door sensor Living room"   [deviceId="2JDYVTAV"]
+    Thing doorWindowSensor      garageDoorSensor        "Door sensor Garage"        [deviceId="2JDYVQT7"]
+    Thing doorWindowSensor      diningDoorSensor        "Door sensor Dining"        [deviceId="2JDTQXZZ"]
+    Thing doorWindowSensor      fuseboxDoorSensor       "Door sensor Fuse box"      [deviceId="2JDTSH7M"]
+    Thing doorWindowSensor      frontDoorSensor         "Door sensor Front door"    [deviceId="2JDYZ7VD"]
+    Thing broadbandConnection   broadband1              "Internet connection"       [deviceId="bc57046073518"]
+    Thing gateway               verisureGateway         "Verisure Gateway"          [deviceId="267BQFX9"]
+    Thing verisureEventlog      alarmEventlog           "Verisure Event Log"        [deviceId="el57046073518"]
+}

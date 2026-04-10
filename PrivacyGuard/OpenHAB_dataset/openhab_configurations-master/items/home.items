@@ -1,0 +1,51 @@
+Group     Home                      "MONTE CASTELLO"   <house>                                            ["Building"]
+
+Group     GF                        "Ground Floor"     <groundfloor>        (Home)                        ["GroundFloor"]
+Group     F2                        "Second Floor"     <secondfloor>              (Home)                        ["SecondFloor"]
+Group     AT                        "Attic"            <attic>              (Home)                        ["Attic"]
+Group     OU                        "Outside"          <outdoor>             (Home)                        ["Outdoor"]
+Group     AL                        "Alarm"          <motion>             (Home)                        ["Alarm"]
+
+Switch    GF_Dining_Light           "Dining Light"            <light>             (GF, gLight)           ["Lighting", "Switchable"]         {channel="mqtt:topic:681ad722:GF_Dining_Light"}
+Switch    GF_Kitchen_Light          "Kitchen Light"            <light>              (GF, gLight)          ["Lighting", "Switchable"]         {channel="mqtt:topic:GF_Kitchen_Light:GF_Kitchen_Light"}
+Switch    GF_Stairwell_Light        "Stairs Light"            <light>              (GF, gLight)        ["Lighting", "Switchable"]         {channel="mqtt:topic:df1d0d88:GF_Stairwell_Light"}
+Switch    GF_Toilet_Light           "Guest Toilet Light"            <light>              (GF, gLight)           ["Lighting", "Switchable"]         {channel="mqtt:topic:fe797eba:GF_Toilet_Light"}
+Switch    GF_LivingRoom_Light       "Sitting Room Light"            <light>              (GF, gLight)       ["Lighting", "Switchable"]         {channel="mqtt:topic:084707f3:GF_LivingRoom_Light"}
+Switch    GF_HTPC_Power          "HTPC Power"     <switch>        (GF, gPower)          ["Switch", "Switchable"]           {channel="mqtt:topic:bea5996b:GF_HTPC_Power"}
+Switch    GF_LivingRoom_Fan       "Fan"     <switch>        (GF, gPower)       ["Switch", "Switchable"]           {channel="mqtt:topic:50aae511:fan"}
+
+
+Switch    F2_Balcony_Light          "Balcony Light"            <light>              (F2, gLight)          ["Lighting", "Switchable"]         {channel="mqtt:topic:776d8b70:F2_Balcony_Light"}
+Switch    F2_Bedroom_Light          "Bedroom Light"            <light>              (F2, gLight)          ["Lighting", "Switchable"]         {channel="mqtt:topic:291ba544:F2_Bedroom_Light"}
+Switch    F2_Bathroom_Light         "Bathroom Light"           <light>              (F2, gLight)         ["Lighting", "Switchable"]         {channel="mqtt:topic:0d7a1f09:F2_Bathroom_Light"}
+Switch    F2_KidsRoom_Light         "Kikis Room Light"         <light>              (F2, gLight)         ["Lighting", "Switchable"]         {channel="mqtt:topic:d8b4dae5:F2_KidsRoom_Light"}
+Switch    F2_KidsRoom_Power         "Kikis PC"     <switch>        (F2, gPower)         ["Switch", "Switchable"]           {channel="mqtt:topic:b5e1b89e:F2_KidsRoom_Power"}
+
+
+Switch    AT_Attic_Light       "Attic Light"       <light>              (AT, gLight)      ["Lighting", "Switchable"]         {channel="mqtt:topic:4da5284a:AT_Attic_Light"}
+Switch    AT_Geyser            "Geyser"            <switch>        (AT, gPower)       ["Switch", "Switchable"]    {channel="mqtt:topic:b61c98a7:AT_Geyser"}
+
+
+Switch    OU_Backyard_Light         "Garden Light"            <light>              (OU, gLight)         ["Lighting", "Switchable"]         {channel="mqtt:topic:a7bb0e2f:OU_Backyard_Light"}
+Switch    OU_Water_Pump         "Water Fountain"     <switch>        (OU, gPower)         ["Switch", "Switchable"]          
+Switch    OU_Garage_Light           "Garage Light"            <light>              (OU, gLight)           ["Lighting", "Switchable"]         {channel="mqtt:topic:8797f26b:OU_Garage_Light"}
+
+Switch    Alarm_Arming_Switch      ["Switch", "Switchable"]
+Switch    Alarm_Panic_Btn    ["Switch", "Switchable"]  {channel="mqtt:topic:05b775c3:Alarm_Panic_Btn"}
+
+
+Switch    Alarm_Door_Status_Light_NO_DISPLAY    ["Switch", "Switchable"]  {channel="mqtt:topic:ff298725:Alarm_Door_Status_Light_NO_DISPLAY"}
+
+Switch    Alarm_Panic_Level_One_NO_DISPLAY  ["Switch", "Switchable"]  {channel="mqtt:topic:189d76e5:Alarm_Panic_Level_One_NO_DISPLAY"}
+
+
+Contact   F2_Bedroom_Door            "Bedroom Door [%s]"   (AL, gDoor)  { gpio="pin:21 activelow:yes" }
+Contact   GF_Front_Door              "Front Door [%s]"    (AL, gDoor)   { gpio="pin:20 activelow:yes" }
+Contact   GF_LivingRoom_Door        "Sitting Room Door [%s]"    (AL, gDoor)   { gpio="pin:16 activelow:yes" }
+
+
+Group:Switch:OR(ON, OFF)         gLight         "Light"           <light>         (Home)   ["Lighting", "Switchable"]
+Group:Switch:OR(ON, OFF)         gPower         "Power Outlet"    <switch>   (Home)   ["Switch", "Switchable"]
+Group:Contact:OR(OPEN, CLOSED)   gDoor          "Door"            <door>          (Home)   ["Door"]
+Group:Switch:OR(ON, OFF)         gMotion        "Motion Sensor"   <motion>        (Home)   ["MotionDetector", "Switchable"]
+

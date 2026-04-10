@@ -1,0 +1,18 @@
+var Timer timer = null
+ 
+
+// Creates an item that stores the last update time of this item
+rule "Records last weather update time"
+when
+  Item Weather_Temperature received update
+then
+  postUpdate(Weather_LastUpdate, "2012-02-10")
+end
+
+rule "clean"
+when
+    System started
+then
+    postUpdate(OpenhabCleaner, ON)
+end
+// vim: syntax=Xtend syntax=openhab

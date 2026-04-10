@@ -1,0 +1,85 @@
+2026-01-19 06:54:33,873 - INFO - Execution started at 2026-01-19 06:54:33.873535
+2026-01-19 06:54:33,876 - INFO - Output directory: shared_data/20260119_065433_regex_openhab-ruuvitag-master
+2026-01-19 06:54:33,877 - INFO - Output directory: shared_data/20260119_065433_regex_openhab-ruuvitag-master
+2026-01-19 06:54:33,880 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:54:33,882 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:54:33,901 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:54:36,906 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:54:39,920 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:54:43,021 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:54:46,033 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:54:49,080 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:54:49,080 - INFO - Fetched - 7 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:54:49,081 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:54:49,081 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:54:49,081 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:54:49,081 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:54:49,088 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:54:49,088 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-19 06:54:49,093 - INFO -   [DELETED] Rule: time-of-day_Calculate_time_of_day_state_1
+2026-01-19 06:54:49,098 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:54:49,098 - INFO - Deleted 1 rules, failed 1.
+2026-01-19 06:54:49,098 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:54:49,098 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:54:49,105 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:54:49,105 - INFO - [WARN] No filter specified. Deleting all 7 items.
+2026-01-19 06:54:49,108 - INFO -   [DELETED] Item: vSunrise_Time
+2026-01-19 06:54:49,111 - INFO -   [DELETED] Item: vBed_Time
+2026-01-19 06:54:49,113 - INFO -   [DELETED] Item: vEvening_Time
+2026-01-19 06:54:49,115 - INFO -   [DELETED] Item: vMorning_Time
+2026-01-19 06:54:49,117 - INFO -   [DELETED] Item: vNight_Time
+2026-01-19 06:54:49,119 - INFO -   [DELETED] Item: vSunset_Time
+2026-01-19 06:54:49,121 - INFO -   [DELETED] Item: FF_Virtual_TimeOfDay
+2026-01-19 06:54:49,122 - INFO - Deleted 7 items, failed 0.
+2026-01-19 06:54:49,122 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:54:49,123 - INFO - 
+--- Creating 9 Items ---
+2026-01-19 06:54:49,129 - INFO - [API] Created new item: ruuvi1Pressure
+2026-01-19 06:54:49,129 - INFO - [ITEM] Created: ruuvi1Pressure (Switch) - Successfully created item
+2026-01-19 06:54:49,132 - INFO - [API] Created new item: ruuvi1Rssi
+2026-01-19 06:54:49,132 - INFO - [ITEM] Created: ruuvi1Rssi (Switch) - Successfully created item
+2026-01-19 06:54:49,134 - INFO - [API] Created new item: ruuvi1LastUpdate
+2026-01-19 06:54:49,135 - INFO - [ITEM] Created: ruuvi1LastUpdate (String) - Successfully created item
+2026-01-19 06:54:49,137 - INFO - [API] Created new item: ruuvi1Temperature
+2026-01-19 06:54:49,137 - INFO - [ITEM] Created: ruuvi1Temperature (Switch) - Successfully created item
+2026-01-19 06:54:49,139 - INFO - [API] Created new item: ruuvi1BatteryIcon
+2026-01-19 06:54:49,139 - INFO - [ITEM] Created: ruuvi1BatteryIcon (Number) - Successfully created item
+2026-01-19 06:54:49,142 - INFO - [API] Created new item: ruuvi1Measurements
+2026-01-19 06:54:49,142 - INFO - [ITEM] Created: ruuvi1Measurements (Number) - Successfully created item
+2026-01-19 06:54:49,144 - INFO - [API] Created new item: ruuvi1Humidity
+2026-01-19 06:54:49,144 - INFO - [ITEM] Created: ruuvi1Humidity (Number) - Successfully created item
+2026-01-19 06:54:49,146 - INFO - [API] Created new item: ruuvi1Battery
+2026-01-19 06:54:49,147 - INFO - [ITEM] Created: ruuvi1Battery (Number) - Successfully created item
+2026-01-19 06:54:49,149 - INFO - [API] Created new item: ruuvi1RssiIcon
+2026-01-19 06:54:49,149 - INFO - [ITEM] Created: ruuvi1RssiIcon (Switch) - Successfully created item
+2026-01-19 06:54:49,149 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:54:49,149 - INFO - No bindings found in rules dataset
+2026-01-19 06:54:49,150 - INFO - 
+--- Creating 1 Rules ---
+2026-01-19 06:54:49,154 - INFO -   [API] Created new rule: ruuvi1_ruuvi1Update_1
+2026-01-19 06:54:49,155 - INFO - [RULE] Created: ruuvi1_ruuvi1Update_1 (ruuvi1Update) - Successfully created rule
+2026-01-19 06:54:49,155 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:54:49,155 - INFO - Execution completed at 2026-01-19 06:54:49.155459
+2026-01-19 06:54:49,155 - INFO - Total duration: 15.28 seconds
+2026-01-19 06:54:49,155 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:54:49,155 - INFO - Items Created: 9
+2026-01-19 06:54:49,155 - INFO - Items Updated: 0
+2026-01-19 06:54:49,156 - INFO - Rules Created: 1
+2026-01-19 06:54:49,156 - INFO - Rules Skipped: 0
+2026-01-19 06:54:49,156 - INFO - Bindings Installed: 0
+2026-01-19 06:54:49,156 - INFO - Bindings Failed: 0
+2026-01-19 06:54:49,156 - INFO - Bindings Not Installable: 0
+2026-01-19 06:54:49,156 - INFO - Errors: 1
+2026-01-19 06:54:49,156 - INFO - Success Rate: 90.00%
+2026-01-19 06:54:49,156 - INFO - 
+All logs saved to: shared_data/20260119_065433_regex_openhab-ruuvitag-master
+2026-01-19 06:54:49,156 - INFO - Created completion marker: shared_data/20260119_065433_regex_openhab-ruuvitag-master/complete.txt

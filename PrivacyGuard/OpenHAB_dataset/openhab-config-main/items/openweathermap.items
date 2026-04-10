@@ -1,0 +1,35 @@
+// WETTER
+Number   owmTemperatureCurrent   "Temperature [%.2f °C]" <temperature>  {channel="openweathermap:weather-and-forecast:65c97b25:local:current#temperature"}
+Number   owmTemperatureToday   "Temperature 3h [%.2f °C]" <temperature>  {channel="openweathermap:weather-and-forecast:65c97b25:local:forecastHours03#temperature"}
+Number   owmHumidityCurrent      "Humidity [%d %%]"        {channel="openweathermap:weather-and-forecast:65c97b25:local:current#humidity"}
+DateTime	owmObservation	"Stand [%1$td.%1$tm. %1$tH:%1$tM]"	<clock>	{channel="openweathermap:weather-and-forecast:65c97b25:local:current#time-stamp"}
+Number	 owmWindSpeedToday	"Wind max. heute [%.1f km/h]"	<wind>	{channel="openweathermap:weather-and-forecast:65c97b25:local:forecastHours03#wind-speed"}
+String owmTempMinToday    "Temp. heute (min.) [%s]" <temperature>   {channel="openweathermap:weather-and-forecast:65c97b25:local:forecastHours03#min-temperature"}
+String owmTempMaxToday    "Temp. heute (max.) [%s]" <temperature>   {channel="openweathermap:weather-and-forecast:65c97b25:local:forecastHours03#max-temperature"}
+String owmSummaryToday   "Heute [%s]"    {channel="openweathermap:weather-and-forecast:65c97b25:local:current#condition"}
+Number  owmRainfallToday	"Regen heute [%.1f mm]"	<rain>	{channel="openweathermap:weather-and-forecast:65c97b25:local:forecastHours03#rain"}
+Number  owmSnowToday	"Schneefall heute [%.1f cm]"	<rain>	{channel="openweathermap:weather-and-forecast:65c97b25:local:forecastHours03#snow"}
+
+/* old WUnderground:
+
+String wuSummaryToday   "Heute [%s]"
+String wuSummaryTomorrow    "Mogen [%s]"
+Number	wuTemperatur	"Temperatur [%.1f °C]"	<temperature>	(WeatherUpdate)	{channel="weatherunderground:weather:local:current#temperature"}
+Number	wuTemperaturFeelsLike	"Gefühle Temperatur [%.1f °C]"	<temperature>	(WeatherUpdate)	{channel="weatherunderground:weather:local:current#feelingTemperature"}
+DateTime	wuObservation	"Stand [%1$td.%1$tm. %1$tH:%1$tM]"	<clock>	{channel="weatherunderground:weather:local:current#observationTime"}
+String	wuCondition	"Wetter [%s]"  {channel="weatherunderground:weather:local:forecastToday#conditions"}
+Number	wuWindSpeedToday	"Wind max. heute [%.1f km/h]"	<wind>	{channel="weatherunderground:weather:local:forecastToday#maxWindSpeed"}
+Number	wuWindSpeedTomorrow	"Wind max. morgen [%.1f km/h]"	<wind>	{channel="weatherunderground:weather:local:forecastTomorrow#maxWindSpeed"}
+String wuTempMinMaxToday    "Temp. heute (min./max.) [%s]"
+
+Number wuRainfallToday	"Regen heute [%.1f mm]"	<rain>	{channel="weatherunderground:weather:local:forecastToday#precipitationDay"}
+Number wuRainfallTomorrow	"Regen morgen [%.1f mm]"	<rain>	{channel="weatherunderground:weather:local:forecastTomorrow#precipitationDay"}
+Number	wuSnowToday	"Schneefall heute [%.1f cm]"	<rain>	{channel="weatherunderground:weather:local:forecastToday#snow"}
+Number	wuSnowTomorrow	"Schneefall morgen [%.1f cm]"	<rain>	{channel="weatherunderground:weather:local:forecastTomorrow#snow"}
+String	wuConditionTomorrow	"Wetter morgen [%s]"	{channel="weatherunderground:weather:local:forecastTomorrow#conditions"}
+Number wuTempTodayMin	"Min. Temp. heute [%.1f °C]"	<temperature>	(WeatherUpdate)	{channel="weatherunderground:weather:local:forecastToday#minTemperature"}
+Number wuTempTodayMax	"Max. Temp. heute [%.1f °C]"	<temperature>	(WeatherUpdate)	{channel="weatherunderground:weather:local:forecastToday#maxTemperature"}
+Number wuTempTomorrowMin	"Min. Temp. morgen [%.1f °C]"	<temperature>	(WeatherUpdate)	{channel="weatherunderground:weather:local:forecastTomorrow#minTemperature"}
+Number wuTempTomorrowMax	"Max. Temp. morgen [%.1f °C]"	<temperature>	(WeatherUpdate)	{channel="weatherunderground:weather:local:forecastTomorrow#maxTemperature"}
+String wuTempMinMaxTomorrow    "Temp. morgen (min./max.) [%s]"
+*/

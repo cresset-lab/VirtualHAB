@@ -1,0 +1,354 @@
+2026-01-21 19:32:46,369 - INFO - Execution started at 2026-01-21 19:32:46.369777
+2026-01-21 19:32:46,370 - INFO - Output directory: shared_data/20260121_193246_gemini_openhab-config-master_11
+2026-01-21 19:32:46,370 - INFO - Output directory: shared_data/20260121_193246_gemini_openhab-config-master_11
+2026-01-21 19:32:46,370 - INFO - === Experiment Configuration ===
+2026-01-21 19:32:46,370 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 19:32:46,370 - INFO - USE_GEMINI: True
+2026-01-21 19:32:46,370 - INFO - ================================
+2026-01-21 19:32:46,370 - INFO - Waiting for OpenHAB to start...
+2026-01-21 19:32:46,370 - INFO - Waiting for OpenHAB to start...
+2026-01-21 19:32:46,376 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 19:32:49,393 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 19:32:52,403 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 19:32:55,411 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 19:32:58,495 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 19:33:01,529 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:04,564 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:07,572 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:10,578 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:13,605 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:16,619 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:19,642 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:22,660 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:25,675 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:28,691 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:31,720 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:34,742 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:37,759 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:40,821 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:43,834 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:46,841 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 19:33:46,842 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 19:33:46,842 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 19:33:46,842 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 19:33:46,842 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 19:33:46,896 - INFO - [API] Fetched all rules successfully.
+2026-01-21 19:33:46,897 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 19:33:46,908 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 19:33:46,908 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 19:33:46,908 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 19:33:46,908 - INFO - 
+--- Deleting All Items ---
+2026-01-21 19:33:46,911 - INFO - [API] Fetched all items successfully.
+2026-01-21 19:33:46,912 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 19:33:46,912 - INFO - No items to delete.
+2026-01-21 19:33:46,912 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 19:33:46,913 - INFO - 
+--- Extracting Items from 15 Rule Files ---
+2026-01-21 19:33:46,913 - INFO - [Gemini Mode] Using Gemini API to extract items from 15 rule files
+2026-01-21 19:33:46,994 - INFO - [Extraction Complete] Found 102 items
+2026-01-21 19:33:46,994 - INFO - 
+--- Creating 102 Items ---
+2026-01-21 19:33:47,037 - INFO - [API] Created new item: RT_1
+2026-01-21 19:33:47,038 - INFO - [ITEM] Created: RT_1 (Switch) - Successfully created item
+2026-01-21 19:33:47,043 - INFO - [API] Created new item: Schlafzimmer_Bloom_Color
+2026-01-21 19:33:47,043 - INFO - [ITEM] Created: Schlafzimmer_Bloom_Color (Color) - Successfully created item
+2026-01-21 19:33:47,048 - INFO - [API] Created new item: Schlafzimmer_Brightness
+2026-01-21 19:33:47,048 - INFO - [ITEM] Created: Schlafzimmer_Brightness (Dimmer) - Successfully created item
+2026-01-21 19:33:47,052 - INFO - [API] Created new item: Schlafzimmer_ColorTemperature
+2026-01-21 19:33:47,053 - INFO - [ITEM] Created: Schlafzimmer_ColorTemperature (Dimmer) - Successfully created item
+2026-01-21 19:33:47,057 - INFO - [API] Created new item: DaylightCT
+2026-01-21 19:33:47,057 - INFO - [ITEM] Created: DaylightCT (Dimmer) - Successfully created item
+2026-01-21 19:33:47,060 - INFO - [API] Created new item: RT_AWAY
+2026-01-21 19:33:47,061 - INFO - [ITEM] Created: RT_AWAY (Switch) - Successfully created item
+2026-01-21 19:33:47,066 - INFO - [API] Created new item: LightMode
+2026-01-21 19:33:47,067 - INFO - [ITEM] Created: LightMode (String) - Successfully created item
+2026-01-21 19:33:47,072 - INFO - [API] Created new item: Toilette_Brightness
+2026-01-21 19:33:47,073 - INFO - [ITEM] Created: Toilette_Brightness (Dimmer) - Successfully created item
+2026-01-21 19:33:47,077 - INFO - [API] Created new item: Toilette_ColorTemperature
+2026-01-21 19:33:47,078 - INFO - [ITEM] Created: Toilette_ColorTemperature (Dimmer) - Successfully created item
+2026-01-21 19:33:47,111 - INFO - [API] Updated existing item: DaylightCT
+2026-01-21 19:33:47,112 - INFO - [ITEM] Updated: DaylightCT (Dimmer) - Successfully updated item
+2026-01-21 19:33:47,124 - INFO - [API] Created new item: Projector_Power
+2026-01-21 19:33:47,124 - INFO - [ITEM] Created: Projector_Power (Switch) - Successfully created item
+2026-01-21 19:33:47,129 - INFO - [API] Created new item: TVisON
+2026-01-21 19:33:47,129 - INFO - [ITEM] Created: TVisON (Switch) - Successfully created item
+2026-01-21 19:33:47,136 - INFO - [API] Created new item: Windows_Screen_Closed
+2026-01-21 19:33:47,137 - INFO - [ITEM] Created: Windows_Screen_Closed (Switch) - Successfully created item
+2026-01-21 19:33:47,142 - INFO - [API] Created new item: Harmony_Beamer_ButtonPress
+2026-01-21 19:33:47,143 - INFO - [ITEM] Created: Harmony_Beamer_ButtonPress (String) - Successfully created item
+2026-01-21 19:33:47,149 - INFO - [API] Created new item: WiFi_Switch_TV_D_power
+2026-01-21 19:33:47,150 - INFO - [ITEM] Created: WiFi_Switch_TV_D_power (Number) - Successfully created item
+2026-01-21 19:33:47,155 - INFO - [API] Created new item: LastTvON
+2026-01-21 19:33:47,156 - INFO - [ITEM] Created: LastTvON (DateTime) - Successfully created item
+2026-01-21 19:33:47,160 - INFO - [API] Created new item: LastFlurMotionTime
+2026-01-21 19:33:47,160 - INFO - [ITEM] Created: LastFlurMotionTime (DateTime) - Successfully created item
+2026-01-21 19:33:47,164 - INFO - [API] Updated existing item: LightMode
+2026-01-21 19:33:47,165 - INFO - [ITEM] Updated: LightMode (String) - Successfully updated item
+2026-01-21 19:33:47,171 - INFO - [API] Updated existing item: TVisON
+2026-01-21 19:33:47,172 - INFO - [ITEM] Updated: TVisON (Switch) - Successfully updated item
+2026-01-21 19:33:47,176 - INFO - [API] Created new item: Flur_Wohnzimmer_Color
+2026-01-21 19:33:47,176 - INFO - [ITEM] Created: Flur_Wohnzimmer_Color (Color) - Successfully created item
+2026-01-21 19:33:47,180 - INFO - [API] Updated existing item: DaylightCT
+2026-01-21 19:33:47,180 - INFO - [ITEM] Updated: DaylightCT (Number) - Successfully updated item
+2026-01-21 19:33:47,183 - INFO - [API] Created new item: Flur_Wohnzimmer_ColorTemperature
+2026-01-21 19:33:47,184 - INFO - [ITEM] Created: Flur_Wohnzimmer_ColorTemperature (Dimmer) - Successfully created item
+2026-01-21 19:33:47,193 - INFO - [API] Created new item: Flur_Gaestezimmer_Color
+2026-01-21 19:33:47,193 - INFO - [ITEM] Created: Flur_Gaestezimmer_Color (Color) - Successfully created item
+2026-01-21 19:33:47,197 - INFO - [API] Created new item: Flur_Gaestezimmer_ColorTemperature
+2026-01-21 19:33:47,197 - INFO - [ITEM] Created: Flur_Gaestezimmer_ColorTemperature (Dimmer) - Successfully created item
+2026-01-21 19:33:47,201 - INFO - [API] Updated existing item: LightMode
+2026-01-21 19:33:47,201 - INFO - [ITEM] Updated: LightMode (String) - Successfully updated item
+2026-01-21 19:33:47,205 - INFO - [API] Updated existing item: DaylightCT
+2026-01-21 19:33:47,205 - INFO - [ITEM] Updated: DaylightCT (Dimmer) - Successfully updated item
+2026-01-21 19:33:47,210 - INFO - [API] Created new item: Sunrise_Time
+2026-01-21 19:33:47,211 - INFO - [ITEM] Created: Sunrise_Time (DateTime) - Successfully created item
+2026-01-21 19:33:47,216 - INFO - [API] Created new item: Sunset_Time
+2026-01-21 19:33:47,216 - INFO - [ITEM] Created: Sunset_Time (DateTime) - Successfully created item
+2026-01-21 19:33:47,220 - INFO - [API] Created new item: Motion_Flur1_Occupancy
+2026-01-21 19:33:47,220 - INFO - [ITEM] Created: Motion_Flur1_Occupancy (Switch) - Successfully created item
+2026-01-21 19:33:47,229 - INFO - [API] Updated existing item: LastFlurMotionTime
+2026-01-21 19:33:47,230 - INFO - [ITEM] Updated: LastFlurMotionTime (String) - Successfully updated item
+2026-01-21 19:33:47,235 - INFO - [API] Created new item: Motion_Flur2_Occupancy
+2026-01-21 19:33:47,236 - INFO - [ITEM] Created: Motion_Flur2_Occupancy (Switch) - Successfully created item
+2026-01-21 19:33:47,244 - INFO - [API] Updated existing item: LightMode
+2026-01-21 19:33:47,245 - INFO - [ITEM] Updated: LightMode (String) - Successfully updated item
+2026-01-21 19:33:47,251 - INFO - [API] Created new item: Kueche_Color
+2026-01-21 19:33:47,252 - INFO - [ITEM] Created: Kueche_Color (Dimmer) - Successfully created item
+2026-01-21 19:33:47,260 - INFO - [API] Created new item: Kueche_ColorTemperature
+2026-01-21 19:33:47,260 - INFO - [ITEM] Created: Kueche_ColorTemperature (Dimmer) - Successfully created item
+2026-01-21 19:33:47,264 - INFO - [API] Updated existing item: DaylightCT
+2026-01-21 19:33:47,264 - INFO - [ITEM] Updated: DaylightCT (Dimmer) - Successfully updated item
+2026-01-21 19:33:47,269 - INFO - [API] Updated existing item: Sunrise_Time
+2026-01-21 19:33:47,269 - INFO - [ITEM] Updated: Sunrise_Time (DateTime) - Successfully updated item
+2026-01-21 19:33:47,272 - INFO - [API] Updated existing item: Sunset_Time
+2026-01-21 19:33:47,273 - INFO - [ITEM] Updated: Sunset_Time (DateTime) - Successfully updated item
+2026-01-21 19:33:47,286 - INFO - [API] Created new item: Kueche_Spots_Brightness
+2026-01-21 19:33:47,286 - INFO - [ITEM] Created: Kueche_Spots_Brightness (Dimmer) - Successfully created item
+2026-01-21 19:33:47,290 - INFO - [API] Updated existing item: Projector_Power
+2026-01-21 19:33:47,291 - INFO - [ITEM] Updated: Projector_Power (Switch) - Successfully updated item
+2026-01-21 19:33:47,296 - INFO - [API] Created new item: Motion_Wohnzimmer_Illuminance
+2026-01-21 19:33:47,296 - INFO - [ITEM] Created: Motion_Wohnzimmer_Illuminance (Number) - Successfully created item
+2026-01-21 19:33:47,300 - INFO - [API] Created new item: Projector_Brightness
+2026-01-21 19:33:47,300 - INFO - [ITEM] Created: Projector_Brightness (Dimmer) - Successfully created item
+2026-01-21 19:33:47,304 - INFO - [API] Created new item: Projector_Contrast
+2026-01-21 19:33:47,304 - INFO - [ITEM] Created: Projector_Contrast (Dimmer) - Successfully created item
+2026-01-21 19:33:47,308 - INFO - [API] Updated existing item: DaylightCT
+2026-01-21 19:33:47,308 - INFO - [ITEM] Updated: DaylightCT (Number) - Successfully updated item
+2026-01-21 19:33:47,311 - INFO - [API] Created new item: Projector_ColorTemp
+2026-01-21 19:33:47,312 - INFO - [ITEM] Created: Projector_ColorTemp (String) - Successfully created item
+2026-01-21 19:33:47,315 - INFO - [API] Created new item: RT_1_LONG
+2026-01-21 19:33:47,316 - INFO - [ITEM] Created: RT_1_LONG (Switch) - Successfully created item
+2026-01-21 19:33:47,319 - INFO - [API] Updated existing item: Toilette_Brightness
+2026-01-21 19:33:47,320 - INFO - [ITEM] Updated: Toilette_Brightness (Switch) - Successfully updated item
+2026-01-21 19:33:47,325 - INFO - [API] Updated existing item: Flur_Wohnzimmer_Color
+2026-01-21 19:33:47,327 - INFO - [ITEM] Updated: Flur_Wohnzimmer_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,332 - INFO - [API] Updated existing item: Flur_Gaestezimmer_Color
+2026-01-21 19:33:47,333 - INFO - [ITEM] Updated: Flur_Gaestezimmer_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,336 - INFO - [API] Created new item: Gaestezimmer_Fenster_Brightness
+2026-01-21 19:33:47,337 - INFO - [ITEM] Created: Gaestezimmer_Fenster_Brightness (Switch) - Successfully created item
+2026-01-21 19:33:47,342 - INFO - [API] Created new item: Gaestezimmer_Couch_Brightness
+2026-01-21 19:33:47,343 - INFO - [ITEM] Created: Gaestezimmer_Couch_Brightness (Switch) - Successfully created item
+2026-01-21 19:33:47,347 - INFO - [API] Created new item: Max_Fenster_Brightness
+2026-01-21 19:33:47,348 - INFO - [ITEM] Created: Max_Fenster_Brightness (Switch) - Successfully created item
+2026-01-21 19:33:47,351 - INFO - [API] Created new item: Max_Tuer_Brightness
+2026-01-21 19:33:47,351 - INFO - [ITEM] Created: Max_Tuer_Brightness (Switch) - Successfully created item
+2026-01-21 19:33:47,355 - INFO - [API] Updated existing item: Kueche_Color
+2026-01-21 19:33:47,355 - INFO - [ITEM] Updated: Kueche_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,358 - INFO - [API] Created new item: Balkon_Color
+2026-01-21 19:33:47,359 - INFO - [ITEM] Created: Balkon_Color (Color) - Successfully created item
+2026-01-21 19:33:47,362 - INFO - [API] Updated existing item: Schlafzimmer_Brightness
+2026-01-21 19:33:47,363 - INFO - [ITEM] Updated: Schlafzimmer_Brightness (Switch) - Successfully updated item
+2026-01-21 19:33:47,366 - INFO - [API] Created new item: Wohnzimmer_Couch_Color
+2026-01-21 19:33:47,367 - INFO - [ITEM] Created: Wohnzimmer_Couch_Color (Color) - Successfully created item
+2026-01-21 19:33:47,370 - INFO - [API] Created new item: Wohnzimmer_Flur_Color
+2026-01-21 19:33:47,371 - INFO - [ITEM] Created: Wohnzimmer_Flur_Color (Color) - Successfully created item
+2026-01-21 19:33:47,374 - INFO - [API] Created new item: RT_4_LONG
+2026-01-21 19:33:47,375 - INFO - [ITEM] Created: RT_4_LONG (Switch) - Successfully created item
+2026-01-21 19:33:47,379 - INFO - [API] Updated existing item: Schlafzimmer_Bloom_Color
+2026-01-21 19:33:47,379 - INFO - [ITEM] Updated: Schlafzimmer_Bloom_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,384 - INFO - [API] Updated existing item: LastFlurMotionTime
+2026-01-21 19:33:47,385 - INFO - [ITEM] Updated: LastFlurMotionTime (DateTime) - Successfully updated item
+2026-01-21 19:33:47,389 - INFO - [API] Created new item: BathTowelBoostTime
+2026-01-21 19:33:47,389 - INFO - [ITEM] Created: BathTowelBoostTime (DateTime) - Successfully created item
+2026-01-21 19:33:47,393 - INFO - [API] Created new item: Bad_Heiz_Boost
+2026-01-21 19:33:47,393 - INFO - [ITEM] Created: Bad_Heiz_Boost (Switch) - Successfully created item
+2026-01-21 19:33:47,396 - INFO - [API] Updated existing item: TVisON
+2026-01-21 19:33:47,397 - INFO - [ITEM] Updated: TVisON (Switch) - Successfully updated item
+2026-01-21 19:33:47,400 - INFO - [API] Created new item: WiFi_Switch_TV_B
+2026-01-21 19:33:47,400 - INFO - [ITEM] Created: WiFi_Switch_TV_B (Switch) - Successfully created item
+2026-01-21 19:33:47,403 - INFO - [API] Created new item: FireTV_OnOff_Switch
+2026-01-21 19:33:47,404 - INFO - [ITEM] Created: FireTV_OnOff_Switch (Switch) - Successfully created item
+2026-01-21 19:33:47,407 - INFO - [API] Created new item: WiFi_Switch_TV_C
+2026-01-21 19:33:47,407 - INFO - [ITEM] Created: WiFi_Switch_TV_C (Switch) - Successfully created item
+2026-01-21 19:33:47,411 - INFO - [API] Created new item: WiFi_Switch_TV_C_power
+2026-01-21 19:33:47,411 - INFO - [ITEM] Created: WiFi_Switch_TV_C_power (Number) - Successfully created item
+2026-01-21 19:33:47,414 - INFO - [API] Created new item: Harmony_Audio_ButtonPress
+2026-01-21 19:33:47,414 - INFO - [ITEM] Created: Harmony_Audio_ButtonPress (String) - Successfully created item
+2026-01-21 19:33:47,417 - INFO - [API] Updated existing item: LightMode
+2026-01-21 19:33:47,417 - INFO - [ITEM] Updated: LightMode (String) - Successfully updated item
+2026-01-21 19:33:47,420 - INFO - [API] Created new item: Gaestezimmer_Fenster_Color
+2026-01-21 19:33:47,421 - INFO - [ITEM] Created: Gaestezimmer_Fenster_Color (Dimmer) - Successfully created item
+2026-01-21 19:33:47,423 - INFO - [API] Created new item: Gaestezimmer_Fenster_ColorTemperature
+2026-01-21 19:33:47,424 - INFO - [ITEM] Created: Gaestezimmer_Fenster_ColorTemperature (Dimmer) - Successfully created item
+2026-01-21 19:33:47,431 - INFO - [API] Updated existing item: DaylightCT
+2026-01-21 19:33:47,432 - INFO - [ITEM] Updated: DaylightCT (Dimmer) - Successfully updated item
+2026-01-21 19:33:47,436 - INFO - [API] Created new item: Gaestezimmer_Couch_Color
+2026-01-21 19:33:47,436 - INFO - [ITEM] Created: Gaestezimmer_Couch_Color (Dimmer) - Successfully created item
+2026-01-21 19:33:47,441 - INFO - [API] Created new item: Gaestezimmer_Couch_ColorTemperature
+2026-01-21 19:33:47,441 - INFO - [ITEM] Created: Gaestezimmer_Couch_ColorTemperature (Dimmer) - Successfully created item
+2026-01-21 19:33:47,448 - INFO - [API] Updated existing item: LightMode
+2026-01-21 19:33:47,448 - INFO - [ITEM] Updated: LightMode (String) - Successfully updated item
+2026-01-21 19:33:47,453 - INFO - [API] Updated existing item: TVisON
+2026-01-21 19:33:47,453 - INFO - [ITEM] Updated: TVisON (Switch) - Successfully updated item
+2026-01-21 19:33:47,457 - INFO - [API] Updated existing item: DaylightCT
+2026-01-21 19:33:47,457 - INFO - [ITEM] Updated: DaylightCT (Number) - Successfully updated item
+2026-01-21 19:33:47,461 - INFO - [API] Created new item: WorkLamp1
+2026-01-21 19:33:47,461 - INFO - [ITEM] Created: WorkLamp1 (Switch) - Successfully created item
+2026-01-21 19:33:47,464 - INFO - [API] Created new item: WorkLamp2
+2026-01-21 19:33:47,465 - INFO - [ITEM] Created: WorkLamp2 (Switch) - Successfully created item
+2026-01-21 19:33:47,468 - INFO - [API] Created new item: WorkLamp3
+2026-01-21 19:33:47,468 - INFO - [ITEM] Created: WorkLamp3 (Switch) - Successfully created item
+2026-01-21 19:33:47,471 - INFO - [API] Created new item: WorkLamp4
+2026-01-21 19:33:47,471 - INFO - [ITEM] Created: WorkLamp4 (Switch) - Successfully created item
+2026-01-21 19:33:47,474 - INFO - [API] Created new item: WorkLamp5
+2026-01-21 19:33:47,475 - INFO - [ITEM] Created: WorkLamp5 (Switch) - Successfully created item
+2026-01-21 19:33:47,478 - INFO - [API] Created new item: Wohnzimmer_Lamp1_ColorTemperature
+2026-01-21 19:33:47,478 - INFO - [ITEM] Created: Wohnzimmer_Lamp1_ColorTemperature (Number) - Successfully created item
+2026-01-21 19:33:47,481 - INFO - [API] Created new item: Wohnzimmer_Lamp1_Color
+2026-01-21 19:33:47,481 - INFO - [ITEM] Created: Wohnzimmer_Lamp1_Color (Dimmer) - Successfully created item
+2026-01-21 19:33:47,484 - INFO - [API] Created new item: Wohnzimmer_Lamp2_ColorTemperature
+2026-01-21 19:33:47,485 - INFO - [ITEM] Created: Wohnzimmer_Lamp2_ColorTemperature (Number) - Successfully created item
+2026-01-21 19:33:47,488 - INFO - [API] Created new item: Wohnzimmer_Lamp2_Color
+2026-01-21 19:33:47,488 - INFO - [ITEM] Created: Wohnzimmer_Lamp2_Color (Dimmer) - Successfully created item
+2026-01-21 19:33:47,492 - INFO - [API] Created new item: Wohnzimmer_Lamp3_ColorTemperature
+2026-01-21 19:33:47,492 - INFO - [ITEM] Created: Wohnzimmer_Lamp3_ColorTemperature (Number) - Successfully created item
+2026-01-21 19:33:47,496 - INFO - [API] Created new item: Wohnzimmer_Lamp3_Color
+2026-01-21 19:33:47,496 - INFO - [ITEM] Created: Wohnzimmer_Lamp3_Color (Dimmer) - Successfully created item
+2026-01-21 19:33:47,500 - INFO - [API] Created new item: Wohnzimmer_Lamp4_ColorTemperature
+2026-01-21 19:33:47,500 - INFO - [ITEM] Created: Wohnzimmer_Lamp4_ColorTemperature (Number) - Successfully created item
+2026-01-21 19:33:47,506 - INFO - [API] Created new item: Wohnzimmer_Lamp4_Color
+2026-01-21 19:33:47,506 - INFO - [ITEM] Created: Wohnzimmer_Lamp4_Color (Dimmer) - Successfully created item
+2026-01-21 19:33:47,512 - INFO - [API] Created new item: Wohnzimmer_Lamp5_ColorTemperature
+2026-01-21 19:33:47,513 - INFO - [ITEM] Created: Wohnzimmer_Lamp5_ColorTemperature (Number) - Successfully created item
+2026-01-21 19:33:47,519 - INFO - [API] Created new item: Wohnzimmer_Lamp5_Color
+2026-01-21 19:33:47,520 - INFO - [ITEM] Created: Wohnzimmer_Lamp5_Color (Dimmer) - Successfully created item
+2026-01-21 19:33:47,524 - INFO - [API] Created new item: Wohnzimmer_Flur_ColorTemperature
+2026-01-21 19:33:47,525 - INFO - [ITEM] Created: Wohnzimmer_Flur_ColorTemperature (Number) - Successfully created item
+2026-01-21 19:33:47,530 - INFO - [API] Updated existing item: Wohnzimmer_Flur_Color
+2026-01-21 19:33:47,531 - INFO - [ITEM] Updated: Wohnzimmer_Flur_Color (Dimmer) - Successfully updated item
+2026-01-21 19:33:47,534 - INFO - [API] Updated existing item: LightMode
+2026-01-21 19:33:47,535 - INFO - [ITEM] Updated: LightMode (String) - Successfully updated item
+2026-01-21 19:33:47,539 - INFO - [API] Updated existing item: Wohnzimmer_Couch_Color
+2026-01-21 19:33:47,539 - INFO - [ITEM] Updated: Wohnzimmer_Couch_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,543 - INFO - [API] Updated existing item: Wohnzimmer_Flur_Color
+2026-01-21 19:33:47,543 - INFO - [ITEM] Updated: Wohnzimmer_Flur_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,547 - INFO - [API] Updated existing item: Flur_Wohnzimmer_Color
+2026-01-21 19:33:47,547 - INFO - [ITEM] Updated: Flur_Wohnzimmer_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,551 - INFO - [API] Updated existing item: Flur_Gaestezimmer_Color
+2026-01-21 19:33:47,552 - INFO - [ITEM] Updated: Flur_Gaestezimmer_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,556 - INFO - [API] Updated existing item: Gaestezimmer_Couch_Color
+2026-01-21 19:33:47,556 - INFO - [ITEM] Updated: Gaestezimmer_Couch_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,561 - INFO - [API] Updated existing item: Gaestezimmer_Fenster_Color
+2026-01-21 19:33:47,562 - INFO - [ITEM] Updated: Gaestezimmer_Fenster_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,571 - INFO - [API] Updated existing item: Balkon_Color
+2026-01-21 19:33:47,573 - INFO - [ITEM] Updated: Balkon_Color (Color) - Successfully updated item
+2026-01-21 19:33:47,573 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 19:33:47,583 - INFO - No bindings found in rules dataset
+2026-01-21 19:33:47,587 - INFO - 
+--- Creating 36 Rules ---
+2026-01-21 19:33:47,593 - INFO -   [API] Created new rule: lichtspiele_schlafzimmer_SchlafzimmerBloom_ONOFF_1
+2026-01-21 19:33:47,594 - INFO - [RULE] Created: lichtspiele_schlafzimmer_SchlafzimmerBloom_ONOFF_1 (Schlafzimmer/Bloom ON/OFF) - Successfully created rule
+2026-01-21 19:33:47,599 - INFO -   [API] Created new rule: lichtspiele_schlafzimmer_daylight_colour_temp_schlafzimmer_2
+2026-01-21 19:33:47,599 - INFO - [RULE] Created: lichtspiele_schlafzimmer_daylight_colour_temp_schlafzimmer_2 (daylight_colour_temp_schlafzimmer) - Successfully created rule
+2026-01-21 19:33:47,602 - INFO -   [API] Created new rule: presence_RT_here_1
+2026-01-21 19:33:47,602 - INFO - [RULE] Created: presence_RT_here_1 (RT here) - Successfully created rule
+2026-01-21 19:33:47,605 - INFO -   [API] Created new rule: presence_RT_gone_2
+2026-01-21 19:33:47,606 - INFO - [RULE] Created: presence_RT_gone_2 (RT gone) - Successfully created rule
+2026-01-21 19:33:47,608 - INFO -   [API] Created new rule: lichtspiele_toilette_daylight_colour_temp_toilette_1
+2026-01-21 19:33:47,608 - INFO - [RULE] Created: lichtspiele_toilette_daylight_colour_temp_toilette_1 (daylight_colour_temp_toilette) - Successfully created rule
+2026-01-21 19:33:47,611 - INFO -   [API] Created new rule: tv_tv_turned_on_1
+2026-01-21 19:33:47,611 - INFO - [RULE] Created: tv_tv_turned_on_1 (tv_turned_on) - Successfully created rule
+2026-01-21 19:33:47,614 - INFO -   [API] Created new rule: tv_tv_turned_off_2
+2026-01-21 19:33:47,617 - INFO - [RULE] Created: tv_tv_turned_off_2 (tv_turned_off) - Successfully created rule
+2026-01-21 19:33:47,622 - INFO -   [API] Created new rule: tv_tv_screen_closed_3
+2026-01-21 19:33:47,623 - INFO - [RULE] Created: tv_tv_screen_closed_3 (tv_screen_closed) - Successfully created rule
+2026-01-21 19:33:47,626 - INFO -   [API] Created new rule: tv_tv_screen_opened_4
+2026-01-21 19:33:47,626 - INFO - [RULE] Created: tv_tv_screen_opened_4 (tv_screen_opened) - Successfully created rule
+2026-01-21 19:33:47,629 - INFO -   [API] Created new rule: tv_tv_sync_5
+2026-01-21 19:33:47,629 - INFO - [RULE] Created: tv_tv_sync_5 (tv_sync) - Successfully created rule
+2026-01-21 19:33:47,632 - INFO -   [API] Created new rule: tv_turn_tv_on_6
+2026-01-21 19:33:47,632 - INFO - [RULE] Created: tv_turn_tv_on_6 (turn_tv_on) - Successfully created rule
+2026-01-21 19:33:47,635 - INFO -   [API] Created new rule: lichtspiele_flur_daylight_color_temp_flur_1
+2026-01-21 19:33:47,636 - INFO - [RULE] Created: lichtspiele_flur_daylight_color_temp_flur_1 (daylight_color_temp_flur) - Successfully created rule
+2026-01-21 19:33:47,638 - INFO -   [API] Created new rule: daylight_day_color_1
+2026-01-21 19:33:47,638 - INFO - [RULE] Created: daylight_day_color_1 (day_color) - Successfully created rule
+2026-01-21 19:33:47,641 - INFO -   [API] Created new rule: daylight_day_color_recheck_2
+2026-01-21 19:33:47,642 - INFO - [RULE] Created: daylight_day_color_recheck_2 (day_color_recheck) - Successfully created rule
+2026-01-21 19:33:47,645 - INFO -   [API] Created new rule: daylight_daylight_color_temp_3
+2026-01-21 19:33:47,646 - INFO - [RULE] Created: daylight_daylight_color_temp_3 (daylight_color_temp) - Successfully created rule
+2026-01-21 19:33:47,648 - INFO -   [API] Created new rule: daylight_daylight_color_temp_weekend_4
+2026-01-21 19:33:47,648 - INFO - [RULE] Created: daylight_daylight_color_temp_weekend_4 (daylight_color_temp_weekend) - Successfully created rule
+2026-01-21 19:33:47,651 - INFO -   [API] Created new rule: motion_flur_flur1_motion_update_1
+2026-01-21 19:33:47,651 - INFO - [RULE] Created: motion_flur_flur1_motion_update_1 (flur1_motion_update) - Successfully created rule
+2026-01-21 19:33:47,654 - INFO -   [API] Created new rule: motion_flur_flur_sync_2
+2026-01-21 19:33:47,654 - INFO - [RULE] Created: motion_flur_flur_sync_2 (flur_sync) - Successfully created rule
+2026-01-21 19:33:47,656 - INFO -   [API] Created new rule: motion_flur_flur2_motion_update_3
+2026-01-21 19:33:47,657 - INFO - [RULE] Created: motion_flur_flur2_motion_update_3 (flur2_motion_update) - Successfully created rule
+2026-01-21 19:33:47,658 - INFO -   [API] Created new rule: lichtspiele_kueche_daylight_colour_temp_kueche_1
+2026-01-21 19:33:47,659 - INFO - [RULE] Created: lichtspiele_kueche_daylight_colour_temp_kueche_1 (daylight_colour_temp_kueche) - Successfully created rule
+2026-01-21 19:33:47,660 - INFO -   [API] Created new rule: lichtspiele_kueche_kueche_spots_auto_brightness_2
+2026-01-21 19:33:47,661 - INFO - [RULE] Created: lichtspiele_kueche_kueche_spots_auto_brightness_2 (kueche_spots_auto_brightness) - Successfully created rule
+2026-01-21 19:33:47,663 - INFO -   [API] Created new rule: projector_projector_picture_settings_1
+2026-01-21 19:33:47,664 - INFO - [RULE] Created: projector_projector_picture_settings_1 (projector_picture_settings) - Successfully created rule
+2026-01-21 19:33:47,667 - INFO -   [API] Created new rule: projector_projector_picture_temp_on_2
+2026-01-21 19:33:47,667 - INFO - [RULE] Created: projector_projector_picture_temp_on_2 (projector_picture_temp_on) - Successfully created rule
+2026-01-21 19:33:47,670 - INFO -   [API] Created new rule: onoff_Home_ON_1
+2026-01-21 19:33:47,671 - INFO - [RULE] Created: onoff_Home_ON_1 (Home ON) - Successfully created rule
+2026-01-21 19:33:47,673 - INFO -   [API] Created new rule: onoff_Home_OFF_2
+2026-01-21 19:33:47,673 - INFO - [RULE] Created: onoff_Home_OFF_2 (Home OFF) - Successfully created rule
+2026-01-21 19:33:47,675 - INFO -   [API] Created new rule: heizung_bad_handtuchwaermer_1
+2026-01-21 19:33:47,676 - INFO - [RULE] Created: heizung_bad_handtuchwaermer_1 (handtuchwaermer) - Successfully created rule
+2026-01-21 19:33:47,679 - INFO -   [API] Created new rule: tv_devices_onoff_hdmi_devices_off_1
+2026-01-21 19:33:47,679 - INFO - [RULE] Created: tv_devices_onoff_hdmi_devices_off_1 (hdmi_devices_off) - Successfully created rule
+2026-01-21 19:33:47,682 - INFO -   [API] Created new rule: tv_devices_onoff_hdmi_devices_on_2
+2026-01-21 19:33:47,683 - INFO - [RULE] Created: tv_devices_onoff_hdmi_devices_on_2 (hdmi_devices_on) - Successfully created rule
+2026-01-21 19:33:47,685 - INFO -   [API] Created new rule: tv_devices_onoff_hdmi_devices_sync_3
+2026-01-21 19:33:47,686 - INFO - [RULE] Created: tv_devices_onoff_hdmi_devices_sync_3 (hdmi_devices_sync) - Successfully created rule
+2026-01-21 19:33:47,689 - INFO -   [API] Created new rule: tv_devices_onoff_audio_off_4
+2026-01-21 19:33:47,689 - INFO - [RULE] Created: tv_devices_onoff_audio_off_4 (audio_off) - Successfully created rule
+2026-01-21 19:33:47,692 - INFO -   [API] Created new rule: tv_devices_onoff_audio_sync_off_graceful_5
+2026-01-21 19:33:47,693 - INFO - [RULE] Created: tv_devices_onoff_audio_sync_off_graceful_5 (audio_sync_off_graceful) - Successfully created rule
+2026-01-21 19:33:47,695 - INFO -   [API] Created new rule: tv_devices_onoff_audio_sync_off_hard_6
+2026-01-21 19:33:47,695 - INFO - [RULE] Created: tv_devices_onoff_audio_sync_off_hard_6 (audio_sync_off_hard) - Successfully created rule
+2026-01-21 19:33:47,698 - INFO -   [API] Created new rule: tv_devices_onoff_audio_on_7
+2026-01-21 19:33:47,698 - INFO - [RULE] Created: tv_devices_onoff_audio_on_7 (audio_on) - Successfully created rule
+2026-01-21 19:33:47,701 - INFO -   [API] Created new rule: lichtspiele_guest_daylight_color_temp_guest_1
+2026-01-21 19:33:47,701 - INFO - [RULE] Created: lichtspiele_guest_daylight_color_temp_guest_1 (daylight_color_temp_guest) - Successfully created rule
+2026-01-21 19:33:47,704 - INFO -   [API] Created new rule: lichtspiele_wohnzimmer_daylight_color_temp_wohnzimmer_1
+2026-01-21 19:33:47,704 - INFO - [RULE] Created: lichtspiele_wohnzimmer_daylight_color_temp_wohnzimmer_1 (daylight_color_temp_wohnzimmer) - Successfully created rule
+2026-01-21 19:33:47,707 - INFO -   [API] Created new rule: lichtspiele_colorwheel_colorwheel_1
+2026-01-21 19:33:47,707 - INFO - [RULE] Created: lichtspiele_colorwheel_colorwheel_1 (colorwheel) - Successfully created rule
+2026-01-21 19:33:47,707 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 19:33:47,707 - INFO - Execution completed at 2026-01-21 19:33:47.707759
+2026-01-21 19:33:47,707 - INFO - Total duration: 61.34 seconds
+2026-01-21 19:33:47,708 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 19:33:47,708 - INFO - Items Created: 67
+2026-01-21 19:33:47,708 - INFO - Items Updated: 35
+2026-01-21 19:33:47,708 - INFO - Rules Created: 36
+2026-01-21 19:33:47,708 - INFO - Rules Skipped: 0
+2026-01-21 19:33:47,708 - INFO - Bindings Installed: 0
+2026-01-21 19:33:47,708 - INFO - Bindings Failed: 0
+2026-01-21 19:33:47,708 - INFO - Bindings Not Installable: 0
+2026-01-21 19:33:47,708 - INFO - Errors: 2
+2026-01-21 19:33:47,708 - INFO - Success Rate: 98.55%
+2026-01-21 19:33:47,708 - INFO - 
+All logs saved to: shared_data/20260121_193246_gemini_openhab-config-master_11
+2026-01-21 19:33:47,708 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_193246_gemini_openhab-config-master_11/complete.txt

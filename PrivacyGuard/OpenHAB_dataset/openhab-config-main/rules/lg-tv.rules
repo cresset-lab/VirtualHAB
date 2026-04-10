@@ -1,0 +1,62 @@
+// for relative volume changes
+rule "VolumeUpDown"
+when Item LG_TV_VolDummy received command
+then
+    if(receivedCommand==0){
+        LG_TV_Volume.sendCommand(DECREASE)
+    } else {
+        LG_TV_Volume.sendCommand(INCREASE)
+    }
+    
+end
+
+// for relative channel changes
+rule "ChannelUpDown"
+when Item LG_TV_ChannelDummy received command
+then
+    val actions = getActions("lgwebos","lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c")
+    if(null === actions) {
+        logInfo("actions", "Actions not found, check thing ID")
+        return
+    }
+    actions.decreaseChannel()
+end
+
+rule "PlayPS4"
+when Item PlayPS4_Dummy changed to ON
+then
+    // Wall Plug ON
+    if (WP_Universal.state == OFF) {
+        WP_Universal.sendCommand(ON)
+        Thread::sleep(3000)
+    }
+    
+    // TV ON
+    if (LG_TV_Power.state == OFF) {
+        LG_TV_Power.sendCommand(ON)
+        Thread::sleep(3000)
+        // Assume AV gets on via ARC
+    } else {
+        // AV ON
+        if (denon_avr_power.state == OFF) {
+            denon_avr_power.sendCommand(ON)
+            Thread::sleep(3000)
+        } 
+    }
+
+    val actions = getActions("lgwebos","lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c")
+    if(null === actions) {
+        logInfo("actions", "Actions not found, check thing ID")
+        return
+    }
+    
+
+    // Switch AV to PS4 input
+    denon_avr_command.sendCommand("SIGAME")
+    Thread::sleep(1000)
+
+    // Switch TV to HDMI2
+    //actions.launchApplication("com.webos.app.hdmi2")
+
+    sendCommand(PlayPS4_Dummy, OFF)
+end

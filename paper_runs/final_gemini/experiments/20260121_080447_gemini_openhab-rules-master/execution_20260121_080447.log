@@ -1,0 +1,100 @@
+2026-01-21 08:04:47,870 - INFO - Execution started at 2026-01-21 08:04:47.870192
+2026-01-21 08:04:47,870 - INFO - Output directory: shared_data/20260121_080447_gemini_openhab-rules-master
+2026-01-21 08:04:47,870 - INFO - Output directory: shared_data/20260121_080447_gemini_openhab-rules-master
+2026-01-21 08:04:47,870 - INFO - === Experiment Configuration ===
+2026-01-21 08:04:47,870 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:04:47,870 - INFO - USE_GEMINI: True
+2026-01-21 08:04:47,871 - INFO - ================================
+2026-01-21 08:04:47,871 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:04:47,871 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:04:47,874 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:04:50,876 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:04:53,946 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:04:56,982 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:04:59,999 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:03,060 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:06,067 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:09,072 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:12,095 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:15,113 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:18,140 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:21,159 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:24,174 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:27,185 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:30,202 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:33,215 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:36,227 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:39,243 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:42,254 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:45,268 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:48,279 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 08:05:48,280 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:05:48,280 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:05:48,280 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:05:48,281 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:05:48,339 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:05:48,339 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 08:05:48,346 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:05:48,346 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 08:05:48,346 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:05:48,346 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:05:48,351 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:05:48,351 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 08:05:48,351 - INFO - No items to delete.
+2026-01-21 08:05:48,351 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:05:48,352 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 08:05:48,352 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 08:06:01,861 - INFO - [Extraction Complete] Found 7 items
+2026-01-21 08:06:01,862 - INFO - 
+--- Creating 7 Items ---
+2026-01-21 08:06:01,969 - INFO - [API] Created new item: vMorning_Time
+2026-01-21 08:06:01,970 - INFO - [ITEM] Created: vMorning_Time (DateTime) - Successfully created item
+2026-01-21 08:06:01,980 - INFO - [API] Created new item: vNight_Time
+2026-01-21 08:06:01,981 - INFO - [ITEM] Created: vNight_Time (DateTime) - Successfully created item
+2026-01-21 08:06:01,991 - INFO - [API] Created new item: vBed_Time
+2026-01-21 08:06:01,993 - INFO - [ITEM] Created: vBed_Time (DateTime) - Successfully created item
+2026-01-21 08:06:02,001 - INFO - [API] Created new item: vSunrise_Time
+2026-01-21 08:06:02,002 - INFO - [ITEM] Created: vSunrise_Time (DateTime) - Successfully created item
+2026-01-21 08:06:02,013 - INFO - [API] Created new item: vSunset_Time
+2026-01-21 08:06:02,013 - INFO - [ITEM] Created: vSunset_Time (DateTime) - Successfully created item
+2026-01-21 08:06:02,019 - INFO - [API] Created new item: vEvening_Time
+2026-01-21 08:06:02,020 - INFO - [ITEM] Created: vEvening_Time (DateTime) - Successfully created item
+2026-01-21 08:06:02,028 - INFO - [API] Created new item: FF_Virtual_TimeOfDay
+2026-01-21 08:06:02,028 - INFO - [ITEM] Created: FF_Virtual_TimeOfDay (String) - Successfully created item
+2026-01-21 08:06:02,028 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:06:02,029 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 08:06:02,029 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 08:06:02,029 - INFO - 
+--- Installing Bindings ---
+2026-01-21 08:06:02,036 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 08:06:02,037 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 08:06:02,037 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 08:06:02,038 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 08:06:02,045 - INFO -   [API] Created new rule: time-of-day_Calculate_time_of_day_state_1
+2026-01-21 08:06:02,046 - INFO - [RULE] Created: time-of-day_Calculate_time_of_day_state_1 (Calculate time of day state) - Successfully created rule
+2026-01-21 08:06:02,046 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:06:02,046 - INFO - Execution completed at 2026-01-21 08:06:02.046221
+2026-01-21 08:06:02,046 - INFO - Total duration: 74.18 seconds
+2026-01-21 08:06:02,047 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:06:02,047 - INFO - Items Created: 7
+2026-01-21 08:06:02,047 - INFO - Items Updated: 0
+2026-01-21 08:06:02,047 - INFO - Rules Created: 1
+2026-01-21 08:06:02,047 - INFO - Rules Skipped: 0
+2026-01-21 08:06:02,047 - INFO - Bindings Installed: 1
+2026-01-21 08:06:02,048 - INFO - Bindings Failed: 0
+2026-01-21 08:06:02,048 - INFO - Bindings Not Installable: 0
+2026-01-21 08:06:02,048 - INFO - Errors: 2
+2026-01-21 08:06:02,048 - INFO - Success Rate: 77.78%
+2026-01-21 08:06:02,048 - INFO - 
+All logs saved to: shared_data/20260121_080447_gemini_openhab-rules-master
+2026-01-21 08:06:02,048 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_080447_gemini_openhab-rules-master/complete.txt

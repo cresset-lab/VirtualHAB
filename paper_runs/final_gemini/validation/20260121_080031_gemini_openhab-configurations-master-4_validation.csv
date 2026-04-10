@@ -1,0 +1,40 @@
+SUMMARY
+App Name,openhab-configurations-master-4
+Experiment Mode,gemini
+Execution Folder,20260121_080031_gemini_openhab-configurations-master-4
+Total Expected,15
+Total Created,17
+Correctly Created,11
+Misconfigured,4
+Missing,0
+Extra,2
+Accuracy (%),73.33
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Hue_Color_3,Color,Color Hue 3
+Netatmo_Winti_Indoor_Noise,Number,Noise [%.1f db]
+Mail_Test,Switch,Mail Test
+XbmcLiving_State,String,Living State [%s]
+DeviceOwner,String,Device Owner
+Hue_Color_2,Color,Color Hue 2
+XbmcLiving_Stop,Switch,Living Stop
+Hue_Color_1,Color,Color Hue 1
+Twitter_Test,Switch,Twitter Test
+VoiceCommand,String,
+Fing_NumHosts,Number,Fing Num Host on Net [%d]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Hue_OnOff,Group,Switch,Type mismatch
+Lamp_Scene,Number,Dimmer,Type mismatch
+NetworkHealth_OwnersDevice,Switch,String,Type mismatch
+HueLights,Group,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+XMBC_Player_Title,String,Created
+hue,Number,Created

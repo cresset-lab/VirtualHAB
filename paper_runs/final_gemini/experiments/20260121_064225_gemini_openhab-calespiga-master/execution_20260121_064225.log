@@ -1,0 +1,386 @@
+2026-01-21 06:42:25,691 - INFO - Execution started at 2026-01-21 06:42:25.691323
+2026-01-21 06:42:25,691 - INFO - Output directory: shared_data/20260121_064225_gemini_openhab-calespiga-master
+2026-01-21 06:42:25,692 - INFO - Output directory: shared_data/20260121_064225_gemini_openhab-calespiga-master
+2026-01-21 06:42:25,692 - INFO - === Experiment Configuration ===
+2026-01-21 06:42:25,692 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:42:25,693 - INFO - USE_GEMINI: True
+2026-01-21 06:42:25,693 - INFO - ================================
+2026-01-21 06:42:25,693 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:42:25,693 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:42:25,697 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:42:28,698 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:42:31,743 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:42:34,785 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:42:37,825 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:42:37,826 - INFO - Fetched - 12 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:42:37,826 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:42:37,827 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:42:37,827 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:42:37,827 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:42:37,838 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:42:37,838 - INFO - [WARN] No filter specified. Deleting all 9 rules.
+2026-01-21 06:42:37,844 - INFO -   [DELETED] Rule: default_Get_Climates_7
+2026-01-21 06:42:37,848 - INFO -   [DELETED] Rule: default_Get_Alerts_5
+2026-01-21 06:42:37,853 - INFO -   [DELETED] Rule: default_Acknowledge_Alert_4
+2026-01-21 06:42:37,857 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:42:37,861 - INFO -   [DELETED] Rule: default_Get_Events_6
+2026-01-21 06:42:37,864 - INFO -   [DELETED] Rule: default_Set_Climate_Ref_Hold_2
+2026-01-21 06:42:37,867 - INFO -   [DELETED] Rule: default_Set_Temperature_Hold_1
+2026-01-21 06:42:37,871 - INFO -   [DELETED] Rule: default_Thermostat_Temp_Setting_8
+2026-01-21 06:42:37,877 - INFO -   [DELETED] Rule: default_Send_Message_3
+2026-01-21 06:42:37,877 - INFO - Deleted 8 rules, failed 1.
+2026-01-21 06:42:37,877 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:42:37,877 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:42:37,882 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:42:37,883 - INFO - [WARN] No filter specified. Deleting all 12 items.
+2026-01-21 06:42:37,886 - INFO -   [DELETED] Item: GetClimates
+2026-01-21 06:42:37,889 - INFO -   [DELETED] Item: UserCool
+2026-01-21 06:42:37,892 - INFO -   [DELETED] Item: AcknowledgeAlert
+2026-01-21 06:42:37,895 - INFO -   [DELETED] Item: SetTemperatureHold
+2026-01-21 06:42:37,897 - INFO -   [DELETED] Item: UserClimateRef
+2026-01-21 06:42:37,900 - INFO -   [DELETED] Item: Settings_FanMinOnTime
+2026-01-21 06:42:37,902 - INFO -   [DELETED] Item: UserHeat
+2026-01-21 06:42:37,905 - INFO -   [DELETED] Item: Settings_HvacMode
+2026-01-21 06:42:37,908 - INFO -   [DELETED] Item: GetAlerts
+2026-01-21 06:42:37,910 - INFO -   [DELETED] Item: S0_Temperature
+2026-01-21 06:42:37,912 - INFO -   [DELETED] Item: SendMessage
+2026-01-21 06:42:37,915 - INFO -   [DELETED] Item: GetEvents
+2026-01-21 06:42:37,915 - INFO - Deleted 12 items, failed 0.
+2026-01-21 06:42:37,915 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:42:37,916 - INFO - 
+--- Extracting Items from 10 Rule Files ---
+2026-01-21 06:42:37,916 - INFO - [Gemini Mode] Using Gemini API to extract items from 10 rule files
+2026-01-21 06:42:59,111 - INFO - [Extraction Complete] Found 95 items
+2026-01-21 06:42:59,111 - INFO - 
+--- Creating 95 Items ---
+2026-01-21 06:42:59,143 - INFO - [API] Created new item: SunnyBoy_Token
+2026-01-21 06:42:59,144 - INFO - [ITEM] Created: SunnyBoy_Token (String) - Successfully created item
+2026-01-21 06:42:59,161 - INFO - [API] Created new item: SunnyBoy_Time_Attempt
+2026-01-21 06:42:59,162 - INFO - [ITEM] Created: SunnyBoy_Time_Attempt (DateTime) - Successfully created item
+2026-01-21 06:42:59,170 - INFO - [API] Created new item: SunnyBoy_Pot_Usada
+2026-01-21 06:42:59,172 - INFO - [ITEM] Created: SunnyBoy_Pot_Usada (Number) - Successfully created item
+2026-01-21 06:42:59,192 - INFO - [API] Created new item: SunnyBoy_Pot_Actual_Linea1
+2026-01-21 06:42:59,198 - INFO - [ITEM] Created: SunnyBoy_Pot_Actual_Linea1 (Number) - Successfully created item
+2026-01-21 06:42:59,220 - INFO - [API] Created new item: SunnyBoy_Pot_Actual_Linea2
+2026-01-21 06:42:59,221 - INFO - [ITEM] Created: SunnyBoy_Pot_Actual_Linea2 (Number) - Successfully created item
+2026-01-21 06:42:59,227 - INFO - [API] Created new item: SunnyBoy_Freq
+2026-01-21 06:42:59,228 - INFO - [ITEM] Created: SunnyBoy_Freq (Number) - Successfully created item
+2026-01-21 06:42:59,236 - INFO - [API] Created new item: SunnyBoy_Pot_Rebutjada
+2026-01-21 06:42:59,237 - INFO - [ITEM] Created: SunnyBoy_Pot_Rebutjada (Number) - Successfully created item
+2026-01-21 06:42:59,245 - INFO - [API] Created new item: SunnyBoy_Pot_Actual
+2026-01-21 06:42:59,246 - INFO - [ITEM] Created: SunnyBoy_Pot_Actual (Number) - Successfully created item
+2026-01-21 06:42:59,252 - INFO - [API] Created new item: SunnyBoy_Time_Read
+2026-01-21 06:42:59,253 - INFO - [ITEM] Created: SunnyBoy_Time_Read (DateTime) - Successfully created item
+2026-01-21 06:42:59,257 - INFO - [API] Created new item: ElectronicaTemperatura
+2026-01-21 06:42:59,258 - INFO - [ITEM] Created: ElectronicaTemperatura (Number) - Successfully created item
+2026-01-21 06:42:59,262 - INFO - [API] Created new item: VentiladorElectNomesTemp
+2026-01-21 06:42:59,263 - INFO - [ITEM] Created: VentiladorElectNomesTemp (Switch) - Successfully created item
+2026-01-21 06:42:59,267 - INFO - [API] Created new item: ExteriorArmarisTemperatura
+2026-01-21 06:42:59,267 - INFO - [ITEM] Created: ExteriorArmarisTemperatura (Number) - Successfully created item
+2026-01-21 06:42:59,309 - INFO - [API] Created new item: VentiladorElectControlPotencia
+2026-01-21 06:42:59,310 - INFO - [ITEM] Created: VentiladorElectControlPotencia (Switch) - Successfully created item
+2026-01-21 06:42:59,315 - INFO - [API] Created new item: VentiladorElectronicaTest
+2026-01-21 06:42:59,315 - INFO - [ITEM] Created: VentiladorElectronicaTest (Switch) - Successfully created item
+2026-01-21 06:42:59,319 - INFO - [API] Created new item: MinutesElecFanFromBatteries
+2026-01-21 06:42:59,320 - INFO - [ITEM] Created: MinutesElecFanFromBatteries (Number) - Successfully created item
+2026-01-21 06:42:59,358 - INFO - [API] Updated existing item: SunnyBoy_Pot_Rebutjada
+2026-01-21 06:42:59,359 - INFO - [ITEM] Updated: SunnyBoy_Pot_Rebutjada (Number) - Successfully updated item
+2026-01-21 06:42:59,364 - INFO - [API] Created new item: VentiladorBateriesControlPotencia
+2026-01-21 06:42:59,367 - INFO - [ITEM] Created: VentiladorBateriesControlPotencia (Switch) - Successfully created item
+2026-01-21 06:42:59,376 - INFO - [API] Created new item: Cotxe_AvailablePower
+2026-01-21 06:42:59,378 - INFO - [ITEM] Created: Cotxe_AvailablePower (Number) - Successfully created item
+2026-01-21 06:42:59,391 - INFO - [API] Created new item: GestioAutomaticaCotxe
+2026-01-21 06:42:59,391 - INFO - [ITEM] Created: GestioAutomaticaCotxe (String) - Successfully created item
+2026-01-21 06:42:59,398 - INFO - [API] Created new item: Cotxe_Potencia_UserDisplay
+2026-01-21 06:42:59,398 - INFO - [ITEM] Created: Cotxe_Potencia_UserDisplay (Number) - Successfully created item
+2026-01-21 06:42:59,402 - INFO - [API] Created new item: CotxeEncesa_Control_Proxy
+2026-01-21 06:42:59,403 - INFO - [ITEM] Created: CotxeEncesa_Control_Proxy (Switch) - Successfully created item
+2026-01-21 06:42:59,406 - INFO - [API] Created new item: Cotxe_RequiredPower
+2026-01-21 06:42:59,407 - INFO - [ITEM] Created: Cotxe_RequiredPower (Number) - Successfully created item
+2026-01-21 06:42:59,411 - INFO - [API] Created new item: DestinationDeviceUpdated
+2026-01-21 06:42:59,413 - INFO - [ITEM] Created: DestinationDeviceUpdated (String) - Successfully created item
+2026-01-21 06:42:59,421 - INFO - [API] Created new item: Cotxe_ApplyChange
+2026-01-21 06:42:59,422 - INFO - [ITEM] Created: Cotxe_ApplyChange (String) - Successfully created item
+2026-01-21 06:42:59,427 - INFO - [API] Created new item: Cotxe_UsedPower
+2026-01-21 06:42:59,427 - INFO - [ITEM] Created: Cotxe_UsedPower (Number) - Successfully created item
+2026-01-21 06:42:59,432 - INFO - [API] Created new item: DestinationDeviceApplied
+2026-01-21 06:42:59,433 - INFO - [ITEM] Created: DestinationDeviceApplied (String) - Successfully created item
+2026-01-21 06:42:59,438 - INFO - [API] Created new item: Cotxe_Temps_Bateria
+2026-01-21 06:42:59,438 - INFO - [ITEM] Created: Cotxe_Temps_Bateria (Number) - Successfully created item
+2026-01-21 06:42:59,442 - INFO - [API] Created new item: CotxeEncesaManual
+2026-01-21 06:42:59,442 - INFO - [ITEM] Created: CotxeEncesaManual (Switch) - Successfully created item
+2026-01-21 06:42:59,446 - INFO - [API] Created new item: CotxeEncesa_Control_Fake
+2026-01-21 06:42:59,446 - INFO - [ITEM] Created: CotxeEncesa_Control_Fake (Switch) - Successfully created item
+2026-01-21 06:42:59,449 - INFO - [API] Created new item: CotxeEncesa_Control
+2026-01-21 06:42:59,449 - INFO - [ITEM] Created: CotxeEncesa_Control (Switch) - Successfully created item
+2026-01-21 06:42:59,453 - INFO - [API] Created new item: Cotxe_Potencia_Sensor
+2026-01-21 06:42:59,453 - INFO - [ITEM] Created: Cotxe_Potencia_Sensor (Number) - Successfully created item
+2026-01-21 06:42:59,456 - INFO - [API] Created new item: Cotxe_Potencia_Sensor_Fake
+2026-01-21 06:42:59,457 - INFO - [ITEM] Created: Cotxe_Potencia_Sensor_Fake (Number) - Successfully created item
+2026-01-21 06:42:59,460 - INFO - [API] Created new item: Cotxe_Sensor_Lectura
+2026-01-21 06:42:59,460 - INFO - [ITEM] Created: Cotxe_Sensor_Lectura (String) - Successfully created item
+2026-01-21 06:42:59,464 - INFO - [API] Updated existing item: Cotxe_Potencia_Sensor
+2026-01-21 06:42:59,464 - INFO - [ITEM] Updated: Cotxe_Potencia_Sensor (Number) - Successfully updated item
+2026-01-21 06:42:59,467 - INFO - [API] Created new item: Cotxe_Energia_Sensor
+2026-01-21 06:42:59,467 - INFO - [ITEM] Created: Cotxe_Energia_Sensor (Number) - Successfully created item
+2026-01-21 06:42:59,471 - INFO - [API] Created new item: Cotxe_Energia_Ahir
+2026-01-21 06:42:59,471 - INFO - [ITEM] Created: Cotxe_Energia_Ahir (Number) - Successfully created item
+2026-01-21 06:42:59,474 - INFO - [API] Created new item: Cotxe_Energia_Avui
+2026-01-21 06:42:59,474 - INFO - [ITEM] Created: Cotxe_Energia_Avui (Number) - Successfully created item
+2026-01-21 06:42:59,478 - INFO - [API] Created new item: BateriesTemperatura
+2026-01-21 06:42:59,478 - INFO - [ITEM] Created: BateriesTemperatura (Number) - Successfully created item
+2026-01-21 06:42:59,482 - INFO - [API] Updated existing item: ExteriorArmarisTemperatura
+2026-01-21 06:42:59,482 - INFO - [ITEM] Updated: ExteriorArmarisTemperatura (Number) - Successfully updated item
+2026-01-21 06:42:59,486 - INFO - [API] Created new item: VentiladorBateriesNomesTemp
+2026-01-21 06:42:59,487 - INFO - [ITEM] Created: VentiladorBateriesNomesTemp (Switch) - Successfully created item
+2026-01-21 06:42:59,490 - INFO - [API] Created new item: VentiladorBateriesTest
+2026-01-21 06:42:59,490 - INFO - [ITEM] Created: VentiladorBateriesTest (Switch) - Successfully created item
+2026-01-21 06:42:59,494 - INFO - [API] Updated existing item: VentiladorBateriesControlPotencia
+2026-01-21 06:42:59,494 - INFO - [ITEM] Updated: VentiladorBateriesControlPotencia (Switch) - Successfully updated item
+2026-01-21 06:42:59,497 - INFO - [API] Created new item: MinutesBatFanFromBatteries
+2026-01-21 06:42:59,497 - INFO - [ITEM] Created: MinutesBatFanFromBatteries (Number) - Successfully created item
+2026-01-21 06:42:59,501 - INFO - [API] Updated existing item: SunnyBoy_Pot_Rebutjada
+2026-01-21 06:42:59,501 - INFO - [ITEM] Updated: SunnyBoy_Pot_Rebutjada (Number) - Successfully updated item
+2026-01-21 06:42:59,507 - INFO - [API] Created new item: Calentador_AvailablePower
+2026-01-21 06:42:59,507 - INFO - [ITEM] Created: Calentador_AvailablePower (Number) - Successfully created item
+2026-01-21 06:42:59,511 - INFO - [API] Created new item: GestioAutomaticaCalentador
+2026-01-21 06:42:59,511 - INFO - [ITEM] Created: GestioAutomaticaCalentador (String) - Successfully created item
+2026-01-21 06:42:59,514 - INFO - [API] Created new item: Calentador_Estat_ProxyItem
+2026-01-21 06:42:59,514 - INFO - [ITEM] Created: Calentador_Estat_ProxyItem (String) - Successfully created item
+2026-01-21 06:42:59,517 - INFO - [API] Created new item: Calentador_RequiredPower
+2026-01-21 06:42:59,518 - INFO - [ITEM] Created: Calentador_RequiredPower (Number) - Successfully created item
+2026-01-21 06:42:59,521 - INFO - [API] Updated existing item: DestinationDeviceUpdated
+2026-01-21 06:42:59,521 - INFO - [ITEM] Updated: DestinationDeviceUpdated (String) - Successfully updated item
+2026-01-21 06:42:59,524 - INFO - [API] Created new item: Calentador_ApplyChange
+2026-01-21 06:42:59,525 - INFO - [ITEM] Created: Calentador_ApplyChange (String) - Successfully created item
+2026-01-21 06:42:59,528 - INFO - [API] Created new item: Calentador_Potencia_ProxyItem
+2026-01-21 06:42:59,529 - INFO - [ITEM] Created: Calentador_Potencia_ProxyItem (Number) - Successfully created item
+2026-01-21 06:42:59,531 - INFO - [API] Created new item: Calentador_UsedPower
+2026-01-21 06:42:59,532 - INFO - [ITEM] Created: Calentador_UsedPower (Number) - Successfully created item
+2026-01-21 06:42:59,535 - INFO - [API] Updated existing item: DestinationDeviceApplied
+2026-01-21 06:42:59,535 - INFO - [ITEM] Updated: DestinationDeviceApplied (String) - Successfully updated item
+2026-01-21 06:42:59,538 - INFO - [API] Created new item: Calentador_Potencia_UserSelection
+2026-01-21 06:42:59,538 - INFO - [ITEM] Created: Calentador_Potencia_UserSelection (Number) - Successfully created item
+2026-01-21 06:42:59,541 - INFO - [API] Created new item: ArduinoCalentadorThing_CalentadorTermostatStatus
+2026-01-21 06:42:59,542 - INFO - [ITEM] Created: ArduinoCalentadorThing_CalentadorTermostatStatus (String) - Successfully created item
+2026-01-21 06:42:59,545 - INFO - [API] Created new item: Calentador_Estat_Fake
+2026-01-21 06:42:59,545 - INFO - [ITEM] Created: Calentador_Estat_Fake (String) - Successfully created item
+2026-01-21 06:42:59,548 - INFO - [API] Created new item: Calentador_Hot_Date_Proxy
+2026-01-21 06:42:59,548 - INFO - [ITEM] Created: Calentador_Hot_Date_Proxy (DateTime) - Successfully created item
+2026-01-21 06:42:59,551 - INFO - [API] Created new item: Calentador_Hot_Date_Fake
+2026-01-21 06:42:59,551 - INFO - [ITEM] Created: Calentador_Hot_Date_Fake (DateTime) - Successfully created item
+2026-01-21 06:42:59,555 - INFO - [API] Created new item: Calentador_Hot_Date
+2026-01-21 06:42:59,555 - INFO - [ITEM] Created: Calentador_Hot_Date (DateTime) - Successfully created item
+2026-01-21 06:42:59,559 - INFO - [API] Created new item: Calentador_Termostat_UserDisplay
+2026-01-21 06:42:59,559 - INFO - [ITEM] Created: Calentador_Termostat_UserDisplay (String) - Successfully created item
+2026-01-21 06:42:59,562 - INFO - [API] Created new item: ArduinoCalentadorThing_CalentadorPotencia
+2026-01-21 06:42:59,563 - INFO - [ITEM] Created: ArduinoCalentadorThing_CalentadorPotencia (Number) - Successfully created item
+2026-01-21 06:42:59,567 - INFO - [API] Created new item: ArduinoCalentadorThing_CalentadorPotenciaEstat
+2026-01-21 06:42:59,567 - INFO - [ITEM] Created: ArduinoCalentadorThing_CalentadorPotenciaEstat (String) - Successfully created item
+2026-01-21 06:42:59,571 - INFO - [API] Created new item: Calentador_Potencia_UserDisplay
+2026-01-21 06:42:59,571 - INFO - [ITEM] Created: Calentador_Potencia_UserDisplay (Number) - Successfully created item
+2026-01-21 06:42:59,575 - INFO - [API] Created new item: Calentador_Energia_Avui
+2026-01-21 06:42:59,575 - INFO - [ITEM] Created: Calentador_Energia_Avui (Number) - Successfully created item
+2026-01-21 06:42:59,578 - INFO - [API] Updated existing item: BateriesTemperatura
+2026-01-21 06:42:59,579 - INFO - [ITEM] Updated: BateriesTemperatura (Number) - Successfully updated item
+2026-01-21 06:42:59,582 - INFO - [API] Updated existing item: ElectronicaTemperatura
+2026-01-21 06:42:59,582 - INFO - [ITEM] Updated: ElectronicaTemperatura (Number) - Successfully updated item
+2026-01-21 06:42:59,587 - INFO - [API] Updated existing item: VentiladorBateriesTest
+2026-01-21 06:42:59,587 - INFO - [ITEM] Updated: VentiladorBateriesTest (Switch) - Successfully updated item
+2026-01-21 06:42:59,590 - INFO - [API] Created new item: VentiladorBateries
+2026-01-21 06:42:59,590 - INFO - [ITEM] Created: VentiladorBateries (Switch) - Successfully created item
+2026-01-21 06:42:59,593 - INFO - [API] Created new item: VentiladorGestioElect
+2026-01-21 06:42:59,593 - INFO - [ITEM] Created: VentiladorGestioElect (String) - Successfully created item
+2026-01-21 06:42:59,597 - INFO - [API] Created new item: VentiladorBateriesManual
+2026-01-21 06:42:59,597 - INFO - [ITEM] Created: VentiladorBateriesManual (Switch) - Successfully created item
+2026-01-21 06:42:59,600 - INFO - [API] Updated existing item: VentiladorElectronicaTest
+2026-01-21 06:42:59,601 - INFO - [ITEM] Updated: VentiladorElectronicaTest (Switch) - Successfully updated item
+2026-01-21 06:42:59,603 - INFO - [API] Created new item: VentiladorElectronica
+2026-01-21 06:42:59,604 - INFO - [ITEM] Created: VentiladorElectronica (Switch) - Successfully created item
+2026-01-21 06:42:59,607 - INFO - [API] Created new item: DipositPercent
+2026-01-21 06:42:59,608 - INFO - [ITEM] Created: DipositPercent (Number) - Successfully created item
+2026-01-21 06:42:59,611 - INFO - [API] Created new item: DipositPercentNumber
+2026-01-21 06:42:59,611 - INFO - [ITEM] Created: DipositPercentNumber (Number) - Successfully created item
+2026-01-21 06:42:59,614 - INFO - [API] Created new item: AvailablePower
+2026-01-21 06:42:59,615 - INFO - [ITEM] Created: AvailablePower (Number) - Successfully created item
+2026-01-21 06:42:59,618 - INFO - [API] Created new item: AvailablePowerProcessStatus
+2026-01-21 06:42:59,618 - INFO - [ITEM] Created: AvailablePowerProcessStatus (String) - Successfully created item
+2026-01-21 06:42:59,621 - INFO - [API] Created new item: NotUsedPower
+2026-01-21 06:42:59,621 - INFO - [ITEM] Created: NotUsedPower (Number) - Successfully created item
+2026-01-21 06:42:59,631 - INFO - [API] Created new item: DestinationDevices
+2026-01-21 06:42:59,631 - INFO - [ITEM] Created: DestinationDevices (String) - Successfully created item
+2026-01-21 06:42:59,635 - INFO - [API] Updated existing item: SunnyBoy_Pot_Rebutjada
+2026-01-21 06:42:59,635 - INFO - [ITEM] Updated: SunnyBoy_Pot_Rebutjada (Number) - Successfully updated item
+2026-01-21 06:42:59,638 - INFO - [API] Updated existing item: DestinationDeviceUpdated
+2026-01-21 06:42:59,639 - INFO - [ITEM] Updated: DestinationDeviceUpdated (String) - Successfully updated item
+2026-01-21 06:42:59,642 - INFO - [API] Updated existing item: Calentador_AvailablePower
+2026-01-21 06:42:59,642 - INFO - [ITEM] Updated: Calentador_AvailablePower (Number) - Successfully updated item
+2026-01-21 06:42:59,645 - INFO - [API] Updated existing item: DestinationDeviceApplied
+2026-01-21 06:42:59,646 - INFO - [ITEM] Updated: DestinationDeviceApplied (String) - Successfully updated item
+2026-01-21 06:42:59,649 - INFO - [API] Updated existing item: Calentador_RequiredPower
+2026-01-21 06:42:59,650 - INFO - [ITEM] Updated: Calentador_RequiredPower (Number) - Successfully updated item
+2026-01-21 06:42:59,653 - INFO - [API] Updated existing item: DestinationDeviceApplied
+2026-01-21 06:42:59,653 - INFO - [ITEM] Updated: DestinationDeviceApplied (String) - Successfully updated item
+2026-01-21 06:42:59,656 - INFO - [API] Updated existing item: Calentador_ApplyChange
+2026-01-21 06:42:59,657 - INFO - [ITEM] Updated: Calentador_ApplyChange (String) - Successfully updated item
+2026-01-21 06:42:59,660 - INFO - [API] Updated existing item: Cotxe_UsedPower
+2026-01-21 06:42:59,660 - INFO - [ITEM] Updated: Cotxe_UsedPower (Number) - Successfully updated item
+2026-01-21 06:42:59,663 - INFO - [API] Created new item: Encesa_Bomba_Manual
+2026-01-21 06:42:59,664 - INFO - [ITEM] Created: Encesa_Bomba_Manual (Switch) - Successfully created item
+2026-01-21 06:42:59,667 - INFO - [API] Created new item: Durada_Encesa_Manual
+2026-01-21 06:42:59,667 - INFO - [ITEM] Created: Durada_Encesa_Manual (Number) - Successfully created item
+2026-01-21 06:42:59,670 - INFO - [API] Created new item: Encesa_Bomba
+2026-01-21 06:42:59,670 - INFO - [ITEM] Created: Encesa_Bomba (Switch) - Successfully created item
+2026-01-21 06:42:59,673 - INFO - [API] Created new item: Durada_Encesa_Auto_Mati
+2026-01-21 06:42:59,674 - INFO - [ITEM] Created: Durada_Encesa_Auto_Mati (Number) - Successfully created item
+2026-01-21 06:42:59,677 - INFO - [API] Created new item: Encesa_Bomba_Auto_Mati
+2026-01-21 06:42:59,677 - INFO - [ITEM] Created: Encesa_Bomba_Auto_Mati (Switch) - Successfully created item
+2026-01-21 06:42:59,681 - INFO - [API] Created new item: Durada_Encesa_Auto_Migdia
+2026-01-21 06:42:59,681 - INFO - [ITEM] Created: Durada_Encesa_Auto_Migdia (Number) - Successfully created item
+2026-01-21 06:42:59,685 - INFO - [API] Created new item: Encesa_Bomba_Auto_Migdia
+2026-01-21 06:42:59,686 - INFO - [ITEM] Created: Encesa_Bomba_Auto_Migdia (Switch) - Successfully created item
+2026-01-21 06:42:59,689 - INFO - [API] Created new item: Durada_Encesa_Auto_Tarda
+2026-01-21 06:42:59,689 - INFO - [ITEM] Created: Durada_Encesa_Auto_Tarda (Number) - Successfully created item
+2026-01-21 06:42:59,692 - INFO - [API] Created new item: Encesa_Bomba_Auto_Tarda
+2026-01-21 06:42:59,693 - INFO - [ITEM] Created: Encesa_Bomba_Auto_Tarda (Switch) - Successfully created item
+2026-01-21 06:42:59,693 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:42:59,696 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 06:42:59,696 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-21 06:42:59,696 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:42:59,702 - INFO - [API] Successfully installed addon: binding-http
+2026-01-21 06:42:59,702 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-21 06:42:59,702 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-21 06:42:59,706 - INFO - 
+--- Creating 53 Rules ---
+2026-01-21 06:42:59,711 - INFO -   [API] Created new rule: sunnyboy_Refresh_sunny_boy_token_1
+2026-01-21 06:42:59,712 - INFO - [RULE] Created: sunnyboy_Refresh_sunny_boy_token_1 (Refresh sunny boy token) - Successfully created rule
+2026-01-21 06:42:59,715 - INFO -   [API] Created new rule: sunnyboy_Produccio_fotovoltaica_rule_2
+2026-01-21 06:42:59,716 - INFO - [RULE] Created: sunnyboy_Produccio_fotovoltaica_rule_2 (Produccio fotovoltaica rule) - Successfully created rule
+2026-01-21 06:42:59,718 - INFO -   [API] Created new rule: sunnyboy_Assegura_nit_zero_3
+2026-01-21 06:42:59,719 - INFO - [RULE] Created: sunnyboy_Assegura_nit_zero_3 (Assegura nit zero) - Successfully created rule
+2026-01-21 06:42:59,721 - INFO -   [API] Created new rule: temperatura_fv_electr_Encesa_auto_ventilador_electronica_temperatura_1
+2026-01-21 06:42:59,722 - INFO - [RULE] Created: temperatura_fv_electr_Encesa_auto_ventilador_electronica_temperatura_1 (Encesa auto ventilador electronica temperatura) - Successfully created rule
+2026-01-21 06:42:59,724 - INFO -   [API] Created new rule: temperatura_fv_electr_Encesa_auto_ventilador_electronica_histeresi_2
+2026-01-21 06:42:59,725 - INFO - [RULE] Created: temperatura_fv_electr_Encesa_auto_ventilador_electronica_histeresi_2 (Encesa auto ventilador electronica histeresi) - Successfully created rule
+2026-01-21 06:42:59,727 - INFO -   [API] Created new rule: temperatura_fv_electr_Encesa_auto_ventilador_electronica_potencia_3
+2026-01-21 06:42:59,728 - INFO - [RULE] Created: temperatura_fv_electr_Encesa_auto_ventilador_electronica_potencia_3 (Encesa auto ventilador electronica potencia) - Successfully created rule
+2026-01-21 06:42:59,731 - INFO -   [API] Created new rule: Cotxe_Potencia_disponible_cotxe_1
+2026-01-21 06:42:59,731 - INFO - [RULE] Created: Cotxe_Potencia_disponible_cotxe_1 (Potencia disponible cotxe) - Successfully created rule
+2026-01-21 06:42:59,734 - INFO -   [API] Created new rule: Cotxe_update_cotxe_required_power_2
+2026-01-21 06:42:59,734 - INFO - [RULE] Created: Cotxe_update_cotxe_required_power_2 (update cotxe required power) - Successfully created rule
+2026-01-21 06:42:59,736 - INFO -   [API] Created new rule: Cotxe_Apply_power_cotxe_3
+2026-01-21 06:42:59,736 - INFO - [RULE] Created: Cotxe_Apply_power_cotxe_3 (Apply power cotxe) - Successfully created rule
+2026-01-21 06:42:59,738 - INFO -   [API] Created new rule: Cotxe_Canvi_minuts_descarregant_bateria_4
+2026-01-21 06:42:59,739 - INFO - [RULE] Created: Cotxe_Canvi_minuts_descarregant_bateria_4 (Canvi minuts descarregant bateria) - Successfully created rule
+2026-01-21 06:42:59,741 - INFO -   [API] Created new rule: Cotxe_Canvi_gestio_Cotxe_5
+2026-01-21 06:42:59,741 - INFO - [RULE] Created: Cotxe_Canvi_gestio_Cotxe_5 (Canvi gestio Cotxe) - Successfully created rule
+2026-01-21 06:42:59,743 - INFO -   [API] Created new rule: Cotxe_Canvi_manual_Cotxe_6
+2026-01-21 06:42:59,744 - INFO - [RULE] Created: Cotxe_Canvi_manual_Cotxe_6 (Canvi manual Cotxe) - Successfully created rule
+2026-01-21 06:42:59,746 - INFO -   [API] Created new rule: Cotxe_Activar_o_desactivar_carregador_Cotxe_7
+2026-01-21 06:42:59,746 - INFO - [RULE] Created: Cotxe_Activar_o_desactivar_carregador_Cotxe_7 (Activar o desactivar carregador Cotxe) - Successfully created rule
+2026-01-21 06:42:59,748 - INFO -   [API] Created new rule: Cotxe_Canvi_potencia_cotxe_8
+2026-01-21 06:42:59,749 - INFO - [RULE] Created: Cotxe_Canvi_potencia_cotxe_8 (Canvi potencia cotxe) - Successfully created rule
+2026-01-21 06:42:59,751 - INFO -   [API] Created new rule: Cotxe_Canvi_potencia_cotxe_sensor_9
+2026-01-21 06:42:59,752 - INFO - [RULE] Created: Cotxe_Canvi_potencia_cotxe_sensor_9 (Canvi potencia cotxe sensor) - Successfully created rule
+2026-01-21 06:42:59,754 - INFO -   [API] Created new rule: Cotxe_Canvi_potencia_cotxe_sensor_Fake_10
+2026-01-21 06:42:59,755 - INFO - [RULE] Created: Cotxe_Canvi_potencia_cotxe_sensor_Fake_10 (Canvi potencia cotxe sensor Fake) - Successfully created rule
+2026-01-21 06:42:59,757 - INFO -   [API] Created new rule: Cotxe_lectura_sensor_cotxe_11
+2026-01-21 06:42:59,758 - INFO - [RULE] Created: Cotxe_lectura_sensor_cotxe_11 (lectura sensor cotxe) - Successfully created rule
+2026-01-21 06:42:59,760 - INFO -   [API] Created new rule: Cotxe_Energia_avui_cotxe_12
+2026-01-21 06:42:59,760 - INFO - [RULE] Created: Cotxe_Energia_avui_cotxe_12 (Energia avui cotxe) - Successfully created rule
+2026-01-21 06:42:59,763 - INFO -   [API] Created new rule: Cotxe_Reset_energy_today_cotxe_13
+2026-01-21 06:42:59,763 - INFO - [RULE] Created: Cotxe_Reset_energy_today_cotxe_13 (Reset energy today cotxe) - Successfully created rule
+2026-01-21 06:42:59,766 - INFO -   [API] Created new rule: temperatura_fv_bat_Encesa_auto_ventilador_bateries_temperatura_1
+2026-01-21 06:42:59,766 - INFO - [RULE] Created: temperatura_fv_bat_Encesa_auto_ventilador_bateries_temperatura_1 (Encesa auto ventilador bateries temperatura) - Successfully created rule
+2026-01-21 06:42:59,770 - INFO -   [API] Created new rule: temperatura_fv_bat_Encesa_auto_ventilador_bateries_histeresi_2
+2026-01-21 06:42:59,770 - INFO - [RULE] Created: temperatura_fv_bat_Encesa_auto_ventilador_bateries_histeresi_2 (Encesa auto ventilador bateries histeresi) - Successfully created rule
+2026-01-21 06:42:59,774 - INFO -   [API] Created new rule: temperatura_fv_bat_Encesa_auto_ventilador_bateries_potencia_3
+2026-01-21 06:42:59,774 - INFO - [RULE] Created: temperatura_fv_bat_Encesa_auto_ventilador_bateries_potencia_3 (Encesa auto ventilador bateries potencia) - Successfully created rule
+2026-01-21 06:42:59,777 - INFO -   [API] Created new rule: Calentador_Potencia_disponible_calentador_1
+2026-01-21 06:42:59,777 - INFO - [RULE] Created: Calentador_Potencia_disponible_calentador_1 (Potencia disponible calentador) - Successfully created rule
+2026-01-21 06:42:59,781 - INFO -   [API] Created new rule: Calentador_update_calentador_required_power_2
+2026-01-21 06:42:59,782 - INFO - [RULE] Created: Calentador_update_calentador_required_power_2 (update calentador required power) - Successfully created rule
+2026-01-21 06:42:59,785 - INFO -   [API] Created new rule: Calentador_Apply_power_calentador_3
+2026-01-21 06:42:59,786 - INFO - [RULE] Created: Calentador_Apply_power_calentador_3 (Apply power calentador) - Successfully created rule
+2026-01-21 06:42:59,788 - INFO -   [API] Created new rule: Calentador_Canvi_gestio_calentador_4
+2026-01-21 06:42:59,788 - INFO - [RULE] Created: Calentador_Canvi_gestio_calentador_4 (Canvi gestio calentador) - Successfully created rule
+2026-01-21 06:42:59,790 - INFO -   [API] Created new rule: Calentador_Canvi_manual_calentador_5
+2026-01-21 06:42:59,791 - INFO - [RULE] Created: Calentador_Canvi_manual_calentador_5 (Canvi manual calentador) - Successfully created rule
+2026-01-21 06:42:59,793 - INFO -   [API] Created new rule: Calentador_Forward_termostat_state_from_MQTT_calentador_6
+2026-01-21 06:42:59,793 - INFO - [RULE] Created: Calentador_Forward_termostat_state_from_MQTT_calentador_6 (Forward termostat state from MQTT calentador) - Successfully created rule
+2026-01-21 06:42:59,795 - INFO -   [API] Created new rule: Calentador_Forward_termostat_state_from_MQTT_Fake_calentador_7
+2026-01-21 06:42:59,795 - INFO - [RULE] Created: Calentador_Forward_termostat_state_from_MQTT_Fake_calentador_7 (Forward termostat state from MQTT Fake calentador) - Successfully created rule
+2026-01-21 06:42:59,798 - INFO -   [API] Created new rule: Calentador_forward_last_hot_date_calentador_8
+2026-01-21 06:42:59,798 - INFO - [RULE] Created: Calentador_forward_last_hot_date_calentador_8 (forward last hot date calentador) - Successfully created rule
+2026-01-21 06:42:59,800 - INFO -   [API] Created new rule: Calentador_update_termostat_state_from_MQTT_calentador_9
+2026-01-21 06:42:59,800 - INFO - [RULE] Created: Calentador_update_termostat_state_from_MQTT_calentador_9 (update termostat state from MQTT calentador) - Successfully created rule
+2026-01-21 06:42:59,803 - INFO -   [API] Created new rule: Calentador_Turn_On_Calentador_10
+2026-01-21 06:42:59,803 - INFO - [RULE] Created: Calentador_Turn_On_Calentador_10 (Turn On Calentador) - Successfully created rule
+2026-01-21 06:42:59,806 - INFO -   [API] Created new rule: Calentador_update_display_state_from_MQTT_calentador_11
+2026-01-21 06:42:59,806 - INFO - [RULE] Created: Calentador_update_display_state_from_MQTT_calentador_11 (update display state from MQTT calentador) - Successfully created rule
+2026-01-21 06:42:59,808 - INFO -   [API] Created new rule: Calentador_Reset_energy_today_calentador_12
+2026-01-21 06:42:59,808 - INFO - [RULE] Created: Calentador_Reset_energy_today_calentador_12 (Reset energy today calentador) - Successfully created rule
+2026-01-21 06:42:59,810 - INFO -   [API] Created new rule: temperatura_fv_perill_Notifica_temperatura_fora_rang_seguretat_bateries_1
+2026-01-21 06:42:59,811 - INFO - [RULE] Created: temperatura_fv_perill_Notifica_temperatura_fora_rang_seguretat_bateries_1 (Notifica temperatura fora rang seguretat bateries) - Successfully created rule
+2026-01-21 06:42:59,813 - INFO -   [API] Created new rule: temperatura_fv_perill_Notifica_temperatura_fora_rang_seguretat_electronica_2
+2026-01-21 06:42:59,813 - INFO - [RULE] Created: temperatura_fv_perill_Notifica_temperatura_fora_rang_seguretat_electronica_2 (Notifica temperatura fora rang seguretat electronica) - Successfully created rule
+2026-01-21 06:42:59,815 - INFO -   [API] Created new rule: temperatura_fv_gestio_Encesa_auto_ventilador_bateries_auto_final_1
+2026-01-21 06:42:59,816 - INFO - [RULE] Created: temperatura_fv_gestio_Encesa_auto_ventilador_bateries_auto_final_1 (Encesa auto ventilador bateries auto final) - Successfully created rule
+2026-01-21 06:42:59,818 - INFO -   [API] Created new rule: temperatura_fv_gestio_Encesa_manual_ventilador_bateries_2
+2026-01-21 06:42:59,818 - INFO - [RULE] Created: temperatura_fv_gestio_Encesa_manual_ventilador_bateries_2 (Encesa manual ventilador bateries) - Successfully created rule
+2026-01-21 06:42:59,820 - INFO -   [API] Created new rule: temperatura_fv_gestio_Encesa_auto_ventilador_electr_final_3
+2026-01-21 06:42:59,820 - INFO - [RULE] Created: temperatura_fv_gestio_Encesa_auto_ventilador_electr_final_3 (Encesa auto ventilador electr final) - Successfully created rule
+2026-01-21 06:42:59,823 - INFO -   [API] Created new rule: temperatura_fv_gestio_Encesa_manual_ventilador_elect_4
+2026-01-21 06:42:59,823 - INFO - [RULE] Created: temperatura_fv_gestio_Encesa_manual_ventilador_elect_4 (Encesa manual ventilador elect) - Successfully created rule
+2026-01-21 06:42:59,825 - INFO -   [API] Created new rule: temperatura_fv_gestio_Canvi_a_manual_5
+2026-01-21 06:42:59,825 - INFO - [RULE] Created: temperatura_fv_gestio_Canvi_a_manual_5 (Canvi a manual) - Successfully created rule
+2026-01-21 06:42:59,827 - INFO -   [API] Created new rule: diposit_diposit_percent_to_number_1
+2026-01-21 06:42:59,828 - INFO - [RULE] Created: diposit_diposit_percent_to_number_1 (diposit percent to number) - Successfully created rule
+2026-01-21 06:42:59,830 - INFO -   [API] Created new rule: unused_power_common_Default_boot_values_1
+2026-01-21 06:42:59,830 - INFO - [RULE] Created: unused_power_common_Default_boot_values_1 (Default boot values) - Successfully created rule
+2026-01-21 06:42:59,832 - INFO -   [API] Created new rule: unused_power_common_update_extra_power_2
+2026-01-21 06:42:59,832 - INFO - [RULE] Created: unused_power_common_update_extra_power_2 (update extra power) - Successfully created rule
+2026-01-21 06:42:59,834 - INFO -   [API] Created new rule: unused_power_common_Manage_not_used_power_3
+2026-01-21 06:42:59,835 - INFO - [RULE] Created: unused_power_common_Manage_not_used_power_3 (Manage not used power) - Successfully created rule
+2026-01-21 06:42:59,837 - INFO -   [API] Created new rule: unused_power_common_Destination_Device_Updated_4
+2026-01-21 06:42:59,837 - INFO - [RULE] Created: unused_power_common_Destination_Device_Updated_4 (Destination Device Updated) - Successfully created rule
+2026-01-21 06:42:59,839 - INFO -   [API] Created new rule: unused_power_common_Destination_Device_Apply_5
+2026-01-21 06:42:59,839 - INFO - [RULE] Created: unused_power_common_Destination_Device_Apply_5 (Destination Device Apply) - Successfully created rule
+2026-01-21 06:42:59,841 - INFO -   [API] Created new rule: bomba_reg_Encesa_manual_bomba_reg_1
+2026-01-21 06:42:59,841 - INFO - [RULE] Created: bomba_reg_Encesa_manual_bomba_reg_1 (Encesa manual bomba reg) - Successfully created rule
+2026-01-21 06:42:59,844 - INFO -   [API] Created new rule: bomba_reg_Apagada_manual_bomba_reg_2
+2026-01-21 06:42:59,844 - INFO - [RULE] Created: bomba_reg_Apagada_manual_bomba_reg_2 (Apagada manual bomba reg) - Successfully created rule
+2026-01-21 06:42:59,847 - INFO -   [API] Created new rule: bomba_reg_Encesa_auto_mati_bomba_reg_3
+2026-01-21 06:42:59,847 - INFO - [RULE] Created: bomba_reg_Encesa_auto_mati_bomba_reg_3 (Encesa auto mati bomba reg) - Successfully created rule
+2026-01-21 06:42:59,850 - INFO -   [API] Created new rule: bomba_reg_Encesa_auto_migdia_bomba_reg_4
+2026-01-21 06:42:59,850 - INFO - [RULE] Created: bomba_reg_Encesa_auto_migdia_bomba_reg_4 (Encesa auto migdia bomba reg) - Successfully created rule
+2026-01-21 06:42:59,852 - INFO -   [API] Created new rule: bomba_reg_Encesa_auto_tarda_bomba_reg_5
+2026-01-21 06:42:59,852 - INFO - [RULE] Created: bomba_reg_Encesa_auto_tarda_bomba_reg_5 (Encesa auto tarda bomba reg) - Successfully created rule
+2026-01-21 06:42:59,854 - INFO -   [API] Created new rule: bomba_reg_Notificacions_bomba_reg_6
+2026-01-21 06:42:59,855 - INFO - [RULE] Created: bomba_reg_Notificacions_bomba_reg_6 (Notificacions bomba reg) - Successfully created rule
+2026-01-21 06:42:59,855 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:42:59,855 - INFO - Execution completed at 2026-01-21 06:42:59.855301
+2026-01-21 06:42:59,855 - INFO - Total duration: 34.16 seconds
+2026-01-21 06:42:59,855 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:42:59,855 - INFO - Items Created: 76
+2026-01-21 06:42:59,855 - INFO - Items Updated: 19
+2026-01-21 06:42:59,856 - INFO - Rules Created: 53
+2026-01-21 06:42:59,856 - INFO - Rules Skipped: 0
+2026-01-21 06:42:59,856 - INFO - Bindings Installed: 1
+2026-01-21 06:42:59,856 - INFO - Bindings Failed: 0
+2026-01-21 06:42:59,856 - INFO - Bindings Not Installable: 0
+2026-01-21 06:42:59,856 - INFO - Errors: 1
+2026-01-21 06:42:59,856 - INFO - Success Rate: 99.33%
+2026-01-21 06:42:59,856 - INFO - 
+All logs saved to: shared_data/20260121_064225_gemini_openhab-calespiga-master
+2026-01-21 06:42:59,856 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_064225_gemini_openhab-calespiga-master/complete.txt

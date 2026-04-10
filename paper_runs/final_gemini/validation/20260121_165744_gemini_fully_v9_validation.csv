@@ -1,0 +1,78 @@
+SUMMARY
+App Name,fully_v9
+Experiment Mode,gemini
+Execution Folder,20260121_165744_gemini_fully_v9
+Total Expected,52
+Total Created,55
+Correctly Created,44
+Misconfigured,8
+Missing,0
+Extra,3
+Accuracy (%),84.62
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+DriesOnderweg,Switch,Dries
+KeukenStripMiddenC,Color,KeukenStripMiddenC
+BeastWol,Switch,Switch on beast
+KeukenAchterZWScene,Number,KeukenAchterZWScene
+piGarageStatus,String,Pi garage status channel
+HueTableZoneScene,String,Scene
+TafelColorSim,Color,Table lights
+HueTableZoneColor,Color,Color
+ZonneLampC,Color,ZonneLampC
+KeukenStripAchterC,Color,KeukenStripAchterC
+TVKastLinks_Brightness,Dimmer,Brightness
+LightStripTVC,Color,LightStripTVC
+RXV685MainZoneZoneChannelsPower,Switch,Power
+TVKastRechts_Brightness,Dimmer,Brightness
+KeukenMiddenScene,Number,KeukenMiddenScene
+KeukenMiddenColorSim,Color,Middle Kitchen Light
+TafelScene,Number,TafelScene
+KeukenVoorColorSim,Color,Front Kitchen Light
+GarageSim,Rollershutter,Garage Door
+OlifantBovenColor,Color,Color
+KeukenVoorScene,Number,KeukenVoorScene
+BelKnop,Switch,Bel knop channel
+KeukenVoorZWScene,Number,KeukenVoorZWScene
+Bel,Switch,Bel channel
+ZoutLampRelayOutput,Switch,Power
+Hal,Switch,Hal channel
+piGarage,Switch,Garage pi relais channel
+KeukenAchterColorSim,Color,Back Kitchen Light
+TafelZWScene,Number,TafelZWScene
+BedScene,Number,BedScene
+RXV685MainZoneZoneChannelsInput,String,Zone channels input
+FrontHallSwitch,Switch,Corridor light
+AllOff,Switch,Alles uit
+BelMode,Number,Bel Modus
+KamerColorSim,Color,Family lights
+KeukenAchterScene,Number,KeukenAchterScene
+BedZWScene,Number,BedZWScene
+KamerScene,Number,KamerScene
+KeukenStripVoorC,Color,KeukenStripVoorC
+HubActivity,String,Current activity
+SchemerLampC,Color,SchemerLampC
+KeukenPlaScene,Number,KeukenPlaScene
+OverloopVoorScene,Number,OverloopVoorScene
+HueTableZoneSwitch,Switch,Switch
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+TVKastLinks_ColorTemperature,Dimmer,Number,Type mismatch
+LivingColorColor,Color,String,Type mismatch
+BedLampC,Dimmer,Switch,Type mismatch
+TVKastRechts_ColorTemperature,Dimmer,Number,Type mismatch
+OverloopAchterC,Color,String,Type mismatch
+OverloopZWScene,Number,Switch,Type mismatch
+OverloopAchterScene,Number,Switch,Type mismatch
+GroupAlert,Group,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+VoorDeurBrightness,Dimmer,Created
+BuitenS,Switch,Created
+BuitenC,Switch,Created

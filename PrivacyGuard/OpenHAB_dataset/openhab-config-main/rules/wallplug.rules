@@ -1,0 +1,40 @@
+
+rule "Kaffemaschine auto off"
+when
+    Item Aussensteckdose changed to ON
+then
+	if (WallPlug_AutoOff.state == ON) {
+		createTimer(now.plusSeconds(1200))
+		if (WallPlug_AutoOff.state == ON) {
+				sendCommand(Aussensteckdose, OFF)
+			}
+	}
+end
+
+
+rule "Hifi Auto-off"
+when
+	Item LG_TV_Power changed to OFF
+then
+	createTimer(now.plusSeconds(10))
+	WP_Universal_AutoOff_State.postUpdate("1) Hifi Auto-Off Rule entered")
+
+		if (WallPlug_AutoOff.state == ON && WP_Universal.state == ON) {
+			val Number minimum = 10
+			val updateTime = now
+			WP_Universal_AutoOff_State.postUpdate("2) Hifi Auto-Off Rule prereq")
+			if (WP_Universal_Power.state > 0 && WP_Universal_Power.state <= minimum) {
+				logInfo("HIFI", "HIFI Steckdose timer auto-off gestartet...")
+				WP_Universal_AutoOff_State.postUpdate("3) Hifi Auto-Off Rule starting timer 5 min")
+				createTimer(now.plusSeconds(300))
+				WP_Universal_AutoOff_State.postUpdate("4) Hifi Auto-Off Rule executing timer")
+					if (!WP_Universal_Power.lastUpdate.isAfter(updateTime) && WallPlug_AutoOff.state == ON && WP_Universal.state == ON) { 
+						// No change since 5 min::
+						sendCommand(WP_Universal, OFF)
+						WP_Universal_AutoOff_State.postUpdate("5) Hifi Auto-Off Rule switched off wallplug")
+						logInfo("HIFI", "HIFI Steckdose auto-off ausgefuehrt")
+					}
+				
+			}
+		}
+end

@@ -1,0 +1,141 @@
+SUMMARY
+App Name,openhab-myhome-master
+Experiment Mode,gemini
+Execution Folder,20260121_172855_gemini_openhab-myhome-master
+Total Expected,115
+Total Created,118
+Correctly Created,90
+Misconfigured,25
+Missing,0
+Extra,3
+Accuracy (%),78.26
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Temp_filles_setpoint,Number,
+Filtration_heuredebut_joda,String,
+AZ_temp_chfilles_tenths,Number,
+AZ_ConfRegister,Number,
+Temp_exterieur_piscine,Number,
+AZ_bureau_status_register,Number,
+Zone_parents_OnOff,Switch,
+Temp_chfilles,Number,
+AZ_temp_setpoint_parents_tenths,Number,
+Zone_filles_volet_status,String,Etat de la grille [%s]
+ChauffElec_salon_auto,Switch,
+AZ_temp_setpoint_filles_tenths,Number,
+Hygro_salledeau,Number,
+Fanspeed,Number,Vitesse
+Filtration_heuredebut,String,
+AZ_parents_status_register,Number,
+EcoAdapt,Number,Eco-Adapt
+AZ_salon_OpMode,Number,
+Zone_filles_outofschedule,Switch,
+AZ_filles_status_register,Number,
+Temp_outside,Number,
+AZ_temp_bureau_tenths,Number,
+Zone_thomas_OnOff,Switch,
+Temp_ami_setpoint,Number,
+AZ_thomas_OpMode,Number,
+Zone_thomas_outofschedule,Switch,
+VMC_auto,Switch,
+Temp_thomas_setpoint,Number,
+Zone_bureau_volet_status,String,Etat de la grille [%s]
+AZ_temp_setpoint_bureau_tenths,Number,
+Feu_vert,Switch,
+High_hum_sallebain,String,
+Zone_ami_volet_status,String,Etat de la grille [%s]
+Tempo_init_persist,Switch,
+Zone_filles_OnOff,Switch,
+Programmation,Number,Programmation
+Feu_auto,Switch,
+AZ_temp_chami_tenths,Number,
+AZ_ami_status_register,Number,
+QAdapt,Number,Q-Adapt
+Hygro_outside,Number,
+Zone_thomas_volet_status,String,Etat de la grille [%s]
+Temp_salon_setpoint,Number,
+Temp_parents_setpoint,Number,
+Temp_chparents,Number,
+AZ_OpMode,Number,
+Zone_salon_OnOff,Switch,
+AZ_temp_setpoint_thomas_tenths,Number,
+Temp_reprise,Number,
+AZ_temp_setpoint_salon_tenths,Number,
+Programmation_phase,String,Etape de programmation [%s]
+AZ_temp_chparents_tenths,Number,
+Filtration_piscine_auto,Switch,
+AZ_salon_status_register,Number,
+Temp_salledeau,Number,
+Zone_ami_OnOff,Switch,
+AZ_temp_chthomas_tenths,Number,
+AZ_parents_OpMode,Number,
+Temp_sallebain,Number,
+AZ_temp_setpoint_ami_tenths,Number,
+Hygro_sallebain,Number,
+Temp_bureau_setpoint,Number,
+Filtration_piscine,Switch,
+Temp_salon_setpoint_global,Number,
+Zone_parents_outofschedule,Switch,
+Zone_ami_outofschedule,Switch,
+AZ_ami_OpMode,Number,
+VMC_rapide,Switch,
+Filtration_heurefin_joda,String,
+Temp_salon,Number,
+AZ_filles_OpMode,Number,
+AZ_temp_reprise_tenths,Number,
+Temp_bureau,Number,
+AZ_bureau_OpMode,Number,
+Zone_salon_volet_status,String,Etat de la grille [%s]
+Mode,Number,Mode
+Temp_PAC_salon,Number,
+AZ_thomas_status_register,Number,
+Feu_orange,Switch,
+AZ_temp_salon_tenths,Number,
+Temp_chthomas,Number,
+Filtration_heurefin,String,
+High_hum_salledeau,String,
+Zone_parents_volet_status,String,Etat de la grille [%s]
+Temp_chami,Number,
+Zone_bureau_outofschedule,Switch,
+Zone_bureau_OnOff,Switch,
+Filtration_anti_gel,Switch,
+Filtration_piscine_force,Number,
+Zone_salon_outofschedule,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Inondation_cuisine_intrusion,Contact,Switch,Type mismatch
+Hygro_abs_salledeau,Number,String,Type mismatch
+ChParents_FGSD_Heat,Contact,Switch,Type mismatch
+FenetreDroite,Contact,Switch,Type mismatch
+ChParents_FGSD_Smoke,Contact,Switch,Type mismatch
+Hygro_abs_outside,Number,String,Type mismatch
+ACuisine_FGSD_Tamper,Contact,Switch,Type mismatch
+Filtration_etat_auto_avant_force,Switch,String,Type mismatch
+ChParents_FGSD_Tamper,Contact,Switch,Type mismatch
+ChAmi_FGSD_Tamper,Contact,Switch,Type mismatch
+ChAmi_FGSD_Heat,Contact,Switch,Type mismatch
+ChThomas_FGSD_Tamper,Contact,Switch,Type mismatch
+Hygro_abs_sallebain,Number,String,Type mismatch
+ChThomas_FGSD_Smoke,Contact,Switch,Type mismatch
+Inondation_garage_alarm,Contact,Switch,Type mismatch
+ChThomas_FGSD_Heat,Contact,Switch,Type mismatch
+ChAmi_FGSD_Smoke,Contact,Switch,Type mismatch
+ACuisine_FGSD_Smoke,Contact,Switch,Type mismatch
+ChFilles_FGSD_Heat,Contact,Switch,Type mismatch
+ChFilles_FGSD_Smoke,Contact,Switch,Type mismatch
+ACuisine_FGSD_Heat,Contact,Switch,Type mismatch
+Inondation_garage_intrusion,Contact,Switch,Type mismatch
+ChauffElec_salon_command,Dimmer,Number,Type mismatch
+ChFilles_FGSD_Tamper,Contact,Switch,Type mismatch
+Inondation_cuisine_alarm,Contact,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+VMC_auto_allowed,Number,Created
+Feu_rouge,Switch,Created
+Temp_eau_piscine,Number,Created

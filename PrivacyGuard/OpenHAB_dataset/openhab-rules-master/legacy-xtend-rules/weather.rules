@@ -1,0 +1,166 @@
+/**
+ * Wind gust scale: https://blog.metservice.com/BeaufortWindScale
+ * 
+ */
+
+import java.util.Calendar
+
+/**
+ * The duration between wind speed alerts.
+ */
+val WIND_ALERT_INTERVAL_IN_MINUTES = 30
+
+/**
+ * The wind speed threshold to send an alert of high wind.
+ */
+val WIND_SPEED_THRESHOLD_IN_KM_HOUR = 45
+
+val String LOGGER_NAME = "Weather"
+
+rule "Send alert in the morning if it might rain today"
+when
+  Time cron "0 20 6 ? * MON-FRI *" or
+  Time cron "0 0 8 ? * SAT,SUN *"
+then
+  val forecastRain = VT_Weather_ForecastRain.state as Number
+  val commonId = VT_Weather_CommonId.state.toString
+
+  if ( forecastRain > 0 
+      || commonId == 'thunderstorm' || commonId == 'storm'
+      || commonId == 'scattered thunderstorm'
+      || commonId == 'scattered-showers'
+      || commonId == 'thundershowers'
+      || commonId == 'snow-showers'
+      || commonId == 'scattered thundershowers' ) {
+    var body = ""
+    body += String.format("%26s: %.1f°C\n", VT_Weather_Temperature.getLabel,
+        (VT_Weather_Temperature.state as Number).floatValue)
+    body += String.format("%26s: %d%%\n", VT_Weather_Humidity.getLabel,
+        (VT_Weather_Humidity.state as Number).intValue)
+    body += String.format("%26s: %s\n", VT_Weather_Condition.getLabel,
+        VT_Weather_Condition.state.toString)
+    body += "\n"
+    body += String.format("%26s: %.1f mm/h\n", VT_Weather_ForecastRain.getLabel,
+        (VT_Weather_ForecastRain.state as Number).floatValue)
+    body += String.format("%26s: %d%%\n", VT_Weather_ForecastPrecipationProbability.getLabel,
+        (VT_Weather_ForecastPrecipationProbability.state as Number).intValue)
+
+    body += String.format("%26s: %.1f°C\n", VT_Weather_ForecastTempMin.getLabel,
+        (VT_Weather_ForecastTempMin.state as Number).floatValue)
+    body += String.format("%26s: %.1f°C\n", VT_Weather_ForecastTempMax.getLabel,
+        (VT_Weather_ForecastTempMax.state as Number).floatValue)
+    body += String.format("%26s: %.1f km/h\n", VT_Weather_ForecastWindSpeed.getLabel,
+        (VT_Weather_ForecastWindSpeed.state as Number).floatValue)
+
+    // could be UndefType if value not initialized
+    if ( VT_Weather_ForecastWindGust.state instanceof DecimalType ) {
+      body += String.format("%26s: %.1f km/h\n", VT_Weather_ForecastWindGust.getLabel,
+          (VT_Weather_ForecastWindGust.state as Number).floatValue)
+    }
+
+    val subject = String.format(
+        "[Weather] Possible rain today; currently %.1f°C, %s", 
+        (VT_Weather_Temperature.state as Number).floatValue,
+        VT_Weather_Condition.state.toString)
+
+    var msg = "{"
+    msg += "\"subject\":\"" + subject + "\""
+    msg += ",\"body\":\"" + body + "\""
+    msg += "}"
+    // VT_AlertSender.postUpdate(msg)
+
+  }
+  else {
+    logInfo(LOGGER_NAME, "No forecasted rain today.")
+  }
+end
+
+rule "Alert when wind or wind gust speed is above threshold"
+when
+  Item VT_Weather_WindSpeed changed or
+  Item VT_Weather_WindGust changed
+then
+  // Reduce the alert spam by only alert during or close to nap or sleep time.
+  val hourOfDay = Calendar.getInstance().get(Calendar.HOUR_OF_DAY) // 24-hour
+  if ( hourOfDay > 2 && (hourOfDay < 13 || hourOfDay > 16) && hourOfDay < 20 ) {
+    return
+  }
+
+  if ( triggeringItem.state == NULL || triggeringItem.state == UNDEF) {
+    return
+  }
+
+  val speed = triggeringItem.state as Number
+  if ( speed > WIND_SPEED_THRESHOLD_IN_KM_HOUR ) {
+    var subject = "[Weather] High " + triggeringItem.label.toLowerCase() + " speed: " + speed + " km/h; check the trees"
+
+    var msg = "{"
+    msg += "\"subject\":\"" + subject + "\""
+    msg += ",\"module\":\"Weather-WindSpeed\""
+    msg += ",\"intervalBetweenAlertsInMinutes\":" + WIND_ALERT_INTERVAL_IN_MINUTES
+    msg += "}"
+    // VT_AlertSender.postUpdate(msg)
+  }
+end
+
+rule "Alert when there is a weather alert from Environment Canada"
+when
+  Item VT_Weather_Alert_Title changed
+then
+  val title = VT_Weather_Alert_Title.state.toString
+  val subject = "[Weather Alert] " + title
+
+  val url = "https://www.weather.gc.ca/warnings/report_e.html?on41"
+  var data = sendHttpGetRequest(url)
+
+  val startKeyword = "<div class=\"col-xs-12\">"
+  var startIdx = data.indexOf(startKeyword)
+  val endIdx = data.indexOf("<section class=\"followus hidden-print\">") 
+
+  data = data.substring(startIdx + startKeyword.length(), endIdx)
+  data = data.replace("<br/>", "\n")
+  data = data.replace("<p>", "\n\n")
+  data = data.replaceAll("(?s)<[^>]*>(\\s*<[^>]*>)*", " ")
+  data = data.trim()
+
+  var body = data 
+  body += "\nLink: " + url
+  body += "\nPublished Date: " + VT_Weather_Alert_Date.state.toString
+
+  var msg = "{"
+  msg += "\"subject\":\"" + subject + "\""
+  msg += ",\"body\":\"" + body + "\""
+  msg += "}"
+  VT_AlertSender.postUpdate(msg)
+end
+
+/**
+ * The darksky/forecast.io weather service (Weather add-on) does not have
+ * wind gust info. Parse the Env Canada wind gust info to complement it.
+ */
+rule "Retrieve wind gust speed from Environment Canada (every 10 minutes)"
+when
+  Time cron "0 0/10 * 1/1 * ? *"
+then
+  var windSpeed = 0
+
+  val url = "https://www.weather.gc.ca/rss/city/on-118_e.xml"
+  var data = sendHttpGetRequest(url)
+
+  val startKeyword = "gust "
+  var startIdx = data.indexOf(startKeyword)
+  if ( startIdx != -1 ) { 
+    val endIdx = data.indexOf(" km/h", startIdx + startKeyword.length()) 
+    if ( endIdx != -1 ) {
+      data = data.substring(startIdx + startKeyword.length(), endIdx)
+
+      windSpeed = try {
+          Integer.parseInt(data)
+        } catch (NumberFormatException e) {
+          0
+        }
+    }
+  }
+
+  VT_Weather_WindGust.sendCommand(windSpeed)
+end

@@ -1,0 +1,42 @@
+import org.openhab.model.script.actions.*
+var Timer timer_Station0_DOI0
+var Timer timer_Station0_DOI1
+var Timer timer_Station0_DOI2
+var Timer timer_Station0_DOI3
+var Timer timer_Station0_DOI4
+var Timer timer_Station0_DOI5
+var Timer timer_Station0_DOI6
+var Timer timer_Station1_DOI0
+var Timer timer_Station1_DOI1
+var Timer timer_Station1_DOI2
+var Timer timer_Station1_DOI3
+var Timer timer_Station2_DOI0
+var Timer timer_Station2_DOI1
+var Timer timer_Station2_DOI2
+var Timer timer_Station2_DOI3
+var Timer timer_Station3_DOI0
+var Timer timer_Station3_DOI1
+var Timer timer_Station3_DOI2
+var Timer timer_Station3_DOI3
+var Timer timer_Station3_DOI4
+var Timer timer_Station4_DOI0
+var Timer timer_Station4_DOI1
+var Timer timer_Station4_DOI2
+var Timer timer_Station4_DOI3
+var Timer timer_Station4_DOI4
+var Timer timer_Station4_DOI5
+
+rule "Timer Station0_DOI0 start 06:20" 
+when Time cron "0 20 6 ? * 1,2,3,4,5,6,7" 
+then
+    sendCommand(Station0_DOI0,ON) 
+    if (timer_Station0_DOI0 != null) {
+        timer_Station0_DOI0 = null 
+        timer_Station0_DOI0 = createTimer(now) 
+        sendCommand(Station0_DOI0,ON)
+    } else { 
+        timer_Station0_DOI0 = createTimer(now) 
+        sendCommand(Station0_DOI0,OFF)
+    } 
+
+end

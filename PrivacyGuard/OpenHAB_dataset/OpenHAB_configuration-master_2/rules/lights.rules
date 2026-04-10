@@ -1,0 +1,31 @@
+import org.openhab.core.library.types.*
+import org.openhab.core.persistence.*
+import org.openhab.model.script.actions.*
+import org.openhab.core.types.*
+import org.joda.time.*
+
+ 
+
+rule "Dimmed Light"
+	when
+		Item LightBedroomMain received command
+	then
+		var Number percent = 0
+        percent = LightBedroomMain.state as DecimalType 
+			
+		if(receivedCommand==INCREASE) percent = percent + 5
+		if(receivedCommand==DECREASE) percent = percent - 5
+
+		if(percent<0)   percent = 0
+		if(percent>100) percent = 100
+		postUpdate(LightBedroomMain, percent);
+end
+
+rule "Обновление уровня общего света в спальне"
+        when 
+                Item LightBedroomMain changed
+        then
+		var Number percent = 0
+        percent = LightBedroomMain.state as DecimalType
+		postUpdate(LightBedroomMainLevel, percent)
+	end

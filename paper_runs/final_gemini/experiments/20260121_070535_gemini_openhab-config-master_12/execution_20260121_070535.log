@@ -1,0 +1,86 @@
+2026-01-21 07:05:35,967 - INFO - Execution started at 2026-01-21 07:05:35.967035
+2026-01-21 07:05:35,967 - INFO - Output directory: shared_data/20260121_070535_gemini_openhab-config-master_12
+2026-01-21 07:05:35,967 - INFO - Output directory: shared_data/20260121_070535_gemini_openhab-config-master_12
+2026-01-21 07:05:35,967 - INFO - === Experiment Configuration ===
+2026-01-21 07:05:35,967 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 07:05:35,967 - INFO - USE_GEMINI: True
+2026-01-21 07:05:35,967 - INFO - ================================
+2026-01-21 07:05:35,968 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:05:35,968 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:05:35,970 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:05:38,985 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:05:41,988 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:05:45,066 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:05:48,108 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:05:51,127 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:05:54,133 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:05:57,146 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:00,161 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:03,179 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:06,193 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:09,205 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:12,228 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:15,242 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:18,264 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:21,290 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:24,312 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:27,327 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:30,340 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:33,362 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:36,443 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 07:06:36,445 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 07:06:36,467 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 07:06:36,470 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 07:06:36,473 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 07:06:36,620 - INFO - [API] Fetched all rules successfully.
+2026-01-21 07:06:36,621 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 07:06:36,640 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 07:06:36,640 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 07:06:36,640 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 07:06:36,640 - INFO - 
+--- Deleting All Items ---
+2026-01-21 07:06:36,644 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:06:36,645 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 07:06:36,645 - INFO - No items to delete.
+2026-01-21 07:06:36,645 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 07:06:36,645 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 07:06:36,646 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 07:06:37,729 - INFO - [Extraction Complete] Found 3 items
+2026-01-21 07:06:37,730 - INFO - 
+--- Creating 3 Items ---
+2026-01-21 07:06:37,783 - INFO - [API] Created new item: Pool_Controller_PoolTemp_Temperature
+2026-01-21 07:06:37,784 - INFO - [ITEM] Created: Pool_Controller_PoolTemp_Temperature (Number) - Successfully created item
+2026-01-21 07:06:37,790 - INFO - [API] Created new item: Pool_Controller_SolarTemp_Temperature
+2026-01-21 07:06:37,791 - INFO - [ITEM] Created: Pool_Controller_SolarTemp_Temperature (Number) - Successfully created item
+2026-01-21 07:06:37,802 - INFO - [API] Created new item: Pool_Controller_Last_Update_DateTime
+2026-01-21 07:06:37,804 - INFO - [ITEM] Created: Pool_Controller_Last_Update_DateTime (DateTime) - Successfully created item
+2026-01-21 07:06:37,804 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 07:06:37,805 - INFO - No bindings found in rules dataset
+2026-01-21 07:06:37,806 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 07:06:37,820 - INFO -   [API] Created new rule: pool_Last_Temperature_Timestamp_1
+2026-01-21 07:06:37,822 - INFO - [RULE] Created: pool_Last_Temperature_Timestamp_1 (Last Temperature Timestamp) - Successfully created rule
+2026-01-21 07:06:37,822 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 07:06:37,822 - INFO - Execution completed at 2026-01-21 07:06:37.822521
+2026-01-21 07:06:37,822 - INFO - Total duration: 61.86 seconds
+2026-01-21 07:06:37,823 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 07:06:37,823 - INFO - Items Created: 3
+2026-01-21 07:06:37,823 - INFO - Items Updated: 0
+2026-01-21 07:06:37,823 - INFO - Rules Created: 1
+2026-01-21 07:06:37,823 - INFO - Rules Skipped: 0
+2026-01-21 07:06:37,823 - INFO - Bindings Installed: 0
+2026-01-21 07:06:37,824 - INFO - Bindings Failed: 0
+2026-01-21 07:06:37,824 - INFO - Bindings Not Installable: 0
+2026-01-21 07:06:37,824 - INFO - Errors: 2
+2026-01-21 07:06:37,824 - INFO - Success Rate: 50.00%
+2026-01-21 07:06:37,824 - INFO - 
+All logs saved to: shared_data/20260121_070535_gemini_openhab-config-master_12
+2026-01-21 07:06:37,825 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_070535_gemini_openhab-config-master_12/complete.txt

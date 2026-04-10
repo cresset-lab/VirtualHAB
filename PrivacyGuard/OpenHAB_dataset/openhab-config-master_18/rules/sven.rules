@@ -1,0 +1,13 @@
+rule "Sven Dash"
+when 
+    Channel "amazondashbutton:dashbutton:6896215f:press" triggered   
+then
+    
+    if(Sven_Steckdose.getState==ON) {
+        Sven_Steckdose.sendCommand(OFF)
+    } else {
+        Sven_Steckdose.sendCommand(ON)
+    }
+
+
+end

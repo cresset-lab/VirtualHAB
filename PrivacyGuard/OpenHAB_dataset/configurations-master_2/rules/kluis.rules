@@ -1,0 +1,30 @@
+import org.openhab.model.script.actions.*
+var Timer timer_Fan
+
+rule "Switch Fan Motor on for 20 minute 6 times a day"
+when
+	//Time cron "0 0 0 * * ?" or
+	//Time cron "0 0 6 * * ?" or
+	//Time cron "0 0 12 * * ?" or
+	//Time cron "0 0 18 * * ?"
+	Time cron "0 24 */4 * * ?"	//Run every hour 
+	
+then {
+	sendCommand(Kluis_DOI1,ON)
+	//sendNotification("johnjohn.fourie@gmail.com", "Kluis Fan Switch ON")
+
+	if (timer_Fan != null) {
+   		timer_Fan.cancel
+    		timer_Fan = null
+    		timer_Fan = createTimer(now.plusMinutes(20))
+            sendCommand(Kluis_DOI1,OFF)
+    		//sendNotification("johnjohn.fourie@gmail.com", "Kluis Fan Switch OFF")
+    	}
+    else {
+    	timer_Fan = createTimer(now.plusMinutes(20))
+        sendCommand(Kluis_DOI1,OFF)
+    	//sendNotification("johnjohn.fourie@gmail.com", "Kluis Fan Switch OFF")
+    }
+}
+end
+

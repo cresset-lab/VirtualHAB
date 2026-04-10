@@ -1,0 +1,3 @@
+Switch GateDoors "Gate Doors" (Group_HabPanel_Dashboard) {mqtt=">[broker:GateControl/gpio/14:command:ON:0],>[broker:GateControl/gpio/14:command:OFF:1]", expire="2s,command=OFF"}
+Switch GateButton "Gate Doors" (Gate) {mqtt=">[broker:GateControl/gpio/2:command:ON:0],>[broker:GateControl/gpio/2:command:OFF:1]"}
+String VoiceCommand

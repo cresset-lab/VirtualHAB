@@ -1,0 +1,70 @@
+SUMMARY
+App Name,garden-control-master
+Experiment Mode,regex
+Execution Folder,20260119_062639_regex_garden-control-master
+Total Expected,38
+Total Created,47
+Correctly Created,28
+Misconfigured,10
+Missing,0
+Extra,9
+Accuracy (%),73.68
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Irrigating,Switch,
+Fill_Switch,Switch,
+InitSwitch,Switch,
+StatusText,String,
+TestModeSwitch,Switch,
+LawnIrrigationSwitch,Switch,
+LocalCurrentRainVolume,Number,Current rain volume [%.1f %unit%]
+LawnIrrigationInterVal,Number,
+Azimuth,Number:Angle,Azimuth
+RainProb,Number,
+Sunrise_Time,DateTime,[%1$tH:%1$tM]
+Sunset_Time,DateTime,[%1$tH:%1$tM]
+SunCulm1,Number,
+isRaining_out,String,
+Irr_Switch,Switch,
+LawnIrrigationTimeLeft,Number,
+NoIrrigationPreset,Switch,
+GardencontrolPowerSupply,Switch,Stromversorgung Pumpe und Ventil
+Valve_Switch,Switch,
+FillTimerActive,Switch,
+SoilHumTreshold,Number,
+LocalCurrentCloudiness,Number:Dimensionless,Current cloudiness [%d %unit%]
+Hum_Solar1,Number,
+MoonDistance,Number:Length,MoonDistance [%.1f %unit%]
+UpdateLevelSwitch,Switch,
+Set_alive,Switch,
+Elevation,Number,Elevation
+IgnoreWeatherSwitch,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+MoonSet,DateTime,Number,Type mismatch
+wanAddress,String,Number,Type mismatch
+irr_on_off,String,Switch,Type mismatch
+water_on_off,String,Switch,Type mismatch
+MoonRise,DateTime,Number,Type mismatch
+Level_out,String,Dimmer,Type mismatch
+LastEvent,String,Switch,Type mismatch
+Display_level_out,Number,String,Type mismatch
+SystemStatusText,String,Switch,Type mismatch
+MoonPhase,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+triggeringItem,Number,Created
+MoonPhaseTopic,Switch,Created
+TempAverage,Number,Created
+i,Number,Created
+RainAverage,Number,Created
+ForecastRainVolumesGroup,Number,Created
+SunriseTopic,Switch,Created
+SunsetTopic,Switch,Created
+displayItem,String,Created

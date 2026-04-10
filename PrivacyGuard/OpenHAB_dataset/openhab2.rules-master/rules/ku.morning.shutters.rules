@@ -1,0 +1,13 @@
+rule "Open shutters KU half on sunrise"
+when
+    Channel "astro:sun:9ad766f3:rise#event" triggered END
+then
+	if( KU_RolladenActive.state == ON )
+	{
+		if( Kueche_Rollade_Level.state == 100 )
+		{
+			Kueche_Rollade_Level.sendCommand(50)
+			Thread::sleep(1000)
+		}
+	}
+end

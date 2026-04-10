@@ -1,0 +1,148 @@
+2026-01-19 06:59:35,315 - INFO - Execution started at 2026-01-19 06:59:35.315884
+2026-01-19 06:59:35,316 - INFO - Output directory: shared_data/20260119_065935_regex_openhab2_config_old-master
+2026-01-19 06:59:35,316 - INFO - Output directory: shared_data/20260119_065935_regex_openhab2_config_old-master
+2026-01-19 06:59:35,316 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:59:35,316 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:59:35,319 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:38,322 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:41,388 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:44,460 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:47,474 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:59:50,510 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:59:50,510 - INFO - Fetched - 19 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:59:50,510 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:59:50,510 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:59:50,511 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:59:50,511 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:59:50,519 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:59:50,519 - INFO - [WARN] No filter specified. Deleting all 11 rules.
+2026-01-19 06:59:50,525 - INFO -   [DELETED] Rule: voice_VoiceCommandTurnOn_2
+2026-01-19 06:59:50,530 - INFO -   [DELETED] Rule: lights_Bathroom_fan_2_4
+2026-01-19 06:59:50,534 - INFO -   [DELETED] Rule: door_Door_open_1
+2026-01-19 06:59:50,539 - INFO -   [DELETED] Rule: lights_Bathroom_fan_1_3
+2026-01-19 06:59:50,544 - INFO -   [DELETED] Rule: testing_New_year_fun_1
+2026-01-19 06:59:50,548 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:59:50,551 - INFO -   [DELETED] Rule: lights_Controller_offline_2
+2026-01-19 06:59:50,555 - INFO -   [DELETED] Rule: voice_VoiceCommandTurnOff_3
+2026-01-19 06:59:50,558 - INFO -   [DELETED] Rule: lights_Controller_offline_1
+2026-01-19 06:59:50,560 - INFO -   [DELETED] Rule: voice_VoiceControl_1
+2026-01-19 06:59:50,562 - INFO -   [DELETED] Rule: door_Door_closed_2
+2026-01-19 06:59:50,563 - INFO - Deleted 10 rules, failed 1.
+2026-01-19 06:59:50,563 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:59:50,563 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:59:50,567 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:59:50,567 - INFO - [WARN] No filter specified. Deleting all 19 items.
+2026-01-19 06:59:50,570 - INFO -   [DELETED] Item: LivingRoom_Wall_Light
+2026-01-19 06:59:50,572 - INFO -   [DELETED] Item: item
+2026-01-19 06:59:50,574 - INFO -   [DELETED] Item: netStateProxy_lightController1
+2026-01-19 06:59:50,575 - INFO -   [DELETED] Item: Bathroom_Light
+2026-01-19 06:59:50,577 - INFO -   [DELETED] Item: VoiceCommandTurnOff
+2026-01-19 06:59:50,579 - INFO -   [DELETED] Item: DoorLastClosed
+2026-01-19 06:59:50,581 - INFO -   [DELETED] Item: Corridor_Door_Light
+2026-01-19 06:59:50,583 - INFO -   [DELETED] Item: gLights
+2026-01-19 06:59:50,585 - INFO -   [DELETED] Item: DoorLastOpen
+2026-01-19 06:59:50,587 - INFO -   [DELETED] Item: LivingRoom_Light
+2026-01-19 06:59:50,589 - INFO -   [DELETED] Item: netStateProxy_Door
+2026-01-19 06:59:50,591 - INFO -   [DELETED] Item: Door
+2026-01-19 06:59:50,592 - INFO -   [DELETED] Item: Wardrobe_Light
+2026-01-19 06:59:50,594 - INFO -   [DELETED] Item: Corridor_Light
+2026-01-19 06:59:50,596 - INFO -   [DELETED] Item: Bathroom_Mirror_Light
+2026-01-19 06:59:50,598 - INFO -   [DELETED] Item: VoiceCommand
+2026-01-19 06:59:50,600 - INFO -   [DELETED] Item: Bathroom_ExtractorFan
+2026-01-19 06:59:50,602 - INFO -   [DELETED] Item: VoiceCommandTurnOn
+2026-01-19 06:59:50,604 - INFO -   [DELETED] Item: NewYearFun_Switch
+2026-01-19 06:59:50,604 - INFO - Deleted 19 items, failed 0.
+2026-01-19 06:59:50,604 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:59:50,605 - INFO - 
+--- Creating 12 Items ---
+2026-01-19 06:59:50,612 - INFO - [API] Created new item: etage0WCHumidity
+2026-01-19 06:59:50,612 - INFO - [ITEM] Created: etage0WCHumidity (Number) - Successfully created item
+2026-01-19 06:59:50,616 - INFO - [API] Created new item: etage2BadkamerHumidity
+2026-01-19 06:59:50,616 - INFO - [ITEM] Created: etage2BadkamerHumidity (Number) - Successfully created item
+2026-01-19 06:59:50,619 - INFO - [API] Created new item: jezus
+2026-01-19 06:59:50,619 - INFO - [ITEM] Created: jezus (Switch) - Successfully created item
+2026-01-19 06:59:50,621 - INFO - [API] Created new item: Fan
+2026-01-19 06:59:50,622 - INFO - [ITEM] Created: Fan (Switch) - Successfully created item
+2026-01-19 06:59:50,624 - INFO - [API] Created new item: etage2BadkamerVerwarmingStand
+2026-01-19 06:59:50,624 - INFO - [ITEM] Created: etage2BadkamerVerwarmingStand (Switch) - Successfully created item
+2026-01-19 06:59:50,627 - INFO - [API] Created new item: member
+2026-01-19 06:59:50,627 - INFO - [ITEM] Created: member (Switch) - Successfully created item
+2026-01-19 06:59:50,630 - INFO - [API] Created new item: badTemp
+2026-01-19 06:59:50,630 - INFO - [ITEM] Created: badTemp (Switch) - Successfully created item
+2026-01-19 06:59:50,633 - INFO - [API] Created new item: Espressotimer
+2026-01-19 06:59:50,633 - INFO - [ITEM] Created: Espressotimer (Switch) - Successfully created item
+2026-01-19 06:59:50,636 - INFO - [API] Created new item: etage2BadkamerTemperatuur
+2026-01-19 06:59:50,637 - INFO - [ITEM] Created: etage2BadkamerTemperatuur (Number) - Successfully created item
+2026-01-19 06:59:50,639 - INFO - [API] Created new item: etage0WCTemperatuur
+2026-01-19 06:59:50,640 - INFO - [ITEM] Created: etage0WCTemperatuur (Number) - Successfully created item
+2026-01-19 06:59:50,642 - INFO - [API] Created new item: etage3Ventilatie2
+2026-01-19 06:59:50,642 - INFO - [ITEM] Created: etage3Ventilatie2 (Switch) - Successfully created item
+2026-01-19 06:59:50,644 - INFO - [API] Created new item: etage3Ventilatie3
+2026-01-19 06:59:50,645 - INFO - [ITEM] Created: etage3Ventilatie3 (Switch) - Successfully created item
+2026-01-19 06:59:50,645 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:59:50,645 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:59:50,645 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-19 06:59:50,645 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:59:50,651 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-19 06:59:50,651 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-19 06:59:50,651 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-19 06:59:50,652 - INFO - 
+--- Creating 16 Rules ---
+2026-01-19 06:59:50,656 - INFO -   [API] Created new rule: kerst_Switch_jezus_off_1
+2026-01-19 06:59:50,657 - INFO - [RULE] Created: kerst_Switch_jezus_off_1 (Switch jezus off) - Successfully created rule
+2026-01-19 06:59:50,660 - INFO -   [API] Created new rule: kerst_Switch_jezus_on_2
+2026-01-19 06:59:50,660 - INFO - [RULE] Created: kerst_Switch_jezus_on_2 (Switch jezus on) - Successfully created rule
+2026-01-19 06:59:50,663 - INFO -   [API] Created new rule: espresso_Switch_coffee_machine_off_1
+2026-01-19 06:59:50,663 - INFO - [RULE] Created: espresso_Switch_coffee_machine_off_1 (Switch coffee machine off) - Successfully created rule
+2026-01-19 06:59:50,667 - INFO -   [API] Created new rule: espresso_Switch_coffee_machine_on_2
+2026-01-19 06:59:50,667 - INFO - [RULE] Created: espresso_Switch_coffee_machine_on_2 (Switch coffee machine on) - Successfully created rule
+2026-01-19 06:59:50,671 - INFO -   [API] Created new rule: hvac_badTempHigh_1
+2026-01-19 06:59:50,672 - INFO - [RULE] Created: hvac_badTempHigh_1 (badTempHigh) - Successfully created rule
+2026-01-19 06:59:50,675 - INFO -   [API] Created new rule: hvac_badTempLow_2
+2026-01-19 06:59:50,675 - INFO - [RULE] Created: hvac_badTempLow_2 (badTempLow) - Successfully created rule
+2026-01-19 06:59:50,677 - INFO -   [API] Created new rule: hvac_FanHigh_3
+2026-01-19 06:59:50,678 - INFO - [RULE] Created: hvac_FanHigh_3 (FanHigh) - Successfully created rule
+2026-01-19 06:59:50,680 - INFO -   [API] Created new rule: hvac_FanMed_4
+2026-01-19 06:59:50,681 - INFO - [RULE] Created: hvac_FanMed_4 (FanMed) - Successfully created rule
+2026-01-19 06:59:50,683 - INFO -   [API] Created new rule: hvac_FanLow_5
+2026-01-19 06:59:50,684 - INFO - [RULE] Created: hvac_FanLow_5 (FanLow) - Successfully created rule
+2026-01-19 06:59:50,686 - INFO -   [API] Created new rule: hvac_Auto_fan_on_6
+2026-01-19 06:59:50,686 - INFO - [RULE] Created: hvac_Auto_fan_on_6 (Auto_fan_on) - Successfully created rule
+2026-01-19 06:59:50,689 - INFO -   [API] Created new rule: hvac_Auto_fan_off_7
+2026-01-19 06:59:50,689 - INFO - [RULE] Created: hvac_Auto_fan_off_7 (Auto_fan_off) - Successfully created rule
+2026-01-19 06:59:50,692 - INFO -   [API] Created new rule: hvac_Auto_verwarming_badk_hoog_ochtend_8
+2026-01-19 06:59:50,692 - INFO - [RULE] Created: hvac_Auto_verwarming_badk_hoog_ochtend_8 (Auto_verwarming_badk_hoog_ochtend) - Successfully created rule
+2026-01-19 06:59:50,694 - INFO -   [API] Created new rule: hvac_Auto_verwarming_badk_laag_ochtend_9
+2026-01-19 06:59:50,694 - INFO - [RULE] Created: hvac_Auto_verwarming_badk_laag_ochtend_9 (Auto_verwarming_badk_laag_ochtend) - Successfully created rule
+2026-01-19 06:59:50,697 - INFO -   [API] Created new rule: hvac_Auto_verwarming_badk_hoog_avond_10
+2026-01-19 06:59:50,697 - INFO - [RULE] Created: hvac_Auto_verwarming_badk_hoog_avond_10 (Auto_verwarming_badk_hoog_avond) - Successfully created rule
+2026-01-19 06:59:50,700 - INFO -   [API] Created new rule: hvac_Auto_verwarming_badk_laag_avond_11
+2026-01-19 06:59:50,701 - INFO - [RULE] Created: hvac_Auto_verwarming_badk_laag_avond_11 (Auto_verwarming_badk_laag_avond) - Successfully created rule
+2026-01-19 06:59:50,703 - INFO -   [API] Created new rule: hvac_Automatic_ventilation_12
+2026-01-19 06:59:50,703 - INFO - [RULE] Created: hvac_Automatic_ventilation_12 (Automatic ventilation) - Successfully created rule
+2026-01-19 06:59:50,703 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:59:50,703 - INFO - Execution completed at 2026-01-19 06:59:50.703959
+2026-01-19 06:59:50,704 - INFO - Total duration: 15.39 seconds
+2026-01-19 06:59:50,704 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:59:50,704 - INFO - Items Created: 12
+2026-01-19 06:59:50,704 - INFO - Items Updated: 0
+2026-01-19 06:59:50,704 - INFO - Rules Created: 16
+2026-01-19 06:59:50,704 - INFO - Rules Skipped: 0
+2026-01-19 06:59:50,704 - INFO - Bindings Installed: 1
+2026-01-19 06:59:50,704 - INFO - Bindings Failed: 0
+2026-01-19 06:59:50,704 - INFO - Bindings Not Installable: 0
+2026-01-19 06:59:50,704 - INFO - Errors: 1
+2026-01-19 06:59:50,704 - INFO - Success Rate: 96.55%
+2026-01-19 06:59:50,704 - INFO - 
+All logs saved to: shared_data/20260119_065935_regex_openhab2_config_old-master
+2026-01-19 06:59:50,704 - INFO - Created completion marker: shared_data/20260119_065935_regex_openhab2_config_old-master/complete.txt

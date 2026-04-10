@@ -1,0 +1,41 @@
+SUMMARY
+App Name,openhab2-config-master_5
+Experiment Mode,regex
+Execution Folder,20260119_065701_regex_openhab2-config-master_5
+Total Expected,17
+Total Created,18
+Correctly Created,12
+Misconfigured,5
+Missing,0
+Extra,1
+Accuracy (%),70.59
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+AZ_Mode,Switch,
+Heizung_FF_Office,Number,Arbeitszimmer Thermostat Temp [%.1f °C]
+Steckdose_sz_kwhKosten,Number,Kosten (Gesamt) [%.2f Euro]
+Steckdose_Lampe,Switch,Arbeitszimmer Lampe
+Weather_Temperature,Number,Aussen Temperature [%.1f °C]
+Heizung_Boost,Switch,
+Steckdose_NAS,Switch,NAS
+Steckdose_KevinPC,Switch,Strom Kevin's PC
+Steckdose_sz_kwh,Number,Verbrauch (Gesamt) [%.1f kwh]
+Steckdose_sz_wattKosten,Number,Kosten (Aktuell pro h) [%.3f Euro]
+Raspberry_Temperature,Number,CPU-Temperatur [%.1f °C]
+Steckdose_sz_watt,Number,Verbrauch (aktuell) [%.1f Watt]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Temperature_FF_Office,Number,Switch,Type mismatch
+Weather_LastUpdate,DateTime,Switch,Type mismatch
+Heizung_Bat_FF_Office,Number,Switch,Type mismatch
+Hum_FF_Office,Number,Switch,Type mismatch
+Steckdose_Drucker,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+OpenhabCleaner,Switch,Created

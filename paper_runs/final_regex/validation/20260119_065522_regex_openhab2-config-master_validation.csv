@@ -1,0 +1,59 @@
+SUMMARY
+App Name,openhab2-config-master
+Experiment Mode,regex
+Execution Folder,20260119_065522_regex_openhab2-config-master
+Total Expected,36
+Total Created,18
+Correctly Created,16
+Misconfigured,2
+Missing,18
+Extra,0
+Accuracy (%),44.44
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+AV_TV_IP_InputHDMI4,Switch,TV input(HDMI4)
+DirecTVPowerMacro,Switch,DirecTV Power Macro
+AV_Denon3300_IP_MainInputTV,Switch,Denon Main input(TV Audio)
+BatcomputerPowerMacro,Switch,Batcomputer Power Macro
+AV_Denon3300_IP_MainInputMediaPlayer,Switch,Denon Main input(HELPeR)
+AV_Batcomputer_IP_WoL,Switch,Wake Batcomputer
+HTPCPowerMacro,Switch,HTPC Power Macro
+WiiPowerMacro,Switch,Wii Power Macro
+AV_Denon3300_IP_AudioMovie,Switch,Denon audio(Movie)
+BlurayPowerMacro,Switch,Bluray Power Macro
+WiiStateMacro,Switch,Wii State Macro
+OTATVPowerMacro,Switch,OTA TV Power Macro
+AV_TV_IP_InputTV,Switch,TV input(TV)
+PS4StateMacro,Switch,PS4 State Macro
+AV_Denon3300_IP_MainInputDVD,Switch,Denon Main input(Batcomputer)
+AV_Denon3300_IP_MainInputCBLSAT,Switch,Denon Main input(DirecTV)
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+AV_DirecTV_IR_Power,Switch,Number,Type mismatch
+AV_Bluray_IR_Power,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+AV_Denon3300_IP_AudioDirect,Switch,Denon audio(Direct)
+AV_Denon3300_IP_MainPower,Switch,Denon Main Power
+BatcomputerStateMacro,Switch,Batcomputer State Macro
+AV_Denon3300_IP_MainInputAUX2,Switch,Denon Main input(WiiU)
+DirecTVStateMacro,Switch,DirecTV State Macro
+OTATVStateMacro,Switch,OTA TV State Macro
+AV_Denon3300_IP_MainInputGame,Switch,Denon Main input(PS4)
+PS4PowerMacro,Switch,PS4 Power Macro
+AV_Denon3300_IP_AudioMusic,Switch,Denon audio(Music)
+AV_HELPeR_IP_WoL,Switch,Wake HTPC
+AV_Denon3300_IP_MainInputBluray,Switch,Denon Main input(Blu-ray)
+AV_TV_IP_Power,Switch,TV Power
+AV_Denon3300_IP_AudioGame,Switch,Denon audio(Game)
+HTPCStateMacro,Switch,HTPC State Macro
+ExecTest,Switch,
+ExecTest2,Switch,
+AV_Denon3300_IP_Power,Switch,Denon Unit Power
+BlurayStateMacro,Switch,Bluray State Macro
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

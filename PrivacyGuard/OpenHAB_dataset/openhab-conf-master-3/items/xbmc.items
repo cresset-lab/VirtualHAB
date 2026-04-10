@@ -1,0 +1,38 @@
+Switch	XbmcLiving_Power	"Living Power [%s]"		<television>	{ xbmc=">[#living|System.Shutdown]", wol="192.168.1.255#90:fb:a6:2c:94:7d", nh="192.168.1.5" }
+String	XbmcLiving_State	"Living State [%s]"			{ xbmc="<[#living|Player.State]" }
+Switch	XbmcLiving_ScreenSaver	"Living Screen Saver"		{ xbmc="<[#living|Screensaver.State]" }
+String	XbmcLiving_Type		"Living Type [%s]"		{ xbmc="<[#living|Player.Type]" }
+String	XbmcLiving_Title	"Living Title [%s]"		{ xbmc="<[#living|Player.Title]" }
+String	XbmcLiving_ShowTitle	"Living Show [%s]"		{ xbmc="<[#living|Player.ShowTitle]" }
+String	XbmcLiving_Fanart	"Living Fanart [%s]"		{ xbmc="<[#living|Player.Fanart]" }
+String	XbmcLiving_Artist	"Living Artist [%s]"		{ xbmc="<[#living|Player.Artist]" }
+String	XbmcLiving_Album	"Living Album [%s]"		{ xbmc="<[#living|Player.Album]" }
+Switch	XbmcLiving_PlayPause	"Living Play/Pause"		{ xbmc=">[#living|Player.PlayPause]", autoupdate="false" }
+Switch	XbmcLiving_Stop		"Living Stop"			{ xbmc=">[#living|Player.Stop]", autoupdate="false" }
+String	XbmcLiving_Notify	"Living Notify [%s]"		{ xbmc="<[#living|GUI.ShowNotification]", autoupdate="false" }
+
+Switch	XbmcBio_Power		"Bio Power [%s]"	<reciever>	{ xbmc=">[#bio|System.Shutdown]", wol="192.168.1.255#00:1f:d0:93:f8:b7", nh="192.168.1.37" }
+String	XbmcBio_State		"Bio State [%s]"	{ xbmc="<[#bio|Player.State]" }
+Switch	XbmcBio_ScreenSaver	"Bio Screen Saver"	{ xbmc="<[#bio|Screensaver.State]" }
+String	XbmcBio_Type		"Bio Type [%s]"		{ xbmc="<[#bio|Player.Type]" }
+String	XbmcBio_Title		"Bio Title [%s]"	{ xbmc="<[#bio|Player.Title]" }
+String	XbmcBio_ShowTitle	"Bio Show [%s]"		{ xbmc="<[#bio|Player.ShowTitle]" }
+String	XbmcBio_Fanart		"Bio Fanart [%s]"	{ xbmc="<[#bio|Player.Fanart]" }
+String	XbmcBio_Artist		"Bio Artist [%s]"	{ xbmc="<[#bio|Player.Artist]" }
+String	XbmcBio_Album		"Bio Album [%s]"	{ xbmc="<[#bio|Player.Album]" }
+Switch	XbmcBio_PlayPause	"Bio Play/Pause"	{ xbmc=">[#bio|Player.PlayPause]", autoupdate="false" }
+Switch	XbmcBio_Stop		"Bio Stop"		{ xbmc=">[#bio|Player.Stop]", autoupdate="false" }
+String	XbmcBio_Notify		"Bio Notify [%s]"	{ xbmc="<[#bio|GUI.ShowNotification]", autoupdate="false" }
+
+Switch	XbmcSove_Power		"Sove Power [%s]"	<reciever>	{ xbmc=">[#sove|System.Shutdown]", wol="192.168.1.255#00:1f:d0:93:f8:b7", nh="192.168.1.234" }
+String	XbmcSove_State		"Sove State [%s]"	{ xbmc="<[#sove|Player.State]" }
+Switch	XbmcSove_ScreenSaver	"Sove Screen Saver"	{ xbmc="<[#sove|Screensaver.State]" }
+String	XbmcSove_Type		"Sove Type [%s]"	{ xbmc="<[#sove|Player.Type]" }
+String	XbmcSove_Title		"Sove Title [%s]"	{ xbmc="<[#sove|Player.Title]" }
+String	XbmcSove_ShowTitle	"Sove Show [%s]"	{ xbmc="<[#sove|Player.ShowTitle]" }
+String	XbmcSove_Fanart		"Sove Fanart [%s]"	{ xbmc="<[#sove|Player.Fanart]" }
+String	XbmcSove_Artist		"Sove Artist [%s]"	{ xbmc="<[#sove|Player.Artist]" }
+String	XbmcSove_Album		"Sove Album [%s]"	{ xbmc="<[#sove|Player.Album]" }
+Switch	XbmcSove_PlayPause	"Sove Play/Pause"	{ xbmc=">[#sove|Player.PlayPause]", autoupdate="false" }
+Switch	XbmcSove_Stop		"Sove Stop"		{ xbmc=">[#sove|Player.Stop]", autoupdate="false" }
+String	XbmcSove_Notify		"Sove Notify [%s]"	{ xbmc="<[#sove|GUI.ShowNotification]", autoupdate="false" }

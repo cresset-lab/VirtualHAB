@@ -1,0 +1,134 @@
+SUMMARY
+App Name,openhab2-master_5
+Experiment Mode,gemini
+Execution Folder,20260121_082618_gemini_openhab2-master_5
+Total Expected,103
+Total Created,111
+Correctly Created,92
+Misconfigured,11
+Missing,0
+Extra,8
+Accuracy (%),89.32
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Light_Kamer,Dimmer,Kamer
+Meter_GasdagDag,Number,Gas gd laatste [%.1f]
+Server_CPUCombined_Str,String,CPU totaal [%s]
+Light_Eetkamer_Colour,Color,Eetkamer kleur
+Weather_Clouds,Number,Bewolking [%.1f %%]
+Meter_ELHoogDag,Number,Elek.laatste hoog [%.0f kWh]
+Server_CPUCombined,Number,CPU totaal [%.1f%%]
+My_Alarm_Hour,Number,Wekker uur [%d]
+My_Alarm_Minute,Number,Wekker minuut [%d]
+Light_Slaapkamer,Dimmer,Slaapkamer
+Network_TV,Switch,TV [%s]
+Meter_ELTotaal,Number,Elek.stand [%.0f kWh]
+Config_Media,Switch,Media
+Meter_Gas,Number,Gasstand [%.0f m3]
+Meter_ELHoog,Number,Elek.stand hoog [%.0f kWh]
+AV_Mute,Switch,AVR Mute
+CV_TempAway,Number,Temperatuur weg [%.1f °C]
+Remote_KodiNext,Switch,
+Sunrise_Time,DateTime,Zonsopkomst [%1$tH:%1$tM]
+CV_SStart_Enabled,Switch,SmartStart aan
+Elevation,Number,Elevation [%.2f]
+AV_Power,Switch,AVR Power
+Config_Other,Switch,Overige
+Meter_GraaddagDag,Number,Graadd.laastste [%.1f]
+Sunrise_Time_Str,String,Zonsopkomst [%s]
+Weather_Pressure,Number,Luchtdruk buiten [%.1f hPa]
+Weather_StreetHumidity,Number,Luchtvochtigheid buiten [%.1f %%]
+Config_Light,Switch,Verlichting
+Network_Desktop,Switch,Desktop [%s]
+Meter_GasDecimal,Number,Gasstand decimaal [%.1f m3]
+Server_RamUsed,Number,Geheugen gebruikt [%.1f MB]
+Phone_State,String,idle
+Light_Eetkamer,Dimmer,Eetkamer
+Media_Subwoofer,Switch,Subwoofer
+Remote_Light,Switch,
+Meter_WaterDag,Number,Water laatste [%.1f m3]
+Weather_Wind_Speed,Number,Windsnelheid [%.1f m/s]
+Kodi_Status,String,Kodi status [%s]
+My_Today,Number,Vandaag
+Weather_StreetTemperature,Number,Temperatuur buiten  [%.1f °C]
+My_Tomorrow,Number,Morgen
+Server_RamUsed_Str,String,Geheugen gebruikt [%s]
+Weather_Wind_Speed_Str,String,Windsnelheid [%s]
+Weather_Clouds_Str,String,Bewolking [%s]
+AV_Volume,Dimmer,AVR Volume [%.1f]%
+CV_TempEvening,Number,Temperatuur avond [%.1f °C]
+Weather_StreetTemperature_Str,String,Temperatuur buiten  [%s]
+TV_Power,Switch,TV Power
+Meter_ELTotaalDag,Number,Elek.laatste [%.0f kWh]
+Meter_ELLaag,Number,Elek.stand laag [%.0f kWh]
+Weather_StreetHumidity_Str,String,Luchtvochtigheid buiten [%s]
+VoiceCommand,String,
+CV_SStart_Setpoint,Number,SmartStart setpoint [%.1f °C]
+CV_Setpoint,Number,Setpoint Honeywell [%.1f °C]
+Inside_Humidity_Str,String,Luchtvochtigheid binnen [%s]
+Inside_Temperature,Number,Temperatuur binnen [%.1f °C]
+CV_SStart_Min,Number,SmartStart minuut [%d]
+CV_Temperature_Str,String,Temperatuur Honeywell [%s]
+Inside_Humidity,Number,Luchtvochtigheid binnen [%.1f %%]
+Weather_Temperature,Number,Temperatuur buiten [%.1f °C]
+Meter_ELLaagDag,Number,Elek.laatste laag [%.0f kWh]
+Remote_Kodi,Switch,
+Kodi_Type,String,Kodi type [%s]
+Weather_Temperature_Str,String,Temperatuur buiten [%s]
+Sunset_Time_Str,String,Zonsondergang [%s]
+Security_Alarm,Switch,Alarm
+My_Alarm_Enabled,Switch,Wekker aan
+CV_SStart_Hour,Number,SmartStart uur [%d]
+Sunset_Time,DateTime,Zonsondergang [%1$tH:%1$tM]
+Meter_Submit,Switch,Doorvoeren
+Meter_Water,Number,Waterstand [%.1f m3]
+Light_Master,Dimmer,Master verlichting
+Weather_Pressure_Str,String,Luchtdruk buiten [%s]
+My_Scene,Number,Activiteit
+Config_Standby,Switch,Standby
+Meter_GasTotaal,Number,Gasstand [%.1f m3]
+CV_Temperature,Number,Temperatuur Honeywell [%.1f °C]
+Config_Thermostat,Switch,Thermostaat
+My_Status,Number,Status
+CV_TempHome,Number,Temperatuur thuis [%.1f °C]
+Network_Smartphone,Switch,Smartphone [%s]
+Phone_HB,String,idle
+Weather_Humidity,Number,Luchtvochtigheid buiten [%.1f %%]
+Config_All,Switch,OpenHAB Master
+CV_TempMorning,Number,Temperatuur ochtend [%.1f °C]
+Doorbell,Switch,Deurbel
+Meter_GasDag,Number,Gas laatste [%.1f m3]
+Light_Hal,Dimmer,Hal
+Weather_Humidity_Str,String,Luchtvochtigheid buiten [%s]
+Inside_Temperature_Str,String,Temperatuur binnen [%s]
+Remote_Vol,Switch,
+Light_Kamer_Colour,Color,Kamer kleur
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+My_PlanFri,Number,String,Type mismatch
+My_PlanThu,Number,String,Type mismatch
+My_PlanMon,Number,String,Type mismatch
+My_PlanSat,Number,String,Type mismatch
+Light_Read,Switch,Dimmer,Type mismatch
+My_PlanTue,Number,String,Type mismatch
+My_PlanWed,Number,String,Type mismatch
+My_PlanSun,Number,String,Type mismatch
+Doorbell_Sound,Number,String,Type mismatch
+Light_Computer,Switch,Dimmer,Type mismatch
+AV_Source,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+timeoutCounterPhone,Number,Created
+Weather_Temperature_Max_Str,String,Created
+SmokeDetector,String,Created
+Weather_Temperature_Min_Str,String,Created
+kodiWasPlaying,Number,Created
+Rule_State,Switch,Created
+Weather_Temperature_Min,Number,Created
+Weather_Temperature_Max,Number,Created

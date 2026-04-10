@@ -1,0 +1,540 @@
+2026-01-21 17:28:55,249 - INFO - Execution started at 2026-01-21 17:28:55.249513
+2026-01-21 17:28:55,249 - INFO - Output directory: shared_data/20260121_172855_gemini_openhab-myhome-master
+2026-01-21 17:28:55,249 - INFO - Output directory: shared_data/20260121_172855_gemini_openhab-myhome-master
+2026-01-21 17:28:55,249 - INFO - === Experiment Configuration ===
+2026-01-21 17:28:55,250 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 17:28:55,250 - INFO - USE_GEMINI: True
+2026-01-21 17:28:55,250 - INFO - ================================
+2026-01-21 17:28:55,250 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:28:55,250 - INFO - Waiting for OpenHAB to start...
+2026-01-21 17:28:55,252 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:28:58,254 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:29:01,292 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:29:04,351 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 17:29:07,384 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:29:07,385 - INFO - Fetched - 11 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 17:29:07,386 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 17:29:07,386 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 17:29:07,386 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 17:29:07,386 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 17:29:07,411 - INFO - [API] Fetched all rules successfully.
+2026-01-21 17:29:07,411 - INFO - [WARN] No filter specified. Deleting all 8 rules.
+2026-01-21 17:29:07,420 - INFO -   [DELETED] Rule: arduino_Light_detsky_stul_Switch_Rule_5
+2026-01-21 17:29:07,426 - INFO -   [DELETED] Rule: arduino_TEST_Color_Rule_7
+2026-01-21 17:29:07,431 - INFO -   [DELETED] Rule: arduino_Dimmer_detsky_lamp_Dimmer_Rule_4
+2026-01-21 17:29:07,435 - INFO -   [DELETED] Rule: arduino_Light_obyvak_led_Dimmer_Rule_3
+2026-01-21 17:29:07,441 - INFO -   [DELETED] Rule: arduino_Light_loznice_led_Switch_Rule_2
+2026-01-21 17:29:07,447 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 17:29:07,451 - INFO -   [DELETED] Rule: arduino_Light_detsky_led_Switch_Rule_6
+2026-01-21 17:29:07,457 - INFO -   [DELETED] Rule: arduino_Arduino_sends_to_Openhab_1
+2026-01-21 17:29:07,457 - INFO - Deleted 7 rules, failed 1.
+2026-01-21 17:29:07,458 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 17:29:07,458 - INFO - 
+--- Deleting All Items ---
+2026-01-21 17:29:07,463 - INFO - [API] Fetched all items successfully.
+2026-01-21 17:29:07,464 - INFO - [WARN] No filter specified. Deleting all 11 items.
+2026-01-21 17:29:07,467 - INFO -   [DELETED] Item: Light_obyvak_led
+2026-01-21 17:29:07,470 - INFO -   [DELETED] Item: Light_detsky_stul
+2026-01-21 17:29:07,476 - INFO -   [DELETED] Item: Arduino
+2026-01-21 17:29:07,480 - INFO -   [DELETED] Item: Light_detsky_led
+2026-01-21 17:29:07,484 - INFO -   [DELETED] Item: MySensors_BEDROOM_Last_Update
+2026-01-21 17:29:07,486 - INFO -   [DELETED] Item: MySensors_LIVINGROOM_Last_Update
+2026-01-21 17:29:07,489 - INFO -   [DELETED] Item: Color_rgb_code
+2026-01-21 17:29:07,495 - INFO -   [DELETED] Item: Light_loznice_led
+2026-01-21 17:29:07,499 - INFO -   [DELETED] Item: MySensors_KITCHEN_Last_Update
+2026-01-21 17:29:07,503 - INFO -   [DELETED] Item: MySensors_CHILDRENROOM_Last_Update
+2026-01-21 17:29:07,509 - INFO -   [DELETED] Item: Dimmer_detsky_lamp
+2026-01-21 17:29:07,509 - INFO - Deleted 11 items, failed 0.
+2026-01-21 17:29:07,509 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 17:29:07,510 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 17:29:07,510 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 17:29:25,279 - INFO - [Extraction Complete] Found 136 items
+2026-01-21 17:29:25,279 - INFO - 
+--- Creating 136 Items ---
+2026-01-21 17:29:25,312 - INFO - [API] Created new item: Programmation
+2026-01-21 17:29:25,313 - INFO - [ITEM] Created: Programmation (Number) - Successfully created item
+2026-01-21 17:29:25,318 - INFO - [API] Created new item: Mode
+2026-01-21 17:29:25,318 - INFO - [ITEM] Created: Mode (Number) - Successfully created item
+2026-01-21 17:29:25,323 - INFO - [API] Created new item: Filtration_piscine_auto
+2026-01-21 17:29:25,323 - INFO - [ITEM] Created: Filtration_piscine_auto (Switch) - Successfully created item
+2026-01-21 17:29:25,327 - INFO - [API] Created new item: Filtration_heuredebut
+2026-01-21 17:29:25,328 - INFO - [ITEM] Created: Filtration_heuredebut (String) - Successfully created item
+2026-01-21 17:29:25,332 - INFO - [API] Created new item: Filtration_heurefin
+2026-01-21 17:29:25,332 - INFO - [ITEM] Created: Filtration_heurefin (String) - Successfully created item
+2026-01-21 17:29:25,336 - INFO - [API] Created new item: AZ_OpMode
+2026-01-21 17:29:25,336 - INFO - [ITEM] Created: AZ_OpMode (Number) - Successfully created item
+2026-01-21 17:29:25,357 - INFO - [API] Updated existing item: Mode
+2026-01-21 17:29:25,358 - INFO - [ITEM] Updated: Mode (Number) - Successfully updated item
+2026-01-21 17:29:25,362 - INFO - [API] Created new item: Fanspeed
+2026-01-21 17:29:25,362 - INFO - [ITEM] Created: Fanspeed (Number) - Successfully created item
+2026-01-21 17:29:25,366 - INFO - [API] Created new item: AZ_ConfRegister
+2026-01-21 17:29:25,366 - INFO - [ITEM] Created: AZ_ConfRegister (Number) - Successfully created item
+2026-01-21 17:29:25,370 - INFO - [API] Created new item: QAdapt
+2026-01-21 17:29:25,370 - INFO - [ITEM] Created: QAdapt (Number) - Successfully created item
+2026-01-21 17:29:25,374 - INFO - [API] Created new item: EcoAdapt
+2026-01-21 17:29:25,374 - INFO - [ITEM] Created: EcoAdapt (Number) - Successfully created item
+2026-01-21 17:29:25,379 - INFO - [API] Created new item: Tempo_init_persist
+2026-01-21 17:29:25,379 - INFO - [ITEM] Created: Tempo_init_persist (Switch) - Successfully created item
+2026-01-21 17:29:25,384 - INFO - [API] Updated existing item: Programmation
+2026-01-21 17:29:25,384 - INFO - [ITEM] Updated: Programmation (Number) - Successfully updated item
+2026-01-21 17:29:25,388 - INFO - [API] Created new item: Zone_salon_outofschedule
+2026-01-21 17:29:25,388 - INFO - [ITEM] Created: Zone_salon_outofschedule (Switch) - Successfully created item
+2026-01-21 17:29:25,392 - INFO - [API] Created new item: Zone_bureau_outofschedule
+2026-01-21 17:29:25,392 - INFO - [ITEM] Created: Zone_bureau_outofschedule (Switch) - Successfully created item
+2026-01-21 17:29:25,396 - INFO - [API] Created new item: Zone_parents_outofschedule
+2026-01-21 17:29:25,396 - INFO - [ITEM] Created: Zone_parents_outofschedule (Switch) - Successfully created item
+2026-01-21 17:29:25,400 - INFO - [API] Created new item: Zone_ami_outofschedule
+2026-01-21 17:29:25,400 - INFO - [ITEM] Created: Zone_ami_outofschedule (Switch) - Successfully created item
+2026-01-21 17:29:25,404 - INFO - [API] Created new item: Zone_thomas_outofschedule
+2026-01-21 17:29:25,404 - INFO - [ITEM] Created: Zone_thomas_outofschedule (Switch) - Successfully created item
+2026-01-21 17:29:25,423 - INFO - [API] Created new item: Zone_filles_outofschedule
+2026-01-21 17:29:25,424 - INFO - [ITEM] Created: Zone_filles_outofschedule (Switch) - Successfully created item
+2026-01-21 17:29:25,428 - INFO - [API] Created new item: VMC_rapide
+2026-01-21 17:29:25,429 - INFO - [ITEM] Created: VMC_rapide (Switch) - Successfully created item
+2026-01-21 17:29:25,432 - INFO - [API] Created new item: VMC_auto
+2026-01-21 17:29:25,433 - INFO - [ITEM] Created: VMC_auto (Switch) - Successfully created item
+2026-01-21 17:29:25,436 - INFO - [API] Created new item: High_hum_sallebain
+2026-01-21 17:29:25,437 - INFO - [ITEM] Created: High_hum_sallebain (String) - Successfully created item
+2026-01-21 17:29:25,440 - INFO - [API] Created new item: High_hum_salledeau
+2026-01-21 17:29:25,440 - INFO - [ITEM] Created: High_hum_salledeau (String) - Successfully created item
+2026-01-21 17:29:25,443 - INFO - [API] Updated existing item: Filtration_piscine_auto
+2026-01-21 17:29:25,444 - INFO - [ITEM] Updated: Filtration_piscine_auto (Switch) - Successfully updated item
+2026-01-21 17:29:25,447 - INFO - [API] Created new item: Programmation_phase
+2026-01-21 17:29:25,448 - INFO - [ITEM] Created: Programmation_phase (String) - Successfully created item
+2026-01-21 17:29:25,452 - INFO - [API] Created new item: Temp_salon_setpoint_global
+2026-01-21 17:29:25,452 - INFO - [ITEM] Created: Temp_salon_setpoint_global (Number) - Successfully created item
+2026-01-21 17:29:25,455 - INFO - [API] Created new item: Temp_bureau_setpoint
+2026-01-21 17:29:25,455 - INFO - [ITEM] Created: Temp_bureau_setpoint (Number) - Successfully created item
+2026-01-21 17:29:25,459 - INFO - [API] Created new item: Temp_parents_setpoint
+2026-01-21 17:29:25,459 - INFO - [ITEM] Created: Temp_parents_setpoint (Number) - Successfully created item
+2026-01-21 17:29:25,462 - INFO - [API] Created new item: Temp_ami_setpoint
+2026-01-21 17:29:25,463 - INFO - [ITEM] Created: Temp_ami_setpoint (Number) - Successfully created item
+2026-01-21 17:29:25,466 - INFO - [API] Created new item: Temp_thomas_setpoint
+2026-01-21 17:29:25,467 - INFO - [ITEM] Created: Temp_thomas_setpoint (Number) - Successfully created item
+2026-01-21 17:29:25,470 - INFO - [API] Created new item: Temp_filles_setpoint
+2026-01-21 17:29:25,470 - INFO - [ITEM] Created: Temp_filles_setpoint (Number) - Successfully created item
+2026-01-21 17:29:25,474 - INFO - [API] Created new item: AZ_temp_reprise_tenths
+2026-01-21 17:29:25,474 - INFO - [ITEM] Created: AZ_temp_reprise_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,477 - INFO - [API] Created new item: Temp_reprise
+2026-01-21 17:29:25,477 - INFO - [ITEM] Created: Temp_reprise (Number) - Successfully created item
+2026-01-21 17:29:25,481 - INFO - [API] Created new item: AZ_temp_salon_tenths
+2026-01-21 17:29:25,481 - INFO - [ITEM] Created: AZ_temp_salon_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,484 - INFO - [API] Created new item: Temp_salon
+2026-01-21 17:29:25,484 - INFO - [ITEM] Created: Temp_salon (Number) - Successfully created item
+2026-01-21 17:29:25,487 - INFO - [API] Created new item: AZ_temp_bureau_tenths
+2026-01-21 17:29:25,487 - INFO - [ITEM] Created: AZ_temp_bureau_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,490 - INFO - [API] Created new item: Temp_bureau
+2026-01-21 17:29:25,490 - INFO - [ITEM] Created: Temp_bureau (Number) - Successfully created item
+2026-01-21 17:29:25,493 - INFO - [API] Created new item: AZ_temp_chparents_tenths
+2026-01-21 17:29:25,494 - INFO - [ITEM] Created: AZ_temp_chparents_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,497 - INFO - [API] Created new item: Temp_chparents
+2026-01-21 17:29:25,497 - INFO - [ITEM] Created: Temp_chparents (Number) - Successfully created item
+2026-01-21 17:29:25,500 - INFO - [API] Created new item: AZ_temp_chami_tenths
+2026-01-21 17:29:25,501 - INFO - [ITEM] Created: AZ_temp_chami_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,504 - INFO - [API] Created new item: Temp_chami
+2026-01-21 17:29:25,504 - INFO - [ITEM] Created: Temp_chami (Number) - Successfully created item
+2026-01-21 17:29:25,507 - INFO - [API] Created new item: AZ_temp_chthomas_tenths
+2026-01-21 17:29:25,507 - INFO - [ITEM] Created: AZ_temp_chthomas_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,510 - INFO - [API] Created new item: Temp_chthomas
+2026-01-21 17:29:25,511 - INFO - [ITEM] Created: Temp_chthomas (Number) - Successfully created item
+2026-01-21 17:29:25,513 - INFO - [API] Created new item: AZ_temp_chfilles_tenths
+2026-01-21 17:29:25,514 - INFO - [ITEM] Created: AZ_temp_chfilles_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,517 - INFO - [API] Created new item: Temp_chfilles
+2026-01-21 17:29:25,517 - INFO - [ITEM] Created: Temp_chfilles (Number) - Successfully created item
+2026-01-21 17:29:25,520 - INFO - [API] Created new item: AZ_salon_OpMode
+2026-01-21 17:29:25,520 - INFO - [ITEM] Created: AZ_salon_OpMode (Number) - Successfully created item
+2026-01-21 17:29:25,523 - INFO - [API] Created new item: Zone_salon_OnOff
+2026-01-21 17:29:25,523 - INFO - [ITEM] Created: Zone_salon_OnOff (Switch) - Successfully created item
+2026-01-21 17:29:25,527 - INFO - [API] Created new item: ChauffElec_salon_command
+2026-01-21 17:29:25,527 - INFO - [ITEM] Created: ChauffElec_salon_command (Number) - Successfully created item
+2026-01-21 17:29:25,531 - INFO - [API] Created new item: AZ_bureau_OpMode
+2026-01-21 17:29:25,532 - INFO - [ITEM] Created: AZ_bureau_OpMode (Number) - Successfully created item
+2026-01-21 17:29:25,535 - INFO - [API] Created new item: Zone_bureau_OnOff
+2026-01-21 17:29:25,536 - INFO - [ITEM] Created: Zone_bureau_OnOff (Switch) - Successfully created item
+2026-01-21 17:29:25,539 - INFO - [API] Created new item: AZ_parents_OpMode
+2026-01-21 17:29:25,540 - INFO - [ITEM] Created: AZ_parents_OpMode (Number) - Successfully created item
+2026-01-21 17:29:25,543 - INFO - [API] Created new item: Zone_parents_OnOff
+2026-01-21 17:29:25,543 - INFO - [ITEM] Created: Zone_parents_OnOff (Switch) - Successfully created item
+2026-01-21 17:29:25,546 - INFO - [API] Created new item: AZ_thomas_OpMode
+2026-01-21 17:29:25,546 - INFO - [ITEM] Created: AZ_thomas_OpMode (Number) - Successfully created item
+2026-01-21 17:29:25,549 - INFO - [API] Created new item: Zone_thomas_OnOff
+2026-01-21 17:29:25,550 - INFO - [ITEM] Created: Zone_thomas_OnOff (Switch) - Successfully created item
+2026-01-21 17:29:25,553 - INFO - [API] Created new item: AZ_filles_OpMode
+2026-01-21 17:29:25,553 - INFO - [ITEM] Created: AZ_filles_OpMode (Number) - Successfully created item
+2026-01-21 17:29:25,556 - INFO - [API] Created new item: Zone_filles_OnOff
+2026-01-21 17:29:25,556 - INFO - [ITEM] Created: Zone_filles_OnOff (Switch) - Successfully created item
+2026-01-21 17:29:25,559 - INFO - [API] Created new item: AZ_ami_OpMode
+2026-01-21 17:29:25,559 - INFO - [ITEM] Created: AZ_ami_OpMode (Number) - Successfully created item
+2026-01-21 17:29:25,562 - INFO - [API] Created new item: Zone_ami_OnOff
+2026-01-21 17:29:25,562 - INFO - [ITEM] Created: Zone_ami_OnOff (Switch) - Successfully created item
+2026-01-21 17:29:25,565 - INFO - [API] Created new item: ChauffElec_salon_auto
+2026-01-21 17:29:25,565 - INFO - [ITEM] Created: ChauffElec_salon_auto (Switch) - Successfully created item
+2026-01-21 17:29:25,569 - INFO - [API] Created new item: Temp_PAC_salon
+2026-01-21 17:29:25,569 - INFO - [ITEM] Created: Temp_PAC_salon (Number) - Successfully created item
+2026-01-21 17:29:25,572 - INFO - [API] Created new item: Temp_salon_setpoint
+2026-01-21 17:29:25,572 - INFO - [ITEM] Created: Temp_salon_setpoint (Number) - Successfully created item
+2026-01-21 17:29:25,575 - INFO - [API] Updated existing item: Temp_salon_setpoint_global
+2026-01-21 17:29:25,575 - INFO - [ITEM] Updated: Temp_salon_setpoint_global (Number) - Successfully updated item
+2026-01-21 17:29:25,578 - INFO - [API] Created new item: AZ_temp_setpoint_salon_tenths
+2026-01-21 17:29:25,579 - INFO - [ITEM] Created: AZ_temp_setpoint_salon_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,582 - INFO - [API] Updated existing item: Temp_salon_setpoint
+2026-01-21 17:29:25,582 - INFO - [ITEM] Updated: Temp_salon_setpoint (Number) - Successfully updated item
+2026-01-21 17:29:25,585 - INFO - [API] Created new item: AZ_temp_setpoint_bureau_tenths
+2026-01-21 17:29:25,585 - INFO - [ITEM] Created: AZ_temp_setpoint_bureau_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,588 - INFO - [API] Updated existing item: Temp_bureau_setpoint
+2026-01-21 17:29:25,588 - INFO - [ITEM] Updated: Temp_bureau_setpoint (Number) - Successfully updated item
+2026-01-21 17:29:25,590 - INFO - [API] Created new item: AZ_temp_setpoint_parents_tenths
+2026-01-21 17:29:25,591 - INFO - [ITEM] Created: AZ_temp_setpoint_parents_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,594 - INFO - [API] Updated existing item: Temp_parents_setpoint
+2026-01-21 17:29:25,594 - INFO - [ITEM] Updated: Temp_parents_setpoint (Number) - Successfully updated item
+2026-01-21 17:29:25,598 - INFO - [API] Created new item: AZ_temp_setpoint_ami_tenths
+2026-01-21 17:29:25,598 - INFO - [ITEM] Created: AZ_temp_setpoint_ami_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,601 - INFO - [API] Updated existing item: Temp_ami_setpoint
+2026-01-21 17:29:25,601 - INFO - [ITEM] Updated: Temp_ami_setpoint (Number) - Successfully updated item
+2026-01-21 17:29:25,604 - INFO - [API] Created new item: AZ_temp_setpoint_thomas_tenths
+2026-01-21 17:29:25,605 - INFO - [ITEM] Created: AZ_temp_setpoint_thomas_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,608 - INFO - [API] Updated existing item: Temp_thomas_setpoint
+2026-01-21 17:29:25,608 - INFO - [ITEM] Updated: Temp_thomas_setpoint (Number) - Successfully updated item
+2026-01-21 17:29:25,611 - INFO - [API] Created new item: AZ_temp_setpoint_filles_tenths
+2026-01-21 17:29:25,611 - INFO - [ITEM] Created: AZ_temp_setpoint_filles_tenths (Number) - Successfully created item
+2026-01-21 17:29:25,614 - INFO - [API] Updated existing item: Temp_filles_setpoint
+2026-01-21 17:29:25,615 - INFO - [ITEM] Updated: Temp_filles_setpoint (Number) - Successfully updated item
+2026-01-21 17:29:25,618 - INFO - [API] Created new item: AZ_salon_status_register
+2026-01-21 17:29:25,618 - INFO - [ITEM] Created: AZ_salon_status_register (Number) - Successfully created item
+2026-01-21 17:29:25,621 - INFO - [API] Created new item: Zone_salon_volet_status
+2026-01-21 17:29:25,621 - INFO - [ITEM] Created: Zone_salon_volet_status (String) - Successfully created item
+2026-01-21 17:29:25,624 - INFO - [API] Created new item: AZ_bureau_status_register
+2026-01-21 17:29:25,625 - INFO - [ITEM] Created: AZ_bureau_status_register (Number) - Successfully created item
+2026-01-21 17:29:25,627 - INFO - [API] Created new item: Zone_bureau_volet_status
+2026-01-21 17:29:25,628 - INFO - [ITEM] Created: Zone_bureau_volet_status (String) - Successfully created item
+2026-01-21 17:29:25,631 - INFO - [API] Created new item: AZ_parents_status_register
+2026-01-21 17:29:25,631 - INFO - [ITEM] Created: AZ_parents_status_register (Number) - Successfully created item
+2026-01-21 17:29:25,634 - INFO - [API] Created new item: Zone_parents_volet_status
+2026-01-21 17:29:25,634 - INFO - [ITEM] Created: Zone_parents_volet_status (String) - Successfully created item
+2026-01-21 17:29:25,637 - INFO - [API] Created new item: AZ_ami_status_register
+2026-01-21 17:29:25,637 - INFO - [ITEM] Created: AZ_ami_status_register (Number) - Successfully created item
+2026-01-21 17:29:25,640 - INFO - [API] Created new item: Zone_ami_volet_status
+2026-01-21 17:29:25,640 - INFO - [ITEM] Created: Zone_ami_volet_status (String) - Successfully created item
+2026-01-21 17:29:25,643 - INFO - [API] Created new item: AZ_thomas_status_register
+2026-01-21 17:29:25,644 - INFO - [ITEM] Created: AZ_thomas_status_register (Number) - Successfully created item
+2026-01-21 17:29:25,647 - INFO - [API] Created new item: Zone_thomas_volet_status
+2026-01-21 17:29:25,647 - INFO - [ITEM] Created: Zone_thomas_volet_status (String) - Successfully created item
+2026-01-21 17:29:25,650 - INFO - [API] Created new item: AZ_filles_status_register
+2026-01-21 17:29:25,650 - INFO - [ITEM] Created: AZ_filles_status_register (Number) - Successfully created item
+2026-01-21 17:29:25,653 - INFO - [API] Created new item: Zone_filles_volet_status
+2026-01-21 17:29:25,654 - INFO - [ITEM] Created: Zone_filles_volet_status (String) - Successfully created item
+2026-01-21 17:29:25,657 - INFO - [API] Created new item: VMC_auto_allowed
+2026-01-21 17:29:25,658 - INFO - [ITEM] Created: VMC_auto_allowed (Number) - Successfully created item
+2026-01-21 17:29:25,661 - INFO - [API] Updated existing item: VMC_rapide
+2026-01-21 17:29:25,661 - INFO - [ITEM] Updated: VMC_rapide (Switch) - Successfully updated item
+2026-01-21 17:29:25,665 - INFO - [API] Updated existing item: VMC_auto
+2026-01-21 17:29:25,665 - INFO - [ITEM] Updated: VMC_auto (Switch) - Successfully updated item
+2026-01-21 17:29:25,668 - INFO - [API] Created new item: Hygro_sallebain
+2026-01-21 17:29:25,669 - INFO - [ITEM] Created: Hygro_sallebain (Number) - Successfully created item
+2026-01-21 17:29:25,672 - INFO - [API] Created new item: Hygro_salledeau
+2026-01-21 17:29:25,672 - INFO - [ITEM] Created: Hygro_salledeau (Number) - Successfully created item
+2026-01-21 17:29:25,675 - INFO - [API] Created new item: Hygro_outside
+2026-01-21 17:29:25,675 - INFO - [ITEM] Created: Hygro_outside (Number) - Successfully created item
+2026-01-21 17:29:25,679 - INFO - [API] Created new item: Temp_sallebain
+2026-01-21 17:29:25,679 - INFO - [ITEM] Created: Temp_sallebain (Number) - Successfully created item
+2026-01-21 17:29:25,682 - INFO - [API] Created new item: Temp_salledeau
+2026-01-21 17:29:25,682 - INFO - [ITEM] Created: Temp_salledeau (Number) - Successfully created item
+2026-01-21 17:29:25,685 - INFO - [API] Created new item: Hygro_abs_sallebain
+2026-01-21 17:29:25,686 - INFO - [ITEM] Created: Hygro_abs_sallebain (String) - Successfully created item
+2026-01-21 17:29:25,689 - INFO - [API] Created new item: Hygro_abs_salledeau
+2026-01-21 17:29:25,689 - INFO - [ITEM] Created: Hygro_abs_salledeau (String) - Successfully created item
+2026-01-21 17:29:25,692 - INFO - [API] Updated existing item: High_hum_sallebain
+2026-01-21 17:29:25,693 - INFO - [ITEM] Updated: High_hum_sallebain (String) - Successfully updated item
+2026-01-21 17:29:25,696 - INFO - [API] Updated existing item: High_hum_salledeau
+2026-01-21 17:29:25,696 - INFO - [ITEM] Updated: High_hum_salledeau (String) - Successfully updated item
+2026-01-21 17:29:25,699 - INFO - [API] Created new item: Temp_outside
+2026-01-21 17:29:25,699 - INFO - [ITEM] Created: Temp_outside (Number) - Successfully created item
+2026-01-21 17:29:25,702 - INFO - [API] Created new item: Hygro_abs_outside
+2026-01-21 17:29:25,702 - INFO - [ITEM] Created: Hygro_abs_outside (String) - Successfully created item
+2026-01-21 17:29:25,705 - INFO - [API] Created new item: Temp_eau_piscine
+2026-01-21 17:29:25,705 - INFO - [ITEM] Created: Temp_eau_piscine (Number) - Successfully created item
+2026-01-21 17:29:25,708 - INFO - [API] Updated existing item: Filtration_heuredebut
+2026-01-21 17:29:25,708 - INFO - [ITEM] Updated: Filtration_heuredebut (String) - Successfully updated item
+2026-01-21 17:29:25,711 - INFO - [API] Updated existing item: Filtration_heurefin
+2026-01-21 17:29:25,711 - INFO - [ITEM] Updated: Filtration_heurefin (String) - Successfully updated item
+2026-01-21 17:29:25,715 - INFO - [API] Created new item: Filtration_heuredebut_joda
+2026-01-21 17:29:25,715 - INFO - [ITEM] Created: Filtration_heuredebut_joda (String) - Successfully created item
+2026-01-21 17:29:25,718 - INFO - [API] Created new item: Filtration_heurefin_joda
+2026-01-21 17:29:25,719 - INFO - [ITEM] Created: Filtration_heurefin_joda (String) - Successfully created item
+2026-01-21 17:29:25,722 - INFO - [API] Created new item: Filtration_piscine
+2026-01-21 17:29:25,723 - INFO - [ITEM] Created: Filtration_piscine (Switch) - Successfully created item
+2026-01-21 17:29:25,725 - INFO - [API] Created new item: Filtration_piscine_force
+2026-01-21 17:29:25,726 - INFO - [ITEM] Created: Filtration_piscine_force (Number) - Successfully created item
+2026-01-21 17:29:25,729 - INFO - [API] Updated existing item: Filtration_piscine_auto
+2026-01-21 17:29:25,729 - INFO - [ITEM] Updated: Filtration_piscine_auto (Switch) - Successfully updated item
+2026-01-21 17:29:25,732 - INFO - [API] Created new item: Filtration_etat_auto_avant_force
+2026-01-21 17:29:25,732 - INFO - [ITEM] Created: Filtration_etat_auto_avant_force (String) - Successfully created item
+2026-01-21 17:29:25,735 - INFO - [API] Created new item: Filtration_anti_gel
+2026-01-21 17:29:25,736 - INFO - [ITEM] Created: Filtration_anti_gel (Switch) - Successfully created item
+2026-01-21 17:29:25,739 - INFO - [API] Created new item: Temp_exterieur_piscine
+2026-01-21 17:29:25,739 - INFO - [ITEM] Created: Temp_exterieur_piscine (Number) - Successfully created item
+2026-01-21 17:29:25,742 - INFO - [API] Created new item: Inondation_garage_alarm
+2026-01-21 17:29:25,742 - INFO - [ITEM] Created: Inondation_garage_alarm (Switch) - Successfully created item
+2026-01-21 17:29:25,745 - INFO - [API] Created new item: Inondation_garage_intrusion
+2026-01-21 17:29:25,745 - INFO - [ITEM] Created: Inondation_garage_intrusion (Switch) - Successfully created item
+2026-01-21 17:29:25,748 - INFO - [API] Created new item: Inondation_cuisine_alarm
+2026-01-21 17:29:25,748 - INFO - [ITEM] Created: Inondation_cuisine_alarm (Switch) - Successfully created item
+2026-01-21 17:29:25,751 - INFO - [API] Created new item: Inondation_cuisine_intrusion
+2026-01-21 17:29:25,752 - INFO - [ITEM] Created: Inondation_cuisine_intrusion (Switch) - Successfully created item
+2026-01-21 17:29:25,754 - INFO - [API] Created new item: ACuisine_FGSD_Smoke
+2026-01-21 17:29:25,755 - INFO - [ITEM] Created: ACuisine_FGSD_Smoke (Switch) - Successfully created item
+2026-01-21 17:29:25,757 - INFO - [API] Created new item: ACuisine_FGSD_Heat
+2026-01-21 17:29:25,758 - INFO - [ITEM] Created: ACuisine_FGSD_Heat (Switch) - Successfully created item
+2026-01-21 17:29:25,761 - INFO - [API] Created new item: ACuisine_FGSD_Tamper
+2026-01-21 17:29:25,761 - INFO - [ITEM] Created: ACuisine_FGSD_Tamper (Switch) - Successfully created item
+2026-01-21 17:29:25,763 - INFO - [API] Created new item: ChParents_FGSD_Smoke
+2026-01-21 17:29:25,764 - INFO - [ITEM] Created: ChParents_FGSD_Smoke (Switch) - Successfully created item
+2026-01-21 17:29:25,766 - INFO - [API] Created new item: ChParents_FGSD_Heat
+2026-01-21 17:29:25,767 - INFO - [ITEM] Created: ChParents_FGSD_Heat (Switch) - Successfully created item
+2026-01-21 17:29:25,769 - INFO - [API] Created new item: ChParents_FGSD_Tamper
+2026-01-21 17:29:25,770 - INFO - [ITEM] Created: ChParents_FGSD_Tamper (Switch) - Successfully created item
+2026-01-21 17:29:25,772 - INFO - [API] Created new item: ChThomas_FGSD_Smoke
+2026-01-21 17:29:25,772 - INFO - [ITEM] Created: ChThomas_FGSD_Smoke (Switch) - Successfully created item
+2026-01-21 17:29:25,775 - INFO - [API] Created new item: ChThomas_FGSD_Heat
+2026-01-21 17:29:25,775 - INFO - [ITEM] Created: ChThomas_FGSD_Heat (Switch) - Successfully created item
+2026-01-21 17:29:25,778 - INFO - [API] Created new item: ChThomas_FGSD_Tamper
+2026-01-21 17:29:25,778 - INFO - [ITEM] Created: ChThomas_FGSD_Tamper (Switch) - Successfully created item
+2026-01-21 17:29:25,781 - INFO - [API] Created new item: ChFilles_FGSD_Smoke
+2026-01-21 17:29:25,781 - INFO - [ITEM] Created: ChFilles_FGSD_Smoke (Switch) - Successfully created item
+2026-01-21 17:29:25,784 - INFO - [API] Created new item: ChFilles_FGSD_Heat
+2026-01-21 17:29:25,784 - INFO - [ITEM] Created: ChFilles_FGSD_Heat (Switch) - Successfully created item
+2026-01-21 17:29:25,787 - INFO - [API] Created new item: ChFilles_FGSD_Tamper
+2026-01-21 17:29:25,787 - INFO - [ITEM] Created: ChFilles_FGSD_Tamper (Switch) - Successfully created item
+2026-01-21 17:29:25,791 - INFO - [API] Created new item: ChAmi_FGSD_Smoke
+2026-01-21 17:29:25,791 - INFO - [ITEM] Created: ChAmi_FGSD_Smoke (Switch) - Successfully created item
+2026-01-21 17:29:25,794 - INFO - [API] Created new item: ChAmi_FGSD_Heat
+2026-01-21 17:29:25,794 - INFO - [ITEM] Created: ChAmi_FGSD_Heat (Switch) - Successfully created item
+2026-01-21 17:29:25,797 - INFO - [API] Created new item: ChAmi_FGSD_Tamper
+2026-01-21 17:29:25,798 - INFO - [ITEM] Created: ChAmi_FGSD_Tamper (Switch) - Successfully created item
+2026-01-21 17:29:25,801 - INFO - [API] Created new item: FenetreDroite
+2026-01-21 17:29:25,801 - INFO - [ITEM] Created: FenetreDroite (Switch) - Successfully created item
+2026-01-21 17:29:25,804 - INFO - [API] Updated existing item: Zone_salon_OnOff
+2026-01-21 17:29:25,804 - INFO - [ITEM] Updated: Zone_salon_OnOff (Switch) - Successfully updated item
+2026-01-21 17:29:25,806 - INFO - [API] Created new item: Feu_auto
+2026-01-21 17:29:25,807 - INFO - [ITEM] Created: Feu_auto (Switch) - Successfully created item
+2026-01-21 17:29:25,809 - INFO - [API] Created new item: Feu_rouge
+2026-01-21 17:29:25,809 - INFO - [ITEM] Created: Feu_rouge (Switch) - Successfully created item
+2026-01-21 17:29:25,812 - INFO - [API] Created new item: Feu_vert
+2026-01-21 17:29:25,813 - INFO - [ITEM] Created: Feu_vert (Switch) - Successfully created item
+2026-01-21 17:29:25,816 - INFO - [API] Created new item: Feu_orange
+2026-01-21 17:29:25,816 - INFO - [ITEM] Created: Feu_orange (Switch) - Successfully created item
+2026-01-21 17:29:25,816 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 17:29:25,817 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 17:29:25,817 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 17:29:25,817 - INFO - 
+--- Installing Bindings ---
+2026-01-21 17:29:25,824 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 17:29:25,825 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 17:29:25,825 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 17:29:25,827 - INFO - 
+--- Creating 90 Rules ---
+2026-01-21 17:29:25,831 - INFO -   [API] Created new rule: home_daily_report_1
+2026-01-21 17:29:25,832 - INFO - [RULE] Created: home_daily_report_1 (daily_report) - Successfully created rule
+2026-01-21 17:29:25,835 - INFO -   [API] Created new rule: home_az_operation_mode_dispatch_2
+2026-01-21 17:29:25,835 - INFO - [RULE] Created: home_az_operation_mode_dispatch_2 (az_operation_mode_dispatch) - Successfully created rule
+2026-01-21 17:29:25,837 - INFO -   [API] Created new rule: home_az_mode_update_3
+2026-01-21 17:29:25,838 - INFO - [RULE] Created: home_az_mode_update_3 (az_mode_update) - Successfully created rule
+2026-01-21 17:29:25,840 - INFO -   [API] Created new rule: home_az_conf_register_dispatch_4
+2026-01-21 17:29:25,840 - INFO - [RULE] Created: home_az_conf_register_dispatch_4 (az_conf_register_dispatch) - Successfully created rule
+2026-01-21 17:29:25,842 - INFO -   [API] Created new rule: home_az_qadapt_update_5
+2026-01-21 17:29:25,842 - INFO - [RULE] Created: home_az_qadapt_update_5 (az_qadapt_update) - Successfully created rule
+2026-01-21 17:29:25,844 - INFO -   [API] Created new rule: home_Tempo_init_persistence_6
+2026-01-21 17:29:25,844 - INFO - [RULE] Created: home_Tempo_init_persistence_6 (Tempo init persistence) - Successfully created rule
+2026-01-21 17:29:25,846 - INFO -   [API] Created new rule: home_Programmation__default_7
+2026-01-21 17:29:25,847 - INFO - [RULE] Created: home_Programmation__default_7 (Programmation - default) - Successfully created rule
+2026-01-21 17:29:25,849 - INFO -   [API] Created new rule: home_Programmation_modifiee_8
+2026-01-21 17:29:25,849 - INFO - [RULE] Created: home_Programmation_modifiee_8 (Programmation modifiee) - Successfully created rule
+2026-01-21 17:29:25,851 - INFO -   [API] Created new rule: home_Semaine_de_travail__MONTUEFRI__6h30_9
+2026-01-21 17:29:25,851 - INFO - [RULE] Created: home_Semaine_de_travail__MONTUEFRI__6h30_9 (Semaine de travail - MON,TUE,FRI - 6h30) - Successfully created rule
+2026-01-21 17:29:25,853 - INFO -   [API] Created new rule: home_Semaine_de_travail__WEDTHUSATSUN__7h30_10
+2026-01-21 17:29:25,853 - INFO - [RULE] Created: home_Semaine_de_travail__WEDTHUSATSUN__7h30_10 (Semaine de travail - WED,THU,SAT,SUN - 7h30) - Successfully created rule
+2026-01-21 17:29:25,855 - INFO -   [API] Created new rule: home_Semaine_de_travail__MONTUEFRI__8h30_11
+2026-01-21 17:29:25,855 - INFO - [RULE] Created: home_Semaine_de_travail__MONTUEFRI__8h30_11 (Semaine de travail - MON,TUE,FRI - 8h30) - Successfully created rule
+2026-01-21 17:29:25,857 - INFO -   [API] Created new rule: home_Semaine_de_travail__MONTUEFRI__17h30_12
+2026-01-21 17:29:25,857 - INFO - [RULE] Created: home_Semaine_de_travail__MONTUEFRI__17h30_12 (Semaine de travail - MON,TUE,FRI - 17h30) - Successfully created rule
+2026-01-21 17:29:25,859 - INFO -   [API] Created new rule: home_Semaine_de_travail__WEDTHUSATSUN__19h_13
+2026-01-21 17:29:25,860 - INFO - [RULE] Created: home_Semaine_de_travail__WEDTHUSATSUN__19h_13 (Semaine de travail - WED,THU,SAT,SUN - 19h) - Successfully created rule
+2026-01-21 17:29:25,862 - INFO -   [API] Created new rule: home_Semaine_de_travail__WED__12h30_14
+2026-01-21 17:29:25,862 - INFO - [RULE] Created: home_Semaine_de_travail__WED__12h30_14 (Semaine de travail - WED - 12h30) - Successfully created rule
+2026-01-21 17:29:25,864 - INFO -   [API] Created new rule: home_Semaine_de_travail__EVERY_DAYS__22h30_15
+2026-01-21 17:29:25,864 - INFO - [RULE] Created: home_Semaine_de_travail__EVERY_DAYS__22h30_15 (Semaine de travail - EVERY DAYS - 22h30) - Successfully created rule
+2026-01-21 17:29:25,866 - INFO -   [API] Created new rule: home_Toujours_prsent__EVERY_DAYS__7h30_16
+2026-01-21 17:29:25,867 - INFO - [RULE] Created: home_Toujours_prsent__EVERY_DAYS__7h30_16 (Toujours présent - EVERY DAYS - 7h30) - Successfully created rule
+2026-01-21 17:29:25,869 - INFO -   [API] Created new rule: home_Toujours_prsent__EVERY_DAYS__8h30_17
+2026-01-21 17:29:25,869 - INFO - [RULE] Created: home_Toujours_prsent__EVERY_DAYS__8h30_17 (Toujours présent - EVERY DAYS - 8h30) - Successfully created rule
+2026-01-21 17:29:25,871 - INFO -   [API] Created new rule: home_Toujours_prsent__EVERY_DAYS__19h_18
+2026-01-21 17:29:25,871 - INFO - [RULE] Created: home_Toujours_prsent__EVERY_DAYS__19h_18 (Toujours présent - EVERY DAYS - 19h) - Successfully created rule
+2026-01-21 17:29:25,873 - INFO -   [API] Created new rule: home_Toujours_prsent__EVERY_DAYS__22h30_19
+2026-01-21 17:29:25,874 - INFO - [RULE] Created: home_Toujours_prsent__EVERY_DAYS__22h30_19 (Toujours présent - EVERY DAYS - 22h30) - Successfully created rule
+2026-01-21 17:29:25,877 - INFO -   [API] Created new rule: home_Absence_prolonge__EVERY_DAYS__6h30_20
+2026-01-21 17:29:25,877 - INFO - [RULE] Created: home_Absence_prolonge__EVERY_DAYS__6h30_20 (Absence prolongée - EVERY DAYS - 6h30) - Successfully created rule
+2026-01-21 17:29:25,879 - INFO -   [API] Created new rule: home_az_temp_reprise_display_21
+2026-01-21 17:29:25,880 - INFO - [RULE] Created: home_az_temp_reprise_display_21 (az_temp_reprise_display) - Successfully created rule
+2026-01-21 17:29:25,882 - INFO -   [API] Created new rule: home_az_temp_salon_display_22
+2026-01-21 17:29:25,882 - INFO - [RULE] Created: home_az_temp_salon_display_22 (az_temp_salon_display) - Successfully created rule
+2026-01-21 17:29:25,885 - INFO -   [API] Created new rule: home_az_temp_bureau_display_23
+2026-01-21 17:29:25,885 - INFO - [RULE] Created: home_az_temp_bureau_display_23 (az_temp_bureau_display) - Successfully created rule
+2026-01-21 17:29:25,887 - INFO -   [API] Created new rule: home_az_temp_chparents_display_24
+2026-01-21 17:29:25,888 - INFO - [RULE] Created: home_az_temp_chparents_display_24 (az_temp_chparents_display) - Successfully created rule
+2026-01-21 17:29:25,890 - INFO -   [API] Created new rule: home_az_temp_chami_display_25
+2026-01-21 17:29:25,890 - INFO - [RULE] Created: home_az_temp_chami_display_25 (az_temp_chami_display) - Successfully created rule
+2026-01-21 17:29:25,893 - INFO -   [API] Created new rule: home_az_temp_chthomas_display_26
+2026-01-21 17:29:25,893 - INFO - [RULE] Created: home_az_temp_chthomas_display_26 (az_temp_chthomas_display) - Successfully created rule
+2026-01-21 17:29:25,896 - INFO -   [API] Created new rule: home_az_temp_chfilles_display_27
+2026-01-21 17:29:25,896 - INFO - [RULE] Created: home_az_temp_chfilles_display_27 (az_temp_chfilles_display) - Successfully created rule
+2026-01-21 17:29:25,898 - INFO -   [API] Created new rule: home_az_salon_operation_mode_dispatch_28
+2026-01-21 17:29:25,899 - INFO - [RULE] Created: home_az_salon_operation_mode_dispatch_28 (az_salon_operation_mode_dispatch) - Successfully created rule
+2026-01-21 17:29:25,901 - INFO -   [API] Created new rule: home_az_salon_onoff_update_29
+2026-01-21 17:29:25,901 - INFO - [RULE] Created: home_az_salon_onoff_update_29 (az_salon_onoff_update) - Successfully created rule
+2026-01-21 17:29:25,903 - INFO -   [API] Created new rule: home_az_bureau_operation_mode_dispatch_30
+2026-01-21 17:29:25,903 - INFO - [RULE] Created: home_az_bureau_operation_mode_dispatch_30 (az_bureau_operation_mode_dispatch) - Successfully created rule
+2026-01-21 17:29:25,905 - INFO -   [API] Created new rule: home_az_bureau_onoff_update_31
+2026-01-21 17:29:25,905 - INFO - [RULE] Created: home_az_bureau_onoff_update_31 (az_bureau_onoff_update) - Successfully created rule
+2026-01-21 17:29:25,908 - INFO -   [API] Created new rule: home_az_parents_operation_mode_dispatch_32
+2026-01-21 17:29:25,908 - INFO - [RULE] Created: home_az_parents_operation_mode_dispatch_32 (az_parents_operation_mode_dispatch) - Successfully created rule
+2026-01-21 17:29:25,910 - INFO -   [API] Created new rule: home_az_parents_onoff_update_33
+2026-01-21 17:29:25,911 - INFO - [RULE] Created: home_az_parents_onoff_update_33 (az_parents_onoff_update) - Successfully created rule
+2026-01-21 17:29:25,913 - INFO -   [API] Created new rule: home_az_thomas_operation_mode_dispatch_34
+2026-01-21 17:29:25,914 - INFO - [RULE] Created: home_az_thomas_operation_mode_dispatch_34 (az_thomas_operation_mode_dispatch) - Successfully created rule
+2026-01-21 17:29:25,916 - INFO -   [API] Created new rule: home_az_thomas_onoff_update_35
+2026-01-21 17:29:25,916 - INFO - [RULE] Created: home_az_thomas_onoff_update_35 (az_thomas_onoff_update) - Successfully created rule
+2026-01-21 17:29:25,918 - INFO -   [API] Created new rule: home_az_filles_operation_mode_dispatch_36
+2026-01-21 17:29:25,918 - INFO - [RULE] Created: home_az_filles_operation_mode_dispatch_36 (az_filles_operation_mode_dispatch) - Successfully created rule
+2026-01-21 17:29:25,920 - INFO -   [API] Created new rule: home_az_filles_onoff_update_37
+2026-01-21 17:29:25,921 - INFO - [RULE] Created: home_az_filles_onoff_update_37 (az_filles_onoff_update) - Successfully created rule
+2026-01-21 17:29:25,923 - INFO -   [API] Created new rule: home_az_ami_operation_mode_dispatch_38
+2026-01-21 17:29:25,923 - INFO - [RULE] Created: home_az_ami_operation_mode_dispatch_38 (az_ami_operation_mode_dispatch) - Successfully created rule
+2026-01-21 17:29:25,925 - INFO -   [API] Created new rule: home_az_ami_onoff_update_39
+2026-01-21 17:29:25,926 - INFO - [RULE] Created: home_az_ami_onoff_update_39 (az_ami_onoff_update) - Successfully created rule
+2026-01-21 17:29:25,928 - INFO -   [API] Created new rule: home_chauffelec_mode_auto_40
+2026-01-21 17:29:25,928 - INFO - [RULE] Created: home_chauffelec_mode_auto_40 (chauffelec_mode_auto) - Successfully created rule
+2026-01-21 17:29:25,930 - INFO -   [API] Created new rule: home_temp_salon_setpoint_update_41
+2026-01-21 17:29:25,930 - INFO - [RULE] Created: home_temp_salon_setpoint_update_41 (temp_salon_setpoint_update) - Successfully created rule
+2026-01-21 17:29:25,932 - INFO -   [API] Created new rule: home_chauffelec_control_42
+2026-01-21 17:29:25,933 - INFO - [RULE] Created: home_chauffelec_control_42 (chauffelec_control) - Successfully created rule
+2026-01-21 17:29:25,935 - INFO -   [API] Created new rule: home_az_temp_setpoint_salon_display_43
+2026-01-21 17:29:25,935 - INFO - [RULE] Created: home_az_temp_setpoint_salon_display_43 (az_temp_setpoint_salon_display) - Successfully created rule
+2026-01-21 17:29:25,937 - INFO -   [API] Created new rule: home_az_temp_salon_setpoint_update_44
+2026-01-21 17:29:25,938 - INFO - [RULE] Created: home_az_temp_salon_setpoint_update_44 (az_temp_salon_setpoint_update) - Successfully created rule
+2026-01-21 17:29:25,940 - INFO -   [API] Created new rule: home_az_temp_setpoint_bureau_display_45
+2026-01-21 17:29:25,940 - INFO - [RULE] Created: home_az_temp_setpoint_bureau_display_45 (az_temp_setpoint_bureau_display) - Successfully created rule
+2026-01-21 17:29:25,942 - INFO -   [API] Created new rule: home_az_temp_bureau_setpoint_update_46
+2026-01-21 17:29:25,942 - INFO - [RULE] Created: home_az_temp_bureau_setpoint_update_46 (az_temp_bureau_setpoint_update) - Successfully created rule
+2026-01-21 17:29:25,944 - INFO -   [API] Created new rule: home_az_temp_setpoint_parents_display_47
+2026-01-21 17:29:25,945 - INFO - [RULE] Created: home_az_temp_setpoint_parents_display_47 (az_temp_setpoint_parents_display) - Successfully created rule
+2026-01-21 17:29:25,947 - INFO -   [API] Created new rule: home_az_temp_parents_setpoint_update_48
+2026-01-21 17:29:25,947 - INFO - [RULE] Created: home_az_temp_parents_setpoint_update_48 (az_temp_parents_setpoint_update) - Successfully created rule
+2026-01-21 17:29:25,949 - INFO -   [API] Created new rule: home_az_temp_setpoint_ami_display_49
+2026-01-21 17:29:25,949 - INFO - [RULE] Created: home_az_temp_setpoint_ami_display_49 (az_temp_setpoint_ami_display) - Successfully created rule
+2026-01-21 17:29:25,951 - INFO -   [API] Created new rule: home_az_temp_ami_setpoint_update_50
+2026-01-21 17:29:25,951 - INFO - [RULE] Created: home_az_temp_ami_setpoint_update_50 (az_temp_ami_setpoint_update) - Successfully created rule
+2026-01-21 17:29:25,953 - INFO -   [API] Created new rule: home_az_temp_setpoint_thomas_display_51
+2026-01-21 17:29:25,954 - INFO - [RULE] Created: home_az_temp_setpoint_thomas_display_51 (az_temp_setpoint_thomas_display) - Successfully created rule
+2026-01-21 17:29:25,956 - INFO -   [API] Created new rule: home_az_temp_thomas_setpoint_update_52
+2026-01-21 17:29:25,956 - INFO - [RULE] Created: home_az_temp_thomas_setpoint_update_52 (az_temp_thomas_setpoint_update) - Successfully created rule
+2026-01-21 17:29:25,958 - INFO -   [API] Created new rule: home_az_temp_setpoint_filles_display_53
+2026-01-21 17:29:25,958 - INFO - [RULE] Created: home_az_temp_setpoint_filles_display_53 (az_temp_setpoint_filles_display) - Successfully created rule
+2026-01-21 17:29:25,960 - INFO -   [API] Created new rule: home_az_temp_filles_setpoint_update_54
+2026-01-21 17:29:25,961 - INFO - [RULE] Created: home_az_temp_filles_setpoint_update_54 (az_temp_filles_setpoint_update) - Successfully created rule
+2026-01-21 17:29:25,963 - INFO -   [API] Created new rule: home_az_salon_status_register_dispatch_55
+2026-01-21 17:29:25,963 - INFO - [RULE] Created: home_az_salon_status_register_dispatch_55 (az_salon_status_register_dispatch) - Successfully created rule
+2026-01-21 17:29:25,965 - INFO -   [API] Created new rule: home_az_bureau_status_register_dispatch_56
+2026-01-21 17:29:25,966 - INFO - [RULE] Created: home_az_bureau_status_register_dispatch_56 (az_bureau_status_register_dispatch) - Successfully created rule
+2026-01-21 17:29:25,968 - INFO -   [API] Created new rule: home_az_parents_status_register_dispatch_57
+2026-01-21 17:29:25,969 - INFO - [RULE] Created: home_az_parents_status_register_dispatch_57 (az_parents_status_register_dispatch) - Successfully created rule
+2026-01-21 17:29:25,971 - INFO -   [API] Created new rule: home_az_ami_status_register_dispatch_58
+2026-01-21 17:29:25,971 - INFO - [RULE] Created: home_az_ami_status_register_dispatch_58 (az_ami_status_register_dispatch) - Successfully created rule
+2026-01-21 17:29:25,973 - INFO -   [API] Created new rule: home_az_thomas_status_register_dispatch_59
+2026-01-21 17:29:25,974 - INFO - [RULE] Created: home_az_thomas_status_register_dispatch_59 (az_thomas_status_register_dispatch) - Successfully created rule
+2026-01-21 17:29:25,976 - INFO -   [API] Created new rule: home_az_filles_status_register_dispatch_60
+2026-01-21 17:29:25,976 - INFO - [RULE] Created: home_az_filles_status_register_dispatch_60 (az_filles_status_register_dispatch) - Successfully created rule
+2026-01-21 17:29:25,978 - INFO -   [API] Created new rule: home_VMC_auto_autorise__EVERY_DAYS__7h_61
+2026-01-21 17:29:25,979 - INFO - [RULE] Created: home_VMC_auto_autorise__EVERY_DAYS__7h_61 (VMC auto autorise - EVERY DAYS - 7h) - Successfully created rule
+2026-01-21 17:29:25,981 - INFO -   [API] Created new rule: home_VMC_auto_defendu__EVERY_DAYS__minuit_62
+2026-01-21 17:29:25,981 - INFO - [RULE] Created: home_VMC_auto_defendu__EVERY_DAYS__minuit_62 (VMC auto defendu - EVERY DAYS - minuit) - Successfully created rule
+2026-01-21 17:29:25,983 - INFO -   [API] Created new rule: home_vmc_mode_auto_indoor_update_63
+2026-01-21 17:29:25,984 - INFO - [RULE] Created: home_vmc_mode_auto_indoor_update_63 (vmc_mode_auto_indoor_update) - Successfully created rule
+2026-01-21 17:29:25,986 - INFO -   [API] Created new rule: home_vmc_mode_auto_outdoor_update_64
+2026-01-21 17:29:25,986 - INFO - [RULE] Created: home_vmc_mode_auto_outdoor_update_64 (vmc_mode_auto_outdoor_update) - Successfully created rule
+2026-01-21 17:29:25,988 - INFO -   [API] Created new rule: home_piscine_create_daily_timers_65
+2026-01-21 17:29:25,989 - INFO - [RULE] Created: home_piscine_create_daily_timers_65 (piscine_create_daily_timers) - Successfully created rule
+2026-01-21 17:29:25,991 - INFO -   [API] Created new rule: home_piscine_init_on_start_66
+2026-01-21 17:29:25,992 - INFO - [RULE] Created: home_piscine_init_on_start_66 (piscine_init_on_start) - Successfully created rule
+2026-01-21 17:29:25,994 - INFO -   [API] Created new rule: home_piscine_auto_mode_changed_67
+2026-01-21 17:29:25,994 - INFO - [RULE] Created: home_piscine_auto_mode_changed_67 (piscine_auto_mode_changed) - Successfully created rule
+2026-01-21 17:29:25,997 - INFO -   [API] Created new rule: home_piscine_force_filtration_68
+2026-01-21 17:29:25,997 - INFO - [RULE] Created: home_piscine_force_filtration_68 (piscine_force_filtration) - Successfully created rule
+2026-01-21 17:29:25,999 - INFO -   [API] Created new rule: home_piscine_hors_gel_69
+2026-01-21 17:29:26,000 - INFO - [RULE] Created: home_piscine_hors_gel_69 (piscine_hors_gel) - Successfully created rule
+2026-01-21 17:29:26,003 - INFO -   [API] Created new rule: home_garage_alarme_inondation_70
+2026-01-21 17:29:26,004 - INFO - [RULE] Created: home_garage_alarme_inondation_70 (garage_alarme_inondation) - Successfully created rule
+2026-01-21 17:29:26,006 - INFO -   [API] Created new rule: home_garage_alarme_intrusion_71
+2026-01-21 17:29:26,006 - INFO - [RULE] Created: home_garage_alarme_intrusion_71 (garage_alarme_intrusion) - Successfully created rule
+2026-01-21 17:29:26,008 - INFO -   [API] Created new rule: home_cuisine_alarme_inondation_72
+2026-01-21 17:29:26,009 - INFO - [RULE] Created: home_cuisine_alarme_inondation_72 (cuisine_alarme_inondation) - Successfully created rule
+2026-01-21 17:29:26,011 - INFO -   [API] Created new rule: home_cuisine_alarme_intrusion_73
+2026-01-21 17:29:26,011 - INFO - [RULE] Created: home_cuisine_alarme_intrusion_73 (cuisine_alarme_intrusion) - Successfully created rule
+2026-01-21 17:29:26,013 - INFO -   [API] Created new rule: home_arrierecuisine_alarme_incendie_74
+2026-01-21 17:29:26,013 - INFO - [RULE] Created: home_arrierecuisine_alarme_incendie_74 (arriere-cuisine_alarme_incendie) - Successfully created rule
+2026-01-21 17:29:26,015 - INFO -   [API] Created new rule: home_arrierecuisine_alarme_chaleur_75
+2026-01-21 17:29:26,015 - INFO - [RULE] Created: home_arrierecuisine_alarme_chaleur_75 (arriere-cuisine_alarme_chaleur) - Successfully created rule
+2026-01-21 17:29:26,018 - INFO -   [API] Created new rule: home_arrierecuisine_alarme_intrusion_76
+2026-01-21 17:29:26,018 - INFO - [RULE] Created: home_arrierecuisine_alarme_intrusion_76 (arriere-cuisine_alarme_intrusion) - Successfully created rule
+2026-01-21 17:29:26,020 - INFO -   [API] Created new rule: home_ch_parents_alarme_incendie_77
+2026-01-21 17:29:26,021 - INFO - [RULE] Created: home_ch_parents_alarme_incendie_77 (ch_parents_alarme_incendie) - Successfully created rule
+2026-01-21 17:29:26,023 - INFO -   [API] Created new rule: home_ch_parents_alarme_chaleur_78
+2026-01-21 17:29:26,023 - INFO - [RULE] Created: home_ch_parents_alarme_chaleur_78 (ch_parents_alarme_chaleur) - Successfully created rule
+2026-01-21 17:29:26,025 - INFO -   [API] Created new rule: home_ch_parents_alarme_intrusion_79
+2026-01-21 17:29:26,026 - INFO - [RULE] Created: home_ch_parents_alarme_intrusion_79 (ch_parents_alarme_intrusion) - Successfully created rule
+2026-01-21 17:29:26,028 - INFO -   [API] Created new rule: home_ch_thomas_alarme_incendie_80
+2026-01-21 17:29:26,028 - INFO - [RULE] Created: home_ch_thomas_alarme_incendie_80 (ch_thomas_alarme_incendie) - Successfully created rule
+2026-01-21 17:29:26,031 - INFO -   [API] Created new rule: home_ch_thomas_alarme_chaleur_81
+2026-01-21 17:29:26,031 - INFO - [RULE] Created: home_ch_thomas_alarme_chaleur_81 (ch_thomas_alarme_chaleur) - Successfully created rule
+2026-01-21 17:29:26,033 - INFO -   [API] Created new rule: home_ch_thomas_alarme_intrusion_82
+2026-01-21 17:29:26,034 - INFO - [RULE] Created: home_ch_thomas_alarme_intrusion_82 (ch_thomas_alarme_intrusion) - Successfully created rule
+2026-01-21 17:29:26,036 - INFO -   [API] Created new rule: home_ch_filles_alarme_incendie_83
+2026-01-21 17:29:26,036 - INFO - [RULE] Created: home_ch_filles_alarme_incendie_83 (ch_filles_alarme_incendie) - Successfully created rule
+2026-01-21 17:29:26,038 - INFO -   [API] Created new rule: home_ch_filles_alarme_chaleur_84
+2026-01-21 17:29:26,038 - INFO - [RULE] Created: home_ch_filles_alarme_chaleur_84 (ch_filles_alarme_chaleur) - Successfully created rule
+2026-01-21 17:29:26,041 - INFO -   [API] Created new rule: home_ch_filles_alarme_intrusion_85
+2026-01-21 17:29:26,041 - INFO - [RULE] Created: home_ch_filles_alarme_intrusion_85 (ch_filles_alarme_intrusion) - Successfully created rule
+2026-01-21 17:29:26,043 - INFO -   [API] Created new rule: home_ch_ami_alarme_incendie_86
+2026-01-21 17:29:26,044 - INFO - [RULE] Created: home_ch_ami_alarme_incendie_86 (ch_ami_alarme_incendie) - Successfully created rule
+2026-01-21 17:29:26,046 - INFO -   [API] Created new rule: home_ch_ami_alarme_chaleur_87
+2026-01-21 17:29:26,046 - INFO - [RULE] Created: home_ch_ami_alarme_chaleur_87 (ch_ami_alarme_chaleur) - Successfully created rule
+2026-01-21 17:29:26,048 - INFO -   [API] Created new rule: home_ch_ami_alarme_intrusion_88
+2026-01-21 17:29:26,049 - INFO - [RULE] Created: home_ch_ami_alarme_intrusion_88 (ch_ami_alarme_intrusion) - Successfully created rule
+2026-01-21 17:29:26,051 - INFO -   [API] Created new rule: home_salon_fenetre_droite_ouverture_89
+2026-01-21 17:29:26,051 - INFO - [RULE] Created: home_salon_fenetre_droite_ouverture_89 (salon_fenetre_droite_ouverture) - Successfully created rule
+2026-01-21 17:29:26,053 - INFO -   [API] Created new rule: home_feu_auto_90
+2026-01-21 17:29:26,053 - INFO - [RULE] Created: home_feu_auto_90 (feu_auto) - Successfully created rule
+2026-01-21 17:29:26,053 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 17:29:26,053 - INFO - Execution completed at 2026-01-21 17:29:26.053831
+2026-01-21 17:29:26,053 - INFO - Total duration: 30.80 seconds
+2026-01-21 17:29:26,054 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 17:29:26,054 - INFO - Items Created: 118
+2026-01-21 17:29:26,054 - INFO - Items Updated: 18
+2026-01-21 17:29:26,054 - INFO - Rules Created: 90
+2026-01-21 17:29:26,054 - INFO - Rules Skipped: 0
+2026-01-21 17:29:26,054 - INFO - Bindings Installed: 1
+2026-01-21 17:29:26,054 - INFO - Bindings Failed: 0
+2026-01-21 17:29:26,054 - INFO - Bindings Not Installable: 0
+2026-01-21 17:29:26,054 - INFO - Errors: 1
+2026-01-21 17:29:26,054 - INFO - Success Rate: 99.56%
+2026-01-21 17:29:26,054 - INFO - 
+All logs saved to: shared_data/20260121_172855_gemini_openhab-myhome-master
+2026-01-21 17:29:26,054 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_172855_gemini_openhab-myhome-master/complete.txt

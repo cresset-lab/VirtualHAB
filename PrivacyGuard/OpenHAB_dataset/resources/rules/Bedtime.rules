@@ -1,0 +1,54 @@
+rule "Deane Bedtime On"
+when
+	Time cron "0 40 18 ? * SUN,MON,TUE,WED,THU,FRI,SAT *"
+then
+	logWarn("Bigboxer23", "Deane Bedtime On " + now.getDayOfWeek + " " + VacationMode.state)
+	if (VacationMode.state != ON)
+	{
+		SmartDeaneBedroom.sendCommand(ON)
+	}
+end
+
+rule "Nat Bedtime On"
+when
+	Time cron "0 15 19 ? * SUN,MON,TUE,WED,THU,FRI,SAT *"
+then
+	logWarn("Bigboxer23", "Nat Bedtime On " + VacationMode.state)
+	if (VacationMode.state != ON)
+	{
+		SmartNatalieBedroom.sendCommand(ON)
+	}
+end
+
+rule "Bedtime Off"
+when
+	Channel 'astro:sun:local:rise#event' triggered START or
+	Item Bedtime received command OFF
+then
+	logWarn("Bigboxer23", "Bedtime Off " + now.getDayOfWeek)
+	NatatalieLamp.sendCommand(0)
+	DeanesAccent.sendCommand(0)
+	NataliesAccent.sendCommand(0)
+	DeaneLamp.sendCommand(0)
+end
+
+
+rule "Nat Reading Light Off"
+when
+	Time cron "0 30 21 ? * SUN,MON,TUE,WED,THU,FRI,SAT *"
+then
+	logWarn("Bigboxer23", "Nat Reading Lamp off " + VacationMode.state)
+	if (VacationMode.state != ON)
+	{
+		NatalieReadingLamp.sendCommand(0)
+	}
+end
+
+
+rule "Alexa Off"
+when
+	Time cron "0 00 21 ? * SUN,MON,TUE,WED,THU,FRI,SAT *"
+then
+        NatalieDot.sendCommand(PAUSE)
+
+end

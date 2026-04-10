@@ -1,0 +1,11 @@
+rule "PowerLogging"
+when
+    Item power_grid received update
+then
+    val String GasString = power_grid.state.toString
+    val DateTime datetime= now()
+    val String date = datetime.toLocalDate()
+    val String time = datetime.toLocalTime()
+    val String logString = String::format("Grid Power, %s, %s, %s",date,time,GasString)
+    logInfo(" Grid Power",logString)
+end

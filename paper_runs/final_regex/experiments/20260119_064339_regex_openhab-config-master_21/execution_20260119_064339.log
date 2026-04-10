@@ -1,0 +1,167 @@
+2026-01-19 06:43:39,169 - INFO - Execution started at 2026-01-19 06:43:39.169119
+2026-01-19 06:43:39,169 - INFO - Output directory: shared_data/20260119_064339_regex_openhab-config-master_21
+2026-01-19 06:43:39,169 - INFO - Output directory: shared_data/20260119_064339_regex_openhab-config-master_21
+2026-01-19 06:43:39,169 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:43:39,169 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:43:39,172 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:43:42,175 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:43:45,222 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:43:48,296 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:43:51,346 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:43:51,346 - INFO - Fetched - 20 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:43:51,346 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:43:51,347 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:43:51,347 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:43:51,347 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:43:51,357 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:43:51,357 - INFO - [WARN] No filter specified. Deleting all 6 rules.
+2026-01-19 06:43:51,366 - INFO -   [DELETED] Rule: home_presence_Leave_home_rule_1
+2026-01-19 06:43:51,374 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:43:51,380 - INFO -   [DELETED] Rule: alarmclock_wakeup_wights_3
+2026-01-19 06:43:51,385 - INFO -   [DELETED] Rule: weather_Current_weather_conditiontemperature_combo_2
+2026-01-19 06:43:51,390 - INFO -   [DELETED] Rule: weather_Weather_Condition_Icons_1
+2026-01-19 06:43:51,394 - INFO -   [DELETED] Rule: alarmclock_cancel_wakeup_lights_4
+2026-01-19 06:43:51,394 - INFO - Deleted 5 rules, failed 1.
+2026-01-19 06:43:51,396 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:43:51,396 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:43:51,401 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:43:51,402 - INFO - [WARN] No filter specified. Deleting all 20 items.
+2026-01-19 06:43:51,407 - INFO -   [DELETED] Item: Bedroom_DeskLamp_ColorChooser
+2026-01-19 06:43:51,412 - INFO -   [DELETED] Item: triggeringItem
+2026-01-19 06:43:51,415 - INFO -   [DELETED] Item: Bedroom_SceneRelax
+2026-01-19 06:43:51,419 - INFO -   [DELETED] Item: SpotifyDevices
+2026-01-19 06:43:51,422 - INFO -   [DELETED] Item: WakeUpLights
+2026-01-19 06:43:51,427 - INFO -   [DELETED] Item: BedroomLightsWhiteTemperature
+2026-01-19 06:43:51,431 - INFO -   [DELETED] Item: SpotifyPlaylists
+2026-01-19 06:43:51,435 - INFO -   [DELETED] Item: Bedroom_SceneSexytime
+2026-01-19 06:43:51,439 - INFO -   [DELETED] Item: SvatoPresence
+2026-01-19 06:43:51,442 - INFO -   [DELETED] Item: DaylightEnd
+2026-01-19 06:43:51,445 - INFO -   [DELETED] Item: BedroomLightsBrightness
+2026-01-19 06:43:51,450 - INFO -   [DELETED] Item: Bedroom_NightstandLamp_WhiteTemperature
+2026-01-19 06:43:51,455 - INFO -   [DELETED] Item: Bedroom_SceneFocus
+2026-01-19 06:43:51,458 - INFO -   [DELETED] Item: SpotifyTrackPlay
+2026-01-19 06:43:51,462 - INFO -   [DELETED] Item: Bedroom_NightstandLamp_Brightness
+2026-01-19 06:43:51,465 - INFO -   [DELETED] Item: SpotifyRaspotifyShuffle
+2026-01-19 06:43:51,469 - INFO -   [DELETED] Item: SpotifyTrackPlayer
+2026-01-19 06:43:51,474 - INFO -   [DELETED] Item: CallState
+2026-01-19 06:43:51,477 - INFO -   [DELETED] Item: WeatherCurrentOutdoorTemperature
+2026-01-19 06:43:51,481 - INFO -   [DELETED] Item: BedroomLights
+2026-01-19 06:43:51,481 - INFO - Deleted 20 items, failed 0.
+2026-01-19 06:43:51,481 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:43:51,487 - INFO - 
+--- Creating 29 Items ---
+2026-01-19 06:43:51,513 - INFO - [API] Created new item: SWITCH_ALARM_SYSTEM
+2026-01-19 06:43:51,515 - INFO - [ITEM] Created: SWITCH_ALARM_SYSTEM (Number) - Successfully created item
+2026-01-19 06:43:51,520 - INFO - [API] Created new item: HUE_LAMP_FLD
+2026-01-19 06:43:51,523 - INFO - [ITEM] Created: HUE_LAMP_FLD (Number) - Successfully created item
+2026-01-19 06:43:51,527 - INFO - [API] Created new item: OSRAM_KUECHE_STRIP
+2026-01-19 06:43:51,528 - INFO - [ITEM] Created: OSRAM_KUECHE_STRIP (Number) - Successfully created item
+2026-01-19 06:43:51,533 - INFO - [API] Created new item: HUE_MODE_SZ
+2026-01-19 06:43:51,534 - INFO - [ITEM] Created: HUE_MODE_SZ (String) - Successfully created item
+2026-01-19 06:43:51,538 - INFO - [API] Created new item: SWITCH_APLTV
+2026-01-19 06:43:51,542 - INFO - [ITEM] Created: SWITCH_APLTV (Switch) - Successfully created item
+2026-01-19 06:43:51,555 - INFO - [API] Created new item: HUE_LAMP_EZD_CT
+2026-01-19 06:43:51,557 - INFO - [ITEM] Created: HUE_LAMP_EZD_CT (Switch) - Successfully created item
+2026-01-19 06:43:51,562 - INFO - [API] Created new item: HUE_MODE_KU
+2026-01-19 06:43:51,563 - INFO - [ITEM] Created: HUE_MODE_KU (String) - Successfully created item
+2026-01-19 06:43:51,567 - INFO - [API] Created new item: HUE_LAMP_EZD
+2026-01-19 06:43:51,568 - INFO - [ITEM] Created: HUE_LAMP_EZD (Switch) - Successfully created item
+2026-01-19 06:43:51,572 - INFO - [API] Created new item: SWITCH_LGTV
+2026-01-19 06:43:51,573 - INFO - [ITEM] Created: SWITCH_LGTV (Switch) - Successfully created item
+2026-01-19 06:43:51,578 - INFO - [API] Created new item: HUE_MODE_WZ_CT
+2026-01-19 06:43:51,579 - INFO - [ITEM] Created: HUE_MODE_WZ_CT (String) - Successfully created item
+2026-01-19 06:43:51,583 - INFO - [API] Created new item: HUE_MODE_ALL
+2026-01-19 06:43:51,587 - INFO - [ITEM] Created: HUE_MODE_ALL (String) - Successfully created item
+2026-01-19 06:43:51,592 - INFO - [API] Created new item: Hue_Motion_Kueche
+2026-01-19 06:43:51,593 - INFO - [ITEM] Created: Hue_Motion_Kueche (Switch) - Successfully created item
+2026-01-19 06:43:51,598 - INFO - [API] Created new item: HUE_MODE_WZ
+2026-01-19 06:43:51,600 - INFO - [ITEM] Created: HUE_MODE_WZ (String) - Successfully created item
+2026-01-19 06:43:51,605 - INFO - [API] Created new item: HUE_LAMP_WZW
+2026-01-19 06:43:51,606 - INFO - [ITEM] Created: HUE_LAMP_WZW (Dimmer) - Successfully created item
+2026-01-19 06:43:51,610 - INFO - [API] Created new item: HUE_LAMP_WZD
+2026-01-19 06:43:51,611 - INFO - [ITEM] Created: HUE_LAMP_WZD (Dimmer) - Successfully created item
+2026-01-19 06:43:51,614 - INFO - [API] Created new item: HARMONY_APLTV
+2026-01-19 06:43:51,619 - INFO - [ITEM] Created: HARMONY_APLTV (Switch) - Successfully created item
+2026-01-19 06:43:51,624 - INFO - [API] Created new item: HARMONY_HKAVR
+2026-01-19 06:43:51,625 - INFO - [ITEM] Created: HARMONY_HKAVR (Switch) - Successfully created item
+2026-01-19 06:43:51,627 - INFO - [API] Created new item: HUE_LAMP_SZD
+2026-01-19 06:43:51,627 - INFO - [ITEM] Created: HUE_LAMP_SZD (Switch) - Successfully created item
+2026-01-19 06:43:51,631 - INFO - [API] Created new item: OSRAM_WOHNWAND
+2026-01-19 06:43:51,631 - INFO - [ITEM] Created: OSRAM_WOHNWAND (Switch) - Successfully created item
+2026-01-19 06:43:51,636 - INFO - [API] Created new item: SW_SETTINGS_FERNSEHEN
+2026-01-19 06:43:51,637 - INFO - [ITEM] Created: SW_SETTINGS_FERNSEHEN (Number) - Successfully created item
+2026-01-19 06:43:51,641 - INFO - [API] Created new item: HARMONY_LGTV
+2026-01-19 06:43:51,643 - INFO - [ITEM] Created: HARMONY_LGTV (Switch) - Successfully created item
+2026-01-19 06:43:51,646 - INFO - [API] Created new item: HUE_LAMP_KUK
+2026-01-19 06:43:51,647 - INFO - [ITEM] Created: HUE_LAMP_KUK (Switch) - Successfully created item
+2026-01-19 06:43:51,650 - INFO - [API] Created new item: HUE_LAMP_SZL
+2026-01-19 06:43:51,651 - INFO - [ITEM] Created: HUE_LAMP_SZL (Switch) - Successfully created item
+2026-01-19 06:43:51,654 - INFO - [API] Created new item: Hue_Motion_Flur
+2026-01-19 06:43:51,655 - INFO - [ITEM] Created: Hue_Motion_Flur (Switch) - Successfully created item
+2026-01-19 06:43:51,659 - INFO - [API] Created new item: HUE_LAMP_WZD_CT
+2026-01-19 06:43:51,661 - INFO - [ITEM] Created: HUE_LAMP_WZD_CT (Dimmer) - Successfully created item
+2026-01-19 06:43:51,663 - INFO - [API] Created new item: SWITCH_HKAVR
+2026-01-19 06:43:51,664 - INFO - [ITEM] Created: SWITCH_HKAVR (Switch) - Successfully created item
+2026-01-19 06:43:51,669 - INFO - [API] Created new item: HUE_LAMP_WZW_CT
+2026-01-19 06:43:51,670 - INFO - [ITEM] Created: HUE_LAMP_WZW_CT (Dimmer) - Successfully created item
+2026-01-19 06:43:51,673 - INFO - [API] Created new item: Hue_Remote_SZ
+2026-01-19 06:43:51,674 - INFO - [ITEM] Created: Hue_Remote_SZ (Number) - Successfully created item
+2026-01-19 06:43:51,677 - INFO - [API] Created new item: Hue_Remote_Flur
+2026-01-19 06:43:51,678 - INFO - [ITEM] Created: Hue_Remote_Flur (Number) - Successfully created item
+2026-01-19 06:43:51,678 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:43:51,680 - INFO - No bindings found in rules dataset
+2026-01-19 06:43:51,681 - INFO - 
+--- Creating 14 Rules ---
+2026-01-19 06:43:51,688 - INFO -   [API] Created new rule: alarm-system_SWITCH_ALARM_SYSTEM_1
+2026-01-19 06:43:51,688 - INFO - [RULE] Created: alarm-system_SWITCH_ALARM_SYSTEM_1 (SWITCH_ALARM_SYSTEM) - Successfully created rule
+2026-01-19 06:43:51,694 - INFO -   [API] Created new rule: motion_Hue_Motion_Flur_1
+2026-01-19 06:43:51,699 - INFO - [RULE] Created: motion_Hue_Motion_Flur_1 (Hue_Motion_Flur) - Successfully created rule
+2026-01-19 06:43:51,703 - INFO -   [API] Created new rule: motion_Hue_Motion_Kueche_2
+2026-01-19 06:43:51,704 - INFO - [RULE] Created: motion_Hue_Motion_Kueche_2 (Hue_Motion_Kueche) - Successfully created rule
+2026-01-19 06:43:51,708 - INFO -   [API] Created new rule: remote_Hue_Remote_Flur_1
+2026-01-19 06:43:51,709 - INFO - [RULE] Created: remote_Hue_Remote_Flur_1 (Hue Remote Flur) - Successfully created rule
+2026-01-19 06:43:51,714 - INFO -   [API] Created new rule: remote_Hue_Remote_Schlafzimmer_2
+2026-01-19 06:43:51,716 - INFO - [RULE] Created: remote_Hue_Remote_Schlafzimmer_2 (Hue Remote Schlafzimmer) - Successfully created rule
+2026-01-19 06:43:51,719 - INFO -   [API] Created new rule: media_Power_TV_onoff_1
+2026-01-19 06:43:51,720 - INFO - [RULE] Created: media_Power_TV_onoff_1 (Power TV on/off) - Successfully created rule
+2026-01-19 06:43:51,724 - INFO -   [API] Created new rule: media_Power_AVR_onoff_2
+2026-01-19 06:43:51,724 - INFO - [RULE] Created: media_Power_AVR_onoff_2 (Power AVR on/off) - Successfully created rule
+2026-01-19 06:43:51,728 - INFO -   [API] Created new rule: media_Play_on_Apple_TV_3
+2026-01-19 06:43:51,728 - INFO - [RULE] Created: media_Play_on_Apple_TV_3 (Play on Apple TV) - Successfully created rule
+2026-01-19 06:43:51,731 - INFO -   [API] Created new rule: light_All_lights_1
+2026-01-19 06:43:51,733 - INFO - [RULE] Created: light_All_lights_1 (All lights) - Successfully created rule
+2026-01-19 06:43:51,737 - INFO -   [API] Created new rule: light_Schlafzimmerlicht_2
+2026-01-19 06:43:51,737 - INFO - [RULE] Created: light_Schlafzimmerlicht_2 (Schlafzimmerlicht) - Successfully created rule
+2026-01-19 06:43:51,742 - INFO -   [API] Created new rule: light_Wohnzimmerlicht_3
+2026-01-19 06:43:51,744 - INFO - [RULE] Created: light_Wohnzimmerlicht_3 (Wohnzimmerlicht) - Successfully created rule
+2026-01-19 06:43:51,750 - INFO -   [API] Created new rule: light_Kchenlicht_4
+2026-01-19 06:43:51,752 - INFO - [RULE] Created: light_Kchenlicht_4 (Küchenlicht) - Successfully created rule
+2026-01-19 06:43:51,756 - INFO -   [API] Created new rule: light_Wohnzimmerlicht_CT_5
+2026-01-19 06:43:51,756 - INFO - [RULE] Created: light_Wohnzimmerlicht_CT_5 (Wohnzimmerlicht CT) - Successfully created rule
+2026-01-19 06:43:51,763 - INFO -   [API] Created new rule: settings_Fernsehen_an_1
+2026-01-19 06:43:51,764 - INFO - [RULE] Created: settings_Fernsehen_an_1 (Fernsehen an) - Successfully created rule
+2026-01-19 06:43:51,766 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:43:51,766 - INFO - Execution completed at 2026-01-19 06:43:51.766182
+2026-01-19 06:43:51,766 - INFO - Total duration: 12.60 seconds
+2026-01-19 06:43:51,767 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:43:51,767 - INFO - Items Created: 29
+2026-01-19 06:43:51,767 - INFO - Items Updated: 0
+2026-01-19 06:43:51,767 - INFO - Rules Created: 14
+2026-01-19 06:43:51,767 - INFO - Rules Skipped: 0
+2026-01-19 06:43:51,767 - INFO - Bindings Installed: 0
+2026-01-19 06:43:51,767 - INFO - Bindings Failed: 0
+2026-01-19 06:43:51,767 - INFO - Bindings Not Installable: 0
+2026-01-19 06:43:51,767 - INFO - Errors: 1
+2026-01-19 06:43:51,767 - INFO - Success Rate: 97.67%
+2026-01-19 06:43:51,767 - INFO - 
+All logs saved to: shared_data/20260119_064339_regex_openhab-config-master_21
+2026-01-19 06:43:51,768 - INFO - Created completion marker: shared_data/20260119_064339_regex_openhab-config-master_21/complete.txt

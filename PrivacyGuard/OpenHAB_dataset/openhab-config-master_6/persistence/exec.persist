@@ -1,0 +1,14 @@
+Strategies {
+	default = everyChange
+}
+
+Items {
+	// Note: the given Alias is formatted by String.format method. Please refer
+	// to java.util.Formatter for detailed information. The first parameter is
+	// the State value, second parameter is the current Date.
+
+	Solar* -> "echo \"%2$tY-%2$tm-%2$td %2$tT : %1$s BLA\""
+	* -> "echo \"%2$tY-%2$tm-%2$td %2$tT : %1$s\" > /dev/pts/4"
+	Weather* -> "echo \"BLA BLA BLA\""
+	Weather* -> "echo \"BLA BLA BLA TEST\" > /dev/pts/4"
+}

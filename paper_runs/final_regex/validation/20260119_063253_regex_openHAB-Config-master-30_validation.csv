@@ -1,0 +1,26 @@
+SUMMARY
+App Name,openHAB-Config-master-30
+Experiment Mode,regex
+Execution Folder,20260119_063253_regex_openHAB-Config-master-30
+Total Expected,3
+Total Created,3
+Correctly Created,0
+Misconfigured,3
+Missing,0
+Extra,0
+Accuracy (%),0.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+esp_dht22_h,Number,Switch,Type mismatch
+esp_dht22_t,Number,Switch,Type mismatch
+esp_dht22,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

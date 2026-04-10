@@ -1,0 +1,30 @@
+SUMMARY
+App Name,weatherstation
+Experiment Mode,gemini
+Execution Folder,20260121_091048_gemini_weatherstation
+Total Expected,7
+Total Created,7
+Correctly Created,7
+Misconfigured,0
+Missing,0
+Extra,0
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+TF_Barometer,Number,Pressure [%.1f mBar]
+TF_Humdity,Number,Humidity [%.1f %%]
+TF_Button0,Switch,Button0
+TF_Barometer_Temperature,Number,Temperature [%.1f °C]
+TF_LCD,String,LCD
+TF_LCDBacklight,Switch,LCDBacklight
+TF_AmbientLight,Number,Luminance [%.1f Lux]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

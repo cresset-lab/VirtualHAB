@@ -1,0 +1,24 @@
+val aName = "Smart Upstairs Bathroom"
+rule "Smart Upstairs Bathroom"
+when
+	Item SmartUpstairsBathroom received command
+then
+		var Number aCommand = receivedCommand;
+		if (aCommand == ON)
+        {
+            aCommand = 100
+        } else if (aCommand == OFF || aCommand == 0)
+        {
+            aCommand = 0;
+            UpstairsBathroomFan.sendCommand(OFF)
+            UpstairsBathroomTub.sendCommand(aCommand)
+            LaundryRoom.sendCommand(aCommand)
+        }
+        UpstairsBathroomLight.sendCommand(aCommand)
+        if (now.getHourOfDay >= 7 && now.getHourOfDay < 19)
+        {
+            LaundryRoom.sendCommand(aCommand)
+        }
+        logWarn("Bigboxer23", aName + ": " + aCommand)
+
+end

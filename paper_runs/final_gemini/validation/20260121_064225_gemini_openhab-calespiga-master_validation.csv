@@ -1,0 +1,100 @@
+SUMMARY
+App Name,openhab-calespiga-master
+Experiment Mode,gemini
+Execution Folder,20260121_064225_gemini_openhab-calespiga-master
+Total Expected,72
+Total Created,76
+Correctly Created,67
+Misconfigured,4
+Missing,1
+Extra,5
+Accuracy (%),93.06
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+DestinationDeviceApplied,String,Monitor de dispositiu canviat
+VentiladorBateriesManual,Switch,Ventilador bat. manual
+NotUsedPower,Number,Potència extra
+AvailablePowerProcessStatus,String,Estat del processat
+CotxeEncesa_Control,Switch,Encesa del cotxe
+Cotxe_RequiredPower,Number:Power,Potencia que serà usada pel Cotxe
+Cotxe_Potencia_UserDisplay,Number:Power,Consum (W)
+Cotxe_Energia_Ahir,Number:Power,Sensor energia (Wh)
+DestinationDevices,String,Dispositius per enviar la potència disponible
+SunnyBoy_Pot_Actual,Number,Pot. disponible [%d W]
+Calentador_UsedPower,Number:Power,Potencia sobrant disponible pel calentador
+Cotxe_Potencia_Sensor,Number:Power,Sensor consum (W)
+Cotxe_Sensor_Lectura,String,[%s]
+Encesa_Bomba_Auto_Mati,Switch,Encesa auto bomba reg matí
+SunnyBoy_Pot_Actual_Linea1,Number,Pot. linea 1 [%d W]
+Calentador_ApplyChange,String,Dispara el càlcul de potència
+Durada_Encesa_Auto_Tarda,Number,Durada tarda (minuts)
+SunnyBoy_Freq,Number,Frequencia [%.2f Hz]
+SunnyBoy_Pot_Usada,Number,Pot. usada [%d W]
+Calentador_Energia_Avui,Number:Energy,Energia 
+AvailablePower,Number:Power,Potència disponible
+ExteriorArmarisTemperatura,Number:Temperature,T. fora test: [%.1f %unit%]
+VentiladorElectControlPotencia,Switch,
+VentiladorBateriesControlPotencia,Switch,
+Durada_Encesa_Auto_Migdia,Number,Durada migdia (minuts)
+GestioAutomaticaCalentador,String,Gestio automàtica del calentador
+GestioAutomaticaCotxe,String,Gestio automàtica del cotxe
+Calentador_Estat_Fake,String,Estat de test del calentador
+Calentador_Hot_Date,DateTime,Ultim moment calent
+CotxeEncesa_Control_Proxy,Switch,Encesa del cotxe
+VentiladorBateries,Switch,Ventilador bat.
+VentiladorBateriesNomesTemp,Switch,
+Cotxe_Potencia_Sensor_Fake,Number:Power,Potencia fake usada pel Cotxe
+CotxeEncesaManual,Switch,Encesa manual del cotxe
+VentiladorBateriesTest,Switch,
+Calentador_Estat_ProxyItem,String,Proxy Item estat calentador
+DestinationDeviceUpdated,String,Monitor de dispositiu actualitzat
+SunnyBoy_Pot_Rebutjada,Number,Pot. rebutjada [%d W]
+SunnyBoy_Time_Read,DateTime,Darrera lect. [%1$td/%1$tm/%1$tY %1$tT]
+Cotxe_ApplyChange,String,Dispara el càlcul de potència
+Calentador_AvailablePower,Number:Power,Potencia sobrant disponible pel calentador
+Calentador_Hot_Date_Fake,DateTime,Ultim moment calent (test mode)
+DipositPercentNumber,Number,
+Cotxe_Temps_Bateria,Number,Temps consumint bateria (min)
+Encesa_Bomba_Auto_Migdia,Switch,Encesa auto bomba reg migdia
+SunnyBoy_Token,String,Token [%s]
+BateriesTemperatura,Number:Temperature,T. arm. bateries test: [%.1f %unit%]
+Encesa_Bomba_Auto_Tarda,Switch,Encesa auto bomba reg tarda
+VentiladorElectronicaTest,Switch,
+Calentador_Potencia_UserDisplay,Number:Power,Consum (W)
+Calentador_RequiredPower,Number:Power,Potencia sobrant disponible pel calentador
+Cotxe_AvailablePower,Number:Power,Potencia sobrant disponible pel Cotxe
+Encesa_Bomba,Switch,Encesa bomba reg
+Cotxe_UsedPower,Number:Power,Potencia actualment usada pel Cotxe
+Durada_Encesa_Manual,Number,Durada encesa manual (minuts)
+Cotxe_Energia_Sensor,Number:Power,Sensor energia (Wh)
+SunnyBoy_Time_Attempt,DateTime,Intent lect. [%1$td/%1$tm/%1$tY %1$tT]
+Cotxe_Energia_Avui,Number:Power,Sensor energia (Wh)
+Calentador_Hot_Date_Proxy,DateTime,Proxy Ultim moment calent
+VentiladorElectronica,Switch,Ventilador electr.
+Calentador_Termostat_UserDisplay,String,Proxy Item termostat
+VentiladorElectNomesTemp,Switch,
+Encesa_Bomba_Manual,Switch,Encesa manual bomba reg
+VentiladorGestioElect,String,Gestió dels ventiladors
+SunnyBoy_Pot_Actual_Linea2,Number,Pot. linea 2 [%d W]
+Durada_Encesa_Auto_Mati,Number,Durada matí (minuts)
+ElectronicaTemperatura,Number:Temperature,T. arm. electronica: [%.1f %unit%]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+DipositPercent,String,Number,Type mismatch
+Calentador_Potencia_ProxyItem,String,Number,Type mismatch
+CotxeEncesa_Control_Fake,String,Switch,Type mismatch
+Calentador_Potencia_UserSelection,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+VentiladorElectronicaManual,Switch,Ventilador elect. manual
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+ArduinoCalentadorThing_CalentadorPotencia,Number,Created
+ArduinoCalentadorThing_CalentadorPotenciaEstat,String,Created
+MinutesBatFanFromBatteries,Number,Created
+MinutesElecFanFromBatteries,Number,Created
+ArduinoCalentadorThing_CalentadorTermostatStatus,String,Created

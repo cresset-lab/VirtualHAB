@@ -1,0 +1,132 @@
+// Bad
+Group   gMotionSensorBathroom    "Motion Sensor: Fibaro Eye"  <motion>   (Badezimmer)    ["MotionDetector"] {
+    widget="oh-label-card" [
+        item="EyeMotion",
+        footer="Wohnzimmer",
+        icon="oh:motion",
+        title="Bewegung (Eye)",
+        label="=items.EyeMotion.state",
+        action="group",
+        actionGroupPopupItem="gMotionSensorBathroom"
+    ],
+    listWidget="oh-list-item" [
+        title="Wohnzimmer (Eye)",
+        item="EyeMotion",
+        iconUseState=false,
+        iconColor="=items.EyeMotion.state === 'ON' ? 'green' : 'gray' ",
+        icon="f7:location",
+        badge="=items.EyeMotion.state",
+        badgeColor="=items.EyeMotion.state === 'ON' ? 'green' : 'gray'",
+        action="group",
+        actionGroupPopupItem="gMotionSensorBathroom"
+    ],
+    cellWidget="oh-label-cell" [
+        item="EyeMotion",
+        subtitle="='Wohnzimmer ('+items.EyeTemperature.state+'°)'",
+        icon="oh:motion",
+        action="group",
+        label="=items.EyeMotion.state",
+        title="Bewegung (Eye)",
+        actionGroupPopupItem="gMotionSensorBathroom",
+        expandable=false,
+        color="green",
+        footer="=dayjs(items.Eye_Motion_LastMovement.state).fromNow()",
+        on="=items.EyeMotion.state === 'Alarm'"
+    ]
+}
+Switch  EyeBinary   "Bad Sensor Binary [%s]"    <motion>    (gMotionSensorBathroom)    ["Status","Current"]    { channel="zwave:device:162ba72dc55:node20:sensor_binary" }
+Number  EyeTemperature   "Bad Temperatur [%.1f °C]"   <temperature> (TemperatureSensors, gMotionSensorBathroom) ["Measurement","Temperature"]   { channel="zwave:device:162ba72dc55:node20:sensor_temperature" }
+Number  EyeSeismic   "Bad Seismic [%.1f]"     (gMotionSensorBathroom) ["Measurement","Vibration"]    { channel="zwave:device:162ba72dc55:node20:sensor_seismicintensity" }
+Number  EyeLuminance   "Bad Helligkeit [%.1f]"  <sun>   (gMotionSensorBathroom)  ["Measurement","Light"] { channel="zwave:device:162ba72dc55:node20:sensor_luminance" }
+Switch  EyeMotion   "Bad Motion [%s]"  <motion>   (MotionSensors, gMotionSensorBathroom)    ["Status","Current"]    { channel="zwave:device:162ba72dc55:node20:alarm_motion" }
+Switch  EyeTamper   "Bad Tamper [%s]"  <contact>   (gMotionSensorBathroom)  ["Tampered", "Current"]    { channel="zwave:device:162ba72dc55:node20:alarm_tamper" }
+Number  EyeBattery   "Bad Batterie [%d %%]"  <battery>   (BatteryStatus, gMotionSensorBathroom)   ["Measurement", "Level"]  { channel="zwave:device:162ba72dc55:node20:battery-level" }
+Switch  EyeAlarm   "Bad Alarm [%s]"   (gMotionSensorBathroom)  ["Alarm", "Current"] { channel="zwave:device:162ba72dc55:node20:alarm_general" }
+DateTime Eye_Motion_LastMovement	"Bewegung Bad [%1$td.%1$tm. %1$tH:%1$tM]"	(gMotionSensorBathroom) ["Measurement","Timestamp"]
+String    BadHealth    "Bad [%s]"   (gMotionSensorBathroom)
+
+// Flur
+Group   gMotionSensorCorridor    "Motion Sensor: DLink Flur"   <motion>    (Korridor)    ["MotionDetector"] {
+    widget="oh-label-card" [
+        item="DCH_BM_Motion",
+        footer="Flur",
+        icon="oh:motion",
+        label="=items.DCH_BM_Motion.state",
+        title="Bewegung",
+        action="group",
+        actionGroupPopupItem="gMotionSensorCorridor"
+    ],
+    listWidget="oh-list-item" [
+        title="Flur",
+        item="DCH_BM_Motion",
+        iconUseState=false,
+        iconColor="=items.DCH_BM_Motion.state === 'ON' ? 'green' : 'gray' ",
+        icon="f7:location",
+        badge="=items.DCH_BM_Motion.state",
+        badgeColor="=items.DCH_BM_Motion.state === 'ON' ? 'green' : 'gray'",
+        action="group",
+        actionGroupPopupItem="gMotionSensorCorridor"
+    ],
+    cellWidget="oh-label-cell" [
+        item="DCH_BM_Motion",
+        subtitle="Flur",
+        icon="oh:motion",
+        label="=items.DCH_BM_Motion.state",
+        action="group",
+        title="Bewegung",
+        actionGroupPopupItem="gMotionSensorCorridor",
+        expandable=false,
+        color="green",
+        footer="=dayjs(items.DCH_BM_Motion_LastMovement.state).fromNow()",
+        on="=items.DCH_BM_Motion.state === 'ON'"
+    ]
+}
+Switch	DCH_BM_Motion	"Flur [%s]"	<motion>    (gMotionSensorCorridor, MotionSensors)	["Status","Current"]    { channel="zwave:device:162ba72dc55:node10:sensor_binary" }
+Number	DCH_BM_Temperatur	"Flur Temperatur [%.1f °C]"	<temperature>   (gMotionSensorCorridor, Charting, TemperatureSensors)	["Measurement","Temperature"]   { channel="zwave:device:162ba72dc55:node10:sensor_temperature" }
+Number	DCH_BM_Helligkeit	"Flur Helligkeit [%.0f %%]"	<sun>   (gMotionSensorCorridor) ["Measurement","Light"] { channel="zwave:device:162ba72dc55:node10:sensor_luminance" }
+Number DCH_BM_Battery	"Flur Batterie [%d %%]" <battery>   (gMotionSensorCorridor, BatteryStatus) 	["Measurement", "Level"]    { channel="zwave:device:162ba72dc55:node10:battery-level" }
+//Contact DCH_BM_Alarm	"Alarm"	(gMotionSensorCorridor)	{ channel="zwave:device:162ba72dc55:node10:alarm_general" }
+DateTime DCH_BM_Motion_LastMovement	"Bewegung Flur [%1$td.%1$tm. %1$tH:%1$tM]"	(gMotionSensorCorridor) ["Measurement","Timestamp"]
+
+/* Multisensor Flur */
+Group   gMotionMultisensorLivingRoom    "Multisensor"   <motion>    (Wohnzimmer)    ["MotionDetector"] {
+    widget="oh-label-card" [
+        item="MS_Motion",
+        footer="Wohnzimmer",
+        label="=items.MS_Motion.state",
+        icon="oh:motion",
+        title="Bewegung",
+        action="group",
+        actionGroupPopupItem="gMotionMultisensorLivingRoom"
+    ],
+    listWidget="oh-list-item" [
+        title="Wohnzimmer",
+        item="MS_Motion",
+        iconUseState=false,
+        iconColor="=items.MS_Motion.state === 'ON' ? 'green' : 'gray' ",
+        icon="f7:location",
+        badge="=items.MS_Motion.state",
+        badgeColor="=items.MS_Motion.state === 'ON' ? 'green' : 'gray'",
+        action="group",
+        actionGroupPopupItem="gMotionMultisensorLivingRoom"
+    ],
+    cellWidget="oh-label-cell" [
+        item="MS_Motion",
+        subtitle="='Wohnzimmer ('+items.MS_Temp.state+'°)'",
+        icon="oh:motion",
+        label="=items.MS_Motion.state",
+        action="group",
+        title="Bewegung",
+        actionGroupPopupItem="gMotionMultisensorLivingRoom",
+        expandable=false,
+        color="green",
+        footer="=dayjs(items.MS_Motion_LastMovement.state).fromNow()",
+        on="=items.MS_Motion.state === 'ON'"
+    ]
+}
+Switch	MS_Motion	"Multisensor Bewegung [%s]"	<motion>    (gMotionMultisensorLivingRoom, MotionSensors)   ["Status","Current"]		{ channel="zwave:device:162ba72dc55:node7:sensor_binary" }
+Number	MS_Temp	"Multisensor Temperatur [%.1f °C]"	<temperature>	(gMotionMultisensorLivingRoom,MS_Chart, TemperatureSensors) ["Measurement","Temperature"]  { channel="zwave:device:162ba72dc55:node7:sensor_temperature" }
+Number	MS_Humid	"Multisensor Humidity [%.0f %%]"	<climate>	(gMotionMultisensorLivingRoom,MS_Chart) ["Measurement","Humidity"]   { channel="zwave:device:162ba72dc55:node7:sensor_relhumidity" }
+Number	MS_Lumin	"Multisensor Luminance [%.0f Lux]"	<sun>	(gMotionMultisensorLivingRoom,MS_Chart) ["Measurement","Light"]   { channel="zwave:device:162ba72dc55:node7:sensor_luminance" }
+//Number	MS_Battery	"Multisensor Battery [%d %%]"	(gMotionMultisensorLivingRoom, BatteryStatus) 	["Measurement", "Level"]  { channel="zwave:device:162ba72dc55:node7:battery-level" }
+DateTime MS_Motion_LastMovement	"Multisensor Bewegung [%1$td.%1$tm. %1$tH:%1$tM]"	(gMotionMultisensorLivingRoom)  ["Measurement","Timestamp"]

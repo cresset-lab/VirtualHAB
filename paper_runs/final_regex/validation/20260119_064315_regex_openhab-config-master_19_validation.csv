@@ -1,0 +1,50 @@
+SUMMARY
+App Name,openhab-config-master_19
+Experiment Mode,regex
+Execution Folder,20260119_064315_regex_openhab-config-master_19
+Total Expected,22
+Total Created,20
+Correctly Created,9
+Misconfigured,6
+Missing,7
+Extra,5
+Accuracy (%),40.91
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+WeatherCurrentOutdoorTemperature,Number:Temperature,Current outdoor temperature
+Bedroom_SceneSexytime,Switch,Sexy time
+Bedroom_SceneRelax,Switch,Relax
+SpotifyTrackPlayer,Player,Player
+Bedroom_SceneFocus,Switch,Focus
+Bedroom_DeskLamp_ColorChooser,Color,Colour
+Bedroom_NightstandLamp_Brightness,Dimmer,Brightness
+WakeUpLights,Switch,Wake-up lights starter
+SpotifyRaspotifyShuffle,Switch,Raspotify shuffle
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+DaylightEnd,DateTime,Number,Type mismatch
+SpotifyDevices,String,Switch,Type mismatch
+SpotifyTrackPlay,String,Switch,Type mismatch
+Bedroom_NightstandLamp_WhiteTemperature,Dimmer,Number,Type mismatch
+CallState,String,Number,Type mismatch
+SpotifyPlaylists,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+SpotifyDeviceShuffle,Switch,Shuffle mode
+Bedroom_SceneEveryday,Switch,Everyday
+WeatherCurrentCondition,String,Current condition description
+Bedroom_Scene,Number,
+AlarmClock,Number,Alarm
+DaylightStart,DateTime,Daylight start
+WeatherCurrentConditionTemperatureCombo,String,
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+triggeringItem,Number,Created
+BedroomLights,Switch,Created
+SvatoPresence,Switch,Created
+BedroomLightsWhiteTemperature,Switch,Created
+BedroomLightsBrightness,Number,Created

@@ -1,0 +1,29 @@
+SUMMARY
+App Name,light-with-motion-sensor
+Experiment Mode,regex
+Execution Folder,20260119_062755_regex_light-with-motion-sensor
+Total Expected,6
+Total Created,6
+Correctly Created,4
+Misconfigured,2
+Missing,0
+Extra,0
+Accuracy (%),66.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Sensor_Stairs_Upstairs_Presence,Switch,Stairs Upstairs Presence Sensor [%s]
+Sensor_Floor_Upstairs_Presence,Switch,Presence Sensor Floor Upstairs [%s]
+Light_Floor_Upstairs_Brightness,Dimmer,Brightness [%d]
+Upper_Floor_Presence,Switch,Presence in the Upper Floor
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Light_Floor_Upstairs_ColorTemperature,Number,Color,Type mismatch
+Sensor_Working_Room_Door_Presence,Switch,Contact,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Door",
+    "type": "Contact",
+    "label": "Main Door Status",
+    "category": "frontdoor",
+    "tags": [
+      "Status",
+      "OpenState",
+      "Point"
+    ]
+  },
+  {
+    "name": "netStateProxy_Door",
+    "type": "Switch",
+    "label": "Door Network State",
+    "category": "network",
+    "tags": [
+      "Status",
+      "Point"
+    ]
+  },
+  {
+    "name": "DoorLastOpen",
+    "type": "DateTime",
+    "label": "Door Last Opened Timestamp",
+    "category": "time",
+    "tags": [
+      "Status",
+      "Timestamp",
+      "Point"
+    ]
+  },
+  {
+    "name": "DoorLastClosed",
+    "type": "DateTime",
+    "label": "Door Last Closed Timestamp",
+    "category": "time",
+    "tags": [
+      "Status",
+      "Timestamp",
+      "Point"
+    ]
+  }
+]

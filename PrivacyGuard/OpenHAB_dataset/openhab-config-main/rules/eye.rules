@@ -1,0 +1,64 @@
+
+var Timer lastMoveTimer
+
+rule "Eye Bewegung"
+when
+	Item EyeMotion changed to ON
+then
+
+	
+	Eye_Motion_LastMovement.postUpdate ("2011-01-09")
+	LastMovementOverall.postUpdate ( "2011-01-09  (Bad)" )
+	
+	if (BadStatusType.state == "LIGHT") {
+		BadStatus.postUpdate("")
+		BadStatusType.postUpdate("OK")
+		// Wenn es einen Timer gab, abbrechen:
+		if (lastMoveTimer !== null && lastMoveTimer.running) {
+			lastMoveTimer.cancel()
+		}
+	}
+end
+
+rule "Eye Keine Bewegung"
+when
+	Item EyeMotion changed to OFF
+then
+
+	val updateTime = now
+	val timeout = 10;
+	// Wenn das Licht noc an ist, erstelle Timer...
+	if (EyeLuminance.state > 5) { 
+		lastMoveTimer = createTimer(now.plusMinutes(timeout))
+		//logInfo("Bad Licht", "Licht im Bad bei Inaktivitaet...: Lumin: "+EyeLuminance.state.toString()+" - Last Update: "+EyeMotion.lastUpdate)
+			// Keine erneute Bewegung aber Licht noch an:
+			if (!EyeMotion.lastUpdate.isAfter(updateTime) && EyeLuminance.state > 5) { 
+				// No change since 10 min::
+				BadStatus.postUpdate("Licht eingeschaltet")
+				BadStatusType.postUpdate("LIGHT")
+				logInfo ("Eye Motion", "Light & Movement not changed since 10 min: BadStatus set to LIGHT")
+			}
+	}
+	
+end
+
+rule "Eye Helligkeit"
+when
+	Item EyeLuminance changed
+then
+	if (EyeLuminance.state <= 5 && BadStatusType.state == "LIGHT") {
+		logInfo ("Eye Helligkeit", "Bad Helligkeit <= 5, BadStatus reset")
+		BadStatus.postUpdate("")
+		BadStatusType.postUpdate("OK")
+		// Wenn es einen Timer gab, abbrechen:
+		if (lastMoveTimer !== null && lastMoveTimer.running) {
+			lastMoveTimer.cancel()
+		}
+	}
+	
+	// Light an aber keiner ist ins Bad gegangen
+	if (EyeLuminance.state > 5 && BadStatusType.state != "LIGHT" && EyeMotion.lastUpdate.isBefore(now.minusMinutes(3))) {
+		BadStatus.postUpdate("Licht eingeschaltet")
+		BadStatusType.postUpdate("LIGHT")
+	}
+end

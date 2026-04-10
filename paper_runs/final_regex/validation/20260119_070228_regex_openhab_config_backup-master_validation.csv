@@ -1,0 +1,55 @@
+SUMMARY
+App Name,openhab_config_backup-master
+Experiment Mode,regex
+Execution Folder,20260119_070228_regex_openhab_config_backup-master
+Total Expected,29
+Total Created,19
+Correctly Created,8
+Misconfigured,8
+Missing,13
+Extra,3
+Accuracy (%),27.59
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+gEvening,Group,
+PresenceDarren,Switch,Darren Home (IFTTT)
+House_Select,Number,Mode selected [%d]
+Media_Bedroom_State,String,State [%s]
+Media_Loungeroom_State,String,State [%s]
+gDashboard,Group,
+PresenceDarren_PhoneMqttHome,Switch,Darren @ [%s]
+PresenceDarren_PhoneMqttFD,Switch,Darren Front Door (Beacon)
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Light_GF_Kitchen_High,Dimmer,Switch,Type mismatch
+SonosAddKitchen,String,Switch,Type mismatch
+Light_Outdoor_Frontyard,Switch,Contact,Type mismatch
+SonosKitchen_Radio,String,Switch,Type mismatch
+Light_Outdoor_Front_Porch,Switch,Contact,Type mismatch
+Light_GF_Kitchen_Low,Dimmer,Number,Type mismatch
+Light_GF_Living_TV,Dimmer,Switch,Type mismatch
+Light_GF_Living_Lounge,Dimmer,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+SonosKitchen_select,Number,Radio Station
+Light_FF_Hall_Stairs,Switch,Stairs
+TimeOfDay,Number,
+House_Mode,String,Current mode: [%s]
+DarrenLocation,String,Beacon
+Light_FF_BedMaster_Ceiling,Dimmer,Ceiling [%d %%]
+Water_Back_Deck,Switch,Water Deck
+Light_GF_Kitchen_Bench,Switch,Bench
+gXmas,Group,
+Doorbell,Switch,
+DarrenAction,String,
+Lights,Group,
+Peanut,Group,
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+CH_Target_Temp,Number,Created
+CH_Dashboard,Switch,Created
+t,Number,Created

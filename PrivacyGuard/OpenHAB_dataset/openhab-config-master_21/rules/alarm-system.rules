@@ -1,0 +1,22 @@
+rule "SWITCH_ALARM_SYSTEM"
+    when
+    	Item SWITCH_ALARM_SYSTEM received command
+    then
+        if (receivedCommand == ON) {
+            logInfo("alarm-system.rules", "Alarm armed")
+            sendBroadcastNotification("Home Alarm System Armed.")
+            var HSBType currentState = HUE_LAMP_FLD.state
+            var HSBType flash = "120,100,100"
+            HUE_LAMP_FLD.sendCommand(flash)
+            createTimer(now.plusSeconds(1))
+            HUE_LAMP_FLD.sendCommand(currentState)
+        } else {
+            logInfo("alarm-system.rules", "Alarm disarmed")
+            sendBroadcastNotification("Home Alarm System Disarmed!")
+            var HSBType currentState = HUE_LAMP_FLD.state
+            var HSBType flash = "0,100,100"
+            HUE_LAMP_FLD.sendCommand(flash)
+            createTimer(now.plusSeconds(1))
+            HUE_LAMP_FLD.sendCommand(currentState)
+        }
+end

@@ -1,0 +1,108 @@
+import java.util.concurrent.locks.ReentrantLock
+import org.eclipse.smarthome.model.script.actions.Timer
+
+var Timer lightController1OfflineTimer = null
+var ReentrantLock lock1 = null
+
+var Timer bathroomFanTimer = null
+var ReentrantLock bathroomFanLock = null
+
+
+
+rule "Controller offline"
+when
+    Item LivingRoom_Wall_Light changed to UNDEF
+then
+    lock1.lock()
+     netStateProxy_lightController1.postUpdate(OFF)
+
+        if (lightController1OfflineTimer == null)
+        {
+            lightController1OfflineTimer = createTimer(now.plusMinutes(1))
+            var String message = "Контроллер світла 1 не відповідає вже хвилину"
+                
+//              pushover(message, 1)
+                sendBroadcastNotification(message)
+                logInfo("lights.rules", message)
+        }
+        lock1.unlock()
+
+end
+
+rule "Controller offline"
+when
+    Item LivingRoom_Wall_Light changed from UNDEF 
+then
+    lock1.lock()
+     netStateProxy_lightController1.postUpdate(ON)
+
+        if (lightController1OfflineTimer != null)
+        {
+            lightController1OfflineTimer.cancel()
+            lightController1OfflineTimer = null
+        }
+    lock1.unlock()
+end
+
+ 
+rule "Bathroom fan 1"
+when
+	Item Bathroom_Light changed or
+	Item Bathroom_Mirror_Light changed or
+    Item Bathroom_ExtractorFan changed to OFF
+then
+    bathroomFanLock.lock()
+    
+//      logInfo("TestRule", "Bathroom fan rule 1")
+        
+        if (bathroomFanTimer != null) {
+//          logInfo("TestRule", "Відміна таймера")
+            bathroomFanTimer.cancel();
+            bathroomFanTimer = null;
+        }
+        
+        if ((Bathroom_Light.state == OFF) &&
+            (Bathroom_Mirror_Light.state == OFF) && 
+            (Bathroom_ExtractorFan.state == ON)) {
+                logInfo("TestRule", "Світло у ванні вимкнено але витяжка працює. Витяжку можна вимкнути за 30 секунд.")
+    
+                bathroomFanTimer = createTimer(now.plusSeconds(30))
+                var String message = "Витяжку у ванні вимкнено автоматично"
+                    pushover(message)
+                    logInfo("TestRule", message)
+                    
+                    Bathroom_ExtractorFan.sendCommand(OFF)
+        }
+    bathroomFanLock.unlock()
+        
+end
+
+
+rule "Bathroom fan 2"
+when
+    Item Bathroom_ExtractorFan changed to ON
+then
+    bathroomFanLock.lock()
+    logInfo("TestRule", "Bathroom fan rule 2")
+        
+        if (bathroomFanTimer != null) {
+//          logInfo("TestRule", "Відміна таймера")
+            bathroomFanTimer.cancel();
+            bathroomFanTimer = null;
+        }
+        
+        if ((Bathroom_Light.state == OFF) && 
+            (Bathroom_Mirror_Light.state == OFF) && 
+            (Bathroom_ExtractorFan.state == ON)) {
+                logInfo("TestRule", "Світло у ванні вимкнено але увімкнули витяжку. Це режим провітрювання.")
+    
+                bathroomFanTimer = createTimer(now.plusMinutes(5))
+                var String message = "Провітрювання закінчено. Витяжку у ванні вимкнено."
+                    pushover(message)
+                    logInfo("TestRule", message)
+                    
+                    Bathroom_ExtractorFan.sendCommand(OFF)
+        } 
+        bathroomFanLock.unlock()
+        
+end

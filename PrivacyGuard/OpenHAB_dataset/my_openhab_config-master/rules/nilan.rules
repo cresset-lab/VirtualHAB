@@ -1,0 +1,103 @@
+
+
+var syncLock  = null
+var Boolean systemUpAndRunning = false
+
+rule "set systemUpAndRunning shortly after boot"
+when
+	System started
+then
+	Thread::sleep(20000)
+
+	logInfo("nilan", "releasing systemUpAndRunning")
+	systemUpAndRunning = true
+end
+
+
+rule "nilan t0-15 sensor division 100"
+when 
+	//Time cron "0/1 * * * * ?" or
+	Item heat_nilan changed 
+then
+	//Try to claim the update
+	// note this is necessary because multiple items of the group 
+	//      heat_nilan are changing at the same time, leading to data races
+	var Boolean lockAquired = false
+	if (systemUpAndRunning) {
+		lockAquired = syncLock.tryLock()
+	}
+	
+	if(lockAquired) {
+		if (!heat_nilan?.members.empty && heat_nilan_aggregated?.members.empty) {
+			logWarn("nilan", "There are elements in the group heat_nilan, but none in heat_nilan_aggregated")
+		}
+		
+		// wait a bit and let the other threads started at (almost) the same time finish
+			Thread::sleep(100)
+			
+			// @note concerning to this post: https://community.openhab.org/t/get-the-member-of-a-group-that-triggered-the-rule/16519
+			//       there is no way without persistence to check which element of the group has been updated
+			//       so we iterate over all of them 
+
+
+			for(sourceEl in heat_nilan.members){
+			var Number decimalTemperature = sourceEl.state 
+				// shape negative values
+				if(decimalTemperature > 0x8000) {decimalTemperature = decimalTemperature - 0xFFFF}
+				// divide the value through 100
+				val newTemp = decimalTemperature / 100
+		
+				// define the target element name
+				val String targetFilterName = sourceEl.name.toString + "_div"
+				
+	
+				for(targetEl in heat_nilan_aggregated.members){
+				//check if source has changed, to prevent unnecessary postUpdates
+					var boolean sourceAndTargetEqual = false
+					if (targetEl.state.toString != "Uninitialized") {
+						val Integer oldTargetState = (targetEl.state as DecimalType * 100).intValue
+						val Integer newTargetState = (newTemp *100).intValue
+						//logDebug("nilan", "targetEl " + targetEl.name + ": currentState:" + oldTargetState + ", newState:" + newTargetState)
+						sourceAndTargetEqual = oldTargetState.equals(newTargetState)
+					}
+					
+					if(!sourceAndTargetEqual){
+						logDebug("nilan", "postUpdating targetEl:" + targetEl.name 
+							+ ", old value:" + targetEl.state.toString
+							+ ", with new value:" + newTemp + " (originally:" + sourceEl.state.toString	+ ")" )
+						
+						postUpdate(targetEl, newTemp)
+					}
+				}
+			}
+
+			syncLock.unlock()
+	}
+end
+
+
+rule "nilan_user_tempset_div restore*100"
+	when
+		Item nilan_user_tempset_div received command
+	then
+		var Number realTemperature = (nilan_user_tempset_div.state as DecimalType)
+		sendCommand(nilan_user_tempset, realTemperature*100);
+end
+
+
+rule "nilan_t11_tempset_div restore*100"
+	when
+		Item nilan_t11_tempset_div received command
+	then
+		var Number realTemperature = (nilan_t11_tempset_div.state as DecimalType)
+		sendCommand(nilan_t11_tempset, realTemperature*100);
+end
+rule "nilan_hotwater_t12_div restore*100"
+	when
+		Item nilan_t12_tempset_div received command
+	then
+		var Number realTemperature = (nilan_t12_tempset_div.state as DecimalType)
+		sendCommand(nilan_t12_tempset, realTemperature*100);
+end
+
+

@@ -1,0 +1,26 @@
+Group   FritzBox    "FritzBox"  <network>  (Wohnzimmer)    ["NetworkAppliance"]
+Switch  fboxWifi24          "2,4GHz WiFi"               (FritzBox)  ["Switch"]  {channel="tr064:subdeviceLan:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6b_2D3CA62F44B416:wifi24GHzEnable"}
+Switch  fboxWifi50          "5GHz WiFi"               (FritzBox)  ["Switch"]    {channel="tr064:subdeviceLan:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6b_2D3CA62F44B416:wifi5GHzEnable"}
+Switch  fboxGuestWifi       "Guest WiFi"                (FritzBox)  ["Switch"]  {channel="tr064:subdeviceLan:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6b_2D3CA62F44B416:wifiGuestEnable"}
+
+//String  fboxWanIp          "WAN IP Address [%s]"          (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e69_2D3CA62F44B416:wanIpAddress"}
+//String  fboxWanPppIp           "WAN PPP IP Address [%s]"          (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e69_2D3CA62F44B416:wanPppIpAddress"}
+
+//String  fboxWanConnStatus           "WAN Connection Status [%s]"          (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e69_2D3CA62F44B416:wanConnectionStatus"}
+String  fboxWanPppConnStatus           "WAN PPP Connection Status [%s]"          (FritzBox) {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e69_2D3CA62F44B416:wanPppConnectionStatus"}
+
+//Number:Time  fboxUptime          "Uptime [%d s]"        (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e69_2D3CA62F44B416:uptime"}  
+Number:Time  fboxPppUptime          "PPP Uptime [%d s]"        (FritzBox)   {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e69_2D3CA62F44B416:pppUptime"}  
+
+String  fboxWanAccesssType           "WAN Access Type [%s]"          (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6a_2D3CA62F44B416:wanAccessType"}
+
+String  fboxWanLinkStatus           "WAN Pysical Link Status [%s]"          (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6a_2D3CA62F44B416:wanPhysicalLinkStatus"}
+Number:DataTransferRate  fboxWanMaxDownstream           "WAN Max. Downstram [%d bit/s]"          (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6a_2D3CA62F44B416:wanMaxDownstreamRate"}
+Number:DataTransferRate  fboxWanMaxUpstream           "WAN Max. Upstream [%d bit/s]"          (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6a_2D3CA62F44B416:wanMaxUpstreamRate"}
+
+Switch  fboxDslEnable   "DSL Enable [%s]"   (FritzBox)  ["Switch"]  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6a_2D3CA62F44B416:dslEnable"}
+
+Number:Dimensionless    fboxDslFecErrors    "DSL FEC Errors [%.2f %%]"  (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6a_2D3CA62F44B416:dslFECErrors"}
+Number:Dimensionless    fboxDslHecErrors    "DSL HEC Errors [%.2f %%]"  (FritzBox)  {channel="tr064:subdevice:jh:uuid_3A75802409_2Dbccb_2D40e7_2D8e6a_2D3CA62F44B416:dslHECErrors"}
+
+Number:Time  fboxUptime          "Uptime [%d s]"        (FritzBox)  {channel="tr064:fritzbox:jh:uptime"}

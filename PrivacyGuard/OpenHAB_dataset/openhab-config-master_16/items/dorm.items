@@ -1,0 +1,29 @@
+
+//itemtype itemname ["labeltext"] [<iconname>] [(group1, group2, ...)] [["tag1", "tag2", ...]] [{bindingconfig}]
+//Number LivingRoom_Temperature "The Temperature is [%.1f °C]" <temperature> (gTemperature, gLivingRoom) ["TargetTemperature"] {knx="1/0/15+0/0/15"}
+
+//Light Color/Brightness
+Color LEDColor "Hue" <lights>  ["Lighting"]
+Switch LightsOn "Lights" ["Lighting"]
+Dimmer DimmerDevice "Dimmer"
+
+
+//Changing Light Speeds
+Switch IsFlashing "Flashing" <switches> ["Switchable"]
+Dimmer FlashSpeed
+Switch IsFading "Fading" <switches> ["Switchable"]
+Dimmer FadeSpeed
+
+//Room Modes (Called switches but are really buttons that only receive ON command)
+Switch NormalMode "Normal Mode" <modes> ["Switchable"]
+Switch PartyMode "Party Mode" <modes> ["Switchable"]
+Switch SleepMode "Sleep Mode" <modes> ["Switchable"]
+Switch AlarmMode "Alarm Mode" <modes> ["Switchable"]
+Switch ExitMode "Exit Mode" <modes> ["Switchable"]
+
+
+Switch Monitors 
+
+Switch BroadcastDevices "Broadcast Devices" ["Switchable"]
+
+Dimmer EchoVolume

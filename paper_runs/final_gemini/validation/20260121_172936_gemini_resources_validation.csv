@@ -1,0 +1,170 @@
+SUMMARY
+App Name,resources
+Experiment Mode,gemini
+Execution Folder,20260121_172936_gemini_resources
+Total Expected,115
+Total Created,146
+Correctly Created,89
+Misconfigured,25
+Missing,1
+Extra,32
+Accuracy (%),77.39
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+MasterBathroomMotionSensor,Switch,Master Bathroom Motion Sensor
+FloodSensor,Switch,Flood Sensor
+MasterBathFan,Switch,Master Bathroom Fan
+MasterBathroomMotionTimer,Switch,
+UpstairsBathroomLight,Dimmer,Upstairs Bathroom Light
+GuestBathroomAccent,Dimmer,Guest Bathroom Accent
+MudRoomMotionSensor,Switch,Mud Room Motion Sensor
+Morning,Switch,Morning
+PoopClosetFanTimer,Switch,
+NatatalieLamp,Color,Natalie Lamp
+BarAccent,Dimmer,Bar Accent
+GuestBathroomMotionTimer,Switch,
+BasementBathroomMotionTimer,Switch,
+MainAccent,Dimmer,Main Accent
+PoopClosetMotionSensor,Switch,Poop Closet Motion Sensor
+Evening,Switch,Evening
+GarageCenterLightGe,Dimmer,Garage Center Light 2
+MasterClosetMotionSensor,Switch,Master Closet Motion Sensor
+MiddleOverhead,Dimmer,Middle Overhead
+Authorize,Switch,Authorize
+NatalieReadingLamp,Dimmer,Natalie Reading Lamp
+BasementStairs,Dimmer,Basement Stairs
+BasementBathroomMotionSensor,Switch,Basement Bathroom Motion Sensor
+BasementBathroomLights,Dimmer,Basement Bathroom Lights
+MasterBathMain,Dimmer,Master Bath Main
+DiningRoomMotionTimer,Switch,
+DiningRoomMotionOverride,Switch,Dining Room Motion Override
+BasementBathroomFan,Switch,Basement Bathroom Fan
+NorthAccent,Dimmer,North Accent
+Chandelier,Dimmer,Chandelier
+BasementMotionOverride,Switch,Basement Motion Override
+SunRoomCeilingFan,Switch,Sun Room Ceiling Fan
+Sink,Dimmer,Sink
+StairsAccent,Dimmer,Stairs Accent
+MudStorageRoom,Dimmer,Mud Storage Room
+ArtArea,Dimmer,Art Area
+UtilityOverhead,Dimmer,Utility Overhead
+HeatingSetpoint,Number:Temperature,Heating Setpoint
+UpstairsBathroomMotionTimer,Switch,
+LivingRoomFront,Dimmer,Living Room Front
+MasterBedroomFan,Switch,Master Bedroom Fan
+NatalieFan,Switch,Natalie Fan
+BasementMotionTimer,Switch,
+PoopClosetMotionTimer,Switch,
+MattsOverheadAccent,Dimmer,Matt's Overhead
+ArtAccent,Dimmer,Art Accent
+PlayroomMotionSensor,Switch,Playroom Motion Sensor
+VacationMode,Switch,Vacation Mode
+FrontPorchLights,Dimmer,Front Porch Lights
+BackOverhead,Dimmer,Back Overhead
+BasementBathroomAccent,Dimmer,Basement Bathroom Accent
+MasterClosetMotionTimer,Switch,
+GuestFan,Switch,Guest Fan
+GuestBathroomOverhead,Dimmer,Guest Bathroom Overhead
+MaureensOverheadAccent,Dimmer,Maureen's Overhead
+PlayroomLight,Dimmer,Playroom Light
+DiningRoomMotionSensor,Switch,Dining Room Motion Sensor
+NatalieRoomLight,Dimmer,Natalie Room Light
+DeaneFan,Switch,Deane Fan
+MasterCloset,Dimmer,Master Closet
+MudRoomMotionTimer,Switch,
+NataliesAccent,Color,Natalie Accent
+OverheadAccent,Dimmer,Overhead Accent
+PoopClosetFan,Switch,Poop Closet Fan
+GuestBathroomMotionSensor,Switch,Guest Bathroom Motion Sensor
+KitchenOverhead,Dimmer,Kitchen Overhead
+UpstairsBathroomTub,Dimmer,Upstairs Bathroom Tub
+LivingRoomBack,Dimmer,Living Room Back
+MudRoomLight,Dimmer,Mud Room
+MasterBathroomMotionFanTimer,Switch,
+MasterBathroomShowerMotionSensor,Switch,Master Bathroom Shower Motion Sensor
+PlayroomLamp,Dimmer,Playroom Lamp
+UpstairsBathroomFan,Switch,Upstairs Bathroom Fan
+Overhead,Dimmer,Overhead
+SouthAccent,Dimmer,South Accent
+GarageCenterLightHue,Dimmer,Garage Center Light 1
+IsNight,Switch,Is Night
+UnderCabinets,Dimmer,Under Cabinets
+EntryWayAccent,Dimmer,Entry Way Accent
+GarageLights,Dimmer,Garage Lights
+ScreenAccent,Dimmer,Screen Accent
+NatalieDot,Player,Natalie's Dot
+ScreenOverhead,Dimmer,Screen Overhead
+MasterBedroomOverhead,Dimmer,Master Bedroom Overhead
+PlayroomMotionTimer,Switch,
+IsLateNight,Switch,Is Late Night
+LitterRobot,Switch,Litter Robot
+BarLamp,Dimmer,Bar Lamp
+BasementBathroomShower,Dimmer,Basement Bathroom Shower
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+LaundryRoomMotionSensor,Switch,Contact,Type mismatch
+BasementScreenMotionSensor,Switch,Contact,Type mismatch
+MasterBathTub,Dimmer,Switch,Type mismatch
+Upstairs,Dimmer,Switch,Type mismatch
+MasterBathShower,Dimmer,Switch,Type mismatch
+NatalieRoomWindow,Dimmer,Rollershutter,Type mismatch
+LaundryRoom,Dimmer,Switch,Type mismatch
+MotionOverrides,Group,Switch,Type mismatch
+vSunrise_Time,DateTime,Number,Type mismatch
+BasementStairsMotionSensor,Switch,Contact,Type mismatch
+ArtAreaMotionSensor,Switch,Contact,Type mismatch
+PoopCloset,Dimmer,Switch,Type mismatch
+UpstairsBathroomMotionSensor,Switch,Contact,Type mismatch
+Hallway,Dimmer,Switch,Type mismatch
+BackBar,Color,Dimmer,Type mismatch
+MattsBedside,Color,Dimmer,Type mismatch
+DeaneRoomOverhead,Dimmer,Switch,Type mismatch
+DeanesAccent,Color,Dimmer,Type mismatch
+MaureensBedside,Color,Dimmer,Type mismatch
+BackBarAccent,Color,Dimmer,Type mismatch
+EntryWay,Dimmer,Switch,Type mismatch
+LivingRoomAccent,Color,Dimmer,Type mismatch
+DeaneLamp,Color,Dimmer,Type mismatch
+vSunset_Time,DateTime,Number,Type mismatch
+LivingRoomCornerLamp,Color,Dimmer,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+CoolingSetpoint,Number:Temperature,Cooling Setpoint
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+EveningOnOn,Dimmer,Created
+SmartBasement,Switch,Created
+WinterMorningOn,Dimmer,Created
+SmartMudRoom,Switch,Updated
+Basement,Dimmer,Created
+SmartUpstairsBathroom,Dimmer,Updated
+SmartLivingRoom,Dimmer,Updated
+GuestBathroom,Switch,Created
+SmartBasementBathroom,Dimmer,Updated
+SmartSunRoom,Dimmer,Created
+SmartPlayroom,Dimmer,Updated
+SmartNatalieBedroom,Dimmer,Updated
+SmartFrontPorch,Dimmer,Created
+SmartMasterBedroom,Dimmer,Updated
+GarageLightsWrapper,Dimmer,Updated
+SmartGarage,Switch,Created
+SmartGuestBathroom,Switch,Created
+SmartKitchen,Dimmer,Created
+SmartDiningRoom,Dimmer,Created
+SmartDeaneBedroom,Switch,Updated
+kInternalToken,String,Created
+kIFTTTKey,String,Created
+MorningOn,Dimmer,Created
+Bedtime,Switch,Created
+SmartUtility,Switch,Created
+SmartGreatRoom,Switch,Created
+ChristmasLights,Switch,Updated
+MorningOff,Dimmer,Created
+SmartMasterBathroom,Switch,Updated
+EveningOffOff,Dimmer,Updated
+MasterBathroom,Switch,Created
+SmartUpstairsCommon,Number,Created

@@ -1,0 +1,37 @@
+SUMMARY
+App Name,openhab2-config-master_4
+Experiment Mode,regex
+Execution Folder,20260119_065635_regex_openhab2-config-master_4
+Total Expected,13
+Total Created,14
+Correctly Created,6
+Misconfigured,7
+Missing,0
+Extra,1
+Accuracy (%),46.15
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+TrafficLightRed,Switch,
+TrafficLightYellow,Switch,
+TrafficLightGreen,Switch,
+displayLEDmatrix,String,LED Matrix Display
+DiscoBall,Switch,
+display16seg,String,16 Segment Display
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+MachineShopMotion,String,Switch,Type mismatch
+virtualSignBuffer,String,Number,Type mismatch
+FLV_Request,Switch,String,Type mismatch
+commonsLights,Switch,Number,Type mismatch
+FLV_Status,Switch,String,Type mismatch
+FLV_Fan,Switch,Number,Type mismatch
+toolCribLights,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+light,Switch,Created

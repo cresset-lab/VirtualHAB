@@ -1,0 +1,12 @@
+Switch Zone1 "North Side" (Irrigation) {mqtt=">[broker:Irrigation/gpio/2:command:ON:0],>[broker:Irrigation/gpio/2:command:OFF:1]", expire="5m,command=OFF"}
+Switch Zone2 "East Side" (Irrigation) {mqtt=">[broker:Irrigation/gpio/0:command:ON:0],>[broker:Irrigation/gpio/0:command:OFF:1]", expire="5m,command=OFF"}
+Switch Zone3 "South Side1" (Irrigation) {mqtt=">[broker:Irrigation/gpio/12:command:ON:0],>[broker:Irrigation/gpio/12:command:OFF:1]", expire="5m,command=OFF"}
+Switch Zone4 "South Side2" (Irrigation) {mqtt=">[broker:Irrigation/gpio/14:command:ON:0],>[broker:Irrigation/gpio/14:command:OFF:1]", expire="5m,command=OFF"}
+Number Zone1_count "North Side Count [%.0f min]" (Irrigation) {irrigation="North Zone"}
+Number Zone1_proxy "North Side proxy [%.0f min]" (Irrigation) {irrigation="North Zone Proxy"}
+Number Zone2_count "East Side Count [%.0f min]" (Irrigation) {irrigation="East Zone"}
+Number Zone2_proxy "East Side proxy [%.0f min]" (Irrigation) {irrigation="East Zone Proxy"}
+Number Zone3_count "South Side1 Count [%.0f min]" (Irrigation) {irrigation="South Zone1"}
+Number Zone3_proxy "South Side1 proxy [%.0f min]" (Irrigation) {irrigation="South Zone1 Proxy"}
+Number Zone4_count "South Side2 Count [%.0f min]" (Irrigation) {irrigation="South Zone2"}
+Number Zone4_proxy "South Side2 proxy [%.0f min]" (Irrigation) {irrigation="South Zone2 Proxy"}

@@ -1,0 +1,63 @@
+SUMMARY
+App Name,fully_v8
+Experiment Mode,gemini
+Execution Folder,20260121_165719_gemini_fully_v8
+Total Expected,35
+Total Created,38
+Correctly Created,32
+Misconfigured,1
+Missing,2
+Extra,5
+Accuracy (%),91.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+KI_Radiator_PresetTemp,Number,KI_Radiator Set temperature timer program [%.1f °C]
+CubeOne_Angle,Number,Cube One Angle
+MIB_Radiator_PresetTemp,Number,MIB_Radiator Set temperature timer program [%.1f °C]
+DR_Radiator_Manu,Number,DR_Radiator Manu-Mode [%.1f °C]
+HA_Radiator_PresetTemp,Number,HA_Radiator Set temperature timer program [%.1f °C]
+Homematic_Reload_Datapoints,Switch,Reload Datapoints
+Bulb2_color,String,Bulb color hex
+BAB_Radiator_PresetTemp,Number,BAB_Radiator Set temperature timer program [%.1f °C]
+MAB_WallThermostat_SetTemp,Number,MAB_WallThermostat Set temperature [%.1f °C]
+Bulb2_colorpicker,Color,Upstairs Livarno bulb 2
+HA_EN_WallThermostat_SetTemp,Number,HA & EN WallThermostat Set temperature [%.1f °C]
+Home_Heating_Mode,String,Home heating mode [%s]
+Bulb1_colorpicker,Color,Upstairs Livarno bulb 1
+KI_WallThermostat_SetTemp,Number,KI_WallThermostat Set temperature [%.1f °C]
+Presence_Timer,Switch,
+Switch_bulb,Switch,Downstairs Livarno bulb
+Home_Heating_UpdateHeater,Switch,Sending Set-temperatures to thermostats
+DR_Radiator_PresetTemp,Number,DR_Radiator Set temperature timer program [%.1f °C]
+MAB_Radiator_PresetTemp,Number,MAB_Radiator Set temperature timer program [%.1f °C]
+CubeOne_Action,String,Cube One Action
+Bulb_color,String,Bulb color hex
+LR_WallThermostat_SetTemp,Number,LR_WallThermostat Set temperature [%.1f °C]
+MIB_WallThermostat_SetTemp,Number,MIB_WallThermostat Set temperature [%.1f °C]
+Bulb_colorpicker,Color,Downstairs Livarno bulb
+CubeOne_Side,Number,Cube One Angle
+BAB_WallThermostat_SetTemp,Number,BAB_WallThermostat Set temperature [%.1f °C]
+Bulb1_color,String,Bulb color hex
+Dim_bulb,Dimmer,Downstairs Livarno bulb [%d %%]
+Presence,Switch,Home presence [%s]
+VRC700_DayTemp,Number,VRC700 Desired day temperature [%.2f °C]
+Bulb_colour_cycle,Switch,Downstairs colour cycle
+LR_Radiator_PresetTemp,Number,LR_Radiator Set temperature timer program [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Bulb_color_temp,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+EN_Radiator_Manu,Number,EN_Radiator Manu-Mode [%.1f °C]
+EN_Radiator_PresetTemp,Number,EN_Radiator Set temperature timer program [%.1f °C]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+theColourArray,String,Created
+Presence_Sensors,Switch,Created
+Heating_TargetPresets,Group,Created
+Bulb_colour_change,Switch,Created
+colourRunning,String,Created

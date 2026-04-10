@@ -1,0 +1,155 @@
+2026-01-21 08:31:52,206 - INFO - Execution started at 2026-01-21 08:31:52.206579
+2026-01-21 08:31:52,206 - INFO - Output directory: shared_data/20260121_083152_gemini_openhab2_config_old-master
+2026-01-21 08:31:52,206 - INFO - Output directory: shared_data/20260121_083152_gemini_openhab2_config_old-master
+2026-01-21 08:31:52,207 - INFO - === Experiment Configuration ===
+2026-01-21 08:31:52,207 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:31:52,207 - INFO - USE_GEMINI: True
+2026-01-21 08:31:52,207 - INFO - ================================
+2026-01-21 08:31:52,207 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:31:52,208 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:31:52,211 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:31:55,216 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:31:58,222 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:32:01,306 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:32:04,346 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:32:04,346 - INFO - Fetched - 18 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:32:04,347 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:32:04,347 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:32:04,347 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:32:04,347 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:32:04,356 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:32:04,356 - INFO - [WARN] No filter specified. Deleting all 11 rules.
+2026-01-21 08:32:04,362 - INFO -   [DELETED] Rule: voice_VoiceCommandTurnOn_2
+2026-01-21 08:32:04,366 - INFO -   [DELETED] Rule: lights_Bathroom_fan_2_4
+2026-01-21 08:32:04,372 - INFO -   [DELETED] Rule: door_Door_open_1
+2026-01-21 08:32:04,376 - INFO -   [DELETED] Rule: lights_Bathroom_fan_1_3
+2026-01-21 08:32:04,383 - INFO -   [DELETED] Rule: testing_New_year_fun_1
+2026-01-21 08:32:04,387 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:32:04,390 - INFO -   [DELETED] Rule: lights_Controller_offline_2
+2026-01-21 08:32:04,392 - INFO -   [DELETED] Rule: voice_VoiceCommandTurnOff_3
+2026-01-21 08:32:04,395 - INFO -   [DELETED] Rule: lights_Controller_offline_1
+2026-01-21 08:32:04,397 - INFO -   [DELETED] Rule: voice_VoiceControl_1
+2026-01-21 08:32:04,400 - INFO -   [DELETED] Rule: door_Door_closed_2
+2026-01-21 08:32:04,400 - INFO - Deleted 10 rules, failed 1.
+2026-01-21 08:32:04,401 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:32:04,401 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:32:04,405 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:32:04,405 - INFO - [WARN] No filter specified. Deleting all 18 items.
+2026-01-21 08:32:04,408 - INFO -   [DELETED] Item: LivingRoom_Wall_Light
+2026-01-21 08:32:04,410 - INFO -   [DELETED] Item: netStateProxy_lightController1
+2026-01-21 08:32:04,412 - INFO -   [DELETED] Item: Bathroom_Light
+2026-01-21 08:32:04,414 - INFO -   [DELETED] Item: VoiceCommandTurnOff
+2026-01-21 08:32:04,416 - INFO -   [DELETED] Item: DoorLastClosed
+2026-01-21 08:32:04,418 - INFO -   [DELETED] Item: Corridor_Door_Light
+2026-01-21 08:32:04,420 - INFO -   [DELETED] Item: gLights
+2026-01-21 08:32:04,422 - INFO -   [DELETED] Item: DoorLastOpen
+2026-01-21 08:32:04,424 - INFO -   [DELETED] Item: LivingRoom_Light
+2026-01-21 08:32:04,426 - INFO -   [DELETED] Item: netStateProxy_Door
+2026-01-21 08:32:04,427 - INFO -   [DELETED] Item: Door
+2026-01-21 08:32:04,429 - INFO -   [DELETED] Item: Wardrobe_Light
+2026-01-21 08:32:04,431 - INFO -   [DELETED] Item: Corridor_Light
+2026-01-21 08:32:04,433 - INFO -   [DELETED] Item: Bathroom_Mirror_Light
+2026-01-21 08:32:04,435 - INFO -   [DELETED] Item: VoiceCommand
+2026-01-21 08:32:04,437 - INFO -   [DELETED] Item: Bathroom_ExtractorFan
+2026-01-21 08:32:04,439 - INFO -   [DELETED] Item: VoiceCommandTurnOn
+2026-01-21 08:32:04,441 - INFO -   [DELETED] Item: NewYearFun_Switch
+2026-01-21 08:32:04,441 - INFO - Deleted 18 items, failed 0.
+2026-01-21 08:32:04,441 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:32:04,442 - INFO - 
+--- Extracting Items from 4 Rule Files ---
+2026-01-21 08:32:04,442 - INFO - [Gemini Mode] Using Gemini API to extract items from 4 rule files
+2026-01-21 08:32:58,792 - INFO - [Extraction Complete] Found 13 items
+2026-01-21 08:32:58,793 - INFO - 
+--- Creating 13 Items ---
+2026-01-21 08:32:58,868 - INFO - [API] Created new item: jezus
+2026-01-21 08:32:58,869 - INFO - [ITEM] Created: jezus (Switch) - Successfully created item
+2026-01-21 08:32:58,877 - INFO - [API] Created new item: gKerst
+2026-01-21 08:32:58,878 - INFO - [ITEM] Created: gKerst (Group) - Successfully created item
+2026-01-21 08:32:58,886 - INFO - [API] Created new item: Espressotimer
+2026-01-21 08:32:58,886 - INFO - [ITEM] Created: Espressotimer (Switch) - Successfully created item
+2026-01-21 08:32:58,891 - ERROR - [ERROR] ItemCreation in create_item_from_builder for gBattery: Failed to create/update {'type': 'Group:Number', 'name': 'gBattery', 'label': 'Battery Sensors', 'category': 'battery', 'tags': ['Battery', 'Group'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 08:32:58,898 - INFO - [API] Created new item: badTemp
+2026-01-21 08:32:58,899 - INFO - [ITEM] Created: badTemp (Number) - Successfully created item
+2026-01-21 08:32:58,909 - INFO - [API] Created new item: etage2BadkamerVerwarmingStand
+2026-01-21 08:32:58,910 - INFO - [ITEM] Created: etage2BadkamerVerwarmingStand (Number:Temperature) - Successfully created item
+2026-01-21 08:32:58,916 - INFO - [API] Created new item: Fan
+2026-01-21 08:32:58,917 - INFO - [ITEM] Created: Fan (Number) - Successfully created item
+2026-01-21 08:32:58,925 - INFO - [API] Created new item: etage3Ventilatie2
+2026-01-21 08:32:58,926 - INFO - [ITEM] Created: etage3Ventilatie2 (Switch) - Successfully created item
+2026-01-21 08:32:58,931 - INFO - [API] Created new item: etage3Ventilatie3
+2026-01-21 08:32:58,931 - INFO - [ITEM] Created: etage3Ventilatie3 (Switch) - Successfully created item
+2026-01-21 08:32:58,936 - INFO - [API] Created new item: etage2BadkamerHumidity
+2026-01-21 08:32:58,936 - INFO - [ITEM] Created: etage2BadkamerHumidity (Number:Dimensionless) - Successfully created item
+2026-01-21 08:32:58,941 - INFO - [API] Created new item: etage0WCHumidity
+2026-01-21 08:32:58,941 - INFO - [ITEM] Created: etage0WCHumidity (Number:Dimensionless) - Successfully created item
+2026-01-21 08:32:58,947 - INFO - [API] Created new item: etage0WCTemperatuur
+2026-01-21 08:32:58,947 - INFO - [ITEM] Created: etage0WCTemperatuur (Number:Temperature) - Successfully created item
+2026-01-21 08:32:58,951 - INFO - [API] Created new item: etage2BadkamerTemperatuur
+2026-01-21 08:32:58,951 - INFO - [ITEM] Created: etage2BadkamerTemperatuur (Number:Temperature) - Successfully created item
+2026-01-21 08:32:58,952 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:32:58,952 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 08:32:58,952 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 08:32:58,953 - INFO - 
+--- Installing Bindings ---
+2026-01-21 08:32:58,957 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 08:32:58,957 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 08:32:58,957 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 08:32:58,958 - INFO - 
+--- Creating 16 Rules ---
+2026-01-21 08:32:58,965 - INFO -   [API] Created new rule: kerst_Switch_jezus_off_1
+2026-01-21 08:32:58,966 - INFO - [RULE] Created: kerst_Switch_jezus_off_1 (Switch jezus off) - Successfully created rule
+2026-01-21 08:32:58,969 - INFO -   [API] Created new rule: kerst_Switch_jezus_on_2
+2026-01-21 08:32:58,969 - INFO - [RULE] Created: kerst_Switch_jezus_on_2 (Switch jezus on) - Successfully created rule
+2026-01-21 08:32:58,972 - INFO -   [API] Created new rule: espresso_Switch_coffee_machine_off_1
+2026-01-21 08:32:58,973 - INFO - [RULE] Created: espresso_Switch_coffee_machine_off_1 (Switch coffee machine off) - Successfully created rule
+2026-01-21 08:32:58,976 - INFO -   [API] Created new rule: espresso_Switch_coffee_machine_on_2
+2026-01-21 08:32:58,976 - INFO - [RULE] Created: espresso_Switch_coffee_machine_on_2 (Switch coffee machine on) - Successfully created rule
+2026-01-21 08:32:58,979 - INFO -   [API] Created new rule: hvac_badTempHigh_1
+2026-01-21 08:32:58,979 - INFO - [RULE] Created: hvac_badTempHigh_1 (badTempHigh) - Successfully created rule
+2026-01-21 08:32:58,983 - INFO -   [API] Created new rule: hvac_badTempLow_2
+2026-01-21 08:32:58,983 - INFO - [RULE] Created: hvac_badTempLow_2 (badTempLow) - Successfully created rule
+2026-01-21 08:32:58,987 - INFO -   [API] Created new rule: hvac_FanHigh_3
+2026-01-21 08:32:58,987 - INFO - [RULE] Created: hvac_FanHigh_3 (FanHigh) - Successfully created rule
+2026-01-21 08:32:58,990 - INFO -   [API] Created new rule: hvac_FanMed_4
+2026-01-21 08:32:58,990 - INFO - [RULE] Created: hvac_FanMed_4 (FanMed) - Successfully created rule
+2026-01-21 08:32:58,993 - INFO -   [API] Created new rule: hvac_FanLow_5
+2026-01-21 08:32:58,994 - INFO - [RULE] Created: hvac_FanLow_5 (FanLow) - Successfully created rule
+2026-01-21 08:32:58,996 - INFO -   [API] Created new rule: hvac_Auto_fan_on_6
+2026-01-21 08:32:58,996 - INFO - [RULE] Created: hvac_Auto_fan_on_6 (Auto_fan_on) - Successfully created rule
+2026-01-21 08:32:58,999 - INFO -   [API] Created new rule: hvac_Auto_fan_off_7
+2026-01-21 08:32:58,999 - INFO - [RULE] Created: hvac_Auto_fan_off_7 (Auto_fan_off) - Successfully created rule
+2026-01-21 08:32:59,001 - INFO -   [API] Created new rule: hvac_Auto_verwarming_badk_hoog_ochtend_8
+2026-01-21 08:32:59,002 - INFO - [RULE] Created: hvac_Auto_verwarming_badk_hoog_ochtend_8 (Auto_verwarming_badk_hoog_ochtend) - Successfully created rule
+2026-01-21 08:32:59,004 - INFO -   [API] Created new rule: hvac_Auto_verwarming_badk_laag_ochtend_9
+2026-01-21 08:32:59,004 - INFO - [RULE] Created: hvac_Auto_verwarming_badk_laag_ochtend_9 (Auto_verwarming_badk_laag_ochtend) - Successfully created rule
+2026-01-21 08:32:59,007 - INFO -   [API] Created new rule: hvac_Auto_verwarming_badk_hoog_avond_10
+2026-01-21 08:32:59,010 - INFO - [RULE] Created: hvac_Auto_verwarming_badk_hoog_avond_10 (Auto_verwarming_badk_hoog_avond) - Successfully created rule
+2026-01-21 08:32:59,013 - INFO -   [API] Created new rule: hvac_Auto_verwarming_badk_laag_avond_11
+2026-01-21 08:32:59,013 - INFO - [RULE] Created: hvac_Auto_verwarming_badk_laag_avond_11 (Auto_verwarming_badk_laag_avond) - Successfully created rule
+2026-01-21 08:32:59,016 - INFO -   [API] Created new rule: hvac_Automatic_ventilation_12
+2026-01-21 08:32:59,016 - INFO - [RULE] Created: hvac_Automatic_ventilation_12 (Automatic ventilation) - Successfully created rule
+2026-01-21 08:32:59,016 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:32:59,016 - INFO - Execution completed at 2026-01-21 08:32:59.016534
+2026-01-21 08:32:59,016 - INFO - Total duration: 66.81 seconds
+2026-01-21 08:32:59,016 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:32:59,016 - INFO - Items Created: 12
+2026-01-21 08:32:59,017 - INFO - Items Updated: 0
+2026-01-21 08:32:59,017 - INFO - Rules Created: 16
+2026-01-21 08:32:59,017 - INFO - Rules Skipped: 0
+2026-01-21 08:32:59,017 - INFO - Bindings Installed: 1
+2026-01-21 08:32:59,017 - INFO - Bindings Failed: 0
+2026-01-21 08:32:59,017 - INFO - Bindings Not Installable: 0
+2026-01-21 08:32:59,017 - INFO - Errors: 2
+2026-01-21 08:32:59,017 - INFO - Success Rate: 93.10%
+2026-01-21 08:32:59,018 - INFO - 
+All logs saved to: shared_data/20260121_083152_gemini_openhab2_config_old-master
+2026-01-21 08:32:59,018 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_083152_gemini_openhab2_config_old-master/complete.txt

@@ -1,0 +1,35 @@
+SUMMARY
+App Name,Elevator-AI-master
+Experiment Mode,regex
+Execution Folder,20260119_061707_regex_Elevator-AI-master
+Total Expected,10
+Total Created,12
+Correctly Created,4
+Misconfigured,6
+Missing,0
+Extra,2
+Accuracy (%),40.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+OptionOutputNFC,String,
+B4,Switch,Boton 4
+SwitchAdapter,Switch,Switch Adapter
+PowerStatus,Switch,Estado [MAP(energia.map):%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+NFCTagID,String,Number,Type mismatch
+B2,Contact,Switch,Type mismatch
+OptionInputNFC,String,Switch,Type mismatch
+OficinaNFC,String,Number,Type mismatch
+PowerMode,String,Number,Type mismatch
+PisoNFC,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+LEDColorStr,Switch,Created
+results,Switch,Created

@@ -1,0 +1,77 @@
+import org.joda.time.*
+import org.openhab.Presencel.script.actions.Timer
+import org.openhab.core.library.types.DecimalType
+import org.openhab.core.library.types.DateTimeType
+import org.openhab.core.library.items.SwitchItem
+
+
+rule "Presence, Initiering"
+when
+	System started
+then
+
+	if (now.getHourOfDay() > 5 || now.getHourOfDay() < 22) {
+		logDebug("presence", "Changing presence to day.")
+		sendCommand(Presence, 0)
+	} else if (Presence.state == 2 || Presence.state == 3) {
+		logDebug("presence", "Changing presence to night.")
+		sendCommand(Presence, 1)
+	}
+end
+
+rule "Presence, Register movement"
+when
+	Item gMotionSensorIndoor changed
+then
+
+	val listOfMotionSensorsTripped = gMotionSensorIndoor.allMembers 
+		
+	if (!listOfMotionSensorsTripped.empty) {
+		if (now.getHourOfDay() > 5 && now.getHourOfDay() < 22) {
+			if (Presence.state != 0) {
+				logDebug("presence", "Changing presence to day.")
+				sendCommand(Presence, 0)	
+			}
+		} else if (Presence.state == 2 || Presence.state == 3) {
+			logDebug("presence", "Changing presence to night.")
+			sendCommand(Presence, 1)
+		}
+	}
+end
+
+rule "Presence, Check latest movement"
+when
+	Time cron "0 */15 * ? * *"
+then
+
+	val Period period = 30
+
+	val listOfMotionSensorsNotTripped = gMotionSensorIndoor.allMembers 
+		
+	logDebug("presence", "Number of sensors that hasn't moved since {},  {}", now.minus(period), listOfMotionSensorsNotTripped.size)
+		
+	if (listOfMotionSensorsNotTripped.empty) {
+		if (Presence.state == 0) {
+			if (now.getHourOfDay() > 22 || now.getHourOfDay() < 5) {
+				logDebug("presence", "Changing presence to night.")
+				sendCommand(Presence, 1)
+			} else {
+				logDebug("presence", "Changing presence to away.")
+				sendCommand(Presence, 2)
+			}
+		}
+	}
+end
+
+rule "Presence, Check latest presence-change"
+when
+	Time cron "0 0 7,19 ? * *"
+then
+	logDebug("presence", "Latest change of presence {}", Presence.lastUpdate)
+	if (Presence.state != 2) {
+		if (Presence.lastUpdate.before(now.minusDays(1).toDate)) {
+			logDebug("presence", "Changing presence to vacation.")
+			sendCommand(Presence, 2)
+		}	
+	}
+end

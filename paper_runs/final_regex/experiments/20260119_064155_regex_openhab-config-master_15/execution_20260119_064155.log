@@ -1,0 +1,431 @@
+2026-01-19 06:41:55,210 - INFO - Execution started at 2026-01-19 06:41:55.210269
+2026-01-19 06:41:55,210 - INFO - Output directory: shared_data/20260119_064155_regex_openhab-config-master_15
+2026-01-19 06:41:55,210 - INFO - Output directory: shared_data/20260119_064155_regex_openhab-config-master_15
+2026-01-19 06:41:55,210 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:41:55,211 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:41:55,212 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:41:58,217 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:42:01,235 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:42:04,339 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:42:07,354 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:42:10,367 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:42:13,413 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:42:13,413 - INFO - Fetched - 29 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:42:13,414 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:42:13,414 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:42:13,414 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:42:13,414 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:42:13,423 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:42:13,423 - INFO - [WARN] No filter specified. Deleting all 17 rules.
+2026-01-19 06:42:13,429 - INFO -   [DELETED] Rule: scenes_bedroomscenes_2
+2026-01-19 06:42:13,432 - INFO -   [DELETED] Rule: scenes_updatebedroomsceneoff_1
+2026-01-19 06:42:13,435 - INFO -   [DELETED] Rule: alarmclock_Alarm_Clock_2
+2026-01-19 06:42:13,439 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:42:13,442 - INFO -   [DELETED] Rule: alarmclock_wakeup_wights_3
+2026-01-19 06:42:13,444 - INFO -   [DELETED] Rule: weather_Current_weather_conditiontemperature_combo_2
+2026-01-19 06:42:13,446 - INFO -   [DELETED] Rule: weather_Weather_Condition_Icons_1
+2026-01-19 06:42:13,449 - INFO -   [DELETED] Rule: alarmclock_Clean_alarms_on_start_1
+2026-01-19 06:42:13,455 - INFO -   [DELETED] Rule: scenes_everydaysceneswitchhandler_3
+2026-01-19 06:42:13,459 - INFO -   [DELETED] Rule: test_supertesting_rule_1
+2026-01-19 06:42:13,462 - INFO -   [DELETED] Rule: home_presence_Back_home_rule_2
+2026-01-19 06:42:13,466 - INFO -   [DELETED] Rule: scenes_focussceneswitchhandler_4
+2026-01-19 06:42:13,469 - INFO -   [DELETED] Rule: home_presence_Leave_home_rule_1
+2026-01-19 06:42:13,472 - INFO -   [DELETED] Rule: callstate_Call_State_Trigger_1
+2026-01-19 06:42:13,478 - INFO -   [DELETED] Rule: alarmclock_cancel_wakeup_lights_4
+2026-01-19 06:42:13,481 - INFO -   [DELETED] Rule: scenes_sexytimesceneswitchhandler_6
+2026-01-19 06:42:13,484 - INFO -   [DELETED] Rule: scenes_relaxsceneswitchhandler_5
+2026-01-19 06:42:13,484 - INFO - Deleted 16 rules, failed 1.
+2026-01-19 06:42:13,484 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:42:13,484 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:42:13,489 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:42:13,490 - INFO - [WARN] No filter specified. Deleting all 29 items.
+2026-01-19 06:42:13,492 - INFO -   [DELETED] Item: triggeringItem
+2026-01-19 06:42:13,494 - INFO -   [DELETED] Item: WakeUpLights
+2026-01-19 06:42:13,496 - INFO -   [DELETED] Item: SpotifyPlaylists
+2026-01-19 06:42:13,498 - INFO -   [DELETED] Item: Bedroom_SceneEveryday
+2026-01-19 06:42:13,500 - INFO -   [DELETED] Item: SvatoPresence
+2026-01-19 06:42:13,502 - INFO -   [DELETED] Item: TanaPresence
+2026-01-19 06:42:13,504 - INFO -   [DELETED] Item: DaylightEnd
+2026-01-19 06:42:13,506 - INFO -   [DELETED] Item: WeatherCurrentConditionTemperatureCombo
+2026-01-19 06:42:13,508 - INFO -   [DELETED] Item: BedroomLightsBrightness
+2026-01-19 06:42:13,510 - INFO -   [DELETED] Item: Bedroom_NightstandLamp_WhiteTemperature
+2026-01-19 06:42:13,512 - INFO -   [DELETED] Item: Bedroom_Scene
+2026-01-19 06:42:13,513 - INFO -   [DELETED] Item: Bedroom_NightstandLamp_Brightness
+2026-01-19 06:42:13,515 - INFO -   [DELETED] Item: WeatherCurrentCondition
+2026-01-19 06:42:13,517 - INFO -   [DELETED] Item: DaylightStart
+2026-01-19 06:42:13,518 - INFO -   [DELETED] Item: WeatherCurrentOutdoorTemperature
+2026-01-19 06:42:13,520 - INFO -   [DELETED] Item: Bedroom_DeskLamp_ColorChooser
+2026-01-19 06:42:13,522 - INFO -   [DELETED] Item: Bedroom_SceneRelax
+2026-01-19 06:42:13,523 - INFO -   [DELETED] Item: SpotifyDeviceShuffle
+2026-01-19 06:42:13,526 - INFO -   [DELETED] Item: SpotifyDevices
+2026-01-19 06:42:13,528 - INFO -   [DELETED] Item: BedroomLightsWhiteTemperature
+2026-01-19 06:42:13,530 - INFO -   [DELETED] Item: Bedroom_SceneSexytime
+2026-01-19 06:42:13,531 - INFO -   [DELETED] Item: Bedroom_SceneFocus
+2026-01-19 06:42:13,533 - INFO -   [DELETED] Item: SpotifyTrackPlay
+2026-01-19 06:42:13,535 - INFO -   [DELETED] Item: SpotifyRaspotifyShuffle
+2026-01-19 06:42:13,536 - INFO -   [DELETED] Item: SpotifyTrackPlayer
+2026-01-19 06:42:13,538 - INFO -   [DELETED] Item: AlarmClock
+2026-01-19 06:42:13,540 - INFO -   [DELETED] Item: CallState
+2026-01-19 06:42:13,541 - INFO -   [DELETED] Item: Bedroom_Scenes
+2026-01-19 06:42:13,543 - INFO -   [DELETED] Item: BedroomLights
+2026-01-19 06:42:13,543 - INFO - Deleted 29 items, failed 0.
+2026-01-19 06:42:13,543 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:42:13,556 - INFO - 
+--- Creating 109 Items ---
+2026-01-19 06:42:13,562 - INFO - [API] Created new item: LightBrightnessItem
+2026-01-19 06:42:13,562 - INFO - [ITEM] Created: LightBrightnessItem (Dimmer) - Successfully created item
+2026-01-19 06:42:13,565 - INFO - [API] Created new item: StringExitValue
+2026-01-19 06:42:13,565 - INFO - [ITEM] Created: StringExitValue (Number) - Successfully created item
+2026-01-19 06:42:13,567 - INFO - [API] Created new item: LaundryRoom_MainLights_AutoOff_control
+2026-01-19 06:42:13,567 - INFO - [ITEM] Created: LaundryRoom_MainLights_AutoOff_control (Switch) - Successfully created item
+2026-01-19 06:42:13,569 - INFO - [API] Created new item: ScheduleMinuteItem
+2026-01-19 06:42:13,570 - INFO - [ITEM] Created: ScheduleMinuteItem (Number) - Successfully created item
+2026-01-19 06:42:13,572 - INFO - [API] Created new item: WallLightsGroup
+2026-01-19 06:42:13,572 - INFO - [ITEM] Created: WallLightsGroup (Switch) - Successfully created item
+2026-01-19 06:42:13,575 - INFO - [API] Created new item: itemUpdated
+2026-01-19 06:42:13,576 - INFO - [ITEM] Created: itemUpdated (Number) - Successfully created item
+2026-01-19 06:42:13,578 - INFO - [API] Created new item: Cloud_Scene_GF_ComputerRoom_computer
+2026-01-19 06:42:13,579 - INFO - [ITEM] Created: Cloud_Scene_GF_ComputerRoom_computer (Switch) - Successfully created item
+2026-01-19 06:42:13,581 - INFO - [API] Created new item: VolumeItem
+2026-01-19 06:42:13,581 - INFO - [ITEM] Created: VolumeItem (Number) - Successfully created item
+2026-01-19 06:42:13,583 - INFO - [API] Created new item: ComputerRoom_IrBlaster_Audio_control
+2026-01-19 06:42:13,584 - INFO - [ITEM] Created: ComputerRoom_IrBlaster_Audio_control (Switch) - Successfully created item
+2026-01-19 06:42:13,586 - INFO - [API] Created new item: Kid1Room_Lights_MotionTrigger_endHour
+2026-01-19 06:42:13,586 - INFO - [ITEM] Created: Kid1Room_Lights_MotionTrigger_endHour (Switch) - Successfully created item
+2026-01-19 06:42:13,588 - INFO - [API] Created new item: CoffeeTimer_control
+2026-01-19 06:42:13,588 - INFO - [ITEM] Created: CoffeeTimer_control (Switch) - Successfully created item
+2026-01-19 06:42:13,590 - INFO - [API] Created new item: LastNotifiedItem
+2026-01-19 06:42:13,590 - INFO - [ITEM] Created: LastNotifiedItem (String) - Successfully created item
+2026-01-19 06:42:13,593 - INFO - [API] Created new item: AutoOffTimeItem
+2026-01-19 06:42:13,593 - INFO - [ITEM] Created: AutoOffTimeItem (Number) - Successfully created item
+2026-01-19 06:42:13,595 - INFO - [API] Created new item: Window1SensorItem
+2026-01-19 06:42:13,596 - INFO - [ITEM] Created: Window1SensorItem (Switch) - Successfully created item
+2026-01-19 06:42:13,598 - INFO - [API] Created new item: MotionTriggerControlItem
+2026-01-19 06:42:13,598 - INFO - [ITEM] Created: MotionTriggerControlItem (Switch) - Successfully created item
+2026-01-19 06:42:13,600 - INFO - [API] Created new item: LaundryRoom_MainLights_AutoOff_setTime
+2026-01-19 06:42:13,600 - INFO - [ITEM] Created: LaundryRoom_MainLights_AutoOff_setTime (Number) - Successfully created item
+2026-01-19 06:42:13,602 - INFO - [API] Created new item: ReceiverWallplugItem
+2026-01-19 06:42:13,602 - INFO - [ITEM] Created: ReceiverWallplugItem (Switch) - Successfully created item
+2026-01-19 06:42:13,604 - INFO - [API] Created new item: ComputerRoom_IrBlaster_TV_control
+2026-01-19 06:42:13,604 - INFO - [ITEM] Created: ComputerRoom_IrBlaster_TV_control (Switch) - Successfully created item
+2026-01-19 06:42:13,606 - INFO - [API] Created new item: Sensor_CL_LaundryRoom_sensorLuminance_LastReadout
+2026-01-19 06:42:13,606 - INFO - [ITEM] Created: Sensor_CL_LaundryRoom_sensorLuminance_LastReadout (String) - Successfully created item
+2026-01-19 06:42:13,608 - INFO - [API] Created new item: CoffeeTimer_setTime
+2026-01-19 06:42:13,609 - INFO - [ITEM] Created: CoffeeTimer_setTime (Switch) - Successfully created item
+2026-01-19 06:42:13,612 - INFO - [API] Created new item: Squeeze_GF_LivingRoom_Mute
+2026-01-19 06:42:13,612 - INFO - [ITEM] Created: Squeeze_GF_LivingRoom_Mute (Number) - Successfully created item
+2026-01-19 06:42:13,614 - INFO - [API] Created new item: IrBlasterItem
+2026-01-19 06:42:13,615 - INFO - [ITEM] Created: IrBlasterItem (Switch) - Successfully created item
+2026-01-19 06:42:13,617 - INFO - [API] Created new item: MainSwitch
+2026-01-19 06:42:13,618 - INFO - [ITEM] Created: MainSwitch (Switch) - Successfully created item
+2026-01-19 06:42:13,620 - INFO - [API] Created new item: Network_GF_LivingRoomAudio_Wallplug
+2026-01-19 06:42:13,620 - INFO - [ITEM] Created: Network_GF_LivingRoomAudio_Wallplug (Number) - Successfully created item
+2026-01-19 06:42:13,622 - INFO - [API] Created new item: val
+2026-01-19 06:42:13,622 - INFO - [ITEM] Created: val (Switch) - Successfully created item
+2026-01-19 06:42:13,624 - INFO - [API] Created new item: LivingRoomAudio_receiver_volume
+2026-01-19 06:42:13,625 - INFO - [ITEM] Created: LivingRoomAudio_receiver_volume (Dimmer) - Successfully created item
+2026-01-19 06:42:13,627 - INFO - [API] Created new item: Sensor_GF_Bedroom_Window2_sensor
+2026-01-19 06:42:13,627 - INFO - [ITEM] Created: Sensor_GF_Bedroom_Window2_sensor (Contact) - Successfully created item
+2026-01-19 06:42:13,629 - INFO - [API] Created new item: Sensor_GF_Bedroom_Window1_sensor
+2026-01-19 06:42:13,629 - INFO - [ITEM] Created: Sensor_GF_Bedroom_Window1_sensor (Contact) - Successfully created item
+2026-01-19 06:42:13,632 - INFO - [API] Created new item: Wallplug_GF_LivingRoomAudio_wallplug
+2026-01-19 06:42:13,633 - INFO - [ITEM] Created: Wallplug_GF_LivingRoomAudio_wallplug (Switch) - Successfully created item
+2026-01-19 06:42:13,635 - INFO - [API] Created new item: MotionTriggerStatusItem
+2026-01-19 06:42:13,635 - INFO - [ITEM] Created: MotionTriggerStatusItem (Switch) - Successfully created item
+2026-01-19 06:42:13,637 - INFO - [API] Created new item: MotionTriggerEnditem
+2026-01-19 06:42:13,637 - INFO - [ITEM] Created: MotionTriggerEnditem (Switch) - Successfully created item
+2026-01-19 06:42:13,639 - INFO - [API] Created new item: MachineStateItem
+2026-01-19 06:42:13,640 - INFO - [ITEM] Created: MachineStateItem (Switch) - Successfully created item
+2026-01-19 06:42:13,641 - INFO - [API] Created new item: s
+2026-01-19 06:42:13,642 - INFO - [ITEM] Created: s (Number) - Successfully created item
+2026-01-19 06:42:13,643 - INFO - [API] Created new item: TvBacklightDimUpTriggerItem
+2026-01-19 06:42:13,644 - INFO - [ITEM] Created: TvBacklightDimUpTriggerItem (Switch) - Successfully created item
+2026-01-19 06:42:13,646 - INFO - [API] Created new item: LastValidReadoutItem
+2026-01-19 06:42:13,646 - INFO - [ITEM] Created: LastValidReadoutItem (Number) - Successfully created item
+2026-01-19 06:42:13,648 - INFO - [API] Created new item: CoffeeTimer_scheduleHour
+2026-01-19 06:42:13,648 - INFO - [ITEM] Created: CoffeeTimer_scheduleHour (Switch) - Successfully created item
+2026-01-19 06:42:13,652 - INFO - [API] Created new item: Kid1Room_Lights_MotionTrigger_control
+2026-01-19 06:42:13,652 - INFO - [ITEM] Created: Kid1Room_Lights_MotionTrigger_control (Switch) - Successfully created item
+2026-01-19 06:42:13,654 - INFO - [API] Created new item: AudioControlItem
+2026-01-19 06:42:13,655 - INFO - [ITEM] Created: AudioControlItem (Switch) - Successfully created item
+2026-01-19 06:42:13,657 - INFO - [API] Created new item: DateTimeRecordValidReadout
+2026-01-19 06:42:13,657 - INFO - [ITEM] Created: DateTimeRecordValidReadout (String) - Successfully created item
+2026-01-19 06:42:13,659 - INFO - [API] Created new item: MotionTriggerItem
+2026-01-19 06:42:13,659 - INFO - [ITEM] Created: MotionTriggerItem (Switch) - Successfully created item
+2026-01-19 06:42:13,661 - INFO - [API] Created new item: LaudryRoom_WashingMachine_RunningState
+2026-01-19 06:42:13,661 - INFO - [ITEM] Created: LaudryRoom_WashingMachine_RunningState (Switch) - Successfully created item
+2026-01-19 06:42:13,663 - INFO - [API] Created new item: itemChanged
+2026-01-19 06:42:13,664 - INFO - [ITEM] Created: itemChanged (Number) - Successfully created item
+2026-01-19 06:42:13,666 - INFO - [API] Created new item: NumberItemToUpdate
+2026-01-19 06:42:13,667 - INFO - [ITEM] Created: NumberItemToUpdate (Switch) - Successfully created item
+2026-01-19 06:42:13,670 - INFO - [API] Created new item: MotionTriggerStartitem
+2026-01-19 06:42:13,671 - INFO - [ITEM] Created: MotionTriggerStartitem (Switch) - Successfully created item
+2026-01-19 06:42:13,674 - INFO - [API] Created new item: LivingRoomAudio_chromecast_control
+2026-01-19 06:42:13,674 - INFO - [ITEM] Created: LivingRoomAudio_chromecast_control (Switch) - Successfully created item
+2026-01-19 06:42:13,676 - INFO - [API] Created new item: ScheduleEnableItem
+2026-01-19 06:42:13,676 - INFO - [ITEM] Created: ScheduleEnableItem (Number) - Successfully created item
+2026-01-19 06:42:13,678 - INFO - [API] Created new item: Sensor_FF_Kid1Room_SensorBinary
+2026-01-19 06:42:13,679 - INFO - [ITEM] Created: Sensor_FF_Kid1Room_SensorBinary (Switch) - Successfully created item
+2026-01-19 06:42:13,681 - INFO - [API] Created new item: Sensor_GF_LivingRoomWall_sensorBinary
+2026-01-19 06:42:13,681 - INFO - [ITEM] Created: Sensor_GF_LivingRoomWall_sensorBinary (Switch) - Successfully created item
+2026-01-19 06:42:13,682 - INFO - [API] Created new item: dimDownItem
+2026-01-19 06:42:13,683 - INFO - [ITEM] Created: dimDownItem (Switch) - Successfully created item
+2026-01-19 06:42:13,685 - INFO - [API] Created new item: hourItem
+2026-01-19 06:42:13,685 - INFO - [ITEM] Created: hourItem (Number) - Successfully created item
+2026-01-19 06:42:13,687 - INFO - [API] Created new item: ScheduleStatusItem
+2026-01-19 06:42:13,687 - INFO - [ITEM] Created: ScheduleStatusItem (Switch) - Successfully created item
+2026-01-19 06:42:13,689 - INFO - [API] Created new item: LivingRoomAudio_receiver_visibility
+2026-01-19 06:42:13,689 - INFO - [ITEM] Created: LivingRoomAudio_receiver_visibility (Switch) - Successfully created item
+2026-01-19 06:42:13,692 - INFO - [API] Created new item: AutoOffControlItem
+2026-01-19 06:42:13,692 - INFO - [ITEM] Created: AutoOffControlItem (Number) - Successfully created item
+2026-01-19 06:42:13,693 - INFO - [API] Created new item: PanelOvenControlItem
+2026-01-19 06:42:13,694 - INFO - [ITEM] Created: PanelOvenControlItem (Switch) - Successfully created item
+2026-01-19 06:42:13,695 - INFO - [API] Created new item: CoffeeControlItem
+2026-01-19 06:42:13,696 - INFO - [ITEM] Created: CoffeeControlItem (Number) - Successfully created item
+2026-01-19 06:42:13,697 - INFO - [API] Created new item: CoffeeSetTimeItem
+2026-01-19 06:42:13,698 - INFO - [ITEM] Created: CoffeeSetTimeItem (Number) - Successfully created item
+2026-01-19 06:42:13,699 - INFO - [API] Created new item: CoffeeTimer_wallplug
+2026-01-19 06:42:13,700 - INFO - [ITEM] Created: CoffeeTimer_wallplug (Switch) - Successfully created item
+2026-01-19 06:42:13,702 - INFO - [API] Created new item: Network_GF_LivingRoom_IrBlaster
+2026-01-19 06:42:13,702 - INFO - [ITEM] Created: Network_GF_LivingRoom_IrBlaster (Number) - Successfully created item
+2026-01-19 06:42:13,704 - INFO - [API] Created new item: LivingRoomAudio_receiver_control
+2026-01-19 06:42:13,704 - INFO - [ITEM] Created: LivingRoomAudio_receiver_control (Switch) - Successfully created item
+2026-01-19 06:42:13,705 - INFO - [API] Created new item: Sensor_CL_LaundryRoom_sensorLuminance
+2026-01-19 06:42:13,706 - INFO - [ITEM] Created: Sensor_CL_LaundryRoom_sensorLuminance (Switch) - Successfully created item
+2026-01-19 06:42:13,708 - INFO - [API] Created new item: LivingRoomAudio_squeeze_control
+2026-01-19 06:42:13,708 - INFO - [ITEM] Created: LivingRoomAudio_squeeze_control (Switch) - Successfully created item
+2026-01-19 06:42:13,710 - INFO - [API] Created new item: as
+2026-01-19 06:42:13,710 - INFO - [ITEM] Created: as (Switch) - Successfully created item
+2026-01-19 06:42:13,712 - INFO - [API] Created new item: Window2SensorItem
+2026-01-19 06:42:13,713 - INFO - [ITEM] Created: Window2SensorItem (Switch) - Successfully created item
+2026-01-19 06:42:13,715 - INFO - [API] Created new item: LightSensor_FF_Kid1Room_SqueezeboxRadio_ValueString
+2026-01-19 06:42:13,715 - INFO - [ITEM] Created: LightSensor_FF_Kid1Room_SqueezeboxRadio_ValueString (Switch) - Successfully created item
+2026-01-19 06:42:13,717 - INFO - [API] Created new item: LaudryRoom_TumbleDryer_RunningState
+2026-01-19 06:42:13,717 - INFO - [ITEM] Created: LaudryRoom_TumbleDryer_RunningState (Switch) - Successfully created item
+2026-01-19 06:42:13,719 - INFO - [API] Created new item: ComputerRoom_TvBacklight_DimUp_trigger
+2026-01-19 06:42:13,719 - INFO - [ITEM] Created: ComputerRoom_TvBacklight_DimUp_trigger (Dimmer) - Successfully created item
+2026-01-19 06:42:13,721 - INFO - [API] Created new item: CoffeeTimeLeftItem
+2026-01-19 06:42:13,721 - INFO - [ITEM] Created: CoffeeTimeLeftItem (Switch) - Successfully created item
+2026-01-19 06:42:13,723 - INFO - [API] Created new item: ComputerRoom_TvBacklight_DimDown_trigger
+2026-01-19 06:42:13,724 - INFO - [ITEM] Created: ComputerRoom_TvBacklight_DimDown_trigger (Dimmer) - Successfully created item
+2026-01-19 06:42:13,727 - INFO - [API] Created new item: Squeeze_GF_LivingRoom_Volume
+2026-01-19 06:42:13,727 - INFO - [ITEM] Created: Squeeze_GF_LivingRoom_Volume (Dimmer) - Successfully created item
+2026-01-19 06:42:13,729 - INFO - [API] Created new item: statusTextItem
+2026-01-19 06:42:13,730 - INFO - [ITEM] Created: statusTextItem (Switch) - Successfully created item
+2026-01-19 06:42:13,731 - INFO - [API] Created new item: Cloud_Scene_GF_ComputerRoom_allOff
+2026-01-19 06:42:13,732 - INFO - [ITEM] Created: Cloud_Scene_GF_ComputerRoom_allOff (Switch) - Successfully created item
+2026-01-19 06:42:13,734 - INFO - [API] Created new item: Wallswitch_GF_ComputerRoom_scene
+2026-01-19 06:42:13,734 - INFO - [ITEM] Created: Wallswitch_GF_ComputerRoom_scene (Switch) - Successfully created item
+2026-01-19 06:42:13,736 - INFO - [API] Created new item: Network_GF_ComputerRoom_TV
+2026-01-19 06:42:13,736 - INFO - [ITEM] Created: Network_GF_ComputerRoom_TV (Switch) - Successfully created item
+2026-01-19 06:42:13,738 - INFO - [API] Created new item: dimmerItem
+2026-01-19 06:42:13,738 - INFO - [ITEM] Created: dimmerItem (Dimmer) - Successfully created item
+2026-01-19 06:42:13,740 - INFO - [API] Created new item: Kid1Room_Lights_AutoOff_setTime
+2026-01-19 06:42:13,740 - INFO - [ITEM] Created: Kid1Room_Lights_AutoOff_setTime (Switch) - Successfully created item
+2026-01-19 06:42:13,743 - INFO - [API] Created new item: StringReadValue
+2026-01-19 06:42:13,743 - INFO - [ITEM] Created: StringReadValue (Number) - Successfully created item
+2026-01-19 06:42:13,745 - INFO - [API] Created new item: CoffeeTimer_scheduleEnable
+2026-01-19 06:42:13,745 - INFO - [ITEM] Created: CoffeeTimer_scheduleEnable (Number) - Successfully created item
+2026-01-19 06:42:13,747 - INFO - [API] Created new item: LightSensor_GF_Bedroom_SqueezeboxRadio_ValueString
+2026-01-19 06:42:13,747 - INFO - [ITEM] Created: LightSensor_GF_Bedroom_SqueezeboxRadio_ValueString (Switch) - Successfully created item
+2026-01-19 06:42:13,749 - INFO - [API] Created new item: CoffeeTimer_scheduleMinute
+2026-01-19 06:42:13,750 - INFO - [ITEM] Created: CoffeeTimer_scheduleMinute (Switch) - Successfully created item
+2026-01-19 06:42:13,751 - INFO - [API] Created new item: LaundryRoom_MainLights_MotionTrigger_control
+2026-01-19 06:42:13,752 - INFO - [ITEM] Created: LaundryRoom_MainLights_MotionTrigger_control (Switch) - Successfully created item
+2026-01-19 06:42:13,753 - INFO - [API] Created new item: RoofLightDimmer
+2026-01-19 06:42:13,753 - INFO - [ITEM] Created: RoofLightDimmer (Dimmer) - Successfully created item
+2026-01-19 06:42:13,755 - INFO - [API] Created new item: ComputerRoom_IrBlaster_scenes_control
+2026-01-19 06:42:13,755 - INFO - [ITEM] Created: ComputerRoom_IrBlaster_scenes_control (Switch) - Successfully created item
+2026-01-19 06:42:13,757 - INFO - [API] Created new item: DateTimeItemToUpdate
+2026-01-19 06:42:13,757 - INFO - [ITEM] Created: DateTimeItemToUpdate (String) - Successfully created item
+2026-01-19 06:42:13,760 - INFO - [API] Created new item: NumberItem
+2026-01-19 06:42:13,760 - INFO - [ITEM] Created: NumberItem (String) - Successfully created item
+2026-01-19 06:42:13,762 - INFO - [API] Created new item: ScheduleHourItem
+2026-01-19 06:42:13,762 - INFO - [ITEM] Created: ScheduleHourItem (Number) - Successfully created item
+2026-01-19 06:42:13,764 - INFO - [API] Created new item: Chromecast_GF_LivingRoom_volume
+2026-01-19 06:42:13,764 - INFO - [ITEM] Created: Chromecast_GF_LivingRoom_volume (Dimmer) - Successfully created item
+2026-01-19 06:42:13,766 - INFO - [API] Created new item: statusNumberItem
+2026-01-19 06:42:13,766 - INFO - [ITEM] Created: statusNumberItem (Switch) - Successfully created item
+2026-01-19 06:42:13,768 - INFO - [API] Created new item: Kid1Room_Lights_MotionTrigger_startHour
+2026-01-19 06:42:13,768 - INFO - [ITEM] Created: Kid1Room_Lights_MotionTrigger_startHour (Switch) - Successfully created item
+2026-01-19 06:42:13,770 - INFO - [API] Created new item: Wallplug_CL_LaundryRoom_WashingMachine_SensorPower
+2026-01-19 06:42:13,770 - INFO - [ITEM] Created: Wallplug_CL_LaundryRoom_WashingMachine_SensorPower (Switch) - Successfully created item
+2026-01-19 06:42:13,772 - INFO - [API] Created new item: StringItem
+2026-01-19 06:42:13,772 - INFO - [ITEM] Created: StringItem (Number) - Successfully created item
+2026-01-19 06:42:13,774 - INFO - [API] Created new item: minuteItem
+2026-01-19 06:42:13,774 - INFO - [ITEM] Created: minuteItem (Number) - Successfully created item
+2026-01-19 06:42:13,776 - INFO - [API] Created new item: Kid1Room_Lights_AutoOff_control
+2026-01-19 06:42:13,776 - INFO - [ITEM] Created: Kid1Room_Lights_AutoOff_control (Switch) - Successfully created item
+2026-01-19 06:42:13,778 - INFO - [API] Created new item: AutoOffStatusItem
+2026-01-19 06:42:13,778 - INFO - [ITEM] Created: AutoOffStatusItem (Switch) - Successfully created item
+2026-01-19 06:42:13,780 - INFO - [API] Created new item: CoffeeStatusItem
+2026-01-19 06:42:13,780 - INFO - [ITEM] Created: CoffeeStatusItem (Switch) - Successfully created item
+2026-01-19 06:42:13,782 - INFO - [API] Created new item: ItemChanged
+2026-01-19 06:42:13,782 - INFO - [ITEM] Created: ItemChanged (Switch) - Successfully created item
+2026-01-19 06:42:13,784 - INFO - [API] Created new item: EnergyMonitor_Household_Efergy_ValueString
+2026-01-19 06:42:13,784 - INFO - [ITEM] Created: EnergyMonitor_Household_Efergy_ValueString (Switch) - Successfully created item
+2026-01-19 06:42:13,786 - INFO - [API] Created new item: device
+2026-01-19 06:42:13,786 - INFO - [ITEM] Created: device (Number) - Successfully created item
+2026-01-19 06:42:13,788 - INFO - [API] Created new item: CoffeeSwitch
+2026-01-19 06:42:13,788 - INFO - [ITEM] Created: CoffeeSwitch (Number) - Successfully created item
+2026-01-19 06:42:13,790 - INFO - [API] Created new item: itemCommanded
+2026-01-19 06:42:13,790 - INFO - [ITEM] Created: itemCommanded (Switch) - Successfully created item
+2026-01-19 06:42:13,792 - INFO - [API] Created new item: Wallplug_CL_LaudryRoom_TumbleDryer_SensorPower
+2026-01-19 06:42:13,792 - INFO - [ITEM] Created: Wallplug_CL_LaudryRoom_TumbleDryer_SensorPower (Switch) - Successfully created item
+2026-01-19 06:42:13,794 - INFO - [API] Created new item: MotionTriggerSensorItem
+2026-01-19 06:42:13,794 - INFO - [ITEM] Created: MotionTriggerSensorItem (Switch) - Successfully created item
+2026-01-19 06:42:13,796 - INFO - [API] Created new item: dimUpItem
+2026-01-19 06:42:13,796 - INFO - [ITEM] Created: dimUpItem (Switch) - Successfully created item
+2026-01-19 06:42:13,798 - INFO - [API] Created new item: AutoOffSetTimeItem
+2026-01-19 06:42:13,798 - INFO - [ITEM] Created: AutoOffSetTimeItem (Number) - Successfully created item
+2026-01-19 06:42:13,800 - INFO - [API] Created new item: TvBacklightDimDownTriggerItem
+2026-01-19 06:42:13,800 - INFO - [ITEM] Created: TvBacklightDimDownTriggerItem (Switch) - Successfully created item
+2026-01-19 06:42:13,802 - INFO - [API] Created new item: ControlItem
+2026-01-19 06:42:13,802 - INFO - [ITEM] Created: ControlItem (Number) - Successfully created item
+2026-01-19 06:42:13,804 - INFO - [API] Created new item: switchToOperate
+2026-01-19 06:42:13,804 - INFO - [ITEM] Created: switchToOperate (Number) - Successfully created item
+2026-01-19 06:42:13,806 - INFO - [API] Created new item: triggeringItem
+2026-01-19 06:42:13,806 - INFO - [ITEM] Created: triggeringItem (Number) - Successfully created item
+2026-01-19 06:42:13,808 - INFO - [API] Created new item: LivingRoom_WallLights_AutoOff_control
+2026-01-19 06:42:13,808 - INFO - [ITEM] Created: LivingRoom_WallLights_AutoOff_control (Switch) - Successfully created item
+2026-01-19 06:42:13,810 - INFO - [API] Created new item: Cloud_Scene_GF_ComputerRoom_chromecast
+2026-01-19 06:42:13,810 - INFO - [ITEM] Created: Cloud_Scene_GF_ComputerRoom_chromecast (Switch) - Successfully created item
+2026-01-19 06:42:13,810 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:42:13,812 - INFO - Found 4 unique binding(s) referenced in rules
+2026-01-19 06:42:13,812 - INFO -   - telegram: Telegram actions (in 3 file(s))
+2026-01-19 06:42:13,812 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-19 06:42:13,812 - INFO -   - zwave: Z-Wave thing channels (in 1 file(s))
+2026-01-19 06:42:13,812 - INFO -   - chromecast: Chromecast thing channels (in 1 file(s))
+2026-01-19 06:42:13,812 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:42:13,818 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 06:42:13,818 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 06:42:13,818 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 06:42:13,820 - INFO - [API] Successfully installed addon: binding-http
+2026-01-19 06:42:13,820 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-19 06:42:13,820 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-19 06:42:13,822 - INFO - [API] Successfully installed addon: binding-zwave
+2026-01-19 06:42:13,822 - INFO - [BINDING] Installed: zwave - Z-Wave thing channels
+2026-01-19 06:42:13,822 - INFO -   [BINDING] Success: Binding 'zwave' installed
+2026-01-19 06:42:13,823 - INFO - [API] Successfully installed addon: binding-chromecast
+2026-01-19 06:42:13,824 - INFO - [BINDING] Installed: chromecast - Chromecast thing channels
+2026-01-19 06:42:13,824 - INFO -   [BINDING] Success: Binding 'chromecast' installed
+2026-01-19 06:42:13,827 - INFO - 
+--- Creating 46 Rules ---
+2026-01-19 06:42:13,830 - INFO -   [API] Created new rule: _monitor_battery_Battery_monitoring_trigger_1
+2026-01-19 06:42:13,830 - INFO - [RULE] Created: _monitor_battery_Battery_monitoring_trigger_1 (Battery monitoring trigger) - Successfully created rule
+2026-01-19 06:42:13,833 - INFO -   [API] Created new rule: efergy_energy_monitor_efergy_energy_monitor_string_to_number_1
+2026-01-19 06:42:13,834 - INFO - [RULE] Created: efergy_energy_monitor_efergy_energy_monitor_string_to_number_1 (efergy energy monitor string to number) - Successfully created rule
+2026-01-19 06:42:13,836 - INFO -   [API] Created new rule: computer_room_lights_Computer_room_TV_backlight_dim_down_triggered_1
+2026-01-19 06:42:13,836 - INFO - [RULE] Created: computer_room_lights_Computer_room_TV_backlight_dim_down_triggered_1 (Computer room TV backlight, dim down triggered) - Successfully created rule
+2026-01-19 06:42:13,838 - INFO -   [API] Created new rule: computer_room_lights_Computer_room_TV_backlight_dim_up_triggered_2
+2026-01-19 06:42:13,838 - INFO - [RULE] Created: computer_room_lights_Computer_room_TV_backlight_dim_up_triggered_2 (Computer room TV backlight, dim up triggered) - Successfully created rule
+2026-01-19 06:42:13,840 - INFO -   [API] Created new rule: computer_room_lights_TV_backlight_controlled_by_tv_online_state_3
+2026-01-19 06:42:13,840 - INFO - [RULE] Created: computer_room_lights_TV_backlight_controlled_by_tv_online_state_3 (TV backlight controlled by tv online state) - Successfully created rule
+2026-01-19 06:42:13,842 - INFO -   [API] Created new rule: computer_room_lights_Computer_room_wall_switch_scene_updated_4
+2026-01-19 06:42:13,843 - INFO - [RULE] Created: computer_room_lights_Computer_room_wall_switch_scene_updated_4 (Computer room wall switch scene updated) - Successfully created rule
+2026-01-19 06:42:13,845 - INFO -   [API] Created new rule: squeezebox_light_sensors_SqueezeboxRadio_light_sensor_string_to_number_bedroom_1
+2026-01-19 06:42:13,845 - INFO - [RULE] Created: squeezebox_light_sensors_SqueezeboxRadio_light_sensor_string_to_number_bedroom_1 (SqueezeboxRadio light sensor string to number, bedroom) - Successfully created rule
+2026-01-19 06:42:13,847 - INFO -   [API] Created new rule: squeezebox_light_sensors_SqueezeboxRadio_light_sensor_string_to_number_oldest_kid_room_2
+2026-01-19 06:42:13,847 - INFO - [RULE] Created: squeezebox_light_sensors_SqueezeboxRadio_light_sensor_string_to_number_oldest_kid_room_2 (SqueezeboxRadio light sensor string to number, oldest kid room) - Successfully created rule
+2026-01-19 06:42:13,849 - INFO -   [API] Created new rule: monitor_efergy_Efergy_status_check_trigger_1
+2026-01-19 06:42:13,850 - INFO - [RULE] Created: monitor_efergy_Efergy_status_check_trigger_1 (Efergy status check trigger) - Successfully created rule
+2026-01-19 06:42:13,852 - INFO -   [API] Created new rule: oldest_kid_room_Oldest_kid_room_lights_motion_received_update_1
+2026-01-19 06:42:13,852 - INFO - [RULE] Created: oldest_kid_room_Oldest_kid_room_lights_motion_received_update_1 (Oldest kid room lights, motion received update) - Successfully created rule
+2026-01-19 06:42:13,854 - INFO -   [API] Created new rule: oldest_kid_room_Oldest_kid_room_lights_Auto_off_time_updated_2
+2026-01-19 06:42:13,855 - INFO - [RULE] Created: oldest_kid_room_Oldest_kid_room_lights_Auto_off_time_updated_2 (Oldest kid room lights, Auto off time updated) - Successfully created rule
+2026-01-19 06:42:13,857 - INFO -   [API] Created new rule: oldest_kid_room_Oldest_kid_room_lights_Motion_trigger_control_received_update_3
+2026-01-19 06:42:13,857 - INFO - [RULE] Created: oldest_kid_room_Oldest_kid_room_lights_Motion_trigger_control_received_update_3 (Oldest kid room lights, Motion trigger control received update) - Successfully created rule
+2026-01-19 06:42:13,859 - INFO -   [API] Created new rule: oldest_kid_room_Oldest_kid_room_lights_Auto_off_startends_time_state_change_4
+2026-01-19 06:42:13,859 - INFO - [RULE] Created: oldest_kid_room_Oldest_kid_room_lights_Auto_off_startends_time_state_change_4 (Oldest kid room lights, Auto off start/ends time state change) - Successfully created rule
+2026-01-19 06:42:13,861 - INFO -   [API] Created new rule: oldest_kid_room_Oldest_kid_room_lights_Auto_off_control_item_state_change_5
+2026-01-19 06:42:13,862 - INFO - [RULE] Created: oldest_kid_room_Oldest_kid_room_lights_Auto_off_control_item_state_change_5 (Oldest kid room lights, Auto off control item state change) - Successfully created rule
+2026-01-19 06:42:13,864 - INFO -   [API] Created new rule: computer_room_ir_2_Computer_room_scene_cloud_item_update_chromecast_1
+2026-01-19 06:42:13,865 - INFO - [RULE] Created: computer_room_ir_2_Computer_room_scene_cloud_item_update_chromecast_1 (Computer room scene, cloud item update, chromecast) - Successfully created rule
+2026-01-19 06:42:13,867 - INFO -   [API] Created new rule: computer_room_ir_2_Computer_room_scene_cloud_item_update_computer_2
+2026-01-19 06:42:13,868 - INFO - [RULE] Created: computer_room_ir_2_Computer_room_scene_cloud_item_update_computer_2 (Computer room scene, cloud item update, computer) - Successfully created rule
+2026-01-19 06:42:13,870 - INFO -   [API] Created new rule: computer_room_ir_2_Computer_room_scene_cloud_item_update_all_off_3
+2026-01-19 06:42:13,870 - INFO - [RULE] Created: computer_room_ir_2_Computer_room_scene_cloud_item_update_all_off_3 (Computer room scene, cloud item update, all off) - Successfully created rule
+2026-01-19 06:42:13,872 - INFO -   [API] Created new rule: computer_room_ir_2_Computer_room_IR_scenes_control_command_4
+2026-01-19 06:42:13,873 - INFO - [RULE] Created: computer_room_ir_2_Computer_room_IR_scenes_control_command_4 (Computer room IR, scenes control command) - Successfully created rule
+2026-01-19 06:42:13,875 - INFO -   [API] Created new rule: computer_room_ir_2_Computer_room_IR_TV_control_command_5
+2026-01-19 06:42:13,875 - INFO - [RULE] Created: computer_room_ir_2_Computer_room_IR_TV_control_command_5 (Computer room IR, TV control command) - Successfully created rule
+2026-01-19 06:42:13,878 - INFO -   [API] Created new rule: computer_room_ir_2_Computer_room_IR_Audio_control_command_6
+2026-01-19 06:42:13,878 - INFO - [RULE] Created: computer_room_ir_2_Computer_room_IR_Audio_control_command_6 (Computer room IR, Audio control command) - Successfully created rule
+2026-01-19 06:42:13,880 - INFO -   [API] Created new rule: living_room_audio_Living_room_audio_receiver_control_visibility_wallplug_1
+2026-01-19 06:42:13,880 - INFO - [RULE] Created: living_room_audio_Living_room_audio_receiver_control_visibility_wallplug_1 (Living room audio, receiver control visibility, wallplug) - Successfully created rule
+2026-01-19 06:42:13,883 - INFO -   [API] Created new rule: living_room_audio_Living_room_audio_receiver_control_visibility_ir_blaster_2
+2026-01-19 06:42:13,883 - INFO - [RULE] Created: living_room_audio_Living_room_audio_receiver_control_visibility_ir_blaster_2 (Living room audio, receiver control visibility, ir blaster) - Successfully created rule
+2026-01-19 06:42:13,885 - INFO -   [API] Created new rule: living_room_audio_Living_room_audio_receiver_control_command_3
+2026-01-19 06:42:13,885 - INFO - [RULE] Created: living_room_audio_Living_room_audio_receiver_control_command_3 (Living room audio, receiver control command) - Successfully created rule
+2026-01-19 06:42:13,887 - INFO -   [API] Created new rule: living_room_audio_Living_room_audio_squeeze_control_command_4
+2026-01-19 06:42:13,888 - INFO - [RULE] Created: living_room_audio_Living_room_audio_squeeze_control_command_4 (Living room audio, squeeze control command) - Successfully created rule
+2026-01-19 06:42:13,890 - INFO -   [API] Created new rule: living_room_audio_Living_room_audio_chromecast_control_command_5
+2026-01-19 06:42:13,890 - INFO - [RULE] Created: living_room_audio_Living_room_audio_chromecast_control_command_5 (Living room audio, chromecast control command) - Successfully created rule
+2026-01-19 06:42:13,892 - INFO -   [API] Created new rule: bedroom_Bedroom_window_1_sensor_received_update_1
+2026-01-19 06:42:13,892 - INFO - [RULE] Created: bedroom_Bedroom_window_1_sensor_received_update_1 (Bedroom window 1 sensor received update) - Successfully created rule
+2026-01-19 06:42:13,894 - INFO -   [API] Created new rule: bedroom_Bedroom_window_2_sensor_received_update_2
+2026-01-19 06:42:13,895 - INFO - [RULE] Created: bedroom_Bedroom_window_2_sensor_received_update_2 (Bedroom window 2 sensor received update) - Successfully created rule
+2026-01-19 06:42:13,897 - INFO -   [API] Created new rule: bedroom_Bedroom_any_window_sensor_received_update_3
+2026-01-19 06:42:13,897 - INFO - [RULE] Created: bedroom_Bedroom_any_window_sensor_received_update_3 (Bedroom, any window sensor received update) - Successfully created rule
+2026-01-19 06:42:13,900 - INFO -   [API] Created new rule: laundry_room_Laundry_room_tumble_dryer_power_updated_1
+2026-01-19 06:42:13,900 - INFO - [RULE] Created: laundry_room_Laundry_room_tumble_dryer_power_updated_1 (Laundry room, tumble dryer power updated) - Successfully created rule
+2026-01-19 06:42:13,902 - INFO -   [API] Created new rule: laundry_room_Laundry_room_washing_machine_running_state_changed_2
+2026-01-19 06:42:13,903 - INFO - [RULE] Created: laundry_room_Laundry_room_washing_machine_running_state_changed_2 (Laundry room, washing machine running state changed) - Successfully created rule
+2026-01-19 06:42:13,905 - INFO -   [API] Created new rule: laundry_room_Laundry_room_tumble_dryer_running_state_changed_3
+2026-01-19 06:42:13,905 - INFO - [RULE] Created: laundry_room_Laundry_room_tumble_dryer_running_state_changed_3 (Laundry room, tumble dryer running state changed) - Successfully created rule
+2026-01-19 06:42:13,907 - INFO -   [API] Created new rule: laundry_room_Laundry_room_lights_Auto_off_time_changed_4
+2026-01-19 06:42:13,907 - INFO - [RULE] Created: laundry_room_Laundry_room_lights_Auto_off_time_changed_4 (Laundry room lights, Auto off time changed) - Successfully created rule
+2026-01-19 06:42:13,909 - INFO -   [API] Created new rule: laundry_room_Laundry_room_lights_Motion_trigger_control_change_5
+2026-01-19 06:42:13,909 - INFO - [RULE] Created: laundry_room_Laundry_room_lights_Motion_trigger_control_change_5 (Laundry room lights, Motion trigger control change) - Successfully created rule
+2026-01-19 06:42:13,911 - INFO -   [API] Created new rule: laundry_room_Laundry_room_lights_Automatic_enabledisable_motion_trigger_6
+2026-01-19 06:42:13,911 - INFO - [RULE] Created: laundry_room_Laundry_room_lights_Automatic_enabledisable_motion_trigger_6 (Laundry room lights, Automatic enable/disable motion trigger) - Successfully created rule
+2026-01-19 06:42:13,913 - INFO -   [API] Created new rule: laundry_room_Laundry_room_lights_Auto_off_control_item_state_change_7
+2026-01-19 06:42:13,914 - INFO - [RULE] Created: laundry_room_Laundry_room_lights_Auto_off_control_item_state_change_7 (Laundry room lights, Auto off control item state change) - Successfully created rule
+2026-01-19 06:42:13,916 - INFO -   [API] Created new rule: laundry_room_Laundry_room_light_sensor_data_received_8
+2026-01-19 06:42:13,916 - INFO - [RULE] Created: laundry_room_Laundry_room_light_sensor_data_received_8 (Laundry room light sensor data received) - Successfully created rule
+2026-01-19 06:42:13,918 - INFO -   [API] Created new rule: coffee_timer_Coffee_wallplug_state_change_1
+2026-01-19 06:42:13,919 - INFO - [RULE] Created: coffee_timer_Coffee_wallplug_state_change_1 (Coffee wallplug state change) - Successfully created rule
+2026-01-19 06:42:13,921 - INFO -   [API] Created new rule: coffee_timer_Coffee_control_item_state_change_2
+2026-01-19 06:42:13,921 - INFO - [RULE] Created: coffee_timer_Coffee_control_item_state_change_2 (Coffee control item state change) - Successfully created rule
+2026-01-19 06:42:13,924 - INFO -   [API] Created new rule: coffee_timer_Coffee_timeout_state_change_3
+2026-01-19 06:42:13,924 - INFO - [RULE] Created: coffee_timer_Coffee_timeout_state_change_3 (Coffee timeout state change) - Successfully created rule
+2026-01-19 06:42:13,926 - INFO -   [API] Created new rule: coffee_timer_Coffee_initialization_4
+2026-01-19 06:42:13,926 - INFO - [RULE] Created: coffee_timer_Coffee_initialization_4 (Coffee initialization) - Successfully created rule
+2026-01-19 06:42:13,928 - INFO -   [API] Created new rule: coffee_timer_Coffee_schedule_enabled_state_change_5
+2026-01-19 06:42:13,929 - INFO - [RULE] Created: coffee_timer_Coffee_schedule_enabled_state_change_5 (Coffee schedule enabled state change) - Successfully created rule
+2026-01-19 06:42:13,931 - INFO -   [API] Created new rule: coffee_timer_Coffee_schedule_hour_state_change_6
+2026-01-19 06:42:13,932 - INFO - [RULE] Created: coffee_timer_Coffee_schedule_hour_state_change_6 (Coffee schedule hour state change) - Successfully created rule
+2026-01-19 06:42:13,934 - INFO -   [API] Created new rule: coffee_timer_Coffee_schedule_minute_state_change_7
+2026-01-19 06:42:13,934 - INFO - [RULE] Created: coffee_timer_Coffee_schedule_minute_state_change_7 (Coffee schedule minute state change) - Successfully created rule
+2026-01-19 06:42:13,936 - INFO -   [API] Created new rule: living_room_lights_Living_room_lights_motion_sensor_changed_1
+2026-01-19 06:42:13,936 - INFO - [RULE] Created: living_room_lights_Living_room_lights_motion_sensor_changed_1 (Living room lights, motion sensor changed) - Successfully created rule
+2026-01-19 06:42:13,938 - INFO -   [API] Created new rule: living_room_lights_Living_room_wall_lights_Automatic_enabledisable_motion_trigger_2
+2026-01-19 06:42:13,938 - INFO - [RULE] Created: living_room_lights_Living_room_wall_lights_Automatic_enabledisable_motion_trigger_2 (Living room wall lights, Automatic enable/disable motion trigger) - Successfully created rule
+2026-01-19 06:42:13,940 - INFO -   [API] Created new rule: living_room_lights_Living_room_wall_lights_Auto_off_control_item_state_change_3
+2026-01-19 06:42:13,941 - INFO - [RULE] Created: living_room_lights_Living_room_wall_lights_Auto_off_control_item_state_change_3 (Living room wall lights, Auto off control item state change) - Successfully created rule
+2026-01-19 06:42:13,941 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:42:13,941 - INFO - Execution completed at 2026-01-19 06:42:13.941517
+2026-01-19 06:42:13,941 - INFO - Total duration: 18.73 seconds
+2026-01-19 06:42:13,941 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:42:13,941 - INFO - Items Created: 109
+2026-01-19 06:42:13,942 - INFO - Items Updated: 0
+2026-01-19 06:42:13,942 - INFO - Rules Created: 46
+2026-01-19 06:42:13,942 - INFO - Rules Skipped: 0
+2026-01-19 06:42:13,942 - INFO - Bindings Installed: 4
+2026-01-19 06:42:13,942 - INFO - Bindings Failed: 0
+2026-01-19 06:42:13,942 - INFO - Bindings Not Installable: 0
+2026-01-19 06:42:13,942 - INFO - Errors: 1
+2026-01-19 06:42:13,942 - INFO - Success Rate: 99.37%
+2026-01-19 06:42:13,942 - INFO - 
+All logs saved to: shared_data/20260119_064155_regex_openhab-config-master_15
+2026-01-19 06:42:13,942 - INFO - Created completion marker: shared_data/20260119_064155_regex_openhab-config-master_15/complete.txt

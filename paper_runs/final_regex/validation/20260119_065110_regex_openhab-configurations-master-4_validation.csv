@@ -1,0 +1,39 @@
+SUMMARY
+App Name,openhab-configurations-master-4
+Experiment Mode,regex
+Execution Folder,20260119_065110_regex_openhab-configurations-master-4
+Total Expected,15
+Total Created,16
+Correctly Created,9
+Misconfigured,6
+Missing,0
+Extra,1
+Accuracy (%),60.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Fing_NumHosts,Number,Fing Num Host on Net [%d]
+Mail_Test,Switch,Mail Test
+Hue_Color_1,Color,Color Hue 1
+NetworkHealth_OwnersDevice,Switch,Owners Device
+Hue_Color_2,Color,Color Hue 2
+Hue_Color_3,Color,Color Hue 3
+Twitter_Test,Switch,Twitter Test
+XbmcLiving_Stop,Switch,Living Stop
+XbmcLiving_State,String,Living State [%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Hue_OnOff,Group,Switch,Type mismatch
+VoiceCommand,String,Switch,Type mismatch
+Lamp_Scene,Number,Switch,Type mismatch
+HueLights,Group,Switch,Type mismatch
+Netatmo_Winti_Indoor_Noise,Number,Contact,Type mismatch
+DeviceOwner,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+XMBC_Player_Title,Switch,Created

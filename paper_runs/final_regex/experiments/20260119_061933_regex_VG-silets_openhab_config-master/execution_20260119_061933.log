@@ -1,0 +1,114 @@
+2026-01-19 06:19:33,937 - INFO - Execution started at 2026-01-19 06:19:33.937944
+2026-01-19 06:19:33,938 - INFO - Output directory: shared_data/20260119_061933_regex_VG-silets_openhab_config-master
+2026-01-19 06:19:33,938 - INFO - Output directory: shared_data/20260119_061933_regex_VG-silets_openhab_config-master
+2026-01-19 06:19:33,938 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:19:33,938 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:19:33,940 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:19:36,946 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:19:39,950 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:19:43,030 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:19:46,049 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:19:49,079 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:19:49,080 - INFO - Fetched - 31 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:19:49,080 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:19:49,080 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:19:49,080 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:19:49,080 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:19:49,090 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:19:49,090 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-19 06:19:49,097 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:19:49,097 - INFO - Deleted 0 rules, failed 1.
+2026-01-19 06:19:49,097 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:19:49,097 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:19:49,107 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:19:49,107 - INFO - [WARN] No filter specified. Deleting all 31 items.
+2026-01-19 06:19:49,112 - INFO -   [DELETED] Item: Lodowka
+2026-01-19 06:19:49,115 - INFO -   [DELETED] Item: Humidity_GF_Balcony
+2026-01-19 06:19:49,118 - INFO -   [DELETED] Item: Light_GF_Balcony
+2026-01-19 06:19:49,121 - INFO -   [DELETED] Item: Light_GF_Bedroom_CeilingSL
+2026-01-19 06:19:49,124 - INFO -   [DELETED] Item: Pressure
+2026-01-19 06:19:49,127 - INFO -   [DELETED] Item: Temperature_GF_Balcony
+2026-01-19 06:19:49,130 - INFO -   [DELETED] Item: Voltage_GF_Kitchen
+2026-01-19 06:19:49,132 - INFO -   [DELETED] Item: PresenceCayco_PhoneMqttHome
+2026-01-19 06:19:49,135 - INFO -   [DELETED] Item: Lightning
+2026-01-19 06:19:49,137 - INFO -   [DELETED] Item: TestSwitch
+2026-01-19 06:19:49,142 - INFO -   [DELETED] Item: LightningDistance
+2026-01-19 06:19:49,146 - INFO -   [DELETED] Item: Light_GF_ToiletS
+2026-01-19 06:19:49,149 - INFO -   [DELETED] Item: Humidity_GF_Toilet
+2026-01-19 06:19:49,152 - INFO -   [DELETED] Item: Light_GF_Bath
+2026-01-19 06:19:49,155 - INFO -   [DELETED] Item: Temperature_GF_Kitchen
+2026-01-19 06:19:49,158 - INFO -   [DELETED] Item: Gas_GF_Kitchen
+2026-01-19 06:19:49,161 - INFO -   [DELETED] Item: Light_GF_Toilet
+2026-01-19 06:19:49,165 - INFO -   [DELETED] Item: RGBLight1
+2026-01-19 06:19:49,169 - INFO -   [DELETED] Item: RGBLight3
+2026-01-19 06:19:49,172 - INFO -   [DELETED] Item: Scene_General
+2026-01-19 06:19:49,174 - INFO -   [DELETED] Item: FanSwitch
+2026-01-19 06:19:49,176 - INFO -   [DELETED] Item: Light_LivingroomC
+2026-01-19 06:19:49,178 - INFO -   [DELETED] Item: PresenceMagda_PhoneMqttHome
+2026-01-19 06:19:49,181 - INFO -   [DELETED] Item: RGBLight
+2026-01-19 06:19:49,184 - INFO -   [DELETED] Item: RuchKorytarz
+2026-01-19 06:19:49,186 - INFO -   [DELETED] Item: Light_GF_Living_TableSL
+2026-01-19 06:19:49,188 - INFO -   [DELETED] Item: Lights
+2026-01-19 06:19:49,191 - INFO -   [DELETED] Item: Rain
+2026-01-19 06:19:49,194 - INFO -   [DELETED] Item: Noise_GF_Bath
+2026-01-19 06:19:49,197 - INFO -   [DELETED] Item: Pranie
+2026-01-19 06:19:49,200 - INFO -   [DELETED] Item: Window_GF_Fridge
+2026-01-19 06:19:49,200 - INFO - Deleted 31 items, failed 0.
+2026-01-19 06:19:49,200 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:19:49,201 - INFO - 
+--- Creating 6 Items ---
+2026-01-19 06:19:49,209 - INFO - [API] Created new item: gate_Humidity
+2026-01-19 06:19:49,209 - INFO - [ITEM] Created: gate_Humidity (Number) - Successfully created item
+2026-01-19 06:19:49,212 - INFO - [API] Created new item: gate_heartbeat
+2026-01-19 06:19:49,213 - INFO - [ITEM] Created: gate_heartbeat (Number) - Successfully created item
+2026-01-19 06:19:49,215 - INFO - [API] Created new item: alarm_msg
+2026-01-19 06:19:49,215 - INFO - [ITEM] Created: alarm_msg (Number) - Successfully created item
+2026-01-19 06:19:49,217 - INFO - [API] Created new item: gate_Temperature
+2026-01-19 06:19:49,218 - INFO - [ITEM] Created: gate_Temperature (Number) - Successfully created item
+2026-01-19 06:19:49,220 - INFO - [API] Created new item: gate_alive
+2026-01-19 06:19:49,221 - INFO - [ITEM] Created: gate_alive (Switch) - Successfully created item
+2026-01-19 06:19:49,223 - INFO - [API] Created new item: alarm
+2026-01-19 06:19:49,224 - INFO - [ITEM] Created: alarm (Number) - Successfully created item
+2026-01-19 06:19:49,224 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:19:49,225 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:19:49,225 - INFO -   - telegram: Telegram actions (in 2 file(s))
+2026-01-19 06:19:49,225 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:19:49,231 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 06:19:49,231 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 06:19:49,231 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 06:19:49,232 - INFO - 
+--- Creating 4 Rules ---
+2026-01-19 06:19:49,238 - INFO -   [API] Created new rule: keepalive_update_gate_keepalive_1
+2026-01-19 06:19:49,238 - INFO - [RULE] Created: keepalive_update_gate_keepalive_1 (update_gate_keepalive) - Successfully created rule
+2026-01-19 06:19:49,241 - INFO -   [API] Created new rule: keepalive_send_lost_connection_alert_2
+2026-01-19 06:19:49,242 - INFO - [RULE] Created: keepalive_send_lost_connection_alert_2 (send_lost_connection_alert) - Successfully created rule
+2026-01-19 06:19:49,244 - INFO -   [API] Created new rule: keepalive_send_return_connection_alert_3
+2026-01-19 06:19:49,245 - INFO - [RULE] Created: keepalive_send_return_connection_alert_3 (send_return_connection_alert) - Successfully created rule
+2026-01-19 06:19:49,247 - INFO -   [API] Created new rule: alarm_catch_switching_from_buttons_1
+2026-01-19 06:19:49,247 - INFO - [RULE] Created: alarm_catch_switching_from_buttons_1 (catch_switching_from_buttons) - Successfully created rule
+2026-01-19 06:19:49,248 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:19:49,248 - INFO - Execution completed at 2026-01-19 06:19:49.248116
+2026-01-19 06:19:49,248 - INFO - Total duration: 15.31 seconds
+2026-01-19 06:19:49,248 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:19:49,248 - INFO - Items Created: 6
+2026-01-19 06:19:49,248 - INFO - Items Updated: 0
+2026-01-19 06:19:49,248 - INFO - Rules Created: 4
+2026-01-19 06:19:49,248 - INFO - Rules Skipped: 0
+2026-01-19 06:19:49,248 - INFO - Bindings Installed: 1
+2026-01-19 06:19:49,248 - INFO - Bindings Failed: 0
+2026-01-19 06:19:49,248 - INFO - Bindings Not Installable: 0
+2026-01-19 06:19:49,248 - INFO - Errors: 1
+2026-01-19 06:19:49,248 - INFO - Success Rate: 90.91%
+2026-01-19 06:19:49,248 - INFO - 
+All logs saved to: shared_data/20260119_061933_regex_VG-silets_openhab_config-master
+2026-01-19 06:19:49,249 - INFO - Created completion marker: shared_data/20260119_061933_regex_VG-silets_openhab_config-master/complete.txt

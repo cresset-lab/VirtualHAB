@@ -1,0 +1,126 @@
+2026-01-21 07:53:44,735 - INFO - Execution started at 2026-01-21 07:53:44.735647
+2026-01-21 07:53:44,736 - INFO - Output directory: shared_data/20260121_075344_gemini_openhab-configs-master-3
+2026-01-21 07:53:44,736 - INFO - Output directory: shared_data/20260121_075344_gemini_openhab-configs-master-3
+2026-01-21 07:53:44,736 - INFO - === Experiment Configuration ===
+2026-01-21 07:53:44,736 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 07:53:44,736 - INFO - USE_GEMINI: True
+2026-01-21 07:53:44,736 - INFO - ================================
+2026-01-21 07:53:44,737 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:53:44,737 - INFO - Waiting for OpenHAB to start...
+2026-01-21 07:53:44,739 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:53:47,742 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:53:50,795 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:53:53,850 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 07:53:56,875 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:53:59,895 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:02,902 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:05,915 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:08,927 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:11,946 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:14,999 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:18,017 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:21,031 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:24,043 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:27,057 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:30,071 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:33,086 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:36,102 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:39,128 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:42,148 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:45,156 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 07:54:45,157 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 07:54:45,157 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 07:54:45,157 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 07:54:45,158 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 07:54:45,230 - INFO - [API] Fetched all rules successfully.
+2026-01-21 07:54:45,230 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 07:54:45,238 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 07:54:45,238 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 07:54:45,238 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 07:54:45,238 - INFO - 
+--- Deleting All Items ---
+2026-01-21 07:54:45,241 - INFO - [API] Fetched all items successfully.
+2026-01-21 07:54:45,241 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 07:54:45,241 - INFO - No items to delete.
+2026-01-21 07:54:45,241 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 07:54:45,242 - INFO - 
+--- Extracting Items from 6 Rule Files ---
+2026-01-21 07:54:45,242 - INFO - [Gemini Mode] Using Gemini API to extract items from 6 rule files
+2026-01-21 07:57:15,324 - INFO - [Extraction Complete] Found 9 items
+2026-01-21 07:57:15,324 - INFO - 
+--- Creating 9 Items ---
+2026-01-21 07:57:15,422 - INFO - [API] Created new item: Sunset_Event
+2026-01-21 07:57:15,423 - INFO - [ITEM] Created: Sunset_Event (Switch) - Successfully created item
+2026-01-21 07:57:15,428 - INFO - [API] Created new item: IndiaReadingLights
+2026-01-21 07:57:15,428 - INFO - [ITEM] Created: IndiaReadingLights (Switch) - Successfully created item
+2026-01-21 07:57:15,433 - INFO - [API] Created new item: GarageDoorSensor
+2026-01-21 07:57:15,434 - INFO - [ITEM] Created: GarageDoorSensor (Switch) - Successfully created item
+2026-01-21 07:57:15,439 - INFO - [API] Created new item: MasterBathLights
+2026-01-21 07:57:15,440 - INFO - [ITEM] Created: MasterBathLights (Dimmer) - Successfully created item
+2026-01-21 07:57:15,445 - INFO - [API] Created new item: Github_Pull_Configs
+2026-01-21 07:57:15,445 - INFO - [ITEM] Created: Github_Pull_Configs (Switch) - Successfully created item
+2026-01-21 07:57:15,469 - INFO - [API] Updated existing item: Sunset_Event
+2026-01-21 07:57:15,470 - INFO - [ITEM] Updated: Sunset_Event (Switch) - Successfully updated item
+2026-01-21 07:57:15,474 - INFO - [API] Created new item: PatioWallLight
+2026-01-21 07:57:15,475 - INFO - [ITEM] Created: PatioWallLight (Switch) - Successfully created item
+2026-01-21 07:57:15,479 - INFO - [API] Updated existing item: Sunset_Event
+2026-01-21 07:57:15,479 - INFO - [ITEM] Updated: Sunset_Event (Switch) - Successfully updated item
+2026-01-21 07:57:15,483 - INFO - [API] Created new item: ArdenReadingLights
+2026-01-21 07:57:15,483 - INFO - [ITEM] Created: ArdenReadingLights (Switch) - Successfully created item
+2026-01-21 07:57:15,483 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 07:57:15,485 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 07:57:15,485 - INFO -   - mail: Mail actions (sendMail) (in 1 file(s))
+2026-01-21 07:57:15,485 - INFO - 
+--- Installing Bindings ---
+2026-01-21 07:57:15,491 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-21 07:57:15,491 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-21 07:57:15,491 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-21 07:57:15,493 - INFO - 
+--- Creating 12 Rules ---
+2026-01-21 07:57:15,501 - INFO -   [API] Created new rule: india_Reading_Lights__On_At_Sunset_1
+2026-01-21 07:57:15,502 - INFO - [RULE] Created: india_Reading_Lights__On_At_Sunset_1 (Reading Lights - On At Sunset) - Successfully created rule
+2026-01-21 07:57:15,505 - INFO -   [API] Created new rule: india_Reading_Lights__Off_at_1030pm_2
+2026-01-21 07:57:15,505 - INFO - [RULE] Created: india_Reading_Lights__Off_at_1030pm_2 (Reading Lights - Off at 10:30pm) - Successfully created rule
+2026-01-21 07:57:15,508 - INFO -   [API] Created new rule: garage-door_Garage_Door_Opens_1
+2026-01-21 07:57:15,508 - INFO - [RULE] Created: garage-door_Garage_Door_Opens_1 (Garage Door Opens) - Successfully created rule
+2026-01-21 07:57:15,511 - INFO -   [API] Created new rule: garage-door_Garage_Door_Closes_2
+2026-01-21 07:57:15,511 - INFO - [RULE] Created: garage-door_Garage_Door_Closes_2 (Garage Door Closes) - Successfully created rule
+2026-01-21 07:57:15,513 - INFO -   [API] Created new rule: bedtime_Bathroom_Lights__75_at_8_1
+2026-01-21 07:57:15,514 - INFO - [RULE] Created: bedtime_Bathroom_Lights__75_at_8_1 (Bathroom Lights - 75% at 8) - Successfully created rule
+2026-01-21 07:57:15,517 - INFO -   [API] Created new rule: bedtime_Bathroom_Lights__50_at_9_2
+2026-01-21 07:57:15,517 - INFO - [RULE] Created: bedtime_Bathroom_Lights__50_at_9_2 (Bathroom Lights - 50% at 9) - Successfully created rule
+2026-01-21 07:57:15,519 - INFO -   [API] Created new rule: bedtime_Bathroom_Lights__25_at_10_3
+2026-01-21 07:57:15,520 - INFO - [RULE] Created: bedtime_Bathroom_Lights__25_at_10_3 (Bathroom Lights - 25% at 10) - Successfully created rule
+2026-01-21 07:57:15,523 - INFO -   [API] Created new rule: virtual_Reset_Config_Switch_1
+2026-01-21 07:57:15,523 - INFO - [RULE] Created: virtual_Reset_Config_Switch_1 (Reset Config Switch) - Successfully created rule
+2026-01-21 07:57:15,526 - INFO -   [API] Created new rule: patio_Patio_Illumination__On_At_Sunset_1
+2026-01-21 07:57:15,526 - INFO - [RULE] Created: patio_Patio_Illumination__On_At_Sunset_1 (Patio Illumination - On At Sunset) - Successfully created rule
+2026-01-21 07:57:15,530 - INFO -   [API] Created new rule: patio_Patio_Illumination__Off_At_Midnight_2
+2026-01-21 07:57:15,530 - INFO - [RULE] Created: patio_Patio_Illumination__Off_At_Midnight_2 (Patio Illumination - Off At Midnight) - Successfully created rule
+2026-01-21 07:57:15,533 - INFO -   [API] Created new rule: arden_Reading_Lights__On_At_Sunset_1
+2026-01-21 07:57:15,533 - INFO - [RULE] Created: arden_Reading_Lights__On_At_Sunset_1 (Reading Lights - On At Sunset) - Successfully created rule
+2026-01-21 07:57:15,535 - INFO -   [API] Created new rule: arden_Reading_Lights__Off_at_1030pm_2
+2026-01-21 07:57:15,536 - INFO - [RULE] Created: arden_Reading_Lights__Off_at_1030pm_2 (Reading Lights - Off at 10:30pm) - Successfully created rule
+2026-01-21 07:57:15,536 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 07:57:15,536 - INFO - Execution completed at 2026-01-21 07:57:15.536436
+2026-01-21 07:57:15,536 - INFO - Total duration: 210.80 seconds
+2026-01-21 07:57:15,537 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 07:57:15,537 - INFO - Items Created: 7
+2026-01-21 07:57:15,537 - INFO - Items Updated: 2
+2026-01-21 07:57:15,537 - INFO - Rules Created: 12
+2026-01-21 07:57:15,537 - INFO - Rules Skipped: 0
+2026-01-21 07:57:15,537 - INFO - Bindings Installed: 1
+2026-01-21 07:57:15,537 - INFO - Bindings Failed: 0
+2026-01-21 07:57:15,537 - INFO - Bindings Not Installable: 0
+2026-01-21 07:57:15,537 - INFO - Errors: 2
+2026-01-21 07:57:15,537 - INFO - Success Rate: 90.91%
+2026-01-21 07:57:15,538 - INFO - 
+All logs saved to: shared_data/20260121_075344_gemini_openhab-configs-master-3
+2026-01-21 07:57:15,538 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_075344_gemini_openhab-configs-master-3/complete.txt

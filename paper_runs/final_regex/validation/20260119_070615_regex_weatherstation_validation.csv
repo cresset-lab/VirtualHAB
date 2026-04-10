@@ -1,0 +1,30 @@
+SUMMARY
+App Name,weatherstation
+Experiment Mode,regex
+Execution Folder,20260119_070615_regex_weatherstation
+Total Expected,7
+Total Created,7
+Correctly Created,5
+Misconfigured,2
+Missing,0
+Extra,0
+Accuracy (%),71.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+TF_Barometer,Number,Pressure [%.1f mBar]
+TF_Button0,Switch,Button0
+TF_Humdity,Number,Humidity [%.1f %%]
+TF_AmbientLight,Number,Luminance [%.1f Lux]
+TF_Barometer_Temperature,Number,Temperature [%.1f °C]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+TF_LCDBacklight,Switch,Number,Type mismatch
+TF_LCD,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

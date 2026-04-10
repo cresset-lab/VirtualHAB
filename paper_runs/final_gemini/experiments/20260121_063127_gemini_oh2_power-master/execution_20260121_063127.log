@@ -1,0 +1,96 @@
+2026-01-21 06:31:27,630 - INFO - Execution started at 2026-01-21 06:31:27.629978
+2026-01-21 06:31:27,630 - INFO - Output directory: shared_data/20260121_063127_gemini_oh2_power-master
+2026-01-21 06:31:27,630 - INFO - Output directory: shared_data/20260121_063127_gemini_oh2_power-master
+2026-01-21 06:31:27,631 - INFO - === Experiment Configuration ===
+2026-01-21 06:31:27,631 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:31:27,631 - INFO - USE_GEMINI: True
+2026-01-21 06:31:27,631 - INFO - ================================
+2026-01-21 06:31:27,631 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:31:27,632 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:31:27,634 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:31:30,640 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:31:33,687 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:31:36,780 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:31:39,819 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:31:42,834 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:31:45,839 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:31:48,871 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:31:51,895 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:31:54,902 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:31:57,924 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:00,959 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:03,976 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:06,995 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:10,011 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:13,026 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:16,042 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:19,056 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:22,072 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:25,085 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:28,087 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 06:32:28,087 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:32:28,087 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:32:28,088 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:32:28,088 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:32:28,106 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:32:28,106 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 06:32:28,115 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:32:28,115 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 06:32:28,115 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:32:28,115 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:32:28,118 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:32:28,118 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 06:32:28,118 - INFO - No items to delete.
+2026-01-21 06:32:28,118 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:32:28,119 - INFO - 
+--- Extracting Items from 3 Rule Files ---
+2026-01-21 06:32:28,119 - INFO - [Gemini Mode] Using Gemini API to extract items from 3 rule files
+2026-01-21 06:33:46,703 - INFO - [Extraction Complete] Found 8 items
+2026-01-21 06:33:46,704 - INFO - 
+--- Creating 8 Items ---
+2026-01-21 06:33:46,803 - INFO - [API] Created new item: power_l1
+2026-01-21 06:33:46,803 - INFO - [ITEM] Created: power_l1 (Number) - Successfully created item
+2026-01-21 06:33:46,809 - INFO - [API] Created new item: balanced_power
+2026-01-21 06:33:46,809 - INFO - [ITEM] Created: balanced_power (Number) - Successfully created item
+2026-01-21 06:33:46,814 - INFO - [API] Created new item: power_l2
+2026-01-21 06:33:46,815 - INFO - [ITEM] Created: power_l2 (Number) - Successfully created item
+2026-01-21 06:33:46,823 - INFO - [API] Created new item: power_l3
+2026-01-21 06:33:46,824 - INFO - [ITEM] Created: power_l3 (Number) - Successfully created item
+2026-01-21 06:33:46,830 - INFO - [API] Created new item: power_grid
+2026-01-21 06:33:46,830 - INFO - [ITEM] Created: power_grid (Number) - Successfully created item
+2026-01-21 06:33:46,852 - INFO - [API] Updated existing item: balanced_power
+2026-01-21 06:33:46,852 - INFO - [ITEM] Updated: balanced_power (Number) - Successfully updated item
+2026-01-21 06:33:46,857 - INFO - [API] Created new item: heating_pwm
+2026-01-21 06:33:46,858 - INFO - [ITEM] Created: heating_pwm (Number) - Successfully created item
+2026-01-21 06:33:46,862 - INFO - [API] Created new item: pwm_out
+2026-01-21 06:33:46,862 - INFO - [ITEM] Created: pwm_out (String) - Successfully created item
+2026-01-21 06:33:46,862 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:33:46,863 - INFO - No bindings found in rules dataset
+2026-01-21 06:33:46,864 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 06:33:46,874 - INFO -   [API] Created new rule: logging_PowerLogging_1
+2026-01-21 06:33:46,874 - INFO - [RULE] Created: logging_PowerLogging_1 (PowerLogging) - Successfully created rule
+2026-01-21 06:33:46,874 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:33:46,875 - INFO - Execution completed at 2026-01-21 06:33:46.875002
+2026-01-21 06:33:46,875 - INFO - Total duration: 139.25 seconds
+2026-01-21 06:33:46,875 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:33:46,875 - INFO - Items Created: 7
+2026-01-21 06:33:46,875 - INFO - Items Updated: 1
+2026-01-21 06:33:46,875 - INFO - Rules Created: 1
+2026-01-21 06:33:46,875 - INFO - Rules Skipped: 0
+2026-01-21 06:33:46,875 - INFO - Bindings Installed: 0
+2026-01-21 06:33:46,875 - INFO - Bindings Failed: 0
+2026-01-21 06:33:46,875 - INFO - Bindings Not Installable: 0
+2026-01-21 06:33:46,876 - INFO - Errors: 2
+2026-01-21 06:33:46,876 - INFO - Success Rate: 77.78%
+2026-01-21 06:33:46,876 - INFO - 
+All logs saved to: shared_data/20260121_063127_gemini_oh2_power-master
+2026-01-21 06:33:46,876 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_063127_gemini_oh2_power-master/complete.txt

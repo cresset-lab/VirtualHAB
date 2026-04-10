@@ -1,0 +1,179 @@
+// DLink Window Sensors
+Group   gWindowSensorLivingRoom "Terrassentür Wohnzimmer"   <window>    (Wohnzimmer)    ["Window"] {
+    widget="oh-label-card" [
+        item="DCH_Kontakt",
+        footer="Wohnzimmer",
+        icon="oh:window",
+        title="Terrasse",
+        label="=items.DCH_Kontakt.state",
+        action="group",
+        actionGroupPopupItem="gWindowSensorLivingRoom"
+    ],
+    listWidget="oh-list-item" [
+        title="Terrasse",
+        item="DCH_Kontakt",
+        iconUseState=false,
+        iconColor="=items.DCH_Kontakt.state === 'OPEN' ? 'green' : 'gray' ",
+        icon="oh:window",
+        badge="=items.DCH_Kontakt.state",
+        badgeColor="=items.DCH_Kontakt.state === 'OPEN' ? 'green' : 'gray'",
+        action="group",
+        actionGroupPopupItem="gWindowSensorLivingRoom"
+    ],
+    cellWidget="oh-label-cell" [
+        item="DCH_Kontakt",
+        subtitle="Wohnzimmer",
+        icon="oh:window",
+        action="group",
+        actionGroupPopupItem="gWindowSensorLivingRoom",
+        label="=items.DCH_Kontakt.state",
+        title="Terrasse",
+        expandable=false,
+        color="green",
+        footer="=dayjs(items.DCH_Kontakt_LastOpen.state).fromNow()"
+    ]
+}
+Group   gWindowSensorMaria "Fenster Maria"   <window>    (Kinderzimmer_Maria)    ["Window"] {
+    widget="oh-label-card" [
+        item="DCH_KID_Kontakt",
+        footer="Kinderzimmer",
+        icon="oh:window",
+        title="Maria",
+        label="=items.DCH_KID_Kontakt.state",
+        action="group",
+        actionGroupPopupItem="gWindowSensorMaria"
+    ],
+    listWidget="oh-list-item" [
+        title="Maria",
+        item="DCH_KID_Kontakt",
+        iconUseState=false,
+        iconColor="=items.DCH_KID_Kontakt.state === 'OPEN' ? 'green' : 'gray' ",
+        icon="oh:window",
+        badge="=items.DCH_KID_Kontakt.state",
+        badgeColor="=items.DCH_KID_Kontakt.state === 'OPEN' ? 'green' : 'gray'",
+        action="group",
+        actionGroupPopupItem="gWindowSensorMaria"
+    ],
+    cellWidget="oh-label-cell" [
+        item="DCH_KID_Kontakt",
+        subtitle="Kinderzimmer",
+        icon="oh:window",
+        action="group",
+        actionGroupPopupItem="gWindowSensorMaria",
+        label="=items.DCH_KID_Kontakt.state",
+        title="Maria",
+        expandable=false,
+        color="green",
+        footer="=dayjs(items.DCH_KID_Kontakt_LastOpen.state).fromNow()"
+    ]
+}
+Group   gWindowSensorTim "Fenster Tim"   <window>    (Kinderzimmer_Tim)    ["Window"] {
+    widget="oh-label-card" [
+        item="DCH_WORK_Kontakt",
+        footer="Kinderzimmer",
+        icon="oh:window",
+        title="Tim",
+        label="=items.DCH_WORK_Kontakt.state",
+        action="group",
+        actionGroupPopupItem="gWindowSensorTim"
+    ],
+    listWidget="oh-list-item" [
+        title="Tim",
+        item="DCH_WORK_Kontakt",
+        iconUseState=false,
+        iconColor="=items.DCH_WORK_Kontakt.state === 'OPEN' ? 'green' : 'gray' ",
+        icon="oh:window",
+        badge="=items.DCH_WORK_Kontakt.state",
+        badgeColor="=items.DCH_WORK_Kontakt.state === 'OPEN' ? 'green' : 'gray'",
+        action="group",
+        actionGroupPopupItem="gWindowSensorTim"
+    ],
+    cellWidget="oh-label-cell" [
+        item="DCH_WORK_Kontakt",
+        subtitle="Kinderzimmer",
+        icon="oh:window",
+        action="group",
+        actionGroupPopupItem="gWindowSensorTim",
+        label="=items.DCH_WORK_Kontakt.state",
+        title="Tim",
+        expandable=false,
+        color="green",
+        footer="=dayjs(items.DCH_WORK_Kontakt_LastOpen.state).fromNow()"
+    ]
+}
+Group   gWindowSensorBedroom "Fenster Schlafzimmer"   <window>    (Schlafzimmer)    ["Window"] {
+    widget="oh-label-card" [
+        item="DCH_WT_Kontakt",
+        icon="oh:window",
+        title="Schlafzimmer",
+        label="=items.DCH_WT_Kontakt.state",
+        action="group",
+        actionGroupPopupItem="gWindowSensorBedroom"
+    ],
+    listWidget="oh-list-item" [
+        title="Schlafzimmer",
+        item="DCH_WT_Kontakt",
+        iconUseState=false,
+        iconColor="=items.DCH_WT_Kontakt.state === 'OPEN' ? 'green' : 'gray' ",
+        icon="oh:window",
+        badge="=items.DCH_WT_Kontakt.state",
+        badgeColor="=items.DCH_WT_Kontakt.state === 'OPEN' ? 'green' : 'gray'",
+        action="group",
+        actionGroupPopupItem="gWindowSensorBedroom"
+    ],
+    cellWidget="oh-label-cell" [
+        item="DCH_WT_Kontakt",
+        icon="oh:window",
+        action="group",
+        actionGroupPopupItem="gWindowSensorBedroom",
+        label="=items.DCH_WT_Kontakt.state",
+        title="Schlafzimmer",
+        expandable=false,
+        color="green",
+        footer="=dayjs(items.DCH_WT_Kontakt_LastOpen.state).fromNow()"
+    ]
+}
+
+/* D-Link Kinderzimmer Maria */
+Contact	DCH_KID_Kontakt	"Maria Fenster [MAP(OpenClosed_Window.map):%s]" <contact>   (ContactSensors,gWindowSensorMaria) ["Opening","OpenState"]  { channel="zwave:device:162ba72dc55:node13:sensor_door" }
+Number	DCH_KID_Temperatur	"Maria Temperatur [%.1f °C]"    <temperature>	(Charting, TemperatureSensors,gWindowSensorMaria)	["Measurement", "Temperature"]  { channel="zwave:device:162ba72dc55:node13:sensor_temperature" }
+Number	DCH_KID_Helligkeit	"Maria Helligkeit [%.0f %%]"	<sun>	(gWindowSensorMaria)		["Measurement"]  { channel="zwave:device:162ba72dc55:node13:sensor_luminance" }
+Number DCH_KID_Battery	"Maria Batterie [%d %%]"	<batterylevel>  (BatteryStatus,gWindowSensorMaria) 	["Measurement", "Level"]  { channel="zwave:device:162ba72dc55:node13:battery-level" }
+DateTime DCH_KID_Kontakt_LastOpen	"Letzte Lüftung [%1$td.%1$tm. %1$tH:%1$tM]"	(gWindowSensorMaria)  ["Measurement","Timestamp"]
+Number DCH_KID_Kontakt_Lueftungsdauer	"Letzte Lüftungsdauer [%.0f min]"	(Charting,gWindowSensorMaria)	
+Number DCH_KID_Kontakt_LueftungenProWoche	"Anzahl Lüftungen diese Woche [%.0f]"	(Init,Charting,gWindowSensorMaria)	
+Number DCH_KID_Kontakt_LueftungenWoechentlich "Lüftungen/Woche (avg.) [%.0f]"	(Charting,gWindowSensorMaria)	
+DateTime DCH_KID_Kontakt_LastWakeup "Maria Fenster [%1$td.%1$tm.%1$tY %1$tH:%1$tM:%1$tS]" <calendar> (gWindowSensorMaria,zwaveLastWakeup)   ["Measurement","Timestamp"]   {name="zwave:device:162ba72dc55:node13"} 
+
+/* D-Link Sensor Terrassentuer */
+Contact	DCH_Kontakt	"Terrassentür [MAP(OpenClosed_Window.map):%s]"	<contact>	(DCH_Kontakt_Chart,ContactSensors,gWindowSensorLivingRoom) ["Opening","OpenState"]		{ channel="zwave:device:162ba72dc55:node6:sensor_door" }
+Number	DCH_Temperatur	"Terrassentür Temperatur [%.1f °C]"	<temperature>	(Charting, TemperatureSensors,gWindowSensorLivingRoom)	["Measurement", "Temperature"]  { channel="zwave:device:162ba72dc55:node6:sensor_temperature" }
+Number	DCH_Helligkeit	"Terrassentür Helligkeit [%.0f %%]"	<sun>	(gWindowSensorLivingRoom)	["Measurement"]  { channel="zwave:device:162ba72dc55:node6:sensor_luminance" }
+Number DCH_Battery	"Terrassentür Batterie [%d %%]"		<batterylevel>  (BatteryStatus,gWindowSensorLivingRoom) ["Measurement", "Level"]  { channel="zwave:device:162ba72dc55:node6:battery-level" }
+DateTime DCH_Kontakt_LastOpen	"Letzte Lüftung [%1$td.%1$tm. %1$tH:%1$tM]"	(gWindowSensorLivingRoom)  ["Measurement","Timestamp"]
+Number DCH_Kontakt_Lueftungsdauer	"Letzte Lüftungsdauer [%.0f min]"	<clock>	(Charting,gWindowSensorLivingRoom)
+Number DCH_Kontakt_LueftungenProWoche	"Anzahl Lüftungen diese Woche [%.0f]"	(Charting, Init,gWindowSensorLivingRoom)
+Number DCH_Kontakt_LueftungenWoechentlich "Lüftungen/Woche (avg.) [%.0f]"	(Charting,gWindowSensorLivingRoom)
+DateTime DCH_Kontakt_LastWakeup "Terrassentür [%1$td.%1$tm.%1$tY %1$tH:%1$tM:%1$tS]" <calendar> (gWindowSensorLivingRoom,zwaveLastWakeup)   ["Measurement","Timestamp"]   {name="zwave:device:162ba72dc55:node6"} 
+
+/* D-Link Sensor Schlafzimmer */
+Contact	DCH_WT_Kontakt	"Schlafzimmerfenster [MAP(OpenClosed_Window.map):%s]"	<contact>	(ContactSensors,gWindowSensorBedroom) ["Opening","OpenState"]    { channel="zwave:device:162ba72dc55:node9:sensor_door" }
+Number	DCH_WT_Temperatur	"Schlafzimmer Temperatur [%.1f °C]"	<temperature>	(Charting, TemperatureSensors,gWindowSensorBedroom)   ["Measurement", "Temperature"]  { channel="zwave:device:162ba72dc55:node9:sensor_temperature" }
+Number	DCH_WT_Helligkeit	"Schlafzimmer Helligkeit [%.0f %%]"	<sun>	(gWindowSensorBedroom) ["Measurement"]    { channel="zwave:device:162ba72dc55:node9:sensor_luminance" }
+Number DCH_WT_Battery	"Schlafen Batterie [%d %%]" <batterylevel>  (BatteryStatus,gWindowSensorBedroom)   ["Measurement", "Level"]   { channel="zwave:device:162ba72dc55:node9:battery-level" }
+DateTime DCH_WT_Kontakt_LastOpen	"Letzte Lüftung [%1$td.%1$tm. %1$tH:%1$tM]"	(gWindowSensorBedroom)  ["Measurement","Timestamp"]
+Number DCH_WT_Kontakt_Lueftungsdauer	"Letzte Lüftungsdauer [%.0f min]"	<clock>	(Charting,gWindowSensorBedroom)	
+Number DCH_WT_Kontakt_LueftungenProWoche	"Anzahl Lüftungen diese Woche [%.0f]"	(Init,Charting,gWindowSensorBedroom)	
+Number DCH_WT_Kontakt_LueftungenWoechentlich "Lüftungen/Woche (avg.) [%.0f]"	(Charting,gWindowSensorBedroom)	
+DateTime DCH_WT_Kontakt_LastWakeup "Schlafen [%1$td.%1$tm.%1$tY %1$tH:%1$tM:%1$tS]" <calendar> (gWindowSensorBedroom,zwaveLastWakeup)   ["Measurement","Timestamp"]   {name="zwave:device:162ba72dc55:node9"} 
+
+/* D-Link Arbeitszimmer */
+Contact	DCH_WORK_Kontakt	"Tim Fenster [MAP(OpenClosed_Window.map):%s]"	<contact>	(ContactSensors,gWindowSensorTim) ["Opening","OpenState"]    { channel="zwave:device:162ba72dc55:node17:sensor_door" }
+Number	DCH_WORK_Temperatur	"Tim Temperatur [%.1f °C]"	<temperature>	(Charting, TemperatureSensors,gWindowSensorTim)   ["Measurement", "Temperature"]  { channel="zwave:device:162ba72dc55:node17:sensor_temperature" }
+Number	DCH_WORK_Helligkeit	"Tim Helligkeit [%.0f %%]"	<sun>	(gWindowSensorTim) ["Measurement"]    { channel="zwave:device:162ba72dc55:node17:sensor_luminance" }
+Number DCH_WORK_Battery	"Tim Batterie [%d %%]"	<batterylevel>  (BatteryStatus,gWindowSensorTim)   ["Measurement", "Level"]   { channel="zwave:device:162ba72dc55:node17:battery-level" }
+DateTime DCH_WORK_Kontakt_LastOpen	"Letzte Lüftung [%1$td.%1$tm. %1$tH:%1$tM]"	(gWindowSensorTim)  ["Measurement","Timestamp"]
+Number DCH_WORK_Kontakt_Lueftungsdauer	"Letzte Lüftungsdauer [%.0f min]"	(Charting,gWindowSensorTim)	
+Number DCH_WORK_Kontakt_LueftungenProWoche	"Anzahl Lüftungen diese Woche [%.0f]"	(Init,Charting,gWindowSensorTim)	
+Number DCH_WORK_Kontakt_LueftungenWoechentlich "Lüftungen/Woche (avg.) [%.0f]"	(Charting,gWindowSensorTim)
+DateTime DCH_WORK_Kontakt_LastWakeup "Tim Fenster [%1$td.%1$tm.%1$tY %1$tH:%1$tM:%1$tS]" <calendar> (gWindowSensorTim,zwaveLastWakeup)   ["Measurement","Timestamp"]   {name="zwave:device:162ba72dc55:node17"} 

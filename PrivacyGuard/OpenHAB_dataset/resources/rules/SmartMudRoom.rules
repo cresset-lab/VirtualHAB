@@ -1,0 +1,20 @@
+val aName = "Smart MudRoom"
+rule "Smart MudRoom"
+when
+	Item SmartMudRoom received command
+then
+		var Number aCommand = receivedCommand;
+		if (aCommand == ON)
+        {
+            aCommand = 100
+        } else if (aCommand == OFF)
+        {
+            aCommand = 0;
+        }
+        logWarn("Bigboxer23", aName + ": " + aCommand)
+        MudRoomLight.sendCommand(aCommand)
+        if (aCommand == 0)
+        {
+            MudStorageRoom.sendCommand(aCommand)
+        }
+end

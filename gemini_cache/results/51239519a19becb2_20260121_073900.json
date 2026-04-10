@@ -1,0 +1,156 @@
+[
+  {
+    "name": "alarmMessage",
+    "type": "String",
+    "label": "Alarm Message",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Alarm"
+    ]
+  },
+  {
+    "name": "memberCount",
+    "type": "Number",
+    "label": "Member Count",
+    "category": "number",
+    "tags": [
+      "Status",
+      "Count"
+    ]
+  },
+  {
+    "name": "wr_alarm",
+    "type": "Switch",
+    "label": "WR Alarm",
+    "category": "siren",
+    "tags": [
+      "Alarm"
+    ]
+  },
+  {
+    "name": "pizzaAlarm",
+    "type": "Switch",
+    "label": "Pizza Alarm",
+    "category": "kitchen",
+    "tags": [
+      "Alarm",
+      "Kitchen"
+    ]
+  },
+  {
+    "name": "pc_kitchen_light",
+    "type": "Switch",
+    "label": "PC Kitchen Light",
+    "category": "light",
+    "tags": [
+      "Light",
+      "Kitchen"
+    ]
+  },
+  {
+    "name": "pc_oven",
+    "type": "Switch",
+    "label": "PC Oven",
+    "category": "oven",
+    "tags": [
+      "Kitchen",
+      "Appliance"
+    ]
+  },
+  {
+    "name": "pc_storage_light",
+    "type": "Switch",
+    "label": "PC Storage Light",
+    "category": "light",
+    "tags": [
+      "Light",
+      "Storage"
+    ]
+  },
+  {
+    "name": "Shutdown",
+    "type": "Switch",
+    "label": "Shutdown",
+    "category": "poweroff",
+    "tags": [
+      "Control",
+      "System"
+    ]
+  },
+  {
+    "name": "WindowBlinds",
+    "type": "Group:Rollershutter",
+    "label": "Window Blinds",
+    "category": "blinds",
+    "tags": [
+      "Blinds",
+      "Group"
+    ]
+  },
+  {
+    "name": "ShutdownHackcenter",
+    "type": "Switch",
+    "label": "Shutdown Hackcenter",
+    "category": "poweroff",
+    "tags": [
+      "Control",
+      "System",
+      "Hackcenter"
+    ]
+  },
+  {
+    "name": "WindowBlindsHackcenter",
+    "type": "Group:Rollershutter",
+    "label": "Window Blinds Hackcenter",
+    "category": "blinds",
+    "tags": [
+      "Blinds",
+      "Group",
+      "Hackcenter"
+    ]
+  },
+  {
+    "name": "backdoorLock",
+    "type": "Contact",
+    "label": "Backdoor Lock",
+    "category": "door",
+    "tags": [
+      "Security",
+      "Door",
+      "Lock"
+    ]
+  },
+  {
+    "name": "outgoingAlarmMessage",
+    "type": "String",
+    "label": "Outgoing Alarm Message",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Alarm",
+      "Message"
+    ]
+  },
+  {
+    "name": "DelayedShutdownHackcenter",
+    "type": "Group:Switch",
+    "label": "Delayed Shutdown Hackcenter",
+    "category": "group",
+    "tags": [
+      "Control",
+      "Group",
+      "Hackcenter"
+    ]
+  },
+  {
+    "name": "WindowBlindShutdownEvent",
+    "type": "Switch",
+    "label": "Window Blind Shutdown Event",
+    "category": "blinds",
+    "tags": [
+      "Control",
+      "Event"
+    ]
+  }
+]

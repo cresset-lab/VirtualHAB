@@ -1,0 +1,20 @@
+var sentPushes = 0
+
+rule "catch_switching_from_buttons"
+when
+    Item alarm_msg received update
+then
+  // logInfo("ALARM:", alarm_msg.state)
+  // Check alarm context and conditions
+  if (alarm.state == "OFF"){
+  if(alarm_msg.state == "gate button pressed")
+    sendTelegram("bot_silets", "CІЛЕЦЬ - ТРИВОГА! Вимикач світла на воротах.")
+  else if(alarm_msg.state == "gate motion start")
+    sendTelegram("bot_silets", "CІЛЕЦЬ - ТРИВОГА! рух на території в зоні воріт.")
+
+  }
+
+  
+
+end
+

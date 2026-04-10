@@ -1,0 +1,253 @@
+2026-01-21 21:54:33,851 - INFO - Execution started at 2026-01-21 21:54:33.851310
+2026-01-21 21:54:33,851 - INFO - Output directory: shared_data/20260121_215433_gemini_OpenHAB_configuration-master_2
+2026-01-21 21:54:33,851 - INFO - Output directory: shared_data/20260121_215433_gemini_OpenHAB_configuration-master_2
+2026-01-21 21:54:33,851 - INFO - === Experiment Configuration ===
+2026-01-21 21:54:33,852 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 21:54:33,852 - INFO - USE_GEMINI: True
+2026-01-21 21:54:33,852 - INFO - ================================
+2026-01-21 21:54:33,852 - INFO - Waiting for OpenHAB to start...
+2026-01-21 21:54:33,853 - INFO - Waiting for OpenHAB to start...
+2026-01-21 21:54:33,857 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 21:54:36,867 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 21:54:39,872 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 21:54:42,963 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 21:54:45,976 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 21:54:49,015 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:54:52,032 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:54:55,040 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:54:58,071 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:01,086 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:04,102 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:07,116 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:10,135 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:13,149 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:16,158 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:19,177 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:22,191 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:25,206 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:28,242 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:31,258 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:34,265 - ERROR - [ERROR] Initialization in wait_for_openhab for OpenHAB: Did not respond in time
+2026-01-21 21:55:34,265 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 21:55:34,266 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 21:55:34,266 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 21:55:34,266 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 21:55:34,311 - INFO - [API] Fetched all rules successfully.
+2026-01-21 21:55:34,311 - INFO - [WARN] No filter specified. Deleting all 1 rules.
+2026-01-21 21:55:34,320 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 21:55:34,320 - INFO - Deleted 0 rules, failed 1.
+2026-01-21 21:55:34,320 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 21:55:34,320 - INFO - 
+--- Deleting All Items ---
+2026-01-21 21:55:34,323 - INFO - [API] Fetched all items successfully.
+2026-01-21 21:55:34,323 - INFO - [WARN] No filter specified. Deleting all 0 items.
+2026-01-21 21:55:34,324 - INFO - No items to delete.
+2026-01-21 21:55:34,324 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 21:55:34,325 - INFO - 
+--- Extracting Items from 13 Rule Files ---
+2026-01-21 21:55:34,325 - INFO - [Gemini Mode] Using Gemini API to extract items from 13 rule files
+2026-01-21 21:57:44,124 - INFO - [Extraction Complete] Found 58 items
+2026-01-21 21:57:44,124 - INFO - 
+--- Creating 58 Items ---
+2026-01-21 21:57:44,427 - INFO - [API] Created new item: NightlightBedroomColor
+2026-01-21 21:57:44,429 - INFO - [ITEM] Created: NightlightBedroomColor (Color) - Successfully created item
+2026-01-21 21:57:44,448 - INFO - [API] Created new item: vNightlightBedroomKelvin
+2026-01-21 21:57:44,449 - INFO - [ITEM] Created: vNightlightBedroomKelvin (Number) - Successfully created item
+2026-01-21 21:57:44,457 - INFO - [API] Created new item: NightlightBedroomHue
+2026-01-21 21:57:44,458 - INFO - [ITEM] Created: NightlightBedroomHue (Dimmer) - Successfully created item
+2026-01-21 21:57:44,468 - INFO - [API] Created new item: NightlightBedroomSaturation
+2026-01-21 21:57:44,469 - INFO - [ITEM] Created: NightlightBedroomSaturation (Dimmer) - Successfully created item
+2026-01-21 21:57:44,479 - INFO - [API] Created new item: NightlightBedroomBrightness
+2026-01-21 21:57:44,480 - INFO - [ITEM] Created: NightlightBedroomBrightness (Dimmer) - Successfully created item
+2026-01-21 21:57:44,491 - INFO - [API] Created new item: vNightlightBedroomHue
+2026-01-21 21:57:44,492 - INFO - [ITEM] Created: vNightlightBedroomHue (Number) - Successfully created item
+2026-01-21 21:57:44,501 - INFO - [API] Created new item: vNightlightBedroomSaturation
+2026-01-21 21:57:44,502 - INFO - [ITEM] Created: vNightlightBedroomSaturation (Number) - Successfully created item
+2026-01-21 21:57:44,514 - INFO - [API] Created new item: vNightlightBedroomBrightness
+2026-01-21 21:57:44,515 - INFO - [ITEM] Created: vNightlightBedroomBrightness (Number) - Successfully created item
+2026-01-21 21:57:44,524 - INFO - [API] Created new item: NightlightBedroomKelvin
+2026-01-21 21:57:44,525 - INFO - [ITEM] Created: NightlightBedroomKelvin (Dimmer) - Successfully created item
+2026-01-21 21:57:44,536 - INFO - [API] Created new item: LightHallMainDimmer
+2026-01-21 21:57:44,538 - INFO - [ITEM] Created: LightHallMainDimmer (Dimmer) - Successfully created item
+2026-01-21 21:57:44,549 - INFO - [API] Created new item: LightHallMainSwitch
+2026-01-21 21:57:44,550 - INFO - [ITEM] Created: LightHallMainSwitch (Switch) - Successfully created item
+2026-01-21 21:57:44,561 - INFO - [API] Created new item: LightHallMainLevel
+2026-01-21 21:57:44,562 - INFO - [ITEM] Created: LightHallMainLevel (Number) - Successfully created item
+2026-01-21 21:57:44,571 - INFO - [API] Created new item: LightLivingMainDimmer
+2026-01-21 21:57:44,571 - INFO - [ITEM] Created: LightLivingMainDimmer (Dimmer) - Successfully created item
+2026-01-21 21:57:44,578 - INFO - [API] Created new item: LightBedroomMainDimmer
+2026-01-21 21:57:44,579 - INFO - [ITEM] Created: LightBedroomMainDimmer (Dimmer) - Successfully created item
+2026-01-21 21:57:44,593 - INFO - [API] Created new item: iPhone1Raw
+2026-01-21 21:57:44,594 - INFO - [ITEM] Created: iPhone1Raw (String) - Successfully created item
+2026-01-21 21:57:44,602 - INFO - [API] Created new item: iPhone1Latitude
+2026-01-21 21:57:44,602 - INFO - [ITEM] Created: iPhone1Latitude (Number) - Successfully created item
+2026-01-21 21:57:44,613 - INFO - [API] Created new item: iPhone1Longitude
+2026-01-21 21:57:44,613 - INFO - [ITEM] Created: iPhone1Longitude (Number) - Successfully created item
+2026-01-21 21:57:44,624 - INFO - [API] Created new item: iPhone1Accuracy
+2026-01-21 21:57:44,625 - INFO - [ITEM] Created: iPhone1Accuracy (Number) - Successfully created item
+2026-01-21 21:57:44,631 - INFO - [API] Created new item: iPhone1Battery
+2026-01-21 21:57:44,632 - INFO - [ITEM] Created: iPhone1Battery (Number) - Successfully created item
+2026-01-21 21:57:44,638 - INFO - [API] Created new item: TempOut
+2026-01-21 21:57:44,639 - INFO - [ITEM] Created: TempOut (Number) - Successfully created item
+2026-01-21 21:57:44,644 - INFO - [API] Created new item: YandexTraffic
+2026-01-21 21:57:44,645 - INFO - [ITEM] Created: YandexTraffic (Number) - Successfully created item
+2026-01-21 21:57:44,651 - INFO - [API] Created new item: TvBedroomSource
+2026-01-21 21:57:44,652 - INFO - [ITEM] Created: TvBedroomSource (Number) - Successfully created item
+2026-01-21 21:57:44,662 - INFO - [API] Created new item: TvBedroomTv
+2026-01-21 21:57:44,663 - INFO - [ITEM] Created: TvBedroomTv (Switch) - Successfully created item
+2026-01-21 21:57:44,672 - INFO - [API] Created new item: TvBedroomHdmi
+2026-01-21 21:57:44,672 - INFO - [ITEM] Created: TvBedroomHdmi (Switch) - Successfully created item
+2026-01-21 21:57:44,683 - INFO - [API] Created new item: gButtons
+2026-01-21 21:57:44,684 - INFO - [ITEM] Created: gButtons (Group) - Successfully created item
+2026-01-21 21:57:44,692 - INFO - [API] Created new item: sLightsAll
+2026-01-21 21:57:44,693 - INFO - [ITEM] Created: sLightsAll (Number) - Successfully created item
+2026-01-21 21:57:44,699 - INFO - [API] Created new item: sLights
+2026-01-21 21:57:44,699 - INFO - [ITEM] Created: sLights (Number) - Successfully created item
+2026-01-21 21:57:44,705 - INFO - [API] Created new item: sLightsLiving
+2026-01-21 21:57:44,706 - INFO - [ITEM] Created: sLightsLiving (Number) - Successfully created item
+2026-01-21 21:57:44,806 - INFO - [API] Updated existing item: LightLivingMainDimmer
+2026-01-21 21:57:44,806 - INFO - [ITEM] Updated: LightLivingMainDimmer (Dimmer) - Successfully updated item
+2026-01-21 21:57:44,815 - INFO - [API] Created new item: LightLivingMainLevel
+2026-01-21 21:57:44,815 - INFO - [ITEM] Created: LightLivingMainLevel (Number) - Successfully created item
+2026-01-21 21:57:44,824 - INFO - [API] Created new item: sLightsBedroom
+2026-01-21 21:57:44,825 - INFO - [ITEM] Created: sLightsBedroom (Number) - Successfully created item
+2026-01-21 21:57:44,831 - INFO - [API] Updated existing item: LightBedroomMainDimmer
+2026-01-21 21:57:44,832 - INFO - [ITEM] Updated: LightBedroomMainDimmer (Dimmer) - Successfully updated item
+2026-01-21 21:57:44,838 - INFO - [API] Created new item: LightBedroomMainLevel
+2026-01-21 21:57:44,838 - INFO - [ITEM] Created: LightBedroomMainLevel (Number) - Successfully created item
+2026-01-21 21:57:44,844 - INFO - [API] Created new item: sLightsHall
+2026-01-21 21:57:44,845 - INFO - [ITEM] Created: sLightsHall (Number) - Successfully created item
+2026-01-21 21:57:44,849 - INFO - [API] Updated existing item: LightHallMainDimmer
+2026-01-21 21:57:44,850 - INFO - [ITEM] Updated: LightHallMainDimmer (Dimmer) - Successfully updated item
+2026-01-21 21:57:44,858 - INFO - [API] Updated existing item: LightHallMainLevel
+2026-01-21 21:57:44,859 - INFO - [ITEM] Updated: LightHallMainLevel (Number) - Successfully updated item
+2026-01-21 21:57:44,865 - INFO - [API] Created new item: Illuminance
+2026-01-21 21:57:44,866 - INFO - [ITEM] Created: Illuminance (Number) - Successfully created item
+2026-01-21 21:57:44,872 - INFO - [API] Created new item: sNobodyhome
+2026-01-21 21:57:44,872 - INFO - [ITEM] Created: sNobodyhome (Switch) - Successfully created item
+2026-01-21 21:57:44,876 - INFO - [API] Created new item: gLightsAll
+2026-01-21 21:57:44,877 - INFO - [ITEM] Created: gLightsAll (Switch) - Successfully created item
+2026-01-21 21:57:44,882 - INFO - [API] Created new item: gOutletsAll
+2026-01-21 21:57:44,882 - INFO - [ITEM] Created: gOutletsAll (Switch) - Successfully created item
+2026-01-21 21:57:44,886 - INFO - [API] Created new item: sLightsHallMainHold
+2026-01-21 21:57:44,887 - INFO - [ITEM] Created: sLightsHallMainHold (Switch) - Successfully created item
+2026-01-21 21:57:44,891 - INFO - [API] Created new item: LightBedroomMain
+2026-01-21 21:57:44,892 - INFO - [ITEM] Created: LightBedroomMain (Dimmer) - Successfully created item
+2026-01-21 21:57:44,898 - INFO - [API] Updated existing item: LightBedroomMainLevel
+2026-01-21 21:57:44,899 - INFO - [ITEM] Updated: LightBedroomMainLevel (Number) - Successfully updated item
+2026-01-21 21:57:44,906 - INFO - [API] Created new item: DuskEnd
+2026-01-21 21:57:44,907 - INFO - [ITEM] Created: DuskEnd (DateTime) - Successfully created item
+2026-01-21 21:57:44,916 - INFO - [API] Created new item: DawnStart
+2026-01-21 21:57:44,916 - INFO - [ITEM] Created: DawnStart (DateTime) - Successfully created item
+2026-01-21 21:57:44,929 - INFO - [API] Updated existing item: sLightsAll
+2026-01-21 21:57:44,934 - INFO - [ITEM] Updated: sLightsAll (Number) - Successfully updated item
+2026-01-21 21:57:44,943 - INFO - [API] Updated existing item: TvBedroomSource
+2026-01-21 21:57:44,944 - INFO - [ITEM] Updated: TvBedroomSource (Number) - Successfully updated item
+2026-01-21 21:57:44,951 - INFO - [API] Updated existing item: TvBedroomTv
+2026-01-21 21:57:44,952 - INFO - [ITEM] Updated: TvBedroomTv (Switch) - Successfully updated item
+2026-01-21 21:57:44,960 - INFO - [API] Updated existing item: TvBedroomHdmi
+2026-01-21 21:57:44,961 - INFO - [ITEM] Updated: TvBedroomHdmi (Switch) - Successfully updated item
+2026-01-21 21:57:44,971 - INFO - [API] Created new item: SensorHallMotion
+2026-01-21 21:57:44,972 - INFO - [ITEM] Created: SensorHallMotion (Switch) - Successfully created item
+2026-01-21 21:57:44,979 - INFO - [API] Updated existing item: sNobodyhome
+2026-01-21 21:57:44,979 - INFO - [ITEM] Updated: sNobodyhome (Switch) - Successfully updated item
+2026-01-21 21:57:44,984 - INFO - [API] Updated existing item: LightHallMainSwitch
+2026-01-21 21:57:44,985 - INFO - [ITEM] Updated: LightHallMainSwitch (Switch) - Successfully updated item
+2026-01-21 21:57:44,989 - INFO - [API] Created new item: selHeater
+2026-01-21 21:57:44,990 - INFO - [ITEM] Created: selHeater (Number) - Successfully created item
+2026-01-21 21:57:44,998 - INFO - [API] Created new item: HeaterTemp
+2026-01-21 21:57:44,999 - INFO - [ITEM] Created: HeaterTemp (Number) - Successfully created item
+2026-01-21 21:57:45,007 - INFO - [API] Updated existing item: TempOut
+2026-01-21 21:57:45,007 - INFO - [ITEM] Updated: TempOut (Number) - Successfully updated item
+2026-01-21 21:57:45,013 - INFO - [API] Updated existing item: YandexTraffic
+2026-01-21 21:57:45,014 - INFO - [ITEM] Updated: YandexTraffic (Number) - Successfully updated item
+2026-01-21 21:57:45,023 - INFO - [API] Created new item: HeaterStateAck
+2026-01-21 21:57:45,024 - INFO - [ITEM] Created: HeaterStateAck (Switch) - Successfully created item
+2026-01-21 21:57:45,034 - INFO - [API] Created new item: HeaterState
+2026-01-21 21:57:45,034 - INFO - [ITEM] Created: HeaterState (Switch) - Successfully created item
+2026-01-21 21:57:45,035 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 21:57:45,040 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 21:57:45,040 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-21 21:57:45,040 - INFO - 
+--- Installing Bindings ---
+2026-01-21 21:57:45,041 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 21:57:45,041 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 21:57:45,044 - INFO - 
+--- Creating 27 Rules ---
+2026-01-21 21:57:45,128 - INFO -   [API] Created new rule: nightlight___1
+2026-01-21 21:57:45,135 - INFO - [RULE] Created: nightlight___1 (Ночник Цвет) - Successfully created rule
+2026-01-21 21:57:45,160 - INFO -   [API] Created new rule: nightlight____2
+2026-01-21 21:57:45,161 - INFO - [RULE] Created: nightlight____2 (Ночник Белый Температура) - Successfully created rule
+2026-01-21 21:57:45,173 - INFO -   [API] Created new rule: nightlight___3
+2026-01-21 21:57:45,176 - INFO - [RULE] Created: nightlight___3 (Ночник Яркость) - Successfully created rule
+2026-01-21 21:57:45,187 - INFO -   [API] Created new rule: nightlight___4
+2026-01-21 21:57:45,188 - INFO - [RULE] Created: nightlight___4 (Ночник Насыщеность) - Successfully created rule
+2026-01-21 21:57:45,198 - INFO -   [API] Created new rule: nightlight___5
+2026-01-21 21:57:45,199 - INFO - [RULE] Created: nightlight___5 (Ночник Тон) - Successfully created rule
+2026-01-21 21:57:45,213 - INFO -   [API] Created new rule: dimmers____1
+2026-01-21 21:57:45,215 - INFO - [RULE] Created: dimmers____1 (Диммер в коридоре) - Successfully created rule
+2026-01-21 21:57:45,228 - INFO -   [API] Created new rule: dimmers______2
+2026-01-21 21:57:45,230 - INFO - [RULE] Created: dimmers______2 (Диммер из веба в зале) - Successfully created rule
+2026-01-21 21:57:45,254 - INFO -   [API] Created new rule: dimmers______3
+2026-01-21 21:57:45,255 - INFO - [RULE] Created: dimmers______3 (Диммер из веба в спальне) - Successfully created rule
+2026-01-21 21:57:45,266 - INFO -   [API] Created new rule: test_iPhone__1
+2026-01-21 21:57:45,268 - INFO - [RULE] Created: test_iPhone__1 (iPhone Влад) - Successfully created rule
+2026-01-21 21:57:45,278 - INFO -   [API] Created new rule: default_____1
+2026-01-21 21:57:45,281 - INFO - [RULE] Created: default_____1 (Погода и пробки утром) - Successfully created rule
+2026-01-21 21:57:45,297 - INFO -   [API] Created new rule: default_SamsungTV___2
+2026-01-21 21:57:45,299 - INFO - [RULE] Created: default_SamsungTV___2 (SamsungTV выбор источника) - Successfully created rule
+2026-01-21 21:57:45,321 - INFO -   [API] Created new rule: buttons_FindMyiPhone_state_1
+2026-01-21 21:57:45,324 - INFO - [RULE] Created: buttons_FindMyiPhone_state_1 (FindMyiPhone state) - Successfully created rule
+2026-01-21 21:57:45,340 - INFO -   [API] Created new rule: scenes_____1
+2026-01-21 21:57:45,347 - INFO - [RULE] Created: scenes_____1 (Сцены света в доме) - Successfully created rule
+2026-01-21 21:57:45,353 - INFO -   [API] Created new rule: scenes_____2
+2026-01-21 21:57:45,354 - INFO - [RULE] Created: scenes_____2 (Сцены света в зале) - Successfully created rule
+2026-01-21 21:57:45,357 - INFO -   [API] Created new rule: scenes_____3
+2026-01-21 21:57:45,358 - INFO - [RULE] Created: scenes_____3 (Сцены света в спальне) - Successfully created rule
+2026-01-21 21:57:45,361 - INFO -   [API] Created new rule: scenes_____4
+2026-01-21 21:57:45,361 - INFO - [RULE] Created: scenes_____4 (Сцены света в коридоре) - Successfully created rule
+2026-01-21 21:57:45,364 - INFO -   [API] Created new rule: scenes________5
+2026-01-21 21:57:45,365 - INFO - [RULE] Created: scenes________5 (Освещение в доме от света на улице) - Successfully created rule
+2026-01-21 21:57:45,370 - INFO -   [API] Created new rule: scenes____6
+2026-01-21 21:57:45,371 - INFO - [RULE] Created: scenes____6 (Никого нет дома) - Successfully created rule
+2026-01-21 21:57:45,378 - INFO -   [API] Created new rule: scenes______7
+2026-01-21 21:57:45,379 - INFO - [RULE] Created: scenes______7 (Никого нет дома через выключатель) - Successfully created rule
+2026-01-21 21:57:45,383 - INFO -   [API] Created new rule: lights_Dimmed_Light_1
+2026-01-21 21:57:45,383 - INFO - [RULE] Created: lights_Dimmed_Light_1 (Dimmed Light) - Successfully created rule
+2026-01-21 21:57:45,387 - INFO -   [API] Created new rule: lights_______2
+2026-01-21 21:57:45,388 - INFO - [RULE] Created: lights_______2 (Обновление уровня общего света в спальне) - Successfully created rule
+2026-01-21 21:57:45,392 - INFO -   [API] Created new rule: timer_____1
+2026-01-21 21:57:45,392 - INFO - [RULE] Created: timer_____1 (Тамймеры начиная с восхода) - Successfully created rule
+2026-01-21 21:57:45,396 - INFO -   [API] Created new rule: media_SamsungTV___1
+2026-01-21 21:57:45,397 - INFO - [RULE] Created: media_SamsungTV___1 (SamsungTV выбор источника) - Successfully created rule
+2026-01-21 21:57:45,402 - INFO -   [API] Created new rule: motion_hall_______1
+2026-01-21 21:57:45,402 - INFO - [RULE] Created: motion_hall_______1 (Свет в коридоре по датчику движения) - Successfully created rule
+2026-01-21 21:57:45,406 - INFO -   [API] Created new rule: heating___1
+2026-01-21 21:57:45,406 - INFO - [RULE] Created: heating___1 (Температура обогревателя) - Successfully created rule
+2026-01-21 21:57:45,409 - INFO -   [API] Created new rule: notification_____1
+2026-01-21 21:57:45,410 - INFO - [RULE] Created: notification_____1 (Погода и пробки утром) - Successfully created rule
+2026-01-21 21:57:45,413 - INFO -   [API] Created new rule: ack_mqtt_ack_state_heater102_1
+2026-01-21 21:57:45,413 - INFO - [RULE] Created: ack_mqtt_ack_state_heater102_1 (ack state heater102) - Successfully created rule
+2026-01-21 21:57:45,413 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 21:57:45,413 - INFO - Execution completed at 2026-01-21 21:57:45.413570
+2026-01-21 21:57:45,413 - INFO - Total duration: 191.56 seconds
+2026-01-21 21:57:45,414 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 21:57:45,414 - INFO - Items Created: 45
+2026-01-21 21:57:45,414 - INFO - Items Updated: 13
+2026-01-21 21:57:45,414 - INFO - Rules Created: 27
+2026-01-21 21:57:45,414 - INFO - Rules Skipped: 0
+2026-01-21 21:57:45,414 - INFO - Bindings Installed: 0
+2026-01-21 21:57:45,414 - INFO - Bindings Failed: 0
+2026-01-21 21:57:45,414 - INFO - Bindings Not Installable: 1
+2026-01-21 21:57:45,414 - INFO - Errors: 2
+2026-01-21 21:57:45,414 - INFO - Success Rate: 97.67%
+2026-01-21 21:57:45,414 - INFO - 
+All logs saved to: shared_data/20260121_215433_gemini_OpenHAB_configuration-master_2
+2026-01-21 21:57:45,415 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_215433_gemini_OpenHAB_configuration-master_2/complete.txt

@@ -1,0 +1,96 @@
+SUMMARY
+App Name,openhab-master-2
+Experiment Mode,regex
+Execution Folder,20260119_065227_regex_openhab-master-2
+Total Expected,73
+Total Created,73
+Correctly Created,49
+Misconfigured,24
+Missing,0
+Extra,0
+Accuracy (%),67.12
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Sunrise_Event,Switch,Zonsopkomst
+CV_PlanTue,Number,Programma dinsdag
+Meter_GraaddagTotaal,Number,Graaddagen [%.1f]
+Meter_ELLaag,Number,Elek.stand laag [%.0f kWh]
+CV_TempHome,Number,Temperatuur thuis [%.1f °C]
+CV_TempAway,Number,Temperatuur weg [%.1f °C]
+CV_ProgramSP,Number,Programma setpoint
+Remote_Light,Switch,Remote Licht
+Meter_Water,Number,Waterstand [%.1f m3]
+Sunset_Event,Switch,Zonsondergang
+XBMC_State,String,idle
+Meter_Submit,Switch,Doorvoeren
+Meter_Gas,Number,Gasstand [%.0f m3]
+Meter_GasdagJ,Number,Gas gd jaar [%.1f]
+Meter_GasdagDag,Number,Gas gd laatste [%.1f]
+CV_PlanMon,Number,Programma maandag
+CV_PlanFri,Number,Programma vrijdag
+Remote_XBMCNext,Switch,Remote XBMCNext
+CV_Setpoint,Number,Setpoint Honeywell [%.1f °C]
+Meter_GasDag,Number,Gas laatste [%.1f m3]
+Meter_GasM,Number,Gas maand [%.0f m3]
+CV_PlanSat,Number,Programma zaterdag
+Meter_GasDecimal,Number,Gasstand decimaal [%.1f m3]
+CV_Tomorrow,Number,
+Phone_State,String,idle
+Meter_GraaddagJ,Number,Graadd.jaar [%.1f]
+Meter_ELHoog,Number,Elek.stand hoog [%.0f kWh]
+AV_Volume,Dimmer,Volume [%.1f]%
+Network_Desktop,Switch,Desktop
+Meter_GraaddagM,Number,Graadd.maand [%.1f]
+CV_PlanWed,Number,Programma woensdag
+Meter_ELJ,Number,Elek.jaar	[%.0f kWh]
+Meter_WaterM,Number,Water maand [%.1f m3]
+CV_TempMorning,Number,Temperatuur ochtend [%.1f °C]
+CV_PlanThu,Number,Programma donderdag
+Server_RxBytes,Number,Netwerk totaal [%.1f MB]
+Meter_GasdagM,Number,Gas gd maand [%.1f]
+Remote_Me,Switch,Remote Me
+Remote_XBMC,Switch,Remote XBMC
+Meter_GasJ,Number,Gas jaar [%.0f m3]
+CV_Current,Number,Huidig setpoint [%.1f °C]
+CV_PlanSun,Number,Programma zondag
+CV_TempEvening,Number,Temperatuur avond [%.1f °C]
+CV_TempIdle,Number,Temperatuur idle [%.1f °C]
+AV_Mute,Switch,Mute
+Meter_WaterJ,Number,Water jaar [%.1f m3]
+Meter_ELM,Number,Elek.maand [%.0f kWh]
+Server_TxBytes,Number,Netwerk totaal [%.1f MB]
+CV_Today,Number,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Meter_GasdagGraph,Number,Switch,Type mismatch
+Meter_ELTotaal,Number,Switch,Type mismatch
+Power_Settopbox,Switch,Number,Type mismatch
+Meter_GasTotaal,Number,Switch,Type mismatch
+Media_Subwoofer,Switch,Number,Type mismatch
+Meter_GraaddagDag,Number,Switch,Type mismatch
+Meter_GasMGraph,Number,Switch,Type mismatch
+Server_Tx,Number,Switch,Type mismatch
+Server_Rx,Number,Switch,Type mismatch
+Light_Master,Switch,Number,Type mismatch
+AV_Power,Switch,Number,Type mismatch
+My_Status,Number,String,Type mismatch
+CV_Control,Switch,Number,Type mismatch
+Meter_ELLaagDag,Number,Switch,Type mismatch
+Rule_State,Switch,String,Type mismatch
+AV_Source,Number,Switch,Type mismatch
+Meter_WaterDag,Number,Switch,Type mismatch
+Phone_HB,String,Switch,Type mismatch
+Network_Smartphone,Switch,Number,Type mismatch
+Meter_ELHoogDag,Number,Switch,Type mismatch
+Meter_ELTotaalDag,Number,Switch,Type mismatch
+Meter_WaterMGraph,Number,Switch,Type mismatch
+Meter_ELMGraph,Number,Switch,Type mismatch
+Meter_GraaddagGraph,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

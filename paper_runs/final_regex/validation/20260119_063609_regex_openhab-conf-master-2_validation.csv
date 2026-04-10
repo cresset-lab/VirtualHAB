@@ -1,0 +1,62 @@
+SUMMARY
+App Name,openhab-conf-master-2
+Experiment Mode,regex
+Execution Folder,20260119_063609_regex_openhab-conf-master-2
+Total Expected,30
+Total Created,39
+Correctly Created,20
+Misconfigured,10
+Missing,0
+Extra,9
+Accuracy (%),66.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Hallway_Motion_1,Switch,
+Bravia_Input_HDMI2,Switch,Chromecast in Living Room
+Nursery_Speaker,Player,
+MM_Bedroom_Plug_Short_Switch_Proxy,Switch,
+Nursery_Random_Story,Switch,A Bedtime Story
+MM_Bedroom_Plug_Long_Switch_Proxy,Switch,
+Nursery_Speaker_Status,String,
+Bedroom_Entrance_Motion_2,Switch,
+Bedroom_Entrance_Motion_1,Switch,
+XiaVac_action_Command,String,Vacuum Command
+Hallway_Exit_Door,Contact,Exit Door [MAP(door.map):%s]
+Hallway_Lights_Switch_Proxy,Switch,
+XiaVac_status_State,String,Status [%s]
+MM_Bedroom_Plug_Switch,Switch,
+Bravia_Input_HDMI4,Switch,Fire stick in Living Room
+Bravia_Input_HDMI3,Switch,HDMI 3
+Hallway_Motion,Switch,Motion [%s]
+Vacuum_Switch,Switch,Vacuum
+Entrance_Motion_1,Switch,
+Bravia_Input_HDMI1,Switch,Playstation in Living Room
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Bravia_Input_Switch,String,Number,Type mismatch
+vTimeOfDay,String,Number,Type mismatch
+Nursery_Speaker_URL,String,Switch,Type mismatch
+Bravia_Power,Switch,Number,Type mismatch
+Vacuum_Zone_Cleaning,String,Switch,Type mismatch
+Bravia_Power_WOL,Switch,Number,Type mismatch
+Hallway_MotionTimer_1,Number,Switch,Type mismatch
+MM_Bedroom_Plug_Active,Switch,Number,Type mismatch
+XiaVac_action_Control,String,Switch,Type mismatch
+Entrance_MotionTimer_1,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+triggeringItem,Number,Created
+Nursery_Story_Switch,Switch,Created
+item,Switch,Created
+Hallway_Lights_Switch,Switch,Created
+Bedroom_Entrance_Lights_Switch,Switch,Created
+Hallway_Luminance,Number,Created
+Hallway_Lights_Dimmer,Number,Created
+Vacuum_Zone_Clean_Switches,Switch,Created
+Bedroom_Entrance_Lights_Dimmer,Dimmer,Created

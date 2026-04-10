@@ -1,0 +1,35 @@
+SUMMARY
+App Name,openhab2_config_old-master
+Experiment Mode,regex
+Execution Folder,20260119_065935_regex_openhab2_config_old-master
+Total Expected,11
+Total Created,12
+Correctly Created,8
+Misconfigured,3
+Missing,0
+Extra,1
+Accuracy (%),72.73
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Espressotimer,Switch,
+etage0WCHumidity,Number,WC Humidity [%.1f %%]
+etage3Ventilatie2,Switch,Ventilatie2
+jezus,Switch,Kindeke Jezus
+etage2BadkamerTemperatuur,Number,Badkamer Temperatuur [%.1f °C]
+etage0WCTemperatuur,Number,WC Temperatuur [%.1f °C]
+etage3Ventilatie3,Switch,Ventilatie3
+etage2BadkamerHumidity,Number,Badkamer Humidity [%.1f %%]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+badTemp,Number,Switch,Type mismatch
+Fan,Number,Switch,Type mismatch
+etage2BadkamerVerwarmingStand,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+member,Switch,Created

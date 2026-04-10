@@ -1,0 +1,84 @@
+SUMMARY
+App Name,openHAB2-Configuration-master
+Experiment Mode,gemini
+Execution Folder,20260121_064011_gemini_openHAB2-Configuration-master
+Total Expected,28
+Total Created,60
+Correctly Created,27
+Misconfigured,0
+Missing,1
+Extra,33
+Accuracy (%),96.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Homekit_Szene_Fernsehen,Switch,Szene Fernsehen
+Homekit_HW_Shelf_D,Dimmer,Regal
+Time_SunsetLampsOn,DateTime,Lamps On [%1$tH:%1$tM]
+S_BR_Ceiling_S,Switch,Ceiling
+Time_SunriseLampsOff,DateTime,Lamps Off [%1$tH:%1$tM]
+Homekit_Szene_Essen,Switch,Szene Essen
+S_BR_Ceiling_D,Dimmer,Ceiling Dimmer
+S_HW_Shelf_D,Dimmer,Shelf Dimmer
+Time_Sunrise,DateTime,Sunrise [%1$tH:%1$tM]
+Time_Night_S,Switch,Night
+Homekit_GR_Bed_D,Dimmer,Bett
+Homekit_BR_Ceiling_D,Dimmer,Decke
+Time_TimeOfDay,String,Time of Day [%s]
+Homekit_LR_DiningTable_D,Dimmer,Esstisch
+Homekit_HW_Ceiling_D,Dimmer,Decke
+Time_Sunset,DateTime,Sunset [%1$tH:%1$tM]
+S_GR_Ceiling_D,Dimmer,Ceiling Dimmer
+Homekit_LR_Books_D,Dimmer,Bucher [%s]
+Homekit_BR_Bed_D,Dimmer,Bett
+R_LR_Scene,String,Scene
+Homekit_GR_Ceiling_D,Dimmer,Decke
+S_HW_Ceiling_D,Dimmer,Ceiling Dimmer
+Homekit_Szene_Gemuetlich,Switch,Szene Gemuetlich
+Time_Day_S,Switch,Day
+Homekit_LR_Couch_D,Dimmer,Couch
+S_updateConfiguration_S,Switch,Update Configuration
+Homekit_Szene_Gute_Nacht,Switch,Szene Gute Nacht
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+R_BR_Scene,String,Scene
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+C_LR_Couch_D,Dimmer,Updated
+R_HW_D,Dimmer,Created
+C_LR_Couch_S,Switch,Created
+R_GR_S,Switch,Created
+C_GR_Bed_D,Dimmer,Created
+R_GR_Scene,String,Created
+R_GR_T,Number,Created
+R_HW_Ceiling_S,Switch,Created
+C_LR_DiningTable_S,Switch,Created
+S_Day_S,Switch,Created
+H_Scene,String,Updated
+G_PresenceAll_s,Switch,Created
+C_LR_DiningTable_D,Dimmer,Updated
+R_BR_T,Number,Created
+R_LR_D,Dimmer,Created
+C_LR_Books_S,Switch,Created
+R_BR_S,Switch,Created
+R_BR_D,Dimmer,Created
+R_BR_Ceiling_S,Switch,Created
+S_Night_S,Switch,Created
+G_PresenceAll_S,Switch,Created
+R_GR_Ceiling_S,Switch,Created
+R_HW_T,Number,Created
+R_HW_Shelf_S,Switch,Created
+R_GR_Shelf_S,Switch,Created
+R_HW_Scene,String,Created
+R_LR_S,Switch,Created
+C_LR_Books_D,Dimmer,Updated
+R_GR_D,Dimmer,Created
+R_LR_T,Number,Created
+C_BR_Bed_S,Switch,Created
+C_BR_Bed_D,Dimmer,Created
+R_HW_S,Switch,Created

@@ -1,0 +1,50 @@
+import java.lang.String
+var String remoteLastUpdate
+var String remoteLastUpdateSZ
+
+rule "Hue Remote Flur"
+when
+    Item Hue_Remote_Flur changed 
+then
+    logInfo("remote.rules", "Remote Input: " + Hue_Remote_Flur.state)
+    var String state = Hue_Remote_Flur.state
+    var String timestamp = Hue_Remote_Flur.state
+    if ( timestamp != remoteLastUpdate ) {
+        logInfo("remote.rules", "Remote: New Command " + state)
+        //sendBroadcastNotification("Remote: New Command " + state)
+
+        HUE_MODE_WZ.sendCommand(100)
+                HUE_MODE_WZ_CT.sendCommand(70)
+
+                logInfo("remote.rules", "Remote: Dim down / Long")
+                HUE_MODE_WZ.sendCommand("OFF")
+    
+        remoteLastUpdate = timestamp
+    }
+end
+
+rule "Hue Remote Schlafzimmer"
+when
+    Item Hue_Remote_SZ changed 
+then
+    logInfo("remote.rules", "Remote SZ Input: " + Hue_Remote_SZ.state)
+    var String state = Hue_Remote_SZ.state
+    var String timestamp = Hue_Remote_SZ.state
+    if ( timestamp != remoteLastUpdateSZ ) {
+        logInfo("remote.rules", "Remote SZ: New Command " + state)
+
+        logInfo("remote.rules", "Remote SZ: Bright")
+                var HSBType command = "0,10,100"
+                HUE_MODE_SZ.sendCommand(command)
+
+                logInfo("remote.rules", "Remote SZ: Bright")
+                var HSBType command = "0,10,100"
+                HUE_MODE_SZ.sendCommand(command)
+
+
+        logInfo("remote.rules", "Remote SZ: Bright")
+                var HSBType command = "0,10,100"
+                HUE_MODE_SZ.sendCommand(command)
+        remoteLastUpdateSZ = timestamp
+    }
+end

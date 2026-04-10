@@ -1,0 +1,32 @@
+SUMMARY
+App Name,openhab-master_3
+Experiment Mode,regex
+Execution Folder,20260119_065255_regex_openhab-master_3
+Total Expected,7
+Total Created,9
+Correctly Created,3
+Misconfigured,4
+Missing,0
+Extra,2
+Accuracy (%),42.86
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Out_Lights,Switch,Outside Lights
+ZOOZ1_PIR_TEMPERATURE_3,Number,Master Temp [%.2f F]
+Sunset_Event,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+HVAC_HeatSetPoint,Number,Switch,Type mismatch
+HVAC_Fan_Mode,Number,String,Type mismatch
+HVAC_CoolSetPoint,Number,Switch,Type mismatch
+swFan_Master,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+Lanscape_Lights,Switch,Created
+VAC_Temperature,Number,Created

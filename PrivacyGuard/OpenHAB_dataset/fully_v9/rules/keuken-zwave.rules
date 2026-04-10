@@ -1,0 +1,38 @@
+// Keuken Schakelaar
+rule "Keuken Achter Schakelaar"
+when
+        Item KeukenAchterZWScene changed
+then
+      
+	if( KeukenAchterScene.state > 0 ) {
+				sendCommand(KeukenAchterScene, 0)
+			} else {
+				sendCommand(KeukenAchterScene, 1)
+			}
+			sendCommand(KeukenAchterZWScene,0.0)
+
+end
+// Keuken Schakelaar
+rule "Keuken Voor Schakelaar"
+when
+        Item KeukenVoorZWScene changed
+then
+	logDebug("keuken", "Detected state is: "+KeukenVoorZWScene.state)  
+	if (KeukenVoorScene.state > 0) {
+				sendCommand(KeukenAchterScene, 0)
+				sendCommand(KeukenMiddenScene, 0)
+				sendCommand(KeukenVoorScene, 0)
+			} else {
+				sendCommand(KeukenAchterScene, 1)
+				sendCommand(KeukenMiddenScene, 1)
+				sendCommand(KeukenVoorScene, 1)
+			}
+			sendCommand(KeukenVoorZWScene,0.0)
+end
+
+rule "keep keuken-zwave rules  in memory"
+when
+    Time cron "15 0/1 * 1/1 * ? *"
+then
+    logInfo("keepkeukenzwave","Keep compiled keuken-zwave rules") 
+end

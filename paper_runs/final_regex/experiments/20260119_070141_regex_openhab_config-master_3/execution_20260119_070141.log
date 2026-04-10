@@ -1,0 +1,67 @@
+2026-01-19 07:01:41,212 - INFO - Execution started at 2026-01-19 07:01:41.212095
+2026-01-19 07:01:41,212 - INFO - Output directory: shared_data/20260119_070141_regex_openhab_config-master_3
+2026-01-19 07:01:41,212 - INFO - Output directory: shared_data/20260119_070141_regex_openhab_config-master_3
+2026-01-19 07:01:41,212 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:01:41,212 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:01:41,215 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:01:44,229 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:01:47,234 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:01:50,317 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:01:53,361 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:01:53,362 - INFO - Fetched - 8 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:01:53,362 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:01:53,362 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:01:53,362 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:01:53,363 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:01:53,369 - ERROR - [ERROR] DeleteRules in delete_all_rules for all: Failed to get rules. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 07:01:53,370 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:01:53,370 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:01:53,384 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:01:53,385 - INFO - [WARN] No filter specified. Deleting all 8 items.
+2026-01-19 07:01:53,392 - ERROR - [ERROR] DeleteItem in delete_all_items for vTimeOfDay: Status code: 404
+2026-01-19 07:01:53,397 - ERROR - [ERROR] DeleteItem in delete_all_items for vBed_Time: Status code: 404
+2026-01-19 07:01:53,402 - ERROR - [ERROR] DeleteItem in delete_all_items for vEvening_Time: Status code: 404
+2026-01-19 07:01:53,410 - INFO -   [DELETED] Item: vMorning_Time
+2026-01-19 07:01:53,417 - INFO -   [DELETED] Item: vNight_Time
+2026-01-19 07:01:53,426 - INFO -   [DELETED] Item: FrontPorchLight_Power
+2026-01-19 07:01:53,430 - INFO -   [DELETED] Item: ZWaveNode008ZW100Multisensor6_MotionAlarm
+2026-01-19 07:01:53,441 - ERROR - [ERROR] DeleteItem in delete_all_items for vSunset_Time: Status code: 404
+2026-01-19 07:01:53,441 - INFO - Deleted 4 items, failed 4.
+2026-01-19 07:01:53,442 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:01:53,443 - INFO - 
+--- Creating 2 Items ---
+2026-01-19 07:01:53,457 - INFO - [API] Created new item: WemosLightColorRGBString
+2026-01-19 07:01:53,458 - INFO - [ITEM] Created: WemosLightColorRGBString (Switch) - Successfully created item
+2026-01-19 07:01:53,463 - INFO - [API] Created new item: WemosLightRGBColor
+2026-01-19 07:01:53,465 - INFO - [ITEM] Created: WemosLightRGBColor (Color) - Successfully created item
+2026-01-19 07:01:53,466 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:01:53,466 - INFO - No bindings found in rules dataset
+2026-01-19 07:01:53,468 - INFO - 
+--- Creating 1 Rules ---
+2026-01-19 07:01:53,500 - INFO -   [API] Created new rule: wemos_Set_Light_RGB_Color_value_1
+2026-01-19 07:01:53,501 - INFO - [RULE] Created: wemos_Set_Light_RGB_Color_value_1 (Set Light RGB Color value) - Successfully created rule
+2026-01-19 07:01:53,501 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:01:53,504 - INFO - Execution completed at 2026-01-19 07:01:53.504231
+2026-01-19 07:01:53,504 - INFO - Total duration: 12.29 seconds
+2026-01-19 07:01:53,505 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:01:53,505 - INFO - Items Created: 2
+2026-01-19 07:01:53,506 - INFO - Items Updated: 0
+2026-01-19 07:01:53,506 - INFO - Rules Created: 1
+2026-01-19 07:01:53,506 - INFO - Rules Skipped: 0
+2026-01-19 07:01:53,506 - INFO - Bindings Installed: 0
+2026-01-19 07:01:53,507 - INFO - Bindings Failed: 0
+2026-01-19 07:01:53,507 - INFO - Bindings Not Installable: 0
+2026-01-19 07:01:53,507 - INFO - Errors: 5
+2026-01-19 07:01:53,507 - INFO - Success Rate: -66.67%
+2026-01-19 07:01:53,507 - INFO - 
+All logs saved to: shared_data/20260119_070141_regex_openhab_config-master_3
+2026-01-19 07:01:53,522 - INFO - Created completion marker: shared_data/20260119_070141_regex_openhab_config-master_3/complete.txt

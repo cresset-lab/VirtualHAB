@@ -1,0 +1,32 @@
+var aName = "Playroom Motion"
+rule "Playroom Motion ON"
+when
+	Item PlayroomMotionSensor received update ON
+then
+	logWarn("Bigboxer23", aName  + " Triggered " + PoopCloset.state + " " + PlayroomMotionTimer.state)
+        if (PlayroomLight.state == 0 && (now.getHourOfDay > 7 && now.getHourOfDay < 20))
+        {
+            logWarn("Bigboxer23", aName + " triggering lights")
+            SmartPlayroom.sendCommand(ON)
+        }
+        PlayroomMotionTimer.sendCommand(OFF)
+end
+
+rule "Playroom Motion OFF"
+when
+    Item PlayroomMotionSensor received update OFF
+then
+	logWarn("Bigboxer23", aName + " sensor Off, setting timer")
+    PlayroomMotionTimer.sendCommand(ON)
+end
+
+rule "Playroom Motion Timer OFF"
+when
+    Item PlayroomMotionTimer received update OFF
+then
+ 	logWarn("Bigboxer23", aName + " timer expired. " + PlayroomMotionSensor.state)
+	if (PlayroomMotionSensor.state === OFF){
+		logWarn("Bigboxer23", aName + " Off, Sensor Off, shutting off lights")
+        SmartPlayroom.sendCommand(0)
+    }
+end

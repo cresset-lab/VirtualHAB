@@ -1,0 +1,113 @@
+SUMMARY
+App Name,smarthome-openhab-master
+Experiment Mode,gemini
+Execution Folder,20260121_090751_gemini_smarthome-openhab-master
+Total Expected,65
+Total Created,90
+Correctly Created,60
+Misconfigured,5
+Missing,0
+Extra,25
+Accuracy (%),92.31
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+ku_light_switch_arbeit_sw,Switch,KU Light Arbeit (Wall SW)
+snf_kg_ks_power,Switch,KG Kühlschrank power
+cfgHeatingTempOff,Number,Температура выкл. [%.1f °C]
+cfgHeatingTempNight,Number,Температура ночь [%.1f °C]
+cfgPersistanceEnable,Switch,Определение присутствия
+desktop_marina_light_dim,Dimmer,Marina Desktop light DIM [%d %%]
+treppe_up_light_dim,Dimmer,Treppe Up light DIM [%d %%]
+presMobileMarina,Switch,
+hz_temp_auto,Number,
+ns_heating_mode,String,Modus []
+treppe_manual_sw,Switch,KG Treppe manual SW
+ku_light_arbeitplatte_sw,Switch,KU Light Arbeit
+desktop_petro_aux_power_sw,Switch,Petro Desktop AUX
+ns_heating_boost_power_sw,Switch,NS Boost power
+light_sunrise_enabled,Switch,Sunrise enabled [%s]
+light_astrocolor_enabled,Switch,Astrocolor enabled [%s]
+treppe_up_light_sw,Switch,Treppe Up light
+desktop_petro_pc_power_sw,Switch,Petro Desktop PC
+snf_eg_fl_spiegel_brightness,Dimmer,EG Flur Spiegel dim
+cfg_wassering_auto_enable,Switch,Wasserung auto [%s]
+treppe_down_light_sw,Switch,Treppe Down light
+cfgHeatingAutoEnable,Switch,Heuzung auto Ein [%s]
+light_all_mode,String,Light mode
+kg_lager3_main_light,Switch,KG Lager 3 (Haupt)
+kg_lager4_main_light,Switch,KG Lager 4 (Haupt)
+presAll,Switch,Someone is Present
+snf_eg_fs,Switch,EG Foto Studio Licht
+sz_night_lamp_dim,Dimmer,SZ Night lamp DIM [%d %%]
+treppe_motion_occupancy,Switch,Treppe motion
+sz_declamp_1_dim,Dimmer,SZ Decor lamp 1 DIM [%d %%]
+cfgHeatingPersistanceEnable,Switch,Отопление: прогрев при возврате домой
+weather_today_temp_max,Number:Temperature,Temperature today max [%.0f %unit%]
+garten_wasser_leak_leak,Switch,Garten wasser leak
+snf_eg_fl_spiegel,Switch,EG Flur Spiegel
+online_petro_pc,Switch,Petro PC [MAP(online.map):%s]
+test_sw_check_sunrize,Switch,
+cfgHeatingEnable,Switch,Heuzung [%s]
+treppe_door_sensor_contact,Contact,Treppe Door sensor contact [%s]
+kg_lager4_motion_occupancy,Switch,KG Lager motion
+balkon_light_1_sw,Switch,Balkon light 1
+desktop_petro_light_sw,Switch,Petro Desktop light
+ku_light_switch_haupt_sw,Switch,KU Light Haupt (Wall SW)
+presBleMarina,Switch,
+desktop_petro_power_try,Switch,Petro desktop power gracefull [%s]
+cfgHeatingTempHeat,Number,Температура тепло [%.1f °C]
+desktop_marina_light_sw,Switch,Marina Desktop light
+sz_night_lamp_sw,Switch,SZ Night lamp
+kg_lager4_manual_sw,Switch,KG Lager 4 manual SW
+ns_projector_power_sw,Switch,NS Projector
+kg_lager1_main_light,Switch,KG Lager 1 (Haupt)
+ext_climate_temperature,Number:Temperature,Outside Climate [%.0f %unit%]
+ns_heating_boost,Switch,NS Heuzung Boost
+cfgHeatingTempDay,Number,Температура день [%.1f °C]
+cfg_christmas_lights_enable,Switch,Christmas Licht [%s]
+desktop_petro_light_dim,Dimmer,Petro Desktop light DIM [%d %%]
+garten_wasser_sw,Switch,Garten wasser
+weather_today_temp_min,Number:Temperature,Temperature today min [%.0f %unit%]
+presMobilePeter,Switch,
+kg_lager4_leak_leak,Switch,KG Lager 4 leak
+presBlePeter,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+desktop_marina_light_ct,Dimmer,Number,Type mismatch
+desktop_petro_light_ct,Dimmer,Number,Type mismatch
+treppe_down_light_ct,Dimmer,Number,Type mismatch
+treppe_up_light_ct,Dimmer,Number,Type mismatch
+balkon_light_1_ct,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+CoordinatorLog,String,Created
+g_light_eg_sz_decor_brightness,Dimmer,Updated
+g_light_all,Group,Updated
+g_dim_lager_auto,Dimmer,Updated
+gOnline,Group,Created
+room_hz,Group,Created
+g_light_eg_sz_decor,Switch,Updated
+g_light_christmas,Group,Created
+kg_heating_thermostat,String,Created
+g_light_astro_color,Dimmer,Created
+kg_heating_enabled,Switch,Created
+g_hz_auto,Group,Created
+g_device_activity,Group,Created
+g_light_treppe,Switch,Updated
+kg_windows,String,Created
+gPresent,Switch,Created
+g_light_kg_auto,Group,Updated
+sz_declamp_1_sw,Switch,Created
+g_light_kg,Group,Updated
+g_hz_all,Group,Updated
+g_dim_treppe,Dimmer,Updated
+all_windows,Group,Created
+g_light_eg_sz_night,Group,Updated
+g_light_lager_auto,Switch,Updated
+g_battery_low,Group,Created

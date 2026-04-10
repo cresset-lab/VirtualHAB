@@ -1,0 +1,84 @@
+var boolean autoChangeInProgress = false
+
+
+rule "Manual Mode"
+when
+    System started
+    or
+    Item Paradox_Arm0 changed
+then
+
+    if( autoChangeInProgress ){
+
+        autoChangeInProgress = false
+    }
+    else{
+
+        postUpdate(Auto_Mode,0)
+    }
+end
+
+
+
+rule "Auto arm and disarm"
+when
+    System started
+    or
+    Item Auto_Mode changed
+    or
+    Item Paradox_Arm0 changed
+    or
+    Time cron "0 0/1 * * * ?"
+then
+    if( Auto_Mode.state == 1 ){
+
+            var Number hour = now.getHourOfDay 
+    		var Number minute = now.getMinuteOfHour
+           
+           
+
+            if((hour == 23) && (minute == 13) && (Paradox_Arm0.state == "disarmed")){
+               Paradox_Arm0.sendCommand("armed_away") { logInfo("Paradox.rule","Auto Arm") }
+               autoChangeInProgress=true {logInfo("Paradox.rule","Set Auto True") }
+                
+            }
+                             
+           if((hour == 06) && (minute == 05) && (Paradox_Arm0.state == "armed_away")){
+               Paradox_Arm0.sendCommand("disarmed") { logInfo("Paradox.rule","Auto Disarm") }
+               autoChangeInProgress=true {logInfo("Paradox.rule","Set Auto True") }
+               
+            } 
+               
+            if( autoChangeInProgress=true ) {
+                postUpdate(Auto_Mode,1)
+            }
+    }
+end
+
+rule "Paradox_Arm0 proxy"
+when
+    System started
+    or
+    Item Paradox_Arm0 changed 
+then 
+   if( Paradox_Arm0.state == "disarmed"){
+       postUpdate(Proxy_Paradox_Arm0,"Disarmed")
+   }
+   if( Paradox_Arm0.state == "armed_away"){
+       postUpdate(Proxy_Paradox_Arm0,"Armed")
+   }
+end   
+
+rule "Gate Button disable"
+when
+    System started
+    or
+    Item Paradox_Arm0 changed
+then
+    if( Paradox_Arm0.state == "disarmed" && GateButton == "ON"){
+       sendCommand(GateButton, OFF)
+    }
+       else { 
+           sendCommand(GateButton, ON)
+    }
+end   

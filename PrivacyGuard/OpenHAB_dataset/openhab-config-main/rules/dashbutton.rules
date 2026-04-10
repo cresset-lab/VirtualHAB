@@ -1,0 +1,16 @@
+rule "Dash button pressed"
+    when
+        Channel "amazondashbutton:dashbutton:513bf110:press" triggered
+    then
+        logInfo("Dash", "Dash pressed")
+        if (MAN_AlarmMode.state == OFF) {
+            sendCommand(MAN_AlarmMode, ON)
+        } else {
+            sendCommand(MAN_AlarmMode, OFF)
+        }
+        if (NightMode.state == OFF) {
+            sendCommand(NightMode, ON)
+        } else {
+            sendCommand(NightMode, OFF)
+        }
+end

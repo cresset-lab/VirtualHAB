@@ -1,0 +1,95 @@
+2026-01-21 20:58:53,278 - INFO - Execution started at 2026-01-21 20:58:53.278864
+2026-01-21 20:58:53,279 - INFO - Output directory: shared_data/20260121_205853_gemini_MySensorDioder-master
+2026-01-21 20:58:53,281 - INFO - Output directory: shared_data/20260121_205853_gemini_MySensorDioder-master
+2026-01-21 20:58:53,281 - INFO - === Experiment Configuration ===
+2026-01-21 20:58:53,282 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 20:58:53,283 - INFO - USE_GEMINI: True
+2026-01-21 20:58:53,283 - INFO - ================================
+2026-01-21 20:58:53,283 - INFO - Waiting for OpenHAB to start...
+2026-01-21 20:58:53,283 - INFO - Waiting for OpenHAB to start...
+2026-01-21 20:58:53,287 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:58:56,294 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:58:59,305 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:59:02,436 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:59:05,512 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:59:08,548 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 20:59:11,569 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:59:11,569 - INFO - Fetched - 11 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 20:59:11,569 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 20:59:11,570 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 20:59:11,570 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 20:59:11,570 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 20:59:11,577 - INFO - [API] Fetched all rules successfully.
+2026-01-21 20:59:11,577 - INFO - [WARN] No filter specified. Deleting all 7 rules.
+2026-01-21 20:59:11,581 - INFO -   [DELETED] Rule: outdoor_lights_React_to_sunrise_1
+2026-01-21 20:59:11,585 - INFO -   [DELETED] Rule: outdoor_lights_Controller_43_3
+2026-01-21 20:59:11,589 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 20:59:11,592 - INFO -   [DELETED] Rule: sun2_Derive_Local_Sunrise_Time_1
+2026-01-21 20:59:11,595 - INFO -   [DELETED] Rule: temp_Update_max_and_min_temperatures_1
+2026-01-21 20:59:11,598 - INFO -   [DELETED] Rule: sun2_Derive_Local_Sunset_Time_2
+2026-01-21 20:59:11,601 - INFO -   [DELETED] Rule: outdoor_lights_React_to_sunset_2
+2026-01-21 20:59:11,601 - INFO - Deleted 6 rules, failed 1.
+2026-01-21 20:59:11,601 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 20:59:11,601 - INFO - 
+--- Deleting All Items ---
+2026-01-21 20:59:11,605 - INFO - [API] Fetched all items successfully.
+2026-01-21 20:59:11,605 - INFO - [WARN] No filter specified. Deleting all 11 items.
+2026-01-21 20:59:11,608 - INFO -   [DELETED] Item: SunRiseTime
+2026-01-21 20:59:11,610 - INFO -   [DELETED] Item: td_sensor_11_1_min
+2026-01-21 20:59:11,612 - INFO -   [DELETED] Item: SunSetTime
+2026-01-21 20:59:11,613 - INFO -   [DELETED] Item: SunSet
+2026-01-21 20:59:11,615 - INFO -   [DELETED] Item: SunRiseTimer
+2026-01-21 20:59:11,618 - INFO -   [DELETED] Item: SunRise
+2026-01-21 20:59:11,619 - INFO -   [DELETED] Item: SunSetTimer
+2026-01-21 20:59:11,621 - INFO -   [DELETED] Item: td_sensor_11_1_max
+2026-01-21 20:59:11,623 - INFO -   [DELETED] Item: td_sensor_mandolyn_11_1
+2026-01-21 20:59:11,625 - INFO -   [DELETED] Item: td_device_21
+2026-01-21 20:59:11,627 - INFO -   [DELETED] Item: td_device_43
+2026-01-21 20:59:11,628 - INFO - Deleted 11 items, failed 0.
+2026-01-21 20:59:11,628 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 20:59:11,628 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 20:59:11,628 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 20:59:13,035 - INFO - [Extraction Complete] Found 4 items
+2026-01-21 20:59:13,037 - INFO - 
+--- Creating 4 Items ---
+2026-01-21 20:59:13,051 - INFO - [API] Created new item: MySensorID6RGBState
+2026-01-21 20:59:13,052 - INFO - [ITEM] Created: MySensorID6RGBState (Color) - Successfully created item
+2026-01-21 20:59:13,056 - INFO - [API] Created new item: Color_Bedroom_Dioder
+2026-01-21 20:59:13,057 - INFO - [ITEM] Created: Color_Bedroom_Dioder (Color) - Successfully created item
+2026-01-21 20:59:13,063 - INFO - [API] Created new item: MySensorID6RGBCommand
+2026-01-21 20:59:13,063 - INFO - [ITEM] Created: MySensorID6RGBCommand (String) - Successfully created item
+2026-01-21 20:59:13,067 - INFO - [API] Created new item: MySensorID6DimmerCommand
+2026-01-21 20:59:13,067 - INFO - [ITEM] Created: MySensorID6DimmerCommand (Dimmer) - Successfully created item
+2026-01-21 20:59:13,067 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 20:59:13,068 - INFO - No bindings found in rules dataset
+2026-01-21 20:59:13,068 - INFO - 
+--- Creating 2 Rules ---
+2026-01-21 20:59:13,073 - INFO -   [API] Created new rule: mysensordioder_MySensorID6RGBState_updated_1
+2026-01-21 20:59:13,074 - INFO - [RULE] Created: mysensordioder_MySensorID6RGBState_updated_1 (MySensorID6RGBState updated) - Successfully created rule
+2026-01-21 20:59:13,077 - INFO -   [API] Created new rule: mysensordioder_Color_Bedroom_Dioder_update_2
+2026-01-21 20:59:13,078 - INFO - [RULE] Created: mysensordioder_Color_Bedroom_Dioder_update_2 (Color Bedroom Dioder update) - Successfully created rule
+2026-01-21 20:59:13,078 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 20:59:13,078 - INFO - Execution completed at 2026-01-21 20:59:13.078633
+2026-01-21 20:59:13,078 - INFO - Total duration: 19.80 seconds
+2026-01-21 20:59:13,079 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 20:59:13,079 - INFO - Items Created: 4
+2026-01-21 20:59:13,079 - INFO - Items Updated: 0
+2026-01-21 20:59:13,079 - INFO - Rules Created: 2
+2026-01-21 20:59:13,079 - INFO - Rules Skipped: 0
+2026-01-21 20:59:13,079 - INFO - Bindings Installed: 0
+2026-01-21 20:59:13,079 - INFO - Bindings Failed: 0
+2026-01-21 20:59:13,079 - INFO - Bindings Not Installable: 0
+2026-01-21 20:59:13,079 - INFO - Errors: 1
+2026-01-21 20:59:13,079 - INFO - Success Rate: 83.33%
+2026-01-21 20:59:13,079 - INFO - 
+All logs saved to: shared_data/20260121_205853_gemini_MySensorDioder-master
+2026-01-21 20:59:13,080 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_205853_gemini_MySensorDioder-master/complete.txt

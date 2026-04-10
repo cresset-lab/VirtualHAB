@@ -1,0 +1,22 @@
+ 
+rule "Погода и пробки утром"
+	when
+		Time cron "0 15 8 ? * MON-FRI"
+		logInfo("Rules", "*** *** *** Погода и пробки утром *** *** ***")
+	then
+            	var Number vtemp_scale = TempOut.state as DecimalType
+		var int vtemp_out = ((vtemp_scale)).intValue
+		sendNotification("brutevinch@icloud.com", "Температура на улице: "+ vtemp_out + "°C Яндекс Пробки: " + YandexTraffic.state)
+	end
+
+
+rule "SamsungTV выбор источника"
+        when
+                Item TvBedroomSource received command
+        then
+                switch(receivedCommand) {
+                        case 0 : sendCommand(TvBedroomTv, ON)
+                        case 1 : sendCommand(TvBedroomHdmi, ON)
+                }
+	end
+

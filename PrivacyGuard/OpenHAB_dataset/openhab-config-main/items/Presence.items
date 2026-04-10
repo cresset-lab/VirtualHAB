@@ -1,0 +1,4 @@
+// Presence
+//Group:Contact:OR(OPEN,CLOSED)   Personen    "[%s]"  <presence>
+//Contact iphoneJH "Joerg [MAP(OpenClosed_NeinJa.map):%s]" <present>    (Personen)  { exec="<[bash /var/lib/openhab2/iphone-presence-joerg2.sh:3000:REGEX((.*?))]" }
+//Contact iphoneJulia "Julia [MAP(OpenClosed_NeinJa.map):%s]" <present> (Personen)  { exec="<[bash /var/lib/openhab2/iphone-presence-julia2.sh:3000:REGEX((.*?))]" }

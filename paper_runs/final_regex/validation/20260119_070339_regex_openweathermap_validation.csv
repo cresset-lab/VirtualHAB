@@ -1,0 +1,29 @@
+SUMMARY
+App Name,openweathermap
+Experiment Mode,regex
+Execution Folder,20260119_070339_regex_openweathermap
+Total Expected,6
+Total Created,6
+Correctly Created,5
+Misconfigured,1
+Missing,0
+Extra,0
+Accuracy (%),83.33
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+homef12Temperature,Number:Temperature,Temperature in 12h [%.1f %unit%]
+homef12SnowVolume,Number:Length,Snow volume in 12h [%.1f %unit%]
+homef12Humidity,Number:Dimensionless,Humidity in 12h [%d %unit%]
+homef12RainVolume,Number:Length,Rain volume in 12h [%.1f %unit%]
+homef12Cloudiness,Number:Dimensionless,Cloudiness in 12h [%d %unit%]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+homef12Condition,String,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

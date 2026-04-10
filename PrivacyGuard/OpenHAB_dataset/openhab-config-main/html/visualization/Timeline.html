@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <Title>Timeline</Title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+    <link rel="stylesheet" type="text/css" href="../css/visualizationStyle.css">
+
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.0/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+
+    <!-- https://github.com/evanplaice/jquery-csv  -->
+    <script type="text/javascript" src="../javascript/jquery.csv.min.js"></script>
+    <script type="text/javascript" src="../javascript/date.js"></script>
+    <script type="text/javascript" src="../javascript/openHAB.js"></script>
+
+    <script type="application/javascript">
+        var baseURL = "../../../";
+        var serviceId = "jdbc";  //rrd4j";
+        var openHABItemNames = [];
+        
+        var groupParameter = GetParameter("Group");
+        var itemParameter  = GetParameter("Item");
+        
+        if (groupParameter != null) {
+            openHABItemNames = GetGroupItemNames(GetParameter("Group"));
+        }
+        if (itemParameter != null) {
+            openHABItemNames.push(itemParameter);
+        }
+           
+        var numberOfDays = 1;
+
+        function filterStateChanges(data) {
+            var filteredData = [];
+            for (var i = 0; i < data.length; i++) {
+                // always keep the 1st entry ...
+                if (i == 0) {
+                    if (data[i][1] == "ON" || data[i][1] == "OPEN")
+                        filteredData.push(data[i]);
+                } else {
+                    // only keep transitions ...
+                    if (data[i][1] != data[i - 1][1]) {
+                        filteredData.push(data[i]);
+                    }
+                }
+            }
+
+            return filteredData;
+        }
+
+        function addItemToChart(itemName, numberOfDays, serviceId, chartData) {
+            var openHABItem = GetOpenHABItem(itemName);
+            var openHABHistoryData = GetOpenHABHistory(itemName, numberOfDays, serviceId);
+            var stateChanges = filterStateChanges(openHABHistoryData);
+
+            for (var i = 0; i < stateChanges.length; i++) {
+                var entry = [];
+                entry[0] = openHABItem.label;
+                entry[1] = new Date(parseInt(stateChanges[i][0]));
+                if (i + 1 < stateChanges.length) {
+                    entry[2] = new Date(parseInt(stateChanges[++i][0]));
+                } else {
+                    entry[2] = new Date();
+                }
+
+                chartData.addRow(entry);
+            }
+
+            return chartData;
+        }
+
+        function drawChart() {
+            var container = document.getElementById("chart");
+            var chart = new google.visualization.Timeline(container);
+            var chartData = new google.visualization.DataTable();
+
+            chartData.addColumn({
+                type: 'string',
+                id: "Label"
+            });
+            chartData.addColumn({
+                type: 'date',
+                id: 'Start'
+            });
+            chartData.addColumn({
+                type: 'date',
+                id: 'End'
+            });
+
+            openHABItemNames.forEach(function(itemName) {
+                chartData = addItemToChart(itemName, numberOfDays, serviceId, chartData);
+            });
+
+            var xAxisFormat = "EEE, HH:mm"; // "EEE, HH:mm";
+            var chartOptions = {
+                height : window.innerHeight,
+                /* A theme is a set of predefined option values that work together to achieve 
+                 * a specific chart behavior or visual effect. Currently only one theme is available:
+                 *  'maximized' - Maximizes the area of the chart, and draws the legend and 
+                 *                all of the labels inside the chart area.
+                 */
+                theme: 'maximized',
+                hAxis: {
+                    textPosition: 'in',
+                    format: xAxisFormat
+                }
+            }
+
+            chart.draw(chartData, chartOptions);
+        };
+
+        // on document ready ...
+        $(document).ready(function() {
+            // load google charts ...
+            google.charts.load("current", {
+                packages: ["timeline"]
+            });
+            // set callback ...
+            google.charts.setOnLoadCallback(drawChart);
+
+        });
+
+    </script>
+</head>
+
+<body>
+    <center>
+        <div id="chart"></div>
+    </center>
+</body>
+
+</html>

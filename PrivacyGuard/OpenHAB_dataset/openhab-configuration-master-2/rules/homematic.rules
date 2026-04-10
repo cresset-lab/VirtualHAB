@@ -1,0 +1,282 @@
+var timer_millis = 5000
+
+var double WT_set = 18.0
+var Boolean WT_prevent_manual = false
+var Timer WT_timer = null
+
+var double BT_set = 18.0
+var Boolean BT_prevent_manual = false
+var Timer BT_timer = null
+
+var double ST_set = 18.0
+var Boolean ST_prevent_manual = false
+var Timer ST_timer = null
+
+rule "WT_init"
+when
+    System started
+then
+    logWarn("HOMEMATIC", "Setting initials")
+
+    HK_Wohnzimmer_Thermostat_mode.postUpdate("HeatOn")
+    HK_Schlafzimmer_Thermostat_mode.postUpdate("HeatOn")
+    HK_Bad_Thermostat_mode.postUpdate("HeatOn")
+
+    if(WT1_cur.state === null){ WT1_cur.postUpdate(18.0) }
+    if(WT1_set.state === null){ WT1_set.postUpdate(18.0) }
+    if(WT2_cur.state === null){ WT2_cur.postUpdate(18.0) }
+    if(WT2_set.state === null){ WT2_set.postUpdate(18.0) }
+    if(WT3_cur.state === null){ WT3_cur.postUpdate(18.0) }
+    if(WT3_set.state === null){ WT3_set.postUpdate(18.0) }
+    if(ST1_cur.state === null){ ST1_cur.postUpdate(18.0) }
+    if(ST1_set.state === null){ ST1_set.postUpdate(18.0) }
+    if(BT1_cur.state === null){ BT1_cur.postUpdate(18.0) }
+    if(BT1_set.state === null){ BT1_set.postUpdate(18.0) }
+
+    Wohnzimmer_Thermostat_set.postUpdate(WT_set)
+    HK_Wohnzimmer_Thermostat_set.postUpdate(WT_set)
+
+    Schlafzimmer_Thermostat_set.postUpdate(ST_set)
+    HK_Schlafzimmer_Thermostat_set.postUpdate(ST_set)
+
+    Bad_Thermostat_set.postUpdate(BT_set)
+    HK_Bad_Thermostat_set.postUpdate(BT_set)
+end
+
+//
+// Wohnzimmer Thermostat - Commands from GA / HK
+//
+rule "WT_downward1"
+when
+    Item Wohnzimmer_Thermostat_mode received command 
+then
+    logWarn("HOMEMATIC", "Thermostat Wohnzimmer - GA binding: " + receivedCommand)
+end
+
+rule "WT_downward2"
+when
+    Item HK_Wohnzimmer_Thermostat_mode received command 
+then
+    logWarn("HOMEMATIC", "Thermostat Wohnzimmer - HK binding: " + receivedCommand)
+end
+
+rule "WT_downward3"
+when
+    Item Wohnzimmer_Thermostat_set received command or
+    Item HK_Wohnzimmer_Thermostat_set received command
+then
+    WT_set = receivedCommand
+    WT_prevent_manual = true
+    if(WT_timer === null) {
+        WT_timer = createTimer(now)
+        WT_prevent_manual = false
+            var WT1_set_state = WT1_set.state
+            var WT2_set_state = WT2_set.state
+            var WT3_set_state = WT3_set.state
+            if(WT_set != WT1_set_state) {
+            logWarn("HOMEMATIC", "Thermostat Wohnzimmer - Forcing downward (1): " + WT_set + " (before: " + WT1_set.state + ")")
+            WT1_set.sendCommand(WT_set)
+            }
+            if(WT_set != WT2_set_state) {
+            logWarn("HOMEMATIC", "Thermostat Wohnzimmer - Forcing downward (2): " + WT_set + " (before: " + WT2_set.state + ")")
+            WT2_set.sendCommand(WT_set)
+            }
+            if(WT_set != WT3_set_state) {
+            logWarn("HOMEMATIC", "Thermostat Wohnzimmer - Forcing downward (3): " + WT_set + " (before: " + WT3_set.state + ")")
+            WT3_set.sendCommand(WT_set)
+            }
+
+            WT_timer.reschedule(now.plusMillis(timer_millis))
+   }
+end
+
+////
+//// Schlafzimmer Thermostat - Commands from GA / HK
+////
+rule "ST_downward1"
+when
+    Item Schlafzimmer_Thermostat_mode received command 
+then
+    logWarn("HOMEMATIC", "Thermostat Schlafzimmer - GA binding: " + receivedCommand)
+end
+
+rule "ST_downward2"
+when
+    Item HK_Schlafzimmer_Thermostat_mode received command 
+then
+    logWarn("HOMEMATIC", "Thermostat Schlafzimmer - HK binding: " + receivedCommand)
+end
+
+rule "ST_downward3"
+when
+    Item Schlafzimmer_Thermostat_set received command or
+    Item HK_Schlafzimmer_Thermostat_set received command
+then
+    ST_set = receivedCommand
+    ST_prevent_manual = true
+    if(ST_timer === null) {
+        ST_timer = createTimer(now)
+        ST_prevent_manual = false
+            var ST1_set_state = ST1_set.state
+            if(ST_set != ST1_set_state) {
+            logWarn("HOMEMATIC", "Thermostat Schlafzimmer - Forcing downward: " + ST_set + " (before: " + ST1_set.state + ")")
+            ST1_set.sendCommand(ST_set)
+            }
+
+            ST_timer.reschedule(now.plusMillis(timer_millis))
+   }
+end
+
+////
+//// Bad Thermostat - Commands from GA / HK
+////
+rule "BT_downward1"
+when
+    Item Bad_Thermostat_mode received command 
+then
+    logWarn("HOMEMATIC", "Thermostat Bad - GA binding: " + receivedCommand)
+end
+
+rule "BT_downward2"
+when
+    Item HK_Bad_Thermostat_mode received command 
+then
+    logWarn("HOMEMATIC", "Thermostat Bad - HK binding: " + receivedCommand)
+end
+
+rule "BT_downward3"
+when
+    Item Bad_Thermostat_set received command or
+    Item HK_Bad_Thermostat_set received command
+then
+    BT_set = receivedCommand
+    BT_prevent_manual = true
+    if(BT_timer === null) {
+        BT_timer = createTimer(now)
+         BT_prevent_manual = false
+            var BT1_set_state = BT1_set.state
+            if(BT_set != BT1_set_state) {
+            logWarn("HOMEMATIC", "Thermostat Bad - Forcing downward: " + BT_set + " (before: " + BT1_set.state + ")")
+            BT1_set.sendCommand(BT_set)
+            }
+
+            BT_timer.reschedule(now.plusMillis(timer_millis))
+   }
+end
+
+//
+// Wohnzimmer Thermostat - Update current temperature to GA / HK
+//
+rule "WT_upward1"
+when
+    Item WT1_cur changed or
+    Item WT2_cur changed or
+    Item WT3_cur changed
+then
+    var temp = (WT1_cur.state +  WT2_cur.state + WT3_cur.state) / 3.0
+    Wohnzimmer_Thermostat_cur.postUpdate(temp)
+    HK_Wohnzimmer_Thermostat_cur.postUpdate(temp)
+end
+
+//
+// Schlafzimmer Thermostat - Update current and set temperature to GA / HK
+//
+rule "ST_upward1"
+when
+    Item ST1_cur changed
+then
+    Schlafzimmer_Thermostat_cur.postUpdate(ST1_cur.state)
+    HK_Schlafzimmer_Thermostat_cur.postUpdate(ST1_cur.state)
+end
+
+rule "ST_sync1"
+when
+    Item ST1_set received update
+then
+    var value = ST1_set.state
+    if(ST_set != value && ST_prevent_manual == false){
+        logWarn("HOMEMATIC", "Detected manual change on ST1: " + ST_set + " -> " + value)
+        ST_set = value
+	Schlafzimmer_Thermostat_set.postUpdate(ST_set)
+	HK_Schlafzimmer_Thermostat_set.postUpdate(ST_set)
+
+        ST_prevent_manual = true
+    }
+end
+
+//
+// Bad Thermostat - Update current and set temperature to GA / HK
+//
+rule "BT_upward1"
+when
+    Item BT1_cur changed
+then
+    Bad_Thermostat_cur.postUpdate(BT1_cur.state)
+    HK_Bad_Thermostat_cur.postUpdate(BT1_cur.state)
+end
+
+rule "BT_sync1"
+when
+    Item BT1_set received update
+then
+    var value = BT1_set.state
+    if(BT_set != value && BT_prevent_manual == false){
+        logWarn("HOMEMATIC", "Detected manual change on BT1: " + BT_set + " -> " + value)
+        BT_set = value
+	Bad_Thermostat_set.postUpdate(BT_set)
+	HK_Bad_Thermostat_set.postUpdate(BT_set)
+
+        BT_prevent_manual = true
+    }
+
+end
+
+
+//
+// Wohnzimmer Thermostat - Sync all thermos and inform GA / HK about manual chenges
+//
+rule "WT_sync1"
+when
+    Item WT1_set received update
+then
+    var value = WT1_set.state
+    if(WT_set != value && WT_prevent_manual == false){
+        logWarn("HOMEMATIC", "Detected manual change on WT1: " + WT_set + " -> " + value)
+        WT_set = value
+	Wohnzimmer_Thermostat_set.postUpdate(WT_set)
+	HK_Wohnzimmer_Thermostat_set.postUpdate(WT_set)
+
+        WT_prevent_manual = true
+    }
+end
+
+rule "WT_sync2"
+when
+    Item WT2_set received update
+then
+    var value = WT2_set.state
+    if(WT_set != value && WT_prevent_manual == false){
+        logWarn("HOMEMATIC", "Detected manual change on WT2: " + WT_set + " -> " + value)
+        WT_set = value
+	Wohnzimmer_Thermostat_set.postUpdate(WT_set)
+	HK_Wohnzimmer_Thermostat_set.postUpdate(WT_set)
+
+        WT_prevent_manual = true
+    }
+end
+
+rule "WT_sync3"
+when
+    Item WT3_set received update
+then
+    var value = WT3_set.state
+    if(WT_set != value && WT_prevent_manual == false){
+        logWarn("HOMEMATIC", "Detected manual change on WT3: " + WT_set + " -> " + value)
+        WT_set = value
+	Wohnzimmer_Thermostat_set.postUpdate(WT_set)
+	HK_Wohnzimmer_Thermostat_set.postUpdate(WT_set)
+
+        WT_prevent_manual = true
+    }
+end
+

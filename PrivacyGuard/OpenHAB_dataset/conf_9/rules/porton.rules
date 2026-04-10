@@ -1,0 +1,52 @@
+rule "Porton Electrico Funciones"
+	when
+		Item BotonPortonFunciones received command
+	then
+		logInfo("porton.rules", "Commando Porton Electrico: " + receivedCommand)
+		switch (receivedCommand) {
+			case "ON" : {
+				BotonPorton.sendCommand(ON)
+				BotonPortonFunciones.postUpdate(NULL)
+			}
+			case "OpenA" : {
+				BotonPorton.sendCommand(ON)
+				Thread::sleep(5000)
+				BotonPorton.sendCommand(ON)
+				BotonPortonFunciones.postUpdate(NULL)
+			}
+			case "OpenB" : {
+				BotonPorton.sendCommand(ON)
+							Thread::sleep(10000)
+							BotonPorton.sendCommand(ON)
+				BotonPortonFunciones.postUpdate(NULL)
+			}
+		}
+	end
+
+rule "Porton Electrico"
+	when
+		Item BotonPorton changed from OFF to ON
+	then
+		BotonPorton.postUpdate(OFF)
+	end
+
+rule "Puerta Electrica"
+	when
+		Item PuertaExterior received command ON
+	then
+		logInfo("porton.rules", "Commando Puerta Electrica: " + receivedCommand)
+		Thread::sleep(500)
+		PuertaExterior.sendCommand(OFF)
+		Thread::sleep(200)
+		PuertaExterior.sendCommand(OFF)
+	end
+
+rule "Boton Puerta Electrica"
+	when
+		Item BotonPuertaExterior received command ON
+	then
+		logInfo("porton.rules", "Commando Boton Puerta Electrica: " + receivedCommand)
+		PuertaExterior.sendCommand(ON)
+		Thread::sleep(2000)
+		BotonPuertaExterior.sendCommand(OFF)
+	end

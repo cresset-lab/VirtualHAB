@@ -1,0 +1,9 @@
+rule "Gate Voice Control"
+when
+    Item VoiceCommand received update
+then
+    val open = VoiceCommand.state.toString.toLowerCase
+    logInfo("Test","VoiceCommand received "+open)
+    //say(on)
+     sendCommand(GateDoors, ON)
+end

@@ -1,0 +1,162 @@
+2026-01-19 06:55:22,772 - INFO - Execution started at 2026-01-19 06:55:22.772376
+2026-01-19 06:55:22,772 - INFO - Output directory: shared_data/20260119_065522_regex_openhab2-config-master
+2026-01-19 06:55:22,772 - INFO - Output directory: shared_data/20260119_065522_regex_openhab2-config-master
+2026-01-19 06:55:22,773 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:55:22,773 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:55:22,776 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:55:25,785 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:55:28,787 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:55:31,903 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:55:34,944 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:55:34,945 - INFO - Fetched - 9 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:55:34,945 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:55:34,945 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:55:34,946 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:55:34,946 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:55:34,953 - ERROR - [ERROR] DeleteRules in delete_all_rules for all: Failed to get rules. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:34,953 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:55:34,953 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:55:34,960 - ERROR - [ERROR] DeleteItems in delete_all_items for all: Failed to get items. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:34,960 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:55:34,975 - INFO - 
+--- Creating 38 Items ---
+2026-01-19 06:55:34,986 - INFO - [API] Created new item: OTATVPowerMacro
+2026-01-19 06:55:34,988 - INFO - [ITEM] Created: OTATVPowerMacro (Switch) - Successfully created item
+2026-01-19 06:55:34,993 - INFO - [API] Created new item: PS4StateMacro
+2026-01-19 06:55:34,994 - INFO - [ITEM] Created: PS4StateMacro (Switch) - Successfully created item
+2026-01-19 06:55:35,000 - INFO - [API] Created new item: WiiStateMacro
+2026-01-19 06:55:35,001 - INFO - [ITEM] Created: WiiStateMacro (Switch) - Successfully created item
+2026-01-19 06:55:35,009 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputCBLSAT
+2026-01-19 06:55:35,010 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputCBLSAT (Switch) - Successfully created item
+2026-01-19 06:55:35,014 - ERROR - [ERROR] ItemCreation in create_item_from_builder for BatcomputerStateMacro: Failed to create/update {'type': 'Switch', 'name': 'BatcomputerStateMacro', 'label': 'Virtual: BatcomputerStateMacro', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,017 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_TV_IP_Power: Failed to create/update {'type': 'Number', 'name': 'AV_TV_IP_Power', 'label': 'Virtual: AV TV IP Power', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,020 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_HELPeR_IP_WoL: Failed to create/update {'type': 'Switch', 'name': 'AV_HELPeR_IP_WoL', 'label': 'Virtual: AV HELPeR IP WoL', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,024 - ERROR - [ERROR] ItemCreation in create_item_from_builder for OTATVStateMacro: Failed to create/update {'type': 'Switch', 'name': 'OTATVStateMacro', 'label': 'Virtual: OTATVStateMacro', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,030 - INFO - [API] Created new item: AV_Denon3300_IP_AudioMovie
+2026-01-19 06:55:35,031 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioMovie (Switch) - Successfully created item
+2026-01-19 06:55:35,035 - ERROR - [ERROR] ItemCreation in create_item_from_builder for DirecTVStateMacro: Failed to create/update {'type': 'Switch', 'name': 'DirecTVStateMacro', 'label': 'Virtual: DirecTVStateMacro', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,039 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_Denon3300_IP_AudioGame: Failed to create/update {'type': 'Switch', 'name': 'AV_Denon3300_IP_AudioGame', 'label': 'Virtual: AV Denon3300 IP AudioGame', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,041 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AllPowerOffMacro: Failed to create/update {'type': 'Switch', 'name': 'AllPowerOffMacro', 'label': 'Virtual: AllPowerOffMacro', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,043 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_Denon3300_IP_MainInputGame: Failed to create/update {'type': 'Switch', 'name': 'AV_Denon3300_IP_MainInputGame', 'label': 'Virtual: AV Denon3300 IP MainInputGame', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,048 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ExecTest2: Failed to create/update {'type': 'Switch', 'name': 'ExecTest2', 'label': 'Virtual: ExecTest2', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,051 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_Denon3300_IP_MainInputBluray: Failed to create/update {'type': 'Switch', 'name': 'AV_Denon3300_IP_MainInputBluray', 'label': 'Virtual: AV Denon3300 IP MainInputBluray', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,054 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_Denon3300_IP_MainPower: Failed to create/update {'type': 'Switch', 'name': 'AV_Denon3300_IP_MainPower', 'label': 'Virtual: AV Denon3300 IP MainPower', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,057 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_Denon3300_IP_AudioMusic: Failed to create/update {'type': 'Switch', 'name': 'AV_Denon3300_IP_AudioMusic', 'label': 'Virtual: AV Denon3300 IP AudioMusic', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,063 - INFO - [API] Created new item: BatcomputerPowerMacro
+2026-01-19 06:55:35,065 - INFO - [ITEM] Created: BatcomputerPowerMacro (Switch) - Successfully created item
+2026-01-19 06:55:35,068 - INFO - [API] Created new item: BlurayPowerMacro
+2026-01-19 06:55:35,069 - INFO - [ITEM] Created: BlurayPowerMacro (Switch) - Successfully created item
+2026-01-19 06:55:35,072 - INFO - [API] Created new item: AV_Batcomputer_IP_WoL
+2026-01-19 06:55:35,075 - INFO - [ITEM] Created: AV_Batcomputer_IP_WoL (Switch) - Successfully created item
+2026-01-19 06:55:35,078 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_Denon3300_IP_Power: Failed to create/update {'type': 'Number', 'name': 'AV_Denon3300_IP_Power', 'label': 'Virtual: AV Denon3300 IP Power', 'category': 'number', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,080 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ExecTest: Failed to create/update {'type': 'Switch', 'name': 'ExecTest', 'label': 'Virtual: ExecTest', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,081 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_Denon3300_IP_AudioDirect: Failed to create/update {'type': 'Switch', 'name': 'AV_Denon3300_IP_AudioDirect', 'label': 'Virtual: AV Denon3300 IP AudioDirect', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,083 - ERROR - [ERROR] ItemCreation in create_item_from_builder for HTPCStateMacro: Failed to create/update {'type': 'Switch', 'name': 'HTPCStateMacro', 'label': 'Virtual: HTPCStateMacro', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,085 - ERROR - [ERROR] ItemCreation in create_item_from_builder for PS4PowerMacro: Failed to create/update {'type': 'Switch', 'name': 'PS4PowerMacro', 'label': 'Virtual: PS4PowerMacro', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,086 - ERROR - [ERROR] ItemCreation in create_item_from_builder for WiiUPowerMacro: Failed to create/update {'type': 'Switch', 'name': 'WiiUPowerMacro', 'label': 'Virtual: WiiUPowerMacro', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,088 - ERROR - [ERROR] ItemCreation in create_item_from_builder for BlurayStateMacro: Failed to create/update {'type': 'Switch', 'name': 'BlurayStateMacro', 'label': 'Virtual: BlurayStateMacro', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,090 - ERROR - [ERROR] ItemCreation in create_item_from_builder for AV_Denon3300_IP_MainInputAUX2: Failed to create/update {'type': 'Switch', 'name': 'AV_Denon3300_IP_MainInputAUX2', 'label': 'Virtual: AV Denon3300 IP MainInputAUX2', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:55:35,094 - INFO - [API] Created new item: AV_Bluray_IR_Power
+2026-01-19 06:55:35,094 - INFO - [ITEM] Created: AV_Bluray_IR_Power (Number) - Successfully created item
+2026-01-19 06:55:35,098 - INFO - [API] Created new item: AV_TV_IP_InputHDMI4
+2026-01-19 06:55:35,098 - INFO - [ITEM] Created: AV_TV_IP_InputHDMI4 (Switch) - Successfully created item
+2026-01-19 06:55:35,102 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputMediaPlayer
+2026-01-19 06:55:35,102 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputMediaPlayer (Switch) - Successfully created item
+2026-01-19 06:55:35,106 - INFO - [API] Created new item: AV_DirecTV_IR_Power
+2026-01-19 06:55:35,107 - INFO - [ITEM] Created: AV_DirecTV_IR_Power (Number) - Successfully created item
+2026-01-19 06:55:35,110 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputTV
+2026-01-19 06:55:35,111 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputTV (Switch) - Successfully created item
+2026-01-19 06:55:35,113 - INFO - [API] Created new item: DirecTVPowerMacro
+2026-01-19 06:55:35,114 - INFO - [ITEM] Created: DirecTVPowerMacro (Switch) - Successfully created item
+2026-01-19 06:55:35,117 - INFO - [API] Created new item: AV_TV_IP_InputTV
+2026-01-19 06:55:35,118 - INFO - [ITEM] Created: AV_TV_IP_InputTV (Switch) - Successfully created item
+2026-01-19 06:55:35,123 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputDVD
+2026-01-19 06:55:35,124 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputDVD (Switch) - Successfully created item
+2026-01-19 06:55:35,130 - INFO - [API] Created new item: HTPCPowerMacro
+2026-01-19 06:55:35,132 - INFO - [ITEM] Created: HTPCPowerMacro (Switch) - Successfully created item
+2026-01-19 06:55:35,136 - INFO - [API] Created new item: WiiPowerMacro
+2026-01-19 06:55:35,137 - INFO - [ITEM] Created: WiiPowerMacro (Switch) - Successfully created item
+2026-01-19 06:55:35,137 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:55:35,146 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:55:35,146 - INFO -   - exec: Exec actions (executeCommandLine) (in 2 file(s))
+2026-01-19 06:55:35,146 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:55:35,147 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 06:55:35,148 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 06:55:35,155 - INFO - 
+--- Creating 25 Rules ---
+2026-01-19 06:55:35,164 - INFO -   [API] Created new rule: HTPCPowerMacro_HTPC_Power_Macro_ON_1
+2026-01-19 06:55:35,165 - INFO - [RULE] Created: HTPCPowerMacro_HTPC_Power_Macro_ON_1 (HTPC Power Macro ON) - Successfully created rule
+2026-01-19 06:55:35,171 - INFO -   [API] Created new rule: HTPCPowerMacro_HTPC_Power_Macro_OFF_2
+2026-01-19 06:55:35,172 - INFO - [RULE] Created: HTPCPowerMacro_HTPC_Power_Macro_OFF_2 (HTPC Power Macro OFF) - Successfully created rule
+2026-01-19 06:55:35,178 - INFO -   [API] Created new rule: WiiStateMacro_Wii_State_Macro_1
+2026-01-19 06:55:35,179 - INFO - [RULE] Created: WiiStateMacro_Wii_State_Macro_1 (Wii State Macro) - Successfully created rule
+2026-01-19 06:55:35,184 - INFO -   [API] Created new rule: BatcomputerPowerMacro_Batcomputer_Power_Macro_ON_1
+2026-01-19 06:55:35,185 - INFO - [RULE] Created: BatcomputerPowerMacro_Batcomputer_Power_Macro_ON_1 (Batcomputer Power Macro ON) - Successfully created rule
+2026-01-19 06:55:35,189 - INFO -   [API] Created new rule: BatcomputerPowerMacro_Batcomputer_Power_Macro_OFF_2
+2026-01-19 06:55:35,190 - INFO - [RULE] Created: BatcomputerPowerMacro_Batcomputer_Power_Macro_OFF_2 (Batcomputer Power Macro OFF) - Successfully created rule
+2026-01-19 06:55:35,198 - INFO -   [API] Created new rule: AllPowerOffMacro_All_Power_OFF_Macro_ON_1
+2026-01-19 06:55:35,199 - INFO - [RULE] Created: AllPowerOffMacro_All_Power_OFF_Macro_ON_1 (All Power OFF Macro ON) - Successfully created rule
+2026-01-19 06:55:35,205 - INFO -   [API] Created new rule: AllPowerOffMacro_All_Power_OFF_Macro_OFF_2
+2026-01-19 06:55:35,205 - INFO - [RULE] Created: AllPowerOffMacro_All_Power_OFF_Macro_OFF_2 (All Power OFF Macro OFF) - Successfully created rule
+2026-01-19 06:55:35,211 - INFO -   [API] Created new rule: BlurayStateMacro_Bluray_State_Macro_1
+2026-01-19 06:55:35,211 - INFO - [RULE] Created: BlurayStateMacro_Bluray_State_Macro_1 (Bluray State Macro) - Successfully created rule
+2026-01-19 06:55:35,217 - INFO -   [API] Created new rule: PS4StateMacro_PS4_State_Macro_1
+2026-01-19 06:55:35,219 - INFO - [RULE] Created: PS4StateMacro_PS4_State_Macro_1 (PS4 State Macro) - Successfully created rule
+2026-01-19 06:55:35,223 - INFO -   [API] Created new rule: DirecTVStateMacro_DirecTV_State_Macro_1
+2026-01-19 06:55:35,224 - INFO - [RULE] Created: DirecTVStateMacro_DirecTV_State_Macro_1 (DirecTV State Macro) - Successfully created rule
+2026-01-19 06:55:35,228 - INFO -   [API] Created new rule: OTATVPowerMacro_OTA_TV_Power_Macro_ON_1
+2026-01-19 06:55:35,230 - INFO - [RULE] Created: OTATVPowerMacro_OTA_TV_Power_Macro_ON_1 (OTA TV Power Macro ON) - Successfully created rule
+2026-01-19 06:55:35,234 - INFO -   [API] Created new rule: OTATVPowerMacro_OTA_TV_Power_Macro_OFF_2
+2026-01-19 06:55:35,235 - INFO - [RULE] Created: OTATVPowerMacro_OTA_TV_Power_Macro_OFF_2 (OTA TV Power Macro OFF) - Successfully created rule
+2026-01-19 06:55:35,241 - INFO -   [API] Created new rule: exectest_ExecTest_1
+2026-01-19 06:55:35,242 - INFO - [RULE] Created: exectest_ExecTest_1 (ExecTest) - Successfully created rule
+2026-01-19 06:55:35,247 - INFO -   [API] Created new rule: OTATVStateMacro_OTA_TV_State_Macro_1
+2026-01-19 06:55:35,248 - INFO - [RULE] Created: OTATVStateMacro_OTA_TV_State_Macro_1 (OTA TV State Macro) - Successfully created rule
+2026-01-19 06:55:35,252 - INFO -   [API] Created new rule: DirecTVPowerMacro_DirecTV_Power_Macro_ON_1
+2026-01-19 06:55:35,252 - INFO - [RULE] Created: DirecTVPowerMacro_DirecTV_Power_Macro_ON_1 (DirecTV Power Macro ON) - Successfully created rule
+2026-01-19 06:55:35,256 - INFO -   [API] Created new rule: DirecTVPowerMacro_DirecTV_Power_Macro_OFF_2
+2026-01-19 06:55:35,257 - INFO - [RULE] Created: DirecTVPowerMacro_DirecTV_Power_Macro_OFF_2 (DirecTV Power Macro OFF) - Successfully created rule
+2026-01-19 06:55:35,265 - INFO -   [API] Created new rule: BatcomputerStateMacro_Batcomputer_State_Macro_1
+2026-01-19 06:55:35,267 - INFO - [RULE] Created: BatcomputerStateMacro_Batcomputer_State_Macro_1 (Batcomputer State Macro) - Successfully created rule
+2026-01-19 06:55:35,273 - INFO -   [API] Created new rule: BlurayPowerMacro_Bluray_Power_Macro_ON_1
+2026-01-19 06:55:35,277 - INFO - [RULE] Created: BlurayPowerMacro_Bluray_Power_Macro_ON_1 (Bluray Power Macro ON) - Successfully created rule
+2026-01-19 06:55:35,283 - INFO -   [API] Created new rule: BlurayPowerMacro_Bluray_Power_Macro_OFF_2
+2026-01-19 06:55:35,287 - INFO - [RULE] Created: BlurayPowerMacro_Bluray_Power_Macro_OFF_2 (Bluray Power Macro OFF) - Successfully created rule
+2026-01-19 06:55:35,294 - INFO -   [API] Created new rule: PS4PowerMacro_PS4_Power_Macro_ON_1
+2026-01-19 06:55:35,295 - INFO - [RULE] Created: PS4PowerMacro_PS4_Power_Macro_ON_1 (PS4 Power Macro ON) - Successfully created rule
+2026-01-19 06:55:35,301 - INFO -   [API] Created new rule: PS4PowerMacro_PS4_Power_Macro_OFF_2
+2026-01-19 06:55:35,304 - INFO - [RULE] Created: PS4PowerMacro_PS4_Power_Macro_OFF_2 (PS4 Power Macro OFF) - Successfully created rule
+2026-01-19 06:55:35,316 - INFO -   [API] Created new rule: HTPCStateMacro_HTPC_State_Macro_1
+2026-01-19 06:55:35,317 - INFO - [RULE] Created: HTPCStateMacro_HTPC_State_Macro_1 (HTPC State Macro) - Successfully created rule
+2026-01-19 06:55:35,322 - INFO -   [API] Created new rule: exectest2_ExecTest2_1
+2026-01-19 06:55:35,324 - INFO - [RULE] Created: exectest2_ExecTest2_1 (ExecTest2) - Successfully created rule
+2026-01-19 06:55:35,329 - INFO -   [API] Created new rule: WiiPowerMacro_WiiU_Power_Macro_ON_1
+2026-01-19 06:55:35,331 - INFO - [RULE] Created: WiiPowerMacro_WiiU_Power_Macro_ON_1 (WiiU Power Macro ON) - Successfully created rule
+2026-01-19 06:55:35,338 - INFO -   [API] Created new rule: WiiPowerMacro_Wii_Power_Macro_OFF_2
+2026-01-19 06:55:35,340 - INFO - [RULE] Created: WiiPowerMacro_Wii_Power_Macro_OFF_2 (Wii Power Macro OFF) - Successfully created rule
+2026-01-19 06:55:35,340 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:55:35,341 - INFO - Execution completed at 2026-01-19 06:55:35.341145
+2026-01-19 06:55:35,341 - INFO - Total duration: 12.57 seconds
+2026-01-19 06:55:35,342 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:55:35,342 - INFO - Items Created: 18
+2026-01-19 06:55:35,342 - INFO - Items Updated: 0
+2026-01-19 06:55:35,343 - INFO - Rules Created: 25
+2026-01-19 06:55:35,343 - INFO - Rules Skipped: 0
+2026-01-19 06:55:35,343 - INFO - Bindings Installed: 0
+2026-01-19 06:55:35,343 - INFO - Bindings Failed: 0
+2026-01-19 06:55:35,344 - INFO - Bindings Not Installable: 1
+2026-01-19 06:55:35,344 - INFO - Errors: 22
+2026-01-19 06:55:35,344 - INFO - Success Rate: 50.00%
+2026-01-19 06:55:35,345 - INFO - 
+All logs saved to: shared_data/20260119_065522_regex_openhab2-config-master
+2026-01-19 06:55:35,346 - INFO - Created completion marker: shared_data/20260119_065522_regex_openhab2-config-master/complete.txt

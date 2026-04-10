@@ -1,0 +1,18 @@
+val aName = "Smart Garage"
+rule "Smart Garage"
+when
+	Item SmartGarage received command
+then
+		var Number aCommand = receivedCommand;
+		if (aCommand == ON)
+        {
+            executeCommandLine('curl -k https://192.168.0.8/Open', 5000)
+            aCommand = 100
+        } else if (aCommand == OFF)
+        {
+            executeCommandLine('curl -k https://192.168.0.8/Close', 5000)
+            aCommand = 0;
+        }
+        logWarn("Bigboxer23", aName + ": " + aCommand)
+        GarageLightsWrapper.sendCommand(aCommand)
+end

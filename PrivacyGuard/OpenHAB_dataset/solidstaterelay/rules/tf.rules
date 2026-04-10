@@ -1,0 +1,21 @@
+import org.openhab.core.library.types.*
+
+rule "change every 5 seconds"
+when
+    Time cron "0/1 * * * * ?"
+then
+    if(relay.state == ON)
+        sendCommand(relay, OFF)
+    else 
+        sendCommand(relay, ON)
+end
+
+rule "Relay Status"
+when
+    Item relay changed
+then
+    if (relay.state == ON)
+    postUpdate(relaystatus, CLOSED)
+    else
+    postUpdate(relaystatus, OPEN)
+end

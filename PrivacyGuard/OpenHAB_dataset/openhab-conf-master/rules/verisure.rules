@@ -1,0 +1,6 @@
+rule "Verisure DoorWindow Event Triggers"
+when
+    Channel "verisure:doorWindowSensor:myverisure:garageDoorSensor:doorWindowTriggerChannel" triggered
+then
+    logInfo("RULES", "A DoorWindow trigger event was detected:" + receivedEvent.toString())
+end

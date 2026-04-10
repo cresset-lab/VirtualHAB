@@ -1,0 +1,336 @@
+2026-01-19 07:00:26,432 - INFO - Execution started at 2026-01-19 07:00:26.432195
+2026-01-19 07:00:26,432 - INFO - Output directory: shared_data/20260119_070026_regex_openhab3_casatenovo-master
+2026-01-19 07:00:26,432 - INFO - Output directory: shared_data/20260119_070026_regex_openhab3_casatenovo-master
+2026-01-19 07:00:26,432 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:00:26,432 - INFO - Waiting for OpenHAB to start...
+2026-01-19 07:00:26,434 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:29,461 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:32,464 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:35,537 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:38,551 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 07:00:41,599 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:00:41,600 - INFO - Fetched - 17 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 07:00:41,600 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 07:00:41,600 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 07:00:41,601 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 07:00:41,601 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 07:00:41,609 - INFO - [API] Fetched all rules successfully.
+2026-01-19 07:00:41,609 - INFO - [WARN] No filter specified. Deleting all 16 rules.
+2026-01-19 07:00:41,613 - INFO -   [DELETED] Rule: startup_Initialize_all_items_1
+2026-01-19 07:00:41,617 - INFO -   [DELETED] Rule: temperatur_Inform_if_outside_warmer_3
+2026-01-19 07:00:41,621 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 07:00:41,624 - INFO -   [DELETED] Rule: astro_30_minutes_to_sunset_5
+2026-01-19 07:00:41,627 - INFO -   [DELETED] Rule: temperatur_Inform_if_outside_colder_2
+2026-01-19 07:00:41,631 - INFO -   [DELETED] Rule: astro_Send_Info_when_SunBackward_changed_to_OFF_4
+2026-01-19 07:00:41,633 - INFO -   [DELETED] Rule: shutters_Lesezimmer_Rollladen_hochfahren_wenn_Fenster_geffnet_wird_4
+2026-01-19 07:00:41,636 - INFO -   [DELETED] Rule: shutters_alle_Rolllden_hochfahren_1
+2026-01-19 07:00:41,639 - INFO -   [DELETED] Rule: shutters_alle_Rolllden_runterfahren_2
+2026-01-19 07:00:41,641 - INFO -   [DELETED] Rule: startup_ToDo_if_System_goes_down_2
+2026-01-19 07:00:41,643 - INFO -   [DELETED] Rule: astro_Where_is_the_sun_1
+2026-01-19 07:00:41,645 - INFO -   [DELETED] Rule: temperatur_Info_to_open_or_close_windows_1
+2026-01-19 07:00:41,648 - INFO -   [DELETED] Rule: astro_Send_Info_when_SunSidewards_changed_2
+2026-01-19 07:00:41,650 - INFO -   [DELETED] Rule: shutters_Badezimmer_Rollladen_hochfahren_wenn_Fenster_geffnet_wird_5
+2026-01-19 07:00:41,652 - INFO -   [DELETED] Rule: shutters_Bad_Heizkrper_ausschalten_wenn_Fenster_geffnet_wird_3
+2026-01-19 07:00:41,654 - INFO -   [DELETED] Rule: astro_Send_Info_when_SunBackward_changed_3
+2026-01-19 07:00:41,654 - INFO - Deleted 15 rules, failed 1.
+2026-01-19 07:00:41,654 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 07:00:41,655 - INFO - 
+--- Deleting All Items ---
+2026-01-19 07:00:41,658 - INFO - [API] Fetched all items successfully.
+2026-01-19 07:00:41,658 - INFO - [WARN] No filter specified. Deleting all 17 items.
+2026-01-19 07:00:41,661 - INFO -   [DELETED] Item: Window_FF_Bath
+2026-01-19 07:00:41,663 - INFO -   [DELETED] Item: SunEating
+2026-01-19 07:00:41,665 - INFO -   [DELETED] Item: Heating_FF_BathH
+2026-01-19 07:00:41,667 - INFO -   [DELETED] Item: SunBuero
+2026-01-19 07:00:41,669 - INFO -   [DELETED] Item: OutsideColder
+2026-01-19 07:00:41,670 - INFO -   [DELETED] Item: allShutters
+2026-01-19 07:00:41,672 - INFO -   [DELETED] Item: Window_FF_OpenSpaceG
+2026-01-19 07:00:41,674 - INFO -   [DELETED] Item: WeatherTemp_Outside
+2026-01-19 07:00:41,676 - INFO -   [DELETED] Item: WeatherRain
+2026-01-19 07:00:41,678 - INFO -   [DELETED] Item: Elevation
+2026-01-19 07:00:41,679 - INFO -   [DELETED] Item: SunsetEvent
+2026-01-19 07:00:41,681 - INFO -   [DELETED] Item: Azimuth
+2026-01-19 07:00:41,683 - INFO -   [DELETED] Item: Season_Name
+2026-01-19 07:00:41,685 - INFO -   [DELETED] Item: Shutter_FF_Bath
+2026-01-19 07:00:41,687 - INFO -   [DELETED] Item: Temperature_FF_Office
+2026-01-19 07:00:41,688 - INFO -   [DELETED] Item: Shutter_FF_BiblioLarge
+2026-01-19 07:00:41,690 - INFO -   [DELETED] Item: SunBackwards
+2026-01-19 07:00:41,690 - INFO - Deleted 17 items, failed 0.
+2026-01-19 07:00:41,690 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 07:00:41,699 - INFO - 
+--- Creating 81 Items ---
+2026-01-19 07:00:41,706 - INFO - [API] Created new item: WPS104_tensione_potenza
+2026-01-19 07:00:41,706 - INFO - [ITEM] Created: WPS104_tensione_potenza (String) - Successfully created item
+2026-01-19 07:00:41,708 - INFO - [API] Created new item: DaikinACUnit_SetPoint_All
+2026-01-19 07:00:41,709 - INFO - [ITEM] Created: DaikinACUnit_SetPoint_All (Number) - Successfully created item
+2026-01-19 07:00:41,711 - INFO - [API] Created new item: ResetCounter
+2026-01-19 07:00:41,711 - INFO - [ITEM] Created: ResetCounter (Switch) - Successfully created item
+2026-01-19 07:00:41,713 - INFO - [API] Created new item: IkeaLed1B
+2026-01-19 07:00:41,713 - INFO - [ITEM] Created: IkeaLed1B (Switch) - Successfully created item
+2026-01-19 07:00:41,716 - INFO - [API] Created new item: DaikinACUnit_Power_Studio
+2026-01-19 07:00:41,716 - INFO - [ITEM] Created: DaikinACUnit_Power_Studio (Number) - Successfully created item
+2026-01-19 07:00:41,718 - INFO - [API] Created new item: FGD211_003_SwitchDimmer
+2026-01-19 07:00:41,719 - INFO - [ITEM] Created: FGD211_003_SwitchDimmer (Number) - Successfully created item
+2026-01-19 07:00:41,721 - INFO - [API] Created new item: DaikinACUnit_SetPoint_Cameretta
+2026-01-19 07:00:41,721 - INFO - [ITEM] Created: DaikinACUnit_SetPoint_Cameretta (Number) - Successfully created item
+2026-01-19 07:00:41,723 - INFO - [API] Created new item: SpeedtestResultDate
+2026-01-19 07:00:41,723 - INFO - [ITEM] Created: SpeedtestResultDate (Switch) - Successfully created item
+2026-01-19 07:00:41,725 - INFO - [API] Created new item: IkeaLed2B
+2026-01-19 07:00:41,726 - INFO - [ITEM] Created: IkeaLed2B (Switch) - Successfully created item
+2026-01-19 07:00:41,727 - INFO - [API] Created new item: SpeedtestRerun
+2026-01-19 07:00:41,728 - INFO - [ITEM] Created: SpeedtestRerun (Switch) - Successfully created item
+2026-01-19 07:00:41,730 - INFO - [API] Created new item: Counter
+2026-01-19 07:00:41,730 - INFO - [ITEM] Created: Counter (Switch) - Successfully created item
+2026-01-19 07:00:41,732 - INFO - [API] Created new item: Presence_Timer
+2026-01-19 07:00:41,733 - INFO - [ITEM] Created: Presence_Timer (Switch) - Successfully created item
+2026-01-19 07:00:41,735 - INFO - [API] Created new item: Presence_Auto
+2026-01-19 07:00:41,735 - INFO - [ITEM] Created: Presence_Auto (Switch) - Successfully created item
+2026-01-19 07:00:41,737 - INFO - [API] Created new item: gAvgUmidita
+2026-01-19 07:00:41,738 - INFO - [ITEM] Created: gAvgUmidita (Group) - Successfully created item
+2026-01-19 07:00:41,740 - INFO - [API] Created new item: SwitchBinary1_LuceLatoPorta_Cameretta_ZW18
+2026-01-19 07:00:41,740 - INFO - [ITEM] Created: SwitchBinary1_LuceLatoPorta_Cameretta_ZW18 (Switch) - Successfully created item
+2026-01-19 07:00:41,742 - INFO - [API] Created new item: Riscaldamento_Man_SP
+2026-01-19 07:00:41,742 - INFO - [ITEM] Created: Riscaldamento_Man_SP (Number) - Successfully created item
+2026-01-19 07:00:41,744 - INFO - [API] Created new item: FGS222_006_SwitchBinary2
+2026-01-19 07:00:41,744 - INFO - [ITEM] Created: FGS222_006_SwitchBinary2 (Switch) - Successfully created item
+2026-01-19 07:00:41,746 - INFO - [API] Created new item: StudioLuce
+2026-01-19 07:00:41,747 - INFO - [ITEM] Created: StudioLuce (Switch) - Successfully created item
+2026-01-19 07:00:41,749 - INFO - [API] Created new item: ElettrovalvolaAcqua
+2026-01-19 07:00:41,749 - INFO - [ITEM] Created: ElettrovalvolaAcqua (Switch) - Successfully created item
+2026-01-19 07:00:41,751 - INFO - [API] Created new item: FGS222_18_switch_binary
+2026-01-19 07:00:41,751 - INFO - [ITEM] Created: FGS222_18_switch_binary (Switch) - Successfully created item
+2026-01-19 07:00:41,753 - INFO - [API] Created new item: DaikinACUnit_Power_Soggiorno
+2026-01-19 07:00:41,754 - INFO - [ITEM] Created: DaikinACUnit_Power_Soggiorno (Number) - Successfully created item
+2026-01-19 07:00:41,756 - INFO - [API] Created new item: SpeedtestRunning
+2026-01-19 07:00:41,756 - INFO - [ITEM] Created: SpeedtestRunning (String) - Successfully created item
+2026-01-19 07:00:41,758 - INFO - [API] Created new item: AvgTemperature
+2026-01-19 07:00:41,758 - INFO - [ITEM] Created: AvgTemperature (Switch) - Successfully created item
+2026-01-19 07:00:41,760 - INFO - [API] Created new item: DaikinACUnit_Power_Letto
+2026-01-19 07:00:41,760 - INFO - [ITEM] Created: DaikinACUnit_Power_Letto (Number) - Successfully created item
+2026-01-19 07:00:41,762 - INFO - [API] Created new item: DaikinACUnit_Mode_Soggiorno
+2026-01-19 07:00:41,762 - INFO - [ITEM] Created: DaikinACUnit_Mode_Soggiorno (String) - Successfully created item
+2026-01-19 07:00:41,764 - INFO - [API] Created new item: FGS221_016_SwitchBinary1
+2026-01-19 07:00:41,764 - INFO - [ITEM] Created: FGS221_016_SwitchBinary1 (Switch) - Successfully created item
+2026-01-19 07:00:41,767 - INFO - [API] Created new item: M_Total_Real_Power_Value_abs
+2026-01-19 07:00:41,767 - INFO - [ITEM] Created: M_Total_Real_Power_Value_abs (Number) - Successfully created item
+2026-01-19 07:00:41,770 - INFO - [API] Created new item: SwitchDimmer_Luce_Corridoio_ZW20
+2026-01-19 07:00:41,770 - INFO - [ITEM] Created: SwitchDimmer_Luce_Corridoio_ZW20 (Dimmer) - Successfully created item
+2026-01-19 07:00:41,772 - INFO - [API] Created new item: Power_Teoric_Available
+2026-01-19 07:00:41,773 - INFO - [ITEM] Created: Power_Teoric_Available (Number) - Successfully created item
+2026-01-19 07:00:41,775 - INFO - [API] Created new item: Lumi1M
+2026-01-19 07:00:41,775 - INFO - [ITEM] Created: Lumi1M (String) - Successfully created item
+2026-01-19 07:00:41,777 - INFO - [API] Created new item: Total_Radiation
+2026-01-19 07:00:41,777 - INFO - [ITEM] Created: Total_Radiation (Number) - Successfully created item
+2026-01-19 07:00:41,779 - INFO - [API] Created new item: Aqara2M
+2026-01-19 07:00:41,780 - INFO - [ITEM] Created: Aqara2M (String) - Successfully created item
+2026-01-19 07:00:41,783 - INFO - [API] Created new item: Aqara2S
+2026-01-19 07:00:41,783 - INFO - [ITEM] Created: Aqara2S (Switch) - Successfully created item
+2026-01-19 07:00:41,785 - INFO - [API] Created new item: FGBS001_007_SensorBinary1
+2026-01-19 07:00:41,786 - INFO - [ITEM] Created: FGBS001_007_SensorBinary1 (Switch) - Successfully created item
+2026-01-19 07:00:41,788 - INFO - [API] Created new item: Power_Used
+2026-01-19 07:00:41,788 - INFO - [ITEM] Created: Power_Used (Number) - Successfully created item
+2026-01-19 07:00:41,790 - INFO - [API] Created new item: MeterWatts_R220P_QE_ZW11
+2026-01-19 07:00:41,790 - INFO - [ITEM] Created: MeterWatts_R220P_QE_ZW11 (Number) - Successfully created item
+2026-01-19 07:00:41,792 - INFO - [API] Created new item: AvgUmidita
+2026-01-19 07:00:41,792 - INFO - [ITEM] Created: AvgUmidita (Switch) - Successfully created item
+2026-01-19 07:00:41,794 - INFO - [API] Created new item: DaikinACUnit_Mode_Letto
+2026-01-19 07:00:41,795 - INFO - [ITEM] Created: DaikinACUnit_Mode_Letto (String) - Successfully created item
+2026-01-19 07:00:41,796 - INFO - [API] Created new item: down
+2026-01-19 07:00:41,797 - INFO - [ITEM] Created: down (Switch) - Successfully created item
+2026-01-19 07:00:41,798 - INFO - [API] Created new item: SpeedtestResultDown
+2026-01-19 07:00:41,799 - INFO - [ITEM] Created: SpeedtestResultDown (Rollershutter) - Successfully created item
+2026-01-19 07:00:41,801 - INFO - [API] Created new item: DaikinACUnit_SetPoint_Letto
+2026-01-19 07:00:41,801 - INFO - [ITEM] Created: DaikinACUnit_SetPoint_Letto (Number) - Successfully created item
+2026-01-19 07:00:41,803 - INFO - [API] Created new item: M_Total_Real_Power_Value
+2026-01-19 07:00:41,803 - INFO - [ITEM] Created: M_Total_Real_Power_Value (Number) - Successfully created item
+2026-01-19 07:00:41,805 - INFO - [API] Created new item: DaikinACUnit_Power_Cameretta
+2026-01-19 07:00:41,805 - INFO - [ITEM] Created: DaikinACUnit_Power_Cameretta (Number) - Successfully created item
+2026-01-19 07:00:41,807 - INFO - [API] Created new item: MeterVoltage_R220P_QE_ZW11
+2026-01-19 07:00:41,807 - INFO - [ITEM] Created: MeterVoltage_R220P_QE_ZW11 (Number) - Successfully created item
+2026-01-19 07:00:41,809 - INFO - [API] Created new item: SpeedtestSummary
+2026-01-19 07:00:41,809 - INFO - [ITEM] Created: SpeedtestSummary (String) - Successfully created item
+2026-01-19 07:00:41,811 - INFO - [API] Created new item: DaikinACUnit_SetPoint_Soggiorno
+2026-01-19 07:00:41,811 - INFO - [ITEM] Created: DaikinACUnit_SetPoint_Soggiorno (Number) - Successfully created item
+2026-01-19 07:00:41,813 - INFO - [API] Created new item: gAvgTemperatura
+2026-01-19 07:00:41,813 - INFO - [ITEM] Created: gAvgTemperatura (Group) - Successfully created item
+2026-01-19 07:00:41,815 - INFO - [API] Created new item: SunElevation
+2026-01-19 07:00:41,816 - INFO - [ITEM] Created: SunElevation (Number) - Successfully created item
+2026-01-19 07:00:41,817 - INFO - [API] Created new item: SpeedtestResultPing
+2026-01-19 07:00:41,818 - INFO - [ITEM] Created: SpeedtestResultPing (Switch) - Successfully created item
+2026-01-19 07:00:41,820 - INFO - [API] Created new item: FGS221_002_SwitchBinary2
+2026-01-19 07:00:41,820 - INFO - [ITEM] Created: FGS221_002_SwitchBinary2 (Switch) - Successfully created item
+2026-01-19 07:00:41,822 - INFO - [API] Created new item: Riscaldamento_Auto_SP
+2026-01-19 07:00:41,822 - INFO - [ITEM] Created: Riscaldamento_Auto_SP (Number) - Successfully created item
+2026-01-19 07:00:41,824 - INFO - [API] Created new item: SwitchBinary1_AlberoNatale_Salotto_ZW22
+2026-01-19 07:00:41,824 - INFO - [ITEM] Created: SwitchBinary1_AlberoNatale_Salotto_ZW22 (Switch) - Successfully created item
+2026-01-19 07:00:41,826 - INFO - [API] Created new item: I_AC_Power_Value
+2026-01-19 07:00:41,826 - INFO - [ITEM] Created: I_AC_Power_Value (Number) - Successfully created item
+2026-01-19 07:00:41,828 - INFO - [API] Created new item: ResetContatoreAcqua
+2026-01-19 07:00:41,828 - INFO - [ITEM] Created: ResetContatoreAcqua (Switch) - Successfully created item
+2026-01-19 07:00:41,830 - INFO - [API] Created new item: DaikinACUnit_Power_Salotto
+2026-01-19 07:00:41,830 - INFO - [ITEM] Created: DaikinACUnit_Power_Salotto (Number) - Successfully created item
+2026-01-19 07:00:41,832 - INFO - [API] Created new item: Aqara1M
+2026-01-19 07:00:41,832 - INFO - [ITEM] Created: Aqara1M (String) - Successfully created item
+2026-01-19 07:00:41,833 - INFO - [API] Created new item: EqCondSetPoint
+2026-01-19 07:00:41,834 - INFO - [ITEM] Created: EqCondSetPoint (Number) - Successfully created item
+2026-01-19 07:00:41,835 - INFO - [API] Created new item: FGS222_004_SwitchBinary1
+2026-01-19 07:00:41,836 - INFO - [ITEM] Created: FGS222_004_SwitchBinary1 (Switch) - Successfully created item
+2026-01-19 07:00:41,837 - INFO - [API] Created new item: Presence
+2026-01-19 07:00:41,838 - INFO - [ITEM] Created: Presence (Switch) - Successfully created item
+2026-01-19 07:00:41,839 - INFO - [API] Created new item: Scena
+2026-01-19 07:00:41,840 - INFO - [ITEM] Created: Scena (Number) - Successfully created item
+2026-01-19 07:00:41,842 - INFO - [API] Created new item: FGBS222_013_Input2
+2026-01-19 07:00:41,842 - INFO - [ITEM] Created: FGBS222_013_Input2 (Number) - Successfully created item
+2026-01-19 07:00:41,844 - INFO - [API] Created new item: gEqCondSetPoint
+2026-01-19 07:00:41,844 - INFO - [ITEM] Created: gEqCondSetPoint (Group) - Successfully created item
+2026-01-19 07:00:41,845 - INFO - [API] Created new item: SensorBinary1_IRMotion_Cameretta_ZW17
+2026-01-19 07:00:41,846 - INFO - [ITEM] Created: SensorBinary1_IRMotion_Cameretta_ZW17 (Switch) - Successfully created item
+2026-01-19 07:00:41,848 - INFO - [API] Created new item: IkeaIngressoB
+2026-01-19 07:00:41,848 - INFO - [ITEM] Created: IkeaIngressoB (Number) - Successfully created item
+2026-01-19 07:00:41,849 - INFO - [API] Created new item: DaikinACUnit_Mode_Studio
+2026-01-19 07:00:41,850 - INFO - [ITEM] Created: DaikinACUnit_Mode_Studio (String) - Successfully created item
+2026-01-19 07:00:41,852 - INFO - [API] Created new item: host
+2026-01-19 07:00:41,852 - INFO - [ITEM] Created: host (Number) - Successfully created item
+2026-01-19 07:00:41,854 - INFO - [API] Created new item: M_AC_Power_POST
+2026-01-19 07:00:41,854 - INFO - [ITEM] Created: M_AC_Power_POST (Number) - Successfully created item
+2026-01-19 07:00:41,856 - INFO - [API] Created new item: DaikinACUnit_SetPoint_Studio
+2026-01-19 07:00:41,856 - INFO - [ITEM] Created: DaikinACUnit_SetPoint_Studio (Number) - Successfully created item
+2026-01-19 07:00:41,858 - INFO - [API] Created new item: M_AC_Power_POST_abs
+2026-01-19 07:00:41,858 - INFO - [ITEM] Created: M_AC_Power_POST_abs (Number) - Successfully created item
+2026-01-19 07:00:41,860 - INFO - [API] Created new item: SwitchBinary2_Luce_Garage_ZW15
+2026-01-19 07:00:41,860 - INFO - [ITEM] Created: SwitchBinary2_Luce_Garage_ZW15 (Number) - Successfully created item
+2026-01-19 07:00:41,861 - INFO - [API] Created new item: SpeedtestResultUp
+2026-01-19 07:00:41,862 - INFO - [ITEM] Created: SpeedtestResultUp (Rollershutter) - Successfully created item
+2026-01-19 07:00:41,863 - INFO - [API] Created new item: FGS221_22_switch_binary1
+2026-01-19 07:00:41,864 - INFO - [ITEM] Created: FGS221_22_switch_binary1 (Switch) - Successfully created item
+2026-01-19 07:00:41,866 - INFO - [API] Created new item: logInfo
+2026-01-19 07:00:41,866 - INFO - [ITEM] Created: logInfo (Switch) - Successfully created item
+2026-01-19 07:00:41,868 - INFO - [API] Created new item: Prodino0_in1
+2026-01-19 07:00:41,868 - INFO - [ITEM] Created: Prodino0_in1 (Number) - Successfully created item
+2026-01-19 07:00:41,870 - INFO - [API] Created new item: DaikinACUnit_Mode_Cameretta
+2026-01-19 07:00:41,870 - INFO - [ITEM] Created: DaikinACUnit_Mode_Cameretta (String) - Successfully created item
+2026-01-19 07:00:41,872 - INFO - [API] Created new item: Riscaldamento_Modo
+2026-01-19 07:00:41,872 - INFO - [ITEM] Created: Riscaldamento_Modo (Number) - Successfully created item
+2026-01-19 07:00:41,874 - INFO - [API] Created new item: Aqara1S
+2026-01-19 07:00:41,874 - INFO - [ITEM] Created: Aqara1S (Switch) - Successfully created item
+2026-01-19 07:00:41,876 - INFO - [API] Created new item: SpeedtestResultImage
+2026-01-19 07:00:41,877 - INFO - [ITEM] Created: SpeedtestResultImage (Switch) - Successfully created item
+2026-01-19 07:00:41,879 - INFO - [API] Created new item: gPresence_Sensors
+2026-01-19 07:00:41,879 - INFO - [ITEM] Created: gPresence_Sensors (Group) - Successfully created item
+2026-01-19 07:00:41,881 - INFO - [API] Created new item: Lumi1S
+2026-01-19 07:00:41,881 - INFO - [ITEM] Created: Lumi1S (Switch) - Successfully created item
+2026-01-19 07:00:41,883 - INFO - [API] Created new item: Lumi1T
+2026-01-19 07:00:41,883 - INFO - [ITEM] Created: Lumi1T (Number) - Successfully created item
+2026-01-19 07:00:41,883 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 07:00:41,885 - INFO - Found 4 unique binding(s) referenced in rules
+2026-01-19 07:00:41,885 - INFO -   - exec: Exec actions (executeCommandLine) (in 1 file(s))
+2026-01-19 07:00:41,885 - INFO -   - telegram: Telegram actions (in 8 file(s))
+2026-01-19 07:00:41,885 - INFO -   - mail: Mail actions (sendMail) (in 2 file(s))
+2026-01-19 07:00:41,885 - INFO -   - zwave: Z-Wave thing channels (in 1 file(s))
+2026-01-19 07:00:41,885 - INFO - 
+--- Installing Bindings ---
+2026-01-19 07:00:41,885 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-19 07:00:41,885 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-19 07:00:41,890 - INFO - [API] Successfully installed addon: binding-telegram
+2026-01-19 07:00:41,890 - INFO - [BINDING] Installed: telegram - Telegram actions
+2026-01-19 07:00:41,890 - INFO -   [BINDING] Success: Binding 'telegram' installed
+2026-01-19 07:00:41,892 - INFO - [API] Successfully installed addon: binding-mail
+2026-01-19 07:00:41,892 - INFO - [BINDING] Installed: mail - Mail actions (sendMail)
+2026-01-19 07:00:41,892 - INFO -   [BINDING] Success: Binding 'mail' installed
+2026-01-19 07:00:41,894 - INFO - [API] Successfully installed addon: binding-zwave
+2026-01-19 07:00:41,894 - INFO - [BINDING] Installed: zwave - Z-Wave thing channels
+2026-01-19 07:00:41,894 - INFO -   [BINDING] Success: Binding 'zwave' installed
+2026-01-19 07:00:41,897 - INFO - 
+--- Creating 34 Rules ---
+2026-01-19 07:00:41,901 - INFO -   [API] Created new rule: presenceCameretta_Spegni_luce_se_non_rilevi_presenza_1
+2026-01-19 07:00:41,901 - INFO - [RULE] Created: presenceCameretta_Spegni_luce_se_non_rilevi_presenza_1 (Spegni luce se non rilevi presenza) - Successfully created rule
+2026-01-19 07:00:41,904 - INFO -   [API] Created new rule: speedtest_Speedtest_1
+2026-01-19 07:00:41,904 - INFO - [RULE] Created: speedtest_Speedtest_1 (Speedtest) - Successfully created rule
+2026-01-19 07:00:41,906 - INFO -   [API] Created new rule: garage_Invia_messaggio_a_BOT_quando_si_aprechiude_la_serranda_1
+2026-01-19 07:00:41,907 - INFO - [RULE] Created: garage_Invia_messaggio_a_BOT_quando_si_aprechiude_la_serranda_1 (Invia messaggio a BOT quando si apre/chiude la serranda) - Successfully created rule
+2026-01-19 07:00:41,909 - INFO -   [API] Created new rule: scene_Scene_1
+2026-01-19 07:00:41,909 - INFO - [RULE] Created: scene_Scene_1 (Scene) - Successfully created rule
+2026-01-19 07:00:41,911 - INFO -   [API] Created new rule: scene_Luce_corridoio_2230_ON__2
+2026-01-19 07:00:41,911 - INFO - [RULE] Created: scene_Luce_corridoio_2230_ON__2 (Luce corridoio 22:30 ON ) - Successfully created rule
+2026-01-19 07:00:41,914 - INFO -   [API] Created new rule: scene_Luce_corridoio_0700_OFF__3
+2026-01-19 07:00:41,915 - INFO - [RULE] Created: scene_Luce_corridoio_0700_OFF__3 (Luce corridoio 07:00 OFF ) - Successfully created rule
+2026-01-19 07:00:41,917 - INFO -   [API] Created new rule: tuttounariga_Mette_tutto_su_una_riga_1
+2026-01-19 07:00:41,917 - INFO - [RULE] Created: tuttounariga_Mette_tutto_su_una_riga_1 (Mette tutto su una riga) - Successfully created rule
+2026-01-19 07:00:41,920 - INFO -   [API] Created new rule: solaredge_Calcolo_potenza_teorica_disponibile_1
+2026-01-19 07:00:41,921 - INFO - [RULE] Created: solaredge_Calcolo_potenza_teorica_disponibile_1 (Calcolo potenza teorica disponibile) - Successfully created rule
+2026-01-19 07:00:41,923 - INFO -   [API] Created new rule: solaredge_Calcolo_potenza_assorbita_2
+2026-01-19 07:00:41,923 - INFO - [RULE] Created: solaredge_Calcolo_potenza_assorbita_2 (Calcolo potenza assorbita) - Successfully created rule
+2026-01-19 07:00:41,926 - INFO -   [API] Created new rule: riscaldamento_invia_a_telegram_lo_stato_caldaia_ON_1
+2026-01-19 07:00:41,926 - INFO - [RULE] Created: riscaldamento_invia_a_telegram_lo_stato_caldaia_ON_1 (invia a telegram lo stato caldaia ON) - Successfully created rule
+2026-01-19 07:00:41,928 - INFO -   [API] Created new rule: riscaldamento_invia_a_telegram_lo_stato_caldaia_OFF_2
+2026-01-19 07:00:41,928 - INFO - [RULE] Created: riscaldamento_invia_a_telegram_lo_stato_caldaia_OFF_2 (invia a telegram lo stato caldaia OFF) - Successfully created rule
+2026-01-19 07:00:41,931 - INFO -   [API] Created new rule: riscaldamento_Spegni_condizionamento_la_notte_se_in_HEAT_3
+2026-01-19 07:00:41,931 - INFO - [RULE] Created: riscaldamento_Spegni_condizionamento_la_notte_se_in_HEAT_3 (Spegni condizionamento la notte se in HEAT) - Successfully created rule
+2026-01-19 07:00:41,934 - INFO -   [API] Created new rule: presence_Presenza_accendi_albero_1
+2026-01-19 07:00:41,934 - INFO - [RULE] Created: presence_Presenza_accendi_albero_1 (Presenza accendi albero) - Successfully created rule
+2026-01-19 07:00:41,936 - INFO -   [API] Created new rule: presence_Timer_di_presenza_terminato_non_c_nessuno_2
+2026-01-19 07:00:41,937 - INFO - [RULE] Created: presence_Timer_di_presenza_terminato_non_c_nessuno_2 (Timer di presenza terminato, non c'è nessuno) - Successfully created rule
+2026-01-19 07:00:41,939 - INFO -   [API] Created new rule: presence_Presenza_rilevata__presence_ON_3
+2026-01-19 07:00:41,939 - INFO - [RULE] Created: presence_Presenza_rilevata__presence_ON_3 (Presenza rilevata - presence ON) - Successfully created rule
+2026-01-19 07:00:41,942 - INFO -   [API] Created new rule: presence_Azzera_variabili_quando_disabilito_il_presence_4
+2026-01-19 07:00:41,942 - INFO - [RULE] Created: presence_Azzera_variabili_quando_disabilito_il_presence_4 (Azzera variabili quando disabilito il presence) - Successfully created rule
+2026-01-19 07:00:41,945 - INFO -   [API] Created new rule: presence_Accendi_luce_corridoio__5
+2026-01-19 07:00:41,945 - INFO - [RULE] Created: presence_Accendi_luce_corridoio__5 (Accendi luce corridoio ) - Successfully created rule
+2026-01-19 07:00:41,947 - INFO -   [API] Created new rule: dashbutton_Dash_button_pressed_1
+2026-01-19 07:00:41,947 - INFO - [RULE] Created: dashbutton_Dash_button_pressed_1 (Dash button pressed) - Successfully created rule
+2026-01-19 07:00:41,950 - INFO -   [API] Created new rule: tv_0130_OFF_lunven_e_domenica_1
+2026-01-19 07:00:41,950 - INFO - [RULE] Created: tv_0130_OFF_lunven_e_domenica_1 (01:30 OFF lun-ven e domenica) - Successfully created rule
+2026-01-19 07:00:41,952 - INFO -   [API] Created new rule: tv_0530_ON_lunven_2
+2026-01-19 07:00:41,952 - INFO - [RULE] Created: tv_0530_ON_lunven_2 (05:30 ON lun-ven) - Successfully created rule
+2026-01-19 07:00:41,954 - INFO -   [API] Created new rule: tv_0700_ON_sabato_e_domenica_3
+2026-01-19 07:00:41,954 - INFO - [RULE] Created: tv_0700_ON_sabato_e_domenica_3 (07:00 ON sabato e domenica) - Successfully created rule
+2026-01-19 07:00:41,956 - INFO -   [API] Created new rule: tv_0200_OFF_sabato_4
+2026-01-19 07:00:41,956 - INFO - [RULE] Created: tv_0200_OFF_sabato_4 (02:00 OFF sabato) - Successfully created rule
+2026-01-19 07:00:41,958 - INFO -   [API] Created new rule: startup_reset_Variabili_riscaldamento_alla_partenza__1
+2026-01-19 07:00:41,958 - INFO - [RULE] Created: startup_reset_Variabili_riscaldamento_alla_partenza__1 (reset Variabili riscaldamento alla partenza ) - Successfully created rule
+2026-01-19 07:00:41,960 - INFO -   [API] Created new rule: system_Test_termostato_1
+2026-01-19 07:00:41,960 - INFO - [RULE] Created: system_Test_termostato_1 (Test termostato) - Successfully created rule
+2026-01-19 07:00:41,962 - INFO -   [API] Created new rule: system_Update_item_AVGTemperature_2
+2026-01-19 07:00:41,962 - INFO - [RULE] Created: system_Update_item_AVGTemperature_2 (Update item AVGTemperature) - Successfully created rule
+2026-01-19 07:00:41,964 - INFO -   [API] Created new rule: system_Update_item_AVGUmidit_3
+2026-01-19 07:00:41,964 - INFO - [RULE] Created: system_Update_item_AVGUmidit_3 (Update item AVGUmidità) - Successfully created rule
+2026-01-19 07:00:41,967 - INFO -   [API] Created new rule: system_Update_item_SetPoint_Condizionamento_EqCondSetPoint_quando_gqCondSetPoint_cambia_4
+2026-01-19 07:00:41,967 - INFO - [RULE] Created: system_Update_item_SetPoint_Condizionamento_EqCondSetPoint_quando_gqCondSetPoint_cambia_4 (Update item SetPoint Condizionamento EqCondSetPoint quando gqCondSetPoint cambia) - Successfully created rule
+2026-01-19 07:00:41,969 - INFO -   [API] Created new rule: system_Update_item_SetPoint_Condizionamento_EqCondSetPoint_quando_CondSetPoint_cambia_5
+2026-01-19 07:00:41,969 - INFO - [RULE] Created: system_Update_item_SetPoint_Condizionamento_EqCondSetPoint_quando_CondSetPoint_cambia_5 (Update item SetPoint Condizionamento EqCondSetPoint quando CondSetPoint cambia) - Successfully created rule
+2026-01-19 07:00:41,971 - INFO -   [API] Created new rule: watersensor_Chiusura_Acqua_in_caso_di_allagamento_1
+2026-01-19 07:00:41,971 - INFO - [RULE] Created: watersensor_Chiusura_Acqua_in_caso_di_allagamento_1 (Chiusura Acqua in caso di allagamento) - Successfully created rule
+2026-01-19 07:00:41,973 - INFO -   [API] Created new rule: watersensor_resetCounter_2
+2026-01-19 07:00:41,973 - INFO - [RULE] Created: watersensor_resetCounter_2 (resetCounter) - Successfully created rule
+2026-01-19 07:00:41,975 - INFO -   [API] Created new rule: alarm_Antifurto_cambio_stato_1
+2026-01-19 07:00:41,976 - INFO - [RULE] Created: alarm_Antifurto_cambio_stato_1 (Antifurto cambio stato) - Successfully created rule
+2026-01-19 07:00:41,978 - INFO -   [API] Created new rule: convert_to_positive_number_Conversione_a_positivo_1
+2026-01-19 07:00:41,978 - INFO - [RULE] Created: convert_to_positive_number_Conversione_a_positivo_1 (Conversione a positivo) - Successfully created rule
+2026-01-19 07:00:41,980 - INFO -   [API] Created new rule: astro_Controllo_luci_30min_prima_del_tramonto_e_al_sorgere_1
+2026-01-19 07:00:41,980 - INFO - [RULE] Created: astro_Controllo_luci_30min_prima_del_tramonto_e_al_sorgere_1 (Controllo luci 30min prima del tramonto e al sorgere) - Successfully created rule
+2026-01-19 07:00:41,982 - INFO -   [API] Created new rule: astro_Accendi_luce_Garage_dopo_il_tramonto_se_si_apre_il_garage_2
+2026-01-19 07:00:41,983 - INFO - [RULE] Created: astro_Accendi_luce_Garage_dopo_il_tramonto_se_si_apre_il_garage_2 (Accendi luce Garage dopo il tramonto se si apre il garage) - Successfully created rule
+2026-01-19 07:00:41,983 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 07:00:41,983 - INFO - Execution completed at 2026-01-19 07:00:41.983173
+2026-01-19 07:00:41,983 - INFO - Total duration: 15.55 seconds
+2026-01-19 07:00:41,983 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 07:00:41,983 - INFO - Items Created: 81
+2026-01-19 07:00:41,983 - INFO - Items Updated: 0
+2026-01-19 07:00:41,983 - INFO - Rules Created: 34
+2026-01-19 07:00:41,983 - INFO - Rules Skipped: 0
+2026-01-19 07:00:41,983 - INFO - Bindings Installed: 3
+2026-01-19 07:00:41,983 - INFO - Bindings Failed: 0
+2026-01-19 07:00:41,983 - INFO - Bindings Not Installable: 1
+2026-01-19 07:00:41,984 - INFO - Errors: 1
+2026-01-19 07:00:41,984 - INFO - Success Rate: 99.16%
+2026-01-19 07:00:41,984 - INFO - 
+All logs saved to: shared_data/20260119_070026_regex_openhab3_casatenovo-master
+2026-01-19 07:00:41,984 - INFO - Created completion marker: shared_data/20260119_070026_regex_openhab3_casatenovo-master/complete.txt

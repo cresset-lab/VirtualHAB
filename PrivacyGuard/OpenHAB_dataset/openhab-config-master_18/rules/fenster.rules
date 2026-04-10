@@ -1,0 +1,38 @@
+
+ rule "WZ_Fenster"
+ when 
+     Item WZ_Fenster changed
+ then
+     if(Heizung_Sommer_Mode.state == OFF){
+         if (WZ_Fenster.state == OPEN) {
+            Wohnzimmer_Heizung_Mode.sendCommand( 0 )
+         } else if (WZ_Fenster.state == CLOSE) {
+            Wohnzimmer_Heizung_Mode.sendCommand( 1 )
+         }
+     }
+ end rule "Bad_Fenster"
+ when
+     Item Bad_Fenster changed
+ then
+     if(Heizung_Sommer_Mode.state == OFF){
+         
+         if (Bad_Fenster.state == OPEN) {
+            Bad_Heizung_Mode.sendCommand( 0 )
+         } else if (Bad_Fenster.state == CLOSE) {
+            Bad_Heizung_Mode.sendCommand( 1 )
+         }
+     }
+ end rule "Kueche_Fenster"
+ when
+     Item Kueche_Fenster changed
+ then
+     if(Heizung_Sommer_Mode.state == OFF){
+     
+
+         if (Kueche_Fenster.state == OPEN) {
+            Kueche_Heizung_Mode.sendCommand( 0 )
+         } else if (Kueche_Fenster.state == CLOSE) {
+            Kueche_Heizung_Mode.sendCommand( 1 )
+         }
+     }
+ end

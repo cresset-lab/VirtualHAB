@@ -1,0 +1,32 @@
+SUMMARY
+App Name,openhab-config-jessie-master
+Experiment Mode,regex
+Execution Folder,20260119_063746_regex_openhab-config-jessie-master
+Total Expected,5
+Total Created,9
+Correctly Created,0
+Misconfigured,5
+Missing,0
+Extra,4
+Accuracy (%),0.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+esp2_dht22_t,Number,Switch,Type mismatch
+flux_ble_1,Dimmer,Number,Type mismatch
+esp3_dht22_t,Number,Switch,Type mismatch
+temperatures_avg,Number,Switch,Type mismatch
+esp1_dht22_t,Number,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+esp_dht22_t,Switch,Created
+esp_dht22_h,Switch,Created
+esp_dht22,Number,Created
+temp,Number,Created

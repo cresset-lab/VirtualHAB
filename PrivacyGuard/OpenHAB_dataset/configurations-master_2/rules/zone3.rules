@@ -1,0 +1,181 @@
+import org.joda.time.DateTime
+import org.openhab.core.library.types.DateTimeType
+
+//Zone Rules
+rule "Zone3 Enabled"
+when
+	Item zone3_status changed from OFF to ON
+then
+	if (zone3_armed.state == ON) {
+	}
+	else {
+	postUpdate(zone3, "Enabled: ")
+	//logInfo("Zone3 Alarm Status Enabled", logMessage)
+	//Display message on phone
+	//Email alert if required
+	}
+end
+
+rule "Zone3 Disabled"
+when
+	Item zone3_status changed from ON to OFF
+then
+	if (zone3_armed.state == ON) {
+	sendCommand(zone3_status, ON)
+	}
+	else {
+		postUpdate(zone3, "Disabled: ")
+		//logInfo("Zone3 Alarm Status Disabled", logMessage)
+		//logInfo("Irrigation", logMessage)
+        //send("ben.jones32@gmail.com", logMessage)
+	}
+end
+
+rule "Zone3 Alarm Armed"
+when
+	Item zone3_armed changed from OFF to ON
+then
+	if (zone3_status.state == ON) {
+			postUpdate(zone3, "Armed: ")
+			//logInfo("Zone3 Alarm Disarmed", logMessage)
+			//Use myOpenhab to sendCommand
+		}
+	if (zone3_status.state == OFF) {
+			sendCommand(zone3_armed,OFF)
+		}
+end
+
+rule "Zone3 Alarm Disarmed"
+when
+	Item zone3_armed changed from ON to OFF
+then
+	//if (zone3_status.state == OFF) {
+	//}
+	//else {
+		if (zone3_status.state == ON && zone3_alarm.state == OFF) {
+			postUpdate(zone3, "Disarmed: ")
+			sendCommand(zone3_alarm,OFF)
+			}
+		if (zone3_status.state == ON && zone3_alarm.state == ON) {
+			postUpdate(zone3, "AlarmDisarmed: ")
+			sendCommand(zone3_alarm,OFF)
+			}
+	//	}
+end
+
+rule "Zone3 Alarm Detected"
+when
+	Item zone3_alarm changed from OFF to ON
+then
+	if (zone3_status.state == ON && zone3_armed.state == ON) {
+	postUpdate(zone3, "Alarm: ")
+	sendCommand(audio_alarm, ON)
+	//Enable logging
+	//Use myOpenhab
+	}
+	else {
+		sendCommand(zone3_alarm, OFF)
+	}
+end
+
+rule "Zone3 Alarm cannot switch off"
+when 
+	Item zone3_alarm changed from ON to OFF
+then
+	if (zone3_armed.state == ON) {
+		sendCommand(zone3_alarm,ON)
+	}
+end
+
+//Group Configuration Rules
+//Inside Group
+rule "Zone3 Configuration change"
+when
+	Item zone3_status changed or
+	Item zone3_group changed or
+	Item zone3_stay changed or
+	Item zone3_sleep changed
+then
+	//if (zone3_armed == ON && zone3_status == ON) {
+	//	sendCommand(zone3_status, ON)
+	//}
+	//else {
+	//	sendCommand(alarm_status_inside,"disarm")
+		postUpdate(zone3_config, "Status: " + zone3_status.state + " Group: " + zone3_group.state + " Stay: " + zone3_stay.state + " Sleep: "+ zone3_sleep.state + " Last_Changed: ")
+	//}
+end
+
+//Alarm Activiation Rules
+rule "Zone3 Inside Statuses"
+when
+	Item alarm_status_inside changed
+then
+	if (zone3_group.state == "inside") {
+		sendCommand(zone3_armed,OFF)
+	}
+	//Disarmed
+	if (alarm_status_inside.state == "disarm") {
+		if (zone3_status.state == ON && zone3_group.state == "inside" && zone3_armed.state == ON) {
+			sendCommand(zone3_armed, OFF)
+		}
+	}
+	
+	//Stay Armed
+	if (alarm_status_inside.state == "stay") {
+			if (zone3_status.state == ON && zone3_group.state == "inside" && zone3_stay.state == "yes") {
+				sendCommand(zone3_armed, ON)
+			}
+	}
+	
+	//Sleep Armed
+	if (alarm_status_inside.state == "sleep") {
+			if (zone3_status.state == ON && zone3_group.state == "inside" && zone3_sleep.state == "yes") {
+				sendCommand(zone3_armed, ON)
+			}
+			
+	}
+	
+	//Full Arm
+	if (alarm_status_inside.state == "fullarm") {
+		if (zone3_status.state == ON && zone3_group.state == "inside") {
+				sendCommand(zone3_armed, ON)
+			}
+	}
+end
+
+rule "Zone3 outside Statuses"
+when
+	Item alarm_status_outside changed
+then
+	if (zone3_group.state == "outside") {
+		sendCommand(zone3_armed,OFF)
+	}
+	
+	//Disarmed
+	if (alarm_status_outside.state == "disarm") {
+		if (zone3_status.state == ON && zone3_group.state == "outside" && zone3_armed.state == ON) {
+			sendCommand(zone3_armed, OFF)
+		}
+	}
+	
+	//Stay Armed
+	if (alarm_status_outside.state == "stay") {
+			if (zone3_status.state == ON && zone3_group.state == "outside" && zone3_stay.state == "yes") {
+				sendCommand(zone3_armed, ON)
+			}
+	}
+	
+	//Sleep Armed
+	if (alarm_status_outside.state == "sleep") {
+			if (zone3_status.state == ON && zone3_group.state == "outside" && zone3_sleep.state == "yes") {
+				sendCommand(zone3_armed, ON)
+			}
+	}
+	
+	//Full Arm
+	if (alarm_status_outside.state == "fullarm") {
+		if (zone3_status.state == ON && zone3_group.state == "outside") {
+				sendCommand(zone3_armed, ON)
+			}
+	}
+end

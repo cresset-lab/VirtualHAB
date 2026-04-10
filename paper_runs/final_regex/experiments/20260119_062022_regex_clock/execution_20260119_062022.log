@@ -1,0 +1,53 @@
+2026-01-19 06:20:22,996 - INFO - Execution started at 2026-01-19 06:20:22.996046
+2026-01-19 06:20:22,996 - INFO - Output directory: shared_data/20260119_062022_regex_clock
+2026-01-19 06:20:22,996 - INFO - Output directory: shared_data/20260119_062022_regex_clock
+2026-01-19 06:20:22,996 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:20:22,996 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:20:22,998 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:26,002 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:29,070 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:32,128 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:20:35,155 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:20:35,156 - INFO - Fetched - 2 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:20:35,156 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:20:35,156 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:20:35,156 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:20:35,156 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:20:35,167 - ERROR - [ERROR] DeleteRules in delete_all_rules for all: Failed to get rules. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:20:35,167 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:20:35,167 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:20:35,172 - ERROR - [ERROR] DeleteItems in delete_all_items for all: Failed to get items. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:20:35,173 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:20:35,174 - INFO - 
+--- Creating 1 Items ---
+2026-01-19 06:20:35,178 - ERROR - [ERROR] ItemCreation in create_item_from_builder for TF_LCD: Failed to create/update {'type': 'Switch', 'name': 'TF_LCD', 'label': 'Virtual: TF LCD', 'category': 'switch', 'tags': ['VirtualItem', 'AutoCreated'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:20:35,179 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:20:35,180 - INFO - No bindings found in rules dataset
+2026-01-19 06:20:35,181 - INFO - 
+--- Creating 1 Rules ---
+2026-01-19 06:20:35,188 - ERROR - [ERROR] RuleCreation in create_rule_from_builder for tf_Clock_1: Failed to create/update {'uid': 'tf_Clock_1', 'name': 'Clock', 'triggers': [], 'conditions': [], 'actions': [{'id': 'action_1', 'type': 'script.ScriptAction', 'label': 'Run migrated DSL script', 'configuration': {'type': 'application/vnd.openhab.dsl.rule', 'script': 'sendCommand(TF_LCD, "2018-08-30")'}}], 'tags': ['Migrated'], 'visibility': 'VISIBLE', 'description': 'Migrated from .rules file. Original name: Clock', 'configuration': {}}. Status: 404, Response: <html><body>No service was found.</body></html>
+2026-01-19 06:20:35,189 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:20:35,189 - INFO - Execution completed at 2026-01-19 06:20:35.189237
+2026-01-19 06:20:35,189 - INFO - Total duration: 12.19 seconds
+2026-01-19 06:20:35,190 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:20:35,190 - INFO - Items Created: 0
+2026-01-19 06:20:35,190 - INFO - Items Updated: 0
+2026-01-19 06:20:35,190 - INFO - Rules Created: 0
+2026-01-19 06:20:35,190 - INFO - Rules Skipped: 0
+2026-01-19 06:20:35,190 - INFO - Bindings Installed: 0
+2026-01-19 06:20:35,190 - INFO - Bindings Failed: 0
+2026-01-19 06:20:35,190 - INFO - Bindings Not Installable: 0
+2026-01-19 06:20:35,191 - INFO - Errors: 4
+2026-01-19 06:20:35,191 - INFO - Success Rate: 0.00%
+2026-01-19 06:20:35,191 - INFO - 
+All logs saved to: shared_data/20260119_062022_regex_clock
+2026-01-19 06:20:35,191 - INFO - Created completion marker: shared_data/20260119_062022_regex_clock/complete.txt

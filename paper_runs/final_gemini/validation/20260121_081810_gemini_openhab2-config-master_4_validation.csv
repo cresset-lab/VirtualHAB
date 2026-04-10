@@ -1,0 +1,36 @@
+SUMMARY
+App Name,openhab2-config-master_4
+Experiment Mode,gemini
+Execution Folder,20260121_081810_gemini_openhab2-config-master_4
+Total Expected,13
+Total Created,13
+Correctly Created,12
+Misconfigured,1
+Missing,0
+Extra,0
+Accuracy (%),92.31
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+FLV_Request,Switch,Fab Lab Vent Fan Request Button
+displayLEDmatrix,String,LED Matrix Display
+TrafficLightRed,Switch,
+TrafficLightGreen,Switch,
+TrafficLightYellow,Switch,
+DiscoBall,Switch,
+FLV_Fan,Switch,Fab Lab Vent Fan Control Output
+FLV_Status,Switch,Fab Lab Vent Fan Status Indicator
+display16seg,String,16 Segment Display
+toolCribLights,Switch,Tool Crib Lights
+virtualSignBuffer,String,Virtual Sign Buffer
+commonsLights,Switch,Commons Lights
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+MachineShopMotion,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

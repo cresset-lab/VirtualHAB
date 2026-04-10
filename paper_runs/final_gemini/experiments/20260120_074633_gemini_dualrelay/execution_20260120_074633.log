@@ -1,0 +1,65 @@
+2026-01-20 07:46:33,003 - INFO - Execution started at 2026-01-20 07:46:33.003538
+2026-01-20 07:46:33,003 - INFO - Output directory: shared_data/20260120_074633_gemini_dualrelay
+2026-01-20 07:46:33,004 - INFO - Output directory: shared_data/20260120_074633_gemini_dualrelay
+2026-01-20 07:46:33,004 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:46:33,004 - INFO - Waiting for OpenHAB to start...
+2026-01-20 07:46:33,007 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:46:36,010 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:46:39,026 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:46:42,102 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-20 07:46:45,122 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:46:45,122 - INFO - Fetched - 2 successfully.
+ **** OpenHAB is ready! ****
+2026-01-20 07:46:45,122 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-20 07:46:45,122 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-20 07:46:45,122 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-20 07:46:45,122 - INFO - 
+--- Deleting All Rules ---
+2026-01-20 07:46:45,130 - INFO - [API] Fetched all rules successfully.
+2026-01-20 07:46:45,130 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-20 07:46:45,136 - INFO -   [DELETED] Rule: tf_toggleright_1
+2026-01-20 07:46:45,141 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-20 07:46:45,141 - INFO - Deleted 1 rules, failed 1.
+2026-01-20 07:46:45,142 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-20 07:46:45,142 - INFO - 
+--- Deleting All Items ---
+2026-01-20 07:46:45,147 - INFO - [API] Fetched all items successfully.
+2026-01-20 07:46:45,147 - INFO - [WARN] No filter specified. Deleting all 2 items.
+2026-01-20 07:46:45,151 - INFO -   [DELETED] Item: RightButton
+2026-01-20 07:46:45,155 - INFO -   [DELETED] Item: RightLed
+2026-01-20 07:46:45,155 - INFO - Deleted 2 items, failed 0.
+2026-01-20 07:46:45,155 - INFO - 
+--- Cleanup Complete ---
+2026-01-20 07:46:50,403 - INFO - 
+--- Creating 2 Items ---
+2026-01-20 07:46:50,427 - INFO - [API] Created new item: Garage
+2026-01-20 07:46:50,429 - INFO - [ITEM] Created: Garage (Switch) - Successfully created item
+2026-01-20 07:46:50,436 - INFO - [API] Created new item: DualRelay2
+2026-01-20 07:46:50,437 - INFO - [ITEM] Created: DualRelay2 (Switch) - Successfully created item
+2026-01-20 07:46:50,437 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-20 07:46:50,438 - INFO - No bindings found in rules dataset
+2026-01-20 07:46:50,439 - INFO - 
+--- Creating 1 Rules ---
+2026-01-20 07:46:50,448 - INFO -   [API] Created new rule: tf_open_or_close_garage_door_1
+2026-01-20 07:46:50,451 - INFO - [RULE] Created: tf_open_or_close_garage_door_1 (open or close garage door) - Successfully created rule
+2026-01-20 07:46:50,452 - INFO - All operations complete - going into STAND BY ...
+2026-01-20 07:46:50,452 - INFO - Execution completed at 2026-01-20 07:46:50.452852
+2026-01-20 07:46:50,453 - INFO - Total duration: 17.45 seconds
+2026-01-20 07:46:50,454 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-20 07:46:50,454 - INFO - Items Created: 2
+2026-01-20 07:46:50,454 - INFO - Items Updated: 0
+2026-01-20 07:46:50,454 - INFO - Rules Created: 1
+2026-01-20 07:46:50,454 - INFO - Rules Skipped: 0
+2026-01-20 07:46:50,454 - INFO - Bindings Installed: 0
+2026-01-20 07:46:50,454 - INFO - Bindings Failed: 0
+2026-01-20 07:46:50,454 - INFO - Bindings Not Installable: 0
+2026-01-20 07:46:50,454 - INFO - Errors: 1
+2026-01-20 07:46:50,455 - INFO - Success Rate: 66.67%
+2026-01-20 07:46:50,455 - INFO - 
+All logs saved to: shared_data/20260120_074633_gemini_dualrelay
+2026-01-20 07:46:50,455 - INFO - Created completion marker: shared_data/20260120_074633_gemini_dualrelay/complete.txt

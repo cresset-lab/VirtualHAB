@@ -1,0 +1,41 @@
+SUMMARY
+App Name,openhab2_config-master_2
+Experiment Mode,gemini
+Execution Folder,20260121_083024_gemini_openhab2_config-master_2
+Total Expected,17
+Total Created,18
+Correctly Created,17
+Misconfigured,0
+Missing,0
+Extra,1
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Door,Contact,
+Wardrobe_Light,Switch,Світло у гардеробі
+netStateProxy_Door,Switch,
+VoiceCommand,String,
+Corridor_Door_Light,Switch,Світло біля вхідних дверей
+Bathroom_ExtractorFan,Switch,Витяжка у ванній
+LivingRoom_Wall_Light,Switch,Світло на стіні у вітальні
+Corridor_Light,Switch,Світло у коридорі
+LivingRoom_Light,Switch,Світло у вітальні
+Bathroom_Mirror_Light,Switch,Світло біля дзеркала у ванній
+DoorLastClosed,DateTime,
+NewYearFun_Switch,Switch,Тест Гірлянда
+VoiceCommandTurnOn,String,
+Bathroom_Light,Switch,Світло у ванній
+VoiceCommandTurnOff,String,
+DoorLastOpen,DateTime,
+netStateProxy_lightController1,Switch,
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gLights,Group,Created

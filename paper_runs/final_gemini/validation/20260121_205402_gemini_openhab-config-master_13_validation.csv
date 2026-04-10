@@ -1,0 +1,52 @@
+SUMMARY
+App Name,openhab-config-master_13
+Experiment Mode,gemini
+Execution Folder,20260121_205402_gemini_openhab-config-master_13
+Total Expected,26
+Total Created,29
+Correctly Created,21
+Misconfigured,5
+Missing,0
+Extra,3
+Accuracy (%),80.77
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+SpeedtestResultUp,Number,Uplink [%.2f Mbit/s]
+localCurrentTemperature,Number:Temperature,Current temperature [%.1f %unit%]
+vHeatingSeason,Switch,Define Heating Season
+SpeedtestResultPing,Number,Ping [%.3f ms]
+SpeedtestRunning,String,Speedtest running ... [%s]
+SpeedtestRerun,Switch,Start manually
+SpeedtestSummary,String,Speedtest [%s]
+vMichelWorkBoxOnline,Switch,Michels Workbox is online
+vAlexaGone,Switch,Alexa is gone
+BathRoom_SetPoint,Number,Bad Temperatur Vorwahl [%.1f °C]
+BathRoom_DoorSensor,Contact,Bad Türsensor Status
+BedRoom_SetPoint,Number,Schlafzimmer Temperatur Vorwahl [%.1f °C]
+vIsNight,Switch,Nightime indicater
+BedRoom_ThermMode,Number,Schlafzimmer Temperatur Mode
+SpeedtestResultDown,Number,Downlink [%.2f Mbit/s]
+LivingRoom_SetPoint,Number,Wohnzimmer Temperatur Vorwahl [%.1f °C]
+vMichelGone,Switch,Michel is gone
+LivingRoom_DoorSensor,Contact,Wohnzimmer Türsensor Status
+vEverybodyGone,Switch,Everybody is gone
+LivingRoom_WallplugTV,Switch,Wohnzimmer Wallplug TV
+SpeedtestResultDate,DateTime,"Last executed [%1$td.%1$tm.%1$tY, %1$tH:%1$tM Uhr]"
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+phoneMichelOnline,Contact,Switch,Type mismatch
+xps13,Contact,Switch,Type mismatch
+LivingRoom_ThermMode,Number,Dimmer,Type mismatch
+BathRoom_ThermMode,Number,Dimmer,Type mismatch
+phoneAlexaOnline,Contact,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+gBattery,Group,Created
+HeatingTimeLivingRoom,Switch,Created
+tvPower,Switch,Created

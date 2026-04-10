@@ -1,0 +1,35 @@
+SUMMARY
+App Name,openhab-bonati-main
+Experiment Mode,gemini
+Execution Folder,20260121_064200_gemini_openhab-bonati-main
+Total Expected,3
+Total Created,12
+Correctly Created,3
+Misconfigured,0
+Missing,0
+Extra,9
+Accuracy (%),100.00
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Settings_HvacMode,String,HVAC Mode [%s]
+S0_Temperature,Number:Temperature,Temperature [%.1f %unit%]
+Settings_FanMinOnTime,Number,Fan Min On Time [%.0f]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+UserCool,Number,Created
+UserClimateRef,String,Created
+UserHeat,Number,Created
+GetClimates,String,Created
+GetEvents,String,Created
+SetTemperatureHold,Switch,Created
+GetAlerts,String,Created
+SendMessage,String,Created
+AcknowledgeAlert,String,Created

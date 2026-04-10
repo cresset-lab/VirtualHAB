@@ -1,0 +1,50 @@
+SUMMARY
+App Name,smarthome-openhab-config-master
+Experiment Mode,regex
+Execution Folder,20260119_070433_regex_smarthome-openhab-config-master
+Total Expected,24
+Total Created,27
+Correctly Created,10
+Misconfigured,14
+Missing,0
+Extra,3
+Accuracy (%),41.67
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Azimuth,Number,Azimuth [%.2f]
+windowFrontRight,Switch,
+livingRoomRolloControl,Rollershutter,Rollo Binding [%d %%]
+windowRear,Switch,
+windowFrontLeft,Switch,
+windLock,Switch,Wind Sperre
+OUTDOOR_TEMPERATURE,Number:Temperature,Temperatur außen
+OUTDOOR_ILLUMINATION,Number,Lichtintensität außen
+rainCounter,Number:Length,Regenmenge
+Elevation,Number,Elevation [%.2f]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+tuergriffBalkon,String,Number,Type mismatch
+balkonyRaffstoreRightControl,Rollershutter,Number,Type mismatch
+OUTDOOR_RAINING,Switch,Contact,Type mismatch
+broadlinkData,String,Switch,Type mismatch
+homeLocation,Location,Number,Type mismatch
+kitchenRaffstoreControl,Rollershutter,Number,Type mismatch
+rainCounterDay,Number:Length,Switch,Type mismatch
+windowRearBlind,Switch,Number,Type mismatch
+bedroomRaffstoreControl,Rollershutter,Number,Type mismatch
+balkonyRaffstoreLeftControl,Rollershutter,Number,Type mismatch
+windThresholdOverrun,Switch,Number,Type mismatch
+locationTorbensIPhone,Location,Switch,Type mismatch
+distanceFromHome,Number,Switch,Type mismatch
+automaticBlinds,Switch,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+triggeringItem,Number,Created
+correspondingControll,Number,Created
+correspondingProxy,String,Created

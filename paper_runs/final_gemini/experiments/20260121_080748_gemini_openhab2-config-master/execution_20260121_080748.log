@@ -1,0 +1,295 @@
+2026-01-21 08:07:48,531 - INFO - Execution started at 2026-01-21 08:07:48.531468
+2026-01-21 08:07:48,531 - INFO - Output directory: shared_data/20260121_080748_gemini_openhab2-config-master
+2026-01-21 08:07:48,532 - INFO - Output directory: shared_data/20260121_080748_gemini_openhab2-config-master
+2026-01-21 08:07:48,532 - INFO - === Experiment Configuration ===
+2026-01-21 08:07:48,532 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:07:48,532 - INFO - USE_GEMINI: True
+2026-01-21 08:07:48,532 - INFO - ================================
+2026-01-21 08:07:48,533 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:07:48,533 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:07:48,536 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:07:51,540 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:07:54,553 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:07:57,634 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:08:00,678 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:08:00,679 - INFO - Fetched - 5 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:08:00,679 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:08:00,679 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:08:00,679 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:08:00,680 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:08:00,692 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:08:00,692 - INFO - [WARN] No filter specified. Deleting all 4 rules.
+2026-01-21 08:08:00,700 - INFO -   [DELETED] Rule: led_Handle_Softbutton_1
+2026-01-21 08:08:00,713 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:08:00,718 - INFO -   [DELETED] Rule: button_Foo_while_button_pressed_2
+2026-01-21 08:08:00,721 - INFO -   [DELETED] Rule: button_toggle_RcSwitch_1
+2026-01-21 08:08:00,721 - INFO - Deleted 3 rules, failed 1.
+2026-01-21 08:08:00,722 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:08:00,722 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:08:00,726 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:08:00,726 - INFO - [WARN] No filter specified. Deleting all 5 items.
+2026-01-21 08:08:00,731 - INFO -   [DELETED] Item: Softbutton
+2026-01-21 08:08:00,737 - INFO -   [DELETED] Item: RcSwitch_Hackcenter_Shelf_Light
+2026-01-21 08:08:00,742 - INFO -   [DELETED] Item: ESP_Led2
+2026-01-21 08:08:00,745 - INFO -   [DELETED] Item: gLED
+2026-01-21 08:08:00,749 - INFO -   [DELETED] Item: ESP_Button
+2026-01-21 08:08:00,749 - INFO - Deleted 5 items, failed 0.
+2026-01-21 08:08:00,750 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:08:00,752 - INFO - 
+--- Extracting Items from 17 Rule Files ---
+2026-01-21 08:08:00,752 - INFO - [Gemini Mode] Using Gemini API to extract items from 17 rule files
+2026-01-21 08:08:00,838 - INFO - [Extraction Complete] Found 84 items
+2026-01-21 08:08:00,838 - INFO - 
+--- Creating 84 Items ---
+2026-01-21 08:08:00,847 - INFO - [API] Created new item: HTPCPowerMacro
+2026-01-21 08:08:00,848 - INFO - [ITEM] Created: HTPCPowerMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,851 - INFO - [API] Created new item: AV_HELPeR_IP_WoL
+2026-01-21 08:08:00,853 - INFO - [ITEM] Created: AV_HELPeR_IP_WoL (Switch) - Successfully created item
+2026-01-21 08:08:00,856 - INFO - [API] Created new item: AV_TV_IP_Power
+2026-01-21 08:08:00,859 - INFO - [ITEM] Created: AV_TV_IP_Power (Switch) - Successfully created item
+2026-01-21 08:08:00,862 - INFO - [API] Created new item: AV_Denon3300_IP_Power
+2026-01-21 08:08:00,865 - INFO - [ITEM] Created: AV_Denon3300_IP_Power (Switch) - Successfully created item
+2026-01-21 08:08:00,868 - INFO - [API] Created new item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:00,869 - INFO - [ITEM] Created: AV_TV_IP_InputHDMI4 (Switch) - Successfully created item
+2026-01-21 08:08:00,872 - INFO - [API] Created new item: AV_Denon3300_IP_AudioDirect
+2026-01-21 08:08:00,873 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioDirect (Switch) - Successfully created item
+2026-01-21 08:08:00,876 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputMediaPlayer
+2026-01-21 08:08:00,876 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputMediaPlayer (Switch) - Successfully created item
+2026-01-21 08:08:00,878 - INFO - [API] Created new item: WiiStateMacro
+2026-01-21 08:08:00,879 - INFO - [ITEM] Created: WiiStateMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,881 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:00,882 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:00,884 - INFO - [API] Created new item: AV_Denon3300_IP_AudioGame
+2026-01-21 08:08:00,885 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioGame (Switch) - Successfully created item
+2026-01-21 08:08:00,887 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputAUX2
+2026-01-21 08:08:00,887 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputAUX2 (Switch) - Successfully created item
+2026-01-21 08:08:00,889 - INFO - [API] Created new item: BatcomputerPowerMacro
+2026-01-21 08:08:00,890 - INFO - [ITEM] Created: BatcomputerPowerMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,892 - INFO - [API] Created new item: AV_Batcomputer_IP_WoL
+2026-01-21 08:08:00,892 - INFO - [ITEM] Created: AV_Batcomputer_IP_WoL (Switch) - Successfully created item
+2026-01-21 08:08:00,894 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 08:08:00,894 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:00,897 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 08:08:00,897 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:00,900 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:00,900 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:00,902 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioDirect
+2026-01-21 08:08:00,903 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioDirect (Switch) - Successfully updated item
+2026-01-21 08:08:00,905 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputDVD
+2026-01-21 08:08:00,905 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputDVD (Switch) - Successfully created item
+2026-01-21 08:08:00,907 - INFO - [API] Created new item: AllPowerOffMacro
+2026-01-21 08:08:00,908 - INFO - [ITEM] Created: AllPowerOffMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,910 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 08:08:00,910 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:00,913 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 08:08:00,913 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:00,915 - INFO - [API] Created new item: BlurayStateMacro
+2026-01-21 08:08:00,915 - INFO - [ITEM] Created: BlurayStateMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,918 - INFO - [API] Created new item: AV_Bluray_IR_Power
+2026-01-21 08:08:00,918 - INFO - [ITEM] Created: AV_Bluray_IR_Power (Switch) - Successfully created item
+2026-01-21 08:08:00,920 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:00,920 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:00,922 - INFO - [API] Created new item: AV_Denon3300_IP_AudioMovie
+2026-01-21 08:08:00,923 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioMovie (Switch) - Successfully created item
+2026-01-21 08:08:00,925 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputBluray
+2026-01-21 08:08:00,925 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputBluray (Switch) - Successfully created item
+2026-01-21 08:08:00,927 - INFO - [API] Created new item: PS4StateMacro
+2026-01-21 08:08:00,928 - INFO - [ITEM] Created: PS4StateMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,930 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:00,930 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:00,932 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioGame
+2026-01-21 08:08:00,932 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioGame (Switch) - Successfully updated item
+2026-01-21 08:08:00,934 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputGame
+2026-01-21 08:08:00,935 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputGame (Switch) - Successfully created item
+2026-01-21 08:08:00,937 - INFO - [API] Created new item: DirecTVStateMacro
+2026-01-21 08:08:00,938 - INFO - [ITEM] Created: DirecTVStateMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,940 - INFO - [API] Created new item: AV_DirecTV_IR_Power
+2026-01-21 08:08:00,940 - INFO - [ITEM] Created: AV_DirecTV_IR_Power (Switch) - Successfully created item
+2026-01-21 08:08:00,942 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:00,943 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:00,945 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioMovie
+2026-01-21 08:08:00,945 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioMovie (Switch) - Successfully updated item
+2026-01-21 08:08:00,947 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputCBLSAT
+2026-01-21 08:08:00,948 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputCBLSAT (Switch) - Successfully created item
+2026-01-21 08:08:00,950 - INFO - [API] Created new item: OTATVPowerMacro
+2026-01-21 08:08:00,950 - INFO - [ITEM] Created: OTATVPowerMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,952 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 08:08:00,953 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:00,955 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 08:08:00,955 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:00,957 - INFO - [API] Created new item: AV_TV_IP_InputTV
+2026-01-21 08:08:00,957 - INFO - [ITEM] Created: AV_TV_IP_InputTV (Switch) - Successfully created item
+2026-01-21 08:08:00,959 - INFO - [API] Created new item: AV_Denon3300_IP_AudioMusic
+2026-01-21 08:08:00,959 - INFO - [ITEM] Created: AV_Denon3300_IP_AudioMusic (Switch) - Successfully created item
+2026-01-21 08:08:00,961 - INFO - [API] Created new item: AV_Denon3300_IP_MainInputTV
+2026-01-21 08:08:00,962 - INFO - [ITEM] Created: AV_Denon3300_IP_MainInputTV (Switch) - Successfully created item
+2026-01-21 08:08:00,964 - INFO - [API] Created new item: ExecTest
+2026-01-21 08:08:00,964 - INFO - [ITEM] Created: ExecTest (Switch) - Successfully created item
+2026-01-21 08:08:00,966 - INFO - [API] Created new item: OTATVStateMacro
+2026-01-21 08:08:00,966 - INFO - [ITEM] Created: OTATVStateMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,968 - INFO - [API] Updated existing item: AV_TV_IP_InputTV
+2026-01-21 08:08:00,969 - INFO - [ITEM] Updated: AV_TV_IP_InputTV (Switch) - Successfully updated item
+2026-01-21 08:08:00,971 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioMusic
+2026-01-21 08:08:00,971 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioMusic (Switch) - Successfully updated item
+2026-01-21 08:08:00,973 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputTV
+2026-01-21 08:08:00,973 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputTV (Switch) - Successfully updated item
+2026-01-21 08:08:00,975 - INFO - [API] Created new item: DirecTVPowerMacro
+2026-01-21 08:08:00,975 - INFO - [ITEM] Created: DirecTVPowerMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,977 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 08:08:00,978 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:00,979 - INFO - [API] Created new item: AV_Denon3300_IP_MainPower
+2026-01-21 08:08:00,980 - INFO - [ITEM] Created: AV_Denon3300_IP_MainPower (Switch) - Successfully created item
+2026-01-21 08:08:00,982 - INFO - [API] Updated existing item: AV_DirecTV_IR_Power
+2026-01-21 08:08:00,982 - INFO - [ITEM] Updated: AV_DirecTV_IR_Power (Switch) - Successfully updated item
+2026-01-21 08:08:00,984 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:00,984 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:00,986 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioMovie
+2026-01-21 08:08:00,986 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioMovie (Switch) - Successfully updated item
+2026-01-21 08:08:00,988 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputCBLSAT
+2026-01-21 08:08:00,989 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputCBLSAT (Switch) - Successfully updated item
+2026-01-21 08:08:00,991 - INFO - [API] Created new item: BatcomputerStateMacro
+2026-01-21 08:08:00,991 - INFO - [ITEM] Created: BatcomputerStateMacro (Switch) - Successfully created item
+2026-01-21 08:08:00,993 - INFO - [API] Updated existing item: AV_Batcomputer_IP_WoL
+2026-01-21 08:08:00,993 - INFO - [ITEM] Updated: AV_Batcomputer_IP_WoL (Switch) - Successfully updated item
+2026-01-21 08:08:00,995 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:00,996 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:00,998 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioDirect
+2026-01-21 08:08:00,998 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioDirect (Switch) - Successfully updated item
+2026-01-21 08:08:01,000 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputDVD
+2026-01-21 08:08:01,000 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputDVD (Switch) - Successfully updated item
+2026-01-21 08:08:01,002 - INFO - [API] Created new item: BlurayPowerMacro
+2026-01-21 08:08:01,002 - INFO - [ITEM] Created: BlurayPowerMacro (Switch) - Successfully created item
+2026-01-21 08:08:01,004 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 08:08:01,005 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:01,007 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 08:08:01,007 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:01,009 - INFO - [API] Updated existing item: AV_Bluray_IR_Power
+2026-01-21 08:08:01,009 - INFO - [ITEM] Updated: AV_Bluray_IR_Power (Switch) - Successfully updated item
+2026-01-21 08:08:01,011 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:01,011 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:01,013 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioMovie
+2026-01-21 08:08:01,013 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioMovie (Switch) - Successfully updated item
+2026-01-21 08:08:01,015 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputBluray
+2026-01-21 08:08:01,015 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputBluray (Switch) - Successfully updated item
+2026-01-21 08:08:01,017 - INFO - [API] Created new item: PS4PowerMacro
+2026-01-21 08:08:01,017 - INFO - [ITEM] Created: PS4PowerMacro (Switch) - Successfully created item
+2026-01-21 08:08:01,019 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 08:08:01,020 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:01,022 - INFO - [API] Updated existing item: AV_Denon3300_IP_Power
+2026-01-21 08:08:01,022 - INFO - [ITEM] Updated: AV_Denon3300_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:01,024 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:01,024 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:01,026 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioGame
+2026-01-21 08:08:01,026 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioGame (Switch) - Successfully updated item
+2026-01-21 08:08:01,028 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputGame
+2026-01-21 08:08:01,029 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputGame (Switch) - Successfully updated item
+2026-01-21 08:08:01,031 - INFO - [API] Created new item: HTPCStateMacro
+2026-01-21 08:08:01,031 - INFO - [ITEM] Created: HTPCStateMacro (Switch) - Successfully created item
+2026-01-21 08:08:01,033 - INFO - [API] Updated existing item: AV_HELPeR_IP_WoL
+2026-01-21 08:08:01,033 - INFO - [ITEM] Updated: AV_HELPeR_IP_WoL (Switch) - Successfully updated item
+2026-01-21 08:08:01,035 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:01,036 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:01,038 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioDirect
+2026-01-21 08:08:01,039 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioDirect (Switch) - Successfully updated item
+2026-01-21 08:08:01,042 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputMediaPlayer
+2026-01-21 08:08:01,043 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputMediaPlayer (Switch) - Successfully updated item
+2026-01-21 08:08:01,046 - INFO - [API] Created new item: ExecTest2
+2026-01-21 08:08:01,046 - INFO - [ITEM] Created: ExecTest2 (Switch) - Successfully created item
+2026-01-21 08:08:01,048 - INFO - [API] Created new item: WiiUPowerMacro
+2026-01-21 08:08:01,049 - INFO - [ITEM] Created: WiiUPowerMacro (Switch) - Successfully created item
+2026-01-21 08:08:01,051 - INFO - [API] Updated existing item: AV_TV_IP_Power
+2026-01-21 08:08:01,051 - INFO - [ITEM] Updated: AV_TV_IP_Power (Switch) - Successfully updated item
+2026-01-21 08:08:01,053 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainPower
+2026-01-21 08:08:01,053 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainPower (Switch) - Successfully updated item
+2026-01-21 08:08:01,055 - INFO - [API] Updated existing item: AV_TV_IP_InputHDMI4
+2026-01-21 08:08:01,056 - INFO - [ITEM] Updated: AV_TV_IP_InputHDMI4 (Switch) - Successfully updated item
+2026-01-21 08:08:01,057 - INFO - [API] Updated existing item: AV_Denon3300_IP_AudioGame
+2026-01-21 08:08:01,058 - INFO - [ITEM] Updated: AV_Denon3300_IP_AudioGame (Switch) - Successfully updated item
+2026-01-21 08:08:01,060 - INFO - [API] Updated existing item: AV_Denon3300_IP_MainInputAUX2
+2026-01-21 08:08:01,060 - INFO - [ITEM] Updated: AV_Denon3300_IP_MainInputAUX2 (Switch) - Successfully updated item
+2026-01-21 08:08:01,062 - INFO - [API] Created new item: WiiPowerMacro
+2026-01-21 08:08:01,062 - INFO - [ITEM] Created: WiiPowerMacro (Switch) - Successfully created item
+2026-01-21 08:08:01,063 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:08:01,064 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 08:08:01,064 - INFO -   - exec: Exec actions (executeCommandLine) (in 2 file(s))
+2026-01-21 08:08:01,064 - INFO - 
+--- Installing Bindings ---
+2026-01-21 08:08:01,065 - INFO - [BINDING] Not Installable: exec - Exec actions (executeCommandLine)
+2026-01-21 08:08:01,065 - INFO -   [BINDING] Skipped: exec - Binding 'exec' is not installable (built-in or core functionality)
+2026-01-21 08:08:01,067 - INFO - 
+--- Creating 25 Rules ---
+2026-01-21 08:08:01,071 - INFO -   [API] Created new rule: HTPCPowerMacro_HTPC_Power_Macro_ON_1
+2026-01-21 08:08:01,071 - INFO - [RULE] Created: HTPCPowerMacro_HTPC_Power_Macro_ON_1 (HTPC Power Macro ON) - Successfully created rule
+2026-01-21 08:08:01,074 - INFO -   [API] Created new rule: HTPCPowerMacro_HTPC_Power_Macro_OFF_2
+2026-01-21 08:08:01,074 - INFO - [RULE] Created: HTPCPowerMacro_HTPC_Power_Macro_OFF_2 (HTPC Power Macro OFF) - Successfully created rule
+2026-01-21 08:08:01,076 - INFO -   [API] Created new rule: WiiStateMacro_Wii_State_Macro_1
+2026-01-21 08:08:01,077 - INFO - [RULE] Created: WiiStateMacro_Wii_State_Macro_1 (Wii State Macro) - Successfully created rule
+2026-01-21 08:08:01,079 - INFO -   [API] Created new rule: BatcomputerPowerMacro_Batcomputer_Power_Macro_ON_1
+2026-01-21 08:08:01,080 - INFO - [RULE] Created: BatcomputerPowerMacro_Batcomputer_Power_Macro_ON_1 (Batcomputer Power Macro ON) - Successfully created rule
+2026-01-21 08:08:01,083 - INFO -   [API] Created new rule: BatcomputerPowerMacro_Batcomputer_Power_Macro_OFF_2
+2026-01-21 08:08:01,083 - INFO - [RULE] Created: BatcomputerPowerMacro_Batcomputer_Power_Macro_OFF_2 (Batcomputer Power Macro OFF) - Successfully created rule
+2026-01-21 08:08:01,086 - INFO -   [API] Created new rule: AllPowerOffMacro_All_Power_OFF_Macro_ON_1
+2026-01-21 08:08:01,087 - INFO - [RULE] Created: AllPowerOffMacro_All_Power_OFF_Macro_ON_1 (All Power OFF Macro ON) - Successfully created rule
+2026-01-21 08:08:01,090 - INFO -   [API] Created new rule: AllPowerOffMacro_All_Power_OFF_Macro_OFF_2
+2026-01-21 08:08:01,090 - INFO - [RULE] Created: AllPowerOffMacro_All_Power_OFF_Macro_OFF_2 (All Power OFF Macro OFF) - Successfully created rule
+2026-01-21 08:08:01,093 - INFO -   [API] Created new rule: BlurayStateMacro_Bluray_State_Macro_1
+2026-01-21 08:08:01,095 - INFO - [RULE] Created: BlurayStateMacro_Bluray_State_Macro_1 (Bluray State Macro) - Successfully created rule
+2026-01-21 08:08:01,098 - INFO -   [API] Created new rule: PS4StateMacro_PS4_State_Macro_1
+2026-01-21 08:08:01,098 - INFO - [RULE] Created: PS4StateMacro_PS4_State_Macro_1 (PS4 State Macro) - Successfully created rule
+2026-01-21 08:08:01,101 - INFO -   [API] Created new rule: DirecTVStateMacro_DirecTV_State_Macro_1
+2026-01-21 08:08:01,101 - INFO - [RULE] Created: DirecTVStateMacro_DirecTV_State_Macro_1 (DirecTV State Macro) - Successfully created rule
+2026-01-21 08:08:01,103 - INFO -   [API] Created new rule: OTATVPowerMacro_OTA_TV_Power_Macro_ON_1
+2026-01-21 08:08:01,104 - INFO - [RULE] Created: OTATVPowerMacro_OTA_TV_Power_Macro_ON_1 (OTA TV Power Macro ON) - Successfully created rule
+2026-01-21 08:08:01,106 - INFO -   [API] Created new rule: OTATVPowerMacro_OTA_TV_Power_Macro_OFF_2
+2026-01-21 08:08:01,106 - INFO - [RULE] Created: OTATVPowerMacro_OTA_TV_Power_Macro_OFF_2 (OTA TV Power Macro OFF) - Successfully created rule
+2026-01-21 08:08:01,109 - INFO -   [API] Created new rule: exectest_ExecTest_1
+2026-01-21 08:08:01,109 - INFO - [RULE] Created: exectest_ExecTest_1 (ExecTest) - Successfully created rule
+2026-01-21 08:08:01,112 - INFO -   [API] Created new rule: OTATVStateMacro_OTA_TV_State_Macro_1
+2026-01-21 08:08:01,112 - INFO - [RULE] Created: OTATVStateMacro_OTA_TV_State_Macro_1 (OTA TV State Macro) - Successfully created rule
+2026-01-21 08:08:01,114 - INFO -   [API] Created new rule: DirecTVPowerMacro_DirecTV_Power_Macro_ON_1
+2026-01-21 08:08:01,115 - INFO - [RULE] Created: DirecTVPowerMacro_DirecTV_Power_Macro_ON_1 (DirecTV Power Macro ON) - Successfully created rule
+2026-01-21 08:08:01,117 - INFO -   [API] Created new rule: DirecTVPowerMacro_DirecTV_Power_Macro_OFF_2
+2026-01-21 08:08:01,117 - INFO - [RULE] Created: DirecTVPowerMacro_DirecTV_Power_Macro_OFF_2 (DirecTV Power Macro OFF) - Successfully created rule
+2026-01-21 08:08:01,119 - INFO -   [API] Created new rule: BatcomputerStateMacro_Batcomputer_State_Macro_1
+2026-01-21 08:08:01,120 - INFO - [RULE] Created: BatcomputerStateMacro_Batcomputer_State_Macro_1 (Batcomputer State Macro) - Successfully created rule
+2026-01-21 08:08:01,122 - INFO -   [API] Created new rule: BlurayPowerMacro_Bluray_Power_Macro_ON_1
+2026-01-21 08:08:01,125 - INFO - [RULE] Created: BlurayPowerMacro_Bluray_Power_Macro_ON_1 (Bluray Power Macro ON) - Successfully created rule
+2026-01-21 08:08:01,129 - INFO -   [API] Created new rule: BlurayPowerMacro_Bluray_Power_Macro_OFF_2
+2026-01-21 08:08:01,130 - INFO - [RULE] Created: BlurayPowerMacro_Bluray_Power_Macro_OFF_2 (Bluray Power Macro OFF) - Successfully created rule
+2026-01-21 08:08:01,134 - INFO -   [API] Created new rule: PS4PowerMacro_PS4_Power_Macro_ON_1
+2026-01-21 08:08:01,137 - INFO - [RULE] Created: PS4PowerMacro_PS4_Power_Macro_ON_1 (PS4 Power Macro ON) - Successfully created rule
+2026-01-21 08:08:01,141 - INFO -   [API] Created new rule: PS4PowerMacro_PS4_Power_Macro_OFF_2
+2026-01-21 08:08:01,141 - INFO - [RULE] Created: PS4PowerMacro_PS4_Power_Macro_OFF_2 (PS4 Power Macro OFF) - Successfully created rule
+2026-01-21 08:08:01,144 - INFO -   [API] Created new rule: HTPCStateMacro_HTPC_State_Macro_1
+2026-01-21 08:08:01,145 - INFO - [RULE] Created: HTPCStateMacro_HTPC_State_Macro_1 (HTPC State Macro) - Successfully created rule
+2026-01-21 08:08:01,148 - INFO -   [API] Created new rule: exectest2_ExecTest2_1
+2026-01-21 08:08:01,148 - INFO - [RULE] Created: exectest2_ExecTest2_1 (ExecTest2) - Successfully created rule
+2026-01-21 08:08:01,152 - INFO -   [API] Created new rule: WiiPowerMacro_WiiU_Power_Macro_ON_1
+2026-01-21 08:08:01,153 - INFO - [RULE] Created: WiiPowerMacro_WiiU_Power_Macro_ON_1 (WiiU Power Macro ON) - Successfully created rule
+2026-01-21 08:08:01,157 - INFO -   [API] Created new rule: WiiPowerMacro_Wii_Power_Macro_OFF_2
+2026-01-21 08:08:01,158 - INFO - [RULE] Created: WiiPowerMacro_Wii_Power_Macro_OFF_2 (Wii Power Macro OFF) - Successfully created rule
+2026-01-21 08:08:01,158 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:08:01,158 - INFO - Execution completed at 2026-01-21 08:08:01.158787
+2026-01-21 08:08:01,158 - INFO - Total duration: 12.63 seconds
+2026-01-21 08:08:01,159 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:08:01,159 - INFO - Items Created: 38
+2026-01-21 08:08:01,159 - INFO - Items Updated: 46
+2026-01-21 08:08:01,159 - INFO - Rules Created: 25
+2026-01-21 08:08:01,159 - INFO - Rules Skipped: 0
+2026-01-21 08:08:01,160 - INFO - Bindings Installed: 0
+2026-01-21 08:08:01,160 - INFO - Bindings Failed: 0
+2026-01-21 08:08:01,160 - INFO - Bindings Not Installable: 1
+2026-01-21 08:08:01,160 - INFO - Errors: 1
+2026-01-21 08:08:01,160 - INFO - Success Rate: 99.09%
+2026-01-21 08:08:01,160 - INFO - 
+All logs saved to: shared_data/20260121_080748_gemini_openhab2-config-master
+2026-01-21 08:08:01,161 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_080748_gemini_openhab2-config-master/complete.txt

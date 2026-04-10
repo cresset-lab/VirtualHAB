@@ -1,0 +1,56 @@
+rule "Periodically check presence"
+when
+    Time cron "*/15 * * * * ?"
+then
+        if (presence.state == ON)
+        {
+                for(s in gMobiles.members){
+                    if(s.state==ON){
+                     sendCommand(presence, ON)
+                    }
+                }
+        }
+        else
+        {
+                 if (presence.state == UNDEF ) {
+                        sendCommand(presence, OFF)
+                }
+        }
+
+end
+rule "Coming home"
+when
+        Item gMobiles changed
+then
+        if (presence.state != ON) {
+                sendCommand(presence, ON)
+        }
+end
+
+rule "presence"
+when
+    Item presence changed
+then
+    if (presence.state == ON) {
+//        sendCommand(master_fan,2)
+	if((now.getHourOfDay()>=9 && now.getHourOfDay<=21) || (now.getHourOfDay() >= 9 && dayLight.state==ON)) {
+//		sendCommand(livingFav, "Welcome to Classical!")
+//		sendCommand(livingVol, 35)
+	}else{
+		logInfo("INFO","No music, time out of bounds")
+	}
+	sendCommand(familyLamp,ON)
+//	pushover ("Presence ON")
+    }
+    else if (presence.state == OFF) {
+        sendCommand(master_fan,0)
+	sendCommand(iolinc, OFF)
+	sendCommand(bedroomControl,PAUSE)
+	sendCommand(roamControl,PAUSE)
+	sendCommand(livingControl,PAUSE)
+	sendCommand(connControl,PAUSE)
+	sendCommand(familyLamp,OFF)
+//	pushover ("Presence OFF")
+    }
+end
+

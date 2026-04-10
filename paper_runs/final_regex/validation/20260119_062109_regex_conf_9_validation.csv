@@ -1,0 +1,58 @@
+SUMMARY
+App Name,conf_9
+Experiment Mode,regex
+Execution Folder,20260119_062109_regex_conf_9
+Total Expected,35
+Total Created,35
+Correctly Created,25
+Misconfigured,10
+Missing,0
+Extra,0
+Accuracy (%),71.43
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+RiegoRelojSync,String,Ultimo Sync [%s]
+Jardin_TemperaturaRTC,Number,Temperatura-RTC Jardin [%.1f °C]
+RiegoRegar,Switch,Riego
+Jardin_Humedad_Max,Number,Humedad Maxima de Hoy [%.1f %%]
+Humidex_Jardin,Number,Sensacion Termica Jardin [%.1f °C]
+Jardin_TemperaturaRTC_Min,Number,Temperatura-RTC Minima de Hoy [%.1f °C]
+Jardin_Humedad,Number,Humedad Jardin [%.1f %%]
+Timer1Guardar,String,[%s]
+BotonPorton,Switch,Porton Electrico
+Jardin_Temperatura_Min,Number,Temperatura Minima de Hoy [%.1f °C]
+Jardin_Temperatura,Number,Temperatura Jardin [%.1f °C]
+RiegoTimer2Minuto,Number,Minuto [%d]
+gReachable,Group,
+RiegoTimer1Hora,Number,Hora [%d]
+RiegoTimer1Minuto,Number,Minuto [%d]
+Jardin_Humedad_Min,Number,Humedad Minima de Hoy [%.1f %%]
+PuertaExterior,Switch,Puerta Exterior
+BotonPuertaExterior,Switch,Boton Puerta Exterior
+Humidex_Jardin_Min,Number,Sensacion Termica Minima Jardin [%.1f °C]
+Jardin_TemperaturaRTC_Max,Number,Temperatura-RTC Maxima de Hoy [%.1f °C]
+RiegoTimer2Hora,Number,Hora [%d]
+Jardin_Temperatura_Max,Number,Temperatura Maxima de Hoy [%.1f °C]
+RiegoRelojSyncFlag,Switch,Sincronizar Reloj
+Humidex_Jardin_Max,Number,Sensacion Termica Maxima Jardin [%.1f °C]
+Timer2Guardar,String,[%s]
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Timer1GuardarButton,String,Switch,Type mismatch
+RiegoTimer2,String,Number,Type mismatch
+Jardin_Temperatura_LastUpdate,DateTime,Number,Type mismatch
+Jardin_TemperaturaRTC_LastUpdate,DateTime,Number,Type mismatch
+Sonoff_Action,String,Switch,Type mismatch
+RiegoTimer1,String,Number,Type mismatch
+Timer2GuardarButton,String,Switch,Type mismatch
+Sonoff_Action_Test,String,Switch,Type mismatch
+Jardin_Humedad_LastUpdate,DateTime,Switch,Type mismatch
+BotonPortonFunciones,String,Switch,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status

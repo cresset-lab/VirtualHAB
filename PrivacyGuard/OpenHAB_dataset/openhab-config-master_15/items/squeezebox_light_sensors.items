@@ -1,0 +1,29 @@
+
+String     LightSensor_chartPeriod     "Chart period"     <line>  
+
+
+
+Switch     LightSensor_GF_Bedroom_SqueezeboxRadio_Run     "Bedroom squeezebox light sensor update"     (gRoomBedroom)     {channel="exec:command:c74bf4cf:run"} 
+
+Number     LightSensor_GF_Bedroom_SqueezeboxRadio_ExitValue     "Bedroom squeezebox light sensor last exit value [%d]"     <exitvalue>     (gRoomBedroom)     {channel="exec:command:c74bf4cf:exit"} 
+
+DateTime     LightSensor_GF_Bedroom_SqueezeboxRadio_LastExecution     "Bedroom squeezebox light sensor last readout [%1$td.%1$tm.%1$tY]"     <updatedate>     (gRoomBedroom)     {channel="exec:command:c74bf4cf:lastexecution"} 
+
+String     LightSensor_GF_Bedroom_SqueezeboxRadio_ValueString     "Bedroom squeezebox light sensor last readout value is [%s]"     <lastreading>     (gRoomBedroom)     {channel="exec:command:c74bf4cf:output"} 
+
+DateTime     LightSensor_GF_Bedroom_SqueezeboxRadio_LastValidReadout     "Bedroom squeezebox light sensor last valid readout [%1$td.%1$tm.%1$tY]"     <updatedate>     (gRoomBedroom) 
+
+
+Number     LightSensor_GF_Bedroom_SqueezeboxRadio     "Bedroom squeezebox light sensor value is [%d]"     (gRoomBedroom) 
+
+Switch     LightSensor_FF_Kid1Room_SqueezeboxRadio_Run     "Oldest kid room squeezebox light sensor update"     (gRoomKid1Room)     {channel="exec:command:2ba18d58:run"} 
+
+Number     LightSensor_FF_Kid1Room_SqueezeboxRadio_ExitValue     "Oldest kid room squeezebox light sensor last exit value [%d]"     <exitvalue>     (gRoomKid1Room)     {channel="exec:command:2ba18d58:exit"} 
+
+DateTime     LightSensor_FF_Kid1Room_SqueezeboxRadio_LastExecution     "Oldest kid room squeezebox light sensor last updated [%1$td.%1$tm.%1$tY]"     <updatedate>     (gRoomKid1Room)     {channel="exec:command:2ba18d58:lastexecution"} 
+
+String LightSensor_FF_Kid1Room_SqueezeboxRadio_ValueString "Oldest kid room squeezebox light sensor string value is [%s]" <lastreading> (gRoomKid1Room) {channel="exec:command:2ba18d58:output"} 
+
+DateTime LightSensor_FF_Kid1Room_SqueezeboxRadio_LastValidReadout "Oldest kid room squeezebox light sensor last valid readout [%1$td.%1$tm.%1$tY]"  <updatedate>  (gRoomKid1Room)   
+
+Number LightSensor_FF_Kid1Room_SqueezeboxRadio "Oldest kid room squeezebox light sensor value is [%d]" (gRoomKid1Room)

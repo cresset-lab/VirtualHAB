@@ -1,0 +1,14 @@
+rule "TVHeadend updated"
+when
+    Item GridUpcoming received update or
+    Item GridUpcoming changed
+then
+    val nextRec = GridUpcoming.state.start_real 
+    NextRecord.postUpdate(nextRec)
+    val nextTitle = GridUpcoming.state.title.ger 
+    NextRecordTitle.postUpdate(nextTitle)
+    val nextRecStatus = GridUpcoming.state.status 
+    NextRecordStatus.postUpdate(nextRecStatus)
+    val nextRecComment = GridUpcoming.state.comment 
+    NextRecordComment.postUpdate(nextRecComment)
+end

@@ -1,0 +1,46 @@
+SUMMARY
+App Name,ComfoAirQ-Homie-master
+Experiment Mode,gemini
+Execution Folder,20260120_073433_gemini_ComfoAirQ-Homie-master
+Total Expected,16
+Total Created,22
+Correctly Created,14
+Misconfigured,1
+Missing,1
+Extra,7
+Accuracy (%),87.50
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+EQ_Ventilation_Supply_Flow,Number,Supply Fan Flow [%d m³/h]
+EQ_Ventilation_Outdoor_Temperature,Number:Temperature,Temperature Outdoor  [%.1f °C]
+EQ_Ventilation_Exhaust_Flow,Number,Exhaust Fan Flow [%d m³/h]
+EQ_Ventilation_Supply_Temperature,Number:Temperature,Temperature Supply   [%.1f °C]
+EQ_Ventilation_Gateway_Connection_State,String,Connection state
+EQ_Ventilation_Exhaust_Fan_Start_Date,DateTime,Exhaust Fan Start Date [%1$tF %1$tR]
+vQ_Ventilation_Gateway_Connection_State_Last_Update,DateTime,Connection state Last Udate [%1$tF %1$tR]
+EQ_Ventilation_Fan_Mode_End_Date,DateTime,Current mode till [%1$tF %1$tR]
+EQ_Ventilation_Supply_Fan_Start_Date,DateTime,Supply Fan Start Date [%1$tF %1$tR]
+EQ_Ventilation_Exhaust_Fan_Start_Time,Number:Time,Exhaust Fan Time to Start [%d s]
+EQ_Ventilation_Current_Mode,String,Current Mode [%s]
+EQ_Ventilation_State,String,[%s]
+EQ_Ventilation_Supply_Fan_Start_Time,Number:Time,Supply Fan Time to Start [%d s]
+vEQ_Ventilation_Gateway_Reload_Timer,Switch,Reload Homie Devices in 60s
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+EQ_Ventilation_Bypass_State,Dimmer,Number,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+EQ_Ventilation_Extract_Temperature,Number:Temperature,Temperature Extract  [%.1f °C]
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+EQ_Ventilation_Outdoor_Conditions,String,Created
+EQ_Ventilation_Operation_Mode_End_Date_String,DateTime,Created
+EQ_Ventilation_Humidity_Comfort,Number,Created
+gEQ_Ventilation_Mode_End_Date_String,Group,Created
+gEQ_Ventilation_Conditions,Group,Created
+EQ_Ventilation_Temperature_Passive,Number,Created
+gEQ_Ventilation_State,Group,Created

@@ -1,0 +1,68 @@
+rule "Living Room Receiver"
+  when
+    Item livingroom_receiver received command
+  then
+    logInfo("mediacenter", "livingroom_receiver: "+receivedCommand.toString);
+    switch (receivedCommand) {
+      case "on":
+        Arduino.sendCommand("Openhab5,3,1,1,1")
+      case "off":
+        Arduino.sendCommand("Openhab5,2,2,2")
+      case "bd": //(PC/NUC)
+        Arduino.sendCommand("Openhab5,1,4")
+      case "cable_sat":
+        Arduino.sendCommand("Openhab5,3,5,5,5")
+    }
+end
+
+rule "Living Room TV"
+  when
+    Item livingroom_tv received command
+  then
+    logInfo("mediacenter", "livingroom_tv: "+receivedCommand.toString);
+    switch (receivedCommand) {
+      case "on":
+        Arduino.sendCommand("Openhab4,1")
+      case "off":
+        Arduino.sendCommand("Openhab4,2")
+      case "hdmi":
+        Arduino.sendCommand("Openhab4,4")
+    }
+end
+
+rule "Media Center Control"
+  when
+    Item livingroom_mediacenter received command
+  then
+    logInfo("mediacenter", "livingroom_mediacenter: "+receivedCommand.toString);
+    switch (receivedCommand) {
+      case "idan_plus": {
+        livingroom_nuc_suspend.sendCommand(ON);
+        livingroom_receiver.sendCommand("cable_sat");
+        livingroom_tv.sendCommand("hdmi");
+        livingroom_receiver.sendCommand("on");
+        livingroom_tv.sendCommand("on");
+        Thread::sleep(2500);
+        livingroom_receiver.sendCommand("cable_sat");
+        Thread::sleep(6000);
+        livingroom_tv.sendCommand("hdmi");
+      }
+      case "pc": {
+        livingroom_nuc_wol.sendCommand(ON);
+        livingroom_receiver.sendCommand("bd");
+        livingroom_tv.sendCommand("hdmi");
+        livingroom_receiver.sendCommand("on");
+        livingroom_tv.sendCommand("on");
+        Thread::sleep(2500);
+        livingroom_receiver.sendCommand("bd");
+        Thread::sleep(6000);
+        livingroom_tv.sendCommand("hdmi");
+      }
+      case "off": {
+        livingroom_nuc_suspend.sendCommand(ON);
+        livingroom_receiver.sendCommand("off");
+        Thread::sleep(500);
+        livingroom_tv.sendCommand("off");
+     }
+   }
+end

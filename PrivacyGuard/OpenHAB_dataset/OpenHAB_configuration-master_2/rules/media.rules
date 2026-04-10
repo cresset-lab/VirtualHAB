@@ -1,0 +1,16 @@
+import org.openhab.core.library.types.*
+import org.openhab.core.persistence.*
+import org.openhab.model.script.actions.*
+
+ 
+
+rule "SamsungTV выбор источника"
+        when
+                Item TvBedroomSource received command
+        then
+                switch(receivedCommand) {
+                        case 0 : sendCommand(TvBedroomTv, ON)
+                        case 1 : sendCommand(TvBedroomHdmi, ON)
+                }
+	end
+

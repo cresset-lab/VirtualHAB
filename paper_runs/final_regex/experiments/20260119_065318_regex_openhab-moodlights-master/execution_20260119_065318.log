@@ -1,0 +1,95 @@
+2026-01-19 06:53:18,729 - INFO - Execution started at 2026-01-19 06:53:18.729479
+2026-01-19 06:53:18,729 - INFO - Output directory: shared_data/20260119_065318_regex_openhab-moodlights-master
+2026-01-19 06:53:18,730 - INFO - Output directory: shared_data/20260119_065318_regex_openhab-moodlights-master
+2026-01-19 06:53:18,730 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:53:18,730 - INFO - Waiting for OpenHAB to start...
+2026-01-19 06:53:18,733 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:53:21,735 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:53:24,786 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:53:27,840 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:53:30,856 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-19 06:53:33,898 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:53:33,898 - INFO - Fetched - 9 successfully.
+ **** OpenHAB is ready! ****
+2026-01-19 06:53:33,898 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-19 06:53:33,898 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-19 06:53:33,898 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-19 06:53:33,899 - INFO - 
+--- Deleting All Rules ---
+2026-01-19 06:53:33,907 - INFO - [API] Fetched all rules successfully.
+2026-01-19 06:53:33,907 - INFO - [WARN] No filter specified. Deleting all 12 rules.
+2026-01-19 06:53:33,912 - INFO -   [DELETED] Rule: thermostat_AM_Fan_Off_4
+2026-01-19 06:53:33,915 - INFO -   [DELETED] Rule: lights_Switch_landscape_lights_off_2
+2026-01-19 06:53:33,919 - INFO -   [DELETED] Rule: lights_Turn_landcape_and_outside_lights_on_at_Sunset_1
+2026-01-19 06:53:33,923 - INFO -   [DELETED] Rule: thermostat_PM_Fan_On_Cool_Down_6
+2026-01-19 06:53:33,926 - INFO -   [DELETED] Rule: thermostat_Sleep_7
+2026-01-19 06:53:33,929 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-19 06:53:33,932 - INFO -   [DELETED] Rule: thermostat_Wake_3
+2026-01-19 06:53:33,934 - INFO -   [DELETED] Rule: thermostat_Test1_1
+2026-01-19 06:53:33,936 - INFO -   [DELETED] Rule: thermostat_Test2_2
+2026-01-19 06:53:33,939 - INFO -   [DELETED] Rule: upstairsair_upstairstempdiff_1
+2026-01-19 06:53:33,941 - INFO -   [DELETED] Rule: thermostat_AM_Cool_Up_5
+2026-01-19 06:53:33,944 - INFO -   [DELETED] Rule: lights_Turn_MBR_fan_off_3
+2026-01-19 06:53:33,944 - INFO - Deleted 11 rules, failed 1.
+2026-01-19 06:53:33,944 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-19 06:53:33,944 - INFO - 
+--- Deleting All Items ---
+2026-01-19 06:53:33,947 - INFO - [API] Fetched all items successfully.
+2026-01-19 06:53:33,947 - INFO - [WARN] No filter specified. Deleting all 9 items.
+2026-01-19 06:53:33,950 - INFO -   [DELETED] Item: swFan_Master
+2026-01-19 06:53:33,952 - INFO -   [DELETED] Item: ZOOZ1_PIR_TEMPERATURE_3
+2026-01-19 06:53:33,954 - INFO -   [DELETED] Item: Sunset_Event
+2026-01-19 06:53:33,956 - INFO -   [DELETED] Item: HVAC_Fan_Mode
+2026-01-19 06:53:33,958 - INFO -   [DELETED] Item: Lanscape_Lights
+2026-01-19 06:53:33,960 - INFO -   [DELETED] Item: Out_Lights
+2026-01-19 06:53:33,961 - INFO -   [DELETED] Item: HVAC_CoolSetPoint
+2026-01-19 06:53:33,963 - INFO -   [DELETED] Item: HVAC_HeatSetPoint
+2026-01-19 06:53:33,965 - INFO -   [DELETED] Item: VAC_Temperature
+2026-01-19 06:53:33,965 - INFO - Deleted 9 items, failed 0.
+2026-01-19 06:53:33,965 - INFO - 
+--- Cleanup Complete ---
+2026-01-19 06:53:33,966 - INFO - 
+--- Creating 3 Items ---
+2026-01-19 06:53:33,972 - INFO - [API] Created new item: light
+2026-01-19 06:53:33,973 - INFO - [ITEM] Created: light (Switch) - Successfully created item
+2026-01-19 06:53:33,975 - INFO - [API] Created new item: Color1
+2026-01-19 06:53:33,976 - INFO - [ITEM] Created: Color1 (Color) - Successfully created item
+2026-01-19 06:53:33,978 - INFO - [API] Created new item: MockHour
+2026-01-19 06:53:33,978 - INFO - [ITEM] Created: MockHour (Number) - Successfully created item
+2026-01-19 06:53:33,979 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-19 06:53:33,979 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-19 06:53:33,979 - INFO -   - http: HTTP actions (sendHttpPostRequest, etc.) (in 1 file(s))
+2026-01-19 06:53:33,979 - INFO - 
+--- Installing Bindings ---
+2026-01-19 06:53:33,984 - INFO - [API] Successfully installed addon: binding-http
+2026-01-19 06:53:33,985 - INFO - [BINDING] Installed: http - HTTP actions (sendHttpPostRequest, etc.)
+2026-01-19 06:53:33,985 - INFO -   [BINDING] Success: Binding 'http' installed
+2026-01-19 06:53:33,986 - INFO - 
+--- Creating 3 Rules ---
+2026-01-19 06:53:33,989 - INFO -   [API] Created new rule: colour_automation_Colourcycler_map_initialisation_1
+2026-01-19 06:53:33,990 - INFO - [RULE] Created: colour_automation_Colourcycler_map_initialisation_1 (Colourcycler map initialisation) - Successfully created rule
+2026-01-19 06:53:33,993 - INFO -   [API] Created new rule: colour_automation_Calculate_current_colour_when_hour_changes_2
+2026-01-19 06:53:33,993 - INFO - [RULE] Created: colour_automation_Calculate_current_colour_when_hour_changes_2 (Calculate current colour when hour changes) - Successfully created rule
+2026-01-19 06:53:33,995 - INFO -   [API] Created new rule: light_update_Apply_test_colour_to_LIFX_via_HTTP_REST_interface_using_lifxhttp_to_handle_requests_1
+2026-01-19 06:53:33,996 - INFO - [RULE] Created: light_update_Apply_test_colour_to_LIFX_via_HTTP_REST_interface_using_lifxhttp_to_handle_requests_1 (Apply test colour to LIFX via HTTP REST interface (using lifx-http to handle requests)) - Successfully created rule
+2026-01-19 06:53:33,996 - INFO - All operations complete - going into STAND BY ...
+2026-01-19 06:53:33,996 - INFO - Execution completed at 2026-01-19 06:53:33.996319
+2026-01-19 06:53:33,996 - INFO - Total duration: 15.27 seconds
+2026-01-19 06:53:33,996 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-19 06:53:33,996 - INFO - Items Created: 3
+2026-01-19 06:53:33,996 - INFO - Items Updated: 0
+2026-01-19 06:53:33,996 - INFO - Rules Created: 3
+2026-01-19 06:53:33,997 - INFO - Rules Skipped: 0
+2026-01-19 06:53:33,997 - INFO - Bindings Installed: 1
+2026-01-19 06:53:33,997 - INFO - Bindings Failed: 0
+2026-01-19 06:53:33,997 - INFO - Bindings Not Installable: 0
+2026-01-19 06:53:33,997 - INFO - Errors: 1
+2026-01-19 06:53:33,997 - INFO - Success Rate: 85.71%
+2026-01-19 06:53:33,997 - INFO - 
+All logs saved to: shared_data/20260119_065318_regex_openhab-moodlights-master
+2026-01-19 06:53:33,997 - INFO - Created completion marker: shared_data/20260119_065318_regex_openhab-moodlights-master/complete.txt

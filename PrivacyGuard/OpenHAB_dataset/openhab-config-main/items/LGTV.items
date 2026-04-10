@@ -1,0 +1,43 @@
+Group LG_TV "LG Smart TV"   <television>    (Wohnzimmer)    ["Television"] {
+    widget="oh-label-card" [
+        item="LG_TV_Power",
+        footer="Wohnzimmer",
+        icon="oh:screen",
+        title="Fernseher",
+        action="group"
+    ],
+    listWidget="oh-label-item" [
+        subtitle="Wohnzimmer",
+        title="Fernseher",
+        item="LG_TV_Power",
+        icon="oh:screen",
+        action="toggle",
+        actionItem="LG_TV_Power",
+        actionCommand="ON",
+        actionCommandAlt="OFF"
+    ],
+    cellWidget="oh-label-cell" [
+        item="LG_TV_Power",
+        footer="='App: '+items.LG_TV_Application.state",
+        subtitle="Wohnzimmer",
+        icon="oh:screen",
+        action="group",
+        title="Fernseher",
+        actionGroupPopupItem="LG_TV",
+        expandable=false,
+        color="green",
+        on="=items.LG_TV_Power.state === 'ON'"
+    ]
+}
+Switch LG_TV_Power "TV Power" <television>  (LG_TV,SwitchesOffInAlertMode)    ["Switch", "Power"]   { channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:power" }
+Switch LG_TV_Mute  "TV Mute"    (LG_TV)     ["Switch"]  { channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:mute"}
+Dimmer LG_TV_Volume "Volume [%d]"   (LG_TV)     ["Control","SoundVolume"]   { channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:volume" }
+Number LG_TV_VolDummy "VolumeUpDown"    (LG_TV)
+String LG_TV_Channel "Channel [%s]" (LG_TV)     { channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:channel" }
+Number LG_TV_ChannelDummy "ChannelUpDown"   (LG_TV)
+String LG_TV_Toast  (LG_TV)                 { channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:toast"}
+Switch LG_TV_Stop "Stop"   (LG_TV)          { autoupdate="false", channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:mediaStop" }
+String LG_TV_Application "Application [%s]" (LG_TV)     { channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:appLauncher"}
+Player LG_TV_Player  (LG_TV)     { channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:mediaPlayer"}
+String LG_TV_RemoteControl "Remote [%s]"    (LG_TV)     { channel="lgwebos:WebOSTV:73ee514c-5f74-3290-cb02-3b468647c22c:rcButton"}
+Switch PlayPS4_Dummy "Enable PS4"   (LG_TV)

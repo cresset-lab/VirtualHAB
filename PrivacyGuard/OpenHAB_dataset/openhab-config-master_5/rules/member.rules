@@ -1,0 +1,23 @@
+rule "Someone is here"
+when 
+	Item memberCount changed from 0
+then
+	sendCommand(wr_heater, ON)
+end
+
+rule "No one is there anymore"
+when
+	Item memberCount changed to 0
+then
+	// Our members are too slow sometimes. So delaying auto shutdown
+	// and auto lockdown
+	logInfo("member.rules", "memberCount changed to 0");
+	createTimer(now.plusMinutes(7))
+	logInfo("member.rules", "Shutdown!");
+		sendCommand(Shutdown, OFF)
+
+		if(doorLock.state == OPEN) {
+			sendCommand(Door, OFF);
+			sendMail("security@hackerspace-bamberg.de", "Space-Security", "Tür wurde automatisch abgesperrt, da niemand da ist")	
+		}
+end

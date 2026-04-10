@@ -1,0 +1,19 @@
+rule "Initialize all items"
+when
+	System started
+then
+	logInfo(	"Initializer", "Started Timer ...")
+	sendTelegram("bot1", "OpenHAB Server wird gestartet!")
+	
+	//Wir warten x Sekunden, dann initalisieren wir alle die nicht aus der Datenbank befüllt wurden
+	createTimer(now.plusSeconds(60))
+	logInfo(	"Initializer", "... initializing!")
+		
+end
+
+rule "ToDo if System goes down"
+when
+	System shuts down
+then
+	sendTelegram("bot1", "OpenHAB Server wird gestoppt!")
+end

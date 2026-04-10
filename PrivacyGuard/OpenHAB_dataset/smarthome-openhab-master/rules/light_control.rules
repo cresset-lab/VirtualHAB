@@ -1,0 +1,176 @@
+
+var lock  = null
+
+var Boolean nachtModeTest = false
+var Boolean in_bz_rule = false
+
+rule "Ligth master mode"
+when
+    Item light_all_mode received command
+then
+    switch (receivedCommand) {
+        case "ON": {
+            g_light_all.sendCommand(ON)
+        }
+        case "OFF": {
+            g_light_all.sendCommand(OFF)
+        }
+        case "N": {
+
+            for(s in g_light_all.members){
+            if (s != sz_declamp_1_sw) {
+                    s.sendCommand(OFF)
+                }
+            }
+            sz_declamp_1_dim.sendCommand(0)
+        }
+    }
+end
+
+rule "Ligth master mode status"
+when
+    Item g_light_all received update
+then
+    switch (g_light_all.state) {
+        case OFF: {
+            light_all_mode.postUpdate("OFF")
+        }
+        case ON: {
+            nachtModeTest = true
+
+            // Check if any light is ON and NOT in night group -> no night mode
+
+
+                for(s in g_light_all.members){
+                if (s.state == ON && !s.getGroupNames.contains("g_light_eg_sz_night")) {
+                    nachtModeTest = false
+                }
+                }
+            if (nachtModeTest) {
+                light_all_mode.postUpdate("N")
+            } else {
+                light_all_mode.postUpdate("ON")
+            }
+        }
+    }
+end
+
+rule "Christmas lights off"
+when
+	Time cron "0 00 22 ? * *"
+then
+    logWarn("light", "Decorative light off")
+
+    // Stop decorative lights
+    if (cfg_christmas_lights_enable.state == ON) {
+        g_light_christmas.sendCommand(OFF)
+    }
+end
+
+rule "Light safe switch"
+when
+	Time cron "0 00 03,04 ? * *"
+then
+	logWarn("light", "Set safe off")
+
+	g_light_all.sendCommand(OFF)
+
+    // Stop decorative lights
+    if (cfg_christmas_lights_enable.state == ON) {
+        g_light_christmas.sendCommand(OFF)
+    }
+
+    // Stop projector
+    ns_projector_power_sw.sendCommand(OFF)
+
+    // Check that PC is off and turn off also sockets there
+    desktop_petro_power_try.sendCommand(OFF)
+end
+
+
+rule "KG safe switch"
+when
+	Time cron "0 00 00,01,02 ? * *"
+then
+	logWarn("light", "Set safe off (KG version)")
+
+    // All light in KG off
+	g_light_kg.sendCommand(OFF)
+
+    // Stop decorative lights
+    g_light_christmas.sendCommand(OFF)
+
+    // Check that PC is off and turn off also sockets there
+    desktop_petro_power_try.sendCommand(OFF)
+end
+
+// Christmas lights auto
+rule "Sunset Rule"
+when
+    Channel "astro:sun:home:civilDusk#event" triggered START
+then
+    logWarn("light", "Sunset Rule")
+
+    if (cfg_christmas_lights_enable.state == ON) {
+        g_light_christmas.sendCommand(ON)
+    }
+end
+
+// Petro desktop power control
+rule "Petro desktop power"
+when
+    Item desktop_petro_power_try received update
+then
+    logWarn("light", "Petro desktop power: " + newState)
+
+    if (newState == ON) {
+        desktop_petro_aux_power_sw.sendCommand(ON)
+        // Start PC with some delay
+        Thread::sleep(1000)
+        desktop_petro_pc_power_sw.sendCommand(ON)
+        return
+    }
+
+    if (newState == OFF) {
+        createTimer(now.plusSeconds(60))
+        logWarn("light", "Petro delayed power off check, PC status is " + online_petro_pc.state)
+            if (online_petro_pc.state == ON) {
+                desktop_petro_power_try.setState(ON) // Decline state change
+                return
+            }
+
+            desktop_petro_aux_power_sw.sendCommand(OFF)
+            Thread::sleep(100)
+            desktop_petro_pc_power_sw.sendCommand(OFF)
+        return
+    }
+end
+
+// KG light hooks
+
+rule "KG Treppe light changed"
+when
+    Item g_light_treppe changed
+then
+    // If KG Treppe light is OFF -> Stop manual override (if active)
+    if (newState == OFF) {
+        treppe_manual_sw.sendCommand(OFF)
+    }
+end
+
+rule "KG Lager light changed"
+when
+    Item g_light_lager_auto changed
+then
+    // If KG Lager light is OFF -> Stop manual override (if active)
+    if (newState == OFF) {
+        kg_lager4_manual_sw.sendCommand(OFF)
+    }
+end
+
+rule "KU Arbeitlicht switch"
+when
+    Item ku_light_switch_arbeit_sw received update
+then
+    ku_light_arbeitplatte_sw.sendCommand(newState.toString())
+end

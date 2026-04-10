@@ -1,0 +1,281 @@
+2026-01-21 22:24:52,563 - INFO - Execution started at 2026-01-21 22:24:52.563075
+2026-01-21 22:24:52,563 - INFO - Output directory: shared_data/20260121_222452_gemini_fully_ver2
+2026-01-21 22:24:52,563 - INFO - Output directory: shared_data/20260121_222452_gemini_fully_ver2
+2026-01-21 22:24:52,563 - INFO - === Experiment Configuration ===
+2026-01-21 22:24:52,563 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 22:24:52,564 - INFO - USE_GEMINI: True
+2026-01-21 22:24:52,564 - INFO - ================================
+2026-01-21 22:24:52,564 - INFO - Waiting for OpenHAB to start...
+2026-01-21 22:24:52,564 - INFO - Waiting for OpenHAB to start...
+2026-01-21 22:24:52,569 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:24:55,571 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:24:58,580 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:25:01,641 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 22:25:04,668 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:25:04,669 - INFO - Fetched - 45 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 22:25:04,670 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 22:25:04,670 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 22:25:04,671 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 22:25:04,671 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 22:25:04,689 - INFO - [API] Fetched all rules successfully.
+2026-01-21 22:25:04,690 - INFO - [WARN] No filter specified. Deleting all 23 rules.
+2026-01-21 22:25:04,698 - INFO -   [DELETED] Rule: presence_Periodically_check_presence_1
+2026-01-21 22:25:04,716 - INFO -   [DELETED] Rule: pork_sunset_13
+2026-01-21 22:25:04,725 - INFO -   [DELETED] Rule: pork_Startup_Notice_2
+2026-01-21 22:25:04,731 - INFO -   [DELETED] Rule: pork_Log_Timers_1
+2026-01-21 22:25:04,740 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 22:25:04,747 - INFO -   [DELETED] Rule: ensuite_ensuite_humidity_1
+2026-01-21 22:25:04,753 - INFO -   [DELETED] Rule: sonos_saystuff_1
+2026-01-21 22:25:04,760 - INFO -   [DELETED] Rule: pork_office_motion_11
+2026-01-21 22:25:04,765 - INFO -   [DELETED] Rule: pork_ensuite_motion_9
+2026-01-21 22:25:04,771 - INFO -   [DELETED] Rule: presence_presence_3
+2026-01-21 22:25:04,777 - INFO -   [DELETED] Rule: pork_sunrise_12
+2026-01-21 22:25:04,781 - INFO -   [DELETED] Rule: pork_backOpen_5
+2026-01-21 22:25:04,785 - INFO -   [DELETED] Rule: pork_sauna_motion_10
+2026-01-21 22:25:04,789 - INFO -   [DELETED] Rule: pork_frontClose_4
+2026-01-21 22:25:04,793 - INFO -   [DELETED] Rule: pork_basement_motion_end_8
+2026-01-21 22:25:04,796 - INFO -   [DELETED] Rule: presence_Coming_home_2
+2026-01-21 22:25:04,799 - INFO -   [DELETED] Rule: sonos_tardis_2
+2026-01-21 22:25:04,802 - INFO -   [DELETED] Rule: lock_lock1_1
+2026-01-21 22:25:04,805 - INFO -   [DELETED] Rule: pork_basement_motion_7
+2026-01-21 22:25:04,807 - INFO -   [DELETED] Rule: pork_backClose_6
+2026-01-21 22:25:04,810 - INFO -   [DELETED] Rule: pork_frontOpen_3
+2026-01-21 22:25:04,816 - INFO -   [DELETED] Rule: pork_alloff_14
+2026-01-21 22:25:04,818 - INFO -   [DELETED] Rule: lock_lock2_2
+2026-01-21 22:25:04,819 - INFO - Deleted 22 rules, failed 1.
+2026-01-21 22:25:04,820 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 22:25:04,820 - INFO - 
+--- Deleting All Items ---
+2026-01-21 22:25:04,826 - INFO - [API] Fetched all items successfully.
+2026-01-21 22:25:04,826 - INFO - [WARN] No filter specified. Deleting all 45 items.
+2026-01-21 22:25:04,829 - INFO -   [DELETED] Item: zSensor1Hum
+2026-01-21 22:25:04,833 - INFO -   [DELETED] Item: zSensor3Bin
+2026-01-21 22:25:04,835 - INFO -   [DELETED] Item: doorLock
+2026-01-21 22:25:04,841 - INFO -   [DELETED] Item: livingTrack
+2026-01-21 22:25:04,844 - INFO -   [DELETED] Item: zSensor1Bin
+2026-01-21 22:25:04,847 - INFO -   [DELETED] Item: iolinc
+2026-01-21 22:25:04,849 - INFO -   [DELETED] Item: doorBack
+2026-01-21 22:25:04,852 - INFO -   [DELETED] Item: foyer
+2026-01-21 22:25:04,857 - INFO -   [DELETED] Item: livingControl
+2026-01-21 22:25:04,864 - INFO -   [DELETED] Item: doorLockAlarmString
+2026-01-21 22:25:04,868 - INFO -   [DELETED] Item: gMobiles
+2026-01-21 22:25:04,871 - INFO -   [DELETED] Item: Toggle_3
+2026-01-21 22:25:04,874 - INFO -   [DELETED] Item: Toggle_2
+2026-01-21 22:25:04,879 - INFO -   [DELETED] Item: connControl
+2026-01-21 22:25:04,882 - INFO -   [DELETED] Item: ensuite_r
+2026-01-21 22:25:04,887 - INFO -   [DELETED] Item: tardis
+2026-01-21 22:25:04,890 - INFO -   [DELETED] Item: actualTemperature
+2026-01-21 22:25:04,893 - INFO -   [DELETED] Item: Toggle_9
+2026-01-21 22:25:04,896 - INFO -   [DELETED] Item: Toggle_8
+2026-01-21 22:25:04,899 - INFO -   [DELETED] Item: Toggle_5
+2026-01-21 22:25:04,902 - INFO -   [DELETED] Item: Toggle_4
+2026-01-21 22:25:04,906 - INFO -   [DELETED] Item: ctl_btn_b
+2026-01-21 22:25:04,909 - INFO -   [DELETED] Item: roamNotification
+2026-01-21 22:25:04,912 - INFO -   [DELETED] Item: familyLamp
+2026-01-21 22:25:04,916 - INFO -   [DELETED] Item: zSensor4Bin
+2026-01-21 22:25:04,920 - INFO -   [DELETED] Item: foyerLamp
+2026-01-21 22:25:04,923 - INFO -   [DELETED] Item: bedroomControl
+2026-01-21 22:25:04,927 - INFO -   [DELETED] Item: ensuite_l
+2026-01-21 22:25:04,931 - INFO -   [DELETED] Item: zSensor2Bin
+2026-01-21 22:25:04,938 - INFO -   [DELETED] Item: office_2
+2026-01-21 22:25:04,946 - INFO -   [DELETED] Item: master_fan
+2026-01-21 22:25:04,950 - INFO -   [DELETED] Item: ensuite_fan
+2026-01-21 22:25:04,957 - INFO -   [DELETED] Item: office_1
+2026-01-21 22:25:04,967 - INFO -   [DELETED] Item: livingNotification
+2026-01-21 22:25:04,979 - INFO -   [DELETED] Item: douglasFir
+2026-01-21 22:25:04,988 - INFO -   [DELETED] Item: doorFront
+2026-01-21 22:25:04,999 - INFO -   [DELETED] Item: Toggle_10
+2026-01-21 22:25:05,015 - INFO -   [DELETED] Item: Lights
+2026-01-21 22:25:05,022 - INFO -   [DELETED] Item: dayLight
+2026-01-21 22:25:05,030 - INFO -   [DELETED] Item: officeLamp
+2026-01-21 22:25:05,034 - INFO -   [DELETED] Item: Toggle_11
+2026-01-21 22:25:05,038 - INFO -   [DELETED] Item: laundry
+2026-01-21 22:25:05,042 - INFO -   [DELETED] Item: presence
+2026-01-21 22:25:05,045 - INFO -   [DELETED] Item: Outdoor
+2026-01-21 22:25:05,048 - INFO -   [DELETED] Item: roamControl
+2026-01-21 22:25:05,048 - INFO - Deleted 45 items, failed 0.
+2026-01-21 22:25:05,049 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 22:25:05,050 - INFO - 
+--- Extracting Items from 5 Rule Files ---
+2026-01-21 22:25:05,050 - INFO - [Gemini Mode] Using Gemini API to extract items from 5 rule files
+2026-01-21 22:25:18,733 - INFO - [Extraction Complete] Found 48 items
+2026-01-21 22:25:18,734 - INFO - 
+--- Creating 48 Items ---
+2026-01-21 22:25:18,777 - INFO - [API] Created new item: doorFront
+2026-01-21 22:25:18,779 - INFO - [ITEM] Created: doorFront (Switch) - Successfully created item
+2026-01-21 22:25:18,788 - INFO - [API] Created new item: foyerLamp
+2026-01-21 22:25:18,789 - INFO - [ITEM] Created: foyerLamp (Switch) - Successfully created item
+2026-01-21 22:25:18,797 - INFO - [API] Created new item: foyer
+2026-01-21 22:25:18,798 - INFO - [ITEM] Created: foyer (Switch) - Successfully created item
+2026-01-21 22:25:18,805 - INFO - [API] Created new item: presence
+2026-01-21 22:25:18,806 - INFO - [ITEM] Created: presence (Switch) - Successfully created item
+2026-01-21 22:25:18,814 - INFO - [API] Created new item: doorBack
+2026-01-21 22:25:18,815 - INFO - [ITEM] Created: doorBack (Switch) - Successfully created item
+2026-01-21 22:25:18,821 - INFO - [API] Created new item: Toggle_4
+2026-01-21 22:25:18,821 - INFO - [ITEM] Created: Toggle_4 (Switch) - Successfully created item
+2026-01-21 22:25:18,828 - INFO - [API] Created new item: Toggle_5
+2026-01-21 22:25:18,828 - INFO - [ITEM] Created: Toggle_5 (Switch) - Successfully created item
+2026-01-21 22:25:18,834 - INFO - [API] Created new item: zSensor2Bin
+2026-01-21 22:25:18,834 - INFO - [ITEM] Created: zSensor2Bin (Switch) - Successfully created item
+2026-01-21 22:25:18,841 - INFO - [API] Created new item: laundry
+2026-01-21 22:25:18,842 - INFO - [ITEM] Created: laundry (Switch) - Successfully created item
+2026-01-21 22:25:18,847 - INFO - [API] Created new item: Toggle_2
+2026-01-21 22:25:18,848 - INFO - [ITEM] Created: Toggle_2 (Switch) - Successfully created item
+2026-01-21 22:25:18,853 - INFO - [API] Created new item: Toggle_3
+2026-01-21 22:25:18,854 - INFO - [ITEM] Created: Toggle_3 (Switch) - Successfully created item
+2026-01-21 22:25:18,859 - INFO - [API] Created new item: Toggle_8
+2026-01-21 22:25:18,860 - INFO - [ITEM] Created: Toggle_8 (Switch) - Successfully created item
+2026-01-21 22:25:18,865 - INFO - [API] Created new item: Toggle_11
+2026-01-21 22:25:18,866 - INFO - [ITEM] Created: Toggle_11 (Switch) - Successfully created item
+2026-01-21 22:25:18,871 - INFO - [API] Created new item: Toggle_9
+2026-01-21 22:25:18,871 - INFO - [ITEM] Created: Toggle_9 (Switch) - Successfully created item
+2026-01-21 22:25:18,878 - INFO - [API] Created new item: Toggle_10
+2026-01-21 22:25:18,879 - INFO - [ITEM] Created: Toggle_10 (Switch) - Successfully created item
+2026-01-21 22:25:18,883 - INFO - [API] Created new item: zSensor1Bin
+2026-01-21 22:25:18,884 - INFO - [ITEM] Created: zSensor1Bin (Switch) - Successfully created item
+2026-01-21 22:25:18,888 - INFO - [API] Created new item: ensuite_l
+2026-01-21 22:25:18,889 - INFO - [ITEM] Created: ensuite_l (Switch) - Successfully created item
+2026-01-21 22:25:18,894 - INFO - [API] Created new item: ensuite_r
+2026-01-21 22:25:18,894 - INFO - [ITEM] Created: ensuite_r (Switch) - Successfully created item
+2026-01-21 22:25:18,900 - INFO - [API] Created new item: zSensor3Bin
+2026-01-21 22:25:18,900 - INFO - [ITEM] Created: zSensor3Bin (Switch) - Successfully created item
+2026-01-21 22:25:18,906 - INFO - [API] Created new item: zSensor4Bin
+2026-01-21 22:25:18,906 - INFO - [ITEM] Created: zSensor4Bin (Switch) - Successfully created item
+2026-01-21 22:25:18,911 - INFO - [API] Created new item: officeLamp
+2026-01-21 22:25:18,911 - INFO - [ITEM] Created: officeLamp (Switch) - Successfully created item
+2026-01-21 22:25:18,916 - INFO - [API] Created new item: office_1
+2026-01-21 22:25:18,917 - INFO - [ITEM] Created: office_1 (Switch) - Successfully created item
+2026-01-21 22:25:18,922 - INFO - [API] Created new item: office_2
+2026-01-21 22:25:18,923 - INFO - [ITEM] Created: office_2 (Switch) - Successfully created item
+2026-01-21 22:25:18,935 - INFO - [API] Created new item: dayLight
+2026-01-21 22:25:18,935 - INFO - [ITEM] Created: dayLight (Switch) - Successfully created item
+2026-01-21 22:25:18,944 - INFO - [API] Created new item: Outdoor
+2026-01-21 22:25:18,945 - INFO - [ITEM] Created: Outdoor (Switch) - Successfully created item
+2026-01-21 22:25:18,951 - INFO - [API] Created new item: ctl_btn_b
+2026-01-21 22:25:18,951 - INFO - [ITEM] Created: ctl_btn_b (Switch) - Successfully created item
+2026-01-21 22:25:18,957 - INFO - [API] Created new item: Lights
+2026-01-21 22:25:18,957 - INFO - [ITEM] Created: Lights (Group) - Successfully created item
+2026-01-21 22:25:18,961 - INFO - [API] Created new item: actualTemperature
+2026-01-21 22:25:18,962 - INFO - [ITEM] Created: actualTemperature (Number) - Successfully created item
+2026-01-21 22:25:18,965 - INFO - [API] Created new item: roamNotification
+2026-01-21 22:25:18,966 - INFO - [ITEM] Created: roamNotification (String) - Successfully created item
+2026-01-21 22:25:18,969 - INFO - [API] Created new item: tardis
+2026-01-21 22:25:18,970 - INFO - [ITEM] Created: tardis (Switch) - Successfully created item
+2026-01-21 22:25:18,973 - INFO - [API] Created new item: douglasFir
+2026-01-21 22:25:18,974 - INFO - [ITEM] Created: douglasFir (Switch) - Successfully created item
+2026-01-21 22:25:18,978 - INFO - [API] Created new item: livingNotification
+2026-01-21 22:25:18,978 - INFO - [ITEM] Created: livingNotification (String) - Successfully created item
+2026-01-21 22:25:18,994 - INFO - [API] Updated existing item: presence
+2026-01-21 22:25:18,994 - INFO - [ITEM] Updated: presence (Switch) - Successfully updated item
+2026-01-21 22:25:18,998 - INFO - [API] Created new item: gMobiles
+2026-01-21 22:25:18,998 - INFO - [ITEM] Created: gMobiles (Group) - Successfully created item
+2026-01-21 22:25:19,002 - INFO - [API] Created new item: master_fan
+2026-01-21 22:25:19,002 - INFO - [ITEM] Created: master_fan (Number) - Successfully created item
+2026-01-21 22:25:19,005 - INFO - [API] Created new item: livingFav
+2026-01-21 22:25:19,006 - INFO - [ITEM] Created: livingFav (String) - Successfully created item
+2026-01-21 22:25:19,009 - INFO - [API] Created new item: livingVol
+2026-01-21 22:25:19,009 - INFO - [ITEM] Created: livingVol (Dimmer) - Successfully created item
+2026-01-21 22:25:19,013 - INFO - [API] Updated existing item: dayLight
+2026-01-21 22:25:19,013 - INFO - [ITEM] Updated: dayLight (Switch) - Successfully updated item
+2026-01-21 22:25:19,017 - INFO - [API] Created new item: familyLamp
+2026-01-21 22:25:19,017 - INFO - [ITEM] Created: familyLamp (Switch) - Successfully created item
+2026-01-21 22:25:19,020 - INFO - [API] Created new item: iolinc
+2026-01-21 22:25:19,021 - INFO - [ITEM] Created: iolinc (Switch) - Successfully created item
+2026-01-21 22:25:19,024 - INFO - [API] Created new item: bedroomControl
+2026-01-21 22:25:19,024 - INFO - [ITEM] Created: bedroomControl (Player) - Successfully created item
+2026-01-21 22:25:19,027 - INFO - [API] Created new item: roamControl
+2026-01-21 22:25:19,028 - INFO - [ITEM] Created: roamControl (Player) - Successfully created item
+2026-01-21 22:25:19,032 - INFO - [API] Created new item: livingControl
+2026-01-21 22:25:19,033 - INFO - [ITEM] Created: livingControl (Player) - Successfully created item
+2026-01-21 22:25:19,038 - INFO - [API] Created new item: connControl
+2026-01-21 22:25:19,038 - INFO - [ITEM] Created: connControl (Player) - Successfully created item
+2026-01-21 22:25:19,046 - INFO - [API] Created new item: doorLock
+2026-01-21 22:25:19,046 - INFO - [ITEM] Created: doorLock (Switch) - Successfully created item
+2026-01-21 22:25:19,051 - INFO - [API] Created new item: doorLockAlarmString
+2026-01-21 22:25:19,052 - INFO - [ITEM] Created: doorLockAlarmString (String) - Successfully created item
+2026-01-21 22:25:19,055 - INFO - [API] Created new item: zSensor1Hum
+2026-01-21 22:25:19,056 - INFO - [ITEM] Created: zSensor1Hum (Number) - Successfully created item
+2026-01-21 22:25:19,059 - INFO - [API] Created new item: ensuite_fan
+2026-01-21 22:25:19,060 - INFO - [ITEM] Created: ensuite_fan (Switch) - Successfully created item
+2026-01-21 22:25:19,060 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 22:25:19,062 - INFO - Found 2 unique binding(s) referenced in rules
+2026-01-21 22:25:19,062 - INFO -   - astro: Astro thing channels (in 1 file(s))
+2026-01-21 22:25:19,062 - INFO -   - sonos: Sonos thing channels (in 1 file(s))
+2026-01-21 22:25:19,062 - INFO - 
+--- Installing Bindings ---
+2026-01-21 22:25:19,073 - INFO - [API] Successfully installed addon: binding-astro
+2026-01-21 22:25:19,073 - INFO - [BINDING] Installed: astro - Astro thing channels
+2026-01-21 22:25:19,073 - INFO -   [BINDING] Success: Binding 'astro' installed
+2026-01-21 22:25:19,076 - INFO - [API] Successfully installed addon: binding-sonos
+2026-01-21 22:25:19,077 - INFO - [BINDING] Installed: sonos - Sonos thing channels
+2026-01-21 22:25:19,077 - INFO -   [BINDING] Success: Binding 'sonos' installed
+2026-01-21 22:25:19,078 - INFO - 
+--- Creating 22 Rules ---
+2026-01-21 22:25:19,082 - INFO -   [API] Created new rule: pork_Log_Timers_1
+2026-01-21 22:25:19,083 - INFO - [RULE] Created: pork_Log_Timers_1 (Log Timers) - Successfully created rule
+2026-01-21 22:25:19,086 - INFO -   [API] Created new rule: pork_Startup_Notice_2
+2026-01-21 22:25:19,086 - INFO - [RULE] Created: pork_Startup_Notice_2 (Startup Notice) - Successfully created rule
+2026-01-21 22:25:19,091 - INFO -   [API] Created new rule: pork_frontOpen_3
+2026-01-21 22:25:19,092 - INFO - [RULE] Created: pork_frontOpen_3 (frontOpen) - Successfully created rule
+2026-01-21 22:25:19,095 - INFO -   [API] Created new rule: pork_frontClose_4
+2026-01-21 22:25:19,095 - INFO - [RULE] Created: pork_frontClose_4 (frontClose) - Successfully created rule
+2026-01-21 22:25:19,098 - INFO -   [API] Created new rule: pork_backOpen_5
+2026-01-21 22:25:19,098 - INFO - [RULE] Created: pork_backOpen_5 (backOpen) - Successfully created rule
+2026-01-21 22:25:19,102 - INFO -   [API] Created new rule: pork_backClose_6
+2026-01-21 22:25:19,102 - INFO - [RULE] Created: pork_backClose_6 (backClose) - Successfully created rule
+2026-01-21 22:25:19,105 - INFO -   [API] Created new rule: pork_basement_motion_7
+2026-01-21 22:25:19,105 - INFO - [RULE] Created: pork_basement_motion_7 (basement_motion) - Successfully created rule
+2026-01-21 22:25:19,108 - INFO -   [API] Created new rule: pork_basement_motion_end_8
+2026-01-21 22:25:19,108 - INFO - [RULE] Created: pork_basement_motion_end_8 (basement_motion_end) - Successfully created rule
+2026-01-21 22:25:19,111 - INFO -   [API] Created new rule: pork_ensuite_motion_9
+2026-01-21 22:25:19,112 - INFO - [RULE] Created: pork_ensuite_motion_9 (ensuite_motion) - Successfully created rule
+2026-01-21 22:25:19,115 - INFO -   [API] Created new rule: pork_sauna_motion_10
+2026-01-21 22:25:19,116 - INFO - [RULE] Created: pork_sauna_motion_10 (sauna_motion) - Successfully created rule
+2026-01-21 22:25:19,119 - INFO -   [API] Created new rule: pork_office_motion_11
+2026-01-21 22:25:19,119 - INFO - [RULE] Created: pork_office_motion_11 (office_motion) - Successfully created rule
+2026-01-21 22:25:19,122 - INFO -   [API] Created new rule: pork_sunrise_12
+2026-01-21 22:25:19,122 - INFO - [RULE] Created: pork_sunrise_12 (sunrise) - Successfully created rule
+2026-01-21 22:25:19,125 - INFO -   [API] Created new rule: pork_sunset_13
+2026-01-21 22:25:19,126 - INFO - [RULE] Created: pork_sunset_13 (sunset) - Successfully created rule
+2026-01-21 22:25:19,130 - INFO -   [API] Created new rule: pork_alloff_14
+2026-01-21 22:25:19,131 - INFO - [RULE] Created: pork_alloff_14 (alloff) - Successfully created rule
+2026-01-21 22:25:19,133 - INFO -   [API] Created new rule: sonos_saystuff_1
+2026-01-21 22:25:19,133 - INFO - [RULE] Created: sonos_saystuff_1 (saystuff) - Successfully created rule
+2026-01-21 22:25:19,137 - INFO -   [API] Created new rule: sonos_tardis_2
+2026-01-21 22:25:19,138 - INFO - [RULE] Created: sonos_tardis_2 (tardis) - Successfully created rule
+2026-01-21 22:25:19,140 - INFO -   [API] Created new rule: presence_Periodically_check_presence_1
+2026-01-21 22:25:19,141 - INFO - [RULE] Created: presence_Periodically_check_presence_1 (Periodically check presence) - Successfully created rule
+2026-01-21 22:25:19,144 - INFO -   [API] Created new rule: presence_Coming_home_2
+2026-01-21 22:25:19,144 - INFO - [RULE] Created: presence_Coming_home_2 (Coming home) - Successfully created rule
+2026-01-21 22:25:19,147 - INFO -   [API] Created new rule: presence_presence_3
+2026-01-21 22:25:19,148 - INFO - [RULE] Created: presence_presence_3 (presence) - Successfully created rule
+2026-01-21 22:25:19,150 - INFO -   [API] Created new rule: lock_lock1_1
+2026-01-21 22:25:19,151 - INFO - [RULE] Created: lock_lock1_1 (lock1) - Successfully created rule
+2026-01-21 22:25:19,153 - INFO -   [API] Created new rule: lock_lock2_2
+2026-01-21 22:25:19,153 - INFO - [RULE] Created: lock_lock2_2 (lock2) - Successfully created rule
+2026-01-21 22:25:19,155 - INFO -   [API] Created new rule: ensuite_ensuite_humidity_1
+2026-01-21 22:25:19,156 - INFO - [RULE] Created: ensuite_ensuite_humidity_1 (ensuite_humidity) - Successfully created rule
+2026-01-21 22:25:19,156 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 22:25:19,156 - INFO - Execution completed at 2026-01-21 22:25:19.156263
+2026-01-21 22:25:19,156 - INFO - Total duration: 26.59 seconds
+2026-01-21 22:25:19,156 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 22:25:19,156 - INFO - Items Created: 46
+2026-01-21 22:25:19,156 - INFO - Items Updated: 2
+2026-01-21 22:25:19,156 - INFO - Rules Created: 22
+2026-01-21 22:25:19,156 - INFO - Rules Skipped: 0
+2026-01-21 22:25:19,157 - INFO - Bindings Installed: 2
+2026-01-21 22:25:19,157 - INFO - Bindings Failed: 0
+2026-01-21 22:25:19,157 - INFO - Bindings Not Installable: 0
+2026-01-21 22:25:19,157 - INFO - Errors: 1
+2026-01-21 22:25:19,157 - INFO - Success Rate: 98.61%
+2026-01-21 22:25:19,157 - INFO - 
+All logs saved to: shared_data/20260121_222452_gemini_fully_ver2
+2026-01-21 22:25:19,157 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_222452_gemini_fully_ver2/complete.txt

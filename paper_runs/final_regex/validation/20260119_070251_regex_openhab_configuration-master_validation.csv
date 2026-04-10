@@ -1,0 +1,54 @@
+SUMMARY
+App Name,openhab_configuration-master
+Experiment Mode,regex
+Execution Folder,20260119_070251_regex_openhab_configuration-master
+Total Expected,27
+Total Created,31
+Correctly Created,13
+Misconfigured,14
+Missing,0
+Extra,4
+Accuracy (%),48.15
+
+CORRECTLY CREATED ITEMS
+Item Name,Type,Label
+Sunrise_Event,Switch,
+Presence_State_Pulsed,Number,Impuls für Anwensenheit
+IsDay,Switch,Is day
+Socket_GF_LivingRoom_TV_Controll_LED,Switch,Steckdose Schaltlogik LED
+NetworkDevice_iPhone1,Switch,
+Sunset_Event,Switch,
+Socket_GF_LivingRoom_TV_Controll,Switch,Steckdose Schaltlogik
+IsNight,Switch,Is night
+Movement_FF_DressingRoom,Switch,Bewegungsstatus vor Ankleideraum
+Movement_Laundry,Switch,Bewegungsstatus Waschküche
+Heater_Presence,Switch,Anwesenheitsstatus für Heizung
+Movement_GF,Switch,Bewegungsstatus Hausgang Unten
+Movement_FF_BedRoom,Switch,Bewegungsstatus vor Schlafzimmer
+
+MISCONFIGURED ITEMS
+Item Name,Expected Type,Created Type,Reason
+Sensor_FF_Corridor_Stairs,Number,Switch,Type mismatch
+Sensor_GF_Corridor_Stairs,Number,Switch,Type mismatch
+Operating_Mode_Summer,Switch,String,Type mismatch
+Sensor_OD_Window_Livingroom,Number,Contact,Type mismatch
+Sensor_FF_Office_Door,Number,Contact,Type mismatch
+Sensor_GF_Kitchen,Number,Switch,Type mismatch
+Socket_GF_LivingRoom_TV,Switch,Number,Type mismatch
+Sensor_FF_BedRoom,Number,Switch,Type mismatch
+Socket_GF_LivingRoom_TV_Controll_State,Number,String,Type mismatch
+Sensor_FF_DressingRoom,Number,Switch,Type mismatch
+Presence_State_TV,Switch,String,Type mismatch
+Sensor_GF_LivingRoom,Number,Switch,Type mismatch
+Is_Someone_Present,Switch,Number,Type mismatch
+Heater_Mode,Number,String,Type mismatch
+
+MISSING ITEMS (Expected but not created)
+Item Name,Expected Type,Label
+
+EXTRA ITEMS (Created but not expected)
+Item Name,Type,Status
+OneWireClearCacheOneItem,Switch,Created
+temperature,Switch,Created
+sensor,Switch,Created
+element1,Number,Created

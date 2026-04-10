@@ -1,0 +1,216 @@
+2026-01-21 06:41:34,985 - INFO - Execution started at 2026-01-21 06:41:34.985190
+2026-01-21 06:41:34,986 - INFO - Output directory: shared_data/20260121_064134_gemini_openhab-HeidelbergEnergyControl-main
+2026-01-21 06:41:34,987 - INFO - Output directory: shared_data/20260121_064134_gemini_openhab-HeidelbergEnergyControl-main
+2026-01-21 06:41:34,987 - INFO - === Experiment Configuration ===
+2026-01-21 06:41:34,987 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 06:41:34,988 - INFO - USE_GEMINI: True
+2026-01-21 06:41:34,989 - INFO - ================================
+2026-01-21 06:41:34,990 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:41:34,990 - INFO - Waiting for OpenHAB to start...
+2026-01-21 06:41:34,995 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:41:38,005 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:41:41,009 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:41:44,095 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 06:41:47,120 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:41:47,122 - INFO - Fetched - 60 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 06:41:47,122 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 06:41:47,122 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 06:41:47,122 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 06:41:47,122 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 06:41:47,131 - INFO - [API] Fetched all rules successfully.
+2026-01-21 06:41:47,131 - INFO - [WARN] No filter specified. Deleting all 27 rules.
+2026-01-21 06:41:47,136 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_HW_Shelf_D_received_command_9
+2026-01-21 06:41:47,141 - INFO -   [DELETED] Rule: astro_Manual_Override_Day_3
+2026-01-21 06:41:47,146 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_BR_Ceiling_D_received_command_12
+2026-01-21 06:41:47,150 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_BR_Bed_D_received_command_11
+2026-01-21 06:41:47,154 - INFO -   [DELETED] Rule: astro_Manual_Override_Night_4
+2026-01-21 06:41:47,158 - INFO -   [DELETED] Rule: scenes_House_Scenes_1
+2026-01-21 06:41:47,161 - INFO -   [DELETED] Rule: scenes_Bedroom_Scenes_5
+2026-01-21 06:41:47,164 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_GR_Bed_D_received_command_13
+2026-01-21 06:41:47,166 - INFO -   [DELETED] Rule: homekit_Homekit_Szene_Essen_2
+2026-01-21 06:41:47,169 - INFO -   [DELETED] Rule: homekit_Homekit_Szene_Fernsehen_1
+2026-01-21 06:41:47,171 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_HW_Ceiling_D_received_command_10
+2026-01-21 06:41:47,173 - INFO -   [DELETED] Rule: homekit_Synchronize_to_Homekit_5
+2026-01-21 06:41:47,175 - INFO -   [DELETED] Rule: lamps_Turn_Lights_off_when_sun_rises_or_everyone_left_home_1
+2026-01-21 06:41:47,177 - INFO -   [DELETED] Rule: scenes_Livingroom_Scenes_2
+2026-01-21 06:41:47,180 - INFO -   [DELETED] Rule: lamps_Turn_Lights_on_if_somebody_comes_home_and_it_is_night_2
+2026-01-21 06:41:47,183 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 06:41:47,185 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_LR_Couch_D_received_command_7
+2026-01-21 06:41:47,186 - INFO -   [DELETED] Rule: system_Update_Configuration_1
+2026-01-21 06:41:47,188 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_LR_DiningTable_D_received_command_8
+2026-01-21 06:41:47,190 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_LR_Books_D_received_command_6
+2026-01-21 06:41:47,192 - INFO -   [DELETED] Rule: astro_Astro_Times_Changes_1
+2026-01-21 06:41:47,194 - INFO -   [DELETED] Rule: homekit_Homekit_Homekit_GR_Ceiling_D_received_command_14
+2026-01-21 06:41:47,196 - INFO -   [DELETED] Rule: astro_Refresh_Astro_Timings_2
+2026-01-21 06:41:47,198 - INFO -   [DELETED] Rule: homekit_Homekit_Szene_Gemutlich_3
+2026-01-21 06:41:47,201 - INFO -   [DELETED] Rule: scenes_Guestroom_Scenes_4
+2026-01-21 06:41:47,204 - INFO -   [DELETED] Rule: scenes_Hallway_Scenes_3
+2026-01-21 06:41:47,206 - INFO -   [DELETED] Rule: homekit_Homekit_Szene_Gute_Nacht_4
+2026-01-21 06:41:47,206 - INFO - Deleted 26 rules, failed 1.
+2026-01-21 06:41:47,206 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 06:41:47,206 - INFO - 
+--- Deleting All Items ---
+2026-01-21 06:41:47,213 - INFO - [API] Fetched all items successfully.
+2026-01-21 06:41:47,213 - INFO - [WARN] No filter specified. Deleting all 60 items.
+2026-01-21 06:41:47,216 - INFO -   [DELETED] Item: Homekit_Szene_Gemuetlich
+2026-01-21 06:41:47,218 - INFO -   [DELETED] Item: Time_Night_S
+2026-01-21 06:41:47,220 - INFO -   [DELETED] Item: R_BR_Ceiling_S
+2026-01-21 06:41:47,222 - INFO -   [DELETED] Item: Homekit_BR_Ceiling_D
+2026-01-21 06:41:47,224 - INFO -   [DELETED] Item: Homekit_HW_Shelf_D
+2026-01-21 06:41:47,226 - INFO -   [DELETED] Item: C_LR_Books_D
+2026-01-21 06:41:47,228 - INFO -   [DELETED] Item: C_BR_Bed_D
+2026-01-21 06:41:47,230 - INFO -   [DELETED] Item: R_LR_T
+2026-01-21 06:41:47,232 - INFO -   [DELETED] Item: R_LR_S
+2026-01-21 06:41:47,233 - INFO -   [DELETED] Item: S_Night_S
+2026-01-21 06:41:47,236 - INFO -   [DELETED] Item: S_HW_Ceiling_D
+2026-01-21 06:41:47,238 - INFO -   [DELETED] Item: C_GR_Bed_D
+2026-01-21 06:41:47,240 - INFO -   [DELETED] Item: R_GR_D
+2026-01-21 06:41:47,241 - INFO -   [DELETED] Item: S_GR_Ceiling_D
+2026-01-21 06:41:47,243 - INFO -   [DELETED] Item: Time_SunsetLampsOn
+2026-01-21 06:41:47,245 - INFO -   [DELETED] Item: Homekit_BR_Bed_D
+2026-01-21 06:41:47,246 - INFO -   [DELETED] Item: R_GR_S
+2026-01-21 06:41:47,248 - INFO -   [DELETED] Item: Homekit_Szene_Fernsehen
+2026-01-21 06:41:47,250 - INFO -   [DELETED] Item: R_GR_T
+2026-01-21 06:41:47,251 - INFO -   [DELETED] Item: R_GR_Ceiling_S
+2026-01-21 06:41:47,253 - INFO -   [DELETED] Item: S_Day_S
+2026-01-21 06:41:47,255 - INFO -   [DELETED] Item: C_LR_Couch_S
+2026-01-21 06:41:47,256 - INFO -   [DELETED] Item: S_BR_Ceiling_D
+2026-01-21 06:41:47,258 - INFO -   [DELETED] Item: Homekit_Szene_Gute_Nacht
+2026-01-21 06:41:47,260 - INFO -   [DELETED] Item: C_BR_Bed_S
+2026-01-21 06:41:47,261 - INFO -   [DELETED] Item: Time_Sunrise
+2026-01-21 06:41:47,263 - INFO -   [DELETED] Item: Homekit_Szene_Essen
+2026-01-21 06:41:47,265 - INFO -   [DELETED] Item: Homekit_LR_Couch_D
+2026-01-21 06:41:47,267 - INFO -   [DELETED] Item: Time_Sunset
+2026-01-21 06:41:47,268 - INFO -   [DELETED] Item: R_LR_Scene
+2026-01-21 06:41:47,270 - INFO -   [DELETED] Item: C_LR_Couch_D
+2026-01-21 06:41:47,272 - INFO -   [DELETED] Item: R_HW_S
+2026-01-21 06:41:47,274 - INFO -   [DELETED] Item: S_BR_Ceiling_S
+2026-01-21 06:41:47,276 - INFO -   [DELETED] Item: R_BR_D
+2026-01-21 06:41:47,277 - INFO -   [DELETED] Item: R_HW_Shelf_S
+2026-01-21 06:41:47,279 - INFO -   [DELETED] Item: R_GR_Shelf_S
+2026-01-21 06:41:47,281 - INFO -   [DELETED] Item: H_Scene
+2026-01-21 06:41:47,282 - INFO -   [DELETED] Item: R_HW_D
+2026-01-21 06:41:47,284 - INFO -   [DELETED] Item: C_LR_DiningTable_D
+2026-01-21 06:41:47,286 - INFO -   [DELETED] Item: R_BR_T
+2026-01-21 06:41:47,287 - INFO -   [DELETED] Item: R_BR_S
+2026-01-21 06:41:47,289 - INFO -   [DELETED] Item: G_PresenceAll_S
+2026-01-21 06:41:47,291 - INFO -   [DELETED] Item: Homekit_HW_Ceiling_D
+2026-01-21 06:41:47,292 - INFO -   [DELETED] Item: R_HW_T
+2026-01-21 06:41:47,294 - INFO -   [DELETED] Item: Homekit_GR_Bed_D
+2026-01-21 06:41:47,296 - INFO -   [DELETED] Item: Time_SunriseLampsOff
+2026-01-21 06:41:47,297 - INFO -   [DELETED] Item: Homekit_GR_Ceiling_D
+2026-01-21 06:41:47,299 - INFO -   [DELETED] Item: R_HW_Ceiling_S
+2026-01-21 06:41:47,301 - INFO -   [DELETED] Item: S_HW_Shelf_D
+2026-01-21 06:41:47,302 - INFO -   [DELETED] Item: Homekit_LR_DiningTable_D
+2026-01-21 06:41:47,304 - INFO -   [DELETED] Item: R_HW_Scene
+2026-01-21 06:41:47,306 - INFO -   [DELETED] Item: Time_Day_S
+2026-01-21 06:41:47,307 - INFO -   [DELETED] Item: S_updateConfiguration_S
+2026-01-21 06:41:47,309 - INFO -   [DELETED] Item: C_LR_DiningTable_S
+2026-01-21 06:41:47,310 - INFO -   [DELETED] Item: C_LR_Books_S
+2026-01-21 06:41:47,312 - INFO -   [DELETED] Item: G_PresenceAll_s
+2026-01-21 06:41:47,314 - INFO -   [DELETED] Item: Homekit_LR_Books_D
+2026-01-21 06:41:47,316 - INFO -   [DELETED] Item: R_LR_D
+2026-01-21 06:41:47,317 - INFO -   [DELETED] Item: R_GR_Scene
+2026-01-21 06:41:47,319 - INFO -   [DELETED] Item: Time_TimeOfDay
+2026-01-21 06:41:47,319 - INFO - Deleted 60 items, failed 0.
+2026-01-21 06:41:47,320 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 06:41:47,320 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 06:41:47,320 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 06:41:50,328 - INFO - [Extraction Complete] Found 17 items
+2026-01-21 06:41:50,329 - INFO - 
+--- Creating 17 Items ---
+2026-01-21 06:41:50,344 - INFO - [API] Created new item: WBVorne_MaximumCurrent_UI
+2026-01-21 06:41:50,345 - INFO - [ITEM] Created: WBVorne_MaximumCurrent_UI (Number) - Successfully created item
+2026-01-21 06:41:50,351 - INFO - [API] Created new item: WBVorne_MaximumCurrent
+2026-01-21 06:41:50,352 - INFO - [ITEM] Created: WBVorne_MaximumCurrent (Number) - Successfully created item
+2026-01-21 06:41:50,355 - INFO - [API] Created new item: WBVorne_SavedCurrent_Hold
+2026-01-21 06:41:50,356 - INFO - [ITEM] Created: WBVorne_SavedCurrent_Hold (Number) - Successfully created item
+2026-01-21 06:41:50,359 - INFO - [API] Created new item: WBGarage_MaximumCurrent_UI
+2026-01-21 06:41:50,359 - INFO - [ITEM] Created: WBGarage_MaximumCurrent_UI (Number) - Successfully created item
+2026-01-21 06:41:50,362 - INFO - [API] Created new item: WBGarage_MaximumCurrent
+2026-01-21 06:41:50,363 - INFO - [ITEM] Created: WBGarage_MaximumCurrent (Number) - Successfully created item
+2026-01-21 06:41:50,369 - INFO - [API] Created new item: WBGarage_SavedCurrent_Hold
+2026-01-21 06:41:50,369 - INFO - [ITEM] Created: WBGarage_SavedCurrent_Hold (Number) - Successfully created item
+2026-01-21 06:41:50,372 - INFO - [API] Created new item: WBGarage_FailsafeCurrent
+2026-01-21 06:41:50,372 - INFO - [ITEM] Created: WBGarage_FailsafeCurrent (Number) - Successfully created item
+2026-01-21 06:41:50,375 - INFO - [API] Created new item: WBVorne_FailsafeCurrent
+2026-01-21 06:41:50,376 - INFO - [ITEM] Created: WBVorne_FailsafeCurrent (Number) - Successfully created item
+2026-01-21 06:41:50,378 - INFO - [API] Created new item: TeslaModel3_Geofence
+2026-01-21 06:41:50,378 - INFO - [ITEM] Created: TeslaModel3_Geofence (String) - Successfully created item
+2026-01-21 06:41:50,381 - INFO - [API] Created new item: WBVorne_ChargingState
+2026-01-21 06:41:50,381 - INFO - [ITEM] Created: WBVorne_ChargingState (Number) - Successfully created item
+2026-01-21 06:41:50,383 - INFO - [API] Created new item: WBGarage_ChargingState
+2026-01-21 06:41:50,383 - INFO - [ITEM] Created: WBGarage_ChargingState (Number) - Successfully created item
+2026-01-21 06:41:50,386 - INFO - [API] Created new item: WBVorne_EnergySinceInstallationLow
+2026-01-21 06:41:50,386 - INFO - [ITEM] Created: WBVorne_EnergySinceInstallationLow (Number) - Successfully created item
+2026-01-21 06:41:50,388 - INFO - [API] Created new item: WBVorne_EnergySinceInstallationHigh
+2026-01-21 06:41:50,389 - INFO - [ITEM] Created: WBVorne_EnergySinceInstallationHigh (Number) - Successfully created item
+2026-01-21 06:41:50,391 - INFO - [API] Created new item: WBVorne_EnergySinceInstallation
+2026-01-21 06:41:50,391 - INFO - [ITEM] Created: WBVorne_EnergySinceInstallation (Number) - Successfully created item
+2026-01-21 06:41:50,393 - INFO - [API] Created new item: WBGarage_EnergySinceInstallationLow
+2026-01-21 06:41:50,393 - INFO - [ITEM] Created: WBGarage_EnergySinceInstallationLow (Number) - Successfully created item
+2026-01-21 06:41:50,395 - INFO - [API] Created new item: WBGarage_EnergySinceInstallationHigh
+2026-01-21 06:41:50,396 - INFO - [ITEM] Created: WBGarage_EnergySinceInstallationHigh (Number) - Successfully created item
+2026-01-21 06:41:50,398 - INFO - [API] Created new item: WBGarage_EnergySinceInstallation
+2026-01-21 06:41:50,398 - INFO - [ITEM] Created: WBGarage_EnergySinceInstallation (Number) - Successfully created item
+2026-01-21 06:41:50,398 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 06:41:50,398 - INFO - Found 1 unique binding(s) referenced in rules
+2026-01-21 06:41:50,399 - INFO -   - modbus: Modbus thing channels (in 1 file(s))
+2026-01-21 06:41:50,399 - INFO - 
+--- Installing Bindings ---
+2026-01-21 06:41:50,404 - INFO - [API] Successfully installed addon: binding-modbus
+2026-01-21 06:41:50,404 - INFO - [BINDING] Installed: modbus - Modbus thing channels
+2026-01-21 06:41:50,405 - INFO -   [BINDING] Success: Binding 'modbus' installed
+2026-01-21 06:41:50,405 - INFO - 
+--- Creating 13 Rules ---
+2026-01-21 06:41:50,408 - INFO -   [API] Created new rule: Wallbox_WB_MaximumCurrentChange_WBVorne_UI_1
+2026-01-21 06:41:50,409 - INFO - [RULE] Created: Wallbox_WB_MaximumCurrentChange_WBVorne_UI_1 (WB MaximumCurrentChange WBVorne UI) - Successfully created rule
+2026-01-21 06:41:50,411 - INFO -   [API] Created new rule: Wallbox_WB_MaximumCurrentChange_WBGarage_UI_2
+2026-01-21 06:41:50,411 - INFO - [RULE] Created: Wallbox_WB_MaximumCurrentChange_WBGarage_UI_2 (WB MaximumCurrentChange WBGarage UI) - Successfully created rule
+2026-01-21 06:41:50,413 - INFO -   [API] Created new rule: Wallbox_WBGarage_goes_offline_3
+2026-01-21 06:41:50,413 - INFO - [RULE] Created: Wallbox_WBGarage_goes_offline_3 (WBGarage goes offline) - Successfully created rule
+2026-01-21 06:41:50,415 - INFO -   [API] Created new rule: Wallbox_WBVorne_goes_offline_4
+2026-01-21 06:41:50,416 - INFO - [RULE] Created: Wallbox_WBVorne_goes_offline_4 (WBVorne goes offline) - Successfully created rule
+2026-01-21 06:41:50,418 - INFO -   [API] Created new rule: Wallbox_WBGarage_goes_online_5
+2026-01-21 06:41:50,418 - INFO - [RULE] Created: Wallbox_WBGarage_goes_online_5 (WBGarage goes online) - Successfully created rule
+2026-01-21 06:41:50,420 - INFO -   [API] Created new rule: Wallbox_WBVorne_goes_online_6
+2026-01-21 06:41:50,420 - INFO - [RULE] Created: Wallbox_WBVorne_goes_online_6 (WBVorne goes online) - Successfully created rule
+2026-01-21 06:41:50,423 - INFO -   [API] Created new rule: Wallbox_WBGarage_Leave_7
+2026-01-21 06:41:50,423 - INFO - [RULE] Created: Wallbox_WBGarage_Leave_7 (WBGarage Leave) - Successfully created rule
+2026-01-21 06:41:50,425 - INFO -   [API] Created new rule: Wallbox_WBGarage_Arrive_8
+2026-01-21 06:41:50,425 - INFO - [RULE] Created: Wallbox_WBGarage_Arrive_8 (WBGarage Arrive) - Successfully created rule
+2026-01-21 06:41:50,427 - INFO -   [API] Created new rule: Wallbox_WBVorne_Leave_9
+2026-01-21 06:41:50,427 - INFO - [RULE] Created: Wallbox_WBVorne_Leave_9 (WBVorne Leave) - Successfully created rule
+2026-01-21 06:41:50,429 - INFO -   [API] Created new rule: Wallbox_WBVorne_Arrive_10
+2026-01-21 06:41:50,430 - INFO - [RULE] Created: Wallbox_WBVorne_Arrive_10 (WBVorne Arrive) - Successfully created rule
+2026-01-21 06:41:50,432 - INFO -   [API] Created new rule: Wallbox_LoadManagement_Wallbox_11
+2026-01-21 06:41:50,432 - INFO - [RULE] Created: Wallbox_LoadManagement_Wallbox_11 (LoadManagement Wallbox) - Successfully created rule
+2026-01-21 06:41:50,434 - INFO -   [API] Created new rule: Wallbox_Energycounter_WBVorne_12
+2026-01-21 06:41:50,435 - INFO - [RULE] Created: Wallbox_Energycounter_WBVorne_12 (Energycounter WBVorne) - Successfully created rule
+2026-01-21 06:41:50,436 - INFO -   [API] Created new rule: Wallbox_Energycounter_WBGarage_13
+2026-01-21 06:41:50,437 - INFO - [RULE] Created: Wallbox_Energycounter_WBGarage_13 (Energycounter WBGarage) - Successfully created rule
+2026-01-21 06:41:50,437 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 06:41:50,437 - INFO - Execution completed at 2026-01-21 06:41:50.437369
+2026-01-21 06:41:50,437 - INFO - Total duration: 15.45 seconds
+2026-01-21 06:41:50,437 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 06:41:50,437 - INFO - Items Created: 17
+2026-01-21 06:41:50,437 - INFO - Items Updated: 0
+2026-01-21 06:41:50,437 - INFO - Rules Created: 13
+2026-01-21 06:41:50,437 - INFO - Rules Skipped: 0
+2026-01-21 06:41:50,437 - INFO - Bindings Installed: 1
+2026-01-21 06:41:50,438 - INFO - Bindings Failed: 0
+2026-01-21 06:41:50,438 - INFO - Bindings Not Installable: 0
+2026-01-21 06:41:50,438 - INFO - Errors: 1
+2026-01-21 06:41:50,438 - INFO - Success Rate: 96.77%
+2026-01-21 06:41:50,438 - INFO - 
+All logs saved to: shared_data/20260121_064134_gemini_openhab-HeidelbergEnergyControl-main
+2026-01-21 06:41:50,438 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_064134_gemini_openhab-HeidelbergEnergyControl-main/complete.txt

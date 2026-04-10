@@ -1,0 +1,614 @@
+[
+  {
+    "name": "MS_Humid",
+    "type": "Number:Dimensionless",
+    "label": "MS Humidity",
+    "category": "humidity",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Humidity"
+    ]
+  },
+  {
+    "name": "BatteryStatus",
+    "type": "Group:Number",
+    "label": "Battery Status Group",
+    "category": "battery",
+    "tags": [
+      "Group",
+      "Battery",
+      "Status"
+    ]
+  },
+  {
+    "name": "TemperatureSensors",
+    "type": "Group:Number:Temperature",
+    "label": "Temperature Sensors Group",
+    "category": "temperature",
+    "tags": [
+      "Group",
+      "Temperature",
+      "Measurement"
+    ]
+  },
+  {
+    "name": "MotionSensors",
+    "type": "Group:Switch",
+    "label": "Motion Sensors Group",
+    "category": "motion",
+    "tags": [
+      "Group",
+      "Motion",
+      "Status"
+    ]
+  },
+  {
+    "name": "ContactSensors",
+    "type": "Group:Contact",
+    "label": "Contact Sensors Group",
+    "category": "contact",
+    "tags": [
+      "Group",
+      "Contact",
+      "Status"
+    ]
+  },
+  {
+    "name": "Health",
+    "type": "String",
+    "label": "Overall Health Status",
+    "category": "status",
+    "tags": [
+      "Status",
+      "Health"
+    ]
+  },
+  {
+    "name": "HealthDetails",
+    "type": "String",
+    "label": "Overall Health Details",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health"
+    ]
+  },
+  {
+    "name": "MS_Temp",
+    "type": "Number:Temperature",
+    "label": "MS Temperature",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "MS_Motion",
+    "type": "Switch",
+    "label": "MS Motion",
+    "category": "motion",
+    "tags": [
+      "Point",
+      "Motion",
+      "Status"
+    ]
+  },
+  {
+    "name": "DCH_Kontakt_Lueftungsdauer",
+    "type": "Number",
+    "label": "DCH Contact Ventilation Duration",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Duration"
+    ]
+  },
+  {
+    "name": "MS_Motion_LastMovement",
+    "type": "DateTime",
+    "label": "MS Motion Last Movement",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Status",
+      "Timestamp",
+      "Motion"
+    ]
+  },
+  {
+    "name": "WohnzimmerHealth",
+    "type": "String",
+    "label": "Wohnzimmer Health",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Wohnzimmer"
+    ]
+  },
+  {
+    "name": "WohnzimmerHealth1",
+    "type": "String",
+    "label": "Wohnzimmer Health (Klima)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Wohnzimmer",
+      "Klima"
+    ]
+  },
+  {
+    "name": "WohnzimmerHealth2",
+    "type": "String",
+    "label": "Wohnzimmer Health (Last Update)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Wohnzimmer",
+      "Timestamp"
+    ]
+  },
+  {
+    "name": "WohnzimmerHealth3",
+    "type": "String",
+    "label": "Wohnzimmer Health (Avg Ventilation)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Wohnzimmer",
+      "Ventilation"
+    ]
+  },
+  {
+    "name": "DCH_WT_Kontakt_LastOpen",
+    "type": "DateTime",
+    "label": "DCH WT Contact Last Open",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Status",
+      "Timestamp",
+      "Contact"
+    ]
+  },
+  {
+    "name": "DCH_WT_Temperatur",
+    "type": "Number:Temperature",
+    "label": "DCH WT Temperature",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "DCH_WT_Helligkeit",
+    "type": "Number:Dimensionless",
+    "label": "DCH WT Brightness",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Brightness"
+    ]
+  },
+  {
+    "name": "DCH_WT_Kontakt_Lueftungsdauer",
+    "type": "Number",
+    "label": "DCH WT Contact Ventilation Duration",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Duration"
+    ]
+  },
+  {
+    "name": "DCH_WT_Battery",
+    "type": "Number:Dimensionless",
+    "label": "DCH WT Battery",
+    "category": "battery",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "SchlafzimmerHealth",
+    "type": "String",
+    "label": "Schlafzimmer Health",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Schlafzimmer"
+    ]
+  },
+  {
+    "name": "SchlafzimmerHealth1",
+    "type": "String",
+    "label": "Schlafzimmer Health (Klima)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Schlafzimmer",
+      "Klima"
+    ]
+  },
+  {
+    "name": "SchlafzimmerHealth2",
+    "type": "String",
+    "label": "Schlafzimmer Health (Last Open)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Schlafzimmer",
+      "Timestamp"
+    ]
+  },
+  {
+    "name": "SchlafzimmerHealth3",
+    "type": "String",
+    "label": "Schlafzimmer Health (Avg Ventilation)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Schlafzimmer",
+      "Ventilation"
+    ]
+  },
+  {
+    "name": "DCH_KID_Kontakt_LastOpen",
+    "type": "DateTime",
+    "label": "DCH KID Contact Last Open",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Status",
+      "Timestamp",
+      "Contact"
+    ]
+  },
+  {
+    "name": "DCH_KID_Temperatur",
+    "type": "Number:Temperature",
+    "label": "DCH KID Temperature",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "DCH_KID_Helligkeit",
+    "type": "Number:Dimensionless",
+    "label": "DCH KID Brightness",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Brightness"
+    ]
+  },
+  {
+    "name": "DCH_KID_Kontakt_Lueftungsdauer",
+    "type": "Number",
+    "label": "DCH KID Contact Ventilation Duration",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Duration"
+    ]
+  },
+  {
+    "name": "DCH_KID_Battery",
+    "type": "Number:Dimensionless",
+    "label": "DCH KID Battery",
+    "category": "battery",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "KinderzimmerHealth",
+    "type": "String",
+    "label": "Kinderzimmer Health",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Kinderzimmer"
+    ]
+  },
+  {
+    "name": "KinderzimmerHealth1",
+    "type": "String",
+    "label": "Kinderzimmer Health (Klima)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Kinderzimmer",
+      "Klima"
+    ]
+  },
+  {
+    "name": "KinderzimmerHealth2",
+    "type": "String",
+    "label": "Kinderzimmer Health (Last Open)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Kinderzimmer",
+      "Timestamp"
+    ]
+  },
+  {
+    "name": "KinderzimmerHealth3",
+    "type": "String",
+    "label": "Kinderzimmer Health (Avg Ventilation)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Kinderzimmer",
+      "Ventilation"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Kontakt_LastOpen",
+    "type": "DateTime",
+    "label": "DCH Work Contact Last Open",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Status",
+      "Timestamp",
+      "Contact"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Temperatur",
+    "type": "Number:Temperature",
+    "label": "DCH Work Temperature",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Helligkeit",
+    "type": "Number:Dimensionless",
+    "label": "DCH Work Brightness",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Brightness"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Kontakt_Lueftungsdauer",
+    "type": "Number",
+    "label": "DCH Work Contact Ventilation Duration",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Duration"
+    ]
+  },
+  {
+    "name": "DCH_WORK_Battery",
+    "type": "Number:Dimensionless",
+    "label": "DCH Work Battery",
+    "category": "battery",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "ArbeitszimmerHealth",
+    "type": "String",
+    "label": "Arbeitszimmer Health",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Arbeitszimmer"
+    ]
+  },
+  {
+    "name": "ArbeitszimmerHealth1",
+    "type": "String",
+    "label": "Arbeitszimmer Health (Klima)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Arbeitszimmer",
+      "Klima"
+    ]
+  },
+  {
+    "name": "ArbeitszimmerHealth2",
+    "type": "String",
+    "label": "Arbeitszimmer Health (Last Open)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Arbeitszimmer",
+      "Timestamp"
+    ]
+  },
+  {
+    "name": "ArbeitszimmerHealth3",
+    "type": "String",
+    "label": "Arbeitszimmer Health (Avg Ventilation)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Arbeitszimmer",
+      "Ventilation"
+    ]
+  },
+  {
+    "name": "DCH_BM_Motion_LastMovement",
+    "type": "DateTime",
+    "label": "DCH BM Motion Last Movement",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Status",
+      "Timestamp",
+      "Motion"
+    ]
+  },
+  {
+    "name": "DCH_BM_Temperatur",
+    "type": "Number:Temperature",
+    "label": "DCH BM Temperature",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "DCH_BM_Helligkeit",
+    "type": "Number:Dimensionless",
+    "label": "DCH BM Brightness",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Brightness"
+    ]
+  },
+  {
+    "name": "DCH_BM_Battery",
+    "type": "Number:Dimensionless",
+    "label": "DCH BM Battery",
+    "category": "battery",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "FlurHealth",
+    "type": "String",
+    "label": "Flur Health",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Flur"
+    ]
+  },
+  {
+    "name": "FlurHealth1",
+    "type": "String",
+    "label": "Flur Health (Klima)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Flur",
+      "Klima"
+    ]
+  },
+  {
+    "name": "FlurHealth2",
+    "type": "String",
+    "label": "Flur Health (Last Movement)",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Flur",
+      "Timestamp"
+    ]
+  },
+  {
+    "name": "Eye_Motion_LastMovement",
+    "type": "DateTime",
+    "label": "Eye Motion Last Movement",
+    "category": "time",
+    "tags": [
+      "Point",
+      "Status",
+      "Timestamp",
+      "Motion"
+    ]
+  },
+  {
+    "name": "EyeTemperature",
+    "type": "Number:Temperature",
+    "label": "Eye Temperature",
+    "category": "temperature",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Temperature"
+    ]
+  },
+  {
+    "name": "EyeLuminance",
+    "type": "Number:Illuminance",
+    "label": "Eye Luminance",
+    "category": "light",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Illuminance"
+    ]
+  },
+  {
+    "name": "EyeBattery",
+    "type": "Number:Dimensionless",
+    "label": "Eye Battery",
+    "category": "battery",
+    "tags": [
+      "Point",
+      "Measurement",
+      "Battery"
+    ]
+  },
+  {
+    "name": "BadHealth",
+    "type": "String",
+    "label": "Bad Health",
+    "category": "text",
+    "tags": [
+      "Status",
+      "Health",
+      "Bad"
+    ]
+  }
+]

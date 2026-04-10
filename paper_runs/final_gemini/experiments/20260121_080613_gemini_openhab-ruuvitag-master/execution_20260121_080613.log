@@ -1,0 +1,92 @@
+2026-01-21 08:06:13,437 - INFO - Execution started at 2026-01-21 08:06:13.437130
+2026-01-21 08:06:13,437 - INFO - Output directory: shared_data/20260121_080613_gemini_openhab-ruuvitag-master
+2026-01-21 08:06:13,437 - INFO - Output directory: shared_data/20260121_080613_gemini_openhab-ruuvitag-master
+2026-01-21 08:06:13,437 - INFO - === Experiment Configuration ===
+2026-01-21 08:06:13,437 - INFO - EXPERIMENT_MODE: gemini
+2026-01-21 08:06:13,437 - INFO - USE_GEMINI: True
+2026-01-21 08:06:13,438 - INFO - ================================
+2026-01-21 08:06:13,438 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:06:13,438 - INFO - Waiting for OpenHAB to start...
+2026-01-21 08:06:13,440 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:06:16,444 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:06:19,452 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:06:22,517 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:06:25,534 - INFO - OpenHAB not ready yet... sleeping 3 seconds
+2026-01-21 08:06:28,562 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:06:28,563 - INFO - Fetched - 7 successfully.
+ **** OpenHAB is ready! ****
+2026-01-21 08:06:28,564 - INFO - Run strategy: DELETE_FIRST - cleaning existing resources
+2026-01-21 08:06:28,564 - INFO - 
+--- Starting Resource Cleanup ---
+2026-01-21 08:06:28,565 - INFO - 
+--- Cleaning Migrated Rules ---
+2026-01-21 08:06:28,565 - INFO - 
+--- Deleting All Rules ---
+2026-01-21 08:06:28,577 - INFO - [API] Fetched all rules successfully.
+2026-01-21 08:06:28,578 - INFO - [WARN] No filter specified. Deleting all 2 rules.
+2026-01-21 08:06:28,583 - INFO -   [DELETED] Rule: time-of-day_Calculate_time_of_day_state_1
+2026-01-21 08:06:28,587 - ERROR - [ERROR] DeleteRule in delete_all_rules for pr#U00e4senz_FakeTV_1: Status code: 404
+2026-01-21 08:06:28,587 - INFO - Deleted 1 rules, failed 1.
+2026-01-21 08:06:28,587 - INFO - 
+--- Cleaning AutoCreated Items ---
+2026-01-21 08:06:28,587 - INFO - 
+--- Deleting All Items ---
+2026-01-21 08:06:28,592 - INFO - [API] Fetched all items successfully.
+2026-01-21 08:06:28,592 - INFO - [WARN] No filter specified. Deleting all 7 items.
+2026-01-21 08:06:28,596 - INFO -   [DELETED] Item: vSunrise_Time
+2026-01-21 08:06:28,598 - INFO -   [DELETED] Item: vBed_Time
+2026-01-21 08:06:28,604 - INFO -   [DELETED] Item: vEvening_Time
+2026-01-21 08:06:28,607 - INFO -   [DELETED] Item: vMorning_Time
+2026-01-21 08:06:28,610 - INFO -   [DELETED] Item: vNight_Time
+2026-01-21 08:06:28,612 - INFO -   [DELETED] Item: vSunset_Time
+2026-01-21 08:06:28,614 - INFO -   [DELETED] Item: FF_Virtual_TimeOfDay
+2026-01-21 08:06:28,614 - INFO - Deleted 7 items, failed 0.
+2026-01-21 08:06:28,614 - INFO - 
+--- Cleanup Complete ---
+2026-01-21 08:06:28,615 - INFO - 
+--- Extracting Items from 1 Rule Files ---
+2026-01-21 08:06:28,615 - INFO - [Gemini Mode] Using Gemini API to extract items from 1 rule files
+2026-01-21 08:06:50,934 - INFO - [Extraction Complete] Found 9 items
+2026-01-21 08:06:50,935 - INFO - 
+--- Creating 9 Items ---
+2026-01-21 08:06:50,981 - INFO - [API] Created new item: ruuvi1Measurements
+2026-01-21 08:06:50,981 - INFO - [ITEM] Created: ruuvi1Measurements (String) - Successfully created item
+2026-01-21 08:06:50,990 - INFO - [API] Created new item: ruuvi1LastUpdate
+2026-01-21 08:06:50,990 - INFO - [ITEM] Created: ruuvi1LastUpdate (DateTime) - Successfully created item
+2026-01-21 08:06:51,003 - INFO - [API] Created new item: ruuvi1Battery
+2026-01-21 08:06:51,003 - INFO - [ITEM] Created: ruuvi1Battery (Number:ElectricPotential) - Successfully created item
+2026-01-21 08:06:51,009 - INFO - [API] Created new item: ruuvi1BatteryIcon
+2026-01-21 08:06:51,010 - INFO - [ITEM] Created: ruuvi1BatteryIcon (Number:Dimensionless) - Successfully created item
+2026-01-21 08:06:51,016 - INFO - [API] Created new item: ruuvi1Humidity
+2026-01-21 08:06:51,017 - INFO - [ITEM] Created: ruuvi1Humidity (Number:Dimensionless) - Successfully created item
+2026-01-21 08:06:51,024 - INFO - [API] Created new item: ruuvi1Pressure
+2026-01-21 08:06:51,024 - INFO - [ITEM] Created: ruuvi1Pressure (Number:Pressure) - Successfully created item
+2026-01-21 08:06:51,033 - INFO - [API] Created new item: ruuvi1Temperature
+2026-01-21 08:06:51,034 - INFO - [ITEM] Created: ruuvi1Temperature (Number:Temperature) - Successfully created item
+2026-01-21 08:06:51,041 - ERROR - [ERROR] ItemCreation in create_item_from_builder for ruuvi1Rssi: Failed to create/update {'type': 'Number:SignalStrength', 'name': 'ruuvi1Rssi', 'label': 'Ruuvi 1 RSSI [%d dBm]', 'category': 'qualityofservice', 'tags': ['Point', 'Measurement', 'SignalStrength'], 'groupNames': [], 'groupType': None, 'function': None}. Status: 400, Response: 
+2026-01-21 08:06:51,047 - INFO - [API] Created new item: ruuvi1RssiIcon
+2026-01-21 08:06:51,047 - INFO - [ITEM] Created: ruuvi1RssiIcon (Number:Dimensionless) - Successfully created item
+2026-01-21 08:06:51,047 - INFO - 
+--- Scraping Bindings from Rules ---
+2026-01-21 08:06:51,048 - INFO - No bindings found in rules dataset
+2026-01-21 08:06:51,049 - INFO - 
+--- Creating 1 Rules ---
+2026-01-21 08:06:51,058 - INFO -   [API] Created new rule: ruuvi1_ruuvi1Update_1
+2026-01-21 08:06:51,060 - INFO - [RULE] Created: ruuvi1_ruuvi1Update_1 (ruuvi1Update) - Successfully created rule
+2026-01-21 08:06:51,060 - INFO - All operations complete - going into STAND BY ...
+2026-01-21 08:06:51,060 - INFO - Execution completed at 2026-01-21 08:06:51.060924
+2026-01-21 08:06:51,061 - INFO - Total duration: 37.62 seconds
+2026-01-21 08:06:51,061 - INFO - 
+=== EXECUTION SUMMARY ===
+2026-01-21 08:06:51,061 - INFO - Items Created: 8
+2026-01-21 08:06:51,061 - INFO - Items Updated: 0
+2026-01-21 08:06:51,061 - INFO - Rules Created: 1
+2026-01-21 08:06:51,061 - INFO - Rules Skipped: 0
+2026-01-21 08:06:51,061 - INFO - Bindings Installed: 0
+2026-01-21 08:06:51,061 - INFO - Bindings Failed: 0
+2026-01-21 08:06:51,062 - INFO - Bindings Not Installable: 0
+2026-01-21 08:06:51,062 - INFO - Errors: 2
+2026-01-21 08:06:51,062 - INFO - Success Rate: 77.78%
+2026-01-21 08:06:51,062 - INFO - 
+All logs saved to: shared_data/20260121_080613_gemini_openhab-ruuvitag-master
+2026-01-21 08:06:51,062 - INFO - Created completion marker with SUCCESS status: shared_data/20260121_080613_gemini_openhab-ruuvitag-master/complete.txt
